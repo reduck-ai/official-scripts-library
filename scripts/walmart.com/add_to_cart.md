@@ -4,7 +4,7 @@ Automatically add Walmart product to cart on walmart.com. Add a product to your 
 
 - Site: walmart.com
 - Address: `reduck/walmart.com/add_to_cart`
-- Updated: 2026-11-23 (v6)
+- Updated: 2026-11-26 (v9)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -65,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/walmart.com/add_to_cart, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/walmart.com/add_to_cart

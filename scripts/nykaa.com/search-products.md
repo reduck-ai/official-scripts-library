@@ -4,7 +4,7 @@ Automatically search Nykaa products on nykaa.com. Search products in the Nykaa I
 
 - Site: nykaa.com
 - Address: `reduck/nykaa.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

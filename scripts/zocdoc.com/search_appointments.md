@@ -4,7 +4,7 @@ Automatically search Zocdoc appointments on zocdoc.com. Search Zocdoc providers 
 
 - Site: zocdoc.com
 - Address: `reduck/zocdoc.com/search_appointments`
-- Updated: 2026-11-23 (v14)
+- Updated: 2026-11-25 (v16)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,11 +18,11 @@ npx @reduck-ai/cli@latest run --script reduck/zocdoc.com/search_appointments
 ## Input
 
 - `zip` (string, required): US ZIP code or address string accepted by zocdoc.
-- `query` (string, required): Specialty, condition, or doctor name (e.g. 'Dentist', 'Primary Care Doctor', 'Dermatologist'). Resolved through Zocdoc's autocomplete to its internal specialty id; see resolved_query for the suggestion actually used.
+- `query` (string, required): Specialty, condition, or doctor name (e.g. 'Dentist', 'Primary Care Doctor', 'Dermatologist'). Zocdoc matches it to its closest suggestion; resolved_query says which one was used.
 - `gender` (string, optional): Filter providers by gender.
-- `offset` (integer, optional): Pagination offset. Zocdoc serves ~22 cards per page.
+- `offset` (integer, optional): Page number of the results: 0 for the first page, 1 for the next, and so on. Each page holds about 22 providers. Past the last page Zocdoc returns no providers and a total of 0.
 - `after_5pm` (boolean, optional): Only show appointments after 5pm.
-- `day_filter` (string, optional): Day-of-week / horizon filter (passthrough). Default 'AnyDay'.
+- `day_filter` (string, optional): Zocdoc's day filter value, sent to Zocdoc as given. Default 'AnyDay'.
 - `visit_type` (string, optional): Filter by appointment modality. Defaults to any.
 - `before_10am` (boolean, optional): Only show appointments before 10am.
 
@@ -68,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/zocdoc.com/search_appointments
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/zocdoc.com/search_appointments

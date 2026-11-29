@@ -4,7 +4,7 @@ Automatically get eBay product on ebay.com. Fetch one eBay (ebay.com) listing fr
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

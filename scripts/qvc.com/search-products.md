@@ -4,7 +4,7 @@ Automatically search QVC products on qvc.com. Search QVC products by keyword, on
 
 - Site: qvc.com
 - Address: `reduck/qvc.com/search-products`
-- Updated: 2026-11-26 (v2)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

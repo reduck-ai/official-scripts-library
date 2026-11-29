@@ -4,7 +4,7 @@ Automatically search bol.com products on bol.com. Search bol.com (Netherlands, D
 
 - Site: bol.com
 - Address: `reduck/bol.com/search-products`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

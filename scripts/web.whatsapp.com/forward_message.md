@@ -4,7 +4,7 @@ Automatically forward a WhatsApp message on web.whatsapp.com. Forward a specific
 
 - Site: web.whatsapp.com
 - Address: `reduck/web.whatsapp.com/forward_message`
-- Updated: 2026-10-22 (v25)
+- Updated: 2026-11-24 (v28)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,7 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/web.whatsapp.com/forward_message
 
 - `name` (string, required): Exact source chat name to open (from get_inbox).
 - `toChats` (array, required): Exact names of the destination chats to forward to.
-- `messageId` (string, required): Message id to forward (from get_conversation or search_messages). Note: if this message was sent immediately after another message from the same sender with no time gap, WhatsApp may have grouped them into a single row that only exposes the newest message's id — forwarding an earlier, swallowed message in such a group will fail with a clear error. Very old messages in long conversations may also be unreachable.
+- `messageId` (string, required): Message id to forward (from get_conversation or search_messages). A message sent right after another one from the same sender may be grouped into one row that only exposes the newest id, so an earlier message of such a group cannot be forwarded and fails with a clear error. Very old messages in long conversations may also be unreachable.
 
 ## Output
 
@@ -51,7 +51,7 @@ It returns toChats, forwarded, messageId.
 
 ### Do I need to be logged in to web.whatsapp.com?
 
-Yes. It acts as you on web.whatsapp.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the web.whatsapp.com cookies saved by the Reduck extension.
+Yes. It acts as you on web.whatsapp.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for web.whatsapp.com.
 
 ### Does it change anything on web.whatsapp.com, or only read data?
 
@@ -63,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/web.whatsapp.com/forward_messa
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/web.whatsapp.com/forward_message

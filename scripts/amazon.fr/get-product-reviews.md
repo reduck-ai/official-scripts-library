@@ -4,7 +4,7 @@ Automatically get Amazon.fr product reviews on amazon.fr. Fetch Amazon.fr custom
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get-product-reviews`
-- Updated: 2026-11-23 (v2)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -71,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.fr/get-product-reviews,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.fr/get-product-reviews

@@ -4,7 +4,7 @@ Automatically list Upstash Redis databases of a Vercel team and their access on 
 
 - Site: vercel.com
 - Address: `reduck/vercel.com/list_upstash_databases`
-- Updated: 2026-11-17 (v2)
+- Updated: 2026-11-24 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,7 +17,7 @@ npx @reduck-ai/cli@latest run --script reduck/vercel.com/list_upstash_databases
 
 ## Input
 
-- `team` (string, required): Vercel team slug, for example conception-ai.
+- `team` (string, required): Vercel team slug, as in vercel.com/<team>, for example my-team.
 
 ## Output
 
@@ -49,7 +49,7 @@ It returns team, count, databases.
 
 ### Do I need to be logged in to vercel.com?
 
-Yes. It acts as you on vercel.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the vercel.com cookies saved by the Reduck extension.
+Yes. It acts as you on vercel.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for vercel.com.
 
 ### Does it change anything on vercel.com, or only read data?
 
@@ -61,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/vercel.com/list_upstash_databa
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/vercel.com/list_upstash_databases

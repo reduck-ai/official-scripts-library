@@ -4,7 +4,7 @@ Automatically search Amazon.de products on amazon.de. Search Amazon.de by free-t
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/search-products`
-- Updated: 2026-11-25 (v3)
+- Updated: 2026-11-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

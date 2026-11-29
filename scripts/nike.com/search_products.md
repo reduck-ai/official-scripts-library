@@ -4,7 +4,7 @@ Automatically search Nike products on nike.com. Search Nike.com products by free
 
 - Site: nike.com
 - Address: `reduck/nike.com/search_products`
-- Updated: 2026-11-25 (v7)
+- Updated: 2026-11-28 (v8)
 - Author: Reduck AI (reduck)
 
 ## Run it

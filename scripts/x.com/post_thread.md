@@ -4,7 +4,7 @@ Automatically post an X (Twitter) thread from an AI agent on x.com. Post a threa
 
 - Site: x.com
 - Address: `reduck/x.com/post_thread`
-- Updated: 2026-10-22 (v19)
+- Updated: 2026-11-24 (v24)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,7 +17,7 @@ npx @reduck-ai/cli@latest run --script reduck/x.com/post_thread
 
 ## Input
 
-- `tweets` (array, required): Ordered tweet texts; each ≤280 chars. tweets[0] is the root, the rest are chained replies. Any @handle in the text is validated against a real, non-suspended X account before anything is posted — the run throws naming the bad handle if one doesn't resolve. Every call posts immediately and irreversibly, with no preview or confirmation step inside the script, so show the exact text to the user and get their explicit approval for this specific content before running — approval from an earlier or unrelated message does not carry over.
+- `tweets` (array, required): Ordered tweet texts; each ≤280 chars. tweets[0] is the root, the rest are chained replies. Every call posts immediately and irreversibly, with no preview or confirmation step inside the script, so show the exact text to the user and get their explicit approval for this specific content before running — approval from an earlier or unrelated message does not carry over.
 
 ## Output
 
@@ -52,7 +52,7 @@ It returns count, tweets, thread_url, account_used, already_present, verified_on
 
 ### Do I need to be logged in to x.com?
 
-Yes. It acts as you on x.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the x.com cookies saved by the Reduck extension.
+Yes. It acts as you on x.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for x.com.
 
 ### Does it change anything on x.com, or only read data?
 
@@ -64,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/x.com/post_thread, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/x.com/post_thread

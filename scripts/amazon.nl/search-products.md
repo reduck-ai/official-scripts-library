@@ -4,7 +4,7 @@ Automatically search Amazon.nl products on amazon.nl. Search Amazon.nl by free-t
 
 - Site: amazon.nl
 - Address: `reduck/amazon.nl/search-products`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

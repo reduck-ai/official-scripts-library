@@ -4,7 +4,7 @@ Automatically search La Redoute products on laredoute.fr. Search laredoute.fr by
 
 - Site: laredoute.fr
 - Address: `reduck/laredoute.fr/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

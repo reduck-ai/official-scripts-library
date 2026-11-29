@@ -4,7 +4,7 @@ Report which lemlist account this browser is signed in as: the user id and email
 
 - Site: lemlist.com
 - Address: `reduck/lemlist.com/whoami`
-- Updated: 2026-11-18 (v9)
+- Updated: 2026-11-28 (v10)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -44,7 +44,7 @@ It returns id, name, email, userId, evidence, loggedIn.
 
 ### Do I need to be logged in to lemlist.com?
 
-Yes. It acts as you on lemlist.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the lemlist.com cookies saved by the Reduck extension.
+Yes. It acts as you on lemlist.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for lemlist.com.
 
 ### Does it change anything on lemlist.com, or only read data?
 
@@ -56,6 +56,6 @@ Ask an AI agent connected to Reduck to run reduck/lemlist.com/whoami, or run it 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lemlist.com/whoami

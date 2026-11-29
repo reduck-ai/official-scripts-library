@@ -4,7 +4,7 @@ Automatically get Decathlon product on decathlon.fr. Fetch one Decathlon.fr prod
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/get-product`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

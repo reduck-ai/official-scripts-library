@@ -4,7 +4,7 @@ Automatically post YouTube comment on youtube.com. Post a top-level comment on a
 
 - Site: youtube.com
 - Address: `reduck/youtube.com/post_comment`
-- Updated: 2026-11-19 (v7)
+- Updated: 2026-11-26 (v9)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -53,7 +53,7 @@ It returns text, videoId, authuser, postedAs, commentId.
 
 ### Do I need to be logged in to youtube.com?
 
-Yes. It acts as you on youtube.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the youtube.com cookies saved by the Reduck extension.
+Yes. It acts as you on youtube.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for youtube.com.
 
 ### Does it change anything on youtube.com, or only read data?
 
@@ -65,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/youtube.com/post_comment, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/youtube.com/post_comment

@@ -4,7 +4,7 @@ Automatically list Amazon.fr deals on amazon.fr. List the deals on Amazon.fr's d
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/list_deals`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

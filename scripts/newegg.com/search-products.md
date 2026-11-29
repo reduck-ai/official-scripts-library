@@ -4,7 +4,7 @@ Automatically search Newegg products on newegg.com. Search Newegg (newegg.com) p
 
 - Site: newegg.com
 - Address: `reduck/newegg.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

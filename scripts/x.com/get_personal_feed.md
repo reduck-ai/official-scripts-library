@@ -4,7 +4,7 @@ Automatically read your X (Twitter) For You timeline on x.com. Get tweets from y
 
 - Site: x.com
 - Address: `reduck/x.com/get_personal_feed`
-- Updated: 2026-10-22 (v14)
+- Updated: 2026-11-24 (v18)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -49,7 +49,7 @@ It returns count, tweets, complete.
 
 ### Do I need to be logged in to x.com?
 
-Yes. It acts as you on x.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the x.com cookies saved by the Reduck extension.
+Yes. It acts as you on x.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for x.com.
 
 ### Does it change anything on x.com, or only read data?
 
@@ -61,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/x.com/get_personal_feed, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/x.com/get_personal_feed

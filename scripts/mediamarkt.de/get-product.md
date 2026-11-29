@@ -4,7 +4,7 @@ Automatically get MediaMarkt product on mediamarkt.de. Fetch one MediaMarkt Germ
 
 - Site: mediamarkt.de
 - Address: `reduck/mediamarkt.de/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

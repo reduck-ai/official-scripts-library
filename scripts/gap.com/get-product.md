@@ -4,7 +4,7 @@ Automatically get Gap product on gap.com. Get one product of the Gap US store (g
 
 - Site: gap.com
 - Address: `reduck/gap.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

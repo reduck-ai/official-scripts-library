@@ -4,7 +4,7 @@ Automatically get Telegram conversation on web.telegram.org. Read the messages o
 
 - Site: web.telegram.org
 - Address: `reduck/web.telegram.org/get_conversation`
-- Updated: 2026-11-12 (v10)
+- Updated: 2026-11-24 (v11)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -53,7 +53,7 @@ It returns kind, title, peerId, messages, totalCount, nextBeforeMessageId.
 
 ### Do I need to be logged in to web.telegram.org?
 
-Yes. It acts as you on web.telegram.org: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the web.telegram.org cookies saved by the Reduck extension.
+Yes. It acts as you on web.telegram.org: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for web.telegram.org.
 
 ### Does it change anything on web.telegram.org, or only read data?
 
@@ -65,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/web.telegram.org/get_conversat
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/web.telegram.org/get_conversation

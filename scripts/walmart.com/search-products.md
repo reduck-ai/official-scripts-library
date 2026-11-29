@@ -4,7 +4,7 @@ Automatically search Walmart products on walmart.com. Search Walmart.com by free
 
 - Site: walmart.com
 - Address: `reduck/walmart.com/search-products`
-- Updated: 2026-11-22 (v7)
+- Updated: 2026-11-28 (v9)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/walmart.com/search-products
 - `max_page` (integer | null, required): Last page Walmart will serve for this query.
 - `total_count` (integer | null, required): Walmart's own count of real matches for the query. It tracks items, not the number of tiles rendered: a page can show dozens of products while this is 0.
 - `related_count` (integer, required): How many suggestions are in related_items. A high number next to a low total_count means Walmart mostly padded the page.
-- `related_items` (array, required): Products Walmart suggests under 'Other options to consider' when the query matches little or nothing. Same shape as items. These are NOT results for the query and must not be treated as matches: for a query matching nothing they are the entire page. Empty for a query with plenty of matches.
+- `related_items` (array, required): Products Walmart suggests under 'Other options to consider' when the query matches little or nothing. Same shape as items. These are not results for the query and must not be treated as matches: for a query matching nothing they are the entire page. Empty for a query with plenty of matches.
 - `corrected_query` (string | null, required): Query Walmart actually searched when it auto-corrected the spelling; null otherwise.
 
 ## FAQ
@@ -70,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/walmart.com/search-products, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/walmart.com/search-products

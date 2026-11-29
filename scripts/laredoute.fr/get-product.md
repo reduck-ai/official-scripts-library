@@ -4,7 +4,7 @@ Automatically get La Redoute product on laredoute.fr. Read one La Redoute produc
 
 - Site: laredoute.fr
 - Address: `reduck/laredoute.fr/get-product`
-- Updated: 2026-11-27 (v2)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically search Nike products on nike.com. Search Nike.com (US, prices in U
 
 - Site: nike.com
 - Address: `reduck/nike.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,15 @@ npx @reduck-ai/cli@latest run --script reduck/nike.com/search-products
 
 - `query` (string, required)
 - `page` (integer, optional)
+
+## Output
+
+- `page` (integer, required)
+- `items` (array, required): The products of this page, in Nike's order, one per product group (its first colorway). Empty on a page past the last.
+- `query` (string, required)
+- `total_pages` (integer | null, required): Number of pages of 24 products. Null when Nike gives no count.
+- `has_next_page` (boolean, required): True when a page after this one exists.
+- `total_results` (integer | null, required): Number of products that match the query, as Nike counts them. Null when Nike gives no count.
 
 ## FAQ
 
@@ -37,6 +46,10 @@ You do not need one. "Search Nike products" drives the real nike.com pages in a 
 ### What information do I need to provide?
 
 Required: query. Optional: page.
+
+### What does it return?
+
+It returns page, items, query, total_pages, has_next_page, total_results.
 
 ### Do I need to be logged in to nike.com?
 

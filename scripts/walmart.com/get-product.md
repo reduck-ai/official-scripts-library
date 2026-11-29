@@ -4,7 +4,7 @@ Automatically get Walmart product on walmart.com. Fetch one Walmart.com item pag
 
 - Site: walmart.com
 - Address: `reduck/walmart.com/get-product`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-11-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -82,6 +82,6 @@ Ask an AI agent connected to Reduck to run reduck/walmart.com/get-product, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/walmart.com/get-product

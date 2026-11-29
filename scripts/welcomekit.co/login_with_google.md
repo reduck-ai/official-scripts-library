@@ -4,7 +4,7 @@ Sign in to the Welcome to the Jungle recruiting dashboard (welcomekit.co) with a
 
 - Site: welcomekit.co
 - Address: `reduck/welcomekit.co/login_with_google`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-11-25 (v11)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -57,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/welcomekit.co/login_with_googl
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/welcomekit.co/login_with_google

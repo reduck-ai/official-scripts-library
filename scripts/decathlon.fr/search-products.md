@@ -4,7 +4,7 @@ Automatically search Decathlon products on decathlon.fr. Search Decathlon.fr (Fr
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/search-products`
-- Updated: 2026-11-24 (v3)
+- Updated: 2026-11-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

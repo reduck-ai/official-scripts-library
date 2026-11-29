@@ -4,7 +4,7 @@ Automatically search eBay products on ebay.com. Search eBay (ebay.com) by keywor
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

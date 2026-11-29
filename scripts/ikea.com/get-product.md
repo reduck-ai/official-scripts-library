@@ -4,7 +4,7 @@ Automatically get IKEA France product on ikea.com. Fetch one product of the IKEA
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/get-product`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

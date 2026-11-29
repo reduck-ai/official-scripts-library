@@ -4,7 +4,7 @@ Automatically search Darty products on darty.com. Search Darty.com by free-text 
 
 - Site: darty.com
 - Address: `reduck/darty.com/search-products`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get Leroy Merlin product on leroymerlin.fr. Fetch one leroymerlin.
 
 - Site: leroymerlin.fr
 - Address: `reduck/leroymerlin.fr/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get Google Maps directions on google.com. Get the routes Google Ma
 
 - Site: google.com
 - Address: `reduck/google.com/get_directions`
-- Updated: 2026-10-30 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -77,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/google.com/get_directions, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/google.com/get_directions

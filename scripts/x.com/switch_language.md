@@ -4,7 +4,7 @@ Automatically change your X (Twitter) display language on x.com. Change the disp
 
 - Site: x.com
 - Address: `reduck/x.com/switch_language`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-11-24 (v8)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -50,7 +50,7 @@ It returns label, locale, was_already, verified_on_page.
 
 ### Do I need to be logged in to x.com?
 
-Yes. It acts as you on x.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the x.com cookies saved by the Reduck extension.
+Yes. It acts as you on x.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for x.com.
 
 ### Does it change anything on x.com, or only read data?
 
@@ -62,6 +62,6 @@ Ask an AI agent connected to Reduck to run reduck/x.com/switch_language, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/x.com/switch_language

@@ -4,7 +4,7 @@ Automatically get Lowe's product on lowes.com. Read one Lowes.com product page b
 
 - Site: lowes.com
 - Address: `reduck/lowes.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

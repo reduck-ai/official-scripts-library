@@ -4,7 +4,7 @@ Automatically get group invite link on web.whatsapp.com. Get the shareable invit
 
 - Site: web.whatsapp.com
 - Address: `reduck/web.whatsapp.com/get_group_invite_link`
-- Updated: 2026-11-16 (v6)
+- Updated: 2026-11-24 (v8)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -48,7 +48,7 @@ It returns link, group.
 
 ### Do I need to be logged in to web.whatsapp.com?
 
-Yes. It acts as you on web.whatsapp.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the web.whatsapp.com cookies saved by the Reduck extension.
+Yes. It acts as you on web.whatsapp.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for web.whatsapp.com.
 
 ### Does it change anything on web.whatsapp.com, or only read data?
 
@@ -60,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/web.whatsapp.com/get_group_inv
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/web.whatsapp.com/get_group_invite_link

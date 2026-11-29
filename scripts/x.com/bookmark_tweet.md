@@ -4,7 +4,7 @@ Automatically bookmark a tweet on X (Twitter) on x.com. Bookmark a tweet given i
 
 - Site: x.com
 - Address: `reduck/x.com/bookmark_tweet`
-- Updated: 2026-11-19 (v4)
+- Updated: 2026-11-24 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -49,7 +49,7 @@ It returns tweet_id, bookmarked, was_bookmarked.
 
 ### Do I need to be logged in to x.com?
 
-Yes. It acts as you on x.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the x.com cookies saved by the Reduck extension.
+Yes. It acts as you on x.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for x.com.
 
 ### Does it change anything on x.com, or only read data?
 
@@ -61,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/x.com/bookmark_tweet, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/x.com/bookmark_tweet

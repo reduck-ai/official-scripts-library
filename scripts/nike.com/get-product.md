@@ -4,7 +4,7 @@ Automatically get Nike product on nike.com. Read one Nike.com (US) product from 
 
 - Site: nike.com
 - Address: `reduck/nike.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

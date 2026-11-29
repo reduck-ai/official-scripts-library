@@ -4,7 +4,7 @@ Automatically search Amazon.it products on amazon.it. Search Amazon.it by free-t
 
 - Site: amazon.it
 - Address: `reduck/amazon.it/search-products`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

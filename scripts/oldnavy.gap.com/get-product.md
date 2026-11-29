@@ -4,7 +4,7 @@ Automatically get Old Navy product on oldnavy.gap.com. Get one product of the Ol
 
 - Site: oldnavy.gap.com
 - Address: `reduck/oldnavy.gap.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

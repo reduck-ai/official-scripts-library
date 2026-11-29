@@ -4,7 +4,7 @@ Automatically search Amazon.com.br products on amazon.com.br. Search Amazon.com.
 
 - Site: amazon.com.br
 - Address: `reduck/amazon.com.br/search-products`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

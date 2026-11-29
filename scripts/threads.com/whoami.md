@@ -4,7 +4,7 @@ Report which Threads account this browser is signed in as: the user id and @user
 
 - Site: threads.com
 - Address: `reduck/threads.com/whoami`
-- Updated: 2026-11-18 (v4)
+- Updated: 2026-11-27 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -43,7 +43,7 @@ It returns id, userId, evidence, loggedIn, username.
 
 ### Do I need to be logged in to threads.com?
 
-Yes. It acts as you on threads.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the threads.com cookies saved by the Reduck extension.
+Yes. It acts as you on threads.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for threads.com.
 
 ### Does it change anything on threads.com, or only read data?
 
@@ -55,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/threads.com/whoami, or run it 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/threads.com/whoami

@@ -4,7 +4,7 @@ Automatically search MediaMarkt products on mediamarkt.de. Search MediaMarkt Ger
 
 - Site: mediamarkt.de
 - Address: `reduck/mediamarkt.de/search-products`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

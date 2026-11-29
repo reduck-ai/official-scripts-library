@@ -4,7 +4,7 @@ Automatically get Best Buy product on bestbuy.com. Fetch one Best Buy (US) produ
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/get-product`
-- Updated: 2026-11-27 (v4)
+- Updated: 2026-11-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

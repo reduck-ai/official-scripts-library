@@ -4,7 +4,7 @@ Automatically search Leroy Merlin products on leroymerlin.fr. Search leroymerlin
 
 - Site: leroymerlin.fr
 - Address: `reduck/leroymerlin.fr/search-products`
-- Updated: 2026-11-27 (v6)
+- Updated: 2026-11-28 (v8)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Searches Etsy listings by keyword and returns every listing on one results page 
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/search_listings`
-- Updated: 2026-11-25 (v4)
+- Updated: 2026-11-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

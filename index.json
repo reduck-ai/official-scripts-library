@@ -1,5 +1,5 @@
 {
-	"count": 2133,
+	"count": 2151,
 	"scripts": [
 		{
 			"address": "@reduck/99designs.com/login_with_google",
@@ -18,6 +18,24 @@
 			"path": "scripts/ably.com/invite_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ably.com/invite_user",
 			"lastmod": "2026-11-26"
+		},
+		{
+			"address": "@reduck/academy.com/get-product-reviews",
+			"path": "scripts/academy.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/academy.com/get-product-reviews",
+			"lastmod": "2026-11-29"
+		},
+		{
+			"address": "@reduck/academy.com/get-product",
+			"path": "scripts/academy.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/academy.com/get-product",
+			"lastmod": "2026-11-29"
+		},
+		{
+			"address": "@reduck/academy.com/search-products",
+			"path": "scripts/academy.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/academy.com/search-products",
+			"lastmod": "2026-11-29"
 		},
 		{
 			"address": "@reduck/account.postmarkapp.com/download_invoice",
@@ -155,7 +173,7 @@
 			"address": "@reduck/admin.shopify.com/whoami",
 			"path": "scripts/admin.shopify.com/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/admin.shopify.com/whoami",
-			"lastmod": "2026-11-18"
+			"lastmod": "2026-11-29"
 		},
 		{
 			"address": "@reduck/adobe.com/list_orders",
@@ -2423,7 +2441,7 @@
 			"address": "@reduck/booking.com/search_stays_near_location",
 			"path": "scripts/booking.com/search_stays_near_location.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/booking.com/search_stays_near_location",
-			"lastmod": "2026-11-03"
+			"lastmod": "2026-11-29"
 		},
 		{
 			"address": "@reduck/boulanger.com/add_to_cart",
@@ -3746,6 +3764,24 @@
 			"lastmod": "2026-10-22"
 		},
 		{
+			"address": "@reduck/de.yeti.com/get-product-reviews",
+			"path": "scripts/de.yeti.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/de.yeti.com/get-product-reviews",
+			"lastmod": "2026-11-29"
+		},
+		{
+			"address": "@reduck/de.yeti.com/get-product",
+			"path": "scripts/de.yeti.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/de.yeti.com/get-product",
+			"lastmod": "2026-11-29"
+		},
+		{
+			"address": "@reduck/de.yeti.com/search-products",
+			"path": "scripts/de.yeti.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/de.yeti.com/search-products",
+			"lastmod": "2026-11-29"
+		},
+		{
 			"address": "@reduck/dealabs.com/get_deal",
 			"path": "scripts/dealabs.com/get_deal.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/dealabs.com/get_deal",
@@ -3852,6 +3888,24 @@
 			"path": "scripts/descript.com/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/descript.com/whoami",
 			"lastmod": "2026-11-18"
+		},
+		{
+			"address": "@reduck/dickssportinggoods.com/get-product-reviews",
+			"path": "scripts/dickssportinggoods.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/dickssportinggoods.com/get-product-reviews",
+			"lastmod": "2026-11-29"
+		},
+		{
+			"address": "@reduck/dickssportinggoods.com/get-product",
+			"path": "scripts/dickssportinggoods.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/dickssportinggoods.com/get-product",
+			"lastmod": "2026-11-29"
+		},
+		{
+			"address": "@reduck/dickssportinggoods.com/search-products",
+			"path": "scripts/dickssportinggoods.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/dickssportinggoods.com/search-products",
+			"lastmod": "2026-11-29"
 		},
 		{
 			"address": "@reduck/digitalocean.com/login_with_google",
@@ -5054,6 +5108,24 @@
 			"lastmod": "2026-11-26"
 		},
 		{
+			"address": "@reduck/fr.yeti.com/get-product-reviews",
+			"path": "scripts/fr.yeti.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/fr.yeti.com/get-product-reviews",
+			"lastmod": "2026-11-29"
+		},
+		{
+			"address": "@reduck/fr.yeti.com/get-product",
+			"path": "scripts/fr.yeti.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/fr.yeti.com/get-product",
+			"lastmod": "2026-11-29"
+		},
+		{
+			"address": "@reduck/fr.yeti.com/search-products",
+			"path": "scripts/fr.yeti.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/fr.yeti.com/search-products",
+			"lastmod": "2026-11-29"
+		},
+		{
 			"address": "@reduck/francetravail.fr/search_jobs",
 			"path": "scripts/francetravail.fr/search_jobs.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/francetravail.fr/search_jobs",
@@ -5402,6 +5474,12 @@
 			"lastmod": "2026-11-28"
 		},
 		{
+			"address": "@reduck/google.com/get_hotel_prices",
+			"path": "scripts/google.com/get_hotel_prices.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/google.com/get_hotel_prices",
+			"lastmod": "2026-11-29"
+		},
+		{
 			"address": "@reduck/google.com/get_place_reviews",
 			"path": "scripts/google.com/get_place_reviews.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/get_place_reviews",
@@ -5424,6 +5502,12 @@
 			"path": "scripts/google.com/search_flights.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/search_flights",
 			"lastmod": "2026-11-26"
+		},
+		{
+			"address": "@reduck/google.com/search_hotels",
+			"path": "scripts/google.com/search_hotels.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/google.com/search_hotels",
+			"lastmod": "2026-11-29"
 		},
 		{
 			"address": "@reduck/google.com/search_places",
@@ -5694,6 +5778,12 @@
 			"path": "scripts/hostinger.com/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hostinger.com/whoami",
 			"lastmod": "2026-10-22"
+		},
+		{
+			"address": "@reduck/hotels.com/search_hotels",
+			"path": "scripts/hotels.com/search_hotels.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hotels.com/search_hotels",
+			"lastmod": "2026-11-29"
 		},
 		{
 			"address": "@reduck/hottopic.com/add_to_cart",
@@ -8405,7 +8495,7 @@
 			"address": "@reduck/nike.com/get-product",
 			"path": "scripts/nike.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/nike.com/get-product",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-11-29"
 		},
 		{
 			"address": "@reduck/nike.com/search_products",
@@ -9401,7 +9491,7 @@
 			"address": "@reduck/reddit.com/capture_page_png",
 			"path": "scripts/reddit.com/capture_page_png.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/reddit.com/capture_page_png",
-			"lastmod": "2026-11-23"
+			"lastmod": "2026-11-29"
 		},
 		{
 			"address": "@reduck/reddit.com/crosspost",
@@ -10433,7 +10523,7 @@
 			"address": "@reduck/sncf-connect.com/search_journeys",
 			"path": "scripts/sncf-connect.com/search_journeys.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/sncf-connect.com/search_journeys",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-11-29"
 		},
 		{
 			"address": "@reduck/sncf-connect.com/suggest_places",
@@ -11360,6 +11450,24 @@
 			"lastmod": "2026-11-18"
 		},
 		{
+			"address": "@reduck/uk.yeti.com/get-product-reviews",
+			"path": "scripts/uk.yeti.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/uk.yeti.com/get-product-reviews",
+			"lastmod": "2026-11-29"
+		},
+		{
+			"address": "@reduck/uk.yeti.com/get-product",
+			"path": "scripts/uk.yeti.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/uk.yeti.com/get-product",
+			"lastmod": "2026-11-29"
+		},
+		{
+			"address": "@reduck/uk.yeti.com/search-products",
+			"path": "scripts/uk.yeti.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/uk.yeti.com/search-products",
+			"lastmod": "2026-11-29"
+		},
+		{
 			"address": "@reduck/ulta.com/add_to_cart",
 			"path": "scripts/ulta.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ulta.com/add_to_cart",
@@ -11573,7 +11681,7 @@
 			"address": "@reduck/walmart.com/get-product",
 			"path": "scripts/walmart.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/walmart.com/get-product",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-11-29"
 		},
 		{
 			"address": "@reduck/walmart.com/list_cart_items",

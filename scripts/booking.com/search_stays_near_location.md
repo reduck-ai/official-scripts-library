@@ -4,7 +4,7 @@ Automatically search Booking.com stays near a location on booking.com. Search Bo
 
 - Site: booking.com
 - Address: `reduck/booking.com/search_stays_near_location`
-- Updated: 2026-11-03 (v13)
+- Updated: 2026-11-29 (v14)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -69,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/booking.com/search_stays_near_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/booking.com/search_stays_near_location

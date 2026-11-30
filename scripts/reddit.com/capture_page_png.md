@@ -4,7 +4,7 @@ Automatically capture a page as a PNG on reddit.com. Screenshot any URL (not lim
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/capture_page_png`
-- Updated: 2026-11-23 (v3)
+- Updated: 2026-11-29 (v7)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -59,7 +59,7 @@ It returns bytes, title, width, height, filename, loggedIn.
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -71,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/capture_page_png, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/capture_page_png

@@ -1,10 +1,10 @@
 # Get Nike product
 
-Automatically get Nike product on nike.com. Read one Nike.com (US) product from its style-color id (e.g. CN8490-100, as Search Nike products returns) or its /t/ product link: title, subtitle, description, price and list price in USD, color, buy status, every size with its availability and sku id, the other colorways and the images. An unknown id fails with an error that says so.
+Automatically get Nike product on nike.com. Read one Nike.com (US) product from its style-color id (e.g. CN8490-100, as Search Nike products returns) or its /t/ product link: title, subtitle, description, price and list price in USD, color, buy status, every size with its sku id and whether Nike has it in stock now (with Nike's stock level), every colorway of the product with its own price, list price and discount (one colorway can be on sale while another is not), and the images. An unknown id fails with an error that says so.
 
 - Site: nike.com
 - Address: `reduck/nike.com/get-product`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-11-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/nike.com/get-product
 - `images` (array, optional)
 - `status` (string | null, optional)
 - `subtitle` (string | null, optional)
-- `colorways` (array, optional)
+- `colorways` (array, optional): Every colorway of the product, this one included. Each has its own price: a colorway can be on sale while another is not. Its sizes' stock is in get-product of that colorway.
 - `group_key` (string | null, optional)
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/nike.com/get-product
 
 ### What does "Get Nike product" do?
 
-Read one Nike.com (US) product from its style-color id (e.g. CN8490-100, as Search Nike products returns) or its /t/ product link: title, subtitle, description, price and list price in USD, color, buy status, every size with its availability and sku id, the other colorways and the images. An unknown id fails with an error that says so.
+Read one Nike.com (US) product from its style-color id (e.g. CN8490-100, as Search Nike products returns) or its /t/ product link: title, subtitle, description, price and list price in USD, color, buy status, every size with its sku id and whether Nike has it in stock now (with Nike's stock level), every colorway of the product with its own price, list price and discount (one colorway can be on sale while another is not), and the images. An unknown id fails with an error that says so.
 
 ### How do I automatically get Nike product on nike.com?
 

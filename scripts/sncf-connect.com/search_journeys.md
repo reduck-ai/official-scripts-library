@@ -4,7 +4,7 @@ Automatically search train journeys and fares on sncf-connect.com. An unofficial
 
 - Site: sncf-connect.com
 - Address: `reduck/sncf-connect.com/search_journeys`
-- Updated: 2026-11-24 (v23)
+- Updated: 2026-11-29 (v24)
 - Author: Reduck AI (reduck)
 
 ## Run it

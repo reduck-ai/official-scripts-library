@@ -1,11 +1,15 @@
 # Get AliExpress product
 
-Automatically get AliExpress product on aliexpress.com. Fetch one AliExpress product from its id or its product page link (as returned by Search AliExpress products). Returns the title, the price and currency of the variant the page selects, availability, rating, review count, sold-count text, images, category, the seller (store name, store id, seller id, positive feedback rate, country) and every variant with its sku id (the id that Add AliExpress product to cart takes), options, price, stock and whether it can be bought. Prices and texts follow the AliExpress site and currency of the browser. An unknown product, or a product AliExpress does not sell in the browser's region, fails with an error that says so; a link that is not a product page fails too.
+Automatically get AliExpress product on aliexpress.com. Get the details of one AliExpress product: price, rating, seller and every variant with its stock.
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or link, for example from the Search AliExpress products script. You get the title, images, category, sold count, the seller's store and feedback rate, and each variant with its options, price and stock. The variant id is what the add to cart script takes. Prices and texts follow the browser's AliExpress site and currency. No account is needed.
 
 ## Run it
 

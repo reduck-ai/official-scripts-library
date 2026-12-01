@@ -1,11 +1,15 @@
 # Get Amazon.com.au product
 
-Automatically get Amazon.com.au product on amazon.com.au. Fetch one Amazon.com.au product page by ASIN: title, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Black Friday Deal" or "Limited time deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. Prices and availability are pinned to an Australian postcode. The returned asin can differ from the requested one when Amazon resolves a variant.
+Automatically get Amazon.com.au product on amazon.com.au. Get the details of one Amazon.com.au product: price, rating, reviews summary, availability, deal and seller.
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product's price, stock or deal on Amazon Australia. You also get the brand, feature bullets, description, variants, badges, delivery estimate and return policy. Prices and availability are for an Australian postcode. The product's id in the answer can differ from the one you give when Amazon picks a variant. No account is needed.
 
 ## Run it
 

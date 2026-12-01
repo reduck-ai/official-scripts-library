@@ -1,11 +1,15 @@
 # Query a Notion database
 
-Read the rows of a Notion database the signed-in account can open, in the order of one of its views, with every property's value by name (text, numbers, selects, multi-selects, dates, checkboxes, people, links to other rows), plus the database's properties and their options. Optionally keep only rows matching a text search. Takes the database's link or id; get it from search_pages.
+Read the rows of a Notion database, with the value of every property.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/query_database`
-- Updated: 2026-11-19 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the database's link or id. Rows come in the order of one of its views, and you can keep only the rows that match a text search. Use it to give an agent your Notion data, or to export a database. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns rows, view, total, views, complete, database, properties.
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/query_database,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/query_database

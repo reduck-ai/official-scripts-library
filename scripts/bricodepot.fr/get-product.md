@@ -1,11 +1,15 @@
 # Get Brico Depot product
 
-Automatically get Brico Depot product on bricodepot.fr. Fetch one Brico Depot product (bricodepot.fr) by its sku (the id that Search Brico Depot products returns, for example 5063022538369) or by its product page link. Returns name, link, barcode, brand, price in euros (taxes included), struck-through price, price without tax, price per measure unit when the site gives one, unit, stock status, images, categories from the root down, and the characteristics the page shows (code and values). Prices and stock depend on the depot: without a depot id the site's default prices are returned and stock quantity is null; pass a depot id from Search Brico Depot depots to get that depot's price and stock. A link that is not a Brico Depot product page fails with an error, and so does a sku the site does not know.
+Automatically get Brico Depot product on bricodepot.fr. Get one Brico Depot product with its price in euros, stock, characteristics and images.
 
 - Site: bricodepot.fr
 - Address: `reduck/bricodepot.fr/get-product`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id or link. Use it to check a price or compare products. You get the name, barcode, brand, prices with and without tax, price per unit, stock status, images, categories and characteristics. Price and stock depend on the depot: give a depot id to get them for that depot. No account is needed.
 
 ## Run it
 

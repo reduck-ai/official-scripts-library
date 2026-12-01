@@ -1,11 +1,15 @@
 # Get Amazon.ca product
 
-Automatically get Amazon.ca product on amazon.ca. Fetch one Amazon.ca product page by ASIN: title, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant.
+Automatically get Amazon.ca product on amazon.ca. Get the details of one Amazon.ca product: price, rating, reviews, availability, deal and seller.
 
 - Site: amazon.ca
 - Address: `reduck/amazon.ca/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id. You also get the brand, list price, rating breakdown, images, feature bullets, description, variants, delivery estimate and return policy. Amazon can return another variant than the one you asked for. No account is needed.
 
 ## Run it
 

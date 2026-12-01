@@ -1,11 +1,15 @@
 # Search Booking.com hotels
 
-Automatically search Booking.com hotels on booking.com. Search Booking.com for accommodations by destination: name, hotel slug, address, guest rating, review count, and rating category. No login required.
+Automatically search Booking.com hotels on booking.com. Search Booking.com for places to stay at a destination, with name, address, guest rating and review count.
 
 - Site: booking.com
 - Address: `reduck/booking.com/search_hotels`
-- Updated: 2026-11-18 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare hotels in one place. Each result has its name, hotel slug, address, guest rating, review count and rating category. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/booking.com/search_hotels, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/booking.com/search_hotels

@@ -1,11 +1,15 @@
 # Search B&H products
 
-Automatically search B&H products on bhphotovideo.com. Search B&H Photo Video for products with a keyword, one results page at a time. Returns the total number of results, the page count and, for each product, its B&H item id, name, link, price, price before discount, star rating, review count, image, stock status and B&H and maker part numbers.
+Automatically search B&H products on bhphotovideo.com. Get the B&H Photo Video products that match a keyword, with price, rating and stock status.
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare cameras, audio or computer products. You get one page of results at a time, with the item id, name, link, price, old price, rating, stock status and part numbers. No account is needed.
 
 ## Run it
 

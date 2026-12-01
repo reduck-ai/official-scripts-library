@@ -1,11 +1,15 @@
 # Get Amazon.de seller profile and feedback
 
-Automatically get Amazon.de seller profile and feedback on amazon.de. Look up an Amazon.de marketplace seller by its seller ID and get the public profile: the seller's display name, logo, storefront link, self-written description, customer service phone, and the registered business name and address. You also get their feedback record broken out by period — star rating and number of ratings over the last 30 days, 90 days, 12 months and lifetime — plus the headline percentage of positive feedback. Useful for judging who you would actually be buying from before ordering.
+Automatically get Amazon.de seller profile and feedback on amazon.de. Look up an Amazon.de seller: name, business address, description and ratings over time.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/get-seller`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the seller's id. You get the share of positive ratings and the ratings of the last 30 days, 90 days, 12 months and all time. Use it to check who you would really buy from before you order. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.de/get-seller, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.de/get-seller

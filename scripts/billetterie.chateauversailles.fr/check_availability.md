@@ -1,11 +1,15 @@
 # Check Château de Versailles ticket availability
 
-Automatically check Château de Versailles ticket availability on billetterie.chateauversailles.fr. For one visit date on the official Château de Versailles ticket shop, list the entry time slots of one ticket type (Passport by default) with the places left in each slot and every rate the slot offers (full, reduced, youth, child, free) with its price in euros. Also lists every ticket type sold that day, so a caller can pick another one by name or id. A day with no entry tickets on sale (for example a Monday, when the palace is closed) returns no slots and a reason. A date in the past or not yet on sale fails with an error, unless time is given. Pass time (HH:MM) to get only that slot, with available and, when it cannot be booked, the reason (full, closed, not on sale, or no entry at that time) instead of an error. visitors only sets enoughForVisitors on each slot; it reserves nothing.
+Automatically check Château de Versailles ticket availability on billetterie.chateauversailles.fr. Get the entry time slots, the places left and the prices of a ticket type at the Château de Versailles, for one date.
 
 - Site: billetterie.chateauversailles.fr
 - Address: `reduck/billetterie.chateauversailles.fr/check_availability`
-- Updated: 2026-11-23 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+It uses the official ticket shop and shows the Passport ticket unless you pick another ticket type. It also lists every ticket type sold that day. A day with no entry tickets, such as a Monday, returns no slots and a reason. Give a time to check one slot. It does not reserve anything. No account is needed.
 
 ## Run it
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/billetterie.chateauversailles.
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/billetterie.chateauversailles.fr/check_availability

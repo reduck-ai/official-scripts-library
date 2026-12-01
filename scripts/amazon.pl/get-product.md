@@ -4,7 +4,7 @@ Automatically get Amazon.pl product on amazon.pl. Fetch one Amazon.pl product pa
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

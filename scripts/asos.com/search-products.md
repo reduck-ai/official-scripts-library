@@ -4,7 +4,7 @@ Automatically search ASOS products on asos.com. Search the ASOS UK store (asos.c
 
 - Site: asos.com
 - Address: `reduck/asos.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,10 +28,10 @@ npx @reduck-ai/cli@latest run --script reduck/asos.com/search-products
 
 - `url` (string, required)
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `facets` (array, required)
 - `currency` (string | null, required)
-- `products` (array, required)
 - `pageCount` (integer | null, required)
 - `hasNextPage` (boolean, required)
 - `redirectedTo` (string | null, required): The page the site opened in place of results, for a query that names a page of the site (for example gift card). Products are then empty.
@@ -57,7 +57,7 @@ Required: query. Optional: page, sort, filters, maxPrice, minPrice.
 
 ### What does it return?
 
-It returns url, page, query, facets, currency, products, pageCount, hasNextPage, redirectedTo, totalResults.
+It returns url, page, items, query, facets, currency, pageCount, hasNextPage, redirectedTo, totalResults.
 
 ### Do I need to be logged in to asos.com?
 

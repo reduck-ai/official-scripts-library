@@ -1,11 +1,15 @@
 # Place Amazon.fr order from checkout
 
-Order your Amazon.fr cart as you reviewed it, and get the order number(s), to track the order or cancel it. Takes the review_hash from Get Amazon checkout information or Check out Amazon cart, and the same address, payment and delivery_option you reviewed with. It opens the cart's checkout again, applies those choices, and orders only if it still has the same recipient, address, payment method, items, selected delivery options and total. If one changed, it orders nothing and fails with the checkout as it is now, so you can check it and pass its new review_hash. Returns the order number(s) from Your Orders, the checkout it ordered, and whether the card issuer asked for a payment verification (for example in the bank app). This spends money.
+Order your Amazon.fr cart as you reviewed it, and get the order number.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/place_order`
-- Updated: 2026-11-02 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it after Get Amazon checkout information or Check out Amazon cart, when you agree with the address, payment, delivery and total. It places the order as you, and this spends money. If something changed since your review, it orders nothing and shows the checkout as it is now. It needs a browser signed in to Amazon.fr.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns groups, totals, address, payment, order_ids, recipient, order_total, 
 
 ### Do I need to be logged in to amazon.fr?
 
-Yes. It acts as you on amazon.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.fr cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.fr.
 
 ### Does it change anything on amazon.fr, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.fr/place_order, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.fr/place_order

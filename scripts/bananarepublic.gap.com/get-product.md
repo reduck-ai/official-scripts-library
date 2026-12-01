@@ -4,7 +4,7 @@ Automatically get Banana Republic product on bananarepublic.gap.com. Get one pro
 
 - Site: bananarepublic.gap.com
 - Address: `reduck/bananarepublic.gap.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

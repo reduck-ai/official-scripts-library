@@ -4,7 +4,7 @@ Automatically get bol.com product on bol.com. Fetch one bol.com product page (Ne
 
 - Site: bol.com
 - Address: `reduck/bol.com/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -1,11 +1,15 @@
 # HubSpot login (Google SSO)
 
-Log into HubSpot (app.hubspot.com) with Google SSO: submits your email, signs in through Google, and handles the account chooser and first-time consent. HubSpot then shows a new-device email-verification step: pass the 6-digit code as `code`, or sign in once manually so HubSpot trusts the device — that confirmation is reliable only on a trusted device, so in practice this re-logs you in after one manual sign-in. `email` is required for a fresh sign-in: HubSpot's login is identifier-first, so the Google option only appears once an email is submitted, and it also selects which Google account to use.
+Sign in to HubSpot with your Google account.
 
 - Site: app.hubspot.com
 - Address: `reduck/app.hubspot.com/login_with_google`
-- Updated: 2026-10-23 (v15)
+- Updated: 2026-11-30 (v15)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to open a HubSpot session before other HubSpot scripts. Give it your email: it signs in through Google and handles the account chooser and the first consent. On a new device, HubSpot asks for a 6-digit code sent by email, which you can pass to the script. In practice, sign in once by hand so HubSpot trusts the device, and then the script can sign you in again. It needs a browser that can sign in to your Google account.
 
 ## Run it
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/app.hubspot.com/login_with_goo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.hubspot.com/login_with_google

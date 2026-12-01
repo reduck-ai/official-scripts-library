@@ -4,7 +4,7 @@ Automatically get Amazon.co.jp product reviews on amazon.co.jp. Fetch Amazon.co.
 
 - Site: amazon.co.jp
 - Address: `reduck/amazon.co.jp/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

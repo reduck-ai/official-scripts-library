@@ -1,11 +1,15 @@
 # Search HubSpot contacts
 
-Automatically search HubSpot contacts on app.hubspot.com. Search the contacts in a HubSpot account and return the matching rows with name, email, phone, owner, company and dates. Finds the right account and region automatically, and reports a search that matches nothing as an empty result.
+Automatically search HubSpot contacts on app.hubspot.com. Search the contacts of your HubSpot account, with name, email, phone, owner, company and dates.
 
 - Site: app.hubspot.com
 - Address: `reduck/app.hubspot.com/search_contacts`
-- Updated: 2026-11-04 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a contact or a list of contacts in your CRM. It finds the right account and region for you. A search with no match gives an empty result. It needs a browser signed in to HubSpot.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns url, query, columns, matched, contacts, portalId, accountName, contac
 
 ### Do I need to be logged in to app.hubspot.com?
 
-Yes. It acts as you on app.hubspot.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.hubspot.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.hubspot.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.hubspot.com.
 
 ### Does it change anything on app.hubspot.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/app.hubspot.com/search_contact
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.hubspot.com/search_contacts

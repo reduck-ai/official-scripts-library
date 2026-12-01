@@ -1,11 +1,15 @@
 # Remove workspace member (Notion)
 
-Automatically remove workspace member (Notion) on app.notion.com. Remove a member from a Notion workspace by email, with built-in verification. It records the member list before and after, returning removed / verified / collateralLoss — proof the right person disappeared and nobody else moved. Notion serves one of two different confirmation steps depending on the case, and both are handled. dryRun (default true) dismisses the confirmation without removing; set it to false to go through with it. Acts on the workspace currently active in the browser, so there is no workspace name to pass. Requires being signed into Notion as a workspace owner. Cannot remove the currently signed-in account itself — Notion routes that through a separate "Leave workspace" flow this script doesn't support, and it fails fast with a clear error rather than attempting it.
+Automatically remove workspace member (Notion) on app.notion.com. Remove a member from your Notion workspace by email, and get proof that only that person left.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/delete_user`
-- Updated: 2026-11-19 (v18)
+- Updated: 2026-11-30 (v18)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to offboard someone. It reads the member list before and after, so you see that the right person left and nobody else changed. By default it is a dry run that removes nobody: set dry run to false to remove the member. It acts on the workspace open in the browser, and it cannot remove your own account. It needs a browser signed in to Notion as a workspace owner.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns gate, role, after, email, found, before, dryRun, removed, verified, f
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/delete_user, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/delete_user

@@ -1,11 +1,15 @@
 # Get Amazon checkout information
 
-Automatically get Amazon checkout information on amazon.com. Review the checkout of your Amazon.com cart without ordering: recipient, delivery address, payment method, each selected item with its ASIN, quantity and price, the delivery options with their prices, the order summary down to the order total, and a review_hash. Pass address, payment (a card's last 4 digits) and delivery_option to review the checkout with those choices instead of the account's defaults. Pass the review_hash and the same choices to Place Amazon order to order exactly this checkout. The cart stays as it is. Fails on an empty cart.
+Automatically get Amazon checkout information on amazon.com. Review the checkout of your Amazon.com cart, down to the order total, without ordering.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get_checkout_information`
-- Updated: 2026-11-24 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the address, payment method, items, delivery options and total before you buy. You can try other choices of address, card or delivery. The answer can then go to Place Amazon order, to order exactly this checkout. It does not order anything and the cart stays as it is. It needs a browser signed in to Amazon.
 
 ## Run it
 

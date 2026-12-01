@@ -1,11 +1,15 @@
 # Remove a line from the Berlin City Tour basket
 
-Automatically remove a line from the Berlin City Tour basket on berlin-city-tour.de. Takes one line out of a Berlin City Tour basket, using the cartId and cartPackageGroupId that add_to_cart returned, and reports what the basket holds afterwards. This is the counterpart to add_to_cart: because the shop merges repeated adds for one travel date into a single line, a run that was retried leaves more guests on that date than intended, and this is how that is undone. It refuses when the basket has no such line, and it checks the line is really gone before reporting success rather than trusting the request it sent.
+Automatically remove a line from the Berlin City Tour basket on berlin-city-tour.de. Take one line out of a Berlin City Tour basket and see what the basket holds after.
 
 - Site: berlin-city-tour.de
 - Address: `reduck/berlin-city-tour.de/remove_from_cart`
-- Updated: 2026-11-17 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to undo an add to cart, for example when a retried add put too many guests on one date. Give it the basket and line ids that the add_to_cart script returned. It checks that the line is really gone before it reports success, and it refuses when the basket has no such line. It changes the basket in this browser. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/berlin-city-tour.de/remove_fro
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/berlin-city-tour.de/remove_from_cart

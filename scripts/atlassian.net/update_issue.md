@@ -1,11 +1,15 @@
 # Update a Jira issue
 
-Automatically update a Jira issue on atlassian.net. Change an existing Jira Cloud issue by key: its summary, its plain-text description (replaced as a whole), its labels (replaced as a whole) and its status. The status moves through the issue's workflow, by the target status name or id; a status the workflow does not allow from where the issue is now is refused with the ones it allows. Fields left out are not touched. The issue is read back from Jira afterwards and returned.
+Automatically update a Jira issue on atlassian.net. Change a Jira Cloud issue: its summary, description, labels or status.
 
 - Site: atlassian.net
 - Address: `reduck/atlassian.net/update_issue`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the issue key and the fields to change. Fields you leave out stay as they are, but a new description or label list replaces the old one. A status move the workflow does not allow is refused, with the moves it allows. It saves the change as you and returns the issue. It needs a browser signed in to Jira.
 
 ## Run it
 
@@ -67,7 +71,7 @@ It returns id, key, url, labels, status, changed, created, project, summary, upd
 
 ### Do I need to be logged in to atlassian.net?
 
-Yes. It acts as you on atlassian.net: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the atlassian.net cookies saved by the Reduck extension.
+Yes. It acts as you on atlassian.net: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for atlassian.net.
 
 ### Does it change anything on atlassian.net, or only read data?
 
@@ -79,6 +83,6 @@ Ask an AI agent connected to Reduck to run reduck/atlassian.net/update_issue, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/atlassian.net/update_issue

@@ -4,7 +4,7 @@ Automatically get Amazon.it product on amazon.it. Fetch one Amazon.it product pa
 
 - Site: amazon.it
 - Address: `reduck/amazon.it/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

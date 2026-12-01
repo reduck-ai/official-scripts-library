@@ -4,7 +4,7 @@ Automatically get Allegro product on allegro.pl. Fetch one Allegro (allegro.pl) 
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

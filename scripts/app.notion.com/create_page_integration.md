@@ -1,11 +1,15 @@
 # Create Notion page integration
 
-Automatically create Notion page integration on app.notion.com. Create an internal Notion integration scoped to a specific page and connect it to that page. Returns token, integrationId, pageId, integrationName. The token is shown only at creation, so capture it immediately.
+Automatically create Notion page integration on app.notion.com. Create an internal Notion integration for one page, connect it to that page and get its token.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/create_page_integration`
-- Updated: 2026-11-03 (v26)
+- Updated: 2026-11-30 (v26)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to give a tool API access to one Notion page. You get the token, the integration id, the page id and the integration name. Notion shows the token only once, so keep it at once. It creates the integration as you, so it needs a browser signed in to Notion.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns token, pageId, connected, workspace, integrationId, integrationName.
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/create_page_int
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/create_page_integration

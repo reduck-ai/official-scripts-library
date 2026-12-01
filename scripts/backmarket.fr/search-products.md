@@ -4,7 +4,7 @@ Automatically search Back Market France products on backmarket.fr. Search backma
 
 - Site: backmarket.fr
 - Address: `reduck/backmarket.fr/search-products`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

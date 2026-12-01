@@ -4,7 +4,7 @@ Automatically get Amazon.se product reviews on amazon.se. Fetch Amazon.se custom
 
 - Site: amazon.se
 - Address: `reduck/amazon.se/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

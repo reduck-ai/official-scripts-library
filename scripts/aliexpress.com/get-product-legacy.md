@@ -1,18 +1,22 @@
 # Get AliExpress product
 
-Automatically get AliExpress product on aliexpress.com. Read an AliExpress product page by item id: title, description, price and currency, availability, rating, review count, images, store, and the raw sold-count text. Anonymous, read-only. Pairs with aliexpress.com/search_products, whose result `id` is this script's `itemId`. Price, currency and soldText reflect whatever locale/currency AliExpress geo-resolves the session to, so they legitimately vary by caller.
+Automatically get AliExpress product on aliexpress.com. Get one AliExpress product: title, price, rating, reviews, images, store and number sold.
 
 - Site: aliexpress.com
-- Address: `reduck/aliexpress.com/get_product`
-- Updated: 2026-11-25 (v12)
+- Address: `reduck/aliexpress.com/get-product-legacy`
+- Updated: 2026-11-30 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id from the search_products script. Price and currency depend on where AliExpress thinks the browser is, so they can change from one place to another. No account is needed.
 
 ## Run it
 
-Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/aliexpress.com/get_product`, or run it from a terminal:
+Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/aliexpress.com/get-product-legacy`, or run it from a terminal:
 
 ```bash
-npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get_product
+npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product-legacy
 ```
 
 ## Input
@@ -46,7 +50,7 @@ Read an AliExpress product page by item id: title, description, price and curren
 
 ### How do I automatically get AliExpress product on aliexpress.com?
 
-Ask an AI agent connected to Reduck to run reduck/aliexpress.com/get_product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get_product
+Ask an AI agent connected to Reduck to run reduck/aliexpress.com/get-product-legacy, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product-legacy
 
 ### Is there a aliexpress.com API to get AliExpress product?
 
@@ -70,10 +74,10 @@ It only reads. It looks things up on aliexpress.com and changes nothing there.
 
 ### How do I run it?
 
-Ask an AI agent connected to Reduck to run reduck/aliexpress.com/get_product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get_product
+Ask an AI agent connected to Reduck to run reduck/aliexpress.com/get-product-legacy, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product-legacy
 
 ### Who maintains it?
 
 It is one of Reduck's official scripts.
 
-Source: https://reduck.ai/explore/scripts/reduck/aliexpress.com/get_product
+Source: https://reduck.ai/explore/scripts/reduck/aliexpress.com/get-product-legacy

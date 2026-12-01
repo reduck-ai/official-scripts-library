@@ -4,7 +4,7 @@ Automatically search Amazon.pl products on amazon.pl. Search Amazon.pl by free-t
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/search-products`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

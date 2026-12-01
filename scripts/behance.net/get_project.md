@@ -1,11 +1,15 @@
 # Get Behance project
 
-Automatically get Behance project on behance.net. Fetch a Behance project's details from its gallery URL: title, description, creators, tags, images, likes and views.
+Automatically get Behance project on behance.net. Get the details of a Behance project from its gallery link: title, creators, tags, images, likes and views.
 
 - Site: behance.net
 - Address: `reduck/behance.net/get_project`
-- Updated: 2026-11-23 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to study a portfolio project or to collect design references. You get the title, the description, the creators, the tags, the images and the counts of likes and views. Give it the project's gallery link. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/behance.net/get_project, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/behance.net/get_project

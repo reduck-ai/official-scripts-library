@@ -1,11 +1,15 @@
 # Apollo login (Google SSO)
 
-Log into Apollo.io with Sign in with Google, handling the Google account chooser and consent screen, and land on the Apollo home. Returns straight away if you are already signed in, and reports the Apollo account that is signed in. Optionally pass which Google account to use. Needs a browser that is already signed in to Google.
+Sign in to Apollo.io with your Google account and land on the Apollo home page.
 
 - Site: apollo.io
 - Address: `reduck/apollo.io/login_with_google`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Apollo scripts so the browser is signed in. It clicks Sign in with Google, picks the Google account and accepts the consent screen for you. If you are already signed in, it returns at once. It tells you which Apollo account is signed in. You can choose which Google account to use. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/apollo.io/login_with_google, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/apollo.io/login_with_google

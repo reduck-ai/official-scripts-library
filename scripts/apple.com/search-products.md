@@ -1,11 +1,15 @@
 # Search Apple Store products
 
-Automatically search Apple Store products on apple.com. Search the Apple Store (US) for products and accessories with a keyword, one results page at a time. Returns the total number of results, the page count and, for each product, its part number, name, link, price, image and colors.
+Automatically search Apple Store products on apple.com. Search the US Apple Store for products and accessories by keyword.
 
 - Site: apple.com
 - Address: `reduck/apple.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare Apple products and prices. You get the total number of results, the page count and, for each product, its part number, name, link, price, image and colors. It returns one results page at a time. No account is needed.
 
 ## Run it
 

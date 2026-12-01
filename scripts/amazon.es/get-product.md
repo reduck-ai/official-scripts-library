@@ -1,11 +1,15 @@
 # Get Amazon.es product
 
-Automatically get Amazon.es product on amazon.es. Fetch one Amazon.es product page by ASIN: title, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant.
+Automatically get Amazon.es product on amazon.es. Get the details of one Amazon.es product: price, rating, availability, deal and delivery estimate.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get-product`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product on Amazon Spain before you buy or to follow its price. Give it the product's id. You get the title, brand, price, rating, availability, features, variants, seller and return policy. Amazon can return a different variant than the one you asked for. No account is needed.
 
 ## Run it
 

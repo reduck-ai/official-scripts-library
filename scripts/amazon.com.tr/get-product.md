@@ -4,7 +4,7 @@ Automatically get Amazon.com.tr product on amazon.com.tr. Fetch one Amazon.com.t
 
 - Site: amazon.com.tr
 - Address: `reduck/amazon.com.tr/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

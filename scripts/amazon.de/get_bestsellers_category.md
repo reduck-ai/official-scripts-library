@@ -1,11 +1,15 @@
 # Get Amazon.de Bestsellers by Category
 
-Automatically get Amazon.de Bestsellers by Category on amazon.de. Reads Amazon.de's Best Sellers list for a top-level category (rank, title, price, rating, review count). Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another.
+Automatically get Amazon.de Bestsellers by Category on amazon.de. Get Amazon.de's best sellers for a category, with rank, price, rating and number of reviews.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/get_bestsellers_category`
-- Updated: 2026-11-25 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what sells best in a category, follow a market or find product ideas. Prices are in euros unless the browser prefers another currency. No account is needed.
 
 ## Run it
 

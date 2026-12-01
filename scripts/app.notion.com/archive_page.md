@@ -1,11 +1,15 @@
 # Move a Notion page to the trash
 
-Automatically move a Notion page to the trash on app.notion.com. Move a Notion page or database row to the trash, where it can be restored from for 30 days, or restore it from the trash with restore. Its sub-pages go with it. Returns whether the page is now in the trash, read back from Notion. Get page ids from search_pages or query_database.
+Automatically move a Notion page to the trash on app.notion.com. Move a Notion page or database row to the trash, or restore it from the trash.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/archive_page`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a workspace. Its sub-pages go to the trash with it, and Notion keeps them there for 30 days, so you can restore them. You get back whether the page is now in the trash, as Notion reports it. Get page ids from the search_pages or query_database scripts. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns id, title, changed, inTrash.
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/archive_page, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/archive_page

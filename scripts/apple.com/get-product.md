@@ -1,11 +1,15 @@
 # Get Apple Store product
 
-Automatically get Apple Store product on apple.com. Read one Apple Store (US) product page from its part number or link: name, price, availability, brand, images, rating and the color or size options with their part numbers.
+Automatically get Apple Store product on apple.com. Get one Apple Store (US) product with its price, availability and color or size options.
 
 - Site: apple.com
 - Address: `reduck/apple.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a part number or a product link. Use it to check a price or see which options exist. You get the name, price, availability, brand, images, rating and each color or size option with its part number. No account is needed.
 
 ## Run it
 

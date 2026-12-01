@@ -1,11 +1,15 @@
 # Bing search
 
-Search the web on Bing, one page of results at a time. Returns each organic result's title, url, snippet and date, the market Bing answered for, and where the next page starts.
+Bing's search results for any query, one page at a time, with title, link, snippet and date.
 
 - Site: bing.com
 - Address: `reduck/bing.com/search`
-- Updated: 2026-11-24 (v56)
+- Updated: 2026-11-30 (v56)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what Bing ranks for a query, for example to check where your pages appear. Results depend on where the browser is, and each answer says which market Bing used. No account is needed.
 
 ## Run it
 

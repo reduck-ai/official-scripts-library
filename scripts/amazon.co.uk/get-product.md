@@ -1,11 +1,15 @@
 # Get Amazon.co.uk product
 
-Automatically get Amazon.co.uk product on amazon.co.uk. Fetch one Amazon.co.uk product page by ASIN: title, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Early Black Friday" or "Ends in" before a countdown) and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant.
+Automatically get Amazon.co.uk product on amazon.co.uk. Get the full details of one Amazon.co.uk product: price, rating, deal, delivery and seller.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get-product`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product before you buy or to watch its price. You get the title, brand, price, list price, rating and its breakdown, availability, features, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. Give the product's id; Amazon can answer with a different variant's id. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get Amazon.de product offers from all sellers
 
-Automatically get Amazon.de product offers from all sellers on amazon.de. See every seller offering an Amazon.de product, not just the one that won the buy box. Returns one page of Amazon's offer list (10 offers a page; page 1 also carries the buy-box offer), the total number of offers Amazon counts, and whether there is a next page. For each offer you get the price, item condition, seller name and id, seller rating and rating count, where the item ships from, and the delivery estimate. Prices, availability and delivery dates are pinned to a German postcode you choose. A seller can appear more than once when they list the same item under different conditions. A page past the last one returns no offers.
+Automatically get Amazon.de product offers from all sellers on amazon.de. See every seller that offers an Amazon.de product, with their price, condition, rating and delivery estimate.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/get-product-offers`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Amazon shows one seller in the buy box; this lists all the others too, 10 offers per page, with the total number of offers. Use it to find the cheapest seller or to watch who sells a product. Prices and delivery dates are for the German postcode you choose. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.de/get-product-offers, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.de/get-product-offers

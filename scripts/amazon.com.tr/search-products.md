@@ -4,7 +4,7 @@ Automatically search Amazon.com.tr products on amazon.com.tr. Search Amazon.com.
 
 - Site: amazon.com.tr
 - Address: `reduck/amazon.com.tr/search-products`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

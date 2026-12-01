@@ -1,11 +1,15 @@
 # List Brico Depot cart items
 
-Automatically list Brico Depot cart items on bricodepot.fr. List the items in the Brico Depot (bricodepot.fr) shopping cart of this browser, as the site holds it: the item count, the items total in euros (taxes included, delivery not included) and each line with its line id, product id (the sku), offer id (always null), name, seller (always Brico Dépôt), quantity, unit price and line price. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart, or a browser that has no cart yet, returns an empty list and a zero count.
+Automatically list Brico Depot cart items on bricodepot.fr. List the items in the Brico Depot (bricodepot.fr) cart of this browser, with quantity, prices and total in euros.
 
 - Site: bricodepot.fr
 - Address: `reduck/bricodepot.fr/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. Each line comes with its product id, name, quantity, unit price and line price. The total includes taxes but not delivery. An empty cart gives an empty list. No account is needed, because the cart is the guest cart of the browser.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get Amazon.co.uk bestsellers by category
 
-Automatically get Amazon.co.uk bestsellers by category on amazon.co.uk. Read Amazon.co.uk's Best Sellers list for a top-level category: rank, ASIN, title, price, rating and review count. Prices are in the currency the store displays, returned as currency: pounds sterling unless the browser prefers another. Pass the category's URL slug, as it appears in the Best Sellers URL.
+Automatically get Amazon.co.uk bestsellers by category on amazon.co.uk. Get the Amazon.co.uk Best Sellers list of a category, with rank, title, price, rating and review count.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get_bestsellers_category`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see which products sell best in a category. Give it the category's slug as it shows in the Best Sellers link. Prices are in pounds unless the browser prefers another currency. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Add to Best Buy cart
 
-Automatically add to Best Buy cart on bestbuy.com. Add one unit of a Best Buy (US) product to this browser's Best Buy cart, by SKU, with shipping as the delivery method, as the product page's add-to-cart button does. Returns the product's quantity in the cart after the add, the cart's item count and its subtotal. Adding a SKU already in the cart adds one more. A product that cannot be added (sold out, inactive, coming soon) fails with an error that gives Best Buy's state for it. List Best Buy cart items gives the cart with tax and total; Remove from Best Buy cart takes the item out.
+Automatically add to Best Buy cart on bestbuy.com. Add a Best Buy (US) product to the cart, and see the cart's total afterwards.
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/add_to_cart`
-- Updated: 2026-11-20 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's SKU. It adds one unit, for shipping. A product you cannot add (sold out or not sold any more) fails with the reason Best Buy gives. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/bestbuy.com/add_to_cart, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/bestbuy.com/add_to_cart

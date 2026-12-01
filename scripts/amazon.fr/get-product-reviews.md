@@ -1,11 +1,15 @@
 # Get Amazon.fr product reviews
 
-Automatically get Amazon.fr product reviews on amazon.fr. Fetch Amazon.fr customer reviews for a product by ASIN. With a signed-in Amazon session it returns 10 reviews at a time, with sort, star, media, verified-purchase and keyword filters, plus a cursor for the next 10; pass it back with the same filters to continue, until no cursor comes back (Amazon stops after about 10 pages). Without a session it returns the top reviews shown on the product page (one page only, no filters, reviews from other Amazon countries included), says so in the result, and fails with a clear error instead of ignoring a filter or cursor it cannot serve, or when Amazon hides the reviews from the visitor. Returns the product's rating summary and each review's rating, title, text, date, reviewer, country, variation, helpful votes, verified badge, Vine badge, images and videos. With sortBy=recent the pages can shift between calls as new reviews arrive; sortBy=helpful is more stable.
+Automatically get Amazon.fr product reviews on amazon.fr. Get Amazon.fr customer reviews for a product, with its rating summary.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get-product-reviews`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read what buyers say before you buy or to study a product. Signed in, you get 10 reviews at a time with sort, star, media, verified-purchase and keyword filters, for about 10 pages at most. Signed out, you get only the top reviews of the product page, with no filters. Each review comes with its rating, title, text, date, reviewer, country and helpful votes. No account is needed, but a browser signed in to Amazon gives more reviews.
 
 ## Run it
 

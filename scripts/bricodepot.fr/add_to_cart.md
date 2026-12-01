@@ -1,11 +1,15 @@
 # Add Brico Depot product to cart
 
-Automatically add Brico Depot product to cart on bricodepot.fr. Add a Brico Depot (bricodepot.fr) product to the shopping cart of this browser from its sku or product page link, with a quantity from 1 to 10, and return the cart as the site holds it afterwards: the item count, the items total in euros (taxes included) and each line with its line id, product id (the sku), offer id (always null), name, seller (always Brico Dépôt), quantity, unit price and line price. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. A Brico Depot cart belongs to one depot: pass a depot id from Search Brico Depot depots, or leave it out to use the depot the cart or the browser already has. A product the depot cannot sell (out of stock, not enough units) fails with an error that says so, and so does a sku the site does not know or a link that is not a product page. Nothing is paid or ordered.
+Automatically add Brico Depot product to cart on bricodepot.fr. Add a Brico Depot product to this browser's cart, and get the cart back.
 
 - Site: bricodepot.fr
 - Address: `reduck/bricodepot.fr/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a Brico Depot cart from an agent. It adds 1 to 10 units of the product to the cart for one depot, and gives back every line with its price and the total in euros. If the depot cannot sell the product, the run fails with a clear error. It works as a guest, with no account. Nothing is paid or ordered.
 
 ## Run it
 

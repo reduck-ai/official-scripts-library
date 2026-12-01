@@ -1,18 +1,22 @@
 # Search AliExpress products
 
-Automatically search AliExpress products on aliexpress.com. Search AliExpress products by keyword and page. Returns each result's item id, title, price, rating, sold-count text, product image and url. The item id pairs with aliexpress.com/get_product, including for bundle-deal results. An image that did not load is reported as null. Anonymous, read-only. Prices and the sold-count text appear in whatever currency and locale AliExpress picks for the session. Fails with a clear message rather than returning an empty list, since AliExpress returns results even for nonsense queries.
+Automatically search AliExpress products on aliexpress.com. Search AliExpress products by keyword: title, price, rating, sold count, image and link.
 
 - Site: aliexpress.com
-- Address: `reduck/aliexpress.com/search_products`
-- Updated: 2026-10-23 (v9)
+- Address: `reduck/aliexpress.com/search-products-legacy`
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products and compare them. Each result has an item id that the aliexpress.com get_product script takes. Prices and the sold count come in the currency and language AliExpress picks for the session. No account is needed.
 
 ## Run it
 
-Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/aliexpress.com/search_products`, or run it from a terminal:
+Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/aliexpress.com/search-products-legacy`, or run it from a terminal:
 
 ```bash
-npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/search_products
+npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/search-products-legacy
 ```
 
 ## Input
@@ -35,7 +39,7 @@ Search AliExpress products by keyword and page. Returns each result's item id, t
 
 ### How do I automatically search AliExpress products on aliexpress.com?
 
-Ask an AI agent connected to Reduck to run reduck/aliexpress.com/search_products, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/search_products
+Ask an AI agent connected to Reduck to run reduck/aliexpress.com/search-products-legacy, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/search-products-legacy
 
 ### Is there a aliexpress.com API to search AliExpress products?
 
@@ -59,10 +63,10 @@ It only reads. It looks things up on aliexpress.com and changes nothing there.
 
 ### How do I run it?
 
-Ask an AI agent connected to Reduck to run reduck/aliexpress.com/search_products, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/search_products
+Ask an AI agent connected to Reduck to run reduck/aliexpress.com/search-products-legacy, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/search-products-legacy
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
-Source: https://reduck.ai/explore/scripts/reduck/aliexpress.com/search_products
+Source: https://reduck.ai/explore/scripts/reduck/aliexpress.com/search-products-legacy

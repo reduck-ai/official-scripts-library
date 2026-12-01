@@ -1,11 +1,15 @@
 # Set a Shopify product's available stock
 
-Automatically set a Shopify product's available stock on admin.shopify.com. Sets the available quantity of one product variant at one location of the signed-in Shopify store, found by its SKU, the way the admin's Stock page does, then reloads the stock list to confirm the new quantity. Returns the quantities before and after, the variant, the SKU and the location. A quantity already at the target is left alone. A rehearsal mode shows the current quantity without changing anything. The variant must have stock tracking on; an unknown SKU, or a SKU shared by several variants, fails with a message that says so. For a store with several locations, pass the location.
+Automatically set a Shopify product's available stock on admin.shopify.com. Set the available stock of one Shopify product variant at one location, found by its SKU.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/update_inventory_level`
-- Updated: 2026-11-05 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to correct stock counts without opening the admin. It changes the quantity in your store as you, then checks the new value and returns the quantity before and after. A rehearsal mode shows the current quantity and changes nothing. The variant must have stock tracking on, and the SKU must match one variant only. It needs a browser signed in to the Shopify admin.
 
 ## Run it
 
@@ -60,7 +64,7 @@ It returns sku, after, store, before, dryRun, changed, variantId, locationId, va
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/update_inven
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/update_inventory_level

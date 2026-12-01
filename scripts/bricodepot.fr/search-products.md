@@ -4,7 +4,7 @@ Automatically search Brico Depot products on bricodepot.fr. Search the Brico Dep
 
 - Site: bricodepot.fr
 - Address: `reduck/bricodepot.fr/search-products`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

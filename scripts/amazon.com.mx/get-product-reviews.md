@@ -4,7 +4,7 @@ Automatically get Amazon.com.mx product reviews on amazon.com.mx. Fetch Amazon.c
 
 - Site: amazon.com.mx
 - Address: `reduck/amazon.com.mx/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

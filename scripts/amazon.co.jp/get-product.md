@@ -4,7 +4,7 @@ Automatically get Amazon.co.jp product on amazon.co.jp. Fetch one Amazon.co.jp p
 
 - Site: amazon.co.jp
 - Address: `reduck/amazon.co.jp/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

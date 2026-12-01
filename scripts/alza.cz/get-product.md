@@ -4,7 +4,7 @@ Automatically get Alza.cz product on alza.cz. Read an Alza.cz product page from 
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

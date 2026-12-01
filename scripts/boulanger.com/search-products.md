@@ -1,11 +1,15 @@
 # Search Boulanger products
 
-Automatically search Boulanger products on boulanger.com. Search Boulanger.com by free-text query, with Boulanger's own sort order, a price range and the filters of its left column (brand, seller, condition, customer rating, product type and the product's attributes). Returns one page of up to 40 results: the total result count, has_next_page, the filters that apply, the items (id, offer_id, title, url, price, list_price, rating, review_count, image_url, brand, seller, condition, available, badges such as Black Friday) and the filters the page offers for this search, each value with the id to pass back in filters and its result count. Prices are in euros. Advertising cards between the results are left out. A search with no match, and a page past the last one, give an empty items list. Pass an id to Get Boulanger product.
+Automatically search Boulanger products on boulanger.com. Search Boulanger.com and get one page of up to 40 products with prices in euros and the filters you can apply.
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/search-products`
-- Updated: 2026-11-28 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare electronics and home appliances in France. You can sort and filter by price, brand, seller, condition, rating, product type and attributes. For each product you get the title, link, price, list price, rating, reviews, brand, seller, condition, stock and badges. Ads are left out. Give a product's id to the Get Boulanger product script for details. No account is needed.
 
 ## Run it
 

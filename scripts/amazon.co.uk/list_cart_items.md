@@ -1,11 +1,15 @@
 # List Amazon.co.uk cart items
 
-Automatically list Amazon.co.uk cart items on amazon.co.uk. List the items in your Amazon.co.uk shopping cart: ASIN, title, quantity and unit price, whether each is selected for checkout and whether it is out of stock, plus the cart subtotal. An empty cart returns an empty list. Saved-for-later items are not included. A signed-out browser fails with a signed-out error asking to sign in to amazon.co.uk.
+Automatically list Amazon.co.uk cart items on amazon.co.uk. List the items in your Amazon.co.uk cart, with quantity, unit price and the cart subtotal.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check your cart before you order. Each item shows if it is selected for checkout and if it is out of stock. Saved-for-later items are not included. It reads only and changes nothing. It needs a browser signed in to Amazon.co.uk.
 
 ## Run it
 

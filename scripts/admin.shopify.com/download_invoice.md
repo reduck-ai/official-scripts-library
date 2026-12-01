@@ -1,11 +1,15 @@
 # Download a Shopify invoice PDF
 
-Automatically download a Shopify invoice PDF on admin.shopify.com. Download one Shopify store invoice PDF, given the invoiceUrl (or number) that admin.shopify.com/list_invoices returns. Exports the invoice as PDF from its billing page and saves the file under Shopify's own filename, returning where the browser saved it (or a link to it on a managed browser). Fails with a clear message when the invoice has no export or Shopify issues no PDF for it.
+Automatically download a Shopify invoice PDF on admin.shopify.com. Download one Shopify store invoice as a PDF.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/download_invoice`
-- Updated: 2026-11-19 (v16)
+- Updated: 2026-11-30 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it with the list_invoices script to collect your Shopify bills for your accounting. Give it the invoice link or number. It saves the PDF under Shopify's file name and tells you where it is, or gives a link on a managed browser. If Shopify has no PDF for the invoice, the run fails with a clear message. It needs a browser signed in to Shopify.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns url, via, path, number, filename.
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/download_inv
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/download_invoice

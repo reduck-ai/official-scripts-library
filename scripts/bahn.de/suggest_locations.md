@@ -1,11 +1,15 @@
 # Suggest Deutsche Bahn (bahn.de) stations and places
 
-Automatically suggest Deutsche Bahn (bahn.de) stations and places on bahn.de. Look up stations, addresses and points of interest on Deutsche Bahn (bahn.de) by name, as its Start and Destination fields suggest them while you type, in bahn.de's own order (up to 10). Returns each place's id, name, type (station, address or point of interest), station number, coordinates and the kinds of transport that stop there. Pass a place's id to bahn.de/search_journeys as origin or destination. A city name in capitals, such as MUNICH (MÜNCHEN), stands for all the stations of that city. Names are in English where bahn.de has an English name, with the local name in brackets. bahn.de's matching is loose: a text it does not know still brings up places whose names start like it, so check the names before you search.
+Automatically suggest Deutsche Bahn (bahn.de) stations and places on bahn.de. Get the Deutsche Bahn stations, addresses and places that match a name, as bahn.de suggests them.
 
 - Site: bahn.de
 - Address: `reduck/bahn.de/suggest_locations`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get the id of a place before you search trains with the search_journeys script. You get up to 10 places with their type, coordinates and the transport that stops there. A city name in capitals stands for all the stations of that city. The matching is loose, so check the names before you search. No account is needed.
 
 ## Run it
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/bahn.de/suggest_locations, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/bahn.de/suggest_locations

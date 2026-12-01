@@ -1,11 +1,15 @@
 # List Alibaba.com cart items
 
-Automatically list Alibaba.com cart items on alibaba.com. List the items in this browser's Alibaba.com cart: for each line its line id, product id, variant id, title, link, image, supplier (name, company id, country), variant values, quantity, minimum order quantity, unit price, line total, currency and whether it is still available. Also returns the cart's line count, item count, item subtotal, shipping fee, shipping discount, total before tax, display currency and ship-to country. The cart works without sign-in: a browser that is not signed in to Alibaba.com has a cart of its own. An empty cart returns an empty list.
+Automatically list Alibaba.com cart items on alibaba.com. Get the lines of this browser's Alibaba.com cart, with suppliers, quantities, prices and the cart totals.
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/list_cart_items`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review a cart before you contact suppliers or order. For each line you get the product, variant, supplier, quantity, minimum order quantity, unit price, line total and if it is still available. You also get the subtotal, shipping fee, total before tax and ship-to country. An empty cart returns an empty list. No account is needed, because a browser that is not signed in has a cart of its own.
 
 ## Run it
 

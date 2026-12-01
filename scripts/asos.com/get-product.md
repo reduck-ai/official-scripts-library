@@ -4,7 +4,7 @@ Automatically get ASOS product on asos.com. Read one product of the ASOS UK stor
 
 - Site: asos.com
 - Address: `reduck/asos.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

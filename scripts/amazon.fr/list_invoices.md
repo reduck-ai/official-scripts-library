@@ -1,11 +1,15 @@
 # List Amazon.fr order invoices
 
-Automatically list Amazon.fr order invoices on amazon.fr. List the orders of your Amazon.fr account for a period, 10 per page, each with its date, total, item titles and its invoices, numbered from 1. Download Amazon.fr invoice takes the order number and that invoice number. Each invoice's link is only valid for a short time; it is not a stable id. An order with no invoice yet (not shipped, a digital order, or a seller that issues none) returns an empty invoices list; invoice_menu says whether Amazon offered an invoice menu for it at all. A period with no orders returns an empty list.
+Automatically list Amazon.fr order invoices on amazon.fr. List the orders of your Amazon.fr account for a period, 10 per page, with date, total, items and invoices.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/list_invoices`
-- Updated: 2026-11-16 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the invoices you need for accounting. Pass the order number and invoice number to the Download Amazon.fr invoice script to get the file. An order not yet shipped or a digital order can have no invoice. It needs a browser signed in to Amazon.fr.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns page, orders, time_filter, has_next_page.
 
 ### Do I need to be logged in to amazon.fr?
 
-Yes. It acts as you on amazon.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.fr cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.fr.
 
 ### Does it change anything on amazon.fr, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.fr/list_invoices, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.fr/list_invoices

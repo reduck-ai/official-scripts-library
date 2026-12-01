@@ -1,11 +1,15 @@
 # Search Deutsche Bahn (bahn.de) train journeys and prices
 
-Automatically search Deutsche Bahn (bahn.de) train journeys and prices on bahn.de. Search train journeys on Deutsche Bahn (bahn.de) between two places from bahn.de/suggest_locations, departing or arriving at a time on a date (or a number of days after today, for searches that run on a schedule), with the options bahn.de offers: class, travellers with their ages and discount cards (BahnCard and others), fastest connections, direct services only, transport modes, bicycle transport, seat booking only, Deutschland-Ticket. Returns the journeys bahn.de lists from that time (about 5 to 10), each with its planned and estimated times, duration, changes, the cheapest price bahn.de shows for the travellers asked (null when no ticket is on sale, and marked when the price covers only part of the journey), the expected occupancy per class, bahn.de's messages, and each leg (stations, platforms, train, operator, and, with includeStops, every stop). Pass laterCursor or earlierCursor back as cursor, with the same search, for the next or previous journeys. A route bahn.de has no connection on returns an empty list. bahn.de refuses searches for a few minutes after many in a short time: the run then fails and says so.
+Automatically search Deutsche Bahn (bahn.de) train journeys and prices on bahn.de. Search Deutsche Bahn train journeys between two places, with times, changes and the cheapest price.
 
 - Site: bahn.de
 - Address: `reduck/bahn.de/search_journeys`
-- Updated: 2026-11-04 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to plan a train trip in Germany and compare prices. You can set the class, the travellers with their ages and discount cards such as BahnCard, direct trains only, bicycles or the Deutschland-Ticket. Each journey shows its times, duration, changes, price, expected occupancy and each leg. You get about 5 to 10 journeys per search, and you can ask for later or earlier ones. No account is needed.
 
 ## Run it
 
@@ -78,6 +82,6 @@ Ask an AI agent connected to Reduck to run reduck/bahn.de/search_journeys, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/bahn.de/search_journeys

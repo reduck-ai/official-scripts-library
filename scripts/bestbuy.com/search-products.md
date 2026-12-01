@@ -1,11 +1,15 @@
 # Search Best Buy products
 
-Automatically search Best Buy products on bestbuy.com. Search Best Buy (US) by free-text query, with its own filters: price range, sort order, every left-column refinement (sold and shipped by Best Buy, brand, condition, rating, deals, the product's own attributes) whose values List Best Buy search filters gives, and whether to search all categories instead of the one Best Buy picks for the query. Returns one page of 18 results: total_results, the category Best Buy narrowed to, has_next_page, and per product its SKU, title, link, image, brand, model, price, regular price, savings, rating, review count, condition, whether Best Buy sells it or a Marketplace seller does, and whether it is a sponsored slot. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false.
+Automatically search Best Buy products on bestbuy.com. Search Best Buy (US) products with Best Buy's own filters, and get the price, savings, rating and seller of each result.
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/search-products`
-- Updated: 2026-11-28 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products or follow prices. You can filter by price, brand, condition, rating, deals and the product's own attributes, and sort as on the site. Each result says if Best Buy sells it or a Marketplace seller does, and sponsored results are marked. You get 18 results per page. No account is needed.
 
 ## Run it
 

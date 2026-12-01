@@ -1,11 +1,15 @@
 # Apollo whoami
 
-Report which Apollo account this browser is signed in as: email and name. When the browser is not signed in to Apollo, the run fails with a signed-out error that says to sign in, so it can be used to check a session before running other Apollo scripts.
+Check which Apollo account this browser is signed in to: email and name.
 
 - Site: apollo.io
 - Address: `reduck/apollo.io/whoami`
-- Updated: 2026-10-20 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Apollo scripts. If the browser is signed out, the run fails and asks you to sign in. It needs a browser signed in to Apollo.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns name, email, loggedIn.
 
 ### Do I need to be logged in to apollo.io?
 
-Yes. It acts as you on apollo.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the apollo.io cookies saved by the Reduck extension.
+Yes. It acts as you on apollo.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for apollo.io.
 
 ### Does it change anything on apollo.io, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/apollo.io/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/apollo.io/whoami

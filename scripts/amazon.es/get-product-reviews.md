@@ -1,11 +1,15 @@
 # Get Amazon.es product reviews
 
-Automatically get Amazon.es product reviews on amazon.es. Fetch Amazon.es customer reviews for a product by ASIN. With a signed-in Amazon session it returns 10 reviews at a time, with sort, star, media, verified-purchase and keyword filters, plus a cursor for the next 10; pass it back with the same filters to continue, until no cursor comes back (Amazon stops after about 10 pages). Without a session it returns the top reviews shown on the product page (one page only, no filters, reviews from other Amazon countries included), says so in the result, and fails with a clear error instead of ignoring a filter or cursor it cannot serve, or when Amazon hides the reviews from the visitor. When Amazon limits review access for the account after unusual activity, its reviews pages show only the top reviews, with no filters and no paging: reviewAccess says so. Returns the product's rating summary and each review's rating, title, text, date, reviewer, country, variation, helpful votes, verified badge, Vine badge, images and videos. With sortBy=recent the pages can shift between calls as new reviews arrive; sortBy=helpful is more stable.
+Automatically get Amazon.es product reviews on amazon.es. Get the customer reviews of a product on Amazon.es, with rating, text, date, reviewer and images.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get-product-reviews`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read what buyers say about a product. With a browser signed in to Amazon, you get 10 reviews at a time, with filters and paging, up to about 10 pages. Without a session, you get only the top reviews of the product page, with no filters. You also get the rating summary of the product.
 
 ## Run it
 

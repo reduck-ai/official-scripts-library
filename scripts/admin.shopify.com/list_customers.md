@@ -1,11 +1,15 @@
 # List Shopify store customers
 
-Automatically list Shopify store customers on admin.shopify.com. Lists the customers of the signed-in Shopify store, most recently updated first, optionally narrowed by a free-text search (name, email and more, as the admin's customer search box takes it). Each customer comes with their name, email, phone, number of orders, amount spent, email marketing status, location and admin link. Returns one page of the admin's list at a time (50 customers); pass nextCursor back as cursor for the next page, and nextCursor is null on the last page. A search with no match returns an empty list. A signed-out browser fails with a sign-in error.
+Automatically list Shopify store customers on admin.shopify.com. List the customers of your Shopify store, 50 per page, with orders, amount spent and contact details.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/list_customers`
-- Updated: 2026-11-05 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review or export your store's customers. You can search by name, email and more, as in the admin's search box. For each customer you get the name, email, phone, order count, amount spent, email marketing status, location and admin link. Use the cursor to get the next page. It needs a browser signed in to the Shopify admin.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns count, store, total, search, hasMore, customers, nextCursor.
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/list_custome
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/list_customers

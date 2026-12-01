@@ -1,11 +1,15 @@
 # Fill Berlin City Tour booking details
 
-Takes a Berlin City Tour basket made by add_to_cart, enters the traveller's name, email and phone on the checkout, accepts the supplier's terms on the caller's behalf, and stops on the payment page. It pays nothing and never touches a card. It refuses before filling anything when the basket is not the one that was reviewed (review_hash) or does not cost expectedTotal. The shop keeps the traveller on the basket, so pay can continue from there: the result returns what the shop stored. The basket holds its prices for about ten minutes.
+Fill in the traveller's details on a Berlin City Tour booking and stop on the payment page.
 
 - Site: berlin-city-tour.de
 - Address: `reduck/berlin-city-tour.de/fill_booking_details`
-- Updated: 2026-11-17 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it after the add_to_cart script. It enters the traveller's name, email and phone, and accepts the supplier's terms for you. It pays nothing and never touches a card. It refuses to start if the basket is not the one you checked or does not cost the expected total. The basket keeps its prices for about ten minutes. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/berlin-city-tour.de/fill_booki
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/berlin-city-tour.de/fill_booking_details

@@ -1,11 +1,15 @@
 # Remove AliExpress product from cart
 
-Automatically remove AliExpress product from cart on aliexpress.com. Remove a product from the AliExpress cart of this browser by its product id (as List AliExpress cart items returns it), every variant and whatever the quantity, and return what is left in the cart: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price, plus the unit count and the total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove AliExpress product from cart on aliexpress.com. Remove a product from this browser's AliExpress cart and get what is left in the cart.
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/remove_from_cart`
-- Updated: 2026-11-26 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id from the List AliExpress cart items script. It removes every variant of the product, whatever the quantity. A product that is not in the cart is reported as not removed, and the cart does not change. It works as a guest. No account is needed.
 
 ## Run it
 

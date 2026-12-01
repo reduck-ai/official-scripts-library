@@ -4,7 +4,7 @@ Automatically get Alternate product on alternate.de. Get one product of Alternat
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

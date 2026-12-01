@@ -1,11 +1,15 @@
 # Add to Alibaba.com cart
 
-Automatically add to Alibaba.com cart on alibaba.com. Add a product to this browser's Alibaba.com cart, by product id and variant id, with a quantity of at least the product's minimum order quantity (the minimum order quantity when none is given), as the product page's add-to-cart button does, with the shipping method the page picks. Returns the product's cart line after the add (line id, variant, quantity, unit price, line total) and the cart totals. A product with one variant needs no variant id; for a product with more, Get Alibaba.com product lists the variant ids. Adding a variant that is already in the cart adds to its quantity. A product that the supplier sells only through a quote request, an unknown variant or a quantity under the minimum fails with an error that says so. The cart works without sign-in. List Alibaba.com cart items reads the cart; Remove from Alibaba.com cart takes the product out.
+Automatically add to Alibaba.com cart on alibaba.com. Add a product to the Alibaba.com cart of this browser and get its cart line and the cart totals.
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/add_to_cart`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a cart from an agent or a workflow. It adds the product to the cart, at least at its minimum order quantity. The Get Alibaba.com product script lists the variant ids. A quote-only product or a quantity under the minimum fails. No account is needed.
 
 ## Run it
 

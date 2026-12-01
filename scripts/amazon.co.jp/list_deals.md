@@ -1,11 +1,15 @@
 # List Amazon.co.jp deals
 
-Automatically list Amazon.co.jp deals on amazon.co.jp. List the deals on Amazon.co.jp's deals page (タイムセール), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
+Automatically list Amazon.co.jp deals on amazon.co.jp. List the deals on the Amazon.co.jp deals page, 30 at a time, with deal price, discount and end time.
 
 - Site: amazon.co.jp
 - Address: `reduck/amazon.co.jp/list_deals`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow current deals in Japan. You can filter by tab, discount range, price range and the refinements the page offers. Lightning deals show the percent claimed. Tabs and filters change with Amazon's events. No account is needed.
 
 ## Run it
 

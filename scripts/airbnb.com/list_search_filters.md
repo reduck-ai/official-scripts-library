@@ -1,11 +1,15 @@
 # List Airbnb search filters
 
-Automatically list Airbnb search filters on airbnb.com. List the filters Airbnb offers for a stays search in one location, with the value each option takes: room types, amenities, property types, property tags, host languages, booking options and the neighborhoods of that location. Each filter is a key and a value that Search Airbnb listings takes as the arg of the same name. Neighborhoods are different for each location, so ask for the location you will search.
+Automatically list Airbnb search filters on airbnb.com. Get the filters Airbnb offers for a stays search in one location, with the value of each option.
 
 - Site: airbnb.com
 - Address: `reduck/airbnb.com/list_search_filters`
-- Updated: 2026-10-16 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before the Search Airbnb listings script, to know which values to pass. You get room types, amenities, property types, property tags, host languages, booking options and the neighborhoods of that location. Neighborhoods change for each location, so ask for the location you will search. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/airbnb.com/list_search_filters
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airbnb.com/list_search_filters

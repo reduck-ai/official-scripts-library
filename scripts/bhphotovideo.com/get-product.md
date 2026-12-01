@@ -1,11 +1,15 @@
 # Get B&H product
 
-Automatically get B&H product on bhphotovideo.com. Read one B&H Photo Video product page from its B&H item id or link: name, price, availability, rating, brand, images and the options (capacity, color, kit) with their item ids.
+Automatically get B&H product on bhphotovideo.com. Get one B&H Photo Video product: name, price, availability, rating and options.
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a camera or electronics product before you buy. You get the name, price, availability, rating, brand and images. Each option, such as capacity, color or kit, comes with its own item id. No account is needed.
 
 ## Run it
 

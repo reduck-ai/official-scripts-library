@@ -1,11 +1,15 @@
 # Add a Berlin City Tour ticket to the basket for a date
 
-Automatically add a Berlin City Tour ticket to the basket for a date on berlin-city-tour.de. Puts tickets for one travel date into the Berlin City Tour basket and returns the basket contents it created. Takes the guest counts per price category, as check_availability reports them, and the offer_hash from that same check. Before it writes anything it re-reads what the shop sells on that date and recomputes the hash: if the date, the timeslots or the prices have moved since the check, it adds nothing and refuses with what the shop shows now, so the caller can confirm the new offer and retry. It also refuses a date the shop does not sell, a guest category the product does not offer, and a request for more guests than the remaining capacity. The basket lives in the browser, so the cartPackageGroupId it returns is what the later booking steps work from.
+Automatically add a Berlin City Tour ticket to the basket for a date on berlin-city-tour.de. Put Berlin City Tour tickets for one date in the basket, after checking the price and places.
 
 - Site: berlin-city-tour.de
 - Address: `reduck/berlin-city-tour.de/add_to_cart`
-- Updated: 2026-11-17 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run the check_availability script first, then give the same date and the number of guests per category. If the price or the places changed since that check, it adds nothing and shows the new offer. Nothing is paid. No account is needed.
 
 ## Run it
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/berlin-city-tour.de/add_to_car
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/berlin-city-tour.de/add_to_cart

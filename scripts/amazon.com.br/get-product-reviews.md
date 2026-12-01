@@ -4,7 +4,7 @@ Automatically get Amazon.com.br product reviews on amazon.com.br. Fetch Amazon.c
 
 - Site: amazon.com.br
 - Address: `reduck/amazon.com.br/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

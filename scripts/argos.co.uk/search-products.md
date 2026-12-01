@@ -4,7 +4,7 @@ Automatically search Argos products on argos.co.uk. Search Argos (argos.co.uk) b
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/search-products`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

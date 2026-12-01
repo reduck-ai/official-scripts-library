@@ -1,11 +1,15 @@
 # List Shopify store products
 
-Automatically list Shopify store products on admin.shopify.com. Lists products from the signed-in Shopify admin, optionally filtered by tag, status or a free-text search, with each product's title, status, vendor, type, inventory, prices and link. Returns one page of the admin's list at a time (50 products, as the admin shows them); pass nextCursor back as cursor for the next page, and nextCursor is null on the last page. An empty list means no product matches. A signed-out browser fails with a sign-in error.
+Automatically list Shopify store products on admin.shopify.com. List the products of your Shopify store, with title, status, vendor, type, inventory and prices.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/list_products`
-- Updated: 2026-11-06 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check your catalogue or export it. You can filter by tag, status or search words. It gives 50 products per page, as the admin shows them. A signed-out browser fails. It needs a browser signed in to the Shopify admin.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns count, store, search, hasMore, products, nextCursor.
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/list_product
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/list_products

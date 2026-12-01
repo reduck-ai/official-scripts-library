@@ -1,11 +1,15 @@
 # Search Academy products
 
-Automatically search Academy products on academy.com. Search Academy Sports + Outdoors (academy.com, US) by free-text query, with the site's sort orders and its filters (product type, brand, color, deals, price band and the product's own attributes). Returns one page of about 30 products in the site's order: product link name (the id Get Academy product takes), part number (the id Get Academy product reviews takes), name, brand, link, image, price range in US dollars, the site's price notes (for example a lower price shown in the cart), rating, review count, color count and free shipping, plus the total count, page count, has_next_page and the filters the site offers, each value with its count and the string to pass back. A query that matches nothing can still list products the site finds close to it. Works on a managed browser without a proxy.
+Automatically search Academy products on academy.com. Search Academy Sports + Outdoors by text and get about 30 products per page with price, rating and colors.
 
 - Site: academy.com
 - Address: `reduck/academy.com/search-products`
-- Updated: 2026-11-29 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare sports and outdoor products on the US store. You can sort and filter by product type, brand, color, deals and price. Each product comes with the ids the Get Academy product scripts take. A query with no exact match can still list close products. No account is needed.
 
 ## Run it
 

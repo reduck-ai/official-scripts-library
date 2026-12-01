@@ -1,11 +1,15 @@
 # Shopify Admin whoami (signed-in account)
 
-Report which store this browser's Shopify admin opens: the store handle, the store's name and the store's contact email (not the signed-in user's own identity). When the browser is not signed in to the Shopify admin, the run fails with a signed-out error that says to sign in, so it can be used to check a session before running other Shopify admin scripts.
+Check which store the Shopify admin opens in this browser: store handle, name and contact email.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/whoami`
-- Updated: 2026-11-29 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Shopify admin scripts. It gives the store's details, not the identity of the signed-in user. If the browser is signed out, the run fails and asks you to sign in.
 
 ## Run it
 

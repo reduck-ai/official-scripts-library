@@ -1,11 +1,15 @@
 # Simulate a BoursoBank personal loan
 
-Automatically simulate a BoursoBank personal loan on boursobank.com. Run BoursoBank's personal loan simulator (prêt personnel) for an amount and a duration, without an account. Returns the monthly payment, fixed debit rate, fixed TAEG, total repaid and total interest, BoursoBank's link to apply, the discounted eco-responsible terms granted once proof is validated, and the market-average loan BoursoBank compares itself to (null when the site shows none). BoursoBank has one simulator for every project: amounts from 200 to 100 000 € and a fixed list of durations from 3 to 120 months, both returned as bounds; a request outside them fails with the allowed range.
+Automatically simulate a BoursoBank personal loan on boursobank.com. Simulate a BoursoBank personal loan and get the monthly payment, rates and total cost.
 
 - Site: boursobank.com
 - Address: `reduck/boursobank.com/simulate-personal-loan`
-- Updated: 2026-11-19 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare the cost of a personal loan for an amount and a duration. You get the monthly payment, the fixed rate, the TAEG, the total repaid, the total interest and the link to apply. Amounts go from 200 to 100 000 euros and durations from 3 to 120 months, in a fixed list. No account is needed.
 
 ## Run it
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/boursobank.com/simulate-person
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/boursobank.com/simulate-personal-loan

@@ -1,11 +1,15 @@
 # Get current Amazon user
 
-Automatically get current Amazon user on amazon.com. Report the first name of the Amazon.com account this browser is signed in to, as the site shows it in its header (Amazon hides the full name and email behind a password re-check). When the browser is signed out, the run fails with a signed-out error that says to sign in to Amazon. Same answer as Amazon whoami, without its name field.
+Automatically get current Amazon user on amazon.com. Check which Amazon.com account this browser is signed in to, by the first name in the site header.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get_current_user`
-- Updated: 2026-11-18 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Amazon scripts. Amazon shows only the first name without a password check, so you get no full name or email. If the browser is signed out, the run fails and asks you to sign in to Amazon.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns name, loggedIn, firstName.
 
 ### Do I need to be logged in to amazon.com?
 
-Yes. It acts as you on amazon.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.com cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.com.
 
 ### Does it change anything on amazon.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.com/get_current_user, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.com/get_current_user

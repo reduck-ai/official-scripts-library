@@ -1,11 +1,15 @@
 # List AliExpress cart items
 
-Automatically list AliExpress cart items on aliexpress.com. List the items in the AliExpress cart of this browser: for each line its line id, product id, offer id (the sku id of the variant), name, seller, quantity, unit price and line price, plus the number of units, the total of the lines (shipping not included) and the currency. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list AliExpress cart items on aliexpress.com. List the items in this browser's AliExpress cart, with prices, quantities and the total.
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/list_cart_items`
-- Updated: 2026-11-26 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Each line has its product id, variant, name, seller, quantity, unit price and line price. The total does not include shipping. It reads the guest cart of the browser. No account is needed.
 
 ## Run it
 

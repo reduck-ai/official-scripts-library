@@ -1,11 +1,15 @@
 # Get Amazon.in product
 
-Automatically get Amazon.in product on amazon.in. Fetch a single Amazon.in product page by ASIN. Returns title, byline, brand, price and its currency, list_price, rating, review_count, rating_breakdown, availability, breadcrumb, image_url, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty.
+Automatically get Amazon.in product on amazon.in. Get one Amazon.in product: title, price, rating, availability, features, seller and delivery estimate.
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product's details before you buy or compare. You also get the list price, the deal and badges the page shows, the return policy and the other variants. Amazon can answer with a variant of the product you asked for. No account is needed.
 
 ## Run it
 

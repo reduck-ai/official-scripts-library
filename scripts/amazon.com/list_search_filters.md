@@ -1,11 +1,15 @@
 # List Amazon search filters
 
-Automatically list Amazon search filters on amazon.com. List the filters Amazon offers for a product search: the departments, the sort orders, and the refinements of its left column for this query (Prime and delivery speed, brands, customer reviews, price bands, condition, seller, deals, and the product's own attributes such as length or color). Each filter comes with the value Search Amazon products takes: department and sort as they are, refinements as group:value. Refinements depend on the query and the department, so ask for the search you will run.
+Automatically list Amazon search filters on amazon.com. List the filters Amazon offers for a search: departments, sort orders, brands, price bands and more.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/list_search_filters`
-- Updated: 2026-11-25 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before a search to know which filters exist for that query, because they change with the query and the department. Each filter comes with the value the Search Amazon products script takes. No account is needed.
 
 ## Run it
 

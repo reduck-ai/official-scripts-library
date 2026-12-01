@@ -1,11 +1,15 @@
 # Get Booking.com hotel details
 
-Automatically get Booking.com hotel details on booking.com. Fetch a hotel's Booking.com listing: name, star rating, guest rating, review count, address, description, and image. No login required.
+Automatically get Booking.com hotel details on booking.com. Get a hotel's Booking.com details: name, stars, guest rating, review count, address, description and image.
 
 - Site: booking.com
 - Address: `reduck/booking.com/get_hotel`
-- Updated: 2026-11-05 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare hotels or to check a hotel before you book. It reads the hotel's listing page. It does not book anything. No account is needed.
 
 ## Run it
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/booking.com/get_hotel, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/booking.com/get_hotel

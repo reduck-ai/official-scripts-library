@@ -1,11 +1,15 @@
 # List Amazon deals
 
-Automatically list Amazon deals on amazon.com. List the deals on Amazon.com's deals page (Today's Deals, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them, the discount badge (for example "50% off"), the deal label (for example "Black Friday Deal", or "Ends in" before a countdown) and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page (Lightning deals, Doorbusters, Top 100+…) by the id from tabs, refinements as group:value taken from refinements (department, brand, customer reviews, Prime programs), a discount range in percent and a price range. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
+Automatically list Amazon deals on amazon.com. List the current deals on Amazon.com, 30 at a time, with deal price, list price, discount and end time.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/list_deals`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow Today's Deals or Black Friday offers. You get each deal's title, link, image, prices, discount badge, deal label, end time, rating and brand, plus the percent claimed for lightning deals. You can filter by tab, department, brand, reviews, discount range and price range. A filter that the page does not offer is refused, and the tabs change with Amazon's events. No account is needed.
 
 ## Run it
 

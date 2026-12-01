@@ -1,11 +1,15 @@
 # Find Pennylane bank transactions for a supplier invoice
 
-Automatically find Pennylane bank transactions for a supplier invoice on app.pennylane.com. Lists the bank transactions a Pennylane supplier invoice can be matched to: Pennylane's own suggestions for that invoice, with their confidence score, and one page of the company's bank transactions, newest first, which can be narrowed by words of the bank label, an exact amount and a date range. Transactions already grouped with this invoice are left out of both lists; invoice.remainingToMatch says how much of the invoice is still unmatched (0 when fully matched). Amounts of transactions are signed as on the bank statement, so money paid out is negative, and their remainingToMatch is the part Pennylane still counts as unmatched. It only reads and never matches anything. Fails when the invoice does not exist and when signed out of Pennylane.
+Automatically find Pennylane bank transactions for a supplier invoice on app.pennylane.com. List the Pennylane bank transactions that a supplier invoice can be matched to, with Pennylane's own suggestions.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/find_transactions_for_invoice`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the payment that goes with a supplier invoice. You get Pennylane's suggestions with their confidence score, and a page of the company's bank transactions, which you can filter by label words, exact amount and date range. It also tells you how much of the invoice is still unmatched. It only reads and never matches anything. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns invoice, pagination, suggestions, transactions.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/find_transac
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/find_transactions_for_invoice

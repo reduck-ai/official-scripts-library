@@ -1,11 +1,15 @@
 # Search Amazon.es products
 
-Automatically search Amazon.es products on amazon.es. Search Amazon.es by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pinned to a Spanish postcode.
+Automatically search Amazon.es products on amazon.es. Search Amazon.es and get one page of products with prices, ratings, deals and badges.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/search-products`
-- Updated: 2026-11-25 (v4)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products on the Spanish Amazon store and compare prices. You can use Amazon's own filters: department, sort order, price range and refinements. Each result gives the product's id, title, link, price, list price, rating, reviews count, image and whether it is sponsored. Prices are in euros unless the browser prefers another currency, and the search uses a Spanish postcode. No account is needed.
 
 ## Run it
 

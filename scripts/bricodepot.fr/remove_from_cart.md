@@ -1,11 +1,15 @@
 # Remove product from Brico Depot cart
 
-Automatically remove product from Brico Depot cart on bricodepot.fr. Remove a product from the Brico Depot (bricodepot.fr) shopping cart of this browser by its product id (the sku that List Brico Depot cart items returns) or its product page link, whatever its quantity, and return what is left in the cart: the item count, the items total in euros (taxes included) and each line with its line id, product id, offer id, name, seller, quantity, unit price and line price. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove product from Brico Depot cart on bricodepot.fr. Remove a product from this browser's Brico Depot cart and get what is left in the cart.
 
 - Site: bricodepot.fr
 - Address: `reduck/bricodepot.fr/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id from the list_cart_items script or the product link. It removes the product whatever its quantity, and returns the remaining lines, item count and total in euros. If the product is not in the cart, it says so and changes nothing. No account is needed.
 
 ## Run it
 

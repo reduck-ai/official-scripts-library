@@ -1,11 +1,15 @@
 # List Amazon.co.uk search filters
 
-Automatically list Amazon.co.uk search filters on amazon.co.uk. List the filters Amazon.co.uk offers for a product search: departments, sort orders and the refinements of its left column for this query. Each filter gives the value Search Amazon.co.uk products takes.
+Automatically list Amazon.co.uk search filters on amazon.co.uk. Get the filters Amazon UK offers for a search: departments, sort orders and refinements.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/list_search_filters`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before Search Amazon.co.uk products to narrow a search. Each filter gives the value that the search script takes. No account is needed.
 
 ## Run it
 

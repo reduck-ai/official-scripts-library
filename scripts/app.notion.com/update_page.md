@@ -1,11 +1,15 @@
 # Update a Notion page
 
-Automatically update a Notion page on app.notion.com. Change a Notion page's title, or the property values of a database row by property name (text, number, select, multi-select, date, checkbox; null empties a property), then read it back. Properties you leave out keep their values; a value that is already set is not sent again. Get page ids from search_pages or query_database, and a database's properties and options from query_database.
+Automatically update a Notion page on app.notion.com. Change a Notion page's title or the property values of a database row, then read it back.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/update_page`
-- Updated: 2026-11-04 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to update a task, a status or a date in a Notion database. It handles text, number, select, multi-select, date and checkbox properties. Properties you leave out keep their values. Get page ids from the search_pages or query_database scripts. It changes your Notion data as you. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns id, url, title, changed, verified, properties.
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/update_page, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/update_page

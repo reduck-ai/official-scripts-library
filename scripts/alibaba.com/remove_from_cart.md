@@ -1,11 +1,15 @@
 # Remove from Alibaba.com cart
 
-Automatically remove from Alibaba.com cart on alibaba.com. Remove a product from this browser's Alibaba.com cart by product id, whatever its quantity, as the cart page's remove button does: all its variants, or only one when a variant id is given. Returns removed and the cart as it is after the removal, in the shape List Alibaba.com cart items gives. A product or variant that is not in the cart is reported with removed false and the cart unchanged, not as a failure. The cart works without sign-in.
+Automatically remove from Alibaba.com cart on alibaba.com. Remove a product from this browser's Alibaba.com cart and get the cart after the removal.
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/remove_from_cart`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a cart. It removes all variants of the product, or only one when you give a variant id. A product that is not in the cart is reported as not removed, and the cart stays the same. No account is needed.
 
 ## Run it
 

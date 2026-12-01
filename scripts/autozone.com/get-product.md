@@ -4,7 +4,7 @@ Automatically get an AutoZone product on autozone.com. Read one AutoZone product
 
 - Site: autozone.com
 - Address: `reduck/autozone.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get Amazon.pl product reviews on amazon.pl. Fetch Amazon.pl custom
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

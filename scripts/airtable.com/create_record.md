@@ -1,11 +1,15 @@
 # Create an Airtable record
 
-Automatically create an Airtable record on airtable.com. Add a record to a table of an Airtable base, with the field values you give, and return it as Airtable stored it. Fills text, long text, email, URL, phone, number, currency, percent, checkbox, date and single or multiple select fields; select options must already exist. list_records shows each field's name, type and options.
+Automatically create an Airtable record on airtable.com. Add a record to a table of an Airtable base and get it back as Airtable stored it.
 
 - Site: airtable.com
 - Address: `reduck/airtable.com/create_record`
-- Updated: 2026-11-19 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to log data from other scripts into Airtable. It fills text, number, currency, checkbox, date, email, URL, phone and select fields. Select options must already exist: the list_records script shows each field's options. It adds the record as you. It needs a browser signed in to Airtable.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns id, url, table, fields, verified, createdTime.
 
 ### Do I need to be logged in to airtable.com?
 
-Yes. It acts as you on airtable.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the airtable.com cookies saved by the Reduck extension.
+Yes. It acts as you on airtable.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for airtable.com.
 
 ### Does it change anything on airtable.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/airtable.com/create_record, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airtable.com/create_record

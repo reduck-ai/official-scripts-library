@@ -1,11 +1,15 @@
 # List Amazon category page
 
-Automatically list Amazon category page on amazon.com. List one page of an Amazon search or category listing, every product card in page order. Takes the listing's link as you see it on Amazon after a search or a category click. Returns the link, the heading, and the products (ASIN, position on the page, and whether the card is sponsored). A product can appear twice, once as a sponsored card and once as a regular result. Only the ASINs are returned; pass them to Get Amazon product for the details.
+Automatically list Amazon category page on amazon.com. List the products of one Amazon search or category page, in page order, with the sponsored cards marked.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/list-category`
-- Updated: 2026-10-31 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the link of a listing page as you see it on Amazon after a search or a category click. You get the page heading and each product's id, its position on the page and whether the card is sponsored. A product can show twice, once as sponsored and once as a regular result. For prices and details, pass the ids to the Get Amazon product script. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.com/list-category, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.com/list-category

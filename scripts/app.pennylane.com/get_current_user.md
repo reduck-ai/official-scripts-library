@@ -1,11 +1,15 @@
 # Get current Pennylane user
 
-Automatically get current Pennylane user on app.pennylane.com. Report which Pennylane account this browser is signed in as: email and name. When the browser is signed out, the run fails with a signed-out error that says to sign in to Pennylane.
+Automatically get current Pennylane user on app.pennylane.com. Check which Pennylane account this browser is signed in to: email and name.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/get_current_user`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Pennylane scripts. If the browser is signed out, the run fails and asks you to sign in. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns name, email, loggedIn.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/get_current_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/get_current_user

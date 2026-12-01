@@ -1,11 +1,15 @@
 # List my assigned ClickUp tasks
 
-Automatically list my assigned ClickUp tasks on app.clickup.com. Returns the tasks assigned to the signed-in person, as ClickUp's Home page shows them, with each task's status, priority, due date and the list it belongs to. Reports how the answer was confirmed, so an empty result is never mistaken for a page that had not finished loading.
+Automatically list my assigned ClickUp tasks on app.clickup.com. List the ClickUp tasks assigned to you, with status, priority, due date and list.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/list_my_tasks`
-- Updated: 2026-11-03 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to plan your day or report on your work. It reads the tasks as ClickUp's Home page shows them. It tells you how the answer was confirmed, so an empty result does not mean a page that did not load. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns url, tasks, taskCount, accountUsed, confirmedBy, workspaceId, rendere
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/list_my_tasks,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/list_my_tasks

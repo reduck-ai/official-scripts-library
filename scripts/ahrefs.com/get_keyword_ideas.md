@@ -1,11 +1,15 @@
 # Ahrefs unofficial API: get keyword ideas with search volume
 
-Automatically get keyword ideas with search volume on ahrefs.com. An unofficial Ahrefs keyword API: keyword and question ideas for a seed, with monthly search volume and difficulty, free, no account. Get keyword ideas for a seed keyword from Ahrefs' free keyword generator, with each one's monthly Google search volume range and ranking difficulty in a chosen country. Returns the first 20 keywords that contain the seed, the first 20 phrased as questions, and how many of each Ahrefs knows in total. Volume comes as a range, as the free tool shows it: fewer than 100, or more than 100, 1,000, 10,000 or 100,000 searches a month. No login required. Run seeds one after another on one browser: several at once from the same browser can go unanswered.
+Automatically get keyword ideas with search volume on ahrefs.com. Get keyword and question ideas for a seed keyword from Ahrefs, with search volume and difficulty.
 
 - Site: ahrefs.com
 - Address: `reduck/ahrefs.com/get_keyword_ideas`
-- Updated: 2026-11-20 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+It uses Ahrefs' free keyword generator, for the country you choose. You get the first 20 keywords that contain the seed, the first 20 questions, and how many of each Ahrefs knows. Volume comes as a range, for example fewer than 100 searches a month. Run one seed at a time on one browser. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/ahrefs.com/get_keyword_ideas, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ahrefs.com/get_keyword_ideas

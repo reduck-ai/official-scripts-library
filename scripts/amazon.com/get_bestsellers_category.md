@@ -1,11 +1,15 @@
 # Get Amazon Bestsellers by Category
 
-Automatically get Amazon Bestsellers by Category on amazon.com. Reads Amazon's Best Sellers list for a top-level category (rank, title, price, rating, review count). Prices are in the currency the store displays, returned as currency: US dollars unless the browser prefers another.
+Automatically get Amazon Bestsellers by Category on amazon.com. Read Amazon's Best Sellers list for a top-level category, with rank, price and rating.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get_bestsellers_category`
-- Updated: 2026-11-25 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what sells best in a category. For each product you get its rank, title, price, rating and review count. Prices are in the currency the store shows, US dollars unless the browser prefers another. No account is needed.
 
 ## Run it
 

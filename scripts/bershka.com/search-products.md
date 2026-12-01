@@ -4,7 +4,7 @@ Automatically search Bershka products on bershka.com. Search the products of the
 
 - Site: bershka.com
 - Address: `reduck/bershka.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -23,12 +23,12 @@ npx @reduck-ai/cli@latest run --script reduck/bershka.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required): Results in the order of the site, 32 per page.
 - `query` (string, required)
 - `total` (integer | null, required): Number of results the site gives for the search.
 - `currency` (string, required): Currency of the prices, as an ISO code (euro).
 - `manItems` (integer | null, required): Number of results in the man section.
 - `nextPage` (integer | null, required): Page to ask for next, or null when this page is the last one the script can give.
-- `products` (array, required): Results in the order of the site, 32 per page.
 - `womanItems` (integer | null, required): Number of results in the woman section.
 
 ## FAQ
@@ -51,7 +51,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, query, total, currency, manItems, nextPage, products, womanItems.
+It returns page, items, query, total, currency, manItems, nextPage, womanItems.
 
 ### Do I need to be logged in to bershka.com?
 

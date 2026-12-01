@@ -4,7 +4,7 @@ Automatically get an Auchan product on auchan.fr. Read one product of the Auchan
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

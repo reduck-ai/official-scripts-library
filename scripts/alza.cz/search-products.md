@@ -4,7 +4,7 @@ Automatically search Alza.cz products on alza.cz. Search Alza.cz (Czech shop, pr
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/search-products`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -23,9 +23,9 @@ npx @reduck-ai/cli@latest run --script reduck/alza.cz/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `pageUrl` (string, required): Address of the result page the site showed.
-- `products` (array, required)
 - `hasNextPage` (boolean, required)
 
 ## FAQ
@@ -48,7 +48,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, query, pageUrl, products, hasNextPage.
+It returns page, items, query, pageUrl, hasNextPage.
 
 ### Do I need to be logged in to alza.cz?
 

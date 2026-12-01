@@ -4,7 +4,7 @@ Automatically get Athleta product on athleta.gap.com. Get one product of the Ath
 
 - Site: athleta.gap.com
 - Address: `reduck/athleta.gap.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

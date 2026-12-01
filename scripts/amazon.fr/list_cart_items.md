@@ -1,11 +1,15 @@
 # List Amazon.fr cart items
 
-Automatically list Amazon.fr cart items on amazon.fr. List the items in your Amazon.fr shopping cart: ASIN, title, quantity and unit price, whether each is selected for checkout and whether it is out of stock, plus the cart subtotal. An empty cart returns an empty list. Saved-for-later items are not included. A signed-out browser fails with a signed-out error asking to sign in to amazon.fr.
+Automatically list Amazon.fr cart items on amazon.fr. Get the items in your Amazon.fr cart, with quantity, price, stock state and the subtotal.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/list_cart_items`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you check out. For each item you get the product id, title, quantity, unit price, and if it is selected for checkout or out of stock. Saved-for-later items are not included. An empty cart returns an empty list. It needs a browser signed in to Amazon.fr.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns items, subtotal.
 
 ### Do I need to be logged in to amazon.fr?
 
-Yes. It acts as you on amazon.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.fr cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.fr.
 
 ### Does it change anything on amazon.fr, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.fr/list_cart_items, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.fr/list_cart_items

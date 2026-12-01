@@ -1,11 +1,15 @@
 # Create a Shopify product
 
-Automatically create a Shopify product on admin.shopify.com. Creates a product in the signed-in Shopify store with a title and, optionally, a description, vendor, type, tags, price, compare-at price and SKU. Products are created as drafts unless another status is asked for. Reports any existing product with the same title and confirms the new product by reading it back. A rehearsal mode shows what would be created without creating anything.
+Automatically create a Shopify product on admin.shopify.com. Create a product in your Shopify store, as a draft unless you ask for another status.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/create_product`
-- Updated: 2026-11-04 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a title and, if you want, a description, vendor, type, tags, price, compare-at price and SKU. It tells you if a product with the same title already exists, and it reads the new product back to confirm it. A rehearsal mode shows what it would create without creating anything. It creates the product as you, so it needs a browser signed in to your Shopify store admin.
 
 ## Run it
 
@@ -62,7 +66,7 @@ It returns store, dryRun, created, product, wouldCreate, alreadyExists.
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/create_produ
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/create_product

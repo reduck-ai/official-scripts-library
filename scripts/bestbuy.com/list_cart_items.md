@@ -1,11 +1,15 @@
 # List Best Buy cart items
 
-Automatically list Best Buy cart items on bestbuy.com. List the items in this browser's Best Buy (US) cart and the order summary Best Buy computes for it: per item its SKU, title, link, image, quantity, unit and line price, regular price, savings, seller, stock, and the selected delivery (shipping or pickup, ZIP, price and dates); then the subtotal, savings, shipping, tax, fees and order total, which is the all-in price before checkout. The tax is Best Buy's estimate for the cart's ZIP code, given on each item; it is null when Best Buy has not priced the cart yet, and the total then leaves it out. An empty cart returns no items and a null summary. Saved-for-later items are not included.
+Automatically list Best Buy cart items on bestbuy.com. List the items in your Best Buy cart, with the full order summary and total before checkout.
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/list_cart_items`
-- Updated: 2026-11-17 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check what is in the cart and what it will cost. You get each item with its price, savings, seller, stock and delivery choice, then the subtotal, shipping, tax, fees and total. The tax is Best Buy's estimate and can be missing until Best Buy prices the cart. Saved-for-later items are not included. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/bestbuy.com/list_cart_items, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/bestbuy.com/list_cart_items

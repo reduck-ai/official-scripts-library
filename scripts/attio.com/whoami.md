@@ -1,11 +1,15 @@
 # Attio whoami (signed-in account)
 
-Report which Attio account this browser is signed in as: the user id, email, name and the workspace the app opened. When the browser is signed out, the run fails with a signed-out error that says to sign in to Attio and retry.
+Check which Attio account this browser is signed in to: user id, email, name and workspace.
 
 - Site: attio.com
 - Address: `reduck/attio.com/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Attio scripts. If the browser is signed out, the run fails and asks you to sign in to Attio. It reads nothing else from the account.
 
 ## Run it
 
@@ -45,7 +49,7 @@ It returns id, name, email, userId, evidence, loggedIn, workspace.
 
 ### Do I need to be logged in to attio.com?
 
-Yes. It acts as you on attio.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the attio.com cookies saved by the Reduck extension.
+Yes. It acts as you on attio.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for attio.com.
 
 ### Does it change anything on attio.com, or only read data?
 
@@ -57,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/attio.com/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/attio.com/whoami

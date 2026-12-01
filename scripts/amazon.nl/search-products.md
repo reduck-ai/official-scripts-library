@@ -1,11 +1,15 @@
 # Search Amazon.nl products
 
-Automatically search Amazon.nl products on amazon.nl. Search Amazon.nl by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Amazon.nl takes no postcode from a signed-out visitor (only a country), so the delivery location is the one the browser already has and zip is empty.
+Automatically search Amazon.nl products on amazon.nl. Get Amazon Netherlands products that match a search, with price, rating and deals.
 
 - Site: amazon.nl
 - Address: `reduck/amazon.nl/search-products`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products on amazon.nl, with Amazon's filters for department, sort order and price. You get one page of results with title, link, price, rating, deals and badges, and if there is a next page. Prices are usually in euros. No account is needed.
 
 ## Run it
 

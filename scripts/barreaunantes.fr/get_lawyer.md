@@ -1,11 +1,15 @@
 # Get a lawyer's details from the Barreau de Nantes
 
-Automatically get a lawyer's details from the Barreau de Nantes on barreaunantes.fr. One lawyer's public detail sheet from the Barreau de Nantes directory, by slug (from list_lawyers or list_lawyers_by_cabinet): name, phone, email, photo, plus the page's own labelled fields (cabinet, address, languages, dominant activities, case palais, oath date, fax). Which labelled fields appear varies per lawyer. No login required. An unknown slug throws a clear not-found error rather than returning the directory's error page as a person.
+Automatically get a lawyer's details from the Barreau de Nantes on barreaunantes.fr. Get one lawyer's public sheet from the Barreau de Nantes directory: name, phone, email, photo and the fields of the page.
 
 - Site: barreaunantes.fr
 - Address: `reduck/barreaunantes.fr/get_lawyer`
-- Updated: 2026-11-20 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use the lawyer's slug from the list_lawyers or list_lawyers_by_cabinet scripts. The other fields, such as cabinet, address, languages, main activities and oath date, change from one lawyer to another. An unknown slug gives a clear not-found error. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/barreaunantes.fr/get_lawyer, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/barreaunantes.fr/get_lawyer

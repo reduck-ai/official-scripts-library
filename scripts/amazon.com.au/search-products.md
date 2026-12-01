@@ -1,11 +1,15 @@
 # Search Amazon.com.au products
 
-Automatically search Amazon.com.au products on amazon.com.au. Search Amazon.com.au by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it (for example "Black Friday Deal"), and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in the currency the store displays, returned as currency: Australian dollars unless the browser prefers another. Pinned to an Australian postcode.
+Automatically search Amazon.com.au products on amazon.com.au. Search Amazon.com.au and get one page of products with prices, ratings, deals and badges.
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/search-products`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use Amazon's own filters: department, sort order, price range and refinements. Each result has the product's id, title, price, list price, rating, review count and image, and whether it is sponsored. Prices are in Australian dollars unless the browser prefers another currency. No account is needed.
 
 ## Run it
 

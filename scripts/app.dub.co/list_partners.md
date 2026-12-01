@@ -1,11 +1,15 @@
 # List Dub program partners
 
-Automatically list Dub program partners on app.dub.co. List the partners of a Dub Partners program with their status, group, country, partner links and results (clicks, leads, conversions, sales revenue, commissions), as the Partners page of the workspace shows them. Filter by status (approved, invited, pending, rejected, declined, deactivated, banned, archived) or by search text, and page through with page and page_size. Amounts are in cents. Without a status or search, it returns the approved partners, which is what the page opens on. Requires being signed in to Dub with access to the workspace.
+Automatically list Dub program partners on app.dub.co. List the partners of your Dub partner program, with their clicks, leads, sales and commissions.
 
 - Site: app.dub.co
 - Address: `reduck/app.dub.co/list_partners`
-- Updated: 2026-11-12 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get what the Partners page of your workspace shows, with each partner's status, group, country and partner links. Filter by status or search by text. Amounts are in cents. Use it to report on your affiliate program or find your best partners. It needs a browser signed in to Dub.
 
 ## Run it
 
@@ -59,7 +63,7 @@ It returns page, total, search, status, complete, partners, next_page, page_size
 
 ### Do I need to be logged in to app.dub.co?
 
-Yes. It acts as you on app.dub.co: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.dub.co cookies saved by the Reduck extension.
+Yes. It acts as you on app.dub.co: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.dub.co.
 
 ### Does it change anything on app.dub.co, or only read data?
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/app.dub.co/list_partners, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.dub.co/list_partners

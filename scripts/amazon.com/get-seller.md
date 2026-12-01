@@ -1,11 +1,15 @@
 # Get Amazon seller profile and feedback
 
-Automatically get Amazon seller profile and feedback on amazon.com. Look up an Amazon marketplace seller by its seller ID and get the public profile: the seller's display name, logo, storefront link, self-written description, customer service phone, and the registered business name and address. You also get their feedback record broken out by period — star rating and number of ratings over the last 30 days, 90 days, 12 months and lifetime — plus the headline percentage of positive feedback. Useful for judging who you would actually be buying from before ordering.
+Automatically get Amazon seller profile and feedback on amazon.com. Get the public profile and feedback of an Amazon seller, from its seller ID.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get-seller`
-- Updated: 2026-10-31 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to know who you would buy from before you order. You get the seller's name, logo, storefront link, description, phone, and the registered business name and address. You also get the star rating and number of ratings over 30 days, 90 days, 12 months and lifetime, and the positive feedback percentage. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.com/get-seller, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.com/get-seller

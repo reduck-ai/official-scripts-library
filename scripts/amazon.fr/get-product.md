@@ -1,11 +1,15 @@
 # Get Amazon.fr product
 
-Automatically get Amazon.fr product on amazon.fr. Fetch a single Amazon.fr product page by ASIN. Returns title, byline, brand, price and its currency, list_price, rating, review_count, rating_breakdown, availability, breadcrumb, image_url, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Offre Pré-Black Friday") and its end time. badges are the other badges next to the title, for example Choix d'Amazon. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. Audible audiobook ASINs open Audible's own product page instead, so they fail at once with an error that gives that page's URL.
+Automatically get Amazon.fr product on amazon.fr. Get the details of one Amazon.fr product: price, rating, reviews, availability, delivery estimate and seller.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get-product`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's ASIN, the id in the product link. Use it to follow a price, check a deal or compare products in detail on Amazon.fr. It also returns the product's features, its description and the ids of its other variants. No account is needed.
 
 ## Run it
 

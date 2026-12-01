@@ -1,11 +1,15 @@
 # Add Amazon product to cart
 
-Automatically add Amazon product to cart on amazon.com. Add a product to your Amazon.com shopping cart by ASIN, with an optional quantity. Returns the product's cart line after the add (quantity, price) and the cart's item count and subtotal. Products whose page offers only Buy Now or Pre-order now have no add-to-cart button and fail; use Buy Amazon product now for those.
+Automatically add Amazon product to cart on amazon.com. Add a product to your Amazon.com cart, with a quantity.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/add_to_cart`
-- Updated: 2026-10-31 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill your cart from an agent before you check out. It adds the product to your cart as you, and gives back its cart line and the cart's item count and subtotal. Products that offer only Buy Now or Pre-order fail: use Buy Amazon product now for those. It needs a browser signed in to Amazon.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns asin, line, subtotal, cart_count.
 
 ### Do I need to be logged in to amazon.com?
 
-Yes. It acts as you on amazon.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.com cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.com.
 
 ### Does it change anything on amazon.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.com/add_to_cart, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.com/add_to_cart

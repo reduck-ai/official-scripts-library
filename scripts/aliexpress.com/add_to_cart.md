@@ -1,11 +1,15 @@
 # Add AliExpress product to cart
 
-Automatically add AliExpress product to cart on aliexpress.com. Add an AliExpress product to the cart of this browser from its id or product page link, with an optional sku_id (the variant: color, size) and a quantity from 1 to 10, and return the cart afterwards: each line with its line id, product id, offer id (the sku id), name, seller, quantity, unit price and line price, plus the unit count and the total. Without sku_id, the variant the product page selects is added. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. An unknown product, a product AliExpress does not sell in the browser's region, an unknown or sold-out sku and a link that is not a product page fail with an error.
+Automatically add AliExpress product to cart on aliexpress.com. Add an AliExpress product to the cart and get the full cart with prices and total.
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/add_to_cart`
-- Updated: 2026-11-26 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or link, and optionally a variant and a quantity from 1 to 10. Without a variant, it adds the one the product page selects. It works as a guest: the cart lives in the browser, so items already in it stay and are listed too. Nothing is paid or ordered. An unknown, sold-out or not available product fails with an error. No account is needed.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically get Amazon.it product reviews on amazon.it. Fetch Amazon.it custom
 
 - Site: amazon.it
 - Address: `reduck/amazon.it/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

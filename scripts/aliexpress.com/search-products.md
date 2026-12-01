@@ -1,11 +1,15 @@
 # Search AliExpress products
 
-Automatically search AliExpress products on aliexpress.com. Search AliExpress by free-text query, one page of about 60 results at a time. Returns the total result count, the result type AliExpress gives (normal_result, few_result or zero_result), has_next_page, then for each product its id, title, link, price and struck-through original price with currency, discount, rating, sold-count text, image and whether it is sponsored. When nothing matches, AliExpress shows unrelated top-selling products with result_type few_result; a page past the last one gives an empty list. Prices are in the currency AliExpress picks for the browser. Pass an id or link to Get AliExpress product or Add AliExpress product to cart.
+Automatically search AliExpress products on aliexpress.com. Search AliExpress products and get prices, discounts, ratings and sales counts.
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products on AliExpress. You get one page of about 60 products, with price, original price, discount, rating, sales text, image and a sponsored flag. When nothing matches, AliExpress shows unrelated top sellers, and the answer tells you so. Prices are in the currency AliExpress picks for the browser. No account is needed.
 
 ## Run it
 

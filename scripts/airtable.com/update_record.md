@@ -1,11 +1,15 @@
 # Update an Airtable record
 
-Automatically update an Airtable record on airtable.com. Change field values of one record in an Airtable base and return it as Airtable stored it. Fields you leave out keep their values, a field set to null is emptied, and a field that already holds the value is left alone. Changes text, long text, email, URL, phone, number, currency, percent, checkbox, date and single or multiple select fields. Get record ids from list_records.
+Automatically update an Airtable record on airtable.com. Change field values of one record in an Airtable base and get it back as Airtable stored it.
 
 - Site: airtable.com
 - Address: `reduck/airtable.com/update_record`
-- Updated: 2026-11-19 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Fields you do not give keep their values, and a field set to empty is cleared. It changes text, number, currency, checkbox, date, email, URL, phone and select fields. Get the record id from the list_records script. It changes the record as you. It needs a browser signed in to Airtable.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns id, url, table, fields, changed, verified.
 
 ### Do I need to be logged in to airtable.com?
 
-Yes. It acts as you on airtable.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the airtable.com cookies saved by the Reduck extension.
+Yes. It acts as you on airtable.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for airtable.com.
 
 ### Does it change anything on airtable.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/airtable.com/update_record, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airtable.com/update_record

@@ -1,11 +1,15 @@
 # Check Berlin City Tour ticket availability for a date
 
-Automatically check Berlin City Tour ticket availability for a date on berlin-city-tour.de. Reads the Berlin City Tour shop for one calendar date and returns the bookable timeslots, the per-guest-category prices, and the remaining capacity. The Hop-on Hop-off Classic tour is sold as a day ticket, so a bookable date has a single open timeslot covering the whole day rather than departure times. When the date is not on sale it returns available false with the reason the shop gave and the other dates on sale around it, so the caller can offer an alternative instead of guessing. The offer_hash it returns identifies the date, the slots and the prices it saw; pass it to add_to_cart, which refuses if the shop has changed since.
+Automatically check Berlin City Tour ticket availability for a date on berlin-city-tour.de. Check if Berlin City Tour Hop-on Hop-off tickets are on sale for a date, with prices and remaining places.
 
 - Site: berlin-city-tour.de
 - Address: `reduck/berlin-city-tour.de/check_availability`
-- Updated: 2026-11-17 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+The tour is sold as a day ticket, so a date on sale has one slot for the whole day. You get the price for each guest category and the remaining capacity. When the date is not on sale, you get the reason and the nearby dates that are. Pass the result's offer code to the add_to_cart script, which refuses if the shop changed since. No account is needed.
 
 ## Run it
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/berlin-city-tour.de/check_avai
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/berlin-city-tour.de/check_availability

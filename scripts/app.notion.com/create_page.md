@@ -1,11 +1,15 @@
 # Create a Notion page
 
-Automatically create a Notion page on app.notion.com. Create a Notion page with a title and optional text, then read it back. Put it in your private pages, under another page, or in a database as a new row with property values by name (text, number, select, multi-select, date, checkbox; select options must already exist). Returns the new page's id and link. Get page and database ids from search_pages and their properties from query_database.
+Automatically create a Notion page on app.notion.com. Create a Notion page with a title and text, in your private pages, under a page or as a row of a database.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/create_page`
-- Updated: 2026-11-04 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+For a database row, give the property values by name. It returns the new page's id and link, and reads the page back to confirm it was created. Use it to let an agent save notes, leads or tasks in Notion. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns id, url, text, title, parentId, verified, parentType, properties.
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/create_page, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/create_page

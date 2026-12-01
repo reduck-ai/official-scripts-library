@@ -1,11 +1,15 @@
 # Get Apify actor pricing
 
-Automatically get Apify actor pricing on apify.com. Get the pricing of one Apify Store actor, as its pricing page on apify.com shows it. Takes the actor id (owner/name, e.g. compass/crawler-google-places) or its apify.com URL. Returns the pricing model, then for a pay-per-event actor each chargeable event (title, description, whether it is the primary event or charged once per run) with its price in USD, either one price or one price per Apify plan tier (Free, Starter, Scale, Business, plus the unlisted Platinum and Diamond tiers). A FREE model means the actor itself costs nothing and only Apify platform usage is billed. Also returns the price changes Apify has announced for a later date, if any. Prices are per single event, in USD; the page shows them per 1,000. Fails with a clear message when the actor does not exist or is not public. Anonymous, read-only.
+Automatically get Apify actor pricing on apify.com. Get the pricing of an Apify Store actor: its pricing model and the price of each event in USD.
 
 - Site: apify.com
 - Address: `reduck/apify.com/get_actor_pricing`
-- Updated: 2026-11-16 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to estimate what an actor will cost before you run it. Prices can differ for each Apify plan, and price changes Apify announced are included. Prices are per single event, not per 1,000 as the page shows them. An actor that does not exist or is not public fails. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/apify.com/get_actor_pricing, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/apify.com/get_actor_pricing

@@ -4,7 +4,7 @@ Automatically get Amazon.se product on amazon.se. Fetch one Amazon.se product pa
 
 - Site: amazon.se
 - Address: `reduck/amazon.se/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

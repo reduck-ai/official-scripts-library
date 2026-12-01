@@ -4,7 +4,7 @@ Automatically search Auchan products on auchan.fr. Search the products of the Au
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,11 +25,11 @@ npx @reduck-ai/cli@latest run --script reduck/auchan.fr/search-products
 
 - `url` (string, required)
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `store` (object | null, required): The store this run chose from the postcode, or null when no postcode was given.
 - `total` (integer | null, required): Number of results the site states for the search.
 - `hasMore` (boolean, required): True when a next page has products.
-- `products` (array, required)
 
 ## FAQ
 
@@ -51,7 +51,7 @@ Required: query. Optional: page, postcode.
 
 ### What does it return?
 
-It returns url, page, query, store, total, hasMore, products.
+It returns url, page, items, query, store, total, hasMore.
 
 ### Do I need to be logged in to auchan.fr?
 

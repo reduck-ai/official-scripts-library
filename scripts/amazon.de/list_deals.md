@@ -1,11 +1,15 @@
 # List Amazon.de deals
 
-Automatically list Amazon.de deals on amazon.de. List the deals on Amazon.de's deals page (Angebote, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it (for example "Befristetes Angebot", or a countdown) and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
+Automatically list Amazon.de deals on amazon.de. List the deals on the Amazon.de deals page, 30 at a time, with deal price, list price, discount and end time.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/list_deals`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to watch Amazon.de offers, for example during Black Friday. Each deal comes with its product id, title, link, deal type, rating and brand, and the percent claimed for lightning deals. You can filter by tab, refinement, discount and price when the page offers them. A filter the page does not offer is refused. Tabs and filters change with Amazon events. No account is needed.
 
 ## Run it
 

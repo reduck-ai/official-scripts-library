@@ -1,11 +1,15 @@
 # Get Amazon.ca product reviews
 
-Automatically get Amazon.ca product reviews on amazon.ca. Fetch Amazon.ca customer reviews for a product by ASIN. With a signed-in Amazon session it returns 10 reviews at a time, with sort, star, media, verified-purchase and keyword filters, plus a cursor for the next 10. Without a session it returns the top reviews shown on the product page (one page only, no filters, reviews from other Amazon countries included), says so in the result, and fails with a clear error instead of ignoring a filter or cursor it cannot serve. Returns the product's rating summary and each review's rating, title, text, date, reviewer, country, variation, helpful votes, verified badge, Vine badge, images and videos.
+Automatically get Amazon.ca product reviews on amazon.ca. Get the customer reviews of an Amazon.ca product, with its rating summary.
 
 - Site: amazon.ca
 - Address: `reduck/amazon.ca/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read what buyers say about a product. Each review has its rating, title, text, date, helpful votes and badges. With a browser signed in to Amazon, you get 10 reviews at a time, with filters and more pages. Without an account, you get only the top reviews on the product page.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # HubSpot whoami (signed-in account)
 
-Report which HubSpot account this browser is signed in as: the numeric user id, email, first name and last name. If the browser is not signed in to HubSpot, the run fails with a signed-out error that says to sign in, then retry.
+Check which HubSpot account this browser is signed in to: user id, email, first name and last name.
 
 - Site: app.hubspot.com
 - Address: `reduck/app.hubspot.com/whoami`
-- Updated: 2026-11-18 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other HubSpot scripts. If the browser is signed out, the run fails and asks you to sign in to HubSpot, then retry. It needs a browser signed in to HubSpot.
 
 ## Run it
 
@@ -45,7 +49,7 @@ It returns name, email, userId, evidence, lastName, loggedIn, firstName.
 
 ### Do I need to be logged in to app.hubspot.com?
 
-Yes. It acts as you on app.hubspot.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.hubspot.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.hubspot.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.hubspot.com.
 
 ### Does it change anything on app.hubspot.com, or only read data?
 
@@ -57,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/app.hubspot.com/whoami, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.hubspot.com/whoami

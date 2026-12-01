@@ -1,11 +1,15 @@
 # List Best Buy search filters
 
-Automatically list Best Buy search filters on bestbuy.com. List the filters Best Buy offers for a product search: the sort orders, and every left-column filter for this query (category, sold and shipped by Best Buy, brand, condition, customer rating, price bands, deals, availability and the product's own attributes such as color or connection type), each value with its count and the refinement string Search Best Buy products takes. Filters depend on the query and on the category Best Buy narrows it to, so ask for the search you will run, with the same all_categories.
+Automatically list Best Buy search filters on bestbuy.com. Get the sort orders and filters Best Buy offers for a product search, with a count for each value.
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/list_search_filters`
-- Updated: 2026-11-17 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before a Best Buy search to know which filters you can apply: category, brand, condition, customer rating, price bands, deals, availability and product attributes such as color. Each value comes with the text to pass to the Search Best Buy products script. The filters change with the query, so ask for the same search you will run. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/bestbuy.com/list_search_filter
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/bestbuy.com/list_search_filters

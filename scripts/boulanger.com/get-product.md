@@ -1,11 +1,15 @@
 # Get Boulanger product
 
-Automatically get Boulanger product on boulanger.com. Fetch one Boulanger.com product page by its id (the product reference that Search Boulanger products returns, for example 1204873). Returns title, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, condition, seller, breadcrumb, images, description and the technical characteristics. An unknown id fails with an error that says so.
+Automatically get Boulanger product on boulanger.com. Get the details of one Boulanger product: price, list price, rating, availability, seller and technical specs.
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product reference from the Search Boulanger products script. You also get the brand, barcode, condition, images and description. Prices are in euros. An unknown id fails with a clear message. No account is needed.
 
 ## Run it
 

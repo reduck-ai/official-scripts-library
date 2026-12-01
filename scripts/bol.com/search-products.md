@@ -4,7 +4,7 @@ Automatically search bol.com products on bol.com. Search bol.com (Netherlands, D
 
 - Site: bol.com
 - Address: `reduck/bol.com/search-products`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,9 +24,9 @@ npx @reduck-ai/cli@latest run --script reduck/bol.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `max_page` (integer | null, required)
-- `products` (array, required)
 - `categories` (array, required)
 - `has_next_page` (boolean, required)
 
@@ -50,7 +50,7 @@ Required: query. Optional: page, category_id.
 
 ### What does it return?
 
-It returns page, query, max_page, products, categories, has_next_page.
+It returns page, items, query, max_page, categories, has_next_page.
 
 ### Do I need to be logged in to bol.com?
 

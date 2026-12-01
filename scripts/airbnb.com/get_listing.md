@@ -1,11 +1,15 @@
 # Get Airbnb listing
 
-Automatically get Airbnb listing on airbnb.com. Get one Airbnb listing by room id: name, property and room type, capacity, ratings and per-category ratings, host, photos, description, sleeping arrangement, amenities (with the ones not included), things to know (house rules, safety, cancellation summary), location, and the 12-month availability calendar, every day with its available flag and minimum stay. With checkin and checkout it also returns the booking quote for those dates and guests (price lines and total, or available false with Airbnb's reason) and the cancellation policy's refund milestones. Airbnb opens calendars about 12 months ahead; dates beyond that fail with an error that says so. Prices are in the currency you ask for (USD by default). A listing that does not exist or was removed fails with an error that says so.
+Automatically get Airbnb listing on airbnb.com. Get one Airbnb listing in full: ratings, host, photos, amenities, rules, and the availability for the next 12 months.
 
 - Site: airbnb.com
 - Address: `reduck/airbnb.com/get_listing`
-- Updated: 2026-11-26 (v18)
+- Updated: 2026-11-30 (v18)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the listing's room id. With check-in and check-out dates, you also get the price for those dates and guests, and the cancellation refund dates. Use it to compare listings or follow when one becomes available. Prices are in the currency you choose. No account is needed.
 
 ## Run it
 

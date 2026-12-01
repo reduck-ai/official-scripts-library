@@ -1,11 +1,15 @@
 # Read a Notion page
 
-Automatically read a Notion page on app.notion.com. Read a Notion page the signed-in account can open: its title, its text, and its content in order as blocks (headings, paragraphs, to-dos with their state, list items, toggles, quotes, callouts, code, links to sub-pages and databases), nested blocks with their depth. Takes a page link or id; get ids from search_pages.
+Automatically read a Notion page on app.notion.com. Read a Notion page: its title, its text and its blocks in order.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/get_page`
-- Updated: 2026-11-19 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to give an agent the content of a page you can open. You get headings, paragraphs, to-dos with their state, lists, toggles, quotes, callouts, code and links to sub-pages and databases, with the depth of nested blocks. Give a page link or id; the search_pages script finds ids. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns id, url, text, title, blocks, lastEditedTime.
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/get_page, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/get_page

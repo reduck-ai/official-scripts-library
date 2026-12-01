@@ -1,11 +1,15 @@
 # Download Amazon.fr invoice
 
-Automatically download Amazon.fr invoice on amazon.fr. Download one invoice PDF of an Amazon.fr order, by order number and invoice number (1 for the first invoice, as List Amazon.fr order invoices numbers them; an order shipped in parts or by several sellers can have several). Returns the saved file. Fails when the order has no invoice yet, or fewer invoices than the number asked.
+Automatically download Amazon.fr invoice on amazon.fr. Download the PDF invoice of an Amazon.fr order.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/download_invoice`
-- Updated: 2026-11-16 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect invoices for your accounts. Give it the order number and the invoice number: an order shipped in parts or by several sellers can have several invoices. It fails when the order has no invoice yet. It needs a browser signed in to Amazon.fr.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns url, path, filename, order_id, size_bytes, invoice_count, invoice_num
 
 ### Do I need to be logged in to amazon.fr?
 
-Yes. It acts as you on amazon.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.fr cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.fr.
 
 ### Does it change anything on amazon.fr, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.fr/download_invoice, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.fr/download_invoice

@@ -1,11 +1,15 @@
 # Search Amazon.ca products
 
-Automatically search Amazon.ca products on amazon.ca. Search Amazon.ca by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: Canadian dollars unless the browser prefers another. Pinned to a Canadian postal code.
+Automatically search Amazon.ca products on amazon.ca. Search Amazon.ca products with Amazon's own filters, and get one page of results with prices and ratings.
 
 - Site: amazon.ca
 - Address: `reduck/amazon.ca/search-products`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products or to find deals. You can filter by department, sort order and price range. Each result has its product id, title, link, price, list price, rating, review count, sponsored flag, deal and badges. Prices are in Canadian dollars unless the browser prefers another currency. No account is needed.
 
 ## Run it
 

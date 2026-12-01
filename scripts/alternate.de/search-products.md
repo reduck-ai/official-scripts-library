@@ -4,7 +4,7 @@ Automatically search Alternate products on alternate.de. Search products on Alte
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -23,9 +23,9 @@ npx @reduck-ai/cli@latest run --script reduck/alternate.de/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `total` (integer | null, required): The number of results Alternate gives for the search.
-- `products` (array, required)
 - `lastResult` (integer | null, required)
 - `firstResult` (integer | null, required): The position of the first result of this page, from 1.
 - `redirectUrl` (string | null, required): The page the site opened instead of a result list, when it sent the search elsewhere.
@@ -50,7 +50,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, query, total, products, lastResult, firstResult, redirectUrl.
+It returns page, items, query, total, lastResult, firstResult, redirectUrl.
 
 ### Do I need to be logged in to alternate.de?
 

@@ -1,11 +1,15 @@
 # Get Best Buy product
 
-Automatically get Best Buy product on bestbuy.com. Fetch one Best Buy (US) product page by SKU: title, link, main image and all images, brand, model, UPC, category, description, price, regular price, savings, condition, seller (Best Buy or the Marketplace seller's name), rating, review count, specifications, whether it can be added to the cart, the shipping options and delivery dates to a US ZIP code, and the other offers of the same product (other sellers and conditions, each with its own SKU, price and seller), which can be cheaper. A product Best Buy no longer sells comes back with status inactive and no price. An unknown SKU fails with an error that says so.
+Automatically get Best Buy product on bestbuy.com. Get one Best Buy (US) product in full: price, savings, specifications, rating, delivery options and other offers.
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/get-product`
-- Updated: 2026-11-28 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's SKU. Besides the main offer, you get the other offers of the same product from other sellers or in other conditions, which can be cheaper. Delivery dates are for the US ZIP code you choose. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get Amazon product offers from all sellers
 
-Automatically get Amazon product offers from all sellers on amazon.com. See every seller offering an Amazon product, not just the one that won the buy box. Returns one page of Amazon's offer list (10 offers a page; page 1 also carries the buy-box offer), the total number of offers Amazon counts, and whether there is a next page. For each offer you get the price, item condition, seller name and id, seller rating and rating count, where the item ships from, and the delivery estimate. Prices, availability and delivery dates are pinned to a US ZIP code you choose. A seller can appear more than once when they list the same item under different conditions. A page past the last one returns no offers.
+Automatically get Amazon product offers from all sellers on amazon.com. See every seller that offers an Amazon product, with their price, condition, rating and delivery estimate.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get-product-offers`
-- Updated: 2026-11-25 (v12)
+- Updated: 2026-11-30 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Amazon shows one seller in the buy box; this lists all the others too, 10 offers per page, with the total number of offers. Use it to find the cheapest seller or to watch who sells a product. Prices and delivery dates are for the US ZIP code you choose. No account is needed.
 
 ## Run it
 

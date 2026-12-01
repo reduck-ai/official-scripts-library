@@ -1,11 +1,15 @@
 # Get Alibaba.com product
 
-Automatically get Alibaba.com product on alibaba.com. Read one Alibaba.com product page by product id or product link: title, price tiers (quantity range and unit price), price range, display currency, minimum order quantity and unit, whether it can go in the cart, the variant attributes and every variant with its variant id, price and stock, the supplier (name, company id, country, years on Alibaba.com, verified mark, response time, on-time delivery rate, rating, business type, store link), the shipping options to the browser's ship-to country (method, fee, delivery time), images, key attributes, category path, rating, review count and sold text. Prices are in the display currency that Alibaba.com sets for the browser. A product that does not exist or is no longer on sale fails with an error that says so. Products that only take a quote request have no shipping options and can_add_to_cart false.
+Automatically get Alibaba.com product on alibaba.com. Get one Alibaba.com product page: price tiers, minimum order, variants, supplier details and shipping options.
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to evaluate a product and its supplier before you order or ask for a quote. You get the price for each quantity range, the minimum order, every variant with its price and stock, the supplier's details and ratings, and the shipping options to your country. Prices are in the currency Alibaba.com sets for the browser. Products that only take a quote request have no shipping options. No account is needed.
 
 ## Run it
 

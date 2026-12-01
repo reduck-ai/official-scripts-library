@@ -1,11 +1,15 @@
 # Notion whoami (signed-in account)
 
-Report which Notion account this browser is signed in as: the user id, email and name, the current workspace, and every workspace the account belongs to (id and name). Fails with a signed-out error when no Notion account is signed in, so it can be used to check a session before running other Notion scripts.
+Check which Notion account this browser is signed in to, and list its workspaces.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Notion scripts. You get the user id, email, name, the current workspace and every workspace of the account. If the browser is signed out, the run fails and asks you to sign in to Notion.
 
 ## Run it
 
@@ -46,7 +50,7 @@ It returns name, email, userId, evidence, loggedIn, workspace, workspaces, curre
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -58,6 +62,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/whoami, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/whoami

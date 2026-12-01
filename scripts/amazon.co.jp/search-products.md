@@ -1,11 +1,15 @@
 # Search Amazon.co.jp products
 
-Automatically search Amazon.co.jp products on amazon.co.jp. Search Amazon.co.jp by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: Japanese yen unless the browser prefers another. Pinned to a Japanese postcode.
+Automatically search Amazon.co.jp products on amazon.co.jp. Search Amazon.co.jp and get one page of products with prices, ratings and deals.
 
 - Site: amazon.co.jp
 - Address: `reduck/amazon.co.jp/search-products`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products on the Japanese Amazon store, with Amazon's own filters: department, sort order, price range and refinements. For each product you get its id, title, link, price, list price, rating, review count, image, deal and badges such as Amazon's Choice. Prices are in yen unless the browser prefers another currency. No account is needed.
 
 ## Run it
 

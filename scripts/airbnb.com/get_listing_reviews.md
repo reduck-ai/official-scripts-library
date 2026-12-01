@@ -1,11 +1,15 @@
 # Get Airbnb listing reviews
 
-Automatically get Airbnb listing reviews on airbnb.com. Read the guest reviews of one Airbnb listing by room id, one page of up to 24 at a time, in an order the reviews panel offers: most relevant, most recent, highest rated or lowest rated. Each review gives the guest's first name, the line under the name (their home town, or how long they have been on Airbnb), the star rating, the date, the trip type Airbnb highlights (for example "Stayed with kids"), the text in its original language, Airbnb's English translation when the review is in another language, and the host's response. Also returns the total number of reviews and the topics guests mention most, with their counts. Lowest rated first is the quickest way to see a listing's complaints. A page after the last review returns an empty list, and a listing with no reviews yet returns an empty list with a total of 0. A listing that does not exist or was removed fails with an error that says so.
+Automatically get Airbnb listing reviews on airbnb.com. Read the guest reviews of an Airbnb listing, with the rating, date, text and the host's response.
 
 - Site: airbnb.com
 - Address: `reduck/airbnb.com/get_listing_reviews`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the listing's room id, and sort by most relevant, most recent, highest or lowest rated. Lowest rated first is the quickest way to see a listing's problems. Reviews in other languages also come translated into English. You also get the topics guests mention most. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/airbnb.com/get_listing_reviews
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airbnb.com/get_listing_reviews

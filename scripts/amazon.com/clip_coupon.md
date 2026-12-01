@@ -1,11 +1,15 @@
 # Clip Amazon coupon
 
-Clip the coupon shown on an Amazon.com product page, by ASIN, on a signed-in browser: it ticks the coupon box next to the price, so the saving applies at checkout. Returns the coupon as the page shows it after the clip (for example "$3.70 coupon applied") and whether it was already clipped. A product whose page shows no coupon fails with an error that says so. Clipping orders nothing and spends nothing.
+Clip the coupon shown on an Amazon.com product page, so the saving applies at checkout.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/clip_coupon`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id. It ticks the coupon box as you and returns the coupon as the page shows it, and tells you if it was already clipped. A product with no coupon fails with an error. Clipping orders nothing and spends nothing. It needs a browser signed in to Amazon.
 
 ## Run it
 

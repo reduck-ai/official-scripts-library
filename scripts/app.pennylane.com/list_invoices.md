@@ -1,11 +1,15 @@
 # List Pennylane supplier invoices
 
-Automatically list Pennylane supplier invoices on app.pennylane.com. Lists a Pennylane company's supplier invoices, one tab and one page at a time, in the order the page shows them (newest added first). Tabs are all, inbox, to pay, paid, to approve, in dispute, and archived for the archived invoices; search narrows the list by invoice number, as the page's search box does. Returns each invoice's id, label, supplier, invoice number, date, creation date, deadline, amount in the invoice currency and in euros, invoice and payment status, and paid flag, plus paging totals (use hasNextPage to ask for the next page). An account that only sees its own invoices gets that single list without tabs or search. Requires companyId, the number in the app URL at /companies/<id>/. Fails with a sign-in error when the browser is not signed in to Pennylane.
+Automatically list Pennylane supplier invoices on app.pennylane.com. List the supplier invoices of a Pennylane company, with amounts, deadlines and payment status.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/list_invoices`
-- Updated: 2026-10-29 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the bills to pay or to export them to another tool. You can choose a tab such as inbox, to pay or paid, and search by invoice number. You get one page at a time, with each invoice's supplier, number, dates, amounts and status. You must give the company's id from the app link. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns view, invoices, pagination.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/list_invoice
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/list_invoices

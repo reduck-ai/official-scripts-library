@@ -1,11 +1,15 @@
 # Search Booking.com stays near a location
 
-Automatically search Booking.com stays near a location on booking.com. Search Booking.com stays (hotels, apartments...) sorted by distance from a free-text location (address, landmark, city, hotel name), returning rating, distance, price and cancellation info per result.
+Automatically search Booking.com stays near a location on booking.com. Search Booking.com stays near an address or a landmark, with distance, rating, price and cancellation terms.
 
 - Site: booking.com
 - Address: `reduck/booking.com/search_stays_near_location`
-- Updated: 2026-11-29 (v14)
+- Updated: 2026-11-30 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+Type any place: an address, a landmark, a city or a hotel name. Results are sorted by distance from it. Use it to find where to stay near a venue or an office. No account is needed.
 
 ## Run it
 

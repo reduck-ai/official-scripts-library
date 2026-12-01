@@ -1,11 +1,15 @@
 # List Amazon.fr deals
 
-Automatically list Amazon.fr deals on amazon.fr. List the deals on Amazon.fr's deals page (offres du jour, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it (for example "Offre Black Friday", or a countdown) and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
+Automatically list Amazon.fr deals on amazon.fr. List the deals on the Amazon.fr deals page, 30 at a time, with deal price, list price, discount and end time.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/list_deals`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to watch Amazon.fr offers, for example during Black Friday. Each deal comes with its product id, title, link, deal type, rating and brand, and the percent claimed for lightning deals. You can filter by tab, refinement, discount and price when the page offers them. A filter the page does not offer is refused. Tabs and filters change with Amazon events. No account is needed.
 
 ## Run it
 

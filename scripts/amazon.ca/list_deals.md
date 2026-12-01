@@ -1,11 +1,15 @@
 # List Amazon.ca deals
 
-Automatically list Amazon.ca deals on amazon.ca. List the deals on Amazon.ca's deals page (Today's Deals, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
+Automatically list Amazon.ca deals on amazon.ca. Get the deals on the Amazon.ca deals page, 30 at a time, with deal price, list price, discount and end time.
 
 - Site: amazon.ca
 - Address: `reduck/amazon.ca/list_deals`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to watch Today's Deals or Black Friday offers. You can pick a tab, the page's filters, a discount range and a price range when the page offers them. A filter that the page does not offer is refused. Tabs and filters change with Amazon's events. No account is needed.
 
 ## Run it
 

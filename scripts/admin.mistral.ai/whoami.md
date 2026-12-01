@@ -1,11 +1,15 @@
 # Mistral Admin whoami (signed-in account)
 
-Report which Mistral account the Mistral admin console is signed in as in this browser: account id, email and name. When the browser is signed out, it fails with a sign-in error that says to sign in and retry.
+Check which Mistral account the Mistral admin console uses in this browser: id, email and name.
 
 - Site: admin.mistral.ai
 - Address: `reduck/admin.mistral.ai/whoami`
-- Updated: 2026-11-18 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Mistral admin scripts. If the browser is signed out, the run fails and asks you to sign in and try again. It needs a browser signed in to the Mistral admin console.
 
 ## Run it
 
@@ -44,7 +48,7 @@ It returns id, name, email, userId, evidence, loggedIn.
 
 ### Do I need to be logged in to admin.mistral.ai?
 
-Yes. It acts as you on admin.mistral.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.mistral.ai cookies saved by the Reduck extension.
+Yes. It acts as you on admin.mistral.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.mistral.ai.
 
 ### Does it change anything on admin.mistral.ai, or only read data?
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.mistral.ai/whoami, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.mistral.ai/whoami

@@ -4,7 +4,7 @@ Automatically search Bed Bath & Beyond products on bedbathandbeyond.com. Search 
 
 - Site: bedbathandbeyond.com
 - Address: `reduck/bedbathandbeyond.com/search-products`
-- Updated: 2026-11-26 (v2)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

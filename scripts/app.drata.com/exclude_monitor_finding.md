@@ -1,11 +1,15 @@
 # Exclude a Drata monitoring finding
 
-Automatically exclude a Drata monitoring finding on app.drata.com. Exclude one failing resource (a repository, a person, a cloud resource) from a Drata monitoring test, with the written justification Drata shows auditors in its audit packages. Give the test page URL, the resource exactly as listed in the test's findings, and the reason. Needs a Drata session. It changes your compliance results, and undoing it is done from the test's Exclusions tab.
+Automatically exclude a Drata monitoring finding on app.drata.com. Exclude one failing resource from a Drata monitoring test, with the reason auditors will see.
 
 - Site: app.drata.com
 - Address: `reduck/app.drata.com/exclude_monitor_finding`
-- Updated: 2026-11-20 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the test page, the resource as the test lists it, and your reason. It changes your compliance results; you can undo it from the test's Exclusions tab. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns reason, status, testId, resourceName, verifiedOnPage.
 
 ### Do I need to be logged in to app.drata.com?
 
-Yes. It acts as you on app.drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.drata.com.
 
 ### Does it change anything on app.drata.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/app.drata.com/exclude_monitor_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.drata.com/exclude_monitor_finding

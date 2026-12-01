@@ -1,11 +1,15 @@
 # 99designs whoami (signed-in account)
 
-Report which 99designs account this browser is signed in as: the user id, display name, full name, whether it is a designer (and level), how it signs in (e.g. a Vista account) and which country site 99designs opened. 99designs does not render the account email. Being signed out is reported as a normal answer (loggedIn false), not an error, so it can be used to check a session before running other 99designs scripts.
+Check which 99designs account this browser is signed in to: user id, names and designer level.
 
 - Site: 99designs.com
 - Address: `reduck/99designs.com/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other 99designs scripts. You also get how the account signs in and which country site opened. 99designs does not show the account email, so it is not in the result. If the browser is signed out, the answer says so and the run does not fail.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns site, email, userId, evidence, fullName, loggedIn, authMethod, isDesi
 
 ### Do I need to be logged in to 99designs.com?
 
-Yes. It acts as you on 99designs.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the 99designs.com cookies saved by the Reduck extension.
+Yes. It acts as you on 99designs.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for 99designs.com.
 
 ### Does it change anything on 99designs.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/99designs.com/whoami, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/99designs.com/whoami

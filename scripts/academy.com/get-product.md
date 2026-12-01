@@ -1,11 +1,15 @@
 # Get Academy product
 
-Automatically get Academy product on academy.com. Read one Academy Sports + Outdoors product page from its link or the product name in its link: part number, name, brand, breadcrumb, price range in US dollars, rating and review count, description, features, specifications, and every variant (color, size, volume) with its sku, price, regular price, savings, image, badge and online stock (status and quantity, as the site states them). A product the site does not know fails with an error that says so. Works on a managed browser without a proxy.
+Automatically get Academy product on academy.com. Get an Academy Sports + Outdoors product: price, rating, description, specifications and the stock of each variant.
 
 - Site: academy.com
 - Address: `reduck/academy.com/get-product`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price or stock of a product. Give it the product link or the product name in its link. Each variant (color, size) comes with its price, regular price and online stock. An unknown product fails with an error. No account is needed.
 
 ## Run it
 

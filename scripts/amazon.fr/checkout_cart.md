@@ -1,11 +1,15 @@
 # Check out Amazon.fr cart
 
-Automatically check out Amazon.fr cart on amazon.fr. Check out your Amazon.fr shopping cart in two steps: review the checkout, then order exactly what you reviewed. It checks out the selected cart items with the account's default delivery address, payment method and delivery option, or with the address, card (payment) and delivery_option you pass. With place_order false (the default) it orders nothing and returns the whole checkout: recipient, delivery address, payment method, each item with its ASIN, quantity and price, the delivery options, the order summary, and a review_hash. To order, run it again with place_order true, that review_hash and the same choices: it opens the checkout again and orders only if the recipient, address, payment method, items, selected delivery options and total are still the same. If one changed, it orders nothing and fails with the checkout as it is now, so you can check it and pass its new review_hash. Returns the order number(s), which Cancel Amazon order takes. Fails on an empty cart.
+Automatically check out Amazon.fr cart on amazon.fr. Review the checkout of your Amazon.fr cart, then place the order for exactly what you reviewed.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/checkout_cart`
-- Updated: 2026-11-02 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+By default it orders nothing: it shows the delivery address, payment method, items, delivery options and total. Run it again with ordering on and the review code to place the order as you, with real payment. It orders only if the checkout did not change since your review. It returns the order numbers, for the Cancel Amazon order script. It needs a browser signed in to Amazon.fr.
 
 ## Run it
 
@@ -63,7 +67,7 @@ It returns url, stage, groups, totals, address, payment, order_ids, recipient, o
 
 ### Do I need to be logged in to amazon.fr?
 
-Yes. It acts as you on amazon.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.fr cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.fr.
 
 ### Does it change anything on amazon.fr, or only read data?
 
@@ -75,6 +79,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.fr/checkout_cart, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.fr/checkout_cart

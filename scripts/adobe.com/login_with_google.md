@@ -1,11 +1,15 @@
 # Adobe login (Google SSO)
 
-Sign in to Adobe with Continue with Google, picking the given Google account (or the first one listed). Returns the Adobe account email as Adobe's profile shows it, and returns straight away when already signed in. Needs a browser already signed in to Google. Never creates an account: a Google account with no Adobe account, a Google identity check, or Adobe signed in as another account stop the run with what to do.
+Sign in to Adobe with your Google account and get the Adobe account email.
 
 - Site: adobe.com
 - Address: `reduck/adobe.com/login_with_google`
-- Updated: 2026-10-28 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Adobe scripts. You can give the Google account to pick. It never creates an account: if there is no Adobe account for that Google account, the run stops and tells you what to do. It needs a browser already signed in to Google.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/adobe.com/login_with_google, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/adobe.com/login_with_google

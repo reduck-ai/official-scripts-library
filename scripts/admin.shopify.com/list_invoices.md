@@ -1,11 +1,15 @@
 # Shopify: list invoices
 
-Automatically list invoices on admin.shopify.com. List a Shopify store's billing invoices — number, date, type, status, amount and invoiceUrl — for the store the signed-in account lands on. Metadata only: feed a row's invoiceUrl to admin.shopify.com/download_invoice to fetch that invoice's PDF. A store that has never been invoiced returns an empty list. Deactivated stores still return their full invoice list, even when their PDFs are unavailable.
+Automatically list invoices on admin.shopify.com. Get the billing invoices of your Shopify store, with a link to each one.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/list_invoices`
-- Updated: 2026-10-28 (v14)
+- Updated: 2026-12-01 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect Shopify invoices for your accounting. Each invoice has its number, date, type, status and amount. To get a PDF, give an invoice's link to the download_invoice script. A store with no invoices gives an empty list. It needs a browser signed in to Shopify.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns store, invoices.
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/list_invoice
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/list_invoices

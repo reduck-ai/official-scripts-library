@@ -1,11 +1,15 @@
 # Get an Amazon deal
 
-Automatically get an Amazon deal on amazon.com. Get one Amazon.com deal by its id (deal_id from List Amazon deals or Get Amazon product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, title, URL, image, deal price, list price, rating and review count. A deal that has ended or does not exist is refused with a message that says so.
+Automatically get an Amazon deal on amazon.com. Get an Amazon.com deal by its id: type, discount, end time, percent claimed and every product it covers with its deal price.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get_deal`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a deal before it ends. Get the deal id from the List Amazon deals or Get Amazon product script. A deal that has ended or does not exist gives an error. No account is needed.
 
 ## Run it
 

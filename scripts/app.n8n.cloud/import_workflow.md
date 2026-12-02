@@ -1,11 +1,15 @@
 # Import a workflow into n8n Cloud
 
-Import a workflow (the JSON n8n exports) into an n8n Cloud instance as the signed-in user, as the editor does when you import a workflow from a file: n8n saves it as a new, unpublished workflow in the user's personal project, with the name the JSON gives. Returns the new workflow's id, url and name, how many nodes n8n saved, how many it skipped (a node with no type), and the node types the instance does not have installed (such nodes are saved but cannot run until their package is installed). Credentials are not part of an export, so nodes that need one must be set up in the editor. An instance that does not exist fails with a clear message.
+Import a workflow from its exported JSON into your n8n Cloud instance, as a new unpublished workflow.
 
 - Site: app.n8n.cloud
 - Address: `reduck/app.n8n.cloud/import_workflow`
-- Updated: 2026-11-06 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to copy a workflow into n8n without the editor. You get the new workflow's link, the number of nodes saved and skipped, and the node types that your instance does not have. Credentials are not part of an export, so you must set them up in the editor. It creates the workflow as you, in your personal project. It needs a browser signed in to n8n Cloud.
 
 ## Run it
 
@@ -45,7 +49,7 @@ It returns id, url, name, nodeCount, skippedNodes, notInstalledTypes.
 
 ### Do I need to be logged in to app.n8n.cloud?
 
-Yes. It acts as you on app.n8n.cloud: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.n8n.cloud cookies saved by the Reduck extension.
+Yes. It acts as you on app.n8n.cloud: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.n8n.cloud.
 
 ### Does it change anything on app.n8n.cloud, or only read data?
 
@@ -57,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/app.n8n.cloud/import_workflow,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.n8n.cloud/import_workflow

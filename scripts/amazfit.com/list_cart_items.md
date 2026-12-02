@@ -1,11 +1,15 @@
 # List Amazfit cart items
 
-Automatically list Amazfit cart items on amazfit.com. List the items in the Amazfit US (us.amazfit.com) shopping cart of this browser: for each line its line id, product and variant ids, handle, name, variant, SKU, quantity, unit price, line price and struck-through price in US dollars, link, image and a review_hash (pass it to Remove from Amazfit cart), plus the item count and subtotal. It is the browser's guest cart: no sign-in. An empty cart gives an empty list.
+Automatically list Amazfit cart items on amazfit.com. See what is in your Amazfit US cart, with prices in US dollars and the subtotal.
 
 - Site: amazfit.com
 - Address: `reduck/amazfit.com/list_cart_items`
-- Updated: 2026-11-30 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a cart before you buy or remove an item. Each line gives the product, variant, SKU, quantity, prices, link and image, and a key for the Remove from Amazfit cart script. An empty cart gives an empty list. No account is needed: it reads the guest cart of the browser.
 
 ## Run it
 

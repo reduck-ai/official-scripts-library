@@ -1,11 +1,15 @@
 # Place Amazon order from checkout
 
-Order your Amazon.com cart as you reviewed it, and get the order number(s), to track the order or cancel it. Takes the review_hash from Get Amazon checkout information or Check out Amazon cart, and the same address, payment and delivery_option you reviewed with. It opens the cart's checkout again, applies those choices, and orders only if it still has the same recipient, address, payment method, items, selected delivery options and total. If one changed, it orders nothing and fails with the checkout as it is now, so you can check it and pass its new review_hash. Returns the order number(s) from Your Orders, the checkout it ordered, and whether the card issuer asked for a payment verification (for example in the bank app). This spends money.
+Order your reviewed Amazon.com cart and get the order numbers.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/place_order`
-- Updated: 2026-11-02 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+This spends money: it places the order and pays with the payment method you reviewed. Use it after Get Amazon checkout information or Check out Amazon cart, with the same address, payment and delivery option. If the recipient, address, payment, items, delivery or total changed, it orders nothing and returns the new checkout to review. It needs a browser signed in to Amazon.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns groups, totals, address, payment, order_ids, recipient, order_total, 
 
 ### Do I need to be logged in to amazon.com?
 
-Yes. It acts as you on amazon.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.com cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.com.
 
 ### Does it change anything on amazon.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.com/place_order, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.com/place_order

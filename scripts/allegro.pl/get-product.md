@@ -1,11 +1,15 @@
 # Get Allegro product
 
-Automatically get Allegro product on allegro.pl. Fetch one Allegro (allegro.pl) offer by its offer number (the product_id of Search Allegro products) or by its allegro.pl link. Returns title, price, list_price, currency, rating, rating_count, review_count, availability, condition, available_quantity, brand, gtin, seller (login, id, super seller, positive feedback), catalog_product_id, category_path, image_url and images, parameters and description. Prices are in Polish zloty (PLN); list_price is the struck-through reference price Allegro shows next to a discount. Text is in Polish. An unknown or ended offer fails with an error that says so.
+Automatically get Allegro product on allegro.pl. Get one Allegro offer with its price in zloty, seller, condition, stock, parameters and description.
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the offer number from Search Allegro products, or an allegro.pl link. The text is in Polish. An unknown or ended offer fails with an error that says so. No account is needed.
 
 ## Run it
 

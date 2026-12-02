@@ -1,11 +1,15 @@
 # Get About You product
 
-Automatically get About You product on aboutyou.de. Get one product of the About You Germany store (aboutyou.de) from its product id or its link: name, brand, category, description, and every variant (one colour in one size) with its variant id, price and old price in euros, stock state, seller, barcode and image. A product id or link that About You does not know gives an error that tells you to check it.
+Automatically get About You product on aboutyou.de. Get the details of one About You Germany product, with each colour and size, its price in euros and its stock.
 
 - Site: aboutyou.de
 - Address: `reduck/aboutyou.de/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or link. You get the name, brand, category, description and every variant with its price, old price, stock state, seller and image. An unknown product gives an error. No account is needed.
 
 ## Run it
 

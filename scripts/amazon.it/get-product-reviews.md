@@ -1,11 +1,15 @@
 # Get Amazon.it product reviews
 
-Automatically get Amazon.it product reviews on amazon.it. Fetch Amazon.it customer reviews for a product by ASIN. With a signed-in Amazon session it returns 10 reviews at a time, with sort, star, media, verified-purchase and keyword filters, plus a cursor for the next 10. Without a session it returns the top reviews shown on the product page (one page only, no filters, reviews from other Amazon countries included), says so in the result, and fails with a clear error instead of ignoring a filter or cursor it cannot serve. Returns the product's rating summary and each review's rating, title, text, date, reviewer, country, variation, helpful votes, verified badge, Vine badge, images and videos.
+Automatically get Amazon.it product reviews on amazon.it. Get the customer reviews of an Amazon.it product, with the rating summary and each review's text and stars.
 
 - Site: amazon.it
 - Address: `reduck/amazon.it/get-product-reviews`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read what buyers say about a product before you buy or sell it. Each review has its rating, title, text, date, reviewer, verified badge, images and videos. No account is needed for the top reviews. With a browser signed in to Amazon, you can filter, sort and read more reviews, 10 at a time.
 
 ## Run it
 

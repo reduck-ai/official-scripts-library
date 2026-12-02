@@ -1,11 +1,15 @@
 # Get an Amazon.com.tr deal
 
-Automatically get an Amazon.com.tr deal on amazon.com.tr. Read one deal on Amazon.com.tr by its deal id (the 8-character id in an amazon.com.tr/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, title, URL, image, deal price and list price with their labels, rating, review count and brand. A deal that Amazon shows no product for is refused.
+Automatically get an Amazon.com.tr deal on amazon.com.tr. Get one Amazon.com.tr deal with its discount, end time and every product in it with prices.
 
 - Site: amazon.com.tr
 - Address: `reduck/amazon.com.tr/get_deal`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the deal id from a deal link or from the list_deals script. You get the deal's type, state, discount badge, end time and percent claimed, and each product with its price, list price, rating and brand. A deal with no product shown is refused. No account is needed.
 
 ## Run it
 

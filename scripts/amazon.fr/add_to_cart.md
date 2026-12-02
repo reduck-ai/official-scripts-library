@@ -1,11 +1,15 @@
 # Add Amazon.fr product to cart
 
-Automatically add Amazon.fr product to cart on amazon.fr. Add a product to your Amazon.fr shopping cart by ASIN, with an optional quantity. Returns the product's cart line after the add (quantity, price) and the cart's item count and subtotal. Products whose page offers only Buy Now or Pre-order now have no add-to-cart button and fail; use Buy Amazon product now for those.
+Automatically add Amazon.fr product to cart on amazon.fr. Add a product to your Amazon.fr cart and see its cart line and the cart subtotal.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/add_to_cart`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a cart before you check out yourself. Give it the product's id and an optional quantity. It adds the product as you. Products that offer only Buy Now or Pre-order cannot be added; use Buy Amazon product now for those. It needs a browser signed in to Amazon.fr.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns asin, line, subtotal, cart_count.
 
 ### Do I need to be logged in to amazon.fr?
 
-Yes. It acts as you on amazon.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.fr cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.fr.
 
 ### Does it change anything on amazon.fr, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.fr/add_to_cart, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.fr/add_to_cart

@@ -1,11 +1,15 @@
 # Get an Amazon.es deal
 
-Automatically get an Amazon.es deal on amazon.es. Get one Amazon.es deal by its id (deal_id from List Amazon.es deals or Get Amazon.es product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, title, URL, image, deal price and list price, rating and review count. A deal that has ended or does not exist is refused with a message that says so.
+Automatically get an Amazon.es deal on amazon.es. Get one Amazon.es deal with its type, discount, end time and every product it covers.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get_deal`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a deal id from List Amazon.es deals or Get Amazon.es product. For each product you get the title, link, deal price, list price, rating and review count. Lightning deals also show the percent claimed. A deal that has ended or does not exist is refused with a message. No account is needed.
 
 ## Run it
 

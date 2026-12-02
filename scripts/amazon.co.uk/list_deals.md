@@ -1,11 +1,15 @@
 # List Amazon.co.uk deals
 
-Automatically list Amazon.co.uk deals on amazon.co.uk. List the deals on Amazon.co.uk's deals page (Today's Deals, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it (for example "Early Black Friday", or a countdown) and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
+Automatically list Amazon.co.uk deals on amazon.co.uk. Get the deals on Amazon.co.uk's deals page, 30 at a time, with deal price, list price, discount and end time.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/list_deals`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow Today's Deals or Black Friday offers on Amazon.co.uk. Each deal comes with its title, link, image, deal type, rating and brand, and the percent claimed for lightning deals. You can filter by tab, refinements, discount range and price range when the page offers them. A filter the page does not offer is refused. No account is needed.
 
 ## Run it
 

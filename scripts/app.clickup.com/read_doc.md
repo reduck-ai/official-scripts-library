@@ -1,11 +1,15 @@
 # Read a ClickUp Doc
 
-Automatically read a ClickUp Doc on app.clickup.com. Returns the full text of a ClickUp Doc, page by page, including subpages and where each one sits in the page tree. Accepts the doc's link or its id.
+Automatically read a ClickUp Doc on app.clickup.com. Get the full text of a ClickUp Doc, page by page, with its subpages.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/read_doc`
-- Updated: 2026-10-23 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to summarize a Doc, search it or copy it somewhere else. Give the Doc's link or its id. You also get where each page sits in the page tree. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns url, docId, pages, docName, pageCount, accountUsed, workspaceId, arch
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/read_doc, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/read_doc

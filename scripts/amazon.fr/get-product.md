@@ -4,7 +4,7 @@ Automatically get Amazon.fr product on amazon.fr. Get the details of one Amazon.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get-product`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.fr/get-product
 - `title` (string | null, required)
 - `badges` (array, required): Badges next to the title, other than the deal. Empty when there are none.
 - `byline` (string | null, required): Verbatim byline — e.g. "Visit the Anker Store", "by Author (Author)".
+- `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
 - `rating` (number | null, required): Average stars out of 5.
 - `seller` (object | null, required): Sold-by seller {name, id}, e.g. {name: "Amazon.fr", id: null}; id is null for Amazon Retail / when no seller link is shown. Both null when the page shows no seller.
 - `image_url` (string | null, required): Main product image (high-res when available).
@@ -71,7 +72,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, brand, price, title, badges, byline, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, brand, price, title, badges, byline, images, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.fr?
 

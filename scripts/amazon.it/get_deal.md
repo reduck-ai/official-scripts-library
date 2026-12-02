@@ -1,11 +1,15 @@
 # Get an Amazon.it deal
 
-Automatically get an Amazon.it deal on amazon.it. Read one deal on Amazon.it by its deal id (the 8-character id in an amazon.it/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, title, URL, image, deal price and list price with their labels, rating, review count and brand. A deal that Amazon shows no product for is refused.
+Automatically get an Amazon.it deal on amazon.it. Read one Amazon.it deal and every product in it, with deal price, list price and discount.
 
 - Site: amazon.it
 - Address: `reduck/amazon.it/get_deal`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a deal from a link or from the list_deals script. You get the deal's type, state, discount badge, end time and the percent claimed. Each product has its title, link, image, rating and brand. A deal with no product is refused. No account is needed.
 
 ## Run it
 

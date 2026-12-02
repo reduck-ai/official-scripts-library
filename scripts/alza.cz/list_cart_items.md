@@ -1,11 +1,15 @@
 # List Alza.cz cart items
 
-Automatically list Alza.cz cart items on alza.cz. List what is in the Alza.cz shopping cart of this browser: each line with its product id, name, quantity, unit price and line price in Czech crowns, plus the item count and the total to pay with taxes. Works as a guest, with no account: the cart lives in the browser. An empty cart returns no lines and a count of zero. Nothing is paid or ordered.
+Automatically list Alza.cz cart items on alza.cz. See what is in the Alza.cz cart of this browser, with prices and the total in Czech crowns.
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. Each line has the product id, name, quantity, unit price and line price, plus the item count and the total with taxes. An empty cart returns no lines. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

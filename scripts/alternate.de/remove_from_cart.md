@@ -1,11 +1,15 @@
 # Remove a product from the Alternate cart
 
-Automatically remove a product from the Alternate cart on alternate.de. Remove a product from the shopping cart of this browser on Alternate Germany (alternate.de, the German store), from its Alternate product id (Art.-Nr.) or product page link, whatever its quantity, as the cart page's delete button does. Returns removed and the cart after it: each line with its product id, name, quantity, unit price and line price in euros (VAT included), the item count, the items total and the currency. A product that is not in the cart gives removed false and the cart unchanged, not an error. Works as a guest, with no account.
+Automatically remove a product from the Alternate cart on alternate.de. Remove a product from your Alternate Germany cart, whatever its quantity, and get the cart in euros.
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id or page link. Prices include VAT. If the product is not in the cart, the cart does not change and the result says so. It removes the product from the cart of this browser. No account is needed.
 
 ## Run it
 

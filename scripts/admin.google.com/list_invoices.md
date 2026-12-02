@@ -1,11 +1,15 @@
 # Google Workspace unofficial API: list your invoices by date range
 
-Automatically list your invoices by date range on admin.google.com. An unofficial Google Workspace API for billing invoices. List Google Workspace billing documents from the Admin Console for one date range (This month … All time) and one format (CSV or PDF). Returns account and invoices (label, format, createdDate, invoiceNumber) — metadata only. Feed a row's label, with the same dateRange and format, to admin.google.com/download_invoice to get the file.
+Automatically list your invoices by date range on admin.google.com. List your Google Workspace invoices for a date range, as CSV or PDF documents, with number and date.
 
 - Site: admin.google.com
 - Address: `reduck/admin.google.com/list_invoices`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect billing documents for your accounting. It returns the list only, not the files. Give one row to admin.google.com/download_invoice, with the same date range and format, to get the file. It needs a browser signed in to the Google Admin Console.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns account, invoices.
 
 ### Do I need to be logged in to admin.google.com?
 
-Yes. It acts as you on admin.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.google.com.
 
 ### Does it change anything on admin.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.google.com/list_invoices
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.google.com/list_invoices

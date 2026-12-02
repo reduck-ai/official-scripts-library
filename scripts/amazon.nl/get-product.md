@@ -1,11 +1,15 @@
 # Get Amazon.nl product
 
-Automatically get Amazon.nl product on amazon.nl. Fetch one Amazon.nl product page by ASIN: title, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title. Amazon.nl takes no postcode from a signed-out visitor (only a country), so the delivery estimate is for the location the browser already has and zip is empty. The returned asin can differ from the requested one when Amazon resolves a variant.
+Automatically get Amazon.nl product on amazon.nl. Get an Amazon.nl product page: title, price, rating, availability, variants, delivery estimate and seller.
 
 - Site: amazon.nl
 - Address: `reduck/amazon.nl/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and details of one product. Give the product's id (ASIN). You also get the feature bullets, description, attributes, deals and badges. Amazon.nl takes no postcode from a signed-out visitor, so the delivery estimate is for the browser's current location. No account is needed.
 
 ## Run it
 
@@ -28,6 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.nl/get-product
 - `price` (object | null, required)
 - `title` (string | null, required)
 - `badges` (array, required)
+- `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
 - `seller` (object | null, required)
 - `variant_asins` (array, required)
 - `requested_asin` (string, required)
@@ -66,7 +71,7 @@ Required: asin.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, brand, price, title, badges, byline, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, brand, price, title, badges, byline, images, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.nl?
 

@@ -1,11 +1,15 @@
 # List Alternate cart items
 
-Automatically list Alternate cart items on alternate.de. List the shopping cart of this browser on Alternate Germany (alternate.de, the German store): each line with its product id (also its line id), name, quantity, unit price and line price in euros (VAT included), plus the item count, the items total (delivery not included) and the currency. Alternate sells every product itself, so offerId and seller are null. Works as a guest, with no account. A browser that never had a cart gives an empty cart.
+Automatically list Alternate cart items on alternate.de. Get the items in your Alternate Germany cart, with prices in euros including VAT.
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before an order. For each line you get the product, quantity, unit price and line price, plus the item count and the items total. The total does not include delivery. A browser with no cart gives an empty cart. No account is needed.
 
 ## Run it
 

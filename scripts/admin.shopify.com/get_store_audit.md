@@ -1,11 +1,15 @@
 # Audit a Shopify store
 
-Reads the health data of the signed-in Shopify store: its name, domain, plan and currency; how many products it has by status, how many orders in the last 30 days and how many customers; and one page of products, most recently updated first, with whether each has an image, the length of its description, its lowest price and its stock. Use these fields to spot catalogue problems such as missing images, empty descriptions, zero prices or active products out of stock. Pass nextCursor back as cursor for the next page. Read-only.
+Get the health data of your Shopify store: plan, product, order and customer counts, and a page of products with their catalogue gaps.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/get_store_audit`
-- Updated: 2026-11-19 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find catalogue problems, such as products with no image, an empty description, a zero price or no stock. You get the store's name, domain, plan and currency, the orders of the last 30 days, and one page of products, most recently updated first. Ask for the next page to read more products. It changes nothing in the store. It needs a browser signed in to Shopify.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns shop, count, store, counts, hasMore, products, nextCursor.
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/get_store_au
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/get_store_audit

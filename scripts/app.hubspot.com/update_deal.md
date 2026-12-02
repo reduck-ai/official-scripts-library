@@ -1,11 +1,15 @@
 # Update a HubSpot deal
 
-Automatically update a HubSpot deal on app.hubspot.com. Change an existing HubSpot deal by id: its name, amount, pipeline, stage, close date, owner, deal type, priority or description. Pipeline and stage are matched by id or by the name the account shows; moving to another pipeline needs a stage of that pipeline. Fields left out are not touched, and values that already match are not sent again. The deal is read back from HubSpot afterwards and returned with the list of fields changed. Finds the account and its region automatically; pass portalId when the login has several accounts.
+Automatically update a HubSpot deal on app.hubspot.com. Change a HubSpot deal: name, amount, pipeline, stage, close date, owner or other fields, and get the list of changes.
 
 - Site: app.hubspot.com
 - Address: `reduck/app.hubspot.com/update_deal`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep your pipeline up to date. Fields you do not give stay the same. Pipeline and stage can be given by name, and a move to another pipeline needs a stage of that pipeline. It changes the deal as you and reads it back from HubSpot after. It needs a browser signed in to HubSpot.
 
 ## Run it
 
@@ -75,7 +79,7 @@ It returns id, url, name, owner, stage, amount, changed, ownerId, stageId, curre
 
 ### Do I need to be logged in to app.hubspot.com?
 
-Yes. It acts as you on app.hubspot.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.hubspot.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.hubspot.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.hubspot.com.
 
 ### Does it change anything on app.hubspot.com, or only read data?
 
@@ -87,6 +91,6 @@ Ask an AI agent connected to Reduck to run reduck/app.hubspot.com/update_deal, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.hubspot.com/update_deal

@@ -1,11 +1,15 @@
 # List Airtable invoices
 
-Automatically list Airtable invoices on airtable.com. List Airtable workspace billing invoices across every workspace you have billing access to. Returns total plus invoices (workspace, date, amount, status, hosted_invoice_url: the invoice's hosted page, where it can be downloaded). Billing is per workspace and only the workspace billing owner sees it; workspaces without paid history return no invoices. Requires a signed-in Airtable account; fails with a sign-in error otherwise.
+Automatically list Airtable invoices on airtable.com. Get the billing invoices of every Airtable workspace you can bill, with a link to each invoice page.
 
 - Site: airtable.com
 - Address: `reduck/airtable.com/list_invoices`
-- Updated: 2026-10-29 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Airtable invoices in one place. You get the workspace, date, amount, status and the invoice's hosted page, where you can download it. Only the workspace billing owner sees billing, and a workspace with no paid history gives no invoices. It needs a browser signed in to Airtable.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns total, invoices.
 
 ### Do I need to be logged in to airtable.com?
 
-Yes. It acts as you on airtable.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the airtable.com cookies saved by the Reduck extension.
+Yes. It acts as you on airtable.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for airtable.com.
 
 ### Does it change anything on airtable.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/airtable.com/list_invoices, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airtable.com/list_invoices

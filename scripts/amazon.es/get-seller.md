@@ -1,11 +1,15 @@
 # Get Amazon.es seller profile and feedback
 
-Automatically get Amazon.es seller profile and feedback on amazon.es. Look up an Amazon.es marketplace seller by seller ID: display name, storefront, description, customer service phone, registered business details, and feedback by period (30 days, 90 days, 12 months, lifetime) with the 12-month positive percentage.
+Automatically get Amazon.es seller profile and feedback on amazon.es. Get an Amazon.es seller's profile and feedback scores by seller id.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get-seller`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a marketplace seller before you buy. You get the display name, storefront, description, customer service phone and business details. You also get feedback for 30 days, 90 days, 12 months and lifetime. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Delete a task from a ClickUp list
 
-Automatically delete a task from a ClickUp list on app.clickup.com. Deletes one task from a ClickUp list and confirms it is gone afterwards. ClickUp moves a deleted task to the workspace trash, where it can still be restored. A rehearsal mode locates the task and reports what would be deleted without removing it.
+Automatically delete a task from a ClickUp list on app.clickup.com. Delete a task from a ClickUp list and check that it is gone.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/delete_task`
-- Updated: 2026-11-20 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+It deletes the task as you. ClickUp moves a deleted task to the workspace trash, where you can still restore it. A test mode finds the task and tells you what it would delete, without deleting it. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -62,7 +66,7 @@ It returns dryRun, listId, taskId, deleted, listName, taskName, tasksAfter, acco
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/delete_task, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/delete_task

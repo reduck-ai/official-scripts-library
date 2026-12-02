@@ -1,11 +1,15 @@
 # Add a product to the Alternate cart
 
-Automatically add a product to the Alternate cart on alternate.de. Add a product of Alternate Germany (alternate.de, the German store) to the shopping cart of this browser, from its Alternate product id (Art.-Nr.) or product page link, with a quantity, as the product page's add button does. Returns the product id and name, the units added, and the cart after the add: each line with its product id, name, quantity, unit price and line price in euros (VAT included), the item count, the items total and the currency. Alternate sells every product itself, so offerId and seller are null. Works as a guest, with no account: lines already in the cart stay. Nothing is ordered or paid. An unknown product, or a product page with no add button, fails with an error that says so.
+Automatically add a product to the Alternate cart on alternate.de. Add a product of Alternate Germany to your cart and get the cart back, with prices in euros.
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the Alternate product id or the product page link, and a quantity. It adds the product to the cart of this browser, as the add button on the product page does, and returns each cart line with its price, VAT included. Lines already in the cart stay. Nothing is ordered or paid. No account is needed.
 
 ## Run it
 

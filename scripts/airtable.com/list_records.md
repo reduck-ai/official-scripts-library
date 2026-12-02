@@ -1,11 +1,15 @@
 # List Airtable records
 
-Automatically list Airtable records on airtable.com. List the records of one table in an Airtable base, with every field's value, plus the table's fields (name, type and select options) and the base's other tables. Pick the table by name or id; without one, the base's first table is read. Get base ids from list_bases.
+Automatically list Airtable records on airtable.com. Get the records of one Airtable table, with the value of every field.
 
 - Site: airtable.com
 - Address: `reduck/airtable.com/list_records`
-- Updated: 2026-11-03 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read or export data from a base. You also get the table's fields with their types, and the other tables of the base. Without a table name, it reads the first table. It needs a browser signed in to Airtable.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns base, table, total, fields, tables, records, truncated.
 
 ### Do I need to be logged in to airtable.com?
 
-Yes. It acts as you on airtable.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the airtable.com cookies saved by the Reduck extension.
+Yes. It acts as you on airtable.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for airtable.com.
 
 ### Does it change anything on airtable.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/airtable.com/list_records, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airtable.com/list_records

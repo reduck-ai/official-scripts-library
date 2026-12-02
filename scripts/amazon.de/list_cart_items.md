@@ -1,11 +1,15 @@
 # List Amazon.de cart items
 
-Automatically list Amazon.de cart items on amazon.de. List the items in your Amazon.de shopping cart: ASIN, title, quantity and unit price, whether each is selected for checkout and whether it is out of stock, plus the cart subtotal. An empty cart returns an empty list. Saved-for-later items are not included. A signed-out browser fails with a signed-out error asking to sign in to amazon.de.
+Automatically list Amazon.de cart items on amazon.de. Get the items in your Amazon.de cart, with prices and the subtotal.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/list_cart_items`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+For each item you get the product's id, title, quantity and unit price, and whether it is selected for checkout or out of stock. Items saved for later are not included. An empty cart gives an empty list. It needs a browser signed in to Amazon.de.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns items, subtotal.
 
 ### Do I need to be logged in to amazon.de?
 
-Yes. It acts as you on amazon.de: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.de cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.de: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.de.
 
 ### Does it change anything on amazon.de, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.de/list_cart_items, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.de/list_cart_items

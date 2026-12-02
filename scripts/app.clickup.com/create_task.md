@@ -1,11 +1,15 @@
 # Create a task in a ClickUp list
 
-Automatically create a task in a ClickUp list on app.clickup.com. Adds a task with the given name to a ClickUp list and confirms it afterwards, reporting the new task's identifier and link. A rehearsal mode fills the task in without submitting it, so the inputs can be checked before anything is created. This version sets the name only; description, priority, assignee and due date are left at the list's defaults.
+Automatically create a task in a ClickUp list on app.clickup.com. Add a task to a ClickUp list and get its id and link.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/create_task`
-- Updated: 2026-10-23 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to turn a to-do into a ClickUp task. It sets the name only: the description, priority, assignee and due date keep the list's defaults. It creates the task as you and checks it after. A rehearsal mode fills the task in without creating it. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -66,7 +70,7 @@ It returns url, name, dryRun, listId, taskId, created, listName, formReady, acco
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -78,6 +82,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/create_task, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/create_task

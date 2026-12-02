@@ -1,11 +1,15 @@
 # Adobe — list plans
 
-Automatically list plans on adobe.com. List the plans on the signed-in Adobe account (Account → Plans): paid subscriptions, and free memberships (e.g. Creative Cloud Free, Document Cloud Free) with their code, name and description. Read-only; signed out is a clear error. An account with no paid plan returns an empty paid list.
+Automatically list plans on adobe.com. Get the paid and free plans on your Adobe account.
 
 - Site: adobe.com
 - Address: `reduck/adobe.com/list_plans`
-- Updated: 2026-10-29 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check which Adobe subscriptions an account has. Each plan has its code, name and description. An account with no paid plan gives an empty paid list. It reads only and changes nothing. It needs a browser signed in to Adobe.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns free, paid, userId, paidCount.
 
 ### Do I need to be logged in to adobe.com?
 
-Yes. It acts as you on adobe.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the adobe.com cookies saved by the Reduck extension.
+Yes. It acts as you on adobe.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for adobe.com.
 
 ### Does it change anything on adobe.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/adobe.com/list_plans, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/adobe.com/list_plans

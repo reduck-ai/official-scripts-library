@@ -1,11 +1,15 @@
 # Create or update a HubSpot contact
 
-Automatically create or update a HubSpot contact on app.hubspot.com. Create a HubSpot contact from an email address, or update the existing one's first and last name when that email is already on the account — never a duplicate. Reports created, updated or unchanged (nothing saved when the values already match), and re-reads the contact afterwards to confirm. On accounts with GDPR features on, creating needs legalBasis (the caller chooses it; it is never defaulted). dry_run fills everything in and stops before saving. Finds the right account and regional host automatically.
+Automatically create or update a HubSpot contact on app.hubspot.com. Create a HubSpot contact from an email, or update its name if the contact exists, with no duplicate.
 
 - Site: app.hubspot.com
 - Address: `reduck/app.hubspot.com/create_or_update_contact`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep your HubSpot contacts up to date from another tool. It tells you if the contact was created, updated or unchanged, and it reads the contact again to confirm. On accounts with GDPR features on, you must give the legal basis. It saves the contact as you; a dry run fills everything in and stops before saving. It needs a browser signed in to HubSpot.
 
 ## Run it
 
@@ -61,7 +65,7 @@ It returns email, saved, action, dryRun, changed, portalId, contactId, contactUr
 
 ### Do I need to be logged in to app.hubspot.com?
 
-Yes. It acts as you on app.hubspot.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.hubspot.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.hubspot.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.hubspot.com.
 
 ### Does it change anything on app.hubspot.com, or only read data?
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/app.hubspot.com/create_or_upda
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.hubspot.com/create_or_update_contact

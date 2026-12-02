@@ -1,11 +1,15 @@
 # Request Amazon review access
 
-Automatically request Amazon review access on amazon.com. When Amazon limits review access for your Amazon.com account after it detects unusual activity, its reviews pages show only the top reviews, with no filters and no paging. This sends Amazon's own request to verify the account and restore full access, from a product's reviews page. Amazon answers by email, within 3 days. Returns the access the page shows: full (nothing to request), limited, or limited_request_sent, with Amazon's message, and whether this run sent the request. A request already sent is not sent again. Get Amazon product reviews reports the same access in its result.
+Automatically request Amazon review access on amazon.com. Ask Amazon to restore full access to product reviews for your Amazon.com account.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/request_review_access`
-- Updated: 2026-11-23 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+When Amazon limits your account, its review pages show only the top reviews. This script sends Amazon's own verification request as you, from a product's reviews page, and does not send it twice. It tells you if access is full, limited, or limited with a request sent. Amazon answers by email within 3 days. It needs a browser signed in to Amazon.com.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns asin, sent, access, message.
 
 ### Do I need to be logged in to amazon.com?
 
-Yes. It acts as you on amazon.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.com cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.com.
 
 ### Does it change anything on amazon.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.com/request_review_acce
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.com/request_review_access

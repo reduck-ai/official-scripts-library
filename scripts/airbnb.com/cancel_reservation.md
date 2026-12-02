@@ -1,11 +1,15 @@
 # Cancel an Airbnb reservation
 
-Automatically cancel an Airbnb reservation on airbnb.com. Cancel one of your Airbnb stay reservations by confirmation code, as the guest, in two steps. First call without confirm: it shows what you paid and the refund Airbnb grants under the reservation's cancellation policy, with a reviewHash, and changes nothing. Then call with confirm true and that reviewHash to cancel: it goes through only if the refund terms are unchanged, and returns the reservation's status afterwards. A reservation that is already cancelled, or that Airbnb no longer lets you cancel, fails with a clear error and nothing changes. The host is told at once.
+Automatically cancel an Airbnb reservation on airbnb.com. Cancel one of your Airbnb stays as the guest, after you see the refund Airbnb grants.
 
 - Site: airbnb.com
 - Address: `reduck/airbnb.com/cancel_reservation`
-- Updated: 2026-11-20 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the confirmation code. The first call shows what you paid and the refund under the cancellation policy, and changes nothing. The second call, with confirm, cancels the stay as you only if the refund terms did not change, and Airbnb tells the host at once. A stay that is already cancelled or that Airbnb no longer lets you cancel fails and nothing changes. It needs a browser signed in to Airbnb.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns code, paid, refund, status, cancelled, reviewHash.
 
 ### Do I need to be logged in to airbnb.com?
 
-Yes. It acts as you on airbnb.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the airbnb.com cookies saved by the Reduck extension.
+Yes. It acts as you on airbnb.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for airbnb.com.
 
 ### Does it change anything on airbnb.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/airbnb.com/cancel_reservation,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airbnb.com/cancel_reservation

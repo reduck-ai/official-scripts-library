@@ -1,11 +1,15 @@
 # Add Alza.cz product to cart
 
-Automatically add Alza.cz product to cart on alza.cz. Add an Alza.cz product to the shopping cart from its product page link, with an optional quantity, and return the cart as the site holds it afterwards: each line with its product id, name, quantity, unit price and line price in Czech crowns, plus the item count and total. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product page that does not offer the add button (out of stock, sold in store only) fails with an error; a link that is not an Alza product page fails with an error.
+Automatically add Alza.cz product to cart on alza.cz. Add an Alza.cz product to the cart and get the cart with prices in Czech crowns.
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product page link and a quantity. You get each line of the cart with its price, plus the item count and the total. Lines already in the cart stay. A product that is out of stock or sold only in store fails with an error. It adds the product to the cart of this browser, as a guest. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

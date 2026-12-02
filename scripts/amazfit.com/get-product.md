@@ -1,11 +1,15 @@
 # Get Amazfit product
 
-Automatically get Amazfit product on amazfit.com. Get one product of the Amazfit US store (us.amazfit.com) by its handle or product link: title, type, tags, link, price and struck-through price in US dollars, availability, description, options (e.g. colour) and every variant with its id (pass it to Add to Amazfit cart), title, SKU, price and availability, and the images. An unknown handle fails with an error that says so.
+Automatically get Amazfit product on amazfit.com. Get the details of one product of the Amazfit US store: price, availability, options, variants and images.
 
 - Site: amazfit.com
 - Address: `reduck/amazfit.com/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before you add a product to the cart, to pick the right variant, for example a colour. You get the title, price and struck-through price in US dollars, the description and every variant with its price and availability. An unknown product fails with an error that says so. No account is needed.
 
 ## Run it
 

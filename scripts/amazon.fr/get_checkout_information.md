@@ -1,11 +1,15 @@
 # Get Amazon.fr checkout information
 
-Automatically get Amazon.fr checkout information on amazon.fr. Review the checkout of your Amazon.fr cart without ordering: recipient, delivery address, payment method, each selected item with its ASIN, quantity and price, the delivery options with their prices, the order summary down to the order total, and a review_hash. Pass address, payment (a card's last 4 digits) and delivery_option to review the checkout with those choices instead of the account's defaults. Pass the review_hash and the same choices to Place Amazon order to order exactly this checkout. The cart stays as it is. Fails on an empty cart.
+Automatically get Amazon.fr checkout information on amazon.fr. See the Amazon.fr checkout of your cart, with address, payment, delivery options and total, without ordering.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get_checkout_information`
-- Updated: 2026-11-02 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check an order before you place it. You can try another address, card or delivery option. Pass the result to Place Amazon order to order exactly this checkout. The cart stays as it is, and an empty cart makes the run fail. It needs a browser signed in to Amazon.fr.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns groups, totals, address, payment, recipient, order_total, review_hash
 
 ### Do I need to be logged in to amazon.fr?
 
-Yes. It acts as you on amazon.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.fr cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.fr.
 
 ### Does it change anything on amazon.fr, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.fr/get_checkout_informa
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.fr/get_checkout_information

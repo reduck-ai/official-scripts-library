@@ -1,11 +1,15 @@
 # List Amazon.com.au cart items
 
-Automatically list Amazon.com.au cart items on amazon.com.au. List the items in your Amazon.com.au shopping cart: ASIN, title, quantity and unit price, whether each is selected for checkout and whether it is out of stock, plus the cart subtotal. An empty cart returns an empty list. Saved-for-later items are not included. A signed-out browser fails with a signed-out error asking to sign in to amazon.com.au.
+Automatically list Amazon.com.au cart items on amazon.com.au. List the items in your Amazon.com.au cart, with price, quantity and the subtotal.
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+You also see if each item is selected for checkout or out of stock. Saved-for-later items are not included. It needs a browser signed in to Amazon.com.au.
 
 ## Run it
 

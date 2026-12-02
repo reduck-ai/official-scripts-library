@@ -1,11 +1,15 @@
 # Add Amazon.es product to cart
 
-Automatically add Amazon.es product to cart on amazon.es. Add a product to your Amazon.es shopping cart by ASIN, with an optional quantity. Returns the product's cart line after the add (quantity, price) and the cart's item count and subtotal. Products whose page offers only Buy Now or Pre-order now have no add-to-cart button and fail.
+Automatically add Amazon.es product to cart on amazon.es. Add a product to your Amazon.es cart and get its cart line, the item count and the subtotal.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id on Amazon and, if you want, a quantity. It adds the product to your cart as you. Products that Amazon.es offers only with Buy Now or Pre-order have no add to cart button, so the run fails for them. It needs a browser signed in to Amazon.es.
 
 ## Run it
 

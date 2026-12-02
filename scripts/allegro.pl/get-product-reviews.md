@@ -1,11 +1,15 @@
 # Get Allegro product reviews
 
-Automatically get Allegro product reviews on allegro.pl. Fetch the product reviews of an Allegro (allegro.pl) offer, 20 at a time, by its offer number (the product_id of Search Allegro products) or its allegro.pl link. Allegro collects reviews per catalog product, so the reviews cover every offer of the same product. Takes Allegro's sort order (most helpful or newest) and a star filter. Returns the product's rating summary (average, rating count, review count, count per star), page, total_pages, has_next_page and reviews (id, rating, text, pros, cons, author, date, seller, helpful votes, images, translated). Review text is in the language the reviewer used, mostly Polish; author names are masked by Allegro. An offer that is not linked to a catalog product has no product reviews: then reviews is empty and reason says why.
+Automatically get Allegro product reviews on allegro.pl. Read the product reviews of an Allegro offer, 20 at a time, with the rating summary.
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/get-product-reviews`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what buyers say about a product. Allegro groups reviews by catalog product, so you get the reviews of every offer for the same product. You can sort by most helpful or newest and filter by stars. Reviews are mostly in Polish. An offer with no catalog product has no reviews, and the answer says why. No account is needed.
 
 ## Run it
 

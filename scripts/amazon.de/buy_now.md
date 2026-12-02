@@ -1,11 +1,15 @@
 # Buy Amazon.de product now
 
-Buy an Amazon.de product by ASIN with Buy Now or Pre-order now, in two steps: review the checkout, then order exactly what you reviewed. It uses the account's default delivery address, payment method and delivery option, or the address, card (payment) and delivery_option you pass. With place_order false (the default) it orders nothing and returns the whole checkout: recipient, delivery address, payment method, the item with its ASIN, quantity and price, the delivery options, the order summary, and a review_hash. To order, run it again with the same product and choices, place_order true and that review_hash: it orders only if the recipient, address, payment method, item, selected delivery option and total are still the same. If one changed, it orders nothing and fails with the checkout as it is now. A checkout left without ordering puts the product in the cart; remove it with Remove Amazon product from cart. Returns the order number(s), which Cancel Amazon order takes.
+Buy one Amazon.de product with Buy Now or Pre-order, after you review the checkout.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/buy_now`
-- Updated: 2026-11-02 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+The first run orders nothing: it shows the full checkout (address, payment method, item, delivery options and total). A second run places the order as you, and only if the checkout is still the same as the one you reviewed. If something changed, it orders nothing and shows the new checkout. It returns the order number, which the Cancel Amazon order script takes. It needs a browser signed in to Amazon.de.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns url, asin, stage, groups, totals, address, payment, order_ids, recipi
 
 ### Do I need to be logged in to amazon.de?
 
-Yes. It acts as you on amazon.de: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.de cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.de: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.de.
 
 ### Does it change anything on amazon.de, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.de/buy_now, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.de/buy_now

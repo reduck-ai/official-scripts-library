@@ -1,11 +1,15 @@
 # Notion unofficial API: download a Notion invoice PDF
 
-Automatically download a Notion invoice PDF on app.notion.com. Download a Notion invoice as a PDF, given its hosted_invoice_url from app.notion.com/list_invoices. Notion does not email invoice PDFs. Saves the PDF and returns where it was saved: path (or url when the file is not on the computer running the browser), filename and size. Requires being signed in to the Notion account that owns the invoice.
+Automatically download a Notion invoice PDF on app.notion.com. Download a Notion invoice as a PDF file and get where it was saved.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/download_invoice_pdf`
-- Updated: 2026-10-23 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Notion does not send invoice PDFs by email, so use it to keep your invoices for accounting. Give it the invoice link that the list_invoices script returns. You get the file path or link, the file name and the size. It needs a browser signed in to the Notion account that owns the invoice.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns url, path, filename, size_bytes.
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/download_invoic
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/download_invoice_pdf

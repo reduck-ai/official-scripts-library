@@ -1,11 +1,15 @@
 # Search Amazon.com.tr products
 
-Automatically search Amazon.com.tr products on amazon.com.tr. Search Amazon.com.tr by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card. Prices are in the currency the store displays, returned as currency: Turkish lira unless the browser prefers another. Pinned to a Turkish postcode.
+Automatically search Amazon.com.tr products on amazon.com.tr. Search Amazon Turkey products and get prices, ratings, deals and badges, one page at a time.
 
 - Site: amazon.com.tr
 - Address: `reduck/amazon.com.tr/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare prices on amazon.com.tr. You can use Amazon's own filters: department, sort order, price range and refinements. Prices are in Turkish lira unless the browser prefers another currency. No account is needed.
 
 ## Run it
 

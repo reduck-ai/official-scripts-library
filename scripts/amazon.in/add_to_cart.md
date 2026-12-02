@@ -1,11 +1,15 @@
 # Add Amazon.in product to cart
 
-Automatically add Amazon.in product to cart on amazon.in. Add a product to your Amazon.in shopping cart by ASIN, with an optional quantity. Returns the product's cart line after the add (quantity, price) and the cart's item count and subtotal. Products whose page offers only Buy Now or Pre-order now have no add-to-cart button and fail.
+Automatically add Amazon.in product to cart on amazon.in. Put a product in your Amazon.in cart and see its cart line, the item count and the subtotal.
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id and an optional quantity. It adds the product to your cart as you and returns the price and quantity of its line. Products whose page offers only Buy Now or Pre-order have no add-to-cart button, so the run fails. It needs a browser signed in to Amazon.in.
 
 ## Run it
 

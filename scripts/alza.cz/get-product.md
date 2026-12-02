@@ -1,11 +1,15 @@
 # Get Alza.cz product
 
-Automatically get Alza.cz product on alza.cz. Read an Alza.cz product page from its link: id, code, name, brand, price in Czech crowns, availability, description, rating and main image. A link that is not an Alza product page fails with an error; a product page that no longer exists fails with an error.
+Automatically get Alza.cz product on alza.cz. Get the name, brand, price in Czech crowns, stock and rating of an Alza.cz product from its link.
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a price or compare products on Alza.cz. You get the product's id, code, name, brand, price, availability, description, rating and main image. A link that is not an Alza product page, or a product page that no longer exists, fails with an error. No account is needed.
 
 ## Run it
 

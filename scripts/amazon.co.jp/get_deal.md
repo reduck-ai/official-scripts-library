@@ -1,11 +1,15 @@
 # Get an Amazon.co.jp deal
 
-Automatically get an Amazon.co.jp deal on amazon.co.jp. Read one deal on Amazon.co.jp by its deal id (the 8-character id in an amazon.co.jp/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, title, URL, image, deal price and list price with their labels and the currency the page shows, rating, review count and brand. A deal that Amazon shows no product for is refused.
+Automatically get an Amazon.co.jp deal on amazon.co.jp. Get the details of one Amazon.co.jp deal: type, discount, end time, percent claimed and each product with its deal price.
 
 - Site: amazon.co.jp
 - Address: `reduck/amazon.co.jp/get_deal`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the deal id from a deal link or from list_deals. Use it to check a deal before you buy. Each product has its title, link, image, deal price, list price, rating, review count and brand. A deal with no product shown is refused. No account is needed.
 
 ## Run it
 

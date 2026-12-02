@@ -1,11 +1,15 @@
 # Create a ClickUp Doc
 
-Automatically create a ClickUp Doc on app.clickup.com. Creates a Doc in a ClickUp workspace with a title and, if you give one, a first page of text. Reports whether a doc of that name already existed and confirms the new doc by reading it back. A rehearsal mode checks the workspace and the name without creating anything.
+Automatically create a ClickUp Doc on app.clickup.com. Create a Doc in a ClickUp workspace, with a title and an optional first page of text.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/create_doc`
-- Updated: 2026-10-23 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to start a document from your notes or an agent's output. It creates the Doc as you and reads it back to confirm it. It tells you if a Doc with the same name already exists. A rehearsal mode checks the workspace and the name and creates nothing. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -61,7 +65,7 @@ It returns url, name, docId, dryRun, pageId, created, accountUsed, workspaceId, 
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/create_doc, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/create_doc

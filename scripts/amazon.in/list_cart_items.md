@@ -1,11 +1,15 @@
 # List Amazon.in cart items
 
-Automatically list Amazon.in cart items on amazon.in. List the items in your Amazon.in shopping cart: ASIN, title, quantity and unit price, whether each is selected for checkout and whether it is out of stock, plus the cart subtotal. An empty cart returns an empty list. Saved-for-later items are not included. A signed-out browser fails with a signed-out error asking to sign in to amazon.in.
+Automatically list Amazon.in cart items on amazon.in. Get the items in your Amazon.in cart, with price, quantity and stock, plus the subtotal.
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. For each item you get the product's id, title, quantity and unit price, whether it is selected for checkout and whether it is out of stock. Saved for later items are not included. It needs a browser signed in to Amazon.in.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Update a ClickUp task's name, description or status
 
-Automatically update a ClickUp task's name, description or status on app.clickup.com. Changes an existing ClickUp task's name, description or status, then reads the task back to confirm what actually changed. Values already matching are left alone. A rehearsal mode reports the current values and the change that would be made without altering anything.
+Automatically update a ClickUp task's name, description or status on app.clickup.com. Change the name, description or status of a ClickUp task, then check what changed.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/update_task`
-- Updated: 2026-10-23 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to move a task forward or fix its text. It changes the task as you and reads it back to confirm. Values that already match stay as they are. A rehearsal mode shows the current values and the change it would make, and changes nothing. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -63,7 +67,7 @@ It returns url, after, before, dryRun, taskId, changed, requested, accountUsed, 
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -75,6 +79,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/update_task, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/update_task

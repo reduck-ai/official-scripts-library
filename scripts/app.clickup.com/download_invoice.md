@@ -1,11 +1,15 @@
 # Download ClickUp invoice
 
-Automatically download ClickUp invoice on app.clickup.com. Download one ClickUp workspace invoice PDF by its invoice number. Returns the saved file (path or url) and its filename.
+Automatically download ClickUp invoice on app.clickup.com. Download a ClickUp workspace invoice as a PDF, from its invoice number.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/download_invoice`
-- Updated: 2026-11-06 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect invoices for your accounts. You get the saved file and its file name. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns url, path, filename.
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/download_invoi
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/download_invoice

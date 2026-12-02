@@ -1,11 +1,15 @@
 # Check out Amazon.es cart
 
-Automatically check out Amazon.es cart on amazon.es. Check out your Amazon.es shopping cart in two steps: review the checkout, then order exactly what you reviewed. It checks out the selected cart items with the account's default delivery address, payment method and delivery option, or with the address, card (payment) and delivery_option you pass. With place_order false (the default) it orders nothing and returns the whole checkout: recipient, delivery address, payment method, each item with its ASIN, quantity and price, the delivery options, the order summary, and a review_hash. To order, run it again with place_order true, that review_hash and the same choices: it opens the checkout again and orders only if the recipient, address, payment method, items, selected delivery options and total are still the same. If one changed, it orders nothing and fails with the checkout as it is now, so you can check it and pass its new review_hash. Returns the order number(s), which Cancel Amazon.es order takes. Fails on an empty cart.
+Automatically check out Amazon.es cart on amazon.es. Review your Amazon.es checkout, then order exactly what you reviewed.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/checkout_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+By default it orders nothing: it returns the recipient, address, payment method, items, delivery options and order summary. To order, run it again with ordering turned on and the check code from the review. It orders only if everything is still the same, and if not, it orders nothing and shows the checkout as it is now. When it orders, it spends money as you and returns the order numbers. It needs a browser signed in to Amazon.es.
 
 ## Run it
 

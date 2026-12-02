@@ -1,11 +1,15 @@
 # Get Amazon.es checkout information
 
-Automatically get Amazon.es checkout information on amazon.es. Review the checkout of your Amazon.es cart without ordering: recipient, delivery address, payment method, each selected item with its ASIN, quantity and price, the delivery options with their prices, the order summary down to the order total, and a review_hash. Pass address, payment (a card's last 4 digits) and delivery_option to review the checkout with those choices instead of the account's defaults. The cart stays as it is. Fails on an empty cart.
+Automatically get Amazon.es checkout information on amazon.es. Review the checkout of your Amazon.es cart without ordering: address, payment, items, delivery options and total.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get_checkout_information`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and the delivery before you buy. You can try another address, card or delivery option instead of your defaults. The cart stays as it is and nothing is ordered. It fails on an empty cart. It needs a browser signed in to Amazon.es.
 
 ## Run it
 

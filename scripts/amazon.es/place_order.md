@@ -1,11 +1,15 @@
 # Place Amazon.es order from checkout
 
-Order your Amazon.es cart as you reviewed it, and get the order number(s), to track the order or cancel it. Takes the review_hash from Get Amazon.es checkout information, and the same address, payment and delivery_option you reviewed with. It opens the cart's checkout again, applies those choices, and orders only if it still has the same recipient, address, payment method, items, selected delivery options and total. If one changed, it orders nothing and fails with the checkout as it is now, so you can check it and pass its new review_hash. Returns the order number(s) from Your Orders, the checkout it ordered, and whether the card issuer asked for a payment verification. This spends money.
+Order your Amazon.es cart as you reviewed it and get the order numbers.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/place_order`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run Get Amazon.es checkout information first, then give its check code with the same address, payment and delivery choices. It orders only if nothing changed; if something changed, it orders nothing and shows the checkout as it is now. It places a real order as you and spends money. It needs a browser signed in to Amazon.es.
 
 ## Run it
 

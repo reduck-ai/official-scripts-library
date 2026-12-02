@@ -1,11 +1,15 @@
 # Create a HubSpot deal
 
-Automatically create a HubSpot deal on app.hubspot.com. Create a deal in a HubSpot account with a name, and optionally an amount, pipeline, stage, close date, owner, deal type, priority and description. Pipeline and stage are matched by id or by the name the account shows; without them the deal goes to the first stage of the default pipeline. Unknown values are refused with the valid ones. The deal is read back from HubSpot and returned with its id and link. Finds the account and its region automatically; pass portalId when the login has several accounts.
+Automatically create a HubSpot deal on app.hubspot.com. Create a deal in HubSpot, with optional amount, pipeline, stage, close date and owner, and get its id and link.
 
 - Site: app.hubspot.com
 - Address: `reduck/app.hubspot.com/create_deal`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to log a new sales opportunity from a chat or a workflow. Pipeline and stage can be given by name. Without them, the deal goes to the first stage of the default pipeline. Unknown values are refused, with the list of valid ones. It creates the deal as you. It needs a browser signed in to HubSpot.
 
 ## Run it
 
@@ -73,7 +77,7 @@ It returns id, url, name, owner, stage, amount, ownerId, stageId, currency, deal
 
 ### Do I need to be logged in to app.hubspot.com?
 
-Yes. It acts as you on app.hubspot.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.hubspot.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.hubspot.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.hubspot.com.
 
 ### Does it change anything on app.hubspot.com, or only read data?
 
@@ -85,6 +89,6 @@ Ask an AI agent connected to Reduck to run reduck/app.hubspot.com/create_deal, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.hubspot.com/create_deal

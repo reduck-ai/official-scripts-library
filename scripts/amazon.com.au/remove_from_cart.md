@@ -1,11 +1,15 @@
 # Remove Amazon.com.au product from cart
 
-Automatically remove Amazon.com.au product from cart on amazon.com.au. Remove a product from your Amazon.com.au shopping cart by ASIN, whatever its quantity, and return what is left in the cart. A product that is not in the cart is reported as not present rather than failing.
+Automatically remove Amazon.com.au product from cart on amazon.com.au. Remove a product from your Amazon.com.au cart, whatever its quantity, and see what is left in the cart.
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id on Amazon. It removes that product from your cart as you. If the product is not in the cart, the answer says so and the run does not fail. It needs a browser signed in to Amazon.com.au.
 
 ## Run it
 

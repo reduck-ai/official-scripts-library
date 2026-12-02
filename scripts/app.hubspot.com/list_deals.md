@@ -1,11 +1,15 @@
 # List HubSpot deals
 
-Automatically list HubSpot deals on app.hubspot.com. List the deals in a HubSpot account, newest first: name, amount, pipeline, stage, close date, owner, type, priority and dates, with the ids the deal scripts take. Optionally search by text and narrow to one pipeline, stage or owner. Pages with count and offset; an empty list means no deal matched. Finds the account and its region automatically; pass portalId when the login has several accounts.
+Automatically list HubSpot deals on app.hubspot.com. List the deals in your HubSpot account, newest first, with amount, stage, close date and owner.
 
 - Site: app.hubspot.com
 - Address: `reduck/app.hubspot.com/list_deals`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review your pipeline or to find a deal before you change it with the other deal scripts. You can search by text and keep only one pipeline, stage or owner. An empty list means no deal matched. It needs a browser signed in to HubSpot.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns deals, total, hasMore, portalId, nextOffset, accountName.
 
 ### Do I need to be logged in to app.hubspot.com?
 
-Yes. It acts as you on app.hubspot.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.hubspot.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.hubspot.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.hubspot.com.
 
 ### Does it change anything on app.hubspot.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/app.hubspot.com/list_deals, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.hubspot.com/list_deals

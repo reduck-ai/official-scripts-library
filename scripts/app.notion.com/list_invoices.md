@@ -1,11 +1,15 @@
 # List Notion invoices across workspaces
 
-Automatically list Notion invoices across workspaces on app.notion.com. List every Notion invoice across your workspaces. Notion does not email invoices; they are only available in each workspace's billing settings. Returns invoices with space_id, space_name, invoice_id, created_ts, total, currency, status, payment_status, and hosted_invoice_url. Total is in cents and currency is a lowercase ISO code (e.g. eur); pass hosted_invoice_url to the Notion download_invoice_pdf script to get the PDF. Workspaces whose billing you cannot read are listed in skipped_spaces with the reason.
+Automatically list Notion invoices across workspaces on app.notion.com. List every Notion invoice from all your workspaces, with total, currency, status and a link to the invoice.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/list_invoices`
-- Updated: 2026-11-19 (v16)
+- Updated: 2026-12-01 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Notion does not send invoices by email; you find them only in each workspace's billing settings. Use it to collect them for your accounting. Pass the invoice link to the download_invoice_pdf script to get the PDF. Workspaces whose billing you cannot read are listed with the reason. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns invoices, skipped_spaces.
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/list_invoices, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/list_invoices

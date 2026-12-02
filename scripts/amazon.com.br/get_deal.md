@@ -1,11 +1,15 @@
 # Get an Amazon.com.br deal
 
-Automatically get an Amazon.com.br deal on amazon.com.br. Read one deal on Amazon.com.br by its deal id (the 8-character id in an amazon.com.br/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, title, URL, image, deal price and list price with their labels, rating, review count and brand. A deal that Amazon shows no product for is refused.
+Automatically get an Amazon.com.br deal on amazon.com.br. Read one Amazon.com.br deal and every product in it, with deal price, list price and discount.
 
 - Site: amazon.com.br
 - Address: `reduck/amazon.com.br/get_deal`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a deal from a link or from the list_deals script. You get the deal's type, state, discount badge, end time and the percent claimed. Each product has its title, link, image, rating and brand. A deal with no product is refused. No account is needed.
 
 ## Run it
 

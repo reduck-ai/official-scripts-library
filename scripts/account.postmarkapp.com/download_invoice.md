@@ -1,11 +1,15 @@
 # Download Postmark receipt
 
-Automatically download Postmark receipt on account.postmarkapp.com. Download one Postmark billing receipt as a PDF, by the receiptId from list_invoices. Returns the saved file's name and its path (or a link to it on a managed browser). Fails with a clear error when the receipt does not exist in this account.
+Automatically download Postmark receipt on account.postmarkapp.com. Download one Postmark billing receipt as a PDF file.
 
 - Site: account.postmarkapp.com
 - Address: `reduck/account.postmarkapp.com/download_invoice`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Postmark receipts for accounting. Give the receipt id from the list_invoices script. You get the saved file. A receipt that is not in the account fails with a clear error. It needs a browser signed in to Postmark.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns url, path, filename, receiptId.
 
 ### Do I need to be logged in to account.postmarkapp.com?
 
-Yes. It acts as you on account.postmarkapp.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the account.postmarkapp.com cookies saved by the Reduck extension.
+Yes. It acts as you on account.postmarkapp.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for account.postmarkapp.com.
 
 ### Does it change anything on account.postmarkapp.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/account.postmarkapp.com/downlo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/account.postmarkapp.com/download_invoice

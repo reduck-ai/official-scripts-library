@@ -1,11 +1,15 @@
 # Reveal Apollo contact email
 
-Automatically reveal Apollo contact email on apollo.io. Reveal a person's email address on Apollo by their person id (from search_people). This adds the person to "My Prospects" and consumes an Apollo credit, same as clicking "Access email" in the UI.
+Automatically reveal Apollo contact email on apollo.io. Reveal a person's email address on Apollo from their person id.
 
 - Site: apollo.io
 - Address: `reduck/apollo.io/get_contact_email`
-- Updated: 2026-11-20 (v19)
+- Updated: 2026-12-01 (v19)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it after search_people to get the email of a prospect. It acts like the Access email button: it adds the person to My Prospects and uses one Apollo credit. It needs a browser signed in to Apollo.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns name, email, person_id.
 
 ### Do I need to be logged in to apollo.io?
 
-Yes. It acts as you on apollo.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the apollo.io cookies saved by the Reduck extension.
+Yes. It acts as you on apollo.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for apollo.io.
 
 ### Does it change anything on apollo.io, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/apollo.io/get_contact_email, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/apollo.io/get_contact_email

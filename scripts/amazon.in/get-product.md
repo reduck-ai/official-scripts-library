@@ -4,7 +4,7 @@ Automatically get Amazon.in product on amazon.in. Get one Amazon.in product: tit
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.in/get-product
 - `title` (string | null, required)
 - `badges` (array, required): Badges next to the title, other than the deal.
 - `byline` (string | null, required): Verbatim byline.
+- `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
 - `rating` (number | null, required): Average stars out of 5.
 - `seller` (object | null, required): Sold-by seller {name, id}; id is null when no seller link is shown.
 - `image_url` (string | null, required)
@@ -71,7 +72,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, brand, price, title, badges, byline, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, brand, price, title, badges, byline, images, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.in?
 

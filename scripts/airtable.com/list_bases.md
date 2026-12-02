@@ -1,11 +1,15 @@
 # List Airtable bases
 
-Automatically list Airtable bases on airtable.com. List the Airtable bases the signed-in account can open, grouped by workspace, with each base's id, link and your access level. Pass a base id to list_records to read its tables and records.
+Automatically list Airtable bases on airtable.com. List the Airtable bases your account can open, by workspace, with the link and your access level for each.
 
 - Site: airtable.com
 - Address: `reduck/airtable.com/list_bases`
-- Updated: 2026-11-03 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a base before you read its data. Pass a base to the list_records script to read its tables and records. It needs a browser signed in to Airtable.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns account, workspaces.
 
 ### Do I need to be logged in to airtable.com?
 
-Yes. It acts as you on airtable.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the airtable.com cookies saved by the Reduck extension.
+Yes. It acts as you on airtable.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for airtable.com.
 
 ### Does it change anything on airtable.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/airtable.com/list_bases, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airtable.com/list_bases

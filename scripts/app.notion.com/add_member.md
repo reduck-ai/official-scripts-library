@@ -1,11 +1,15 @@
 # Invite workspace member (Notion)
 
-Automatically invite workspace member (Notion) on app.notion.com. Invite someone to a Notion workspace by email, with a chosen role and built-in verification. Records the People page before and after, returning invited / verified — proof the invite actually landed. dryRun (default true) fills the invite form and cancels without sending; set it to false to actually send the invite. Role defaults to "Restricted member" (available on all plans); "Workspace owner" is also supported. The "Member" role requires a paid Notion Plus plan and is rejected up front rather than silently opening a billing/upgrade dialog. Acts on the workspace currently active in the browser, so there is no workspace name to pass. Requires being signed into Notion with permission to invite members.
+Automatically invite workspace member (Notion) on app.notion.com. Invite someone to your Notion workspace by email, with a role, and check that the invite arrived.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/add_member`
-- Updated: 2026-10-22 (v26)
+- Updated: 2026-12-01 (v26)
 - Author: Reduck AI (reduck)
+
+## About
+
+By default it runs as a test: it fills the invite form and cancels. Set the test option to off to send the invite as you. The Member role needs a paid Notion plan. It acts on the workspace open in the browser. It needs a browser signed in to Notion with the right to invite.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns role, sent, after, email, found, before, dryRun, foundIn, verifiedNoI
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/add_member, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/add_member

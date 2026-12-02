@@ -1,11 +1,15 @@
 # Remove Amazon.es product from cart
 
-Automatically remove Amazon.es product from cart on amazon.es. Remove a product from your Amazon.es shopping cart by ASIN, whatever its quantity, and return what is left in the cart. A product that is not in the cart is reported as not present rather than failing.
+Automatically remove Amazon.es product from cart on amazon.es. Remove a product from your Amazon.es cart and see what is left.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id. It removes the product whatever its quantity. A product that is not in the cart is reported as not present, not as a failure. It changes the cart as you. It needs a browser signed in to Amazon.es.
 
 ## Run it
 

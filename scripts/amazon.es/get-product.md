@@ -4,7 +4,7 @@ Automatically get Amazon.es product on amazon.es. Get the details of one Amazon.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get-product`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/get-product
 - `price` (object | null, required)
 - `title` (string | null, required)
 - `badges` (array, required): Badges next to the title, other than the deal. Empty when there are none.
+- `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
 - `seller` (object | null, required)
 - `variant_asins` (array, required)
 - `requested_asin` (string, required)
@@ -71,7 +72,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, brand, price, title, badges, byline, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, brand, price, title, badges, byline, images, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.es?
 

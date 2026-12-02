@@ -1,11 +1,15 @@
 # Notion login (Google SSO, app.notion.com)
 
-Log into Notion (app.notion.com) with Continue with Google, handling the Google account chooser and consent screen. Returns straight away if this browser is already signed in, and reports the Notion account email. Optionally pass which Google account to use. Needs a browser already signed in to Google and a Google account that already has a Notion account.
+Sign in to Notion with your Google account and get the email of the Notion account.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/login_with_google`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Notion scripts when the browser is signed out. It goes through the Google account chooser and consent screen, and you can name the Google account to use. If the browser is already signed in to Notion, it returns at once. It needs a browser signed in to Google, with a Google account that already has a Notion account.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/login_with_goog
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/login_with_google

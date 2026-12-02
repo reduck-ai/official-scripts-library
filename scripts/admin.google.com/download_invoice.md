@@ -1,11 +1,15 @@
 # Google Workspace unofficial API: download an invoice PDF or CSV
 
-Automatically download an invoice PDF or CSV on admin.google.com. An unofficial Google Workspace API to download billing invoices. Download a single Google Workspace billing document (CSV or PDF) by its line-item label from admin.google.com/list_invoices (pass the same dateRange/format used to list it). Returns the file bytes as base64 plus a filename.
+Automatically download an invoice PDF or CSV on admin.google.com. Download one Google Workspace billing document, as a PDF or a CSV file.
 
 - Site: admin.google.com
 - Address: `reduck/admin.google.com/download_invoice`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it with the list_invoices script: give the document's label and the same date range and format you used to list it. You get the file and its name. It needs a browser signed in to the Google Workspace admin console.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns filename, contentBase64.
 
 ### Do I need to be logged in to admin.google.com?
 
-Yes. It acts as you on admin.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.google.com.
 
 ### Does it change anything on admin.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.google.com/download_invo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.google.com/download_invoice

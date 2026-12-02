@@ -1,11 +1,15 @@
 # List Amazon.nl deals
 
-Automatically list Amazon.nl deals on amazon.nl. List the deals on Amazon.nl's deals page (aanbiedingen, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
+Automatically list Amazon.nl deals on amazon.nl. Get the deals on the Amazon.nl deals page, with deal price, list price, discount and end time.
 
 - Site: amazon.nl
 - Address: `reduck/amazon.nl/list_deals`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow Amazon.nl offers, for example during Black Friday. You get 30 deals per page, with the product's id, title, rating, brand and the share claimed for lightning deals. You can filter by tab, discount range and price range when the page offers them, and a filter the page does not offer is refused. No account is needed.
 
 ## Run it
 

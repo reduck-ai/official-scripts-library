@@ -1,11 +1,15 @@
 # Amazon.fr whoami (signed-in account)
 
-Report which Amazon.fr account this browser is signed in as: the first name of the account, as the site shows it in its header (Amazon hides the full name and email behind a password re-check). Fails with a signed-out error when the browser is not signed in to Amazon.
+Check which Amazon.fr account this browser is signed in to, by its first name.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/whoami`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Amazon.fr scripts. It gives only the first name, because Amazon hides the full name and email. If the browser is signed out, the run fails with a clear error.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns name, loggedIn, firstName.
 
 ### Do I need to be logged in to amazon.fr?
 
-Yes. It acts as you on amazon.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.fr cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.fr.
 
 ### Does it change anything on amazon.fr, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.fr/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.fr/whoami

@@ -1,11 +1,15 @@
 # Search Apify Store actors
 
-Automatically search Apify Store actors on apify.com. Search the Apify Store (apify.com/store) for actors, the ready-made scrapers and automation APIs Apify sells, by keyword, developer and pricing model, sorted as the Store sorts. Returns one page of results with the total match count, and for each actor its id (owner/name, the input of apify.com/get_actor_pricing), title, description, developer, categories, rating, review count, user counts, Store URL and its pricing in effect now (model and every chargeable event with its price in USD per Apify plan tier). Prices are per single event; the Store shows them per 1,000. Page with offset. A search with no match returns an empty list. Anonymous, read-only.
+Automatically search Apify Store actors on apify.com. Search the Apify Store for actors, with the current price of each chargeable event.
 
 - Site: apify.com
 - Address: `reduck/apify.com/search_actors`
-- Updated: 2026-11-16 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a ready-made scraper or automation on Apify and compare its cost. Each actor comes with its title, developer, rating, user counts, Store link and its prices for each Apify plan. Prices are per single event, while the Store shows them per 1,000. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/apify.com/search_actors, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/apify.com/search_actors

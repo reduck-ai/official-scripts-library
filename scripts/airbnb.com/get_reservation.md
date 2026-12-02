@@ -1,11 +1,15 @@
 # Get an Airbnb reservation
 
-Automatically get an Airbnb reservation on airbnb.com. Read one of your Airbnb stay reservations by confirmation code, as the guest: the listing (room id, title, type), the host, check-in and checkout dates and times, the address and coordinates, the number of guests, the check-in method, the host's directions, the house rules and the host's requests, the house manual, the checkout instructions (the checkout time and the host's checkout requests, such as taking out the trash or starting the dishwasher, or none), the cancellation policy summary and the total cost. Text the host wrote comes in the language the host wrote it, or in Airbnb's English translation with translate. Cancel an Airbnb reservation takes the same code. A code that is not one of your reservations fails with an error that says so.
+Automatically get an Airbnb reservation on airbnb.com. Read one of your Airbnb reservations: dates, address, check-in method, house rules and total cost.
 
 - Site: airbnb.com
 - Address: `reduck/airbnb.com/get_reservation`
-- Updated: 2026-11-10 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the confirmation code. You also get the host's directions, house manual, checkout instructions and cancellation policy. Host text can be in the host's language or in Airbnb's English translation. A code that is not yours gives an error. It needs a browser signed in to Airbnb.
 
 ## Run it
 
@@ -67,7 +71,7 @@ It returns lat, lng, code, host, title, guests, status, address, room_id, check_
 
 ### Do I need to be logged in to airbnb.com?
 
-Yes. It acts as you on airbnb.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the airbnb.com cookies saved by the Reduck extension.
+Yes. It acts as you on airbnb.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for airbnb.com.
 
 ### Does it change anything on airbnb.com, or only read data?
 
@@ -79,6 +83,6 @@ Ask an AI agent connected to Reduck to run reduck/airbnb.com/get_reservation, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airbnb.com/get_reservation

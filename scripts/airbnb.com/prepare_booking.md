@@ -1,11 +1,15 @@
 # Prepare an Airbnb booking
 
-Open Airbnb's confirm-and-pay page for a listing, dates and guests, signed in, and return what booking it would commit you to, without booking: the price lines and total, what is due today, the payment plans (pay in full, or part now and the rest on a date), the payment method Airbnb would charge, the cancellation policy, and whether the host requires a message. It books nothing and charges nothing. When the listing cannot be booked for those dates it fails with Airbnb's reason; Get Airbnb listing shows the free dates.
+See exactly what an Airbnb booking would cost you for a listing, dates and guests, without booking it.
 
 - Site: airbnb.com
 - Address: `reduck/airbnb.com/prepare_booking`
-- Updated: 2026-11-12 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the full price before you commit. You get the price lines and total, what is due today, the payment plans, the payment method Airbnb would charge, the cancellation policy and whether the host wants a message. It books nothing and charges nothing. If the listing is not free for those dates, it gives Airbnb's reason. It needs a browser signed in to Airbnb.
 
 ## Run it
 
@@ -62,7 +66,7 @@ It returns id, total, guests, checkin, checkout, dueToday, available, priceItems
 
 ### Do I need to be logged in to airbnb.com?
 
-Yes. It acts as you on airbnb.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the airbnb.com cookies saved by the Reduck extension.
+Yes. It acts as you on airbnb.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for airbnb.com.
 
 ### Does it change anything on airbnb.com, or only read data?
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/airbnb.com/prepare_booking, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airbnb.com/prepare_booking

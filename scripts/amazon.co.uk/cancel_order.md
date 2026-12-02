@@ -1,11 +1,15 @@
 # Cancel Amazon.co.uk order
 
-Automatically cancel Amazon.co.uk order on amazon.co.uk. Cancel an Amazon.co.uk order that has not shipped yet, by order number, and confirm the cancellation on the order page. Every item of the order is cancelled; returns the item titles and the order's status afterwards. Orders that already shipped cannot be cancelled this way and fail.
+Automatically cancel Amazon.co.uk order on amazon.co.uk. Cancel an Amazon.co.uk order that has not shipped yet, by its order number.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/cancel_order`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It cancels every item of the order as you, and confirms the cancellation on the order page. You get the item titles and the order status after. An order that already shipped cannot be cancelled this way, and the run fails. It needs a browser signed in to Amazon.co.uk.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Update a Shopify product's price
 
-Automatically update a Shopify product's price on admin.shopify.com. Changes the price and/or compare-at price of a product in the signed-in Shopify store, found by its id, admin link or handle, then reads the product back to confirm the new prices. For a product with several variants, pick one variant or apply the change to all of them. Prices already at the target are left alone. A rehearsal mode shows the current and new prices without changing anything.
+Automatically update a Shopify product's price on admin.shopify.com. Change the price or the compare-at price of a product in your Shopify store, then check the new prices.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/update_product_price`
-- Updated: 2026-10-29 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Find the product by its id, admin link or handle. For a product with several variants, change one variant or all of them. Prices that already have the target value stay as they are. A rehearsal mode shows the current and new prices and changes nothing. It changes the prices as you, so it needs a browser signed in to your Shopify store.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns store, dryRun, changes, product, updated, alreadyAtTarget.
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/update_produ
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/update_product_price

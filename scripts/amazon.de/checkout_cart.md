@@ -1,11 +1,15 @@
 # Check out Amazon.de cart
 
-Automatically check out Amazon.de cart on amazon.de. Check out your Amazon.de shopping cart in two steps: review the checkout, then order exactly what you reviewed. It checks out the selected cart items with the account's default delivery address, payment method and delivery option, or with the address, card (payment) and delivery_option you pass. With place_order false (the default) it orders nothing and returns the whole checkout: recipient, delivery address, payment method, each item with its ASIN, quantity and price, the delivery options, the order summary, and a review_hash. To order, run it again with place_order true, that review_hash and the same choices: it opens the checkout again and orders only if the recipient, address, payment method, items, selected delivery options and total are still the same. If one changed, it orders nothing and fails with the checkout as it is now, so you can check it and pass its new review_hash. Returns the order number(s), which Cancel Amazon order takes. Fails on an empty cart.
+Automatically check out Amazon.de cart on amazon.de. Check out your Amazon.de shopping cart, after you review the full checkout.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/checkout_cart`
-- Updated: 2026-11-02 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+The first run orders nothing: it shows the address, payment method, each item, the delivery options and the total. A second run places the order as you, and only if the checkout is still the same as the one you reviewed. If something changed, it orders nothing and shows the new checkout. It returns the order numbers and fails on an empty cart. It needs a browser signed in to Amazon.de.
 
 ## Run it
 
@@ -63,7 +67,7 @@ It returns url, stage, groups, totals, address, payment, order_ids, recipient, o
 
 ### Do I need to be logged in to amazon.de?
 
-Yes. It acts as you on amazon.de: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.de cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.de: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.de.
 
 ### Does it change anything on amazon.de, or only read data?
 
@@ -75,6 +79,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.de/checkout_cart, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.de/checkout_cart

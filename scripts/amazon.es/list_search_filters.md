@@ -1,11 +1,15 @@
 # List Amazon.es search filters
 
-Automatically list Amazon.es search filters on amazon.es. List the filters Amazon.es offers for a product search: departments, sort orders and the refinements of its left column for this query. Each filter gives the value Search Amazon.es products takes.
+Automatically list Amazon.es search filters on amazon.es. List the filters Amazon.es offers for a product search: departments, sort orders and refinements.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/list_search_filters`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before a search to narrow the results. Each filter gives the value that the Search Amazon.es products script takes. The filters change with the query. No account is needed.
 
 ## Run it
 

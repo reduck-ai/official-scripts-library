@@ -1,11 +1,15 @@
 # Remove Amazon.de product from cart
 
-Automatically remove Amazon.de product from cart on amazon.de. Remove a product from your Amazon.de shopping cart by ASIN, whatever its quantity, and return what is left in the cart. A product that is not in the cart is reported as not present rather than failing.
+Automatically remove Amazon.de product from cart on amazon.de. Remove a product from your Amazon.de shopping cart and see what is left in it.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/remove_from_cart`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id. It removes the product as you, whatever its quantity. A product that is not in the cart is reported as not present, and the run does not fail. It needs a browser signed in to Amazon.de.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns asin, remaining, was_present, removed_quantity.
 
 ### Do I need to be logged in to amazon.de?
 
-Yes. It acts as you on amazon.de: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.de cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.de: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.de.
 
 ### Does it change anything on amazon.de, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.de/remove_from_cart, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.de/remove_from_cart

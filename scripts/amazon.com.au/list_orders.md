@@ -1,11 +1,15 @@
 # List Amazon.com.au orders
 
-Automatically list Amazon.com.au orders on amazon.com.au. List the orders of your Amazon.com.au account for a period, 10 per page: each order's number, date, total, its items (ASIN and title) and its status as Your Orders shows it, for example "Cancelled" or "Arriving Friday", with the line under it. A period with no orders returns an empty list.
+Automatically list Amazon.com.au orders on amazon.com.au. List your Amazon.com.au orders for a period, with each order's number, date, total, items and status.
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/list_orders`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to track deliveries or to check past purchases. You get 10 orders per page, each with its items and the status line that Your Orders shows, for example Cancelled or Arriving Friday. A period with no orders gives an empty list. It needs a browser signed in to Amazon.com.au.
 
 ## Run it
 

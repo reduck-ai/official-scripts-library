@@ -1,11 +1,15 @@
 # Airtable login
 
-Log into Airtable via Google SSO, picking a specific account when an email is given. Only works on your own paired browser — it relies on that browser's own signed-in Google session rather than injected cookies.
+Sign in to Airtable with Google, with the account you choose.
 
 - Site: airtable.com
 - Address: `reduck/airtable.com/login_with_google`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Airtable scripts when the browser is signed out. Give an email to pick one Google account. It works only on your own paired browser, because it uses the Google session that browser already has. It signs in as you.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/airtable.com/login_with_google
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/airtable.com/login_with_google

@@ -1,11 +1,15 @@
 # List Amazon.es orders
 
-Automatically list Amazon.es orders on amazon.es. List the orders of your Amazon.es account for a period, 10 per page: each order's number, date, total, its items (ASIN and title) and its status as Your Orders shows it, for example "Cancelled" or "Arriving Friday", with the line under it. Pass an order number to Cancel Amazon.es order. A period with no orders returns an empty list.
+Automatically list Amazon.es orders on amazon.es. List your Amazon.es orders for a period, with items, totals and status.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/list_orders`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Each page gives 10 orders with number, date, total, items and status, such as Cancelled. Pass an order number to Cancel Amazon.es order. A period with no orders gives an empty list. It needs a browser signed in to Amazon.es.
 
 ## Run it
 

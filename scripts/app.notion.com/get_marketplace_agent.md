@@ -1,11 +1,15 @@
 # Get Notion Marketplace custom agent
 
-Automatically get Notion Marketplace custom agent on app.notion.com. Fetch one Notion Marketplace custom agent by its URL slug: title, icon, brief and full description, advertised features, gallery images, categories, the integrations it requires (Notion, Slack, …), creator, install count, rating, price, published locales and last update. Read-only.
+Automatically get Notion Marketplace custom agent on app.notion.com. Get the full details of one Notion Marketplace custom agent: description, features, creator, installs, rating and price.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/get_marketplace_agent`
-- Updated: 2026-10-29 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare agents before you install one. Give it the agent's URL slug. You also get its categories, the integrations it needs, its images, its languages and its last update. It changes nothing. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -65,7 +69,7 @@ It returns id, url, icon, slug, price, title, images, rating, creator, locales, 
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -77,6 +81,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/get_marketplace
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/get_marketplace_agent

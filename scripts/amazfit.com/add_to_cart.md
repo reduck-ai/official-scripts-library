@@ -1,11 +1,15 @@
 # Add to Amazfit cart
 
-Automatically add to Amazfit cart on amazfit.com. Add an Amazfit US (us.amazfit.com) product to the shopping cart by its handle or product link, with an optional variant id (from Get Amazfit product; the only variant when the product has one) and quantity from 1 to 10, and return the cart afterwards: each line with its line id, ids, name, variant, quantity, prices in US dollars and a review_hash, plus the item count and subtotal. Works as a guest: lines already in the cart stay. Nothing is paid or ordered. A sold-out variant, an unknown handle, or a product with several variants and no variant id fails with an error.
+Automatically add to Amazfit cart on amazfit.com. Add an Amazfit US product to your cart and get the cart with prices in US dollars.
 
 - Site: amazfit.com
 - Address: `reduck/amazfit.com/add_to_cart`
-- Updated: 2026-11-30 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's link or handle, a variant id when the product has several, and a quantity from 1 to 10. Lines already in the cart stay. A sold-out variant or an unknown product fails with an error. It adds the product to the cart of this browser, as a guest. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

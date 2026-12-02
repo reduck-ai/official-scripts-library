@@ -1,11 +1,15 @@
 # List Notion Marketplace custom agents
 
-Automatically list Notion Marketplace custom agents on app.notion.com. List the custom agents published on the Notion Marketplace (app.notion.com/marketplace/custom-agents). Returns the total count and one page of agents, each with id, slug, url, title, briefDescription, icon, features, installCount, rating and updatedAt. Order by "popular" (default) or "recent"; paginate with limit/offset. Read-only.
+Automatically list Notion Marketplace custom agents on app.notion.com. Get the custom agents on the Notion Marketplace, with their description, install count and rating.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/list_marketplace_agents`
-- Updated: 2026-11-02 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find popular or recent Notion agents, or to follow the marketplace. You get one page of agents at a time, with the total count, sorted by popular or recent. It changes nothing in Notion. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns url, count, limit, agents, offset, hasMore.
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/list_marketplac
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/list_marketplace_agents

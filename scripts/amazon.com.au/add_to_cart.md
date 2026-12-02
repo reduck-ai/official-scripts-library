@@ -1,11 +1,15 @@
 # Add Amazon.com.au product to cart
 
-Automatically add Amazon.com.au product to cart on amazon.com.au. Add a product to your Amazon.com.au shopping cart by ASIN, with an optional quantity. Returns the product's cart line after the add (quantity, price) and the cart's item count and subtotal. Products whose page offers only Buy Now or Pre-order now have no add-to-cart button and fail.
+Automatically add Amazon.com.au product to cart on amazon.com.au. Add a product to your Amazon.com.au cart and get the cart line, item count and subtotal.
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id and a quantity if you want. It adds the product to your cart as you. Products that show only Buy Now or Pre-order have no add-to-cart button, and the run fails. It needs a browser signed in to Amazon.com.au.
 
 ## Run it
 

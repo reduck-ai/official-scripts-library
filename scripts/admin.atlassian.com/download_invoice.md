@@ -1,11 +1,15 @@
 # Download an Atlassian invoice PDF
 
-Automatically download an Atlassian invoice PDF on admin.atlassian.com. Download one Atlassian (admin.atlassian.com) billing invoice, given the downloadUrl, or the id plus transaction_account, that admin.atlassian.com/list_invoices returns. Returns the filename plus the PDF as base64, for you to decode and save. Only an organization billing admin can download invoices.
+Automatically download an Atlassian invoice PDF on admin.atlassian.com. Download an Atlassian billing invoice as a PDF.
 
 - Site: admin.atlassian.com
 - Address: `reduck/admin.atlassian.com/download_invoice`
-- Updated: 2026-11-02 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect invoices for your accounts. Get the invoice from the list_invoices script first. You get the file name and the PDF. Only a billing admin of the organization can download invoices. It needs a browser signed in to Atlassian.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns via, filename, pdf_base64, size_bytes.
 
 ### Do I need to be logged in to admin.atlassian.com?
 
-Yes. It acts as you on admin.atlassian.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.atlassian.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.atlassian.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.atlassian.com.
 
 ### Does it change anything on admin.atlassian.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.atlassian.com/download_i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.atlassian.com/download_invoice

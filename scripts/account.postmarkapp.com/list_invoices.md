@@ -1,11 +1,15 @@
 # List Postmark receipts
 
-Automatically list Postmark receipts on account.postmarkapp.com. List the billing receipts of the signed-in Postmark account: receiptId (for download_invoice), invoice date, purchase description and amount. An account with no receipts returns an empty list.
+Automatically list Postmark receipts on account.postmarkapp.com. List the billing receipts of your Postmark account, with date, description and amount.
 
 - Site: account.postmarkapp.com
 - Address: `reduck/account.postmarkapp.com/list_invoices`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect receipts for your accounting. Each receipt has an id that you can pass to the download_invoice script. An account with no receipts returns an empty list. It needs a browser signed in to Postmark.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, hasMore, receipts.
 
 ### Do I need to be logged in to account.postmarkapp.com?
 
-Yes. It acts as you on account.postmarkapp.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the account.postmarkapp.com cookies saved by the Reduck extension.
+Yes. It acts as you on account.postmarkapp.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for account.postmarkapp.com.
 
 ### Does it change anything on account.postmarkapp.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/account.postmarkapp.com/list_i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/account.postmarkapp.com/list_invoices

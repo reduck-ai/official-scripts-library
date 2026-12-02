@@ -1,11 +1,15 @@
 # Get Amazon.de checkout information
 
-Automatically get Amazon.de checkout information on amazon.de. Review the checkout of your Amazon.de cart without ordering: recipient, delivery address, payment method, each selected item with its ASIN, quantity and price, the delivery options with their prices, the order summary down to the order total, and a review_hash. Pass address, payment (a card's last 4 digits) and delivery_option to review the checkout with those choices instead of the account's defaults. Pass the review_hash and the same choices to Place Amazon order to order exactly this checkout. The cart stays as it is. Fails on an empty cart.
+Automatically get Amazon.de checkout information on amazon.de. Review the checkout of your Amazon.de cart without ordering: address, payment, items, delivery options and order total.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/get_checkout_information`
-- Updated: 2026-11-02 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check what an order will cost before you place it. You can choose another address, card or delivery option to see the checkout with those choices. The answer includes a check code that Place Amazon order takes to order exactly this checkout. The cart stays as it is, and nothing is ordered. It fails on an empty cart. It needs a browser signed in to Amazon.de.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns groups, totals, address, payment, recipient, order_total, review_hash
 
 ### Do I need to be logged in to amazon.de?
 
-Yes. It acts as you on amazon.de: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.de cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.de: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.de.
 
 ### Does it change anything on amazon.de, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.de/get_checkout_informa
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.de/get_checkout_information

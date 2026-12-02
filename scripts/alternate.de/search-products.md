@@ -1,11 +1,15 @@
 # Search Alternate products
 
-Automatically search Alternate products on alternate.de. Search products on Alternate Germany (alternate.de, the German store) by keywords, and get one page of results in the order the site gives for relevance: each product with its Alternate product id (Art.-Nr.), name, brand, variant line, link, image, price and currency (euros, VAT included), rating count, availability as the site shows it, and key specifications. A page has up to 24 results: pass page for the next ones, and use total to know how many pages there are. The site answers almost every search with products, close matches included. A page after the last one gives an empty list. When the site sends a search to another page (a brand or category page), redirectUrl gives that page.
+Automatically search Alternate products on alternate.de. Search Alternate Germany and get up to 24 products per page, with price in euros, availability and key specifications.
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/search-products`
-- Updated: 2026-11-30 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare computer parts and electronics on alternate.de. Each product has its Alternate id, name, brand, link, image and rating count. The site returns close matches for almost every search. A page after the last one gives an empty list. No account is needed.
 
 ## Run it
 

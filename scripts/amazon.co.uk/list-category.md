@@ -1,11 +1,15 @@
 # List Amazon.co.uk category page
 
-Automatically list Amazon.co.uk category page on amazon.co.uk. List one page of an Amazon.co.uk search or category listing, from its link as shown on Amazon: the products in page order (ASIN, position, sponsored flag). Pass the ASINs to Get Amazon.co.uk product for details.
+Automatically list Amazon.co.uk category page on amazon.co.uk. List the products of one Amazon.co.uk search or category page, in page order.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/list-category`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see which products rank on a page and which are sponsored. Give the page link as shown on Amazon. Each product comes with its id, position and sponsored flag. For the details, pass the ids to the Get Amazon.co.uk product script. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # ClickUp login (Google SSO)
 
-Log into ClickUp with Continue with Google, picking the given Google account, and land in your ClickUp workspace. Returns straight away if already signed in, and reports the ClickUp account that is signed in. Needs a browser that is already signed in to that Google account.
+Sign in to ClickUp with your Google account and open your workspace.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/login_with_google`
-- Updated: 2026-11-23 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other ClickUp scripts when the browser is signed out. It picks the Google account you give. If you are already signed in, it stops at once and tells you which ClickUp account is signed in. It needs a browser signed in to that Google account.
 
 ## Run it
 
@@ -42,7 +46,7 @@ It returns name, account, already, loggedIn.
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/login_with_goo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/login_with_google

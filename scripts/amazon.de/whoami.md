@@ -1,11 +1,15 @@
 # Amazon.de whoami (signed-in account)
 
-Report which Amazon.de account this browser is signed in as: the first name of the account, as the site shows it in its header (Amazon hides the full name and email behind a password re-check). Fails with a signed-out error when the browser is not signed in to Amazon.
+Check which Amazon.de account this browser is signed in to, by its first name.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/whoami`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Amazon.de scripts. You get only the first name that the site shows in its header, because Amazon hides the full name and email. If the browser is signed out, the run fails with a signed-out error.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns name, loggedIn, firstName.
 
 ### Do I need to be logged in to amazon.de?
 
-Yes. It acts as you on amazon.de: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.de cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.de: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.de.
 
 ### Does it change anything on amazon.de, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.de/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.de/whoami

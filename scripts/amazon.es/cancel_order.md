@@ -1,11 +1,15 @@
 # Cancel Amazon.es order
 
-Automatically cancel Amazon.es order on amazon.es. Cancel an Amazon.es order that has not shipped yet, by order number, and confirm the cancellation on the order page. Every item of the order is cancelled; returns the item titles and the order's status afterwards. Orders that already shipped cannot be cancelled this way and fail.
+Automatically cancel Amazon.es order on amazon.es. Cancel an Amazon.es order that has not shipped yet, by its order number.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/cancel_order`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It cancels every item of the order as you and confirms it on the order page. You get the item titles and the order's status afterwards. An order that has already shipped cannot be cancelled this way, and the run fails. It needs a browser signed in to Amazon.es.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get Amazon.co.uk checkout information
 
-Automatically get Amazon.co.uk checkout information on amazon.co.uk. Review the checkout of your Amazon.co.uk cart without ordering: recipient, delivery address, payment method, each selected item with its ASIN, quantity and price, the delivery options with their prices, the order summary down to the order total, and a review_hash. Pass address, payment (a card's last 4 digits) and delivery_option to review the checkout with those choices instead of the account's defaults. Pass the review_hash and the same choices to Place Amazon.co.uk order to order exactly this checkout. The cart stays as it is. Fails on an empty cart.
+Automatically get Amazon.co.uk checkout information on amazon.co.uk. Review your Amazon.co.uk checkout before you order: address, payment method, items, delivery options and order total.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get_checkout_information`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check what an order will cost before you place it. You can try another address, card or delivery option instead of the account defaults. The result gives a check code that the Place Amazon.co.uk order script needs to order exactly this checkout. Nothing is ordered and the cart does not change. It fails on an empty cart. It needs a browser signed in to Amazon.co.uk.
 
 ## Run it
 

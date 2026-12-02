@@ -1,11 +1,15 @@
 # Remove from Amazfit cart
 
-Automatically remove from Amazfit cart on amazfit.com. Remove one line from the Amazfit US (us.amazfit.com) shopping cart of this browser, whatever its quantity, by its line id and the review_hash that List Amazfit cart items gives for it, and return what is left. The review_hash makes sure the line is still the one that was reviewed (same variant, quantity and price): when it changed, or the line is not in the cart, nothing is removed and the run fails with an error.
+Automatically remove from Amazfit cart on amazfit.com. Remove one line from your Amazfit US cart and see what is left.
 
 - Site: amazfit.com
 - Address: `reduck/amazfit.com/remove_from_cart`
-- Updated: 2026-11-30 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up the cart before checkout. It removes the whole line, whatever its quantity. If the line changed since you listed the cart, or is not in the cart, it removes nothing and fails with an error. It acts on the cart of this browser. No account is needed.
 
 ## Run it
 

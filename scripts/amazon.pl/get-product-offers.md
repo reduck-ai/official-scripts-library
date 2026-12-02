@@ -1,11 +1,15 @@
 # Get Amazon.pl product offers from all sellers
 
-Automatically get Amazon.pl product offers from all sellers on amazon.pl. List every seller offering an Amazon.pl product, one page of 10 offers at a time: price as the page shows it, condition, seller name and id, seller rating, ships-from and delivery estimate. Page 1 also carries the buy-box offer. Prices are pinned to a Polish postcode.
+Automatically get Amazon.pl product offers from all sellers on amazon.pl. List every seller that offers an Amazon.pl product, with price, condition, seller rating and delivery estimate.
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/get-product-offers`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare sellers for one product. You get 10 offers a page, and page 1 also shows the main buy box offer. Prices are for a delivery address in Poland. No account is needed.
 
 ## Run it
 

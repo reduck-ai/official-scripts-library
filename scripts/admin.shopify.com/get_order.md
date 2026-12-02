@@ -1,11 +1,15 @@
 # Get a Shopify order
 
-Automatically get a Shopify order on admin.shopify.com. Returns the details of one order in the signed-in Shopify store, found by its order number, id or admin link: customer, contact details, payment and fulfilment status, the payment summary lines as the admin displays them (subtotal, shipping, tax, discounts, total), the displayed total, shipping and billing addresses, and every line item with its quantity and price. An order number that does not exist fails with a clear error. Orders whose items are already fulfilled are not read yet.
+Automatically get a Shopify order on admin.shopify.com. Get the full details of one order in your Shopify store: customer, addresses, items, payment and fulfilment status.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/get_order`
-- Updated: 2026-11-16 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check an order or copy its data into another tool. Give the order number, its id or its admin link. You get each line item with its quantity and price, and the payment summary as the admin shows it. Orders with items that are already fulfilled are not read yet. It needs a browser signed in to your Shopify store admin.
 
 ## Run it
 
@@ -69,7 +73,7 @@ It returns id, gid, name, note, tags, email, phone, store, total, closed, summar
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -81,6 +85,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/get_order, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/get_order

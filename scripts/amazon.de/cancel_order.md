@@ -1,11 +1,15 @@
 # Cancel Amazon.de order
 
-Automatically cancel Amazon.de order on amazon.de. Cancel an Amazon.de order that has not shipped yet, by order number, and confirm the cancellation on the order page. Every item of the order is cancelled; returns the item titles and the order's status afterwards. Orders that already shipped cannot be cancelled this way and fail.
+Automatically cancel Amazon.de order on amazon.de. Cancel an Amazon.de order that has not shipped yet, by its order number.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/cancel_order`
-- Updated: 2026-11-16 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to stop an order you placed by mistake. It cancels every item of the order as you and returns the item titles and the order's status after the cancellation. An order that has already shipped cannot be cancelled this way, and the run fails. It needs a browser signed in to Amazon.de.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns items, status, pending, order_id, cancelled.
 
 ### Do I need to be logged in to amazon.de?
 
-Yes. It acts as you on amazon.de: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.de cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.de: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.de.
 
 ### Does it change anything on amazon.de, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.de/cancel_order, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.de/cancel_order

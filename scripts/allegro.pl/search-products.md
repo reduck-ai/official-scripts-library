@@ -1,11 +1,15 @@
 # Search Allegro products
 
-Automatically search Allegro products on allegro.pl. Search Allegro (allegro.pl) offers by free-text query, with Allegro's own filters: category, sort order, price range in zloty, condition, offer type (buy now or auction), free delivery and Super Seller only. Returns one page of results: query, page, total_results, last_page, has_next_page and items (product_id, catalog_product_id, title, url, price, list_price, currency, rating, review_count, image_url, seller, delivery_price, price_with_delivery, free_delivery, promoted, sponsored). Prices are in Polish zloty (PLN). product_id is the offer number that Get Allegro product and Get Allegro product reviews take. Results include promoted and sponsored offers, marked as such. Allegro also answers a query that matches nothing exactly with loosely related offers; has_next_page is false on the last page. Brand, color and other category-specific filters are not offered.
+Automatically search Allegro products on allegro.pl. Search Allegro offers with its own filters and get prices in zloty, ratings, sellers and delivery prices.
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/search-products`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+You can filter by category, price range, condition, buy now or auction, free delivery and Super Seller. Results include promoted and sponsored offers, marked as such. Brand, colour and other category filters are not available. No account is needed.
 
 ## Run it
 

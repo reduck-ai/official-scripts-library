@@ -1,11 +1,15 @@
 # List Amazon.es cart items
 
-Automatically list Amazon.es cart items on amazon.es. List the items in your Amazon.es shopping cart: ASIN, title, quantity and unit price, whether each is selected for checkout and whether it is out of stock, plus the cart subtotal. An empty cart returns an empty list. Saved-for-later items are not included. A signed-out browser fails with a signed-out error asking to sign in to amazon.es.
+Automatically list Amazon.es cart items on amazon.es. List your Amazon.es cart: each item with its title, quantity, unit price and stock, plus the subtotal.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you order. It also tells if each item is selected for checkout. Items saved for later are not in the list. An empty cart gives an empty list. It needs a browser signed in to Amazon.es.
 
 ## Run it
 

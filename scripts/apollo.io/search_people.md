@@ -1,11 +1,15 @@
 # Search Apollo people by job title
 
-Automatically search Apollo people by job title on apollo.io. Search Apollo's people database by job title (Find People, Job Titles filter). Returns name, title, company, location, LinkedIn URL, and email status for each match on the requested page.
+Automatically search Apollo people by job title on apollo.io. Search Apollo's people database by job title, with company, location, LinkedIn link and email status.
 
 - Site: apollo.io
 - Address: `reduck/apollo.io/search_people`
-- Updated: 2026-11-20 (v22)
+- Updated: 2026-12-01 (v22)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build a list of leads for a role. It returns one page of matches at a time, with name, title and company for each person. It needs a browser signed in to Apollo.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns people, job_title, totalEntries.
 
 ### Do I need to be logged in to apollo.io?
 
-Yes. It acts as you on apollo.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the apollo.io cookies saved by the Reduck extension.
+Yes. It acts as you on apollo.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for apollo.io.
 
 ### Does it change anything on apollo.io, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/apollo.io/search_people, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/apollo.io/search_people

@@ -1,11 +1,15 @@
 # Shopify store admin login (Google SSO)
 
-Log into a Shopify store admin via Google SSO — clicks 'Continue with Google' on accounts.shopify.com, picks the account, skips the passkey-enrollment prompt if shown, then opens admin.shopify.com/store/<store>. Pass the store handle.
+Sign in to a Shopify store admin with Google and open the store.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/login_with_google`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the store handle. It clicks Continue with Google, picks the account, skips the passkey prompt if one shows, then opens the store admin. Run it before other Shopify admin scripts. It needs a browser that can sign in to Shopify with your Google account.
 
 ## Run it
 
@@ -44,7 +48,7 @@ It returns url, store, account, already, loggedIn.
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/login_with_g
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/login_with_google

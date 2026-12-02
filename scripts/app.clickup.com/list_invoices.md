@@ -1,11 +1,15 @@
 # ClickUp — list invoices
 
-Automatically list invoices on app.clickup.com. List a ClickUp workspace's billing invoices (date, number, amount); optional download saves each PDF to the browser's Downloads folder.
+Automatically list invoices on app.clickup.com. List the billing invoices of your ClickUp workspace, with date, number and amount.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/list_invoices`
-- Updated: 2026-10-29 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect invoices for your accounting. It can also save each invoice PDF to the browser's Downloads folder. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns invoices, workspaceId.
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/list_invoices,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/list_invoices

@@ -1,11 +1,15 @@
 # List Amazon.se deals
 
-Automatically list Amazon.se deals on amazon.se. List the deals on Amazon.se's deals page (erbjudanden, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. A product without a deal of its own can appear in the grid; its deal fields are null.
+Automatically list Amazon.se deals on amazon.se. List the deals on the Amazon.se deals page, 30 at a time, with prices, discounts and end times.
 
 - Site: amazon.se
 - Address: `reduck/amazon.se/list_deals`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow deals and Black Friday offers on the Swedish Amazon store. You can choose a tab of the page, refinements, a discount range and a price range when the page offers them. A filter the page does not offer is refused. No account is needed.
 
 ## Run it
 

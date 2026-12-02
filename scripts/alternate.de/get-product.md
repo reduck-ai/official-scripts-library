@@ -1,11 +1,15 @@
 # Get Alternate product
 
-Automatically get Alternate product on alternate.de. Get one product of Alternate Germany (alternate.de, the German store) from its Alternate product id (Art.-Nr.) or product page link: name, brand, category, link, image, description, barcode number, manufacturer part number, price and currency (euros, VAT included), availability, condition, seller, average rating out of 5 and rating count, and whether the page offers an add to cart button. An id that is not an Alternate product fails with an error that says so.
+Automatically get Alternate product on alternate.de. Get an Alternate Germany product with its price in euros, availability, barcode, part number and rating.
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check one product on alternate.de from its article number or link. You also get the name, brand, category, description, seller, condition and whether the page offers an add to cart button. Prices include VAT. An id that is not an Alternate product gives an error. No account is needed.
 
 ## Run it
 

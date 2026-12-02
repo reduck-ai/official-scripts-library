@@ -1,11 +1,15 @@
 # Get an Amazon.nl deal
 
-Automatically get an Amazon.nl deal on amazon.nl. Read one deal on Amazon.nl by its deal id (the 8-character id in an amazon.nl/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, title, URL, image, deal price and list price with their labels, rating, review count and brand. A deal that Amazon shows no product for is refused.
+Automatically get an Amazon.nl deal on amazon.nl. Get one Amazon.nl deal with every product in it and its deal price.
 
 - Site: amazon.nl
 - Address: `reduck/amazon.nl/get_deal`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the deal id from a deal link or from list_deals. You get the deal type, state, discount, end time and percent claimed. For each product you get the title, link, deal price and list price, rating and brand. A deal with no product shown is refused. No account is needed.
 
 ## Run it
 

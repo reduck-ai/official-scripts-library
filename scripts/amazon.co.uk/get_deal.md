@@ -1,11 +1,15 @@
 # Get an Amazon.co.uk deal
 
-Automatically get an Amazon.co.uk deal on amazon.co.uk. Get one Amazon.co.uk deal by its id (deal_id from List Amazon.co.uk deals or Get Amazon.co.uk product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, title, URL, image, deal price and list price, rating and review count. A deal that has ended or does not exist is refused with a message that says so.
+Automatically get an Amazon.co.uk deal on amazon.co.uk. Get one Amazon.co.uk deal with every product in it and its deal price.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get_deal`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the deal id from List Amazon.co.uk deals or Get Amazon.co.uk product. You get the deal type, state, discount, end time and, for lightning deals, the percent claimed. For each product you get the title, link, deal price, list price and rating. A deal that ended or does not exist is refused. No account is needed.
 
 ## Run it
 

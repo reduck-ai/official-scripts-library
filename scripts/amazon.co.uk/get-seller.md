@@ -1,11 +1,15 @@
 # Get Amazon.co.uk seller profile and feedback
 
-Automatically get Amazon.co.uk seller profile and feedback on amazon.co.uk. Look up an Amazon.co.uk marketplace seller by seller ID: display name, storefront, description, customer service phone, registered business details, and feedback by period (30 days, 90 days, 12 months, lifetime) with the 12-month positive percentage.
+Automatically get Amazon.co.uk seller profile and feedback on amazon.co.uk. Look up an Amazon.co.uk marketplace seller, with business details and feedback ratings.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get-seller`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a seller before you buy from them. Give it the seller id. You get the name, storefront, customer service phone, registered business details and feedback for 30 days, 90 days, 12 months and lifetime. No account is needed.
 
 ## Run it
 

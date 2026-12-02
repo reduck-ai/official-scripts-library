@@ -1,11 +1,15 @@
 # Get Current Notion User
 
-Automatically get Current Notion User on app.notion.com. Report which Notion account this browser is signed in as: email, name, a current workspace and every workspace the account belongs to. When the browser is not signed in to Notion, the run fails with a sign-in error that says to sign in to app.notion.com and retry.
+Automatically get Current Notion User on app.notion.com. Check which Notion account this browser is signed in to: email, name and workspaces.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/get_current_user`
-- Updated: 2026-10-23 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Notion scripts. You get the current workspace and every workspace the account belongs to. If the browser is signed out, the run fails and asks you to sign in to app.notion.com.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns name, email, loggedIn, workspaces, workspaceName.
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/get_current_use
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/get_current_user

@@ -1,11 +1,15 @@
 # Get current ClickUp user
 
-Automatically get current ClickUp user on app.clickup.com. Report which ClickUp account this browser is signed in as: the full name and email. The name is null when the account has none. When the browser is signed out of ClickUp, the run fails with a signed-out error asking you to sign in to app.clickup.com.
+Automatically get current ClickUp user on app.clickup.com. Check which ClickUp account this browser is signed in to: full name and email.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/get_current_user`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other ClickUp scripts. The name is empty when the account has none. If the browser is signed out, the run fails and asks you to sign in to app.clickup.com.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns name, email.
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/get_current_us
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/get_current_user

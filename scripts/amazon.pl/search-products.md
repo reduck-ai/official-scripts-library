@@ -1,11 +1,15 @@
 # Search Amazon.pl products
 
-Automatically search Amazon.pl products on amazon.pl. Search Amazon.pl by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: złoty unless the browser prefers another. Pinned to a Polish postcode.
+Automatically search Amazon.pl products on amazon.pl. Search Amazon.pl and get one page of products with price, rating, deals and badges.
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products and prices on Amazon.pl. You can filter by department, price range and refinements, and change the sort order. Prices are in złoty unless the browser prefers another currency. No account is needed.
 
 ## Run it
 

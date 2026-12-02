@@ -4,7 +4,7 @@ Automatically search Amazon.com.au products on amazon.com.au. Search Amazon.com.
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

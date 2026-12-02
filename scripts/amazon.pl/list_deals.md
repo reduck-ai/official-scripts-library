@@ -1,11 +1,15 @@
 # List Amazon.pl deals
 
-Automatically list Amazon.pl deals on amazon.pl. List the deals on Amazon.pl's deals page (okazje, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
+Automatically list Amazon.pl deals on amazon.pl. Get the deals on Amazon.pl, 30 per page, with deal price, list price, discount and end time.
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/list_deals`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow Black Friday and lightning deals on Amazon Poland. You can filter by tab, discount, price and the filters the page offers. A filter the page does not offer is refused. Tabs and filters change with Amazon's events. No account is needed.
 
 ## Run it
 

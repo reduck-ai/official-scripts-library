@@ -1,11 +1,15 @@
 # Get Academy product reviews
 
-Automatically get Academy product reviews on academy.com. Read one page of the customer reviews of an Academy Sports + Outdoors product by its part number, 10 at a time, sorted newest first, most helpful, highest or lowest rated, or oldest, optionally only one star rating, only reviews with photos or only verified purchases. Each review gives its rating, title, text, author, date, recommendation, helpful votes, verified and incentivized badges, the site it was first posted on, photos and secondary ratings. total_results is the count for the filters. A part number with no review returns an empty list, and so does one the site does not know: its review service answers both the same way. Works on a managed browser without a proxy.
+Automatically get Academy product reviews on academy.com. Read the customer reviews of an Academy Sports + Outdoors product, 10 at a time, with rating, text, author and date.
 
 - Site: academy.com
 - Address: `reduck/academy.com/get-product-reviews`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what buyers say about a product. You can sort the reviews and keep only one star rating, reviews with photos or verified purchases. An unknown part number and a product with no review both give an empty list. No account is needed.
 
 ## Run it
 

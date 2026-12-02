@@ -1,11 +1,15 @@
 # Remove Alza.cz product from cart
 
-Automatically remove Alza.cz product from cart on alza.cz. Remove a product from the Alza.cz cart of this browser by its product id, whatever its quantity, and return what is left in the cart: each line with its product id, name, quantity, unit price and line price in Czech crowns, plus the item count and total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure.
+Automatically remove Alza.cz product from cart on alza.cz. Remove a product from your Alza.cz cart and see what is left, with prices in Czech crowns.
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id. It removes the whole line, whatever its quantity, from the cart of the browser, as you. A product that is not in the cart is reported as not removed, and the cart stays the same. No account is needed.
 
 ## Run it
 

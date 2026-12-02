@@ -1,11 +1,15 @@
 # Get Amazon.es bestsellers by category
 
-Automatically get Amazon.es bestsellers by category on amazon.es. Read Amazon.es's Best Sellers list for a top-level category: rank, ASIN, title, price, rating and review count. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pass the category's URL slug, as it appears on amazon.es/gp/bestsellers.
+Automatically get Amazon.es bestsellers by category on amazon.es. Get the Amazon.es Best Sellers list of a category, with rank, title, price, rating and review count.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get_bestsellers_category`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what sells best in one category on Amazon Spain. Give the category's name as it shows in the Best Sellers link. Prices are in euros unless the browser prefers another currency. No account is needed.
 
 ## Run it
 

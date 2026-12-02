@@ -1,11 +1,15 @@
 # Mistral login (Google SSO)
 
-Log into the Mistral admin console (admin.mistral.ai) with Google SSO, handling the Google account chooser and the first-time consent screen, and land on the admin console. If you are already signed in, it returns immediately without repeating the login. Pass `email` to pick a specific Google account.
+Sign in to the Mistral admin console with your Google account.
 
 - Site: admin.mistral.ai
 - Address: `reduck/admin.mistral.ai/login_with_google`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Mistral scripts. It goes through the Google account chooser and the first consent screen, and ends on the admin console. If you are already signed in, it returns at once. You can choose which Google account to use. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns url, account, loggedIn.
 
 ### Do I need to be logged in to admin.mistral.ai?
 
-Yes. It acts as you on admin.mistral.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.mistral.ai cookies saved by the Reduck extension.
+Yes. It acts as you on admin.mistral.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.mistral.ai.
 
 ### Does it change anything on admin.mistral.ai, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.mistral.ai/login_with_go
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.mistral.ai/login_with_google

@@ -1,11 +1,15 @@
 # Add Amazon.co.uk product to cart
 
-Automatically add Amazon.co.uk product to cart on amazon.co.uk. Add a product to your Amazon.co.uk shopping cart by ASIN, with an optional quantity. Returns the product's cart line after the add (quantity, price) and the cart's item count and subtotal. Products whose page offers only Buy Now or Pre-order now have no add-to-cart button and fail; use Buy Amazon.co.uk product now for those.
+Automatically add Amazon.co.uk product to cart on amazon.co.uk. Add an Amazon.co.uk product to your cart, and get the cart line, item count and subtotal back.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id and an optional quantity. It adds the product to your cart as you. Products that offer only Buy Now or Pre-order have no add to cart button, so the run fails; use the Buy Amazon.co.uk product now script for those. It needs a browser signed in to Amazon.co.uk.
 
 ## Run it
 

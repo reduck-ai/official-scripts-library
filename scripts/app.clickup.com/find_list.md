@@ -1,11 +1,15 @@
 # List all ClickUp lists in a workspace
 
-Automatically list all ClickUp lists in a workspace on app.clickup.com. Returns every list in a ClickUp workspace with its identifier, link, space and folder, so a list name can be turned into the identifier other ClickUp scripts need. Lists that sit directly in a space have no folder. Choosing a list by name is left to the caller.
+Automatically list all ClickUp lists in a workspace on app.clickup.com. Get every list in a ClickUp workspace, with its id, link, space and folder.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/find_list`
-- Updated: 2026-11-20 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the id of a list from its name, before you run other ClickUp scripts. Lists that are directly in a space have no folder. It does not choose a list for you: you pick it by name from the results. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns lists, totalLists, workspaceId.
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/find_list, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/find_list

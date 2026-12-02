@@ -1,11 +1,15 @@
 # Remove Amazon.co.uk product from cart
 
-Automatically remove Amazon.co.uk product from cart on amazon.co.uk. Remove a product from your Amazon.co.uk shopping cart by ASIN, whatever its quantity, and return what is left in the cart. A product that is not in the cart is reported as not present rather than failing.
+Automatically remove Amazon.co.uk product from cart on amazon.co.uk. Remove a product from your Amazon.co.uk cart and get what is left in the cart.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a cart before you check out. Give the product's id. It removes the product whatever its quantity. A product that is not in the cart is reported as not present. It needs a browser signed in to Amazon.co.uk.
 
 ## Run it
 

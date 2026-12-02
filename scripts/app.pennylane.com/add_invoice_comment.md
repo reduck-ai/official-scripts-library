@@ -1,11 +1,15 @@
 # Comment on a Pennylane supplier invoice
 
-Automatically comment on a Pennylane supplier invoice on app.pennylane.com. Adds a comment to a Pennylane supplier invoice, in its comment thread, where the company team and the accountant read it. Returns the new comment's id and text, and how many comments the invoice now has, as read back from Pennylane. Fails when the invoice does not exist and when signed out of Pennylane.
+Automatically comment on a Pennylane supplier invoice on app.pennylane.com. Add a comment to a Pennylane supplier invoice, where your team and your accountant read it.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/add_invoice_comment`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to ask a question or leave a note on an invoice. It posts the comment as you and returns its id, its text and the number of comments the invoice now has. The run fails when the invoice does not exist. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns label, content, commentId, invoiceId, commentsCount.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/add_invoice_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/add_invoice_comment

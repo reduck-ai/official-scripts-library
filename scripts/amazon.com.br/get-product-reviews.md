@@ -1,11 +1,15 @@
 # Get Amazon.com.br product reviews
 
-Automatically get Amazon.com.br product reviews on amazon.com.br. Fetch Amazon.com.br customer reviews for a product by ASIN. With a signed-in Amazon session it returns 10 reviews at a time, with sort, star, media, verified-purchase and keyword filters, plus a cursor for the next 10. Without a session it returns the top reviews shown on the product page (one page only, no filters, reviews from other Amazon countries included), says so in the result, and fails with a clear error instead of ignoring a filter or cursor it cannot serve. Returns the product's rating summary and each review's rating, title, text, country, reviewer, variation, helpful votes, verified badge, Vine badge, images and videos. The page writes review dates in Portuguese: dateText carries the date as shown, while date is null.
+Automatically get Amazon.com.br product reviews on amazon.com.br. Get the customer reviews of an Amazon.com.br product, with the rating summary and each review's text and stars.
 
 - Site: amazon.com.br
 - Address: `reduck/amazon.com.br/get-product-reviews`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read what buyers say about a product before you buy or sell it. Each review has its rating, title, text, reviewer, verified badge, images and videos. Review dates stay in Portuguese, as the page shows them. No account is needed for the top reviews. With a browser signed in to Amazon, you can filter, sort and read more reviews, 10 at a time.
 
 ## Run it
 

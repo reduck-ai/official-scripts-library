@@ -1,11 +1,15 @@
 # List Amazon.es category page
 
-Automatically list Amazon.es category page on amazon.es. List one page of an Amazon.es search or category listing, from its link as shown on Amazon: the products in page order (ASIN, position, sponsored flag). Pass the ASINs to Get Amazon.es product for details.
+Automatically list Amazon.es category page on amazon.es. Get the products of one page of an Amazon.es search or category listing, in page order.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/list-category`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the link of the listing as it shows on Amazon.es. For each product you get its id, its position and if it is sponsored. For prices and details, pass the product ids to the Get Amazon.es product script. No account is needed.
 
 ## Run it
 

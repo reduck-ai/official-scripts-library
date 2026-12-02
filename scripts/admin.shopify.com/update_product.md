@@ -1,11 +1,15 @@
 # Update a Shopify product
 
-Automatically update a Shopify product on admin.shopify.com. Changes an existing product in the signed-in Shopify store, found by its id, admin link or handle: its title, description, vendor, type, status, or tags (replace them all, or add and remove individual tags). Fields already at the requested value are left alone, and the product is read back afterwards to confirm what changed. A rehearsal mode shows the current and new values without changing anything. Use admin.shopify.com/update_product_price for prices.
+Automatically update a Shopify product on admin.shopify.com. Change the title, description, vendor, type, status or tags of a product in your Shopify store.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/update_product`
-- Updated: 2026-11-19 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to edit a product without opening the Shopify admin. Find the product by its id, admin link or handle. You can replace all tags, or add and remove some. It changes the product as you, then reads it back to confirm what changed. A rehearsal mode shows the current and new values and changes nothing. It does not change prices: use the update_product_price script. It needs a browser signed in to Shopify.
 
 ## Run it
 
@@ -61,7 +65,7 @@ It returns store, dryRun, changes, product, updated.
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/update_produ
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/update_product

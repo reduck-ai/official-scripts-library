@@ -1,11 +1,15 @@
 # Amazon.co.uk whoami (signed-in account)
 
-Report which Amazon.co.uk account this browser is signed in as: the first name shown in the header. Fails with a signed-out error when the browser is not signed in to Amazon.co.uk.
+Check which Amazon.co.uk account this browser is signed in to, by the first name shown on the site.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/whoami`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Amazon.co.uk scripts. If the browser is signed out, the run fails with a signed-out error. It reads nothing else from the account.
 
 ## Run it
 

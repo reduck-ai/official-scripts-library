@@ -1,11 +1,15 @@
 # List Shopify store orders
 
-Automatically list Shopify store orders on admin.shopify.com. Lists orders from the signed-in Shopify admin, with the order number, customer, total, payment and fulfilment status and date.
+Automatically list Shopify store orders on admin.shopify.com. List the orders of your Shopify store with customer, total, payment status, fulfilment status and date.
 
 - Site: admin.shopify.com
 - Address: `reduck/admin.shopify.com/list_orders`
-- Updated: 2026-11-19 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow new orders or find the orders to ship. It reads the orders from the Shopify admin. It needs a browser signed in to the Shopify admin.
 
 ## Run it
 
@@ -59,7 +63,7 @@ It returns count, store, orders, search, hasMore, shopName, nextCursor.
 
 ### Do I need to be logged in to admin.shopify.com?
 
-Yes. It acts as you on admin.shopify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.shopify.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.shopify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.shopify.com.
 
 ### Does it change anything on admin.shopify.com, or only read data?
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.shopify.com/list_orders,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.shopify.com/list_orders

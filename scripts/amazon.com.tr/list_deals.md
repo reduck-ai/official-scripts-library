@@ -1,11 +1,15 @@
 # List Amazon.com.tr deals
 
-Automatically list Amazon.com.tr deals on amazon.com.tr. List the deals on Amazon.com.tr's deals page (fırsatlar, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. A product without a deal of its own can appear in the grid; its deal fields are null.
+Automatically list Amazon.com.tr deals on amazon.com.tr. List the current deals on Amazon.com.tr, 30 at a time, with deal price, list price and discount.
 
 - Site: amazon.com.tr
 - Address: `reduck/amazon.com.tr/list_deals`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow Black Friday or lightning deals on the Turkish Amazon store. You can filter by tab, discount range, price range and the other filters the page offers. Each deal shows its end time and, for lightning deals, the percent already claimed. A filter that the page does not offer is refused. No account is needed.
 
 ## Run it
 

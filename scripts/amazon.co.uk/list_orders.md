@@ -1,11 +1,15 @@
 # List Amazon.co.uk orders
 
-Automatically list Amazon.co.uk orders on amazon.co.uk. List the orders of your Amazon.co.uk account for a period, 10 per page: each order's number, date, total, its items (ASIN and title) and its status as Your Orders shows it, for example "Cancelled" or "Arriving Friday", with the line under it. Pass an order number to Cancel Amazon.co.uk order. A period with no orders returns an empty list.
+Automatically list Amazon.co.uk orders on amazon.co.uk. List your Amazon.co.uk orders for a period, with items, totals and status.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/list_orders`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get 10 orders a page, each with its number, date, total, items and the status Your Orders shows, such as Cancelled or Arriving Friday. Use an order number with the cancel script. A period with no orders gives an empty list. It needs a browser signed in to Amazon.co.uk.
 
 ## Run it
 

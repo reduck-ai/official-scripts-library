@@ -1,11 +1,15 @@
 # Invite a user to the Ably account team
 
-Automatically invite a user to the Ably account team on ably.com. Invites a person to the signed-in Ably account's team by name and email, with the chosen roles (admin, developer, billing). Returns the invitation as the team page then shows it, with its labels. Fails with a sign-in error when the browser is not signed in to Ably, and with the site's message when the invitation is refused (invalid email, person already invited or already a member).
+Automatically invite a user to the Ably account team on ably.com. Invite a person to your Ably account team by name and email, with the roles you choose.
 
 - Site: ably.com
 - Address: `reduck/ably.com/invite_user`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to add a team member without opening the Ably dashboard. You choose the roles: admin, developer or billing. It sends the invitation as you and returns it as the team page shows it. If Ably refuses the invitation (invalid email, person already invited or already a member), the run fails with the site's message. It needs a browser signed in to Ably.
 
 ## Run it
 

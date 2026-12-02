@@ -1,11 +1,15 @@
 # Remove Amazon product from cart
 
-Automatically remove Amazon product from cart on amazon.com. Remove a product from your Amazon.com shopping cart by ASIN, whatever its quantity, and return what is left in the cart. A product that is not in the cart is reported as not present rather than failing.
+Automatically remove Amazon product from cart on amazon.com. Remove a product from your Amazon.com cart and see what is left in it.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/remove_from_cart`
-- Updated: 2026-10-31 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id and it removes the product, whatever its quantity. It changes your cart as you. A product that is not in the cart is reported as not present, and the run does not fail. It needs a browser signed in to Amazon.com.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns asin, remaining, was_present, removed_quantity.
 
 ### Do I need to be logged in to amazon.com?
 
-Yes. It acts as you on amazon.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.com cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.com.
 
 ### Does it change anything on amazon.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.com/remove_from_cart, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.com/remove_from_cart

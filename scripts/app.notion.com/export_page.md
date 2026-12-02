@@ -1,11 +1,15 @@
 # Export a Notion page to PDF, HTML or Markdown
 
-Automatically export a Notion page to PDF, HTML or Markdown on app.notion.com. Export a Notion page from its URL and save the file to the browser machine's downloads folder. Choose PDF, HTML or Markdown, and optionally include the page's subpages. Returns the saved file's name, its path (or a link on a managed browser) and the page title. Markdown and HTML exports arrive as a zip archive; a PDF export of a single page arrives as a PDF named after the page. Asking for subpages in a format the workspace's plan does not allow fails with an error saying so. A signed-out browser fails with a signed-out error asking to sign in to notion.com.
+Automatically export a Notion page to PDF, HTML or Markdown on app.notion.com. Export a Notion page to PDF, HTML or Markdown and save the file.
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/export_page`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to archive a page or share it outside Notion. You can include the page's subpages. Markdown and HTML exports come as a zip file. If your workspace plan does not allow subpages in that format, the run fails and says so. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns url, path, format, filename, page_url, page_title, include_subpages, 
 
 ### Do I need to be logged in to app.notion.com?
 
-Yes. It acts as you on app.notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.notion.com.
 
 ### Does it change anything on app.notion.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/app.notion.com/export_page, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.notion.com/export_page

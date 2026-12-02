@@ -1,11 +1,15 @@
 # Add Amazon.de product to cart
 
-Automatically add Amazon.de product to cart on amazon.de. Add a product to your Amazon.de shopping cart by ASIN, with an optional quantity. Returns the product's cart line after the add (quantity, price) and the cart's item count and subtotal. Products whose page offers only Buy Now or Pre-order now have no add-to-cart button and fail; use Buy Amazon product now for those.
+Automatically add Amazon.de product to cart on amazon.de. Add an Amazon.de product to your shopping cart, with the quantity you want.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/add_to_cart`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id and an optional quantity. You get the product's cart line (quantity, price), the number of items in the cart and the subtotal. A product whose page offers only Buy Now or Pre-order has no add-to-cart button and fails; use the Buy Amazon product now script for it. It adds to the cart as you, so it needs a browser signed in to Amazon.de.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns asin, line, subtotal, cart_count.
 
 ### Do I need to be logged in to amazon.de?
 
-Yes. It acts as you on amazon.de: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.de cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.de: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.de.
 
 ### Does it change anything on amazon.de, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.de/add_to_cart, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.de/add_to_cart

@@ -1,11 +1,15 @@
 # Search Alza.cz products
 
-Automatically search Alza.cz products on alza.cz. Search Alza.cz (Czech shop, prices in Czech crowns) for products by free text and return one page of results: each product with its id, code, name, link, price and whether it can be bought. Pass a page number to go further; the result says whether a next page exists. A search the site sends to a single category returns that category's products.
+Automatically search Alza.cz products on alza.cz. Search Alza.cz by keyword and get products with their price in Czech crowns and whether you can buy them.
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products on the Czech shop alza.cz. You get one page of results with each product's id, code, name, link and price, and whether a next page exists. A search that the site sends to one category returns the products of that category. No account is needed.
 
 ## Run it
 

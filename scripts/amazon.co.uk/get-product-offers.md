@@ -1,11 +1,15 @@
 # Get Amazon.co.uk product offers from all sellers
 
-Automatically get Amazon.co.uk product offers from all sellers on amazon.co.uk. List every seller offering an Amazon.co.uk product, one page of 10 offers at a time: price as the store displays it, condition, seller name and id, seller rating, ships-from and delivery estimate. Page 1 also carries the buy-box offer. Prices are pinned to a UK postcode.
+Automatically get Amazon.co.uk product offers from all sellers on amazon.co.uk. See every seller's offer for one Amazon.co.uk product, 10 per page, with price, condition and delivery.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get-product-offers`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a cheaper seller than the one in the buy box. Page 1 also shows the buy-box offer. Prices are for a UK postcode. No account is needed.
 
 ## Run it
 

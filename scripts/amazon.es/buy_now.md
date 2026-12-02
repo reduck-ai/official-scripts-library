@@ -1,11 +1,15 @@
 # Buy Amazon.es product now
 
-Buy an Amazon.es product by ASIN with Buy Now or Pre-order now, in two steps: review the checkout, then order exactly what you reviewed. It uses the account's default delivery address, payment method and delivery option, or the address, card (payment) and delivery_option you pass. With place_order false (the default) it orders nothing and returns the whole checkout: recipient, delivery address, payment method, the item with its ASIN, quantity and price, the delivery options, the order summary, and a review_hash. To order, run it again with the same product and choices, place_order true and that review_hash: it orders only if the recipient, address, payment method, item, selected delivery option and total are still the same. If one changed, it orders nothing and fails with the checkout as it is now. A checkout left without ordering puts the product in the cart; remove it with Remove Amazon.es product from cart. Returns the order number(s), which Cancel Amazon.es order takes.
+Buy an Amazon.es product with Buy Now, after you review the full checkout.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/buy_now`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It works in two steps. First it shows the checkout without ordering: address, payment method, item, delivery options, total and a check code. Then you run it again with that check code to place the order as you, and it orders only if nothing changed. A checkout left without ordering puts the product in your cart. It needs a browser signed in to Amazon.es.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically get Amazon.com.au product on amazon.com.au. Get the details of one
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/get-product
 - `price` (object | null, required): Featured-offer price as {value, currency}, in AUD. Null when no buy-now price shows.
 - `title` (string | null, required)
 - `badges` (array, required): Badges next to the title, other than the deal. Empty when there are none.
+- `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
 - `seller` (object | null, required): Sold-by seller {name, id}; id is null for Amazon Retail or when no seller link is shown.
 - `variant_asins` (array, required)
 - `requested_asin` (string, required)
@@ -71,7 +72,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, brand, price, title, badges, byline, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, brand, price, title, badges, byline, images, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.com.au?
 

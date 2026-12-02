@@ -1,11 +1,15 @@
 # Search Amazon.in products
 
-Automatically search Amazon.in products on amazon.in. Search Amazon.in by free-text query, with Amazon's own filters: department, sort order, price range, and the refinements of its left column (Prime, delivery speed, brand, customer reviews, condition, seller and the product's attributes). Returns one page of results: query, page, zip, url, currency, has_next_page and items (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats). deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. formats lists each edition a result links to (for example Paperback and Kindle for a book), with its own ASIN, URL and price when shown. Prices are in the currency the store displays, returned as currency: rupees unless the browser prefers another. has_next_page is false on the last page, on a page past the last one (Amazon stops near page 20) and when nothing matches; then Amazon can still show a few unrelated sponsored products. Organic results are stable per page but sponsored slots rotate between fetches.
+Automatically search Amazon.in products on amazon.in. Search Amazon.in with its filters and get one page of products with price, rating, deals and badges.
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/search-products`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products, prices and deals in rupees. You can filter by department, price, brand, Prime, reviews and more. Amazon stops near page 20, and sponsored results change between searches. No account is needed.
 
 ## Run it
 

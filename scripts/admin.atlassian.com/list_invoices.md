@@ -1,11 +1,15 @@
 # List Atlassian invoices
 
-Automatically list Atlassian invoices on admin.atlassian.com. List Atlassian (admin.atlassian.com) billing invoices across every transaction account in your org, covering Atlassian and Marketplace apps plus Loom billed through Atlassian. Returns total plus invoices (id, number, date, amount, status, transaction_account, sourceSystem, downloadUrl) — metadata only. Feed a row's downloadUrl to admin.atlassian.com/download_invoice to fetch the PDF. Only an org billing admin sees the billing portal, and admin.atlassian.com must resolve to a single org (no org picker).
+Automatically list Atlassian invoices on admin.atlassian.com. Get the list of Atlassian billing invoices for every transaction account in your organization.
 
 - Site: admin.atlassian.com
 - Address: `reduck/admin.atlassian.com/list_invoices`
-- Updated: 2026-10-26 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect the invoices for Atlassian products, Marketplace apps and Loom billed through Atlassian. You get each invoice's number, date, amount, status and a download link. It gives the invoice details only; the download_invoice script gets the PDF. Only an organization billing admin sees billing, and the account must have one organization only. It needs a browser signed in to Atlassian.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns total, invoices.
 
 ### Do I need to be logged in to admin.atlassian.com?
 
-Yes. It acts as you on admin.atlassian.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the admin.atlassian.com cookies saved by the Reduck extension.
+Yes. It acts as you on admin.atlassian.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for admin.atlassian.com.
 
 ### Does it change anything on admin.atlassian.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/admin.atlassian.com/list_invoi
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/admin.atlassian.com/list_invoices

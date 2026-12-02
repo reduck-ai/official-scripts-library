@@ -1,11 +1,15 @@
 # Get Amazon.se product reviews
 
-Automatically get Amazon.se product reviews on amazon.se. Fetch Amazon.se customer reviews for a product by ASIN. With a signed-in Amazon session it returns 10 reviews at a time, with sort, star, media, verified-purchase and keyword filters, plus a cursor for the next 10. Without a session it returns the top reviews shown on the product page (one page only, no filters, reviews from other Amazon countries included), says so in the result, and fails with a clear error instead of ignoring a filter or cursor it cannot serve. Returns the product's rating summary and each review's rating, title, text, date line as shown, reviewer, country, variation, helpful votes, verified badge, Vine badge, images and videos.
+Automatically get Amazon.se product reviews on amazon.se. Get the customer reviews of an Amazon.se product, with rating, title, text, reviewer and badges.
 
 - Site: amazon.se
 - Address: `reduck/amazon.se/get-product-reviews`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to learn what buyers like or dislike about a product. You also get the product's rating summary. Without an Amazon session you get only the top reviews on the product page, with no filters. A browser signed in to Amazon gives 10 reviews at a time, with sort, star, keyword and other filters. No account is needed for the top reviews.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Add a note to a HubSpot contact
 
-Automatically add a note to a HubSpot contact on app.hubspot.com. Add a note to a HubSpot contact's timeline, by contact id. Confirms the note by reloading the record and reading its timeline back: posted is true only when a new note with this text is found, and its noteId is returned. Also reports alreadyPresent — whether the same text was already among the contact's latest timeline items — so the caller can avoid duplicates. dry_run types the note into the composer and stops before saving. Finds the right account and regional host automatically.
+Automatically add a note to a HubSpot contact on app.hubspot.com. Add a note to the timeline of a HubSpot contact, and get a confirmation that it was saved.
 
 - Site: app.hubspot.com
 - Address: `reduck/app.hubspot.com/create_note_on_contact`
-- Updated: 2026-11-02 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the contact's id and the note text. It reloads the contact and reads the timeline back to confirm the note, and it tells you if the same text was already there, so you can avoid duplicates. It posts the note as you. A dry run types the note and stops before it saves. It needs a browser signed in to HubSpot.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns url, dryRun, noteId, posted, portalId, contactId, accountUsed, alread
 
 ### Do I need to be logged in to app.hubspot.com?
 
-Yes. It acts as you on app.hubspot.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.hubspot.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.hubspot.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.hubspot.com.
 
 ### Does it change anything on app.hubspot.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/app.hubspot.com/create_note_on
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.hubspot.com/create_note_on_contact

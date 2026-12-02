@@ -1,11 +1,15 @@
 # Buy Amazon.co.uk product now
 
-Buy an Amazon.co.uk product by ASIN with Buy Now or Pre-order now, in two steps: review the checkout, then order exactly what you reviewed. It uses the account's default delivery address, payment method and delivery option, or the address, card (payment) and delivery_option you pass. With place_order false (the default) it orders nothing and returns the whole checkout: recipient, delivery address, payment method, the item with its ASIN, quantity and price, the delivery options, the order summary, and a review_hash. To order, run it again with the same product and choices, place_order true and that review_hash: it orders only if the recipient, address, payment method, item, selected delivery option and total are still the same. If one changed, it orders nothing and fails with the checkout as it is now. A checkout left without ordering puts the product in the cart; remove it with Remove Amazon.co.uk product from cart. Returns the order number(s), which Cancel Amazon.co.uk order takes.
+Buy an Amazon.co.uk product with Buy Now, after you review the full checkout first.
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/buy_now`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+By default it orders nothing: it shows the recipient, address, payment method, item, delivery options and total. Run it again with the order option and the check code it gave, and it places the order as you, only if nothing changed. It uses your default address, card and delivery, or the ones you pass. It needs a browser signed in to Amazon.co.uk.
 
 ## Run it
 

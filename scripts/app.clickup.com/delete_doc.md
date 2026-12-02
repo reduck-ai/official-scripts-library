@@ -1,11 +1,15 @@
 # Delete a ClickUp Doc
 
-Automatically delete a ClickUp Doc on app.clickup.com. Moves a ClickUp Doc to the workspace trash, taking the Doc's link or its id. Reports the Doc's title before removing it and confirms afterwards that it has left the workspace's Doc list. A rehearsal mode checks the Doc and the delete control without removing anything.
+Automatically delete a ClickUp Doc on app.clickup.com. Move a ClickUp Doc to the workspace trash, by its link or its id.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/delete_doc`
-- Updated: 2026-10-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+It reports the Doc's title before it removes it, and checks after that the Doc is no longer in the workspace's Doc list. It deletes the Doc as you. A rehearsal mode checks the Doc and the delete control and removes nothing. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -59,7 +63,7 @@ It returns url, name, docId, dryRun, deleted, accountUsed, workspaceId, docCount
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/delete_doc, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/delete_doc

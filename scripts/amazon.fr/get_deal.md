@@ -1,11 +1,15 @@
 # Get an Amazon.fr deal
 
-Automatically get an Amazon.fr deal on amazon.fr. Get one Amazon.fr deal by its id (deal_id from List Amazon.fr deals or Get Amazon.fr product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, title, URL, image, deal price and list price, rating and review count. A deal that has ended or does not exist is refused with a message that says so.
+Automatically get an Amazon.fr deal on amazon.fr. Get one Amazon.fr deal and every product it covers, with deal price, list price and discount.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get_deal`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a deal from the List Amazon.fr deals or Get Amazon.fr product scripts. You get the deal's type, state, discount badge, end time and, for lightning deals, the percent claimed. A deal that has ended or does not exist is refused. No account is needed.
 
 ## Run it
 

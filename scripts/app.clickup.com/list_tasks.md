@@ -1,11 +1,15 @@
 # List the tasks in a ClickUp list
 
-Automatically list the tasks in a ClickUp list on app.clickup.com. Reads the tasks shown in one ClickUp list, in the order the list displays them, returning each task's identifier, name, status, assignees and link. Pair it with the ClickUp list lookup to go from a list name to its identifier.
+Automatically list the tasks in a ClickUp list on app.clickup.com. Get the tasks of one ClickUp list with their status, assignees and links.
 
 - Site: app.clickup.com
 - Address: `reduck/app.clickup.com/list_tasks`
-- Updated: 2026-10-29 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review a list or to find a task to update. Tasks come in the order that the list shows them, each with its id and name. Use the find_list script to go from a list name to its id. It needs a browser signed in to ClickUp.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns tasks, listId, listName, taskCount, workspaceId, listArchived, render
 
 ### Do I need to be logged in to app.clickup.com?
 
-Yes. It acts as you on app.clickup.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.clickup.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.clickup.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.clickup.com.
 
 ### Does it change anything on app.clickup.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/app.clickup.com/list_tasks, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.clickup.com/list_tasks

@@ -1,11 +1,15 @@
 # Buy Amazon product now
 
-Buy an Amazon.com product by ASIN with Buy Now or Pre-order now, in two steps: review the checkout, then order exactly what you reviewed. It uses the account's default delivery address, payment method and delivery option, or the address, card (payment) and delivery_option you pass. With place_order false (the default) it orders nothing and returns the whole checkout: recipient, delivery address, payment method, the item with its ASIN, quantity and price, the delivery options, the order summary, and a review_hash. To order, run it again with the same product and choices, place_order true and that review_hash: it orders only if the recipient, address, payment method, item, selected delivery option and total are still the same. If one changed, it orders nothing and fails with the checkout as it is now. A checkout left without ordering puts the product in the cart; remove it with Remove Amazon product from cart. Returns the order number(s), which Cancel Amazon order takes.
+Buy an Amazon.com product in two steps: review the checkout first, then place the order.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/buy_now`
-- Updated: 2026-11-02 (v13)
+- Updated: 2026-12-01 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+The first run orders nothing and shows the address, payment method, delivery options and total. A second run places the order as you, only if nothing changed since your review. A checkout left without an order puts the product in the cart. It needs a browser signed in to Amazon.com.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns url, asin, stage, groups, totals, address, payment, order_ids, recipi
 
 ### Do I need to be logged in to amazon.com?
 
-Yes. It acts as you on amazon.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.com cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.com.
 
 ### Does it change anything on amazon.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/amazon.com/buy_now, or run it 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/amazon.com/buy_now

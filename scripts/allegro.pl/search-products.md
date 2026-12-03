@@ -4,7 +4,7 @@ Automatically search Allegro products on allegro.pl. Search Allegro offers with 
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/search-products`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Read Pennylane bank transactions by id
 
-Automatically read Pennylane bank transactions by id on app.pennylane.com. Reads one or more Pennylane bank transactions by id, as the transaction's detail shows them: date, bank label, amount, account and bank, status, the part still to match, the supplier, and for a card payment the card used and the name of its holder. Use it to know who paid with which company card. Ids come from app.pennylane.com/find_transactions_for_invoice. An id the company does not have comes back with found false. Fails when signed out of Pennylane.
+Automatically read Pennylane bank transactions by id on app.pennylane.com. Read Pennylane bank transactions by id: date, label, amount, status, supplier and the card used.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/get_transactions`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to know who paid with which company card. Ids come from the find_transactions_for_invoice script. For a card payment, you get the card and the name of its holder. An id the company does not have comes back as not found. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns transactions.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/get_transact
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/get_transactions

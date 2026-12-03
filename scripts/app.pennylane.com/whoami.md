@@ -1,11 +1,15 @@
 # Pennylane whoami (signed-in account)
 
-Report which Pennylane account this browser is signed in as: email and name from the app's own users/me. Being signed out is reported as a normal answer (loggedIn false), not an error, so it can be used to check a session before running other Pennylane scripts.
+Check which Pennylane account this browser is signed in to: email and name.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/whoami`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Pennylane scripts. If the browser is signed out, the answer says so and the run does not fail.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns name, email, loggedIn.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/whoami, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/whoami

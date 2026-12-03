@@ -1,11 +1,15 @@
 # Identify the buyer on the Musée d'Orsay ticket shop
 
-Give the buyer's email to the official Musée d'Orsay ticket shop, for the basket filled with add_to_cart, and report what the shop needs before payment. Every order needs a Musée d'Orsay customer account, and the shop only keeps a new account once its first order is paid. A browser already identified returns already_identified and changes nothing. Otherwise the email decides: an existing account returns sign_in_required (sign in with its password in this browser), an unknown email returns new_customer_details_required with the sign-up fields the shop asks for (name, email, password, country). The script never types a password, never creates an account and stops before payment: run pay next.
+Give the buyer's email to the official Musée d'Orsay ticket shop and find out what it needs before payment.
 
 - Site: billetterie.musee-orsay.fr
 - Address: `reduck/billetterie.musee-orsay.fr/fill_booking_details`
-- Updated: 2026-11-13 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it after add_to_cart. Every order needs a Musée d'Orsay customer account. If the email has an account, you must sign in with its password in this browser. If the email is new, you get the sign-up fields the shop asks for. The script never types a password, never creates an account and stops before payment: run pay next.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/billetterie.musee-orsay.fr/fil
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/billetterie.musee-orsay.fr/fill_booking_details

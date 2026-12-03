@@ -1,11 +1,15 @@
 # Bing: set country/region
 
-Automatically set country/region on bing.com. Set Bing's country/region, the setting that decides which country's results Bing searches. It lasts in the browser it runs on, so run it on your own browser before searching; on a fresh browser it has no lasting effect. Pass "auto" to go back to following the browser's location. Returns the country and market Bing reports afterwards.
+Automatically set country/region on bing.com. Set the country or region that Bing uses for its search results.
 
 - Site: bing.com
 - Address: `reduck/bing.com/set_country`
-- Updated: 2026-09-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see Bing results for another country. The setting stays in the browser it runs on, so run it on your own browser before you search; on a fresh browser it has no lasting effect. Give "auto" to follow the browser's location again. It changes the Bing setting of this browser. No account is needed.
 
 ## Run it
 
@@ -53,7 +57,7 @@ No. It only uses pages of bing.com that are reachable without signing in.
 
 ### Does it change anything on bing.com, or only read data?
 
-It makes changes on bing.com, like sending, posting or booking something.
+It makes changes on bing.com, like sending, posting, booking or buying something.
 
 ### How do I run it?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/bing.com/set_country, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/bing.com/set_country

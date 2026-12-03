@@ -4,7 +4,7 @@ Automatically get Amazon.es product on amazon.es. Get the details of one Amazon.
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get-product`
-- Updated: 2026-12-01 (v4)
+- Updated: 2026-12-02 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

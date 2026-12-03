@@ -1,11 +1,15 @@
 # Search Cadremploi jobs
 
-Automatically search Cadremploi jobs on cadremploi.fr. Search Cadremploi (French executive and manager job board) by keyword, optionally in one French city, department or region given by its id from cadremploi.fr/suggest_locations, with a radius in km around a city and paging (30 per page). Results come in Cadremploi's groups: exact matches, matches around the city, a wider fallback and related offers; each job's matchType says which. total counts all of them. An unmatched keyword returns total 0 and an empty list; an unknown region code fails with an error.
+Automatically search Cadremploi jobs on cadremploi.fr. Search Cadremploi, the French job board for executives and managers, by keyword and place.
 
 - Site: cadremploi.fr
 - Address: `reduck/cadremploi.fr/search_jobs`
-- Updated: 2026-11-20 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+You can limit the search to a French city, department or region, with a radius around a city. Results come 30 a page, in Cadremploi's groups: exact matches, matches near the city, wider matches and related offers. Each job says which group it is in. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/cadremploi.fr/search_jobs, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cadremploi.fr/search_jobs

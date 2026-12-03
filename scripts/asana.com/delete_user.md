@@ -1,11 +1,15 @@
 # Remove Asana team member
 
-Automatically remove Asana team member on asana.com. Remove a member (by email) from an Asana team, via Team Settings > Members > role dropdown > "Remove from team". Confirms the removal in the dialog that follows. Requires login and team-admin permission.
+Automatically remove Asana team member on asana.com. Remove a member from an Asana team, found by email.
 
 - Site: asana.com
 - Address: `reduck/asana.com/delete_user`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a team when a person leaves a project. It opens the team settings, removes the member and confirms the removal in the dialog. It makes this change as you, so you must be an admin of the team. It needs a browser signed in to Asana.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns team, email, removed.
 
 ### Do I need to be logged in to asana.com?
 
-Yes. It acts as you on asana.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the asana.com cookies saved by the Reduck extension.
+Yes. It acts as you on asana.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for asana.com.
 
 ### Does it change anything on asana.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/asana.com/delete_user, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/asana.com/delete_user

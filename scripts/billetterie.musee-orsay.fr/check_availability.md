@@ -1,11 +1,15 @@
 # Check Musée d'Orsay timed-entry availability
 
-Automatically check Musée d'Orsay timed-entry availability on billetterie.musee-orsay.fr. For one visit date on the official Musée d'Orsay ticket shop, list the timed-entry slots of one ticket offer (the standard timed admission by default) and whether each slot can still be booked, plus the rates with their prices in euros and the most one order can hold, read from the first slot that can be booked. The shop does not show how many places a slot has left, only whether it is bookable. A day with no slot on sale (for example a Monday, when the museum is closed) returns no slots and a reason. Pass time (HH:MM) to get only that slot, with available and, when it cannot be booked, the reason (full, closed, not on sale, or no entry at that time) instead of an error; the rates are then those of that slot.
+Automatically check Musée d'Orsay timed-entry availability on billetterie.musee-orsay.fr. Check which timed-entry slots are still open at the Musée d'Orsay on one date, with ticket prices in euros.
 
 - Site: billetterie.musee-orsay.fr
 - Address: `reduck/billetterie.musee-orsay.fr/check_availability`
-- Updated: 2026-10-28 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to plan a visit before you buy tickets. For one date you get each slot and if it can be booked, plus the rates and the most tickets one order can hold. The shop does not show how many places are left in a slot. A day with no slot on sale, such as a Monday when the museum is closed, returns no slots and a reason. No account is needed.
 
 ## Run it
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/billetterie.musee-orsay.fr/che
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/billetterie.musee-orsay.fr/check_availability

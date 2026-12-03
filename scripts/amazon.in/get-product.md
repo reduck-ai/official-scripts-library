@@ -4,7 +4,7 @@ Automatically get Amazon.in product on amazon.in. Get one Amazon.in product: tit
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/get-product`
-- Updated: 2026-12-01 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

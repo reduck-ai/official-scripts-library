@@ -1,11 +1,15 @@
 # Attach a receipt to a Pennylane bank transaction
 
-Automatically attach a receipt to a Pennylane bank transaction on app.pennylane.com. Attaches a receipt file (PDF or image) to one Pennylane bank transaction, as the Proof drop zone of the transaction does, so the payment is justified. With dryRun (default true) the file is handed to the page but nothing is sent: the run returns the requests the page would have sent. With dryRun false it is uploaded, then the transaction is read back. Returns the transaction's label, amount and date, its receipts before and after, and whether the file was attached. Fails when the transaction does not exist and when signed out of Pennylane.
+Automatically attach a receipt to a Pennylane bank transaction on app.pennylane.com. Attach a receipt, PDF or image, to a bank transaction in Pennylane.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/attach_transaction_proof`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to justify a payment in your books. By default it runs as a test and sends nothing. When you turn the test off, it uploads the file as you and checks the result. It returns the transaction's label, amount, date and its receipts before and after. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -59,7 +63,7 @@ It returns date, label, amount, dryRun, attached, heldBack, transactionId, proof
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/attach_trans
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/attach_transaction_proof

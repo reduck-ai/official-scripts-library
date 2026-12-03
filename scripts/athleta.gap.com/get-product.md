@@ -1,11 +1,15 @@
 # Get Athleta product
 
-Automatically get Athleta product on athleta.gap.com. Get one product of the Athleta US store (athleta.gap.com) from its id or its product page link: the product id, name, brand, description and detail lines, rating and rating count, the fits (for example Regular, Tall, Petite) and size labels, every color with its id, name, price, regular price, stock status and image, and every size variant with its offerId (the sku), color, fit, size, price, regular price in US dollars and stock. Pass offerId and productId to Add a product to the Athleta cart. A product page can hold several colors that Athleta names differently: name is the name of the color the page shows (selectedColorId), and each color has its own title. An id or link that Athleta does not know fails with a message that says so.
+Automatically get Athleta product on athleta.gap.com. Get one Athleta US product with every color and size, its price in US dollars and stock.
 
 - Site: athleta.gap.com
 - Address: `reduck/athleta.gap.com/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check if a size or color is available and at what price. Give a product id or link. You get the description, rating, fits, and each size variant with its price and stock. Use the result with the Add a product to the Athleta cart script. No account is needed.
 
 ## Run it
 

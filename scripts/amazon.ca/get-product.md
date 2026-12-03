@@ -4,7 +4,7 @@ Automatically get Amazon.ca product on amazon.ca. Get the details of one Amazon.
 
 - Site: amazon.ca
 - Address: `reduck/amazon.ca/get-product`
-- Updated: 2026-12-01 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

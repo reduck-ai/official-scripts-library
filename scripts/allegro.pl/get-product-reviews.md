@@ -4,7 +4,7 @@ Automatically get Allegro product reviews on allegro.pl. Read the product review
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/get-product-reviews`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

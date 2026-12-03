@@ -1,11 +1,15 @@
 # Get Internet Archive item
 
-Automatically get Internet Archive item on archive.org. Read one Internet Archive item by its identifier (from search_items or an archive.org/details URL): title, creator, date, description, subjects, collections, and every file with its format, size and direct download URL. Fails with a clear message when the identifier does not exist or the item is not public.
+Automatically get Internet Archive item on archive.org. Get one Internet Archive item: title, creator, date, description, collections and every file with its download link.
 
 - Site: archive.org
 - Address: `reduck/archive.org/get_item`
-- Updated: 2026-11-19 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it an identifier from search_items or an archive.org details link. Use it to find the file to download in the format you want, with its size. An identifier that does not exist or an item that is not public fails with a clear message. No account is needed.
 
 ## Run it
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/archive.org/get_item, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/archive.org/get_item

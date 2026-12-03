@@ -1,11 +1,15 @@
 # Get bol.com product
 
-Automatically get bol.com product on bol.com. Fetch one bol.com product page (Netherlands, Dutch site) by product id or page link: title, link, brand, seller of the best offer, offer id, price in euros and the price for Select members, rating, review count, delivery promise, image link and description, and whether an offer is on sale now. A product with no offer returns available false and no price. An id or link that is not a bol.com product fails with an error that says so.
+Automatically get bol.com product on bol.com. Get one bol.com product: title, brand, seller, price in euros, rating and delivery promise.
 
 - Site: bol.com
 - Address: `reduck/bol.com/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a price or an offer on the Dutch store. Give a product id or link. You also get the price for Select members and whether an offer is on sale now. A product with no offer shows as not available, with no price. No account is needed.
 
 ## Run it
 

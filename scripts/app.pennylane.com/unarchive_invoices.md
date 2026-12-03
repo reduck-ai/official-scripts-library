@@ -1,11 +1,15 @@
 # Restore archived Pennylane supplier invoices
 
-Restores one or more archived Pennylane supplier invoices by id, so they show again in their tab. With dryRun (default true) each invoice is found and selected among the archived invoices, but not restored. With dryRun false it is restored, then read back. Returns, per invoice, whether it was found, its label and amount, whether it was restored, and a warning when it is not archived or shares its number or amount with too many archived invoices to be singled out. Fails with a sign-in error when the browser is not signed in to Pennylane.
+Restore archived Pennylane supplier invoices by id, so they show again in their tab.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/unarchive_invoices`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+The dry run, on by default, finds and selects each invoice among the archived ones but does not restore it. Turn it off to restore the invoices as you and check them after. For each invoice you get its label, amount and result, with a warning when it is not archived. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -43,7 +47,7 @@ It returns dryRun, results, restoredCount.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/unarchive_in
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/unarchive_invoices

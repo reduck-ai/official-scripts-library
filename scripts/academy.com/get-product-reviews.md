@@ -4,7 +4,7 @@ Automatically get Academy product reviews on academy.com. Read the customer revi
 
 - Site: academy.com
 - Address: `reduck/academy.com/get-product-reviews`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

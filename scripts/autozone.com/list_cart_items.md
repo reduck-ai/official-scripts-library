@@ -1,11 +1,15 @@
 # List the AutoZone cart items
 
-Automatically list the AutoZone cart items on autozone.com. List the products in the AutoZone cart with quantity, unit price and line price, plus the item count and the item subtotal.
+Automatically list the AutoZone cart items on autozone.com. See what is in the AutoZone cart, with the quantity and price of each product and the subtotal.
 
 - Site: autozone.com
 - Address: `reduck/autozone.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you add or remove parts. You get each product with its quantity, unit price and line price, plus the item count and the subtotal. No account is needed.
 
 ## Run it
 

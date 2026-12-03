@@ -1,11 +1,15 @@
 # Check payments on Pennylane expense claims
 
-Automatically check payments on Pennylane expense claims on app.pennylane.com. Reads the current status, paid flag, pending payments and last payment of the given Pennylane expense claims (companyId, expenseIds), so you can see whether a claim was already reimbursed by transfer before paying it again. Only reads; it never reimburses or sends a payment.
+Automatically check payments on Pennylane expense claims on app.pennylane.com. Check if Pennylane expense claims were already paid, with their status and last payment.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/check_expense_payments`
-- Updated: 2026-11-17 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before you reimburse a claim, so you do not pay it twice. You get each claim's status, paid flag, pending payments and last payment. It only reads: it never reimburses or sends a payment. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns claims.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/check_expens
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/check_expense_payments

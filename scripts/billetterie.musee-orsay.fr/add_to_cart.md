@@ -1,11 +1,15 @@
 # Add Musée d'Orsay timed-entry tickets to the basket
 
-Automatically add Musée d'Orsay timed-entry tickets to the basket on billetterie.musee-orsay.fr. Put tickets for one date and one timed-entry slot in the basket of the official Musée d'Orsay ticket shop, with a quantity per rate. Take the slot and the rates from check_availability: a slot is its slotId or its time (HH:MM), a rate is its priceId or its label. Returns the basket lines (event, date and time, rate, quantity, unit price), the total in euros and how many seconds the shop still holds the basket (about 15 minutes). Tickets already in the basket stay. Nothing is paid or booked. A slot that is full, an unknown slot or rate, or a quantity above what the slot allows fails with an error that names the valid values.
+Automatically add Musée d'Orsay timed-entry tickets to the basket on billetterie.musee-orsay.fr. Put Musée d'Orsay timed-entry tickets for one date and time slot in the official shop's basket.
 
 - Site: billetterie.musee-orsay.fr
 - Address: `reduck/billetterie.musee-orsay.fr/add_to_cart`
-- Updated: 2026-10-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Take the slot and the ticket rates from check_availability, and give a quantity for each rate. You get the basket lines, the total in euros and how long the shop holds the basket, about 15 minutes. Tickets already in the basket stay. Nothing is paid or booked. A full slot, an unknown rate or too many tickets fails with an error that names the valid values. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/billetterie.musee-orsay.fr/add
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/billetterie.musee-orsay.fr/add_to_cart

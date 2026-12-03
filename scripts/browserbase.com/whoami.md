@@ -1,11 +1,15 @@
 # Browserbase whoami (signed-in account)
 
-Report which Browserbase account this browser is signed in as: the user id, email, name, account creation date, and every organization it belongs to with its slug (the org other Browserbase scripts take) and role. Fails with a sign-in error when the browser is not signed in to Browserbase.
+Check which Browserbase account this browser is signed in to, with its organizations and roles.
 
 - Site: browserbase.com
 - Address: `reduck/browserbase.com/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get the user id, email, name, account creation date, and each organization with its slug and your role. Other Browserbase scripts take that slug. If the browser is signed out, the run fails. It needs a browser signed in to Browserbase.
 
 ## Run it
 
@@ -46,7 +50,7 @@ It returns name, email, userId, evidence, loggedIn, createdAt, workspace, organi
 
 ### Do I need to be logged in to browserbase.com?
 
-Yes. It acts as you on browserbase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the browserbase.com cookies saved by the Reduck extension.
+Yes. It acts as you on browserbase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for browserbase.com.
 
 ### Does it change anything on browserbase.com, or only read data?
 
@@ -58,6 +62,6 @@ Ask an AI agent connected to Reduck to run reduck/browserbase.com/whoami, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/browserbase.com/whoami

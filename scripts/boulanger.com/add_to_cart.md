@@ -1,11 +1,15 @@
 # Add to Boulanger cart
 
-Automatically add to Boulanger cart on boulanger.com. Add 1 to 10 units of a Boulanger.com product to the cart, from its id (the reference Search Boulanger products returns), and return the cart after the add. Works as a guest: the cart lives with the browser. Nothing is paid or ordered. An unknown id, or a product with no offer to buy, is refused with a clear message.
+Automatically add to Boulanger cart on boulanger.com. Add 1 to 10 units of a Boulanger product to the cart of your browser and get the cart back.
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id from Search Boulanger products. It adds the product to the cart, which lives in the browser. An unknown id or a product with no offer is refused with a clear message. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

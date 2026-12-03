@@ -4,7 +4,7 @@ Automatically get About You product on aboutyou.de. Get the details of one About
 
 - Site: aboutyou.de
 - Address: `reduck/aboutyou.de/get-product`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

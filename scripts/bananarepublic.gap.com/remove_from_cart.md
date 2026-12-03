@@ -1,11 +1,15 @@
 # Remove a product from the Banana Republic cart
 
-Automatically remove a product from the Banana Republic cart on bananarepublic.gap.com. Remove lines from the Banana Republic US (bananarepublic.gap.com) shopping bag of this browser and return the bag as the site holds it afterwards. Give lineId to remove one line, or offerId to remove every line of that size. Both come from List the items in the Banana Republic cart. Returns removed (true when lines were removed, false when no line matched, and then nothing is changed), the number of units, the estimated total before tax and shipping, and each line left with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars. Works as a guest, with no account.
+Automatically remove a product from the Banana Republic cart on bananarepublic.gap.com. Remove one line, or every line of one size, from the Banana Republic US bag of your browser and get the bag back.
 
 - Site: bananarepublic.gap.com
 - Address: `reduck/bananarepublic.gap.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use the line id or size id from List the items in the Banana Republic cart. It removes the lines from your bag and gives the lines left, the number of units and the estimated total before tax and shipping. If no line matches, nothing changes. No account is needed.
 
 ## Run it
 

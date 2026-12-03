@@ -4,7 +4,7 @@ Automatically search Amazfit products on amazfit.com. Search the Amazfit US stor
 
 - Site: amazfit.com
 - Address: `reduck/amazfit.com/search-products`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

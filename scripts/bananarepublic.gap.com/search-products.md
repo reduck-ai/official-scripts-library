@@ -1,11 +1,15 @@
 # Search Banana Republic products
 
-Automatically search Banana Republic products on bananarepublic.gap.com. Search the Banana Republic US store (bananarepublic.gap.com) by free text, with the sort orders and filters of the site. Returns one page of up to 200 products as the site lists them: the product id, the id and link of the first color, the name, the sale and regular price range in US dollars, the rating, the review count, the number of colors, the image, the badges and offers shown on the card, and up to 5 colors with their own id, price and image. Also returns the total number of results, the page count, whether a next page exists, and the filters the site offers for this search (department, size, color, fit and more), each value with its result count. A search with no match, or a page past the last one, returns an empty list. When Banana Republic sends a search term to another page (for example a help page), the list is empty and redirectUrl gives that page. Pass a productId or url to Get Banana Republic product to see the sizes.
+Automatically search Banana Republic products on bananarepublic.gap.com. Search Banana Republic US products and get prices in US dollars, ratings, colors and the site's filters.
 
 - Site: bananarepublic.gap.com
 - Address: `reduck/bananarepublic.gap.com/search-products`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products on bananarepublic.gap.com and compare prices. A page has up to 200 products, with the total number of results and the filters the site offers for the search. To see the sizes of a product, pass it to the Get Banana Republic product script. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 

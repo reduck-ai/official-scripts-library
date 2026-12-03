@@ -1,11 +1,15 @@
 # List Jira issues
 
-Automatically list Jira issues on atlassian.net. List the issues on a Jira Cloud site, for one project or any JQL query, newest first by default: key, summary, description, status, type, priority, assignee, reporter, labels and dates. Jira refuses a query with no restriction, so pass a project key, a JQL query, or both. Pages through results with nextPageToken; an empty list means nothing matched.
+Automatically list Jira issues on atlassian.net. Get the issues of a Jira Cloud site, for one project or a JQL query, with status, assignee and dates.
 
 - Site: atlassian.net
 - Address: `reduck/atlassian.net/list_issues`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to report on a project or to find the issues that match a query. Jira refuses a query with no limit, so give a project key, a JQL query or both. An empty list means nothing matched. It needs a browser signed in to Jira.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns jql, site, isLast, issues, nextPageToken.
 
 ### Do I need to be logged in to atlassian.net?
 
-Yes. It acts as you on atlassian.net: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the atlassian.net cookies saved by the Reduck extension.
+Yes. It acts as you on atlassian.net: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for atlassian.net.
 
 ### Does it change anything on atlassian.net, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/atlassian.net/list_issues, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/atlassian.net/list_issues

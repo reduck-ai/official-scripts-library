@@ -1,11 +1,15 @@
 # List BUT.fr cart items
 
-Automatically list BUT.fr cart items on but.fr. List the items in the BUT.fr cart of this browser, as the site holds it: for each line its product id, name, seller, quantity, unit price and line price in euros, plus the number of items and the cart total. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list BUT.fr cart items on but.fr. See what is in your BUT.fr cart, with each item's price in euros and the cart total.
 
 - Site: but.fr
 - Address: `reduck/but.fr/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a cart before you buy. Each line gives the product id, name, seller, quantity, unit price and line price. An empty cart gives an empty list. No account is needed: it reads the guest cart of the browser.
 
 ## Run it
 

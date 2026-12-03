@@ -1,11 +1,15 @@
 # Approve Pennylane supplier invoices
 
-Approve one or more Pennylane supplier invoices that are waiting for approval, by id. With dryRun (default true) each invoice is found and selected in the list, but not approved. With dryRun false it is approved, then read back. Approving an invoice already matched to a bank transaction marks it paid. Returns, per invoice, whether it was found, its label and amount, its status after the run, whether it was approved, and a warning when it is not waiting for approval or has no invoice number to single it out. Fails with a sign-in error when the browser is not signed in to Pennylane.
+Approve Pennylane supplier invoices that wait for approval, by id.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/approve_invoices`
-- Updated: 2026-10-29 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clear a queue of supplier invoices. By default it runs as a dry run: it finds and selects each invoice but does not approve it. When you turn the dry run off, it approves each invoice as you and reads it back. An invoice already matched to a bank transaction becomes paid when you approve it. For each invoice you get its label, amount, status and a warning when it does not wait for approval. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -43,7 +47,7 @@ It returns dryRun, results, approvedCount.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/approve_invo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/approve_invoices

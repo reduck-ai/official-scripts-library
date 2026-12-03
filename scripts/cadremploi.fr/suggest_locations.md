@@ -1,11 +1,15 @@
 # Suggest Cadremploi locations
 
-Automatically suggest Cadremploi locations on cadremploi.fr. Find the French cities, departments and regions Cadremploi suggests for a place name, with the id each one takes in Cadremploi job searches: a city slug, a department code or a region code. Pass one of them to cadremploi.fr/search_jobs. A name the site does not know returns empty lists.
+Automatically suggest Cadremploi locations on cadremploi.fr. Find the French cities, departments and regions Cadremploi suggests for a place name, with their search ids.
 
 - Site: cadremploi.fr
 - Address: `reduck/cadremploi.fr/suggest_locations`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before a Cadremploi job search, to turn a place name into the id the search takes: a city slug, a department code or a region code. Pass that id to the cadremploi.fr search_jobs script. A name the site does not know gives empty lists. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/cadremploi.fr/suggest_location
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cadremploi.fr/suggest_locations

@@ -1,11 +1,15 @@
 # Invite Asana team member
 
-Automatically invite Asana team member on asana.com. Invite a person into an Asana team by email, via Team Settings > Members > "Invite to team". New invites join as Member (guests from outside the org's domain cannot be made Team admin at invite time — use change_role afterward for domain members). Requires login and team-admin permission.
+Automatically invite Asana team member on asana.com. Invite a person to an Asana team by email.
 
 - Site: asana.com
 - Address: `reduck/asana.com/create_user`
-- Updated: 2026-10-22 (v15)
+- Updated: 2026-12-01 (v15)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to add a new colleague to a team. It sends the invitation as you. The person joins as a member; use the change_role script after to change the role. It needs a browser signed in to Asana, with team admin rights.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns team, email, invited.
 
 ### Do I need to be logged in to asana.com?
 
-Yes. It acts as you on asana.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the asana.com cookies saved by the Reduck extension.
+Yes. It acts as you on asana.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for asana.com.
 
 ### Does it change anything on asana.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/asana.com/create_user, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/asana.com/create_user

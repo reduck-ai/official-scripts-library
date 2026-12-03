@@ -1,11 +1,15 @@
 # Remove from Bed Bath & Beyond cart
 
-Automatically remove from Bed Bath & Beyond cart on bedbathandbeyond.com. Remove a Bed Bath & Beyond product from the cart of this browser, from its id or page link: every option of it, whatever the quantity. Gives the cart after the removal and removed: true, or removed: false when the product was not in the cart.
+Automatically remove from Bed Bath & Beyond cart on bedbathandbeyond.com. Remove a product from the Bed Bath & Beyond cart of this browser and get the cart as it is after.
 
 - Site: bedbathandbeyond.com
 - Address: `reduck/bedbathandbeyond.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean the cart before you buy. Give the product's id or link; it removes every option of the product, whatever the quantity. If the product was not in the cart, it tells you. No account is needed.
 
 ## Run it
 

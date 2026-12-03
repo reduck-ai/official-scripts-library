@@ -1,11 +1,15 @@
 # Search Built In jobs
 
-Automatically search Built In jobs on builtin.com. Search Built In (builtin.com) tech/startup job listings by free-text keyword and optional free-text location (city). Returns id, title, url, company, companyUrl, postedAgo, remoteType (Remote/Hybrid/In-Office wording as shown), locations (array — cards with several offices list each one), salary (raw site text, e.g. "180K-201K Annually" — not split into min/max since the site itself only shows a range string, sometimes absent when undisclosed), seniority, industries (array), description, topSkills (array). Paginates via the site's own page param (page=1 default, 25 results/page); the reported last page reflects the true total, not just the current page's count. A query/location with no matches returns jobs:[] — not an error.
+Automatically search Built In jobs on builtin.com. Search Built In tech and startup jobs by keyword and city, 25 jobs per page.
 
 - Site: builtin.com
 - Address: `reduck/builtin.com/search_jobs`
-- Updated: 2026-11-05 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find tech jobs and compare offers. For each job you get the title, company, link, remote or office type, locations, salary text when shown, seniority, industries, description and top skills. A search with no match returns an empty list. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/builtin.com/search_jobs, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/builtin.com/search_jobs

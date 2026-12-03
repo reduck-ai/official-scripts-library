@@ -1,11 +1,15 @@
 # Search ASOS products
 
-Automatically search ASOS products on asos.com. Search the ASOS UK store (asos.com) by free text, one page of up to 72 products at a time, in the site's sort order (relevance, newest, price up or down), with the site's filters (brand, colour, size, product type and more, from facets of an earlier search) and a price range in pounds. For each product: product id, name, brand, colour, link, price in pounds, price before a reduction, promo code price, sale, outlet, selling fast and more colours flags, and image. Also gives the total number of results, the page count and the filters the site offers for the search. A query the site does not match exactly returns the site's nearest matches. A query that names a page of the site (for example gift card) returns no products and the page the site opened.
+Automatically search ASOS products on asos.com. Search ASOS UK products and get the price in pounds, brand, colour and sale flags of each one.
 
 - Site: asos.com
 - Address: `reduck/asos.com/search-products`
-- Updated: 2026-11-30 (v4)
+- Updated: 2026-12-02 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products on asos.com and compare prices. A page has up to 72 products, and you can sort, filter by brand, colour or size, and set a price range. If the site finds no exact match, you get its nearest matches. No account is needed.
 
 ## Run it
 

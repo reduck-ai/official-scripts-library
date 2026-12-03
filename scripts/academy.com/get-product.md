@@ -4,7 +4,7 @@ Automatically get Academy product on academy.com. Get an Academy Sports + Outdoo
 
 - Site: academy.com
 - Address: `reduck/academy.com/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

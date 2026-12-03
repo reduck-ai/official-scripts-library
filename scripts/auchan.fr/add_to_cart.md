@@ -1,11 +1,15 @@
 # Add a product to the Auchan cart
 
-Automatically add a product to the Auchan cart on auchan.fr. Add a product of the Auchan France store (auchan.fr) to the cart of this browser, from its product id, reference or link, with a quantity from 1 to 99, and return the cart afterwards: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and the cart total. Works as a guest, with no account; lines already in the cart stay and are listed too. Grocery products need a store: pass a postcode and the script chooses the nearest drive or Click & Collect store Auchan lists for it, or keep the store this browser chose before. For a product that marketplace sellers sell, pass the offer id from Get Auchan product offers to buy from that seller; without it, the offer the site shows first is added. Nothing is paid or ordered, and no delivery slot is booked. An unknown product, a link that is not an Auchan product page, a quantity out of range, an offer the product does not have, and a product the site does not sell now fail with a message that says so.
+Automatically add a product to the Auchan cart on auchan.fr. Add an Auchan France product to the cart and get every line of the cart, with the total in euros.
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a product id, reference or link and a quantity from 1 to 99. Grocery products need a store: give a postcode and the script picks the nearest drive or Click and Collect store. For marketplace products, you can pick the seller. Nothing is paid or ordered, and no delivery slot is booked. No account is needed.
 
 ## Run it
 

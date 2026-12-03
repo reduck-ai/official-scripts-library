@@ -4,7 +4,7 @@ Automatically get Amazon.com.br product on amazon.com.br. Get an Amazon.com.br p
 
 - Site: amazon.com.br
 - Address: `reduck/amazon.com.br/get-product`
-- Updated: 2026-12-01 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

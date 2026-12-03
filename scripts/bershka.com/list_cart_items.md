@@ -1,11 +1,15 @@
 # List Bershka cart items
 
-Automatically list Bershka cart items on bershka.com. List the items in the Bershka France (bershka.com/fr) cart of this browser: each line with its line id, product id, offerId (the size), name, colour, size and length, quantity, unit price and line price in euros, plus the number of units and the total of the cart. An empty cart gives an empty list. The cart works without sign-in and stays with the browser.
+Automatically list Bershka cart items on bershka.com. See what is in your Bershka France cart, with each item's size, colour and price in euros.
 
 - Site: bershka.com
 - Address: `reduck/bershka.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a cart before you buy. Each line gives the product, name, colour, size, length, quantity and prices, with the number of units and the cart total. An empty cart gives an empty list. No account is needed: the cart stays with the browser.
 
 ## Run it
 

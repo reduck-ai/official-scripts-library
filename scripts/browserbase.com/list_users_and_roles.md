@@ -1,11 +1,15 @@
 # List Browserbase organization members and roles
 
-Automatically list Browserbase organization members and roles on browserbase.com. Lists the members of a Browserbase organization with their email and the labels shown next to them: project access, role and join date. Pass org (the slug from browserbase.com/whoami) or omit it for the default org. Read-only. Fails with a sign-in error when the browser is not signed in to Browserbase.
+Automatically list Browserbase organization members and roles on browserbase.com. Get the members of a Browserbase organization, with the email, role, project access and join date of each.
 
 - Site: browserbase.com
 - Address: `reduck/browserbase.com/list_users_and_roles`
-- Updated: 2026-11-17 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check who has access to your Browserbase organization. Give the organization slug, or leave it out to use the default one. It only reads, and changes nothing. It needs a browser signed in to Browserbase.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns org, count, members.
 
 ### Do I need to be logged in to browserbase.com?
 
-Yes. It acts as you on browserbase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the browserbase.com cookies saved by the Reduck extension.
+Yes. It acts as you on browserbase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for browserbase.com.
 
 ### Does it change anything on browserbase.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/browserbase.com/list_users_and
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/browserbase.com/list_users_and_roles

@@ -4,7 +4,7 @@ Automatically get AJIO product on ajio.com. Get the full details of one AJIO pro
 
 - Site: ajio.com
 - Address: `reduck/ajio.com/get-product`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

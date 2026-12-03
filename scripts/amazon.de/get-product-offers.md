@@ -4,7 +4,7 @@ Automatically get Amazon.de product offers from all sellers on amazon.de. See ev
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/get-product-offers`
-- Updated: 2026-11-30 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -4,7 +4,7 @@ Automatically get Alternate product on alternate.de. Get an Alternate Germany pr
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/get-product`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

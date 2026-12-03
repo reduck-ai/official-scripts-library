@@ -1,11 +1,15 @@
 # Search Bershka products
 
-Automatically search Bershka products on bershka.com. Search the products of the Bershka France store (bershka.com/fr) by words. Gives 32 products for each page, in the order of the site: the product id, name and link, and each colour with its price and old price in euros and its sizes with their offerId, length and stock state. It also gives the number of results in total and in the woman and man sections. Use nextPage to get the next page; the script gives the first 224 results, in 7 pages. A search with no result gives an empty list and a total of 0.
+Automatically search Bershka products on bershka.com. Search Bershka France products by words, with colours, sizes, stock and prices in euros.
 
 - Site: bershka.com
 - Address: `reduck/bershka.com/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products and check sizes and prices. Each page gives 32 products with their colours, prices, old prices and sizes with stock state, plus the total number of results. It gives the first 224 results at most, in 7 pages. A search with no result gives an empty list. No account is needed.
 
 ## Run it
 

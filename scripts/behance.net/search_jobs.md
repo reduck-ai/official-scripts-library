@@ -1,11 +1,15 @@
 # Search Behance jobs
 
-Automatically search Behance jobs on behance.net. Search Behance's job board (freelance briefs and full-time/contract listings) by keyword, returning title, company, location, remote status, job type, salary and url.
+Automatically search Behance jobs on behance.net. Search the Behance job board by keyword and get each job's title, company, location, type, salary and link.
 
 - Site: behance.net
 - Address: `reduck/behance.net/search_jobs`
-- Updated: 2026-11-06 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find freelance briefs and full-time or contract jobs for creative work. You also see if the job is remote. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/behance.net/search_jobs, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/behance.net/search_jobs

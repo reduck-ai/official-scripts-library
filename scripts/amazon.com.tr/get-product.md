@@ -4,7 +4,7 @@ Automatically get Amazon.com.tr product on amazon.com.tr. Get an Amazon.com.tr p
 
 - Site: amazon.com.tr
 - Address: `reduck/amazon.com.tr/get-product`
-- Updated: 2026-12-01 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # List Boulanger cart items
 
-Automatically list Boulanger cart items on boulanger.com. List the items in the Boulanger.com cart: for each line its line id, product id, offer id, name, seller, quantity, unit price and line price, plus the item count and the total in euros. An empty cart returns count 0, total 0 and no lines. Works as a guest: the cart lives with the browser.
+Automatically list Boulanger cart items on boulanger.com. List the items in your Boulanger cart, with seller, quantity and prices in euros.
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. You get each line with its product, seller, quantity, unit price and line price, plus the item count and the total. An empty cart gives a count of 0 and no lines. No account is needed: the cart stays with the browser.
 
 ## Run it
 

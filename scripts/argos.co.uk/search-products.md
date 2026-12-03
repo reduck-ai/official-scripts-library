@@ -1,11 +1,15 @@
 # Search Argos products
 
-Automatically search Argos products on argos.co.uk. Search Argos (argos.co.uk) by free-text query, with the site's sort orders and the filters it offers for the search (category, brand, price range, customer rating and the product's own attributes). Returns one page of up to 60 products: product number, title, link, brand, price and earlier price in pounds sterling, offer text, rating, review count, image, delivery cost, delivery and store reservation flags, clearance and variant flags, plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. Argos sends some queries to a curated list page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters. Argos can also apply a category to a search by itself. When nothing matches, items is empty.
+Automatically search Argos products on argos.co.uk. Search Argos by keywords and get up to 60 products a page with price in pounds, rating and delivery options.
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/search-products`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products on Argos, with the site's sort orders and filters (category, brand, price, rating and more). The answer also lists the filter values you can use next. Argos can send some searches to a list page or apply a category by itself, and the answer says so. No account is needed.
 
 ## Run it
 

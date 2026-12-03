@@ -4,7 +4,7 @@ Automatically get Amazon.com.br product offers from all sellers on amazon.com.br
 
 - Site: amazon.com.br
 - Address: `reduck/amazon.com.br/get-product-offers`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

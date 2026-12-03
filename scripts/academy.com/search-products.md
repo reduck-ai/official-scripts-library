@@ -4,7 +4,7 @@ Automatically search Academy products on academy.com. Search Academy Sports + Ou
 
 - Site: academy.com
 - Address: `reduck/academy.com/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

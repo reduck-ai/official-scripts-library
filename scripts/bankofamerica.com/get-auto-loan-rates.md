@@ -1,11 +1,15 @@
 # Get Bank of America published auto loan rates
 
-Automatically get Bank of America published auto loan rates on bankofamerica.com. Read the auto loan rates Bank of America publishes for a US state: the "as low as" APR for a new car and for a used car bought from a dealer at 60 months, the date they are effective, the term lengths the online application offers, the loan types the bank no longer offers, and the Preferred Rewards interest discounts a customer can stack on top. No account, application or credit check. These are advertised floor rates for excellent credit; a personal rate needs a Bank of America login for pre-qualification or a full application.
+Automatically get Bank of America published auto loan rates on bankofamerica.com. Get the auto loan rates Bank of America publishes for a US state, for new and used cars.
 
 - Site: bankofamerica.com
 - Address: `reduck/bankofamerica.com/get-auto-loan-rates`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare car loan offers. You get the lowest APR at 60 months, the date it is valid from, the terms offered and the Preferred Rewards discounts. These are advertised rates for excellent credit; a personal rate needs an application. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/bankofamerica.com/get-auto-loa
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/bankofamerica.com/get-auto-loan-rates

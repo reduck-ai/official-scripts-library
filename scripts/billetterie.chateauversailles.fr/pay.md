@@ -1,11 +1,15 @@
 # Open the Château de Versailles payment page
 
-Automatically open the Château de Versailles payment page on billetterie.chateauversailles.fr. Take the cart filled with add_to_cart and identified with fill_booking_details on the official Château de Versailles ticket shop to its payment page, and stop there. It never enters payment details and never pays: with dryRun true (the default) it opens the payment form and returns whether it was reached, the total in euros, the payment provider and the cart lines; dryRun false is refused. It opens the payment form only for the cart the caller reviewed: without a reviewHash, or when the cart changed, it opens nothing and the error gives the current cart and its reviewHash. It ticks the shop's sales conditions box, which the shop asks for before payment. A cart with a total of 0 is confirmed by the shop without payment, so the script stops before that step and says so. An empty cart, or a browser that did not go through fill_booking_details, fails with an error that names the script to run first.
+Automatically open the Château de Versailles payment page on billetterie.chateauversailles.fr. Take your Château de Versailles ticket cart to the payment page and stop there.
 
 - Site: billetterie.chateauversailles.fr
 - Address: `reduck/billetterie.chateauversailles.fr/pay`
-- Updated: 2026-11-13 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it after add_to_cart and fill_booking_details. It opens the payment form and gives you the total in euros and the cart lines. It ticks the shop's sales conditions box. It never enters payment details and never pays, and it opens nothing if the cart changed since you reviewed it. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/billetterie.chateauversailles.
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/billetterie.chateauversailles.fr/pay

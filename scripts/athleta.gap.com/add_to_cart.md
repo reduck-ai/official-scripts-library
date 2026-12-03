@@ -1,11 +1,15 @@
 # Add a product to the Athleta cart
 
-Automatically add a product to the Athleta cart on athleta.gap.com. Add a size of an Athleta US (athleta.gap.com) product to the shopping bag of this browser, for shipping, and return the bag as the site holds it afterwards. Give the product id or link and the offerId of the size, both from Get Athleta product, and a quantity from 1 to 5. Returns the product id, offer id, name, the number of units added, and the bag: the number of units, the estimated total before tax and shipping, and each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars. Athleta can show units of one size on several lines, for example when an offer prices them differently. Works as a guest, with no account: lines already in the bag stay and are listed too. Nothing is paid or ordered. A product that Athleta does not know, a missing or unknown offerId, an out of stock size, or a quantity out of range fails with a message that says so, and adds nothing.
+Automatically add a product to the Athleta cart on athleta.gap.com. Add one size of an Athleta product to your bag and get the bag back, with prices in US dollars.
 
 - Site: athleta.gap.com
 - Address: `reduck/athleta.gap.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or link and the size's offer id, both from the Get Athleta product script, and a quantity from 1 to 5. You get the bag as Athleta holds it after the add: each line with its price, and the estimated total before tax and shipping. Lines already in the bag stay. An unknown product, an out of stock size or a wrong quantity gives an error and adds nothing. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

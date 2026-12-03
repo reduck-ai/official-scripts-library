@@ -4,7 +4,7 @@ Automatically get Alibaba.com product on alibaba.com. Get one Alibaba.com produc
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

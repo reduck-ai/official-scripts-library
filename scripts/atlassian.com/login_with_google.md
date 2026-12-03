@@ -1,11 +1,15 @@
 # Atlassian login
 
-Log into Atlassian via Google sign-in — clicks the Google option, picks the account (optional email arg), clears any consent screen, and lands in an Atlassian product. Best run on your own paired browser rather than a freshly launched one, since it relies on an existing Google session in that browser.
+Sign in to Atlassian with your Google account and land in an Atlassian product.
 
 - Site: atlassian.com
 - Address: `reduck/atlassian.com/login_with_google`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Atlassian scripts. You can give the email of the Google account to pick. It needs a browser already signed in to Google, so it works best on your own browser through the Reduck extension.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/atlassian.com/login_with_googl
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/atlassian.com/login_with_google

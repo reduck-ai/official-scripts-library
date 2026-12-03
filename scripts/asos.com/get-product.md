@@ -1,11 +1,15 @@
 # Get ASOS product
 
-Automatically get ASOS product on asos.com. Read one product of the ASOS UK store (asos.com) from its product id or product page link: name, brand, product type, fit, colour, price, price before a reduction, recommended retail price, lowest price in the last 30 days and discount in pounds, stock, rating and review count, description, size and fit, care and material text, category path, images, every size with its variant id, SKU, barcode number, stock, seller and price, and the other colours of the product with their product ids. An id or link that ASOS does not know fails with a message that says so.
+Automatically get ASOS product on asos.com. Get the details of one ASOS UK product: prices, every size with its stock, materials and other colours.
 
 - Site: asos.com
 - Address: `reduck/asos.com/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product on asos.com from its id or link. You get the price, the price before a reduction, the lowest price in the last 30 days, stock, rating, description, size and fit, care and materials text, and each size with its stock and price. An unknown id or link fails with a message. No account is needed.
 
 ## Run it
 

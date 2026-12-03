@@ -1,11 +1,15 @@
 # Detect the Greenhouse, Lever or Ashby board behind a company careers page
 
-Automatically detect the Greenhouse, Lever or Ashby board behind a company careers page on ats-tools. Given a company's own careers page URL, tells whether its job board runs on Greenhouse, Lever or Ashby and returns the board slug, and whether the page's network traffic or its links revealed it. Returns platform, slug and signal as null when the page shows no such sign, which is common for companies that host their board on their own site; that is an answer, not a failure.
+Automatically detect the Greenhouse, Lever or Ashby board behind a company careers page on ats-tools. Find out if a company's careers page runs on Greenhouse, Lever or Ashby, and get the board's slug.
 
 - Site: ats-tools
 - Address: `reduck/ats-tools/detect_ats`
-- Updated: 2026-11-06 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the company's own careers page link. Use it before you read the company's jobs from that board. When the page shows no sign of these boards, which is common when a company hosts its own board, the answer is empty and that is not a failure. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/ats-tools/detect_ats, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ats-tools/detect_ats

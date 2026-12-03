@@ -1,11 +1,15 @@
 # Change Asana team member's role
 
-Automatically change Asana team member's role on asana.com. Change a team member's role (Team admin / Member), identified by email, via Team Settings > Members > role dropdown. Fails loudly if the target role is disabled for that member (e.g. Asana blocks guests from outside the org's domain from becoming Team admin). Requires login and team-admin permission. Returns the role before and after the change.
+Automatically change Asana team member's role on asana.com. Change the role of an Asana team member to Team admin or Member.
 
 - Site: asana.com
 - Address: `reduck/asana.com/change_role`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the member's email and the new role. You get the role before and after the change. If Asana does not allow the role for that member, the run fails and says so. It changes the role as you, so you must be a team admin. It needs a browser signed in to Asana.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns team, email, newRole, previousRole.
 
 ### Do I need to be logged in to asana.com?
 
-Yes. It acts as you on asana.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the asana.com cookies saved by the Reduck extension.
+Yes. It acts as you on asana.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for asana.com.
 
 ### Does it change anything on asana.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/asana.com/change_role, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/asana.com/change_role

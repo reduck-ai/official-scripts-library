@@ -1,11 +1,15 @@
 # List Barreau de Nantes law firms
 
-Automatically list Barreau de Nantes law firms on barreaunantes.fr. All law firms (cabinets) listed in the Barreau de Nantes online directory, as their names, with the count.
+Automatically list Barreau de Nantes law firms on barreaunantes.fr. Get the names of all the law firms in the Barreau de Nantes online directory, with the count.
 
 - Site: barreaunantes.fr
 - Address: `reduck/barreaunantes.fr/list_cabinets`
-- Updated: 2026-10-29 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build a list of law firms in Nantes. You get the firm names. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/barreaunantes.fr/list_cabinets
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/barreaunantes.fr/list_cabinets

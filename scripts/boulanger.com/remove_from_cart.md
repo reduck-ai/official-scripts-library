@@ -1,11 +1,15 @@
 # Remove from Boulanger cart
 
-Automatically remove from Boulanger cart on boulanger.com. Remove a Boulanger.com product from the cart, whatever its quantity, by its id, and return the cart after. A product not in the cart returns removed false and changes nothing. Works as a guest: the cart lives with the browser.
+Automatically remove from Boulanger cart on boulanger.com. Remove a Boulanger product from your cart, whatever its quantity, and get the cart after.
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id. A product that is not in the cart changes nothing and the answer says so. The cart belongs to the browser. No account is needed.
 
 ## Run it
 

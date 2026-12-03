@@ -1,11 +1,15 @@
 # Download Brandfetch brand logo pack
 
-Automatically download Brandfetch brand logo pack on brandfetch.com. Given a company domain, download its full Brandfetch logo pack (logos, icons and banners as SVG/PNG/WebP) as a zip. Returns the brand name and the file; found is false when Brandfetch has no page for the domain.
+Automatically download Brandfetch brand logo pack on brandfetch.com. Download the full Brandfetch logo pack of a company as a zip file, from its domain.
 
 - Site: brandfetch.com
 - Address: `reduck/brandfetch.com/download_logo`
-- Updated: 2026-10-28 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get a company's logos, icons and banners for a slide, a page or a document. Files come as SVG, PNG or WebP, with the brand name. If Brandfetch has no page for the domain, the answer says so. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/brandfetch.com/download_logo, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/brandfetch.com/download_logo

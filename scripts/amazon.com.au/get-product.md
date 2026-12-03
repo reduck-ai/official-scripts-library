@@ -4,7 +4,7 @@ Automatically get Amazon.com.au product on amazon.com.au. Get the details of one
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/get-product`
-- Updated: 2026-12-01 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

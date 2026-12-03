@@ -1,11 +1,15 @@
 # Add a product to the Banana Republic cart
 
-Automatically add a product to the Banana Republic cart on bananarepublic.gap.com. Add a size of a Banana Republic US (bananarepublic.gap.com) product to the shopping bag of this browser, for shipping, and return the bag as the site holds it afterwards. Give the product id or link and the offerId of the size, both from Get Banana Republic product, and a quantity from 1 to 5. Returns the product id, offer id, name, the number of units added, and the bag: the number of units, the estimated total before tax and shipping, and each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars. Banana Republic can show units of one size on several lines, for example when an offer prices them differently. Works as a guest, with no account: lines already in the bag stay and are listed too. Nothing is paid or ordered. A product that Banana Republic does not know, a missing or unknown offerId, an out of stock size, or a quantity out of range fails with a message that says so, and adds nothing.
+Automatically add a product to the Banana Republic cart on bananarepublic.gap.com. Add a size of a Banana Republic US product to the bag and get the bag after.
 
 - Site: bananarepublic.gap.com
 - Address: `reduck/bananarepublic.gap.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product and the size's offer id from Get Banana Republic product, with a quantity from 1 to 5. You get each line, the number of units and the total before tax and shipping in US dollars. It adds the product to the bag for shipping. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

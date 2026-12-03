@@ -4,7 +4,7 @@ Automatically search Amazon.nl products on amazon.nl. Get Amazon Netherlands pro
 
 - Site: amazon.nl
 - Address: `reduck/amazon.nl/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

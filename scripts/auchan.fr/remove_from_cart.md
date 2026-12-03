@@ -1,11 +1,15 @@
 # Remove a product from the Auchan cart
 
-Automatically remove a product from the Auchan cart on auchan.fr. Remove a product from the Auchan France (auchan.fr) cart of this browser by its product id, whatever its quantity, and return what is left in the cart: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and the cart total. Give the offer id or the line id from List Auchan cart items to remove one seller's line only when the product is in the cart from several sellers. Works as a guest, with no account. A product that is not in the cart gives removed false, and nothing is changed.
+Automatically remove a product from the Auchan cart on auchan.fr. Remove a product from your Auchan France cart and see what is left, with prices in euros.
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to change a grocery cart on auchan.fr before you order. It removes the product whatever its quantity. When the same product is in the cart from several sellers, you can remove one seller's line only. If the product is not in the cart, nothing changes. No account is needed.
 
 ## Run it
 

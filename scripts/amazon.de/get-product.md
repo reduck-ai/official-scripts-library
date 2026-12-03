@@ -4,7 +4,7 @@ Automatically get Amazon.de product on amazon.de. Get the details of one Amazon.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/get-product`
-- Updated: 2026-12-01 (v4)
+- Updated: 2026-12-02 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Get App Store app reviews
 
-Automatically get App Store app reviews on apps.apple.com. Read an App Store app's customer reviews and aggregate rating from its public "Ratings & Reviews" page, for any storefront country. Returns averageRating, the site's own ratings-count text, and the reviews the page renders (id, title, rating 1-5, author, ISO date, full body). Anonymous, read-only. Apple's web page serves a fixed first page of ~10 reviews and exposes no pagination, offset or sort control at all, so that is the ceiling — deeper history is not a web affordance.
+Automatically get App Store app reviews on apps.apple.com. Read an App Store app's average rating and its customer reviews, for any country.
 
 - Site: apps.apple.com
 - Address: `reduck/apps.apple.com/get_app_reviews`
-- Updated: 2026-10-29 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what users say about an app. You get about 10 reviews, the first ones Apple's web page shows, with title, rating, author, date and text. You cannot get more reviews. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/apps.apple.com/get_app_reviews
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/apps.apple.com/get_app_reviews

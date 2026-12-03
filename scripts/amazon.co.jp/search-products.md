@@ -4,7 +4,7 @@ Automatically search Amazon.co.jp products on amazon.co.jp. Search Amazon.co.jp 
 
 - Site: amazon.co.jp
 - Address: `reduck/amazon.co.jp/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

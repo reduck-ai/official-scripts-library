@@ -4,7 +4,7 @@ Automatically get AliExpress product on aliexpress.com. Get the details of one A
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

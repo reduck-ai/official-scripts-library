@@ -1,11 +1,15 @@
 # Browserbase — get usage
 
-Automatically get usage on browserbase.com. Read a Browserbase project's usage — browser time (ms), proxy bytes, agent runs, fetch and search requests and model-gateway spend (microcents) — as totals, averages and per-day buckets, for the current billing period or the last 7 or 30 days. org and projectId default to the dashboard's own (see browserbase.com/list_projects). Read-only; signed out is a clear error.
+Automatically get usage on browserbase.com. See the usage of a Browserbase project: browser time, proxy data, agent runs, requests and model spend.
 
 - Site: browserbase.com
 - Address: `reduck/browserbase.com/get_usage`
-- Updated: 2026-10-29 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow your costs. You get totals, averages and daily numbers for the current billing period or the last 7 or 30 days. By default it reads the project shown in the dashboard. It only reads data. It needs a browser signed in to Browserbase.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns org, range, totals, buckets, averages, projectId, windowEnd, windowSt
 
 ### Do I need to be logged in to browserbase.com?
 
-Yes. It acts as you on browserbase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the browserbase.com cookies saved by the Reduck extension.
+Yes. It acts as you on browserbase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for browserbase.com.
 
 ### Does it change anything on browserbase.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/browserbase.com/get_usage, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/browserbase.com/get_usage

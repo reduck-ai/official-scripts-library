@@ -1,11 +1,15 @@
 # Search Brico Depot depots
 
-Automatically search Brico Depot depots on bricodepot.fr. Find Brico Depot depots (stores of bricodepot.fr) by postcode, as the site's depot picker does: the text is matched against the postcodes a depot serves, so a full postcode of the depot's town (92000) or a department prefix (92) works, while an arbitrary city postcode or a city name may match nothing. Returns 5 depots per page with the depot_id to pass to Search Brico Depot products and Get Brico Depot product to get that depot's prices and stock, the name, address, phone and coordinates. An empty list means no depot matches.
+Automatically search Brico Depot depots on bricodepot.fr. Find Brico Depot stores by postcode, with address, phone and a store id for prices and stock.
 
 - Site: bricodepot.fr
 - Address: `reduck/bricodepot.fr/search-depots`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to pick a store before you search products, because prices and stock depend on the store. A full postcode of the store's town or a department number works, but a city name may find nothing. You get 5 stores per page. No account is needed.
 
 ## Run it
 

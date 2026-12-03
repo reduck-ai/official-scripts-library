@@ -4,7 +4,7 @@ Automatically get Amazon.es product offers from all sellers on amazon.es. List e
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get-product-offers`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

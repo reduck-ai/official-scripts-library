@@ -4,7 +4,7 @@ Automatically search Allbirds products on allbirds.com. Search the Allbirds stor
 
 - Site: allbirds.com
 - Address: `reduck/allbirds.com/search-products`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Search AutoZone products
 
-Automatically search AutoZone products on autozone.com. Search the AutoZone catalogue by keyword or part number and return one page of 24 products with price, rating, brand, part number and stock, as the site's search page lists them.
+Automatically search AutoZone products on autozone.com. Search AutoZone by keyword or part number and get the price, rating, brand, part number and stock of each product.
 
 - Site: autozone.com
 - Address: `reduck/autozone.com/search-products`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find parts and compare prices on autozone.com. It returns one page of 24 products, as the site's search page lists them. No account is needed.
 
 ## Run it
 

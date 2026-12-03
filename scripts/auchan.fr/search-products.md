@@ -1,11 +1,15 @@
 # Search Auchan products
 
-Automatically search Auchan products on auchan.fr. Search the products of the Auchan France store (auchan.fr) by keyword, one results page at a time, in the order the site gives (sponsored products included and marked). For each product: its id and reference (to pass to Get an Auchan product or Add a product to the Auchan cart), name, brand, link, image, packaging, price in euros, price per kilo or per litre, review count, availability, seller (the store, or the marketplace seller), offer id, categories and promotion flags, plus the total number of results. Auchan shows grocery prices only for a chosen store: pass a postcode and the script chooses the nearest drive or Click & Collect store the site lists for it, as a guest. Without a postcode, and when this browser has chosen no store before, grocery prices are null and the site states why. A search with no exact match gives a null total and either an empty list or the loose suggestions the site lists; a page past the end returns an empty list.
+Automatically search Auchan products on auchan.fr. Search Auchan France by keyword and get products with price in euros, price per kilo, brand and availability.
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare grocery prices. Grocery prices show only for a store: give a postcode and it picks the nearest drive or Click and Collect store. Without a postcode, grocery prices can be empty. Sponsored products are marked. No account is needed.
 
 ## Run it
 

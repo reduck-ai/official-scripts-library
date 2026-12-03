@@ -1,11 +1,15 @@
 # Add Back Market France product to cart
 
-Automatically add Back Market France product to cart on backmarket.fr. Add a backmarket.fr product to the shopping cart from its product page link, with an optional quantity, and return the cart as the site holds it afterwards: each line with its product id, offer id, name, seller, condition grade, quantity, unit price and line price in euros, plus the item count and total. The grade in the link (l parameter) decides which offer and which seller are added. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product that is out of stock, or a link that is not a Back Market product page, fails with an error.
+Automatically add Back Market France product to cart on backmarket.fr. Add a Back Market France product to the cart and get the cart back, with grades and prices in euros.
 
 - Site: backmarket.fr
 - Address: `reduck/backmarket.fr/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a backmarket.fr product link and, if you want, a quantity. The grade in the link sets which offer and which seller you get. It returns every cart line with its seller, condition grade and price, plus the count and total. Nothing is paid or ordered. A product out of stock fails with an error. No account is needed.
 
 ## Run it
 

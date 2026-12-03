@@ -4,7 +4,7 @@ Automatically get Best Buy product on bestbuy.com. Get one Best Buy (US) product
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/get-product`
-- Updated: 2026-11-30 (v5)
+- Updated: 2026-12-02 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.com/get-product
 - `offers` (array, required): Every offer the page lists for this product, this SKU's included: other sellers and conditions, each its own SKU. Empty for an inactive product.
 - `seller` (string | null, required): "Best Buy", or the Marketplace seller's name. Null when the page names none (inactive product).
 - `status` (string, required): active, or inactive for a product Best Buy no longer sells.
+- `currency` (string | null, required): ISO 4217 code of the currency the page shows the prices in, such as USD.
 - `upc` (string | null, optional)
 - `brand` (string | null, optional)
 - `model` (string | null, optional)
@@ -72,7 +73,7 @@ Required: sku. Optional: zipCode.
 
 ### What does it return?
 
-It returns sku, upc, url, brand, model, price, title, images, offers, rating, seller, status, savings, category, shipping, condition, image_url, description, button_state, review_count, price_message, regular_price, specifications, can_add_to_cart, sold_by_best_buy.
+It returns sku, upc, url, brand, model, price, title, images, offers, rating, seller, status, savings, category, currency, shipping, condition, image_url, description, button_state, review_count, price_message, regular_price, specifications, can_add_to_cart, sold_by_best_buy.
 
 ### Do I need to be logged in to bestbuy.com?
 

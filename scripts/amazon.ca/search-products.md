@@ -4,7 +4,7 @@ Automatically search Amazon.ca products on amazon.ca. Search Amazon.ca products 
 
 - Site: amazon.ca
 - Address: `reduck/amazon.ca/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

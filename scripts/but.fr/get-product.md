@@ -1,11 +1,15 @@
 # Get BUT.fr product
 
-Automatically get BUT.fr product on but.fr. Fetch one BUT.fr product page by its product id or link (the id that Search BUT products returns, for example 4894223246194). Returns title, brand, EAN, price and struck-through list price in euros with the discount, rating and review count, the seller, a short description, the images, the breadcrumb, and the availability (whether it can be bought online, the stock and the fastest home delivery with its cost). An unknown product fails with an error that says so.
+Automatically get BUT.fr product on but.fr. Get the details of a BUT.fr product: price, discount, rating, seller and delivery.
 
 - Site: but.fr
 - Address: `reduck/but.fr/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or link from the search script. You get the title, brand, EAN, price in euros with the old price and discount, rating, description, images and stock. You also see if you can buy it online and the fastest home delivery with its cost. An unknown product fails with an error that says so. No account is needed.
 
 ## Run it
 

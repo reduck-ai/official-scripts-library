@@ -1,11 +1,15 @@
 # Remove bol.com product from cart
 
-Automatically remove bol.com product from cart on bol.com. Remove a product from the bol.com cart (Netherlands, Dutch site) of this browser by its product id or page link, whatever its quantity, and return what is left in the cart: each line with its product id, offer id, name, seller, quantity, unit price and line price in euros, the item count and the total of the articles in euros (delivery not included). A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. An id or link that is not a bol.com product fails with an error.
+Automatically remove bol.com product from cart on bol.com. Remove a product from the bol.com cart and see what is left in it.
 
 - Site: bol.com
 - Address: `reduck/bol.com/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product id or link. It removes the product whatever its quantity. You get each line left, the item count and the total in euros, without delivery. A product that is not in the cart gives removed false, not a failure. No account is needed.
 
 ## Run it
 

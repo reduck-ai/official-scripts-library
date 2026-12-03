@@ -1,11 +1,15 @@
 # Remove BUT.fr product from cart
 
-Automatically remove BUT.fr product from cart on but.fr. Remove a product from the BUT.fr cart of this browser by its product id, whatever its quantity, and return what is left in the cart: each line with its product id, name, seller, quantity, unit price and line price in euros, plus the item count and total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure.
+Automatically remove BUT.fr product from cart on but.fr. Remove a product from the BUT.fr cart and see what is left in it.
 
 - Site: but.fr
 - Address: `reduck/but.fr/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product id. It removes the product whatever its quantity. You get each line left, the item count and the total in euros. A product that is not in the cart gives removed false, not a failure. No account is needed.
 
 ## Run it
 

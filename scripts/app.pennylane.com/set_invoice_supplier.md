@@ -1,11 +1,15 @@
 # Set the supplier of a Pennylane supplier invoice
 
-Automatically set the supplier of a Pennylane supplier invoice on app.pennylane.com. Sets which supplier a Pennylane supplier invoice belongs to, by supplier id. An invoice with no supplier cannot be approved, and one grouped with its bank transaction is matched once it has the right supplier. With dryRun (default true) it only reads the invoice and the supplier and returns both. Returns the invoice's supplier before and after. Find the supplier id with app.pennylane.com/search_suppliers, or create one with app.pennylane.com/create_supplier. Fails when the invoice or the supplier does not exist, and when signed out of Pennylane.
+Automatically set the supplier of a Pennylane supplier invoice on app.pennylane.com. Set the supplier of a Pennylane supplier invoice, by supplier id.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/set_invoice_supplier`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+An invoice with no supplier cannot be approved, so use it to unblock invoices. The dry run, on by default, only reads the invoice and the supplier. Turn it off to change the invoice as you. You get the supplier before and after. Find the id with the search_suppliers script or create one with the create_supplier script. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns label, amount, dryRun, updated, invoiceId, supplierAfter, supplierBef
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/set_invoice_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/set_invoice_supplier

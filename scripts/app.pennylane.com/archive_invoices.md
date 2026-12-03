@@ -1,11 +1,15 @@
 # Archive Pennylane supplier invoices
 
-Automatically archive Pennylane supplier invoices on app.pennylane.com. Archive one or more Pennylane supplier invoices by id, from any tab. With dryRun (default true) each invoice is only previewed: its archive confirmation is opened, then cancelled, so nothing is archived; dryRun false confirms and reads the invoice back to check it is archived. Returns, per invoice, whether it was found, its label and amount, whether it was archived, and a warning when it is matched to a bank transaction (archiving removes that match), already archived, or shares its number or amount with too many invoices to be singled out. Fails with a sign-in error when the browser is not signed in to Pennylane.
+Automatically archive Pennylane supplier invoices on app.pennylane.com. Archive one or more Pennylane supplier invoices by id, with a dry run by default.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/archive_invoices`
-- Updated: 2026-10-29 (v16)
+- Updated: 2026-12-01 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+The dry run, on by default, opens each archive confirmation and cancels it, so nothing is archived. Turn it off to archive the invoices as you and check them after. For each invoice you get its label, amount and result, with a warning when it is matched to a bank transaction (archiving removes that match) or is already archived. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns dryRun, results, archivedCount.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/archive_invo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/archive_invoices

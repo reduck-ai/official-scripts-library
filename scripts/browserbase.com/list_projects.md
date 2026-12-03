@@ -1,11 +1,15 @@
 # Browserbase — list projects
 
-Automatically list projects on browserbase.com. List the projects of a Browserbase organization: each project's id and name, plus the account's role in the org, the project the dashboard opens by default, and the plan's project limit. Pass org (the slug from browserbase.com/whoami) or omit it for the default org. Read-only; signed out is a clear error.
+Automatically list projects on browserbase.com. List the projects of your Browserbase organization, with your role and the plan's project limit.
 
 - Site: browserbase.com
 - Address: `reduck/browserbase.com/list_projects`
-- Updated: 2026-10-29 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a project id before other Browserbase tasks. You also get the project the dashboard opens by default. It reads only. It needs a browser signed in to Browserbase.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns org, role, count, projects, maxProjects, currentProjectId.
 
 ### Do I need to be logged in to browserbase.com?
 
-Yes. It acts as you on browserbase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the browserbase.com cookies saved by the Reduck extension.
+Yes. It acts as you on browserbase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for browserbase.com.
 
 ### Does it change anything on browserbase.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/browserbase.com/list_projects,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/browserbase.com/list_projects

@@ -1,11 +1,15 @@
 # Get an Auchan product
 
-Automatically get an Auchan product on auchan.fr. Read one product of the Auchan France store (auchan.fr) from its product id, its reference or its link: name, brand, description, packaging, price in euros, price per kilo or per litre, availability, rating and review count, images, the breadcrumb of categories, and the offer the page shows first (offer id, seller id and type, delivery channel, stock), with the number of offers when marketplace sellers also sell it (Get Auchan product offers lists them). Auchan shows grocery prices only for a chosen store: pass a postcode and the script chooses the nearest drive or Click & Collect store the site lists for it, as a guest. Without a postcode, and when this browser has chosen no store before, grocery prices are null. An id or link that the store does not have fails with a message that says so.
+Automatically get an Auchan product on auchan.fr. Get an Auchan France product with price in euros, price per kilo, availability and rating.
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id, reference or link. Grocery prices show only for a chosen store, so pass a postcode and it picks the nearest store as a guest. Without a postcode, grocery prices can be empty. It also gives the number of marketplace offers. No account is needed.
 
 ## Run it
 

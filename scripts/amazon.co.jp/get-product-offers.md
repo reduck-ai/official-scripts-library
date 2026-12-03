@@ -4,7 +4,7 @@ Automatically get Amazon.co.jp product offers from all sellers on amazon.co.jp. 
 
 - Site: amazon.co.jp
 - Address: `reduck/amazon.co.jp/get-product-offers`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

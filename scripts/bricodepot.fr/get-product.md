@@ -4,7 +4,7 @@ Automatically get Brico Depot product on bricodepot.fr. Get one Brico Depot prod
 
 - Site: bricodepot.fr
 - Address: `reduck/bricodepot.fr/get-product`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Add Château de Versailles tickets to the cart
 
-Automatically add Château de Versailles tickets to the cart on billetterie.chateauversailles.fr. Put tickets for one date, one entry slot and one ticket type (Passport by default) in the cart of the official Château de Versailles ticket shop, with a quantity per rate (full, reduced, youth, child, free). Take the slot and the rates from check_availability: a slot is its slotId or its time (HH:MM), a rate is its priceId or its label. Returns the cart lines (date, slot time, entrance, ticket, rate, quantity, unit price, line total), the cart total in euros and how many seconds the site still holds the cart. The cart lives in this browser: tickets already in it stay there and are listed too. The site holds a cart for about 35 minutes. Nothing is paid or booked. A quantity above what the slot allows, an unknown slot or an unknown rate fails with an error that names the valid ones.
+Automatically add Château de Versailles tickets to the cart on billetterie.chateauversailles.fr. Put Château de Versailles tickets for one date and entry slot in the cart of the official ticket shop.
 
 - Site: billetterie.chateauversailles.fr
 - Address: `reduck/billetterie.chateauversailles.fr/add_to_cart`
-- Updated: 2026-10-27 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Take the slot and the rates from the check_availability script, then choose a quantity per rate. You get the cart lines, the total in euros and how long the site still holds the cart (about 35 minutes). Nothing is paid or booked. A quantity above the slot's limit, or an unknown slot or rate, fails with an error that names the valid ones. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/billetterie.chateauversailles.
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/billetterie.chateauversailles.fr/add_to_cart

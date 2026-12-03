@@ -1,11 +1,15 @@
 # List Attio records
 
-Automatically list Attio records on attio.com. List records from an Attio object list view (e.g. "companies" or "people"), reading whatever columns the current default view shows. Returns each record's name and its visible column values as a flat key/value map.
+Automatically list Attio records on attio.com. List the records of an Attio object, such as companies or people, with the columns of its default view.
 
 - Site: attio.com
 - Address: `reduck/attio.com/list_records`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to export or check CRM data. You get each record's name and the values of the columns the default view shows. To get other columns, change the default view in Attio. It needs a browser signed in to Attio.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns object, records.
 
 ### Do I need to be logged in to attio.com?
 
-Yes. It acts as you on attio.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the attio.com cookies saved by the Reduck extension.
+Yes. It acts as you on attio.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for attio.com.
 
 ### Does it change anything on attio.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/attio.com/list_records, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/attio.com/list_records

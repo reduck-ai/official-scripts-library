@@ -1,11 +1,15 @@
 # Find closest Wayback Machine snapshot
 
-Automatically find closest Wayback Machine snapshot on archive.org. Find the Wayback Machine capture of a web page closest to a given date (or the latest one when no date is given). Returns the snapshot URL, its exact timestamp and HTTP status, or available false when the page was never archived.
+Automatically find closest Wayback Machine snapshot on archive.org. Find the Wayback Machine copy of a web page closest to a date, or the latest one.
 
 - Site: archive.org
 - Address: `reduck/archive.org/find_wayback_snapshot`
-- Updated: 2026-11-19 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see an old version of a page. You get the link of the copy, its exact time and its HTTP status. If the page was never archived, the answer says so. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/archive.org/find_wayback_snaps
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/archive.org/find_wayback_snapshot

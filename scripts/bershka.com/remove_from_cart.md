@@ -1,11 +1,15 @@
 # Remove Bershka product from cart
 
-Automatically remove Bershka product from cart on bershka.com. Remove one size of a product from the Bershka France (bershka.com/fr) cart of this browser by its offerId, whatever its quantity, and return the cart after the removal (each line, the number of units and the total in euros) with removed true. Give the line id from List Bershka cart items to remove only one line when the size is on several lines. A size that is not in the cart gives removed false and the cart without a change, not an error. Works without sign-in.
+Automatically remove Bershka product from cart on bershka.com. Remove one size of a product from the Bershka France cart and get the cart after.
 
 - Site: bershka.com
 - Address: `reduck/bershka.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It removes the size whatever its quantity. You get each line, the number of units and the total in euros. If the size is on several lines, give a line id from List Bershka cart items to remove only one. A size that is not in the cart gives removed false, not an error. No account is needed.
 
 ## Run it
 

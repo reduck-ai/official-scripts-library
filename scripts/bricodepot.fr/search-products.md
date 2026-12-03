@@ -1,11 +1,15 @@
 # Search Brico Depot products
 
-Automatically search Brico Depot products on bricodepot.fr. Search the Brico Depot catalogue (bricodepot.fr) by free text, with the site's sort orders and an optional category. Returns one page of 24 results: total result and page counts, has_next_page, and for each product its sku, name, link, price in euros (taxes included), struck-through price, price without tax, unit, brand, image, stock status and categories with their ids. Prices and stock depend on the depot: without a depot id the site's default prices are returned and stock quantity is null; pass a depot id from Search Brico Depot depots to get that depot's price and stock. Stop paging when has_next_page is false. A search with no match returns an empty list. A category id that the site rejects fails with an error that says so. Pass a sku to Get Brico Depot product.
+Automatically search Brico Depot products on bricodepot.fr. Search the Brico Depot catalogue, with price in euros, brand and stock for each product.
 
 - Site: bricodepot.fr
 - Address: `reduck/bricodepot.fr/search-products`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products or check prices at one depot. It returns 24 results per page. Without a depot id you get the site's default prices and no stock quantity. Give a depot id from Search Brico Depot depots to get that depot's price and stock. No account is needed.
 
 ## Run it
 

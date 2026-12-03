@@ -4,7 +4,7 @@ Automatically get Amazon.fr product on amazon.fr. Get the details of one Amazon.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get-product`
-- Updated: 2026-12-01 (v4)
+- Updated: 2026-12-02 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

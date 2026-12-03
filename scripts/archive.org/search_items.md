@@ -1,11 +1,15 @@
 # Search Internet Archive items
 
-Automatically search Internet Archive items on archive.org. Search the Internet Archive catalogue (books, movies, audio, software, web collections) by keywords or advanced query, with optional media type, collection and sort. Returns one page of items with identifier, title, creator, year, media type and download count, plus the total number found. Page through with the page argument; an empty list means nothing matched.
+Automatically search Internet Archive items on archive.org. Search the Internet Archive catalogue for books, movies, audio, software and web collections.
 
 - Site: archive.org
 - Address: `reduck/archive.org/search_items`
-- Updated: 2026-11-19 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find items by keywords, media type or collection. Each result gives its identifier, title, creator, year, media type and download count, with the total number found. An empty list means nothing matched. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/archive.org/search_items, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/archive.org/search_items

@@ -1,11 +1,15 @@
 # Create Attio record
 
-Automatically create Attio record on attio.com. Create a new record (e.g. a Company or a Person) in Attio via the object's "New <Type>" quick-create form, setting the record's Name field. Returns the new record's id and detail-page URL.
+Automatically create Attio record on attio.com. Create a new Attio record, such as a company or a person, with its name.
 
 - Site: attio.com
 - Address: `reduck/attio.com/create_record`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to add an entry to your CRM. It uses the quick-create form of the object and sets only the Name field. You get the id and the link of the new record. It creates the record as you. It needs a browser signed in to Attio.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns id, url, name.
 
 ### Do I need to be logged in to attio.com?
 
-Yes. It acts as you on attio.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the attio.com cookies saved by the Reduck extension.
+Yes. It acts as you on attio.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for attio.com.
 
 ### Does it change anything on attio.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/attio.com/create_record, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/attio.com/create_record

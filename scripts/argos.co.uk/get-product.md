@@ -1,11 +1,15 @@
 # Get Argos product
 
-Automatically get Argos product on argos.co.uk. Fetch one Argos (argos.co.uk) product page by product number or product link. Returns title, link, brand, barcode number, price and earlier price in pounds sterling, offer text, rating and review count, main image and all images, description with specifications as plain text, category path, delivery and store collection flags, out-of-stock flag, delivery cost, seller, and every version of the product (color, size) with its own product number and price. An unknown product number fails with an error that says so.
+Automatically get Argos product on argos.co.uk. Get one Argos product with its price in pounds, rating, images, specifications, stock and delivery details.
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product before you buy, or to track its price. Give the product number or link. You also get every version of the product, such as color or size, with its own number and price. An unknown product number fails with an error that says so. No account is needed.
 
 ## Run it
 

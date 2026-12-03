@@ -1,11 +1,15 @@
 # Search Back Market France products
 
-Automatically search Back Market France products on backmarket.fr. Search backmarket.fr by free text and return one page of results: for each the product id, the offer shown (offer id, price in euros, condition grade, warranty), the seller id, rating, review count, stock, image and product page link. Pass page to read further ones; a page past the last returns an empty list. Also returns the total number of products found over all pages. A search with no match returns an empty list. Pass a product link to Get Back Market France product, or to Add Back Market France product to cart.
+Automatically search Back Market France products on backmarket.fr. Search Back Market France and get each product's price in euros, condition grade, warranty, rating and stock.
 
 - Site: backmarket.fr
 - Address: `reduck/backmarket.fr/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare refurbished products on backmarket.fr. You get one page of results at a time and the total number of products found. A page after the last one returns an empty list. Pass a product link to the Get Back Market France product script for details. No account is needed.
 
 ## Run it
 

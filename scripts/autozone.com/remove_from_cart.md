@@ -1,11 +1,15 @@
 # Remove a product from the AutoZone cart
 
-Automatically remove a product from the AutoZone cart on autozone.com. Remove a product from the AutoZone cart, whatever its quantity, and return the cart after. A product that is not in the cart leaves the cart unchanged and returns removed false.
+Automatically remove a product from the AutoZone cart on autozone.com. Remove a product from your AutoZone cart, whatever its quantity, and see the cart after.
 
 - Site: autozone.com
 - Address: `reduck/autozone.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a cart before you order. It removes the product from the cart of this browser. If the product is not in the cart, nothing changes and the answer says it was not removed. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get Back Market France product
 
-Automatically get Back Market France product on backmarket.fr. Fetch one backmarket.fr product page from its link (as Search Back Market France products returns it, the grade is the l parameter). Returns the title, brand, model, color, type (new or refurbished), the price when new, and the offer the page shows for that grade: offer id, price in euros, condition grade, seller (name, country, city, seller since), warranty, delivery dates and whether delivery is free. Also returns the grade and variant choices the page offers and whether the product is out of stock. A link that is not a product page fails with an error.
+Automatically get Back Market France product on backmarket.fr. Get a Back Market France product with the price, grade, seller and warranty of its offer.
 
 - Site: backmarket.fr
 - Address: `reduck/backmarket.fr/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link from the search script. You get the title, brand, model, color, price when new, and the offer for the grade: price in euros, condition, seller, warranty and delivery dates. You also get the other grades and variants and if the product is out of stock. A link that is not a product page fails. No account is needed.
 
 ## Run it
 

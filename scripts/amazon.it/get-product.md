@@ -4,7 +4,7 @@ Automatically get Amazon.it product on amazon.it. Get an Amazon.it product page:
 
 - Site: amazon.it
 - Address: `reduck/amazon.it/get-product`
-- Updated: 2026-12-01 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

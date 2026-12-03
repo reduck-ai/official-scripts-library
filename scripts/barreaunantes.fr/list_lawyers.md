@@ -1,11 +1,15 @@
 # Search Barreau de Nantes lawyers
 
-Automatically search Barreau de Nantes lawyers on barreaunantes.fr. Search the Nantes bar association's public lawyer directory by surname (the site's own "Nom" field). Matching is substring and accent-insensitive on the surname only — a given name ("gaetane") or a cabinet name ("FIDAL") returns no rows, verified. Returns each match's slug (the join key for get_lawyer), surname, given name, cabinet and city. No login required. The directory renders its whole result set on one page, so a one-letter query can return hundreds of rows; an empty list means no surname matches.
+Automatically search Barreau de Nantes lawyers on barreaunantes.fr. Search the Nantes bar lawyer directory by surname, with given name, firm and city.
 
 - Site: barreaunantes.fr
 - Address: `reduck/barreaunantes.fr/list_lawyers`
-- Updated: 2026-11-03 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a lawyer of the Barreau de Nantes. The search works on surnames only: a given name or a firm name finds nothing. A very short search can return hundreds of lawyers. Pass a lawyer's id to the get_lawyer script for details. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/barreaunantes.fr/list_lawyers,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/barreaunantes.fr/list_lawyers

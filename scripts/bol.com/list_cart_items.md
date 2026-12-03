@@ -1,11 +1,15 @@
 # List bol.com cart items
 
-Automatically list bol.com cart items on bol.com. List the items in the bol.com cart (Netherlands, Dutch site) of this browser, as the site holds it: for each line its product id, offer id, name, seller, quantity, unit price and line price in euros, plus the number of items and the total of the articles in euros (delivery not included). The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list, a zero count and no total.
+Automatically list bol.com cart items on bol.com. List the items in this browser's bol.com cart, with sellers, quantities and prices in euros.
 
 - Site: bol.com
 - Address: `reduck/bol.com/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or buy. For each line you get the product, seller, quantity, unit price and line price, plus the item count and the total without delivery. The site is the Dutch bol.com. An empty cart returns an empty list. No account is needed, because it reads the guest cart of the browser.
 
 ## Run it
 

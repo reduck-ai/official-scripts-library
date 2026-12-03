@@ -4,7 +4,7 @@ Automatically get Allbirds product on allbirds.com. Get the details of one Allbi
 
 - Site: allbirds.com
 - Address: `reduck/allbirds.com/get-product`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

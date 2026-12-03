@@ -1,11 +1,15 @@
 # Get Booking.com guest reviews
 
-Automatically get Booking.com guest reviews on booking.com. Read the guest reviews a Booking.com property lists. Returns the property name, its overall guest score and total review count, plus each review's guest first name and country, title, score out of 10, what they liked, what they did not, the room they stayed in, the number of nights, the month of the stay, the traveller type and the date the review was written.
+Automatically get Booking.com guest reviews on booking.com. Read the guest reviews of a Booking.com property, with each score, what guests liked and what they did not.
 
 - Site: booking.com
 - Address: `reduck/booking.com/get_property_reviews`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to judge a hotel before you book. You also get the overall score, the room, the length of stay and the traveller type. The order is Booking.com's most relevant order, which can change from day to day. Reviews stay in the language of each guest. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/booking.com/get_property_revie
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/booking.com/get_property_reviews

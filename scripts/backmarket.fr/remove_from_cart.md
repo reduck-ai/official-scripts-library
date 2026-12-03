@@ -1,11 +1,15 @@
 # Remove Back Market France product from cart
 
-Automatically remove Back Market France product from cart on backmarket.fr. Remove a product from the backmarket.fr cart of this browser by its product id, whatever its quantity, and return what is left in the cart: each line with its product id, offer id, name, seller, condition grade, quantity, unit price and line price in euros, plus the item count and total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. When the same product is in the cart from several sellers or in several grades, pass the offer id to pick the line.
+Automatically remove Back Market France product from cart on backmarket.fr. Remove a product from the Back Market France cart of this browser and get what is left in the cart.
 
 - Site: backmarket.fr
 - Address: `reduck/backmarket.fr/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean the cart before you buy. Give the product's id; it removes the product whatever its quantity. If the same product is in the cart from several sellers or grades, give the offer id to pick the line. A product that is not in the cart leaves the cart unchanged. No account is needed.
 
 ## Run it
 

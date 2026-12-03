@@ -4,7 +4,7 @@ Automatically get Apple Store product on apple.com. Get one Apple Store (US) pro
 
 - Site: apple.com
 - Address: `reduck/apple.com/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -21,32 +21,44 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/get-product
 
 ## Input
 
-- `product` (string, required): Apple part number (for example MEQL4LL/A) or a product page link such as https://www.apple.com/shop/product/MEQL4LL/A.
+- `product` (string, required): Apple part number (for example MW493ZM/A, from Search Apple Store products) or an Apple Store product link: a product page such as https://www.apple.com/fr/shop/product/MW493ZM/A or a configuration page such as https://www.apple.com/de/shop/buy-iphone/iphone-17.
+- `country` (string, optional): The Apple Store to read a part number in: us (English, US dollars), fr (French, euros) or de (German, euros). A link is read in the store it belongs to.
 
 ## Output
 
-- `id` (string, required): Apple part number.
+- `id` (string, required): Apple part number of the product read; on a Mac configuration page, Apple's id of its first model.
 - `url` (string, required)
-- `images` (array, required)
-- `variants` (array, required)
+- `images` (array, required): Every image of the product's gallery, main image first.
+- `country` (string, required): The store read: us, fr or de.
+- `sections` (array, required): The product's detail sections as the page shows them, in their order. Empty on a configuration page.
+- `variants` (array, required): Every choice the page offers (color, size, storage, chip…) with its price. Empty for a product with no options.
+- `page_type` (string, required): product for a product page; configuration for a page where the buyer picks options (AirPods, iPhone, iPad, Mac), whose choices are in variants.
 - `name` (string | null, optional)
-- `brand` (string | null, optional)
+- `brand` (string | null, optional): The maker, for example Apple or Belkin.
 - `color` (string | null, optional)
-- `price` (number | null, optional)
-- `rating` (number | null, optional)
-- `seller` (string | null, optional)
-- `currency` (string | null, optional)
-- `available` (boolean | null, optional): True when the page lets you add the product to the bag.
+- `price` (number | null, optional): Current price in currency. On a configuration page, the price of the configuration asked for, else the lowest price the page shows.
+- `badges` (array, optional): The labels next to the product, for example New.
+- `seller` (string, optional): Always Apple.
+- `currency` (string | null, optional): ISO 4217 code, for example USD or EUR.
+- `available` (boolean | null, optional): True when the product page lets you add the product to the bag; null on a configuration page.
+- `exclusive` (string | null, optional): The label of a product sold only by Apple, as the store writes it; null otherwise.
+- `financing` (object | null, optional): The monthly payment offer the product page shows; null when it shows none.
+- `image_url` (string | null, optional): The product's main image.
+- `breadcrumb` (array, optional): The store's categories above the product, from the top.
 - `list_price` (number | null, optional): Price before a discount, when the page shows one.
-- `description` (string | null, optional)
+- `description` (string | null, optional): The store's short description of the product.
+- `refurbished` (boolean, optional): True for an Apple Certified Refurbished product.
+- `return_days` (integer | null, optional): Days the buyer has to return the product.
 - `availability` (string | null, optional): schema.org availability, for example InStock.
-- `review_count` (integer | null, optional)
+- `free_returns` (boolean | null, optional)
+- `compatibility` (array, optional): The devices the store says the accessory works with.
+- `shipping_cost` (number | null, optional): Delivery cost in currency; 0 for free delivery.
 
 ## FAQ
 
 ### What does "Get Apple Store product" do?
 
-Read one Apple Store (US) product page from its part number or link: name, price, availability, brand, images, rating and the color or size options with their part numbers.
+Read one product of the Apple Store of the US, France or Germany from its part number or link: name, price and currency, availability, brand, images, labels, breadcrumb, the detail sections (overview, what's in the box, tech specs...), compatible devices, financing offer, delivery cost and return policy, and every choice the product offers (color, size, storage, chip) with its part number and price. Reads product pages and configuration pages (AirPods, iPhone, iPad, Mac) alike. The Apple Store shows no customer reviews. A part number the store does not sell, and a link to the store of another country, fail with an error that says so.
 
 ### How do I automatically get Apple Store product on apple.com?
 
@@ -58,11 +70,11 @@ You do not need one. "Get Apple Store product" drives the real apple.com pages i
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: country.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, images, rating, seller, currency, variants, available, list_price, description, availability, review_count.
+It returns id, url, name, brand, color, price, badges, images, seller, country, currency, sections, variants, available, exclusive, financing, image_url, page_type, breadcrumb, list_price, description, refurbished, return_days, availability, free_returns, compatibility, shipping_cost.
 
 ### Do I need to be logged in to apple.com?
 

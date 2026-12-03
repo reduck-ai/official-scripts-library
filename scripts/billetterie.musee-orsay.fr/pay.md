@@ -1,11 +1,15 @@
 # Open the Musée d'Orsay payment step
 
-Automatically open the Musée d'Orsay payment step on billetterie.musee-orsay.fr. Take the basket filled with add_to_cart, for a buyer identified with fill_booking_details, to the payment step of the official Musée d'Orsay ticket shop, and stop there. It never types card details, never ticks the terms of sale and never clicks the pay button: with dryRun true (the default) it returns whether the payment step was reached, the total in euros, the basket lines, the payment provider and the fields the buyer still has to fill to pay. dryRun false is refused. A basket that is empty, or a buyer the shop has not identified yet, fails with an error that names the step to do first.
+Automatically open the Musée d'Orsay payment step on billetterie.musee-orsay.fr. Take your Musée d'Orsay ticket basket to the payment step and get the total in euros and what is left to fill to pay.
 
 - Site: billetterie.musee-orsay.fr
 - Address: `reduck/billetterie.musee-orsay.fr/pay`
-- Updated: 2026-11-13 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It is the last step after the add_to_cart and fill_booking_details scripts. It stops at the payment step: it never types card details, never accepts the terms of sale and never clicks pay, so you finish the payment yourself. It runs as a dry run only. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/billetterie.musee-orsay.fr/pay
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/billetterie.musee-orsay.fr/pay

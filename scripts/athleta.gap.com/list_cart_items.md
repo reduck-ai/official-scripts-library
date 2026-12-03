@@ -1,11 +1,15 @@
 # List the items in the Athleta cart
 
-Automatically list the items in the Athleta cart on athleta.gap.com. List the items in the Athleta US (athleta.gap.com) shopping bag of this browser, as the site holds it. For each line: its line id (to pass to Remove a product from the Athleta cart), product id, offer id (the sku), name, seller, quantity, unit price and line price in US dollars after the offers Athleta applies in the bag. Athleta can show units of one size on several lines, for example when an offer prices them differently. Also returns the number of units and the estimated total, before tax and shipping. The bag is the guest bag of the browser, so no sign-in is needed. An empty bag returns an empty list and a zero count.
+Automatically list the items in the Athleta cart on athleta.gap.com. Get the items in the Athleta US shopping bag of your browser, with quantity, prices in US dollars and the estimated total.
 
 - Site: athleta.gap.com
 - Address: `reduck/athleta.gap.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the bag before you change it or buy. Each line gives the line id to pass to Remove a product from the Athleta cart, the product, size offer, quantity, unit price and line price after offers. The total is before tax and shipping. The bag is the guest bag of the browser, so no account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Search bol.com products
 
-Automatically search bol.com products on bol.com. Search bol.com (Netherlands, Dutch site) by free text and get one page of results: for each product its id, title, link, brand, seller, price in euros, rating, review count, whether it is sponsored and whether it has an offer to buy now. Also returns the number of the last page and the product categories the search offers, each with the id to pass back as category_id to narrow the search. Page 1 is the default; stop paging at the last page. A search with no result returns an empty list. Pass a product id to Get bol.com product.
+Automatically search bol.com products on bol.com. Search bol.com and get one page of products, with price in euros, seller, rating and reviews.
 
 - Site: bol.com
 - Address: `reduck/bol.com/search-products`
-- Updated: 2026-11-30 (v4)
+- Updated: 2026-12-02 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products on the Dutch bol.com store. Each product shows its brand, seller, whether it is sponsored and whether you can buy it now. You also get the categories that narrow the search and the number of the last page. Pass a product id to Get bol.com product for details. No account is needed.
 
 ## Run it
 

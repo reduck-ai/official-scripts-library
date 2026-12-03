@@ -4,7 +4,7 @@ Automatically get Amazon.in product offers from all sellers on amazon.in. See ev
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/get-product-offers`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

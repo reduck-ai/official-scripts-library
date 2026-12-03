@@ -1,11 +1,15 @@
 # Search Pennylane suppliers
 
-Automatically search Pennylane suppliers on app.pennylane.com. Searches a Pennylane company's suppliers by name, as the supplier field of an invoice does, one page at a time. Returns each supplier's id and name, and whether another page may follow. An empty list means no supplier matches. Use the id with app.pennylane.com/set_invoice_supplier. Fails with a sign-in error when the browser is not signed in to Pennylane.
+Automatically search Pennylane suppliers on app.pennylane.com. Search the suppliers of a Pennylane company by name and get their ids.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/search_suppliers`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the supplier id that the set_invoice_supplier script needs. Results come one page at a time, with a sign that another page may follow. An empty list means that no supplier matches. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns hasMore, suppliers.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/search_suppl
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/search_suppliers

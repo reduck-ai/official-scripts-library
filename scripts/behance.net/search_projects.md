@@ -1,11 +1,15 @@
 # Search Behance projects
 
-Automatically search Behance projects on behance.net. Search Behance projects by keyword, returning title, url, owner, thumbnail, likes and views for each result.
+Automatically search Behance projects on behance.net. Search Behance projects by keyword, with owner, likes and views.
 
 - Site: behance.net
 - Address: `reduck/behance.net/search_projects`
-- Updated: 2026-11-03 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find creative work on a topic and see which projects get attention. Each result gives its title, link, owner, image, likes and views. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/behance.net/search_projects, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/behance.net/search_projects

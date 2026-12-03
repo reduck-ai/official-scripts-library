@@ -4,7 +4,7 @@ Automatically search Amazon.com.br products on amazon.com.br. Search Amazon Braz
 
 - Site: amazon.com.br
 - Address: `reduck/amazon.com.br/search-products`
-- Updated: 2026-12-01 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

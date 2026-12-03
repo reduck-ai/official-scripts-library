@@ -4,7 +4,7 @@ Automatically get Amazon.fr product offers from all sellers on amazon.fr. See ev
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get-product-offers`
-- Updated: 2026-11-30 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

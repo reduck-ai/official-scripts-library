@@ -4,7 +4,7 @@ Automatically get Amazon product reviews on amazon.com. You get each review's te
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get-product-reviews`
-- Updated: 2026-11-23 (v20)
+- Updated: 2026-12-02 (v22)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,6 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com/get-product-reviews
 
 ## Output
 
+- `url` (string, required): The product's page (/dp/<ASIN>), as Search Amazon products gives it.
 - `source` (string, required): Which Amazon surface produced this result. reviews_page = the full reviews list (needs a session; supports sort, filters and paging; US store only). product_page_medley = the top-reviews block on the product page, all an anonymous browser can read: one page only, no filters, Amazon's own ordering, and it mixes in reviews from other Amazon stores (read `country` per review) where reviews_page returns US only. Sort, filter and cursor arguments throw on this surface rather than being silently dropped. Amazon sometimes serves an anonymous browser the product page without its reviews (rating and star histogram shown, a sign-in prompt in place of the review list); the run then fails with an error saying so instead of returning an empty list, so reviews: [] on this surface means the product really has no written reviews.
 - `product` (object, required)
 - `reviews` (array, required)
@@ -45,6 +46,7 @@ Shape only: placeholder values generated from the output schema, not a real run.
 
 ```json
 {
+  "url": "https://example.com/item/123",
   "source": "reviews_page",
   "product": {
     "asin": "…",
@@ -108,11 +110,11 @@ Required: asin. Optional: cursor, sortBy, zipCode, mediaType, filterByStar, revi
 
 ### What does it return?
 
-It returns source, product, reviews, nextCursor, reviewAccess, authenticated.
+It returns url, source, product, reviews, nextCursor, reviewAccess, authenticated.
 
 ### Do I need to be logged in to amazon.com?
 
-Yes. It acts as you on amazon.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the amazon.com cookies saved by the Reduck extension.
+Yes. It acts as you on amazon.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for amazon.com.
 
 ### Does it change anything on amazon.com, or only read data?
 
@@ -124,7 +126,7 @@ Ask an AI agent connected to Reduck to run reduck/amazon.com/get-product-reviews
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 ### How many Amazon reviews can I pull for one product?
 

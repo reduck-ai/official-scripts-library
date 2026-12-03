@@ -4,7 +4,7 @@ Automatically get AliExpress product on aliexpress.com. Get one AliExpress produ
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/get-product-legacy`
-- Updated: 2026-11-30 (v12)
+- Updated: 2026-12-02 (v13)
 - Author: Reduck AI (reduck)
 
 ## About

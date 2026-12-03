@@ -1,11 +1,15 @@
 # Mark many Pennylane bank transactions as having a lost receipt at once
 
-Automatically mark many Pennylane bank transactions as having a lost receipt at once on app.pennylane.com. Marks a list of Pennylane bank transactions as having a lost receipt in one go, with the transactions list's bulk action, so they stop showing as waiting for a receipt. Faster than app.pennylane.com/mark_transactions_lost, which opens each transaction. With dryRun (default true) the bulk action is used but the change is held back. With dryRun false it is saved, then each transaction is read back. Returns, per transaction, its label, amount, date, whether it is still pending at the bank, its attached receipts and whether it is now marked lost. Up to 200 transactions per run. Fails when signed out of Pennylane.
+Automatically mark many Pennylane bank transactions as having a lost receipt at once on app.pennylane.com. Mark up to 200 Pennylane bank transactions as having a lost receipt in one run.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/mark_transactions_lost_bulk`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It uses the bulk action of the transactions list, so it is faster than the mark_transactions_lost script. The dry run, on by default, does not save the change. Turn it off to save it as you; each transaction is then read back. For each one you get its label, amount, date, attached receipts and whether it is now marked lost. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns dryRun, results, markedCount.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/mark_transac
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/mark_transactions_lost_bulk

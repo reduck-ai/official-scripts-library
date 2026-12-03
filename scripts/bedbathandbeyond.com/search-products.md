@@ -1,11 +1,15 @@
 # Search Bed Bath & Beyond products
 
-Automatically search Bed Bath & Beyond products on bedbathandbeyond.com. Search Bed Bath & Beyond products by keyword, one results page at a time. Gives each product's id, name, link, price, comparison price, rating, review count and image, with the total number of results and pages. A search with no match, or a page after the last one, gives an empty items list.
+Automatically search Bed Bath & Beyond products on bedbathandbeyond.com. Search Bed Bath & Beyond by keyword and get products with price, comparison price, rating and image.
 
 - Site: bedbathandbeyond.com
 - Address: `reduck/bedbathandbeyond.com/search-products`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare home products. It gives one results page at a time, with the total number of results and pages. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 

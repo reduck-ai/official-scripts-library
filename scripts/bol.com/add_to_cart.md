@@ -1,11 +1,15 @@
 # Add bol.com product to cart
 
-Automatically add bol.com product to cart on bol.com. Add a bol.com product (Netherlands, Dutch site) to the shopping cart from its product id or page link, with an optional quantity, and return the cart as the site answers after the add: each line with its product id, offer id, name, seller, quantity, unit price and line price in euros, the item count and the total of the articles in euros (delivery not included). Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product with no offer on sale, or with no add button on its page, fails with an error; an id or link that is not a bol.com product fails with an error.
+Automatically add bol.com product to cart on bol.com. Put a bol.com product in the cart and see the cart with its lines and total in euros.
 
 - Site: bol.com
 - Address: `reduck/bol.com/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or page link and an optional quantity. It adds the product to the guest cart of the browser and returns every line, the item count and the total without delivery. Nothing is paid or ordered. A product with no offer on sale fails with an error. No account is needed.
 
 ## Run it
 

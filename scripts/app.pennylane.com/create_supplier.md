@@ -1,11 +1,15 @@
 # Create a Pennylane supplier
 
-Automatically create a Pennylane supplier on app.pennylane.com. Creates a supplier in a Pennylane company, by name, and returns its id and name. It does not check for an existing supplier with the same name: search first with app.pennylane.com/search_suppliers to avoid a duplicate. Use the id with app.pennylane.com/set_invoice_supplier. Fails with a sign-in error when the browser is not signed in to Pennylane.
+Automatically create a Pennylane supplier on app.pennylane.com. Create a supplier in a Pennylane company by name and get its id.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/create_supplier`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use the new id with the set_invoice_supplier script. It does not check for a supplier with the same name, so search first with the search_suppliers script to avoid a duplicate. It creates the supplier as you. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns supplier.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/create_suppl
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/create_supplier

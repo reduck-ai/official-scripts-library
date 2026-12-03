@@ -1,11 +1,15 @@
 # Get a Bed Bath & Beyond product
 
-Automatically get a Bed Bath & Beyond product on bedbathandbeyond.com. Get one Bed Bath & Beyond product from its id or its page link: name, link, price, comparison price, currency, availability, rating, review count, images, brand, and its options (color, size and so on) with their ids for add_to_cart. An id the site does not know, or a link that is not a product page, gives an error that says so.
+Automatically get a Bed Bath & Beyond product on bedbathandbeyond.com. Get the price, availability, rating and options of one Bed Bath & Beyond product.
 
 - Site: bedbathandbeyond.com
 - Address: `reduck/bedbathandbeyond.com/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or link. You get each option, such as colour or size, with the id to add it to the cart. An unknown product gives an error. No account is needed.
 
 ## Run it
 

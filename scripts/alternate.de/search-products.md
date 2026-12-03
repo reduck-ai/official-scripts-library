@@ -4,7 +4,7 @@ Automatically search Alternate products on alternate.de. Search Alternate German
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/search-products`
-- Updated: 2026-12-01 (v5)
+- Updated: 2026-12-02 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

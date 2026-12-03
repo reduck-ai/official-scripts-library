@@ -1,11 +1,15 @@
 # List Bed Bath & Beyond cart items
 
-Automatically list Bed Bath & Beyond cart items on bedbathandbeyond.com. List what is in the Bed Bath & Beyond cart of this browser: each line with its product id, option id, name, quantity, unit price and line price, plus the number of items and the cart total in US dollars. An empty cart gives count 0 and no lines.
+Automatically list Bed Bath & Beyond cart items on bedbathandbeyond.com. List what is in this browser's Bed Bath & Beyond cart, with quantities and prices in US dollars.
 
 - Site: bedbathandbeyond.com
 - Address: `reduck/bedbathandbeyond.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or go to checkout. You get each line with its product, option, name, quantity, unit price and line price, plus the number of items and the cart total. An empty cart gives a count of 0. No account is needed.
 
 ## Run it
 

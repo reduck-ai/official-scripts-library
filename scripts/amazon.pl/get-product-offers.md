@@ -4,7 +4,7 @@ Automatically get Amazon.pl product offers from all sellers on amazon.pl. List e
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/get-product-offers`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

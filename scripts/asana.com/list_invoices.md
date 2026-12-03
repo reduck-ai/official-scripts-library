@@ -1,11 +1,15 @@
 # List Asana invoices
 
-Automatically list Asana invoices on asana.com. List all Asana invoices from the admin billing panel. Returns each invoice's date, invoiceNumber, amount, currency, status, and a temporary download link. Needs an account with billing access; without it the "Invoice history" affordance is absent and the script raises an error rather than returning an empty list.
+Automatically list Asana invoices on asana.com. Get all your Asana invoices with date, number, amount, status and a download link.
 
 - Site: asana.com
 - Address: `reduck/asana.com/list_invoices`
-- Updated: 2026-10-30 (v14)
+- Updated: 2026-12-01 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Asana invoices in one place. The download link is temporary. The account needs billing access: without it, the run fails with an error and does not return an empty list. It needs a browser signed in to Asana.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns total, invoices.
 
 ### Do I need to be logged in to asana.com?
 
-Yes. It acts as you on asana.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the asana.com cookies saved by the Reduck extension.
+Yes. It acts as you on asana.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for asana.com.
 
 ### Does it change anything on asana.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/asana.com/list_invoices, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/asana.com/list_invoices

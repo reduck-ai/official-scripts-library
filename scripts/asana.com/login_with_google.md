@@ -1,11 +1,15 @@
 # Asana login
 
-Log into Asana via Google SSO. Picks the Google account (optional email arg), clears the Google consent screen, and lands in Asana. Requires an active Google session in the browser; not available on cloud/managed browsers.
+Sign in to Asana with your Google account.
 
 - Site: asana.com
 - Address: `reduck/asana.com/login_with_google`
-- Updated: 2026-10-22 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Asana scripts. It picks the Google account, or the email you give, accepts the Google consent screen and opens Asana. It needs a browser already signed in to Google. It does not work in cloud browsers.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns url, account, loggedIn.
 
 ### Do I need to be logged in to asana.com?
 
-Yes. It acts as you on asana.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the asana.com cookies saved by the Reduck extension.
+Yes. It acts as you on asana.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for asana.com.
 
 ### Does it change anything on asana.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/asana.com/login_with_google, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/asana.com/login_with_google

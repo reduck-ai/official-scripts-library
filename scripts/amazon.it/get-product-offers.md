@@ -4,7 +4,7 @@ Automatically get Amazon.it product offers from all sellers on amazon.it. List e
 
 - Site: amazon.it
 - Address: `reduck/amazon.it/get-product-offers`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

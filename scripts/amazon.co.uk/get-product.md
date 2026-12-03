@@ -4,7 +4,7 @@ Automatically get Amazon.co.uk product on amazon.co.uk. Get the full details of 
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get-product`
-- Updated: 2026-12-01 (v4)
+- Updated: 2026-12-02 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

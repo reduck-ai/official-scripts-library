@@ -4,7 +4,7 @@ Automatically get Amazon.pl product on amazon.pl. Get an Amazon.pl product page:
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/get-product`
-- Updated: 2026-12-01 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -4,7 +4,7 @@ Automatically search Amazon.es products on amazon.es. Search Amazon.es and get o
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/search-products`
-- Updated: 2026-11-30 (v5)
+- Updated: 2026-12-02 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

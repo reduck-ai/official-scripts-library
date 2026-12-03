@@ -4,7 +4,7 @@ Automatically get Amazfit product on amazfit.com. Get the details of one product
 
 - Site: amazfit.com
 - Address: `reduck/amazfit.com/get-product`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

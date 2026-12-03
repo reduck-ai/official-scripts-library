@@ -1,11 +1,15 @@
 # Match a Pennylane supplier invoice to a bank transaction
 
-Links one Pennylane supplier invoice to a bank transaction that already happened on the company's account, which marks the invoice as paid in the books. It never sends a payment. With dryRun (default true) it only reads the invoice and the transaction and returns both, without linking them; dryRun false links them and returns the amount left to match (0 when the amounts agree, a small value for a currency gap, the difference when the transaction is larger than the invoice). Find the transaction with app.pennylane.com/find_transactions_for_invoice. Fails when the invoice or the transaction does not exist, and when signed out of Pennylane.
+Match a Pennylane supplier invoice to a bank transaction, so the invoice shows as paid.
 
 - Site: app.pennylane.com
 - Address: `reduck/app.pennylane.com/mark_paid_and_match`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep your books up to date. Find the transaction with the find_transactions_for_invoice script. By default it runs as a test: it reads the invoice and the transaction and links nothing. When you turn the test off, it links them as you and returns the amount left to match. It never sends a payment. It needs a browser signed in to Pennylane.
 
 ## Run it
 
@@ -46,7 +50,7 @@ It returns dryRun, invoice, matched, transaction, remainingToMatch.
 
 ### Do I need to be logged in to app.pennylane.com?
 
-Yes. It acts as you on app.pennylane.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the app.pennylane.com cookies saved by the Reduck extension.
+Yes. It acts as you on app.pennylane.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for app.pennylane.com.
 
 ### Does it change anything on app.pennylane.com, or only read data?
 
@@ -58,6 +62,6 @@ Ask an AI agent connected to Reduck to run reduck/app.pennylane.com/mark_paid_an
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/app.pennylane.com/mark_paid_and_match

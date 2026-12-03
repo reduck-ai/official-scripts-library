@@ -1,11 +1,15 @@
 # List Wayback Machine snapshots of a page
 
-Automatically list Wayback Machine snapshots of a page on archive.org. List the Wayback Machine captures of a web page (or of a whole site with match type prefix or domain), oldest first, optionally between two dates and with identical captures collapsed. Each capture has its timestamp, original URL, MIME type, HTTP status and a link to view it. An empty list means no capture in that range. Use limit and offset to page.
+Automatically list Wayback Machine snapshots of a page on archive.org. List the Wayback Machine captures of a web page or site, with the date, status and a link to view each one.
 
 - Site: archive.org
 - Address: `reduck/archive.org/list_wayback_snapshots`
-- Updated: 2026-11-19 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see how a page looked in the past, or when it changed. You can limit the dates and collapse identical captures. An empty list means no capture in that range. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/archive.org/list_wayback_snaps
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/archive.org/list_wayback_snapshots

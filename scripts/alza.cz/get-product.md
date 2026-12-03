@@ -4,7 +4,7 @@ Automatically get Alza.cz product on alza.cz. Get the name, brand, price in Czec
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/get-product`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

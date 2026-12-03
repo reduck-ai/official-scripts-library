@@ -4,7 +4,7 @@ Automatically search Amazon.de products on amazon.de. Search Amazon.de products 
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/search-products`
-- Updated: 2026-11-30 (v4)
+- Updated: 2026-12-02 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

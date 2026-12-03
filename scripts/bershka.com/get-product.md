@@ -1,11 +1,15 @@
 # Get Bershka product
 
-Automatically get Bershka product on bershka.com. Get one product of the Bershka France store (bershka.com/fr) from its product id or its link: name, description, reference, and every colour with its price and old price in euros, link, and every size once for each length it comes in (short, regular, long), with its offerId (the id that Add Bershka product to cart takes), price and stock state. A product id that Bershka does not know gives an error that tells you to search again.
+Automatically get Bershka product on bershka.com. Get a Bershka France product with every colour, its price in euros and the stock state of each size.
 
 - Site: bershka.com
 - Address: `reduck/bershka.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a product id or link. You get the name, description and reference, and for each colour every size in each length, with the id that the Add Bershka product to cart script takes. A product id that Bershka does not know gives an error. No account is needed.
 
 ## Run it
 

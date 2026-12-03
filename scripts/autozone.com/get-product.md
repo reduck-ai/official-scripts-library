@@ -1,11 +1,15 @@
 # Get an AutoZone product
 
-Automatically get an AutoZone product on autozone.com. Read one AutoZone product by its id or product link: name, price, stock for ship-to-home and store pickup, rating, images, brand, part number, specifications and features.
+Automatically get an AutoZone product on autozone.com. Get the details of an AutoZone part: price, stock for delivery and store pickup, and specifications.
 
 - Site: autozone.com
 - Address: `reduck/autozone.com/get-product`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product id or link. You get the name, price, rating, images, brand, part number, specifications and features. Use it to check if a part is in stock before you order it. No account is needed.
 
 ## Run it
 

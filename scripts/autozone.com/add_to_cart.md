@@ -1,11 +1,15 @@
 # Add a product to the AutoZone cart
 
-Automatically add a product to the AutoZone cart on autozone.com. Add an AutoZone product to the cart, with the fulfillment the site picks by default (store pickup at the store it chose, or ship-to-home), and return the cart after the add.
+Automatically add a product to the AutoZone cart on autozone.com. Put an AutoZone product in the cart and get the cart back after the add.
 
 - Site: autozone.com
 - Address: `reduck/autozone.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an AutoZone order for car parts. It adds the product with the fulfillment the site picks by default: store pickup at the store the site chose, or ship to home. It adds to the cart of this browser. No account is needed.
 
 ## Run it
 

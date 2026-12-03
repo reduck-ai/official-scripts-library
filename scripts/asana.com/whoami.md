@@ -1,11 +1,15 @@
 # Asana whoami (signed-in account)
 
-Report which Asana account this browser is signed in as: name, email and user gid. When the browser is signed out of Asana, the run fails with a signed-out error asking you to sign in to app.asana.com.
+Check which Asana account this browser is signed in to: name, email and user id.
 
 - Site: asana.com
 - Address: `reduck/asana.com/whoami`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Asana scripts. If the browser is signed out, the run fails and asks you to sign in to app.asana.com.
 
 ## Run it
 
@@ -42,7 +46,7 @@ It returns gid, name, email, loggedIn.
 
 ### Do I need to be logged in to asana.com?
 
-Yes. It acts as you on asana.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the asana.com cookies saved by the Reduck extension.
+Yes. It acts as you on asana.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for asana.com.
 
 ### Does it change anything on asana.com, or only read data?
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/asana.com/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/asana.com/whoami

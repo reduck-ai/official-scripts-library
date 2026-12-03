@@ -4,7 +4,7 @@ Automatically get Amazon.pl product reviews on amazon.pl. Get the customer revie
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/get-product-reviews`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,6 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.pl/get-product-reviews
 
 ## Output
 
+- `url` (string, required): The product's page (/dp/<ASIN>), as Search Amazon products gives it.
 - `source` (string, required): reviews_page = the full reviews list (needs a session); product_page_medley = the top-reviews block an anonymous browser reads, one page, no filters, other stores' reviews mixed in.
 - `product` (object, required)
 - `reviews` (array, required)
@@ -59,7 +60,7 @@ Required: asin. Optional: cursor, sortBy, zipCode, mediaType, filterByStar, revi
 
 ### What does it return?
 
-It returns source, product, reviews, nextCursor, reviewAccess, authenticated.
+It returns url, source, product, reviews, nextCursor, reviewAccess, authenticated.
 
 ### Do I need to be logged in to amazon.pl?
 

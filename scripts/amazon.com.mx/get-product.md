@@ -4,7 +4,7 @@ Automatically get Amazon.com.mx product on amazon.com.mx. Get an Amazon.com.mx p
 
 - Site: amazon.com.mx
 - Address: `reduck/amazon.com.mx/get-product`
-- Updated: 2026-12-01 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

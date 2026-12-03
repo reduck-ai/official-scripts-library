@@ -1,11 +1,15 @@
 # Add to Bed Bath & Beyond cart
 
-Automatically add to Bed Bath & Beyond cart on bedbathandbeyond.com. Add a Bed Bath & Beyond product to the cart of this browser, from its id or page link, with a quantity from 1 to 10. A product sold in several options (color, size) needs optionId, from get-product. Gives the cart after the add. An unknown product, an unknown option, a missing option, a product out of stock, or a quantity above the site's limit gives an error that says so, and nothing is added.
+Automatically add to Bed Bath & Beyond cart on bedbathandbeyond.com. Add a Bed Bath & Beyond product to your cart and get the cart back.
 
 - Site: bedbathandbeyond.com
 - Address: `reduck/bedbathandbeyond.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or page link and a quantity from 1 to 10. For a product with options such as color or size, give the option id from the get-product script. If the product or option is unknown, out of stock, or the quantity is above the site's limit, you get an error and nothing is added. No account is needed.
 
 ## Run it
 

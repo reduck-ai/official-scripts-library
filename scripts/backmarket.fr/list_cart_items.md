@@ -1,11 +1,15 @@
 # List Back Market France cart items
 
-Automatically list Back Market France cart items on backmarket.fr. List the items in the backmarket.fr cart of this browser, as the site holds it: for each line its product id, offer id, name, seller, condition grade, quantity, unit price and line price in euros, plus the number of items and the cart total. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list Back Market France cart items on backmarket.fr. See what is in your Back Market France cart: each product, its condition, seller, quantity and price in euros.
 
 - Site: backmarket.fr
 - Address: `reduck/backmarket.fr/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before checkout or before you remove a product. You also get the number of items and the cart total. An empty cart returns an empty list. It reads the guest cart of this browser. No account is needed.
 
 ## Run it
 

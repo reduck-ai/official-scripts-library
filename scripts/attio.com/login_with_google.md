@@ -1,11 +1,15 @@
 # Attio login (Google SSO)
 
-Log into the Attio CRM with Sign in with Google, handling the Google account chooser and consent screen, and land in your Attio workspace. Returns straight away if you are already signed in, and reports the workspace it opened. Optionally pass which Google account to use. Needs a browser that is already signed in to Google.
+Sign in to Attio with your Google account and open your Attio workspace.
 
 - Site: attio.com
 - Address: `reduck/attio.com/login_with_google`
-- Updated: 2026-11-23 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Attio scripts. It handles the Google account chooser and the consent screen, and reports the workspace it opened. If you are already signed in, it returns at once. You can say which Google account to use. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/attio.com/login_with_google, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/attio.com/login_with_google

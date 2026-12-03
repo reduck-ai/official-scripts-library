@@ -1,11 +1,15 @@
 # List the items in the Banana Republic cart
 
-Automatically list the items in the Banana Republic cart on bananarepublic.gap.com. List the items in the Banana Republic US (bananarepublic.gap.com) shopping bag of this browser, as the site holds it. For each line: its line id (to pass to Remove a product from the Banana Republic cart), product id, offer id (the sku), name, seller, quantity, unit price and line price in US dollars after the offers Banana Republic applies in the bag. Banana Republic can show units of one size on several lines, for example when an offer prices them differently. Also returns the number of units and the estimated total, before tax and shipping. The bag is the guest bag of the browser, so no sign-in is needed. An empty bag returns an empty list and a zero count.
+Automatically list the items in the Banana Republic cart on bananarepublic.gap.com. List what is in this browser's Banana Republic US shopping bag, with quantities and prices after offers.
 
 - Site: bananarepublic.gap.com
 - Address: `reduck/bananarepublic.gap.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the bag before you remove items or go to checkout. You get each line with its id, product, size, quantity and prices in US dollars, plus the number of units and the estimated total before tax and shipping. The site can show units of one size on several lines when an offer prices them differently. No account is needed.
 
 ## Run it
 

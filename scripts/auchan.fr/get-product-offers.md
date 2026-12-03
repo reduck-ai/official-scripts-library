@@ -1,11 +1,15 @@
 # Get Auchan product offers
 
-Automatically get Auchan product offers on auchan.fr. List every offer for one product of the Auchan France store (auchan.fr): Auchan has a marketplace, so one product can be sold by several sellers. For each offer: the offer id and seller id (to pass to Add a product to the Auchan cart), the seller name, the seller type, the price and the price before discount in euros, the delivery channel, the delivery promise and its price as the site writes them, and whether it is the offer the site shows first. A product sold only by the Auchan store gives one offer, with the store's price when a store is chosen: pass a postcode and the script chooses the nearest drive or Click & Collect store the site lists for it, as a guest. A product id or link that the store does not have fails with a message that says so.
+Automatically get Auchan product offers on auchan.fr. List every offer for one Auchan France product, with seller, price in euros and delivery promise.
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/get-product-offers`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Auchan has a marketplace, so one product can have several sellers. Each offer has the ids to give to Add a product to the Auchan cart. Give a postcode to get the price of the nearest store. An unknown product fails with a message that says so. No account is needed.
 
 ## Run it
 

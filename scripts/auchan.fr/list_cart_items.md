@@ -1,11 +1,15 @@
 # List Auchan cart items
 
-Automatically list Auchan cart items on auchan.fr. List the items in the Auchan France (auchan.fr) cart of this browser, as the site holds it: for each line its line id, product id, offer id, name with the brand, seller (the drive or Click & Collect store, or the marketplace seller), quantity, unit price and line price in euros, plus the number of items and the cart total. The cart is the guest cart of the browser, so no sign-in is needed; its prices are those of the store this browser chose. An empty cart returns an empty list and a zero count.
+Automatically list Auchan cart items on auchan.fr. Get the items in your Auchan France cart, with each price in euros and the total.
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before an order. For each line you get the product, brand, seller or store, quantity, unit price and line price. Prices are those of the store this browser chose. An empty cart gives an empty list. It reads the guest cart of this browser, so no account is needed.
 
 ## Run it
 

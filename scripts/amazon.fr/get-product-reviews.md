@@ -4,7 +4,7 @@ Automatically get Amazon.fr product reviews on amazon.fr. Get Amazon.fr customer
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get-product-reviews`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-02 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,6 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.fr/get-product-reviews
 
 ## Output
 
+- `url` (string, required): The product's page (/dp/<ASIN>), as Search Amazon products gives it.
 - `source` (string, required): Which Amazon surface produced this result. reviews_page = the full reviews list (needs a session; supports sort, filters and paging). product_page_medley = the top-reviews block on the product page, all an anonymous browser can read: one page only, no filters, Amazon's own ordering, and it mixes in reviews from other Amazon stores (read `country` per review) where reviews_page returns France only. Sort, filter and cursor arguments throw on this surface rather than being silently dropped. Amazon sometimes serves an anonymous browser the product page without its reviews (rating and star histogram shown, a sign-in prompt in place of the review list); the run then fails with an error saying so instead of returning an empty list, so reviews: [] on this surface means the product really has no written reviews.
 - `product` (object, required)
 - `reviews` (array, required)
@@ -59,7 +60,7 @@ Required: asin. Optional: cursor, sortBy, zipCode, mediaType, filterByStar, revi
 
 ### What does it return?
 
-It returns source, product, reviews, nextCursor, reviewAccess, authenticated.
+It returns url, source, product, reviews, nextCursor, reviewAccess, authenticated.
 
 ### Do I need to be logged in to amazon.fr?
 

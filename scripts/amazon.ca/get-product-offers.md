@@ -4,7 +4,7 @@ Automatically get Amazon.ca product offers from all sellers on amazon.ca. List e
 
 - Site: amazon.ca
 - Address: `reduck/amazon.ca/get-product-offers`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Get a CVS product
 
-Automatically get a CVS product on cvs.com. Get one CVS product (cvs.com, US) from its id or its page link: name, link, brand, category, price, currency, availability, rating, review count, images, and its variants (size, count, color and so on) with their ids for add_to_cart, prices, deal and the most the site sells per order. An id the site does not know, or a link that is not a product page, gives an error that says so. CVS sometimes shows its Access Denied page to managed browsers, mostly when several open at the same time: the script then fails with an error that says so, and a later retry often works.
+Automatically get a CVS product on cvs.com. Get the details of one CVS product: price, availability, rating and its variants.
 
 - Site: cvs.com
 - Address: `reduck/cvs.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a CVS product before you buy or to compare prices. Give it the product's id or page link. You get the name, brand, price, availability, rating, images and the variants with their ids for add_to_cart. An unknown id or a link that is not a product page gives an error. No account is needed.
 
 ## Run it
 
@@ -38,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/cvs.com/get-product
 
 ### What does "Get a CVS product" do?
 
-Get one CVS product (cvs.com, US) from its id or its page link: name, link, brand, category, price, currency, availability, rating, review count, images, and its variants (size, count, color and so on) with their ids for add_to_cart, prices, deal and the most the site sells per order. An id the site does not know, or a link that is not a product page, gives an error that says so. CVS sometimes shows its Access Denied page to managed browsers, mostly when several open at the same time: the script then fails with an error that says so, and a later retry often works.
+Get one CVS product (cvs.com, US) from its id or its page link: name, link, brand, category, price, currency, availability, rating, review count, images, and its variants (size, count, color and so on) with their ids for add_to_cart, prices, deal and the most the site sells per order. An id the site does not know, or a link that is not a product page, gives an error that says so.
 
 ### How do I automatically get a CVS product on cvs.com?
 

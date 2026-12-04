@@ -1,11 +1,15 @@
 # Remove a product from the Conrad cart
 
-Automatically remove a product from the Conrad cart on conrad.de. Remove a product from the shopping cart of this browser on Conrad Germany (conrad.de, the German store), from its Conrad product id (Bestell-Nr.) or product page link, whatever its quantity, as the cart page's delete button does. When the product is in the cart from several sellers, every line of it is removed, or only the line of the offer id you pass. Returns removed and the cart after it: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price, the item count, the items total, the currency (euros) and whether the prices include VAT. A product that is not in the cart gives removed false and the cart unchanged, not an error. Works as a guest, with no account.
+Automatically remove a product from the Conrad cart on conrad.de. Remove a product from the Conrad Germany cart of this browser and get the cart as it is after.
 
 - Site: conrad.de
 - Address: `reduck/conrad.de/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean the cart before you buy. Give the Conrad product id or link; it removes the product whatever its quantity. If several sellers have the product in the cart, it removes all of them, or only the offer you give. A product that is not in the cart leaves the cart unchanged. No account is needed.
 
 ## Run it
 

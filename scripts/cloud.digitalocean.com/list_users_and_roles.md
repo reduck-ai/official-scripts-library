@@ -1,11 +1,15 @@
 # List DigitalOcean team members and roles
 
-Automatically list DigitalOcean team members and roles on cloud.digitalocean.com. List the current DigitalOcean team's members and pending invites with their role, status (Joined/Pending) and sign-in method. No scoping arg — reads the signed-in team, matching list_invoices' convention for this host.
+Automatically list DigitalOcean team members and roles on cloud.digitalocean.com. List the members and pending invites of your DigitalOcean team, with their role, status and sign-in method.
 
 - Site: cloud.digitalocean.com
 - Address: `reduck/cloud.digitalocean.com/list_users_and_roles`
-- Updated: 2026-07-29 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check who can access your team, for example in an access review. It reads the team that the browser is signed in to. It needs a browser signed in to DigitalOcean.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns count, members.
 
 ### Do I need to be logged in to cloud.digitalocean.com?
 
-Yes. It acts as you on cloud.digitalocean.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the cloud.digitalocean.com cookies saved by the Reduck extension.
+Yes. It acts as you on cloud.digitalocean.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for cloud.digitalocean.com.
 
 ### Does it change anything on cloud.digitalocean.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/cloud.digitalocean.com/list_us
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cloud.digitalocean.com/list_users_and_roles

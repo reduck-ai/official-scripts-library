@@ -1,11 +1,15 @@
 # Add Castorama product to cart
 
-Automatically add Castorama product to cart on castorama.fr. Add a castorama.fr product to the shopping cart from its product page link or product id, with an optional quantity, and return the cart as the site holds it afterwards: each line with its product id, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and total. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product that cannot be bought online (out of stock, sold in store only) fails with an error; a link that is not a Castorama product page fails with an error.
+Automatically add Castorama product to cart on castorama.fr. Add a Castorama product to your cart and see the cart, with prices in euros.
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product link or id, and a quantity if you want more than one. It adds the product to the cart of the browser, as you. Nothing is paid or ordered. A product that you cannot buy online fails with an error. No account is needed.
 
 ## Run it
 

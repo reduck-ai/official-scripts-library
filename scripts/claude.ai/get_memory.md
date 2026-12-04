@@ -1,11 +1,15 @@
 # Get Claude.ai memory settings
 
-Automatically get Claude.ai memory settings on claude.ai. Report the two memory switches of the signed-in Claude.ai account, from Settings > Memory: `searchChats` (Claude may search and reference past chats) and `generateMemory` (Claude builds memory from your chats). Memory is fully off only when both are false. Reads the organisation the browser has open. Requires a signed-in session; a signed-out browser fails with an error that says so. Use set_memory to change them.
+Automatically get Claude.ai memory settings on claude.ai. Check if Claude.ai can search your past chats and build memory from them, for your account.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/get_memory`
-- Updated: 2026-10-21 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Claude.ai has two memory switches: one lets Claude search and reference past chats, the other lets it build memory from your chats. Memory is fully off only when both are off. Check them before you compare Claude answers, because memory can change them. To turn them on or off, use the set_memory script.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns searchChats, generateMemory.
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/get_memory, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/get_memory

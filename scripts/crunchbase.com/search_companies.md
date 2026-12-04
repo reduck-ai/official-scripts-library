@@ -1,11 +1,15 @@
 # Crunchbase: Search Companies
 
-Automatically search Companies on crunchbase.com. Search Crunchbase companies by industry, headquarters location, last funding type, total funding and founding date. Returns up to 15 companies, most prominent first, and the total match count.
+Automatically search Companies on crunchbase.com. Search Crunchbase companies by industry, location, funding and founding date.
 
 - Site: crunchbase.com
 - Address: `reduck/crunchbase.com/search_companies`
-- Updated: 2026-11-09 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build a list of companies for research or prospecting. You get up to 15 companies, the most prominent first, and the total number of matches. It needs a browser signed in to Crunchbase.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns companies, totalMatchCount.
 
 ### Do I need to be logged in to crunchbase.com?
 
-Yes. It acts as you on crunchbase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the crunchbase.com cookies saved by the Reduck extension.
+Yes. It acts as you on crunchbase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for crunchbase.com.
 
 ### Does it change anything on crunchbase.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/crunchbase.com/search_companie
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/crunchbase.com/search_companies

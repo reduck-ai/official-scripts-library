@@ -1,11 +1,15 @@
 # List Calendly invoices
 
-Automatically list Calendly invoices on calendly.com. List Calendly billing invoices (org admin only). Per invoice returns date, title, amount, currency, status, invoiceId, chargeId and downloadUrl (a direct Stripe PDF link; open it in a browser to save). A signed-out browser fails with a signed-out error asking to sign in to calendly.com (calendly.com/login_with_google can do it); an account that is not an org admin fails asking to sign in as one. An account with no charges returns an empty list.
+Automatically list Calendly invoices on calendly.com. List your Calendly billing invoices with amount, status and a PDF link for each.
 
 - Site: calendly.com
 - Address: `reduck/calendly.com/list_invoices`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Calendly invoices for your accounting. For each invoice you get the date, title, amount, currency, status, ids and a download link. Only an organization admin can see invoices. It needs a browser signed in to Calendly.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns total, invoices.
 
 ### Do I need to be logged in to calendly.com?
 
-Yes. It acts as you on calendly.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendly.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendly.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendly.com.
 
 ### Does it change anything on calendly.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/calendly.com/list_invoices, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendly.com/list_invoices

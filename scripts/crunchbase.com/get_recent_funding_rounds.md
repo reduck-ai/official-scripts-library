@@ -1,11 +1,15 @@
 # Crunchbase: Get Recent Funding Rounds
 
-Automatically get Recent Funding Rounds on crunchbase.com. Recent funding rounds on Crunchbase, filtered by the funded company's industry/location, round type, and amount/date range. Returns up to 15 matching rounds (Crunchbase's free-tier search limit).
+Automatically get Recent Funding Rounds on crunchbase.com. Find recent funding rounds on Crunchbase, filtered by industry, location, round type, amount and date.
 
 - Site: crunchbase.com
 - Address: `reduck/crunchbase.com/get_recent_funding_rounds`
-- Updated: 2026-11-06 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow investment activity in a market. You get up to 15 rounds, which is the limit of the free Crunchbase search. It needs a browser signed in to Crunchbase.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns fundingRounds, totalMatchCount.
 
 ### Do I need to be logged in to crunchbase.com?
 
-Yes. It acts as you on crunchbase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the crunchbase.com cookies saved by the Reduck extension.
+Yes. It acts as you on crunchbase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for crunchbase.com.
 
 ### Does it change anything on crunchbase.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/crunchbase.com/get_recent_fund
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/crunchbase.com/get_recent_funding_rounds

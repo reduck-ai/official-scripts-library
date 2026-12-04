@@ -1,11 +1,15 @@
 # Anthropic Console whoami (signed-in account)
 
-Report which Anthropic Console account this browser is signed in as: the user id, uuid, email, name, the organization in use, and every organization it belongs to with its role. When the browser is signed out, the run fails with a signed-out error asking you to sign in to the Anthropic Console.
+Check which Anthropic Console account this browser is signed in to, with its organizations and roles.
 
 - Site: console.anthropic.com
 - Address: `reduck/console.anthropic.com/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Anthropic Console scripts. You get the user's ids, email and name, the organization in use, and each organization the account belongs to with its role. If the browser is signed out, the run fails and asks you to sign in.
 
 ## Run it
 
@@ -46,7 +50,7 @@ It returns name, uuid, email, userId, evidence, loggedIn, workspace, organizatio
 
 ### Do I need to be logged in to console.anthropic.com?
 
-Yes. It acts as you on console.anthropic.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.anthropic.com cookies saved by the Reduck extension.
+Yes. It acts as you on console.anthropic.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.anthropic.com.
 
 ### Does it change anything on console.anthropic.com, or only read data?
 
@@ -58,6 +62,6 @@ Ask an AI agent connected to Reduck to run reduck/console.anthropic.com/whoami, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.anthropic.com/whoami

@@ -1,11 +1,15 @@
 # ChatGPT whoami (signed-in account)
 
-Report which ChatGPT account this browser is signed in as: the user id, email and name. When the browser is signed out of ChatGPT, the run fails with a message asking you to sign in to chatgpt.com, so it can be used to check a session before running other ChatGPT scripts.
+Check which ChatGPT account this browser is signed in to: name, email and user id.
 
 - Site: chatgpt.com
 - Address: `reduck/chatgpt.com/whoami`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other ChatGPT scripts. If the browser is signed out, the run fails and asks you to sign in to chatgpt.com. It reads nothing else from the account.
 
 ## Run it
 
@@ -43,7 +47,7 @@ It returns name, email, userId, evidence, loggedIn.
 
 ### Do I need to be logged in to chatgpt.com?
 
-Yes. It acts as you on chatgpt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chatgpt.com cookies saved by the Reduck extension.
+Yes. It acts as you on chatgpt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chatgpt.com.
 
 ### Does it change anything on chatgpt.com, or only read data?
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/chatgpt.com/whoami, or run it 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chatgpt.com/whoami

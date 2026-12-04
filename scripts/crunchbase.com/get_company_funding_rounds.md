@@ -1,11 +1,15 @@
 # Crunchbase: Get Company Funding Rounds
 
-Automatically get Company Funding Rounds on crunchbase.com. Full funding round history for one company from Crunchbase, by permalink: each round's type, date, amount raised, investor count, and lead investors.
+Automatically get Company Funding Rounds on crunchbase.com. Get the full funding history of a company on Crunchbase: the type, date, amount, investor count and lead investors of each round.
 
 - Site: crunchbase.com
 - Address: `reduck/crunchbase.com/get_company_funding_rounds`
-- Updated: 2026-11-06 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to research how a company raised money and who led its rounds. Give it the company's Crunchbase permalink. It needs a browser signed in to Crunchbase.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns permalink, fundingRounds.
 
 ### Do I need to be logged in to crunchbase.com?
 
-Yes. It acts as you on crunchbase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the crunchbase.com cookies saved by the Reduck extension.
+Yes. It acts as you on crunchbase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for crunchbase.com.
 
 ### Does it change anything on crunchbase.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/crunchbase.com/get_company_fun
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/crunchbase.com/get_company_funding_rounds

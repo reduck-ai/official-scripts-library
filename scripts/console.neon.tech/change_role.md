@@ -1,11 +1,15 @@
 # Change Neon organization member's role
 
-Automatically change Neon organization member's role on console.neon.tech. Change a joined member's role on the current Neon organization, identified by email. The role (Admin or Member) is matched case-insensitively. Only applies to members who have joined: a pending invite's role is set at invite time, so cancel and re-invite to change it. If the member already has the requested role, nothing changes and changed is false. Returns the member's email, resulting role, and whether a change occurred.
+Automatically change Neon organization member's role on console.neon.tech. Change a Neon organization member's role to Admin or Member.
 
 - Site: console.neon.tech
 - Address: `reduck/console.neon.tech/change_role`
-- Updated: 2026-10-23 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the member's email and the new role. It changes the role as you, and tells you if a change occurred. It works only for members who have joined, not for pending invites. It needs a browser signed in to Neon.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns role, email, changed.
 
 ### Do I need to be logged in to console.neon.tech?
 
-Yes. It acts as you on console.neon.tech: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.neon.tech cookies saved by the Reduck extension.
+Yes. It acts as you on console.neon.tech: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.neon.tech.
 
 ### Does it change anything on console.neon.tech, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/console.neon.tech/change_role,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.neon.tech/change_role

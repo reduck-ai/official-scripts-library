@@ -1,11 +1,15 @@
 # Remove Castorama product from cart
 
-Automatically remove Castorama product from cart on castorama.fr. Remove a product from the castorama.fr cart of this browser by its product id, whatever its quantity, and return what is left in the cart: each line with its product id, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove Castorama product from cart on castorama.fr. Remove a product from the Castorama cart and get the cart that is left, with prices in euros.
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id. It removes the product, whatever its quantity. If the product is not in the cart, the answer says so and the cart does not change. You get each line left, the item count and the total. No account is needed.
 
 ## Run it
 

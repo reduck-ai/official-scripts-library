@@ -4,7 +4,7 @@ Automatically get Amazon product on amazon.com. Get the details of one Amazon pr
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get-product`
-- Updated: 2026-12-02 (v23)
+- Updated: 2026-12-03 (v24)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com/get-product
 
 ## Output
 
-- `url` (string, required): Canonical URL the page declares. Usually /dp/<asin>; some Amazon-brand products declare a /clp/<asin> URL instead.
+- `url` (string, required): The page of the product read: /dp/ followed by its ASIN.
 - `zip` (string, required): US ZIP the store was pinned to for this fetch.
 - `asin` (string | null, required): ASIN actually displayed (differs from requested when Amazon resolves a variant).
 - `deal` (object | null, required): The deal that the page shows for this product. Null when there is no deal. A deal can apply to one variant only: then only the ASIN of that variant shows it.
@@ -38,17 +38,19 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com/get-product
 - `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
 - `rating` (number | null, required): Average stars out of 5.
 - `seller` (object | null, required): Sold-by seller {name, id}, e.g. {name: "Amazon.com", id: null}; id is null for Amazon Retail / when no seller link is shown. Both null when the page shows no seller.
+- `options` (array, required): The variation picker of the page: each dimension (for example Size, Color, Style) in the page order, named in the language of the page. Empty when the product has no variations.
 - `image_url` (string | null, required): Main product image (high-res when available).
-- `attributes` (object, required): Product-overview spec table; empty when not rendered.
+- `attributes` (object, required): The spec rows of the page: the product overview table, else the Product information table, else the rows of the "About this item" block (clothing). Empty when the page shows none.
 - `breadcrumb` (array, required): Category path; empty when no wayfinding breadcrumb (e.g. Amazon devices).
 - `list_price` (object | null, required): Struck-through list price as {value, currency}, when shown.
+- `variations` (array, required): Every variant of the product, each with its value for each dimension of options. Empty when the product has no variations.
 - `description` (string | null, required): Product description block, when present.
 - `availability` (string | null, required): Visible availability message — "In Stock", "Only N left", or the unshippable message.
 - `review_count` (integer | null, required)
 - `return_policy` (string | null, required): Return policy summary, e.g. "FREE Returns".
-- `variant_asins` (array, required): Sibling variant ASINs from the variation widget; empty when the product has no variations.
+- `variant_asins` (array, required): The ASINs of every variant, as in variations. Empty when the product has no variations.
 - `requested_asin` (string, required): ASIN passed in by the caller — the join key.
-- `feature_bullets` (array, required): "About this item" bullets; empty when not rendered (e.g. books).
+- `feature_bullets` (array, required): The "About this item" bullets. Empty when the page has none (for example books).
 - `rating_breakdown` (object | null, required): Percentage of ratings per star bucket, e.g. {"5_star":"73%"}. Null when not rendered.
 - `delivery_estimate` (string | null, required): Delivery date/time message, when shown.
 
@@ -72,7 +74,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, brand, price, title, badges, byline, images, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, brand, price, title, badges, byline, images, rating, seller, options, image_url, attributes, breadcrumb, list_price, variations, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.com?
 

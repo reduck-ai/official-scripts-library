@@ -1,11 +1,15 @@
 # Cloudflare login (Google SSO)
 
-Log into the Cloudflare dashboard via the Google button. Dismisses the cookie banner, handles a remembered-account quick sign-in if one exists, drives the chooser, and lands on the dashboard. Best run on your own paired browser rather than a freshly launched one, since it relies on an existing Google session. If Cloudflare or Google asks for a 2FA or passkey step on the way, the login cannot complete unattended: complete that step by hand once in the same browser, then run it again. Optional `email` arg picks which Google account to use.
+Sign in to the Cloudflare dashboard with your Google account.
 
 - Site: cloudflare.com
 - Address: `reduck/cloudflare.com/login_with_google`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Cloudflare scripts. It goes through the Google account chooser as you. If Cloudflare or Google asks for a second step, such as a passkey, do it once by hand and run it again. It works best on your own browser, through the Reduck extension. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/cloudflare.com/login_with_goog
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cloudflare.com/login_with_google

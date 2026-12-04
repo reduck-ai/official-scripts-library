@@ -4,7 +4,7 @@ Automatically get B&H product on bhphotovideo.com. Get one B&H Photo Video produ
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-03 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -49,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/bhphotovideo.com/get-product
 
 ### What does "Get B&H product" do?
 
-Read one B&H Photo Video product page from its B&H item id or link: name, price, availability, rating, brand, images and the options (capacity, color, kit) with their item ids.
+Read one B&H Photo Video product page from its B&H item id or link: name, price, availability, rating, brand, images and the options (capacity, color, kit) with their item ids. On a managed browser, set the country to US: B&H blocks the page from a datacenter address.
 
 ### How do I automatically get B&H product on bhphotovideo.com?
 

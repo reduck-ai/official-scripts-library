@@ -1,11 +1,15 @@
 # Ask Le Chat
 
-Automatically ask Le Chat on chat.mistral.ai. Open a new Le Chat conversation, send one question, wait for the answer, and return the answer text plus any web-search source domains cited.
+Automatically ask Le Chat on chat.mistral.ai. Ask Mistral's Le Chat one question and get its answer, with the web sources it cites.
 
 - Site: chat.mistral.ai
 - Address: `reduck/chat.mistral.ai/ask`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get an answer from Le Chat or to compare it with other assistants. It starts a new conversation as you, sends the question and waits for the answer. You get the answer text and the domains of the web sources it cites. It needs a browser signed in to Le Chat.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns answer, chatId, question, citations, messageId.
 
 ### Do I need to be logged in to chat.mistral.ai?
 
-Yes. It acts as you on chat.mistral.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chat.mistral.ai cookies saved by the Reduck extension.
+Yes. It acts as you on chat.mistral.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chat.mistral.ai.
 
 ### Does it change anything on chat.mistral.ai, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/chat.mistral.ai/ask, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chat.mistral.ai/ask

@@ -1,11 +1,15 @@
 # Cursor login (Google SSO)
 
-Log into Cursor via "Continue with Google", driving the account chooser and landing on the Cursor dashboard. Requires running on the extension-paired browser rather than a managed/cloud browser.
+Sign in to Cursor with your Google account and land on the Cursor dashboard.
 
 - Site: cursor.com
 - Address: `reduck/cursor.com/login_with_google`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Cursor scripts so the browser is signed in. It clicks Continue with Google and picks the Google account for you. It must run on your own browser, through the Reduck extension, not on a cloud browser. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/cursor.com/login_with_google, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cursor.com/login_with_google

@@ -1,11 +1,15 @@
 # Get Conrad product
 
-Automatically get Conrad product on conrad.de. Get one product of Conrad Germany (conrad.de, the German store) from its Conrad product id (Bestell-Nr.) or product page link: name, canonical link, brand, manufacturer part number, barcode number, category, whether it can be bought, images, review count, technical details, the offer in the buy box (offer id, seller, price and currency in euros, whether the price includes VAT, condition, availability, stock, delivery date, minimum shipping cost, minimum order quantity) and how many offers there are. A browser with no account sees the business customer store, so prices are net prices without VAT. Use Get Conrad product offers for every seller's offer. An id that is not a Conrad product fails with an error that says so.
+Automatically get Conrad product on conrad.de. Get the details of one Conrad Germany product: price, stock, delivery, technical details and the buy box offer.
 
 - Site: conrad.de
 - Address: `reduck/conrad.de/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product on conrad.de from its order number or link. You get the brand, part number, barcode number, images, technical details and the buy box offer with seller, price, stock and delivery date. Without an account the browser sees the business store, so prices are net prices without VAT. No account is needed.
 
 ## Run it
 

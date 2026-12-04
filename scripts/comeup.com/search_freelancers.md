@@ -1,11 +1,15 @@
 # Search ComeUp freelancers
 
-Automatically search ComeUp freelancers on comeup.com. Search ComeUp sellers/freelancers by keyword. Returns username, display name, verified badge and avatar for each match (ComeUp's seller-search results are minimal — use get_profile with the returned username for headline, bio, stats, portfolio and services).
+Automatically search ComeUp freelancers on comeup.com. Find ComeUp freelancers for a keyword, with username, display name, verified badge and avatar.
 
 - Site: comeup.com
 - Address: `reduck/comeup.com/search_freelancers`
-- Updated: 2026-11-05 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to make a first list of sellers for a job. ComeUp gives little data in its search results. For the headline, bio, stats, portfolio and services, use the get_profile script with the username. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/comeup.com/search_freelancers,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/comeup.com/search_freelancers

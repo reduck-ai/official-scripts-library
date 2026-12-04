@@ -1,11 +1,15 @@
 # Cloudflare: list members and roles
 
-Automatically list members and roles on cloudflare.com. List members and their roles across the Cloudflare accounts visible to the signed-in user, one page at a time (50 accounts, 50 members per account). Returns, per account, its id, name and members (email, status, roles), plus hasMore when a next page exists.
+Automatically list members and roles on cloudflare.com. List the members and their roles in each Cloudflare account you can see.
 
 - Site: cloudflare.com
 - Address: `reduck/cloudflare.com/list_users_and_roles`
-- Updated: 2026-11-19 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review who has access to your Cloudflare accounts. For each account you get its id, name and members, with each member's email, status and roles. It reads 50 accounts and 50 members per account at a time, and tells you when more pages exist. It needs a browser signed in to Cloudflare.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns page, hasMore, accounts.
 
 ### Do I need to be logged in to cloudflare.com?
 
-Yes. It acts as you on cloudflare.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the cloudflare.com cookies saved by the Reduck extension.
+Yes. It acts as you on cloudflare.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for cloudflare.com.
 
 ### Does it change anything on cloudflare.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/cloudflare.com/list_users_and_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cloudflare.com/list_users_and_roles

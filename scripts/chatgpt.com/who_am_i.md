@@ -1,11 +1,15 @@
 # Who am I (ChatGPT)
 
-Report which ChatGPT account the browser is signed into: id, name, email, picture and identity provider, or loggedIn:false when the browser is anonymous. Never returns the session's access token.
+Check which ChatGPT account this browser is signed in to: id, name, email, picture and sign-in provider.
 
 - Site: chatgpt.com
 - Address: `reduck/chatgpt.com/who_am_i`
-- Updated: 2026-11-03 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other ChatGPT scripts. If nobody is signed in, it says so instead of failing. It never returns the session's access token. No account is needed to run it.
 
 ## Run it
 
@@ -52,6 +56,6 @@ Ask an AI agent connected to Reduck to run reduck/chatgpt.com/who_am_i, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chatgpt.com/who_am_i

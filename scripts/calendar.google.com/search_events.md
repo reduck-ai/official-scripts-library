@@ -1,11 +1,15 @@
 # Search Google Calendar events
 
-Automatically search Google Calendar events on calendar.google.com. Search the signed-in Google Calendar across all its calendars, as the Calendar search box does. The query matches event content (title, description, location), not calendar names. Returns count, complete, timezone and events (id, calendar, eid, title, all_day, start, end, location), with start and end as wall-clock times in that timezone. Calendar returns 200 events at most, the nearest to today: complete is false when more matched, and there is no next page, so narrow the query or use list_events for a date range. Pass eid to get_event, update_event or delete_event.
+Automatically search Google Calendar events on calendar.google.com. Search your Google Calendar events across all your calendars by title, description or location.
 
 - Site: calendar.google.com
 - Address: `reduck/calendar.google.com/search_events`
-- Updated: 2026-11-04 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a meeting or an event without knowing its date. You get each event's title, calendar, start, end and location. Calendar returns 200 events at most, the nearest to today, so narrow the query or use list_events for a date range. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns count, query, events, account, complete, timezone.
 
 ### Do I need to be logged in to calendar.google.com?
 
-Yes. It acts as you on calendar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendar.google.com.
 
 ### Does it change anything on calendar.google.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/calendar.google.com/search_eve
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendar.google.com/search_events

@@ -1,11 +1,15 @@
 # List Cultura cart items
 
-Automatically list Cultura cart items on cultura.com. List the products in the cultura.com basket.
+Automatically list Cultura cart items on cultura.com. See the products in your cultura.com basket.
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the basket before you change it or order. It reads the basket of the browser. No account is needed.
 
 ## Run it
 

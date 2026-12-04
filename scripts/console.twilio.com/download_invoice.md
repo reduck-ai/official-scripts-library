@@ -1,11 +1,15 @@
 # Download Twilio receipt
 
-Automatically download Twilio receipt on console.twilio.com. Download one month's Twilio payment receipt as a PDF file. Give the receipt id (receipt-YYYY-MM, as the Twilio invoice listing returns it) or just the month (YYYY-MM). Returns the month, its payment total, and the saved file's name with where it was saved (path on your own browser, or a link on a managed browser). A month without any payment has no receipt and is reported as such; a signed-out browser is reported too.
+Automatically download Twilio receipt on console.twilio.com. Download the Twilio payment receipt of one month as a PDF file.
 
 - Site: console.twilio.com
 - Address: `reduck/console.twilio.com/download_invoice`
-- Updated: 2026-10-28 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Twilio receipts for accounting. Give the month or the receipt id from the Twilio invoice list. You get the payment total and the saved file. A month with no payment has no receipt, and the answer says so. It needs a browser signed in to Twilio.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns url, path, month, total, filename, invoiceId, size_bytes.
 
 ### Do I need to be logged in to console.twilio.com?
 
-Yes. It acts as you on console.twilio.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.twilio.com cookies saved by the Reduck extension.
+Yes. It acts as you on console.twilio.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.twilio.com.
 
 ### Does it change anything on console.twilio.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/console.twilio.com/download_in
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.twilio.com/download_invoice

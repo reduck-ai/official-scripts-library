@@ -1,11 +1,15 @@
 # Get ComeUp freelancer profile
 
-Automatically get ComeUp freelancer profile on comeup.com. Read a ComeUp seller's public profile by username: name, headline, bio, account type, positive and negative review counts, top-seller badge, response time, portfolio, and their services with price and rating. An unknown username is an error that says so.
+Automatically get ComeUp freelancer profile on comeup.com. Get the public profile of a ComeUp freelancer: bio, reviews, response time and services with prices.
 
 - Site: comeup.com
 - Address: `reduck/comeup.com/get_profile`
-- Updated: 2026-11-06 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a freelancer before you buy a service on ComeUp. Give the username. You get the name, headline, bio, positive and negative review counts, top-seller badge, portfolio, and each service with its price and rating. An unknown username gives an error. No account is needed.
 
 ## Run it
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/comeup.com/get_profile, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/comeup.com/get_profile

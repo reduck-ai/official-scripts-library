@@ -1,11 +1,15 @@
 # Get Agency Profile (Clutch)
 
-Automatically get Agency Profile (Clutch) on clutch.co. Reads a single agency's public Clutch profile: description, rating, price range, founding year, address, service offerings, certifications and recent client reviews.
+Automatically get Agency Profile (Clutch) on clutch.co. Get the public Clutch profile of an agency: rating, price range, services, certifications and recent client reviews.
 
 - Site: clutch.co
 - Address: `reduck/clutch.co/get_agency_profile`
-- Updated: 2026-11-05 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check an agency before you hire it. You also get its description, founding year and address. It reads one agency at a time. No account is needed.
 
 ## Run it
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/clutch.co/get_agency_profile, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/clutch.co/get_agency_profile

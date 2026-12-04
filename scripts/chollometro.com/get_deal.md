@@ -1,11 +1,15 @@
 # Get Chollometro deal
 
-Automatically get Chollometro deal on chollometro.com. Read one deal or voucher posted on Chollometro (Spain's deal community), from its link or id: title, type, temperature (the community vote), price and previous price in euros, discount, shipping, voucher code, merchant and the domain it links to, category path, the full description as text, every image, who posted it, comment count, dates, and whether it is expired or local. A deal that does not exist fails with an error that says so; an expired deal is returned with is_expired true.
+Automatically get Chollometro deal on chollometro.com. Read one Chollometro deal or voucher in full, with its price in euros, voucher code, merchant and description.
 
 - Site: chollometro.com
 - Address: `reduck/chollometro.com/get_deal`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get the full text and all the images of a deal on Spain's deal community. You also get the community vote, the discount, the shipping, the poster and the dates. An expired deal is still returned and marked as expired. A deal that does not exist fails with an error. No account is needed.
 
 ## Run it
 

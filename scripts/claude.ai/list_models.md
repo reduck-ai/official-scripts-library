@@ -1,11 +1,15 @@
 # List Claude.ai models and effort levels
 
-Automatically list Claude.ai models and effort levels on claude.ai. List the models the Claude.ai composer offers, the effort levels available for the selected model, and which of each is currently selected. Takes no arguments. Models come back with their id, their display name and whether they sit in the picker's main list or under "More models". Effort levels are empty when the selected model has none (Haiku, for example, only offers an extended-thinking switch). Requires a signed-in session. Feed a model or effort id to set_model.
+Automatically list Claude.ai models and effort levels on claude.ai. Get the models and effort levels that the Claude.ai composer offers, and which ones are selected.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/list_models`
-- Updated: 2026-10-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before the set_model script to pick a valid model or effort level. Each model has its id, its name and its place in the picker. A model with no effort levels gives an empty list. It needs a browser signed in to Claude.ai.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns model, effort, models, effortLevels.
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/list_models, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/list_models

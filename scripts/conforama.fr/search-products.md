@@ -1,11 +1,15 @@
 # Search Conforama products
 
-Automatically search Conforama products on conforama.fr. Search Conforama.fr by free-text query. Returns one page of results with the total result and page counts, has_next_page, the items (product id, name, url, price and struck-through list price in euros, eco-participation, rating, review count, image, marketplace flag, badges and main characteristics), the sort orders and the filters the site offers for this search, each with the id to pass back in sort or filters and its result count. A query that matches a category of the shop lists that category. Pass page for further pages and stop when has_next_page is false. Pass a product id or url from the items to Get Conforama product.
+Automatically search Conforama products on conforama.fr. Search Conforama products and get price in euros, eco-participation, rating and main characteristics of each.
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/search-products`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare furniture and home products. You also get the sort orders and filters the site offers for the search, to pass back. Read further pages until there is no next page. No account is needed.
 
 ## Run it
 

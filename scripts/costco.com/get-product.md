@@ -1,11 +1,15 @@
 # Get Costco product
 
-Automatically get Costco product on costco.com. Fetch one Costco.com product page from its product id (the number at the end of a costco.com/p/... link, e.g. 4000410259) or the link itself: name, brand, Costco item number, online price in US dollars, availability, rating and rating count, image, description, feature bullets and breadcrumb, as the page states them. Prices are the signed-out online price (null on members-only items). A link that is not a product page fails with an error. Costco answers an unknown product id and a refused browser the same way (HTTP 429, empty page), so both fail with one error that says so.
+Automatically get Costco product on costco.com. Get the details of one Costco product: price, availability, rating and description.
 
 - Site: costco.com
 - Address: `reduck/costco.com/get-product`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a Costco product before you buy or to follow its price. Give it the product's id or link. The price is the online price for a visitor who is not signed in, so it is empty on members-only items. No account is needed.
 
 ## Run it
 

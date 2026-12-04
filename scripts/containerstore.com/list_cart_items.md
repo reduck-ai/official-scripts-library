@@ -1,11 +1,15 @@
 # List Container Store cart items
 
-Automatically list Container Store cart items on containerstore.com. List the items in the cart of this browser on The Container Store (containerstore.com, US): each line with its line id, product id, variant (SKU) id, name, quantity, unit price after the cart's offers and line price in USD, plus the unit count and the order subtotal. An empty cart gives an empty list. Works as a guest: the cart lives with the browser.
+Automatically list Container Store cart items on containerstore.com. List the items in The Container Store cart of this browser, with prices in US dollars.
 
 - Site: containerstore.com
 - Address: `reduck/containerstore.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+For each line you get the product, variant, name, quantity, unit price after offers and line price, plus the unit count and subtotal. An empty cart gives an empty list. No account is needed.
 
 ## Run it
 

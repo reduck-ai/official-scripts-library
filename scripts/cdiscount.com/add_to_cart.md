@@ -1,11 +1,15 @@
 # Add to Cdiscount cart
 
-Automatically add to Cdiscount cart on cdiscount.com. Add 1 to 10 units of a Cdiscount.com product to the cart, from its sku, from the offer the product page shows or from a given seller's offer (offer_id from Get Cdiscount product offers), and return the cart after the add. Works as a guest: the cart lives with the browser. Nothing is paid or ordered. An unknown sku or an offer_id the product does not have is refused with a clear message.
+Automatically add to Cdiscount cart on cdiscount.com. Add 1 to 10 units of a Cdiscount product to the cart and get the cart after the add.
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a Cdiscount cart from a product's id. It adds the offer the product page shows, or a given seller's offer from the Get Cdiscount product offers script. An unknown product or an offer the product does not have is refused with a clear message. Nothing is paid or ordered. No account is needed: the cart stays in the browser.
 
 ## Run it
 

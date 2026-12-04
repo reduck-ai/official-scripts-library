@@ -1,11 +1,15 @@
 # Crunchbase login (Google SSO)
 
-Log into Crunchbase with Continue with Google, using a Google account already signed in on this browser. Returns straight away if you are already signed in, and reports the Crunchbase account. It only signs in to an existing Crunchbase account and never creates one. Crunchbase allows one device at a time, so signing in here signs the account out elsewhere.
+Sign in to Crunchbase with a Google account already signed in on this browser.
 
 - Site: crunchbase.com
 - Address: `reduck/crunchbase.com/login_with_google`
-- Updated: 2026-11-24 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Crunchbase scripts. It only signs in to an existing Crunchbase account and never creates one. If you are already signed in, it returns at once and reports the account. Crunchbase allows one device at a time, so this signs the account out elsewhere. It needs a browser signed in to Google.
 
 ## Run it
 

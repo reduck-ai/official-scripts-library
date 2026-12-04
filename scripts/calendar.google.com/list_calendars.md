@@ -1,11 +1,15 @@
 # List Google Calendars
 
-Automatically list Google Calendars on calendar.google.com. List the signed-in Google Calendar account's calendars (primary, secondary and subscribed). Returns count and calendars (id, name, primary, timezone). Pass an id as calendarId to list_events to list one calendar. The primary calendar's name is the account's display name. Birthdays and Tasks are not returned.
+Automatically list Google Calendars on calendar.google.com. List the calendars of your Google Calendar account, with each calendar's id, name and time zone.
 
 - Site: calendar.google.com
 - Address: `reduck/calendar.google.com/list_calendars`
-- Updated: 2026-11-02 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a calendar before you list its events with list_events. You get your primary, secondary and subscribed calendars, and which one is primary. The Birthdays and Tasks calendars are not included. It needs a browser signed in to Google Calendar.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, account, calendars.
 
 ### Do I need to be logged in to calendar.google.com?
 
-Yes. It acts as you on calendar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendar.google.com.
 
 ### Does it change anything on calendar.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/calendar.google.com/list_calen
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendar.google.com/list_calendars

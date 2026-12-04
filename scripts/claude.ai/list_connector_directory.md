@@ -1,11 +1,15 @@
 # List connector Claude directory
 
-Automatically list connector Claude directory on claude.ai. One page of the connectors in Claude's Directory (Settings → Connectors → All connectors), 48 at a time in the order the grid shows them. Each entry carries id, slug, name, one-liner, full description, verified tier (anthropic/partner/community), categories, publisher, icon, the MCP endpoint URL and the date it joined. Pass the returned next_cursor to read the next page; it is null on the last page. A cursor the Directory refuses is reported as such. The Plugins tab and your own custom connectors are not returned.
+Automatically list connector Claude directory on claude.ai. Get the connectors of Claude's Directory, 48 at a time, with their description, publisher and MCP address.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/list_connector_directory`
-- Updated: 2026-10-29 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to research or compare the connectors that Claude offers. Each entry has its name, description, categories, verified tier and the date it joined. Pass the cursor from one page to get the next. The Plugins tab and your own custom connectors are not included. It needs a browser signed in to Claude.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns connectors, next_cursor.
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/list_connector_direc
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/list_connector_directory

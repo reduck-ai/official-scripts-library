@@ -1,11 +1,15 @@
 # List Castorama cart items
 
-Automatically list Castorama cart items on castorama.fr. List the items in the castorama.fr cart of this browser, as the site holds it: for each line its product id, offer id, name, seller, quantity, unit price and line price in euros, plus the number of items and the cart total in euros, delivery not included. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list Castorama cart items on castorama.fr. See what is in the Castorama cart of this browser, with sellers, prices and the total in euros.
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. Each line has the product id, name, seller, quantity, unit price and line price, plus the item count and the cart total. The total does not include delivery. No account is needed.
 
 ## Run it
 

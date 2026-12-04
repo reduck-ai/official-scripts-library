@@ -1,11 +1,15 @@
 # Get ChatGPT Codex usage limits
 
-Automatically get ChatGPT Codex usage limits on chatgpt.com. Read the Codex usage limits of the ChatGPT account open in this browser, as ChatGPT loads them for its Codex usage panel: the plan, whether Codex use is allowed right now and whether a limit is reached, and each usage window (on paid plans usually the 5-hour and the weekly window; on Free a single 30-day window) with its percent used, its length in seconds and its reset time (ISO), plus the code-review limit, any extra per-feature limits, and the credits state. ChatGPT chats have no usage meter of their own; these are the Codex limits that come with the ChatGPT plan. Read-only. A signed-out browser fails with an error that says to sign in; a refused or rate-limited usage request fails within seconds with the HTTP status.
+Automatically get ChatGPT Codex usage limits on chatgpt.com. See the Codex usage limits of your ChatGPT plan: percent used and reset time of each window.
 
 - Site: chatgpt.com
 - Address: `reduck/chatgpt.com/get_codex_usage`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to know if you can use Codex now or when a limit resets. You get the plan, each usage window, the code-review limit and the credits state. ChatGPT chats have no usage meter of their own, so only the Codex limits come back. It only reads. It needs a browser signed in to ChatGPT.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns plan, email, readAt, allowed, credits, windows, accountId, limitReach
 
 ### Do I need to be logged in to chatgpt.com?
 
-Yes. It acts as you on chatgpt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chatgpt.com cookies saved by the Reduck extension.
+Yes. It acts as you on chatgpt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chatgpt.com.
 
 ### Does it change anything on chatgpt.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/chatgpt.com/get_codex_usage, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chatgpt.com/get_codex_usage

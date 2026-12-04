@@ -1,11 +1,15 @@
 # Anthropic Console — list workspaces
 
-Automatically list workspaces on console.anthropic.com. List the workspaces of an Anthropic Console (platform.claude.com) organization: workspace id, name, creation date, archived date, data-residency region and display colour. Pass organizationUuid (from console.anthropic.com/whoami) to pick an organization; omit it to use the account's first one. Read-only. An organization without Console access is reported by name rather than as an empty list, and signed out is a clear error.
+Automatically list workspaces on console.anthropic.com. List the workspaces of your Anthropic Console organization, with id, name, dates and data region.
 
 - Site: console.anthropic.com
 - Address: `reduck/console.anthropic.com/list_workspaces`
-- Updated: 2026-10-29 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get a view of the workspaces in an organization. You can pick the organization, or it uses the account's first one. If an organization has no Console access, the answer says so by name. It changes nothing. It needs a browser signed in to the Anthropic Console.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns count, workspaces, organizationName, organizationUuid.
 
 ### Do I need to be logged in to console.anthropic.com?
 
-Yes. It acts as you on console.anthropic.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.anthropic.com cookies saved by the Reduck extension.
+Yes. It acts as you on console.anthropic.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.anthropic.com.
 
 ### Does it change anything on console.anthropic.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/console.anthropic.com/list_wor
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.anthropic.com/list_workspaces

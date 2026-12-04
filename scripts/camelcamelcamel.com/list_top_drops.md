@@ -1,11 +1,15 @@
 # List CamelCamelCamel top Amazon price drops
 
-Automatically list CamelCamelCamel top Amazon price drops on camelcamelcamel.com. List the Amazon products whose price dropped the most, as CamelCamelCamel's Top Price Drops page shows them, for the Amazon country you choose (US, UK, Germany, France, Italy, Spain, Canada, Australia). Choose the view (most recent drops, or the biggest drops of the day or the week, by amount or by percent), an Amazon category and a minimum drop. Returns one page of products with ASIN, title, image, current price, the saving in percent and amount, and whether CamelCamelCamel marks it as the best price, plus whether a next page exists. Pass the ASIN to Get CamelCamelCamel Amazon price history for the full history. An empty list means no product matched.
+Automatically list CamelCamelCamel top Amazon price drops on camelcamelcamel.com. List the Amazon products with the biggest price drops, as CamelCamelCamel shows them.
 
 - Site: camelcamelcamel.com
 - Address: `reduck/camelcamelcamel.com/list_top_drops`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find deals on Amazon US, UK, Germany, France, Italy, Spain, Canada or Australia. You can choose recent drops or the biggest drops of the day or week, a category and a minimum drop. Each product has its price, saving and whether it is the best price. Pass the product's id to Get CamelCamelCamel Amazon price history for more. No account is needed.
 
 ## Run it
 

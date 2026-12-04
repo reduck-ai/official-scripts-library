@@ -1,11 +1,15 @@
 # List Carrefour product offers
 
-Automatically list Carrefour product offers on carrefour.fr. List every offer Carrefour.fr shows for one product, from its barcode number or product link: Carrefour's own offers and each marketplace seller's, with offer id, seller name and id, price in euros, shipping price and days, availability, purchase limit and the seller's rating. Pass an offer id to Add Carrefour product to cart to buy from that seller. An unknown barcode number fails with an error that says so.
+Automatically list Carrefour product offers on carrefour.fr. List every offer for one Carrefour.fr product, from Carrefour and from marketplace sellers.
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/get-product-offers`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a barcode number or product link. For each offer you get the seller and its rating, the price in euros, shipping price and days, availability and purchase limit. Pass an offer id to Add Carrefour product to cart to buy from that seller. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Update a template on the n8n Creator Portal
 
-Automatically update a template on the n8n Creator Portal on creators.n8n.io. Change one of the signed-in creator's templates on the n8n Creator Portal (creators.n8n.io), by its id. It covers each step after creators.n8n.io/submit_template: finalize a submission once its AI feedback is ready (name, description, and the workflow, maybe the one the AI suggests), resubmit a template a reviewer sent back (changes_needed: the workflow must differ from the one sent before), upload a new version of a published template (workflow alone), or change its price. Pass only the fields to change. Sending a name, description or workflow puts the template under human review, which takes 3 to 5 business days. The description is Markdown in the portal's sections, each one a "## " heading: Quick overview, How it works (a numbered list), Setup (a numbered list), Requirements (a bullet list), Customization (a bullet list), Additional info. Returns the template's id, name and new review status. An account can have one template under review at a time (four for a verified creator); past that, the run fails with a clear message.
+Automatically update a template on the n8n Creator Portal on creators.n8n.io. Change one of your templates on the n8n Creator Portal and get its new review status.
 
 - Site: creators.n8n.io
 - Address: `reduck/creators.n8n.io/update_template`
-- Updated: 2026-11-02 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it after you submit a template: finalize it once its AI feedback is ready, resubmit it after a reviewer asks for changes, upload a new version, or change its price. Send only the fields to change. A new name, description or workflow puts the template under human review, which takes 3 to 5 business days. It needs a browser signed in to the n8n Creator Portal.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns id, name, reviewStatus.
 
 ### Do I need to be logged in to creators.n8n.io?
 
-Yes. It acts as you on creators.n8n.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the creators.n8n.io cookies saved by the Reduck extension.
+Yes. It acts as you on creators.n8n.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for creators.n8n.io.
 
 ### Does it change anything on creators.n8n.io, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/creators.n8n.io/update_templat
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/creators.n8n.io/update_template

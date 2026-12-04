@@ -1,11 +1,15 @@
 # Remove from Container Store cart
 
-Automatically remove from Container Store cart on containerstore.com. Remove a product of The Container Store (containerstore.com, US) from the cart of this browser, by product id or link, whatever its quantity: every line of it, or only the line of one variant when its SKU id is given. Returns the cart after the removal and removed true. A product that is not in the cart leaves the cart unchanged and gives removed false, not an error.
+Automatically remove from Container Store cart on containerstore.com. Remove a Container Store product from the cart of your browser and get the cart back.
 
 - Site: containerstore.com
 - Address: `reduck/containerstore.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or link. It removes every line of the product, or only one variant when you give its SKU id. If the product is not in the cart, the cart does not change and the answer says so. No account is needed.
 
 ## Run it
 

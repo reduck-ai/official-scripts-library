@@ -1,11 +1,15 @@
 # Search Container Store products
 
-Automatically search Container Store products on containerstore.com. Search The Container Store (containerstore.com, US) products by keywords, 60 a page: id, name, link, price text and lowest price in USD, list price, rating, colors and stock flag of each, plus the total count and the number of pages. A search with no match gives an empty list, and so does a page past the last one.
+Automatically search Container Store products on containerstore.com. Search The Container Store and get 60 products per page with price, rating, colours and stock.
 
 - Site: containerstore.com
 - Address: `reduck/containerstore.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare storage products in US dollars. You also get the total count and number of pages. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 
@@ -23,9 +27,9 @@ npx @reduck-ai/cli@latest run --script reduck/containerstore.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `total` (integer | null, required): Number of products that match, on all pages.
-- `products` (array, required)
 - `last_page` (integer | null, optional)
 - `did_you_mean` (string | null, optional)
 - `redirect_url` (string | null, optional): The page the site sends these keywords to, when it does.
@@ -50,7 +54,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, query, total, products, last_page, did_you_mean, redirect_url.
+It returns page, items, query, total, last_page, did_you_mean, redirect_url.
 
 ### Do I need to be logged in to containerstore.com?
 

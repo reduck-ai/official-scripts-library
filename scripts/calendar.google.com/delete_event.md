@@ -1,11 +1,15 @@
 # Delete a Google Calendar event
 
-Automatically delete a Google Calendar event on calendar.google.com. Delete an event from the signed-in Google Calendar by its eid (the handle returned by list_events / create_event) or an event link. Guests are sent a cancellation notice. Single (non-recurring) events only; a recurring event is not supported. Irreversible.
+Automatically delete a Google Calendar event on calendar.google.com. Delete one event from your Google Calendar, by its id or its event link.
 
 - Site: calendar.google.com
 - Address: `reduck/calendar.google.com/delete_event`
-- Updated: 2026-11-02 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use the id that the list_events or create_event script returns. Google sends a cancellation notice to the guests. It works on single events only, not on recurring events. The delete cannot be undone. It needs a browser signed in to Google Calendar.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns eid, account, deleted.
 
 ### Do I need to be logged in to calendar.google.com?
 
-Yes. It acts as you on calendar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendar.google.com.
 
 ### Does it change anything on calendar.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/calendar.google.com/delete_eve
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendar.google.com/delete_event

@@ -1,11 +1,15 @@
 # Add to Container Store cart
 
-Automatically add to Container Store cart on containerstore.com. Add a product of The Container Store (containerstore.com, US) to the cart of this browser, by product id or link, optionally one of its variants (a color or size, by its SKU id from Get Container Store product), in a quantity of 1 to 20. Without a variant it adds the variant the product page selects. Returns the cart after the add. It does not check out.
+Automatically add to Container Store cart on containerstore.com. Add a product of The Container Store to the cart and get the cart after.
 
 - Site: containerstore.com
 - Address: `reduck/containerstore.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a product id or link, and a color or size from Get Container Store product if you want one. Without it, the product page's default choice is added. The quantity goes from 1 to 20. It adds the product to the cart and does not check out. No account is needed.
 
 ## Run it
 

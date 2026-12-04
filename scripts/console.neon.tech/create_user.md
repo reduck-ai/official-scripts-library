@@ -1,11 +1,15 @@
 # Invite Neon organization member
 
-Automatically invite Neon organization member on console.neon.tech. Invite a member to the current Neon organization by email with one of Neon's organization roles. The invitee shows as Pending until they accept (someone who already has a Neon account may join directly). Returns the invitation's email, role, id and invited-at time.
+Automatically invite Neon organization member on console.neon.tech. Invite a member to your Neon organization by email, with an organization role.
 
 - Site: console.neon.tech
 - Address: `reduck/console.neon.tech/create_user`
-- Updated: 2026-11-24 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to give a teammate access to Neon. It sends the invitation as you. The person shows as pending until they accept, but someone with a Neon account may join directly. It returns the email, the role and the invitation time. It needs a browser signed in to Neon.
 
 ## Run it
 

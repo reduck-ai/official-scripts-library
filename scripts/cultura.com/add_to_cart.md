@@ -1,11 +1,15 @@
 # Add to Cultura cart
 
-Automatically add to Cultura cart on cultura.com. Add a cultura.com product to the basket, from Cultura or a chosen marketplace seller's offer.
+Automatically add to Cultura cart on cultura.com. Add a cultura.com product to the basket, sold by Cultura or by a marketplace seller you choose.
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an order on cultura.com. It adds the product to the basket of the browser. No account is needed.
 
 ## Run it
 

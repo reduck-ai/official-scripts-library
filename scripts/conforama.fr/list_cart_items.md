@@ -1,11 +1,15 @@
 # List Conforama cart items
 
-Automatically list Conforama cart items on conforama.fr. List the items in the Conforama cart: for each line its product id, offer id, name, seller, quantity, unit price and line price in euros, plus the number of items and the cart total. Works as a guest, with no account. An empty cart returns an empty list, a zero count and a zero total.
+Automatically list Conforama cart items on conforama.fr. See what is in the Conforama cart, with each item's seller and price in euros, plus the cart total.
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you add or remove items. For each line you get the product, the seller, the quantity, the unit price and the line price. An empty cart returns an empty list and a zero total. No account is needed.
 
 ## Run it
 

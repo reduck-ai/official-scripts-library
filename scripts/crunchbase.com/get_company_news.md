@@ -1,11 +1,15 @@
 # Crunchbase: Get Company News
 
-Automatically get Company News on crunchbase.com. News articles that mention one company on Crunchbase, by permalink, newest first: title, publisher, author, URL and date, 15 per page, with the total count. Pass nextCursor as cursor for the next page; paging needs a Crunchbase Pro account, and without it the script says so. An unknown permalink is an error.
+Automatically get Company News on crunchbase.com. Get the news articles about a company on Crunchbase, newest first, with title, publisher and date.
 
 - Site: crunchbase.com
 - Address: `reduck/crunchbase.com/get_company_news`
-- Updated: 2026-11-06 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the press about a company or a competitor. You get 15 articles per page with the total count. Reading more than the first page needs a Crunchbase Pro account, and the script says so when you do not have one. It needs a browser signed in to Crunchbase.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns news, permalink, nextCursor, totalNewsCount.
 
 ### Do I need to be logged in to crunchbase.com?
 
-Yes. It acts as you on crunchbase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the crunchbase.com cookies saved by the Reduck extension.
+Yes. It acts as you on crunchbase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for crunchbase.com.
 
 ### Does it change anything on crunchbase.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/crunchbase.com/get_company_new
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/crunchbase.com/get_company_news

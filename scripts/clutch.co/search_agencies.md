@@ -1,11 +1,15 @@
 # Search Agencies (Clutch)
 
-Automatically search Agencies (Clutch) on clutch.co. Lists agencies from Clutch's public agency directory for a given service category, with rating, price range, size, location, and a short description of each firm.
+Automatically search Agencies (Clutch) on clutch.co. List agencies from the Clutch directory for a service, with rating, price range, size and location.
 
 - Site: clutch.co
 - Address: `reduck/clutch.co/search_agencies`
-- Updated: 2026-11-06 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to make a list of agencies to compare or contact. Each firm comes with a short description. It reads the public directory of Clutch. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/clutch.co/search_agencies, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/clutch.co/search_agencies

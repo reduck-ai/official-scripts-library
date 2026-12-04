@@ -1,11 +1,15 @@
 # List my n8n Creator Portal templates
 
-Automatically list my n8n Creator Portal templates on creators.n8n.io. List the workflow templates the signed-in creator has submitted on the n8n Creator Portal (creators.n8n.io), whatever their state, as the portal gives them. Returns per template its id, name, review status (ai_review, in_review, changes_needed, published or wont_publish), view count, dates, and the AI review once it has answered (its decision, its feedback text and the title it suggests; null before). A creator with no template gets an empty list. Pass an id to creators.n8n.io/get_my_template for the description, the workflow, the price and the purchase link.
+Automatically list my n8n Creator Portal templates on creators.n8n.io. List the workflow templates you submitted on the n8n Creator Portal, with their review status.
 
 - Site: creators.n8n.io
 - Address: `reduck/creators.n8n.io/list_my_templates`
-- Updated: 2026-11-05 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow your submissions to the n8n template library. For each template you get its id, name, review status, view count, dates, and the AI review once it has answered. A creator with no template gets an empty list. Use the get_my_template script for the full details of one template. It needs a browser signed in to the n8n Creator Portal.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns templates.
 
 ### Do I need to be logged in to creators.n8n.io?
 
-Yes. It acts as you on creators.n8n.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the creators.n8n.io cookies saved by the Reduck extension.
+Yes. It acts as you on creators.n8n.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for creators.n8n.io.
 
 ### Does it change anything on creators.n8n.io, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/creators.n8n.io/list_my_templa
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/creators.n8n.io/list_my_templates

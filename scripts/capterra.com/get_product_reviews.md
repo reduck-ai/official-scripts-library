@@ -1,11 +1,15 @@
 # Get Capterra Product Reviews
 
-Automatically get Capterra Product Reviews on capterra.com. Reads a public Capterra product's reviews (reviewer, overall rating, pros, cons, date).
+Automatically get Capterra Product Reviews on capterra.com. Read the public reviews of a software product on Capterra.
 
 - Site: capterra.com
 - Address: `reduck/capterra.com/get_product_reviews`
-- Updated: 2026-11-05 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to study what users like and dislike about a tool. For each review you get the reviewer, the overall rating, pros, cons and the date. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/capterra.com/get_product_revie
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/capterra.com/get_product_reviews

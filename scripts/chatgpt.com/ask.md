@@ -4,7 +4,7 @@ Automatically ask ChatGPT on chatgpt.com. See what ChatGPT tells a stranger abou
 
 - Site: chatgpt.com
 - Address: `reduck/chatgpt.com/ask`
-- Updated: 2026-11-23 (v68)
+- Updated: 2026-12-02 (v69)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -161,7 +161,7 @@ Ask an AI agent connected to Reduck to run reduck/chatgpt.com/ask, or run it fro
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 ### Why does ChatGPT cite different sources each time I ask the same question?
 

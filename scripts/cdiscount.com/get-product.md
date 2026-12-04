@@ -1,11 +1,15 @@
 # Get Cdiscount product
 
-Automatically get Cdiscount product on cdiscount.com. Fetch one Cdiscount.com product page by its sku (the id that Search Cdiscount products returns, for example jbl1200130029967). Returns title, brand, barcode number, manufacturer reference, price and struck-through list_price in euros, rating, review_count, rating_breakdown (number of ratings per star), availability, condition, the seller of the offer shown with its rating, the count and lowest price of the other new and used offers, free_shipping, deals such as Black Friday operations with their end time, breadcrumb, images, description, highlights, the technical attributes and the variants (other colors or sizes, each with its own sku, URL and price). The returned sku can differ from the requested one when Cdiscount opens another variant. An unknown sku fails with an error that says so.
+Automatically get Cdiscount product on cdiscount.com. Get a Cdiscount.com product with price in euros, rating, seller, offers and variants.
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use the id from Search Cdiscount products. You get the brand, barcode, availability, condition, the other new and used offers, deals and the technical details. The returned id can differ when Cdiscount opens another variant. An unknown id gives an error. No account is needed.
 
 ## Run it
 

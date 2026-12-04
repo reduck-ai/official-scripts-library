@@ -1,11 +1,15 @@
 # Get Coolblue product reviews
 
-Automatically get Coolblue product reviews on coolblue.nl. Get the customer reviews of a product of Coolblue Netherlands (coolblue.nl) by its product number or product link, 10 reviews a page, sorted by helpfulness or by score, with a star filter and the site's review language filter. Each review gives its score out of 10 as Coolblue gives it, title, text, pros, cons, author, date, images, helpful and not helpful votes, whether it is Coolblue's own expert review, and the variant it was written for. The result also gives the product's review score out of 10, the review counts (all languages, and in the chosen language), the count for each number of stars and the score for each aspect. Pass page to read the next reviews until has_next_page is false. A product with no review returns an empty list; an unknown product number fails with an error that says so.
+Automatically get Coolblue product reviews on coolblue.nl. Get the customer reviews of a Coolblue Netherlands product, 10 a page, with score, pros, cons and text.
 
 - Site: coolblue.nl
 - Address: `reduck/coolblue.nl/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read what buyers say about a product before you buy. You can sort by helpfulness or score, and filter by stars and language. You also get the product's total score, the count for each number of stars and the score for each aspect. A product with no review gives an empty list. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Set Google Calendar out of office
 
-Automatically set Google Calendar out of office on calendar.google.com. Create an out-of-office entry on the signed-in Google Calendar's primary calendar for a date range, with an optional custom decline message. New and existing meetings in that range are declined automatically unless declineMeetings is set false. Google offers out of office only on work or school (Google Workspace) accounts: on a personal account the run fails with a message that says so. A rehearsal mode (dry_run) fills the entry in and stops before saving.
+Automatically set Google Calendar out of office on calendar.google.com. Set an out-of-office entry on your Google Calendar for a date range, with an optional decline message.
 
 - Site: calendar.google.com
 - Address: `reduck/calendar.google.com/set_out_of_office`
-- Updated: 2026-11-02 (v16)
+- Updated: 2026-11-30 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before a holiday or a leave. It saves the entry on your primary calendar as you, and by default declines new and existing meetings in that range. Google offers this only on work or school accounts. A dry run fills in the entry and stops before it saves. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -60,7 +64,7 @@ It returns saved, dryRun, account, endDate, message, startDate, composerReady, m
 
 ### Do I need to be logged in to calendar.google.com?
 
-Yes. It acts as you on calendar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendar.google.com.
 
 ### Does it change anything on calendar.google.com, or only read data?
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/calendar.google.com/set_out_of
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendar.google.com/set_out_of_office

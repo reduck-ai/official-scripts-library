@@ -1,11 +1,15 @@
 # Update a Google Calendar event
 
-Automatically update a Google Calendar event on calendar.google.com. Edit an existing Google Calendar event by its eid (from list_events/search_events/create_event). Opens the event composer and applies only the fields you pass — title, start, end (ISO datetime, or YYYY-MM-DD with all_day), all_day, location, description, add_guests — then Saves, sending update/invitation emails to guests when present. Single (non-recurring) events; a recurring instance's this/all scope dialog isn't handled. Changing start alone shifts the end to keep the duration unless you also pass end.
+Automatically update a Google Calendar event on calendar.google.com. Change the title, time, place, description or guests of an existing Google Calendar event.
 
 - Site: calendar.google.com
 - Address: `reduck/calendar.google.com/update_event`
-- Updated: 2026-11-19 (v13)
+- Updated: 2026-11-30 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to move a meeting, fix its details or add guests. It changes only the fields you give and saves the event as you. If the event has guests, Google sends them update or invitation emails. It works on single events only, not on recurring ones. If you change only the start, the end moves to keep the same duration. It needs a browser signed in to Google Calendar.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns eid, account, changed, updated.
 
 ### Do I need to be logged in to calendar.google.com?
 
-Yes. It acts as you on calendar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendar.google.com.
 
 ### Does it change anything on calendar.google.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/calendar.google.com/update_eve
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendar.google.com/update_event

@@ -1,11 +1,15 @@
 # Get ChatGPT mode (Chat or Work)
 
-Automatically get ChatGPT mode (Chat or Work) on chatgpt.com. Report whether ChatGPT answers new chats in Chat or Work mode in this browser, as the Chat/Work switch at the top of the home page shows it. The choice belongs to the browser, not the account, and a Chat choice lasts about four hours before ChatGPT falls back to Work, so check it before asking questions that need Chat. Requires a signed-in session; a signed-out browser fails with an error that says so. Use set_mode to change it.
+Automatically get ChatGPT mode (Chat or Work) on chatgpt.com. Check if ChatGPT answers new chats in Chat mode or Work mode in this browser.
 
 - Site: chatgpt.com
 - Address: `reduck/chatgpt.com/get_mode`
-- Updated: 2026-10-25 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+The Chat/Work switch belongs to the browser, not to the account, and a Chat choice lasts about four hours before ChatGPT goes back to Work. Check it before you ask questions that need Chat mode. To change it, use the set_mode script. It needs a browser signed in to ChatGPT.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns mode.
 
 ### Do I need to be logged in to chatgpt.com?
 
-Yes. It acts as you on chatgpt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chatgpt.com cookies saved by the Reduck extension.
+Yes. It acts as you on chatgpt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chatgpt.com.
 
 ### Does it change anything on chatgpt.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/chatgpt.com/get_mode, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chatgpt.com/get_mode

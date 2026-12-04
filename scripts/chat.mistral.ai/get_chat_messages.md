@@ -1,11 +1,15 @@
 # Get Le Chat conversation messages
 
-Automatically get Le Chat conversation messages on chat.mistral.ai. Read one Le Chat conversation by id: every message, oldest first, with its role, text as Le Chat stores it (Markdown), time and version of a regenerated turn. Long conversations come in pages: pass nextCursor back as cursor.
+Automatically get Le Chat conversation messages on chat.mistral.ai. Read all the messages of a Le Chat conversation, oldest first.
 
 - Site: chat.mistral.ai
 - Address: `reduck/chat.mistral.ai/get_chat_messages`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the conversation id. Use it to save, summarize or reuse a conversation. You get each message with its role, its text in Markdown and its time, and the versions of a regenerated answer. Long conversations come in pages. It needs a browser signed in to Le Chat.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns title, chatId, messages, nextCursor.
 
 ### Do I need to be logged in to chat.mistral.ai?
 
-Yes. It acts as you on chat.mistral.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chat.mistral.ai cookies saved by the Reduck extension.
+Yes. It acts as you on chat.mistral.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chat.mistral.ai.
 
 ### Does it change anything on chat.mistral.ai, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/chat.mistral.ai/get_chat_messa
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chat.mistral.ai/get_chat_messages

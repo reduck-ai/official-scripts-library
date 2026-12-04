@@ -1,11 +1,15 @@
 # Get one of my n8n Creator Portal templates
 
-Automatically get one of my n8n Creator Portal templates on creators.n8n.io. Read one workflow template the signed-in creator submitted on the n8n Creator Portal (creators.n8n.io), by its id, as the portal gives it: name, review status (ai_review, in_review, changes_needed, published or wont_publish), price and purchase link (null for a free template), view count, dates, its description (Markdown, in the portal's sections: Quick overview, How it works, Setup, Requirements, Customization, Additional info), the workflow as submitted with the portal's count of its nodes, and the AI review once it has answered (its decision, scores with their explanations, feedback text, and the title, description and workflow it suggests; null before). An id that is not one of the creator's templates fails with a clear message: get ids from creators.n8n.io/list_my_templates.
+Automatically get one of my n8n Creator Portal templates on creators.n8n.io. Read one of your n8n Creator Portal templates, with its review status, views, description and AI review.
 
 - Site: creators.n8n.io
 - Address: `reduck/creators.n8n.io/get_my_template`
-- Updated: 2026-11-05 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow a template you submitted to the n8n library. You also get the price, the workflow as submitted and its node count. The AI review comes with its decision, scores and feedback once it has answered. Get ids from list_my_templates. It needs a browser signed in to the n8n Creator Portal.
 
 ## Run it
 
@@ -63,7 +67,7 @@ It returns id, name, price, views, hidden, status, quality, username, workflow, 
 
 ### Do I need to be logged in to creators.n8n.io?
 
-Yes. It acts as you on creators.n8n.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the creators.n8n.io cookies saved by the Reduck extension.
+Yes. It acts as you on creators.n8n.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for creators.n8n.io.
 
 ### Does it change anything on creators.n8n.io, or only read data?
 
@@ -75,6 +79,6 @@ Ask an AI agent connected to Reduck to run reduck/creators.n8n.io/get_my_templat
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/creators.n8n.io/get_my_template

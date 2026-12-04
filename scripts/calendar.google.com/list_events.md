@@ -1,11 +1,15 @@
 # List Google Calendar events
 
-Automatically list Google Calendar events on calendar.google.com. List the signed-in Google Calendar account's events between two dates, across every calendar shown in the sidebar, or one calendar with calendarId (from list_calendars). Each occurrence of a repeating event is its own row, with recurring_event_id set to its series. Returns n and events (id, eid, title, all_day, start, end, timezone, location, description, calendar, organizer, attendees with response status, created, html_link). Times are UTC; all-day events use dates, with an exclusive end. One call covers up to one year. Pass eid to get_event, update_event, delete_event, add_conference_link or respond_invitation. Google Tasks and birthdays are not included.
+Automatically list Google Calendar events on calendar.google.com. List your Google Calendar events between two dates, with time, place, guests and their answers.
 
 - Site: calendar.google.com
 - Address: `reduck/calendar.google.com/list_events`
-- Updated: 2026-11-18 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+It reads every calendar in your sidebar, or only one. Each repeat of a recurring event is a separate row. One call covers up to one year. Use it to let an agent plan your week or prepare your meetings. Tasks and birthdays are not included. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns n, to, from, events, account, calendars.
 
 ### Do I need to be logged in to calendar.google.com?
 
-Yes. It acts as you on calendar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendar.google.com.
 
 ### Does it change anything on calendar.google.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/calendar.google.com/list_event
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendar.google.com/list_events

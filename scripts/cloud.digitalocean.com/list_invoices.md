@@ -1,11 +1,15 @@
 # List DigitalOcean invoices
 
-Automatically list DigitalOcean invoices on cloud.digitalocean.com. List DigitalOcean billing history (invoices + payment receipts) for the signed-in team. Requires an authenticated cloud.digitalocean.com session. Returns count and, per entry, date, amount, type, description, a session-gated invoicePdfUrl and the raw receiptId/invoiceUuid/accountUrn.
+Automatically list DigitalOcean invoices on cloud.digitalocean.com. List the DigitalOcean billing history of your team: invoices and payment receipts.
 
 - Site: cloud.digitalocean.com
 - Address: `reduck/cloud.digitalocean.com/list_invoices`
-- Updated: 2026-08-18 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your DigitalOcean bills for accounting. For each entry you get the date, amount, type, description and a link to the PDF. The PDF link works only in the same session, so it is not a lasting link. It needs a browser signed in to DigitalOcean.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns count, invoices.
 
 ### Do I need to be logged in to cloud.digitalocean.com?
 
-Yes. It acts as you on cloud.digitalocean.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the cloud.digitalocean.com cookies saved by the Reduck extension.
+Yes. It acts as you on cloud.digitalocean.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for cloud.digitalocean.com.
 
 ### Does it change anything on cloud.digitalocean.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/cloud.digitalocean.com/list_in
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cloud.digitalocean.com/list_invoices

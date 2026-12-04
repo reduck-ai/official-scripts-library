@@ -1,11 +1,15 @@
 # List Crate & Barrel cart items
 
-Automatically list Crate & Barrel cart items on crateandbarrel.com. List the items in the Crate & Barrel cart (crateandbarrel.com, US) of this browser: each line with its product id, name, quantity, unit price and line price, the number of items and the item subtotal (no tax, no shipping).
+Automatically list Crate & Barrel cart items on crateandbarrel.com. Get the items in your Crate & Barrel cart, with prices and the subtotal.
 
 - Site: crateandbarrel.com
 - Address: `reduck/crateandbarrel.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart on the US store before an order. You get each line's product, quantity, unit price and line price, the item count and the subtotal. The subtotal does not include tax or shipping. It reads the cart of this browser. No account is needed.
 
 ## Run it
 

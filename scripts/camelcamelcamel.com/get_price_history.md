@@ -1,11 +1,15 @@
 # Get CamelCamelCamel Amazon price history
 
-Automatically get CamelCamelCamel Amazon price history on camelcamelcamel.com. Get the Amazon price history CamelCamelCamel holds for one product, by ASIN or Amazon link, on the Amazon country you choose (US, UK, Germany, France, Italy, Spain, Canada, Australia). For each price type it tracks (sold by Amazon, third-party new, third-party used) you get the lowest and highest price ever with their dates, the current price with the date it was seen, and the average, in the country's currency. Also returns the product title, image, the product details CamelCamelCamel lists, and the link to its price chart image for the period you choose. A product CamelCamelCamel has no history for returns an empty list of price types; a current price of null means that offer is not available now.
+Automatically get CamelCamelCamel Amazon price history on camelcamelcamel.com. Get the Amazon price history CamelCamelCamel holds for a product: lowest, highest, current and average price.
 
 - Site: camelcamelcamel.com
 - Address: `reduck/camelcamelcamel.com/get_price_history`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to know if a price on Amazon is a good deal. It works for 8 Amazon countries, and gives figures for each tracked offer type: sold by Amazon, third-party new and third-party used. You also get a link to the price chart image. A product with no history gives an empty list. No account is needed.
 
 ## Run it
 
@@ -28,9 +32,9 @@ npx @reduck-ai/cli@latest run --script reduck/camelcamelcamel.com/get_price_hist
 - `prices` (array, required)
 - `country` (string, required)
 - `title` (string | null, optional)
-- `details` (object, optional): The product details CamelCamelCamel lists (manufacturer, model, EAN, list price, last update...), keyed by their label as the site writes it.
+- `details` (object, optional): The product details CamelCamelCamel lists (manufacturer, model, EAN, UPC, list price, last update...), keyed by their label as the site writes it.
 - `chart_url` (string | null, optional): PNG chart of the price history for chart_period, as CamelCamelCamel draws it.
-- `image_url` (string | null, optional)
+- `image_url` (string | null, optional): The product picture.
 
 ## FAQ
 

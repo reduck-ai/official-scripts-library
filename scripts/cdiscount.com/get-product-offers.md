@@ -1,11 +1,15 @@
 # Get Cdiscount product offers
 
-Automatically get Cdiscount product offers on cdiscount.com. List every seller's offer for one Cdiscount.com product by its sku, cheapest first, one page at a time: offer id (pass it to Add to Cdiscount cart), seller with id, rating, sales count and ships-from country, price and struck-through list price in euros, condition and minimum quantity. Read further pages while has_next_page is true. An unknown sku fails with an error that says so.
+Automatically get Cdiscount product offers on cdiscount.com. List every seller's offer for one Cdiscount.com product, cheapest first.
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/get-product-offers`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id. Use it to find the best price and seller for a product. You get each offer's id, seller with rating and sales count, ships-from country, price, list price, condition and minimum quantity. Pass an offer id to the Add to Cdiscount cart script. An unknown product fails with a clear error. No account is needed.
 
 ## Run it
 

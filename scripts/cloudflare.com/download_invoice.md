@@ -1,11 +1,15 @@
 # Download Cloudflare invoice/receipt
 
-Automatically download Cloudflare invoice/receipt on cloudflare.com. Download a single Cloudflare billing-history entry's PDF by accountId + invoiceId (from cloudflare.com/list_invoices). Saves the PDF and returns its filename plus path (own Chrome) or url (managed browser).
+Automatically download Cloudflare invoice/receipt on cloudflare.com. Download one Cloudflare invoice or receipt as a PDF.
 
 - Site: cloudflare.com
 - Address: `reduck/cloudflare.com/download_invoice`
-- Updated: 2026-11-19 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the account id and the invoice id from the cloudflare.com list_invoices script. Use it to collect your bills for accounting. You get the file name and where it was saved, or a link when it runs on a managed browser. It needs a browser signed in to Cloudflare.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns url, path, filename.
 
 ### Do I need to be logged in to cloudflare.com?
 
-Yes. It acts as you on cloudflare.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the cloudflare.com cookies saved by the Reduck extension.
+Yes. It acts as you on cloudflare.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for cloudflare.com.
 
 ### Does it change anything on cloudflare.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/cloudflare.com/download_invoic
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cloudflare.com/download_invoice

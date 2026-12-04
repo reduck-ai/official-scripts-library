@@ -1,11 +1,15 @@
 # Get Claude Code session
 
-Automatically get Claude Code session on claude.ai. Read the transcript of one of your Claude Code sessions on claude.ai, one batch at a time, newest batch first. Each batch lists your prompts and Claude's replies in reading order, with the tools Claude called by name; tool results, thinking and system events are left out. Pass the returned nextCursor with the same session_id to get the older batch; it is null once the batch reaches the start of the session. A session the account does not have fails with a message to check the id with claude.ai/list_code_sessions.
+Automatically get Claude Code session on claude.ai. Read the transcript of one of your Claude Code sessions on claude.ai: your prompts, Claude's replies and the tools it called.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/get_code_session`
-- Updated: 2026-11-09 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review or summarize past work. It reads the session in batches, newest first, and gives a cursor to get the older batch. Tool results, thinking and system events are left out. Find the session id with the list_code_sessions script. It needs a browser signed in to claude.ai.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns id, title, messages, nextCursor.
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/get_code_session, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/get_code_session

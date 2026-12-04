@@ -1,11 +1,15 @@
 # Crunchbase: Get Company Profile
 
-Automatically get Company Profile on crunchbase.com. Full company profile from Crunchbase by permalink: funding total, last round, HQ, headcount, website, contact info, socials, and operating status.
+Automatically get Company Profile on crunchbase.com. Get a company's profile from Crunchbase: total funding, last round, headquarters, headcount, website and contacts.
 
 - Site: crunchbase.com
 - Address: `reduck/crunchbase.com/get_company_profile`
-- Updated: 2026-09-09 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to research a company before a meeting or for lead lists. You also get its social links and whether it still operates. Give it the company's Crunchbase name from its page link. No account is needed.
 
 ## Run it
 
@@ -79,6 +83,6 @@ Ask an AI agent connected to Reduck to run reduck/crunchbase.com/get_company_pro
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/crunchbase.com/get_company_profile

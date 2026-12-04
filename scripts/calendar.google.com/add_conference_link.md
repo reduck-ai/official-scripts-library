@@ -1,11 +1,15 @@
 # Add Google Meet link to a Calendar event
 
-Automatically add Google Meet link to a Calendar event on calendar.google.com. Add a Google Meet video-conferencing link to an existing Google Calendar event, by its eid. Safe to repeat: if the event already has a conference link, nothing changes and the existing link is returned. Returns the event's Meet link, verified by reopening the saved event.
+Automatically add Google Meet link to a Calendar event on calendar.google.com. Add a Google Meet link to an existing Google Calendar event and get the link back.
 
 - Site: calendar.google.com
 - Address: `reduck/calendar.google.com/add_conference_link`
-- Updated: 2026-11-02 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to turn a calendar event into a video meeting. It changes the event as you, then opens the saved event again to check the link. If the event already has a link, it changes nothing and returns that link. It needs a browser signed in to Google Calendar.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns eid, added, account, meetLink.
 
 ### Do I need to be logged in to calendar.google.com?
 
-Yes. It acts as you on calendar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendar.google.com.
 
 ### Does it change anything on calendar.google.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/calendar.google.com/add_confer
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendar.google.com/add_conference_link

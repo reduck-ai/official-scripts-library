@@ -1,11 +1,15 @@
 # Get Dangdang product
 
-Automatically get Dangdang product on dangdang.com. Read one product of the Dangdang Chinese store (dangdang.com) from its product id or its product page link: name, subtitle, link, seller (Dangdang itself or a marketplace shop, with its shop id), selling price and list price in yuan, whether it is in stock, review count, categories, the key facts the page lists (for a book the author, publisher and book number), and images. Stock and price are what a new guest sees online with no delivery address chosen. A product id or link that the site does not know fails with an error that says so. Dangdang has one seller for each product, so there is no offers script. Use a managed browser in China (country CN): other places can get a slide verification.
+Automatically get Dangdang product on dangdang.com. Get the details of one Dangdang product: price in yuan, stock, seller and key facts.
 
 - Site: dangdang.com
 - Address: `reduck/dangdang.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product or a book on the Chinese store dangdang.com. For a book you also get the author and publisher. Stock and price are what a new visitor sees with no delivery address. It works best on a managed browser in China. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Le Chat (Mistral) login (Google SSO)
 
-Log into Le Chat (chat.mistral.ai) with Google sign-in, handling the Google account chooser and consent screen. Returns straight away if this browser is already signed in, and reports the Mistral account email. Optionally pass which Google account to use. Needs a browser already signed in to Google and a Google account that already has a Mistral account.
+Sign in to Le Chat (Mistral) with your Google account and get the Mistral account email.
 
 - Site: chat.mistral.ai
 - Address: `reduck/chat.mistral.ai/login_with_google`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Le Chat scripts. It goes through the Google account chooser and consent screen, and you can say which Google account to use. If the browser is already signed in to Le Chat, it returns at once. It needs a browser signed in to Google, with a Google account that already has a Mistral account.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/chat.mistral.ai/login_with_goo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chat.mistral.ai/login_with_google

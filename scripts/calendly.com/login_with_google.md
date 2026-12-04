@@ -1,11 +1,15 @@
 # Calendly login
 
-Log into Calendly via Google SSO (same-tab redirect). Picks the account (optional email arg), clears consent, and lands in the Calendly app. Requires a browser with an existing Google sign-in — does not work in hosted/cloud browser environments.
+Sign in to Calendly with your Google account and land in the Calendly app.
 
 - Site: calendly.com
 - Address: `reduck/calendly.com/login_with_google`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Calendly scripts, so that the browser is signed in. It picks the Google account, accepts the consent screen and opens the app. You can choose which Google account to use. It does not work in hosted browsers. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns url, account, loggedIn.
 
 ### Do I need to be logged in to calendly.com?
 
-Yes. It acts as you on calendly.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendly.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendly.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendly.com.
 
 ### Does it change anything on calendly.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/calendly.com/login_with_google
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendly.com/login_with_google

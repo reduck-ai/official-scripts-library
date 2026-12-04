@@ -1,11 +1,15 @@
 # Remove Neon organization member
 
-Automatically remove Neon organization member on console.neon.tech. Remove a member, or cancel a pending invite, from the current Neon organization, identified by email. Checks the org's members and invitations lists to determine which branch applies: joined members are removed via "Remove from organization" (plain confirm, no re-typing required); pending invites are cancelled via "Cancel invite". Returns the removed email and whether it was a pending invite.
+Automatically remove Neon organization member on console.neon.tech. Remove a member from your Neon organization, or cancel a pending invite, by email.
 
 - Site: console.neon.tech
 - Address: `reduck/console.neon.tech/delete_user`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to manage who has access to your Neon organization. It finds out if the email is a member or a pending invite, then removes the member or cancels the invite as you. It returns the email and if it was a pending invite. It needs a browser signed in to Neon.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns email, removed, wasPending.
 
 ### Do I need to be logged in to console.neon.tech?
 
-Yes. It acts as you on console.neon.tech: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.neon.tech cookies saved by the Reduck extension.
+Yes. It acts as you on console.neon.tech: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.neon.tech.
 
 ### Does it change anything on console.neon.tech, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/console.neon.tech/delete_user,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.neon.tech/delete_user

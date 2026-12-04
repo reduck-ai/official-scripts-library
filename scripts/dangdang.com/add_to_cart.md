@@ -1,11 +1,15 @@
 # Add Dangdang product to cart
 
-Automatically add Dangdang product to cart on dangdang.com. Add a product of the Dangdang Chinese store (dangdang.com) to the shopping cart of this browser, from its product id or product page link, with a quantity from 1 to 10, as the product page's add to cart button does. Returns the cart as the site holds it afterwards, in the shape List Dangdang cart items gives, plus the product id, offer id (always null: Dangdang has one seller for each product), name and units added. Works as a guest, with no account: lines already in the cart stay. A product the site does not know, a product that is sold out, and an add the site refuses fail with an error that says so. Nothing is paid or ordered. Use a managed browser in China (country CN).
+Automatically add Dangdang product to cart on dangdang.com. Add a Dangdang product to the cart of your browser, 1 to 10 units, and get the cart back.
 
 - Site: dangdang.com
 - Address: `reduck/dangdang.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or product page link. It adds the product to the cart and gives the cart afterwards, and lines already in the cart stay. A product that is unknown or sold out fails with a clear error. Nothing is paid or ordered. Use a managed browser in China. No account is needed.
 
 ## Run it
 

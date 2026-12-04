@@ -1,11 +1,15 @@
 # Add to Crate & Barrel cart
 
-Automatically add to Crate & Barrel cart on crateandbarrel.com. Add a Crate & Barrel product (crateandbarrel.com, US) to the cart of this browser, by product id or link, optionally one of its variants (color, size), in a quantity of 1 to 10. Returns the cart after the add. It does not check out.
+Automatically add to Crate & Barrel cart on crateandbarrel.com. Add a Crate & Barrel product to the cart and get the cart back.
 
 - Site: crateandbarrel.com
 - Address: `reduck/crateandbarrel.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an order on crateandbarrel.com. Give it the product id or link, a color or size if needed, and a quantity from 1 to 10. It does not check out. No account is needed.
 
 ## Run it
 

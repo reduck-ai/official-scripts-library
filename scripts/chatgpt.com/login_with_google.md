@@ -1,11 +1,15 @@
 # OpenAI (ChatGPT) login (Google SSO)
 
-Log into OpenAI / ChatGPT via Google SSO — picks the right account when several are signed in, and does nothing if you're already logged in. If Google interrupts the flow with a password re-confirmation or a 2FA step-up, the script can't complete that step on its own; sign in once manually in the same browser to clear the step-up, then re-run. It may also occasionally fail to complete a fresh login due to the site's own anti-automation checks — if that happens, try again shortly.
+Sign in to ChatGPT with your Google account, and pick the right account when several are open.
 
 - Site: chatgpt.com
 - Address: `reduck/chatgpt.com/login_with_google`
-- Updated: 2026-11-24 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other ChatGPT scripts. It does nothing if you are already signed in. If Google asks for your password again or a 2-step check, sign in once by hand in the same browser, then run it again. It needs a browser signed in to Google.
 
 ## Run it
 

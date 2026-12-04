@@ -1,11 +1,15 @@
 # RSVP to a Google Calendar invitation
 
-Respond to a Google Calendar invitation (RSVP yes / no / maybe) by its eid, as the signed-in account. Opens the event, sets the Going? response and saves; the organizer is notified automatically. Only works on events you were invited to (that expose the RSVP control) — passing an event you solely organize fails loudly. Returns responded, eid, response.
+Answer a Google Calendar invitation with yes, no or maybe.
 
 - Site: calendar.google.com
 - Address: `reduck/calendar.google.com/respond_invitation`
-- Updated: 2026-11-19 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the event's id and your answer. It saves your response as you, and Google tells the organizer. It works only on events you were invited to: an event you organize alone fails. It needs a browser signed in to Google Calendar.
 
 ## Run it
 
@@ -44,7 +48,7 @@ It returns eid, account, response, responded.
 
 ### Do I need to be logged in to calendar.google.com?
 
-Yes. It acts as you on calendar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendar.google.com.
 
 ### Does it change anything on calendar.google.com, or only read data?
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/calendar.google.com/respond_in
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendar.google.com/respond_invitation

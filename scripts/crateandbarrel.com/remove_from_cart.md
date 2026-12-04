@@ -1,11 +1,15 @@
 # Remove from Crate & Barrel cart
 
-Automatically remove from Crate & Barrel cart on crateandbarrel.com. Remove a product from the Crate & Barrel cart (crateandbarrel.com, US) of this browser, by product id or link, whatever its quantity. A product that is not in the cart leaves the cart unchanged and returns removed false. Returns the cart after the removal.
+Automatically remove from Crate & Barrel cart on crateandbarrel.com. Remove a product from this browser's Crate & Barrel cart and get the cart after the removal.
 
 - Site: crateandbarrel.com
 - Address: `reduck/crateandbarrel.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a cart on the US store, by product id or link. It removes the product whatever its quantity. A product that is not in the cart is reported as not removed, and the cart stays the same. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Claude Console login (Google SSO)
 
-Log into the Claude Console (platform.claude.com, formerly console.anthropic.com) with Continue with Google. Returns straight away if you are already signed in, and reports the account.
+Sign in to the Claude Console with Google and see which account is signed in.
 
 - Site: console.anthropic.com
 - Address: `reduck/console.anthropic.com/login_with_google`
-- Updated: 2026-10-23 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Claude Console scripts when the browser is signed out. If you are already signed in, it stops at once and reports the account. It signs in as you with the Continue with Google button.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/console.anthropic.com/login_wi
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.anthropic.com/login_with_google

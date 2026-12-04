@@ -1,11 +1,15 @@
 # Get Cultura product
 
-Automatically get Cultura product on cultura.com. Read one cultura.com product by its link or product id.
+Automatically get Cultura product on cultura.com. Get the details of one Cultura product.
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product link or id. No account is needed.
 
 ## Run it
 

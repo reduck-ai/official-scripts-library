@@ -1,11 +1,15 @@
 # List Claude invoices
 
-Automatically list Claude invoices on claude.ai. List the Claude (claude.ai) plan invoices of the organization currently open in this browser, as its billing settings show them, newest first. To get another organization's invoices, switch to it in claude.ai, then run this again. Each invoice comes with its number, date, total and total before tax (in the currency's smallest unit, so 10800 means 108.00 EUR), currency, status, seats, payment status and a link to its PDF. When the open organization gives you no billing access, the result lists it in skipped with no invoices. complete is false when claude.ai says the organization has older invoices than its billing page shows; those are not returned. The run fails when the browser is not signed in to claude.ai, or when org_uuid is given and a different organization is open. To save a PDF, pass its link to the Stripe invoice PDF download script.
+Automatically list Claude invoices on claude.ai. List the plan invoices of the Claude organization open in your browser, newest first, with a PDF link for each.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/list_invoices`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect invoices for accounting. Each invoice has its number, date, total, currency, status and seats. Amounts are in the smallest unit of the currency, so 10800 means 108.00. For another organization, switch to it in claude.ai and run it again. It needs a browser signed in to claude.ai.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns skipped, complete, invoices.
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/list_invoices, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/list_invoices

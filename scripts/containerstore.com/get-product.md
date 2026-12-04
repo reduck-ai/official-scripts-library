@@ -1,11 +1,15 @@
 # Get Container Store product
 
-Automatically get Container Store product on containerstore.com. Get one product of The Container Store (containerstore.com, US) by its id or link: name, brand, category, price and list price, description, images, its options (color, size and others) and every variant with its options, price in USD, dimensions and shipping status. An id that the site does not have gives an error that says so.
+Automatically get Container Store product on containerstore.com. Get the details of one Container Store product: price, options and every variant with size and shipping status.
 
 - Site: containerstore.com
 - Address: `reduck/containerstore.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product on containerstore.com from its id or link. You get the name, brand, category, price and list price, description, images, and each variant with its price in US dollars, dimensions and shipping status. An unknown id gives an error. No account is needed.
 
 ## Run it
 

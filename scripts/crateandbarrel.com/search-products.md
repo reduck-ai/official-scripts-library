@@ -1,11 +1,15 @@
 # Search Crate & Barrel products
 
-Automatically search Crate & Barrel products on crateandbarrel.com. Search the Crate & Barrel catalogue (crateandbarrel.com, US) for a query and return one page of products (100 a page, in the site's order): id, name, link, price, regular price, rating, review count, image and color variants, with the total number of results.
+Automatically search Crate & Barrel products on crateandbarrel.com. Search the Crate & Barrel US catalogue and get products with prices, ratings and color options.
 
 - Site: crateandbarrel.com
 - Address: `reduck/crateandbarrel.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare furniture and home products on crateandbarrel.com. You get one page of 100 products in the site's order, with price, regular price, rating, review count, image and color options. You also get the total number of results. No account is needed.
 
 ## Run it
 

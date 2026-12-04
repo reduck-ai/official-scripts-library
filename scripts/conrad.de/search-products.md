@@ -1,11 +1,15 @@
 # Search Conrad products
 
-Automatically search Conrad products on conrad.de. Search products on Conrad Germany (conrad.de, the German store) by keywords, and get one page of results in the order the site gives for relevance: each product with its Conrad product id, name, link, brand, manufacturer part number, barcode number, image, price and currency (euros), whether the price includes VAT, the offer id and seller of the offer shown, how many other offers there are, availability, and placement (result, sponsored or highlighted). A browser with no account sees the business customer store, so prices are net prices without VAT. A page has up to 90 results: pass page for the next ones. A search with no match, or a page after the last result, gives an empty list. Some words (a brand or a category) send the site to a category page instead: then the list is empty and redirectUrl gives that page.
+Automatically search Conrad products on conrad.de. Search products on Conrad Germany and get one page of results with prices in euros, brand, part number and availability.
 
 - Site: conrad.de
 - Address: `reduck/conrad.de/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find electronic parts and compare offers. Each product has its Conrad id, name, link, brand, manufacturer part number, barcode, price, seller of the offer and availability. A page has up to 90 results. Without an account, the site shows the business store, so prices are without VAT. No account is needed.
 
 ## Run it
 
@@ -24,10 +28,10 @@ npx @reduck-ai/cli@latest run --script reduck/conrad.de/search-products
 
 - `from` (integer | null, required): The position of the first result of this page, from 0.
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `total` (integer | null, required): The number of results Conrad gives for the search.
 - `pageSize` (integer | null, required): The number of results Conrad asked for on this page.
-- `products` (array, required)
 - `redirectUrl` (string | null, required): When Conrad sends this search to a category or brand page instead of results, the link of that page. Then products is empty.
 - `totalIsExact` (boolean | null, required): False when Conrad gives the total as a lower bound (it stops counting at 2000).
 - `correctedQuery` (string | null, required): The words Conrad searched instead, when it corrected the query.
@@ -52,7 +56,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns from, page, query, total, pageSize, products, redirectUrl, totalIsExact, correctedQuery.
+It returns from, page, items, query, total, pageSize, redirectUrl, totalIsExact, correctedQuery.
 
 ### Do I need to be logged in to conrad.de?
 

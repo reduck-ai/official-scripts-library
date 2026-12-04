@@ -1,11 +1,15 @@
 # Twilio Console: list invoices
 
-Automatically list invoices on console.twilio.com. List the signed-in Twilio account's monthly payment receipts, newest first: for each month with payments, its total, currency, each payment (date, amount, tax, status, masked card) and the receipt id to pass to download_invoice. Reads maxMonths calendar months (12 by default) starting with the current month, or with the month given; monthsRead lists every month read, with or without payments. A signed-out browser is reported as such.
+Automatically list invoices on console.twilio.com. Get the monthly payment receipts of your Twilio account, newest first, with totals and each payment.
 
 - Site: console.twilio.com
 - Address: `reduck/console.twilio.com/list_invoices`
-- Updated: 2026-10-29 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Twilio receipts in one place. For each month you get the total, the currency, each payment and the receipt id that the download_invoice script takes. By default it reads the last 12 months. It needs a browser signed in to Twilio.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns receipts, monthsRead, receiptCount.
 
 ### Do I need to be logged in to console.twilio.com?
 
-Yes. It acts as you on console.twilio.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.twilio.com cookies saved by the Reduck extension.
+Yes. It acts as you on console.twilio.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.twilio.com.
 
 ### Does it change anything on console.twilio.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/console.twilio.com/list_invoic
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.twilio.com/list_invoices

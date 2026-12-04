@@ -1,11 +1,15 @@
 # List Conrad cart items
 
-Automatically list Conrad cart items on conrad.de. List the shopping cart of this browser on Conrad Germany (conrad.de, the German store): each line with its line id, Conrad product id, offer id, name, seller, quantity, unit price and line price, plus the item count, the items total (delivery not included), the currency (euros) and whether the prices include VAT. A browser with no account sees the business customer store, so prices are net prices without VAT. Works as a guest, with no account. A browser that never had a cart gives an empty cart.
+Automatically list Conrad cart items on conrad.de. List what is in this browser's Conrad Germany cart, with sellers, quantities and prices.
 
 - Site: conrad.de
 - Address: `reduck/conrad.de/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or go to checkout. You get each line with its product, seller, quantity and prices, plus the item count and the items total without delivery. Without an account the browser sees the business store, so prices are net prices without VAT. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Cloudflare: invite member
 
-Automatically invite member on cloudflare.com. Invite a new member into one Cloudflare account by email, granting an account-wide permission policy for a named role (e.g. "Administrator", "Billing") matched against the account's own role picker. Returns the invited email, role, accountId and pending status.
+Automatically invite member on cloudflare.com. Invite a new member to a Cloudflare account by email, with a role such as Administrator or Billing.
 
 - Site: cloudflare.com
 - Address: `reduck/cloudflare.com/create_user`
-- Updated: 2026-11-19 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to give a teammate access to a Cloudflare account. The role is matched against the roles the account offers, and applies to the whole account. It sends the invitation as you and returns the email, the role and the pending status. It needs a browser signed in to Cloudflare.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns role, email, status, accountId.
 
 ### Do I need to be logged in to cloudflare.com?
 
-Yes. It acts as you on cloudflare.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the cloudflare.com cookies saved by the Reduck extension.
+Yes. It acts as you on cloudflare.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for cloudflare.com.
 
 ### Does it change anything on cloudflare.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/cloudflare.com/create_user, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cloudflare.com/create_user

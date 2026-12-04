@@ -1,11 +1,15 @@
 # Calendly unofficial API: download invoices
 
-Automatically download invoices on calendly.com. List Calendly billing invoices for the signed-in account and download each invoice's PDF into the browser's download directory. Requires an existing Calendly session — run calendly.com/login_with_google first; this script never signs in itself and fails with "Not signed in" otherwise. Returns per invoice date, title, amount, currency, status, invoiceId, chargeId, filename and path (path is null when no PDF was available for that charge). Org admin only.
+Automatically download invoices on calendly.com. Download all your Calendly billing invoices as PDF files, with the date, amount and status of each.
 
 - Site: calendly.com
 - Address: `reduck/calendly.com/download_invoices`
-- Updated: 2026-10-22 (v12)
+- Updated: 2026-12-01 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it for bookkeeping. It saves each invoice PDF in the browser's download folder. When a charge has no PDF, the file path is empty. Only an organization admin can do this. It needs a browser signed in to Calendly, for example with the login_with_google script.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns total, invoices, attempted, downloaded.
 
 ### Do I need to be logged in to calendly.com?
 
-Yes. It acts as you on calendly.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendly.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendly.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendly.com.
 
 ### Does it change anything on calendly.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/calendly.com/download_invoices
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendly.com/download_invoices

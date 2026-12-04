@@ -1,11 +1,15 @@
 # Search Cdiscount products
 
-Automatically search Cdiscount products on cdiscount.com. Search Cdiscount.com by free-text query, with Cdiscount's own sort order and filters (category, brand, price band, seller, delivery, customer rating, condition and the product's attributes). Returns one page of results: the total result and page counts, has_next_page, the filters that apply, the items (sku, offer_id, title, url, price, list_price, rating, review_count, image_url, sponsored, seller, condition, free_shipping and deals such as Black Friday operations with their end time), and the filters the page offers for this search, each value with the id to pass back in filters and its result count. Prices are in euros. A page has about 45 to 65 items, sponsored ones included. Stop paging when has_next_page is false: Cdiscount refuses a page far past the last one, and the run then fails. When few products match, Cdiscount shows loosely related products; a filter id that matches nothing gives an empty items list with total_results 0. Pass a sku to Get Cdiscount product or Get Cdiscount product reviews.
+Automatically search Cdiscount products on cdiscount.com. Search Cdiscount products, with the site's sort orders and filters, one page of results at a time.
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/search-products`
-- Updated: 2026-11-28 (v6)
+- Updated: 2026-12-02 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products on Cdiscount. Each item gives its title, link, price in euros, rating, seller, condition, free shipping and deals. It also lists the filters you can apply, such as brand, price band or seller. A page has about 45 to 65 items, sponsored ones included. Stop when there is no next page. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Le Chat whoami (signed-in account)
 
-Report which Mistral (Le Chat) account this browser is signed in as: email and name. When the browser is signed out of Le Chat, the run fails with a signed-out error asking you to sign in to chat.mistral.ai.
+Check which Mistral Le Chat account this browser is signed in to: email and name.
 
 - Site: chat.mistral.ai
 - Address: `reduck/chat.mistral.ai/whoami`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Le Chat scripts. If the browser is signed out, the run fails and asks you to sign in to chat.mistral.ai.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns name, email, loggedIn.
 
 ### Do I need to be logged in to chat.mistral.ai?
 
-Yes. It acts as you on chat.mistral.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chat.mistral.ai cookies saved by the Reduck extension.
+Yes. It acts as you on chat.mistral.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chat.mistral.ai.
 
 ### Does it change anything on chat.mistral.ai, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/chat.mistral.ai/whoami, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chat.mistral.ai/whoami

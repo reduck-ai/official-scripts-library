@@ -1,11 +1,15 @@
 # Get current Mistral Le Chat user
 
-Automatically get current Mistral Le Chat user on chat.mistral.ai. Report which Mistral (Le Chat) account this browser is signed in as: email and name. When the browser is not signed in to Le Chat, the run fails with a signed-out error that says to sign in, so it can be used to check a session before running other Le Chat scripts.
+Automatically get current Mistral Le Chat user on chat.mistral.ai. Check which Mistral Le Chat account this browser is signed in to: email and name.
 
 - Site: chat.mistral.ai
 - Address: `reduck/chat.mistral.ai/get_current_user`
-- Updated: 2026-11-10 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Le Chat scripts. If the browser is signed out, the run fails and asks you to sign in. It needs a browser signed in to Le Chat.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns name, email, loggedIn.
 
 ### Do I need to be logged in to chat.mistral.ai?
 
-Yes. It acts as you on chat.mistral.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chat.mistral.ai cookies saved by the Reduck extension.
+Yes. It acts as you on chat.mistral.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chat.mistral.ai.
 
 ### Does it change anything on chat.mistral.ai, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/chat.mistral.ai/get_current_us
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chat.mistral.ai/get_current_user

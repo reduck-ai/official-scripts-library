@@ -1,11 +1,15 @@
 # Google Cloud console whoami (signed-in account)
 
-Report which Google account the Google Cloud console is signed in as in this browser: display name and email. Fails with a sign-in error when the browser is not signed in to Google Cloud console.
+Check which Google account the Google Cloud console uses in this browser: name and email.
 
 - Site: console.cloud.google.com
 - Address: `reduck/console.cloud.google.com/whoami`
-- Updated: 2026-11-25 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Google Cloud console scripts. If the browser is signed out, the run fails and asks you to sign in. It reads nothing else from the account.
 
 ## Run it
 

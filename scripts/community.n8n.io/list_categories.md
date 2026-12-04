@@ -1,11 +1,15 @@
 # List n8n Community forum categories
 
-Automatically list n8n Community forum categories on community.n8n.io. List every category of the n8n Community forum (community.n8n.io), subcategories included, in the order the forum shows them. Returns per category its id, name, slug, url, description, parentId (null for a top-level category) and its topic and post counts. Pass a category's id or url to community.n8n.io/get_category_threads to read its threads.
+Automatically list n8n Community forum categories on community.n8n.io. List every category of the n8n Community forum, with its topic and post counts.
 
 - Site: community.n8n.io
 - Address: `reduck/community.n8n.io/list_categories`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find where to read or ask about a topic. Subcategories are included, in the order the forum shows them. Pass a category to community.n8n.io/get_category_threads to read its threads. No account is needed.
 
 ## Run it
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/community.n8n.io/list_categori
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/community.n8n.io/list_categories

@@ -1,11 +1,15 @@
 # List Claude chats
 
-Automatically list Claude chats on claude.ai. List your recent Claude.ai chats (the sidebar's recent list), newest first. Paginate with limit and offset; an offset past the end returns an empty list. Signed out, the run fails and asks you to sign in.
+Automatically list Claude chats on claude.ai. List your recent Claude.ai chats, newest first, as the sidebar shows them.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/list_chats`
-- Updated: 2026-11-05 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a past chat before you read or reuse it. You can read the list page by page. It needs a browser signed in to Claude.ai; signed out, the run fails and asks you to sign in.
 
 ## Run it
 
@@ -40,7 +44,7 @@ Optional: limit, offset.
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -52,6 +56,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/list_chats, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/list_chats

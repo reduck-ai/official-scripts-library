@@ -1,11 +1,15 @@
 # Get current Crunchbase user
 
-Automatically get current Crunchbase user on crunchbase.com. Report which Crunchbase account this browser is signed in as: the account email, first name and last name. When the browser is signed out of Crunchbase, the run fails with a signed-out error asking you to sign in to crunchbase.com.
+Automatically get current Crunchbase user on crunchbase.com. Check which Crunchbase account this browser is signed in to: email, first name and last name.
 
 - Site: crunchbase.com
 - Address: `reduck/crunchbase.com/get_current_user`
-- Updated: 2026-11-26 (v9)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Crunchbase scripts. If the browser is signed out, the run fails and asks you to sign in to crunchbase.com. It needs a browser signed in to Crunchbase.
 
 ## Run it
 

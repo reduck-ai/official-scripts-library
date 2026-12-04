@@ -1,11 +1,15 @@
 # Invite DigitalOcean team member
 
-Automatically invite DigitalOcean team member on cloud.digitalocean.com. Invite (create) a member on the current DigitalOcean team by email and role. Role is free-text matched against the team's basic roles (Owner, Member, Modifier, Biller, Billing Viewer, Resource Viewer) or a custom role name if the team has any. Owner cannot be assigned directly on invite, because DigitalOcean only allows promoting to Owner after the invitee joins as a non-Owner. Returns the invited email and requested role; the member starts as Pending until they accept.
+Automatically invite DigitalOcean team member on cloud.digitalocean.com. Invite a member to your DigitalOcean team by email, with the role you choose.
 
 - Site: cloud.digitalocean.com
 - Address: `reduck/cloud.digitalocean.com/create_user`
-- Updated: 2026-08-26 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to add a person to your team. The role can be a basic team role or a custom role of the team. You cannot invite a person as Owner: DigitalOcean lets you make them Owner only after they join. It sends the invitation as you, and the member stays Pending until they accept. It needs a browser signed in to DigitalOcean.
 
 ## Run it
 
@@ -51,11 +55,11 @@ It returns role, email, invited.
 
 ### Do I need to be logged in to cloud.digitalocean.com?
 
-Yes. It acts as you on cloud.digitalocean.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the cloud.digitalocean.com cookies saved by the Reduck extension.
+Yes. It acts as you on cloud.digitalocean.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for cloud.digitalocean.com.
 
 ### Does it change anything on cloud.digitalocean.com, or only read data?
 
-It makes changes on cloud.digitalocean.com, like sending, posting or booking something.
+It makes changes on cloud.digitalocean.com, like sending, posting, booking or buying something.
 
 ### How do I run it?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/cloud.digitalocean.com/create_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cloud.digitalocean.com/create_user

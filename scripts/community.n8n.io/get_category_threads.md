@@ -1,11 +1,15 @@
 # Get n8n Community forum category threads
 
-Automatically get n8n Community forum category threads on community.n8n.io. List the threads (topics) of one n8n Community forum category (community.n8n.io), one page at a time, with the forum's own sorts: latest, hot, or top over a period, optionally ordered by a column (views, posts, likes, created, activity) and filtered by a tag. A parent category also lists its subcategories' threads, each with its own categoryId. Returns per thread its id, title, url, categoryId, author, last poster, creation and last post dates, post count (the opening post included), views, likes, tags, pinned, closed, archived, whether it has an accepted answer, and the excerpt the forum shows (pinned threads only). Pages hold 30 threads (50 for top); nextPage is null on the last page, and a page past the end returns no threads. Pass a thread's id or url to community.n8n.io/get_thread_messages to read it. An unknown category or tag fails with a clear message: get category ids from community.n8n.io/list_categories.
+Automatically get n8n Community forum category threads on community.n8n.io. List the threads of an n8n Community forum category, with views, likes, replies and dates.
 
 - Site: community.n8n.io
 - Address: `reduck/community.n8n.io/get_category_threads`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Sort as on the forum: latest, hot or top over a period, and filter by tag. Each thread says if it has an accepted answer. Use it to see what n8n users ask about most. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/community.n8n.io/get_category_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/community.n8n.io/get_category_threads

@@ -1,11 +1,15 @@
 # List Cloudflare invoices
 
-Automatically list Cloudflare invoices on cloudflare.com. List Cloudflare invoices across every account visible to the signed-in user, one page (50 entries) per account at a time. Returns per account its name, accountId, invoices (date, type, number, amount, status) and hasNextPage; pass page 2, 3… while an account has more. Accounts with no invoices come back with an empty list. A signed-out browser fails with a signed-out error asking to sign in at dash.cloudflare.com.
+Automatically list Cloudflare invoices on cloudflare.com. Get the invoices of every Cloudflare account you can see, with date, type, number, amount and status.
 
 - Site: cloudflare.com
 - Address: `reduck/cloudflare.com/list_invoices`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Cloudflare invoices in one place. It reads 50 invoices per account at a time; ask for the next page while an account has more. An account with no invoices gives an empty list. It needs a browser signed in to Cloudflare.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns accounts.
 
 ### Do I need to be logged in to cloudflare.com?
 
-Yes. It acts as you on cloudflare.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the cloudflare.com cookies saved by the Reduck extension.
+Yes. It acts as you on cloudflare.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for cloudflare.com.
 
 ### Does it change anything on cloudflare.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/cloudflare.com/list_invoices, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cloudflare.com/list_invoices

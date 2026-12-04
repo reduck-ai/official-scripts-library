@@ -1,11 +1,15 @@
 # Get Conrad product offers
 
-Automatically get Conrad product offers on conrad.de. Get every offer the product page of Conrad Germany (conrad.de, the German store) lists for one product, from its Conrad product id (Bestell-Nr.) or product page link: for each offer the offer id, seller id and name (Conrad or a marketplace seller), price and currency in euros, whether the price includes VAT, condition, availability, stock, promised delivery date, minimum shipping cost and minimum order quantity, plus the offer id in the buy box. A browser with no account sees the business customer store, so prices are net prices without VAT. Pass an offer id to Add a product to the Conrad cart to choose the seller. An id that is not a Conrad product fails with an error that says so.
+Automatically get Conrad product offers on conrad.de. List every seller's offer for one Conrad Germany product, with price, stock and delivery date.
 
 - Site: conrad.de
 - Address: `reduck/conrad.de/get-product-offers`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the Conrad product id or page link. For each offer you get the seller, price in euros, condition, stock, delivery date and shipping cost, and which offer is in the buy box. Without an account the browser sees the business store, so prices are without VAT. Use an offer id to add that seller's offer to the cart.
 
 ## Run it
 

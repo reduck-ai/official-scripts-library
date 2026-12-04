@@ -1,11 +1,15 @@
 # Cursor whoami (signed-in account)
 
-Report which Cursor account this browser is signed in as: the user id, email, name, plan (membership type) and team id. Fails with a signed-out error when no Cursor account is signed in, including an expired session, so it can be used to check a session before running other Cursor scripts.
+Check which Cursor account this browser is signed in to: user id, email, name, plan and team.
 
 - Site: cursor.com
 - Address: `reduck/cursor.com/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Cursor scripts. If no account is signed in, or the session expired, the run fails with a signed-out error. It reads nothing else from the account.
 
 ## Run it
 
@@ -46,7 +50,7 @@ It returns name, email, teamId, userId, evidence, loggedIn, workspace, membershi
 
 ### Do I need to be logged in to cursor.com?
 
-Yes. It acts as you on cursor.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the cursor.com cookies saved by the Reduck extension.
+Yes. It acts as you on cursor.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for cursor.com.
 
 ### Does it change anything on cursor.com, or only read data?
 
@@ -58,6 +62,6 @@ Ask an AI agent connected to Reduck to run reduck/cursor.com/whoami, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cursor.com/whoami

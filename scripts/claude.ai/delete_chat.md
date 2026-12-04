@@ -1,11 +1,15 @@
 # Delete Claude chats
 
-Automatically delete Claude chats on claude.ai. Permanently delete one or more Claude.ai conversations by uuid (from list_chats, search_chats, or ask's conversationId). This cannot be undone: claude.ai has no trash for conversations. dryRun (default true) resolves every uuid and reports the exact conversation names that would be deleted, without deleting anything; set it to false to actually delete. A wrong or already-deleted uuid is reported as not existing and nothing is done to it, and each deletion is confirmed by reading the conversation again and finding it gone. Conversations are addressed by uuid, not title, because titles are generated and often repeat. Fails as signed out when there is no Claude.ai session.
+Automatically delete Claude chats on claude.ai. Permanently delete one or more of your Claude.ai conversations.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/delete_chat`
-- Updated: 2026-11-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the conversation ids from the list or search scripts. By default it runs as a dry run: it shows the names of the conversations it would delete and deletes nothing. When you turn the dry run off, it deletes them as you, and this cannot be undone. It needs a browser signed in to Claude.ai.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns dryRun, results.
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/delete_chat, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/delete_chat

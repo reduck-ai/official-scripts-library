@@ -1,11 +1,15 @@
 # Check Claude.ai session
 
-Automatically check Claude.ai session on claude.ai. Report whether the browser is signed in to Claude.ai, and as which account. Returns connected (true or false) and account (the sign-in email, or null when signed out). A signed-out browser is a normal answer, not an error, so this can be used as the session check that runs before another Claude.ai script.
+Automatically check Claude.ai session on claude.ai. Check if this browser is signed in to Claude.ai, and with which email.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/check_session`
-- Updated: 2026-11-18 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Claude.ai scripts. A signed-out browser is a normal answer, not an error. It reads nothing else from the account.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns account, connected.
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/check_session, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/check_session

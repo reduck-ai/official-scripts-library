@@ -1,11 +1,15 @@
 # Get Crate & Barrel product
 
-Automatically get Crate & Barrel product on crateandbarrel.com. Read one Crate & Barrel product (crateandbarrel.com, US) from its id or link: name, price, regular price, currency, stock status and delivery message, rating, review count, images, brand, category, description, and its variants (color, size) with the id of each.
+Automatically get Crate & Barrel product on crateandbarrel.com. Get a Crate & Barrel product: price, stock, delivery message, rating, images and its color and size variants.
 
 - Site: crateandbarrel.com
 - Address: `reduck/crateandbarrel.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price or stock of a product on the US store. Give it the product id or link. Each variant comes with its own id. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Add Carrefour product to cart
 
-Automatically add Carrefour product to cart on carrefour.fr. Add a Carrefour.fr product to this browser's cart from its barcode number or product link, with an optional offer id (Carrefour's or a marketplace seller's, from List Carrefour product offers) and a quantity from 1 to 10, and return the cart afterwards. Without an offer id, the offer the product page shows first is added. Works as a guest. Nothing is paid or ordered. An unknown product, an unknown or unavailable offer, or a quantity above the offer's limit fails with an error.
+Automatically add Carrefour product to cart on carrefour.fr. Add a Carrefour.fr product to the cart, and see the cart afterwards.
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the barcode number or the product link, and a quantity from 1 to 10. You can choose a specific seller's offer. It works without an account, and nothing is paid or ordered.
 
 ## Run it
 

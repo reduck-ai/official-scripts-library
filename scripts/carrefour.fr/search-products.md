@@ -1,11 +1,15 @@
 # Search Carrefour products
 
-Automatically search Carrefour products on carrefour.fr. Search Carrefour.fr by free-text query, one page of 30 at a time: total results and pages, has_next_page, and for each product its barcode number, title, brand, link, price in euros and unit price, availability, category, image, whether Carrefour or a marketplace seller sells it, and how many other offers it has. A page past the last returns an empty list. Pass the barcode number to Get Carrefour product.
+Automatically search Carrefour products on carrefour.fr. Search Carrefour.fr products, and get the price, unit price, availability and seller of each result.
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get 30 products per page. Use it to compare products or follow prices. To get more on a product, pass its barcode number to the Get Carrefour product script. Prices are in euros. No account is needed.
 
 ## Run it
 

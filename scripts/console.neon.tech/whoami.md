@@ -1,11 +1,15 @@
 # Neon console whoami (signed-in account)
 
-Report which Neon console account this browser is signed in as: email, first name and last name. When the browser is signed out of the Neon console, the run fails with a signed-out error asking you to sign in to console.neon.tech.
+Check which Neon console account this browser is signed in to: email, first name and last name.
 
 - Site: console.neon.tech
 - Address: `reduck/console.neon.tech/whoami`
-- Updated: 2026-10-28 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Neon scripts. If the browser is signed out, the run fails and asks you to sign in to console.neon.tech.
 
 ## Run it
 
@@ -42,7 +46,7 @@ It returns email, lastName, loggedIn, firstName.
 
 ### Do I need to be logged in to console.neon.tech?
 
-Yes. It acts as you on console.neon.tech: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.neon.tech cookies saved by the Reduck extension.
+Yes. It acts as you on console.neon.tech: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.neon.tech.
 
 ### Does it change anything on console.neon.tech, or only read data?
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/console.neon.tech/whoami, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.neon.tech/whoami

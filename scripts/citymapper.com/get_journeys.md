@@ -1,11 +1,15 @@
 # Get journeys (Citymapper)
 
-Automatically get journeys (Citymapper) on citymapper.com. Public-transport journey options between two lat/lng points on citymapper.com, optionally for a given departure (departAt) or arrival (arriveBy) local time. Returns Citymapper's suggested journeys (duration, price, leave/arrive times, legs with mode and line) plus walk and cycle durations. No login needed. Works worldwide — Citymapper auto-detects the region from the coordinates; pass regionId only to force a specific one.
+Automatically get journeys (Citymapper) on citymapper.com. Get public transport journeys between two points from Citymapper, with duration, price and lines.
 
 - Site: citymapper.com
 - Address: `reduck/citymapper.com/get_journeys`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+You can set a departure or arrival time. You also get walking and cycling times. It works worldwide. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/citymapper.com/get_journeys, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/citymapper.com/get_journeys

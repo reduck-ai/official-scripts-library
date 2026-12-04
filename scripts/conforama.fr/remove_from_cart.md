@@ -1,11 +1,15 @@
 # Remove product from Conforama cart
 
-Automatically remove product from Conforama cart on conforama.fr. Remove a product from the Conforama cart of this browser by its product id or product page link, whatever its quantity, and return what is left in the cart: each line with its product id, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. When the same product is in the cart from several sellers, pass the offer id to pick the line. Works as a guest, with no account.
+Automatically remove product from Conforama cart on conforama.fr. Remove a product from your Conforama cart, whatever its quantity, and get what is left in euros.
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id or page link. If several sellers sell it in your cart, give the offer id to pick the line. If the product is not in the cart, the cart does not change and the result says so. It removes the product from the cart of this browser. No account is needed.
 
 ## Run it
 

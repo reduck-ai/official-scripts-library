@@ -1,11 +1,15 @@
 # Log in to Claude.ai by email magic link
 
-Authenticate to claude.ai by email magic link, with no cookie injection: requests the link, reads it from Gmail in the same browser, and lands signed in. Requires an active Google session for that inbox. Returns {authenticated, method: existing|magic_link, email, orgs}. Chain it before other claude.ai scripts, e.g. list_invoices.
+Sign in to claude.ai with an email magic link that the script reads from Gmail.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/login`
-- Updated: 2026-10-23 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other claude.ai scripts, for example the script that lists invoices. It asks claude.ai for a sign-in link, opens that link from Gmail in the same browser and returns the email and organizations of the account. If the browser is already signed in, it says so. It needs a browser signed in to the Gmail inbox of that email.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/login, or run it fro
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/login

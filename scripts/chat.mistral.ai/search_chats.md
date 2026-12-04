@@ -1,11 +1,15 @@
 # Search Le Chat conversations
 
-Automatically search Le Chat conversations on chat.mistral.ai. Search the text of all your Le Chat conversations. Returns each matching message with its conversation id and title, role, time and an excerpt with the matched words in bold. Pass nextCursor back as cursor for more.
+Automatically search Le Chat conversations on chat.mistral.ai. Search the text of all your Le Chat conversations and get each message that matches.
 
 - Site: chat.mistral.ai
 - Address: `reduck/chat.mistral.ai/search_chats`
-- Updated: 2026-11-09 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find an old answer in your Mistral Le Chat history. For each match you get the conversation id and title, the role, the time and an excerpt with the matched words in bold. To get more results, pass back the cursor of the last answer. It needs a browser signed in to Le Chat.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns items, nextCursor.
 
 ### Do I need to be logged in to chat.mistral.ai?
 
-Yes. It acts as you on chat.mistral.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chat.mistral.ai cookies saved by the Reduck extension.
+Yes. It acts as you on chat.mistral.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chat.mistral.ai.
 
 ### Does it change anything on chat.mistral.ai, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/chat.mistral.ai/search_chats, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chat.mistral.ai/search_chats

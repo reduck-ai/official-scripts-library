@@ -1,11 +1,15 @@
 # Get Cdiscount product reviews
 
-Automatically get Cdiscount product reviews on cdiscount.com. Fetch the customer reviews of one Cdiscount.com product by its sku (from Search Cdiscount products), 10 at a time, with Cdiscount's own sort orders and a star filter. Returns the product's rating summary (average, review count, number of ratings per star, recommendations, average per criterion such as value for money) and each review's id, rating, title, text, date, reviewer name, helpful and unhelpful votes, source, criterion scores and images. source tells where the review comes from: Native (written on Cdiscount), Syndicated (copied from the brand's site, named in source_name) or Family (written for another variant, named in source_name). Pass page to read further; has_next_page is false on the last page. A product with no reviews gives an empty list. An unknown sku fails with an error that says so.
+Automatically get Cdiscount product reviews on cdiscount.com. Read the customer reviews of one Cdiscount product, 10 at a time, with its rating summary.
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what buyers say before you buy. You can sort the reviews and filter them by stars. Each review shows its rating, text, date and where it comes from, for example copied from the brand's site. No account is needed.
 
 ## Run it
 

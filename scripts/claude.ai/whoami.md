@@ -1,11 +1,15 @@
 # Who am I on Claude.ai
 
-Report which Claude.ai account the browser is signed in as: id (the sign-in email, the identifier a connector for this host is labelled with), full name and display name (the name in the sidebar's bottom-left corner), the account uuid, plus every organisation it belongs to with the role held there and the subscription plan (free, pro, max, team, enterprise). Throws when signed out. Use it before any other claude.ai script to confirm the session, or to pick the organisation uuid another script needs.
+Check which Claude.ai account this browser is signed in to, with its organizations, roles and plans.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/whoami`
-- Updated: 2026-11-18 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other claude.ai scripts to confirm the session, or to get the organization id another script needs. You get the sign-in email, full name, display name, the account id, and each organization with your role and its plan (free, pro, max, team or enterprise). If the browser is signed out, the run fails. It needs a browser signed in to Claude.ai.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns id, name, orgs, uuid, email, userId, loggedIn, full_name, workspace, 
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/whoami

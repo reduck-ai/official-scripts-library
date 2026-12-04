@@ -1,11 +1,15 @@
 # List Chollometro hot deals
 
-Automatically list Chollometro hot deals on chollometro.com. List the deals on the rising (hot) tab of Chollometro (Spain's deal community), one page of 30 at a time, in the order the site shows them. Each deal has its id, link, title, type (deal or voucher), temperature (the community vote), price and previous price in euros, discount, shipping, voucher code, merchant, category, image, who posted it, comment count, dates, and whether it is expired or local. Pass the id or link to Get Chollometro deal for the full description. A page past the last one returns an empty list.
+Automatically list Chollometro hot deals on chollometro.com. Get the rising deals on Chollometro, 30 a page, with prices in euros, temperature, merchant and voucher codes.
 
 - Site: chollometro.com
 - Address: `reduck/chollometro.com/list_hot_deals`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the deals that are getting popular in Spain. Deals come in the order the site shows them. Pass a deal's id or link to Get Chollometro deal for the full description. A page after the last one gives an empty list. No account is needed.
 
 ## Run it
 

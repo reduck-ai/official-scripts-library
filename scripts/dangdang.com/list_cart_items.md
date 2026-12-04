@@ -1,11 +1,15 @@
 # List Dangdang cart items
 
-Automatically list Dangdang cart items on dangdang.com. List the items in the shopping cart of this browser on the Dangdang Chinese store (dangdang.com): the item count, the items total in yuan (delivery not included), the currency, and each line with its line id, product id, offer id (always null: Dangdang has one seller for each product), name, seller, quantity, unit price and line price. Works as a guest, with no account: the cart lives in the browser, so a new browser has an empty cart. An empty cart returns an empty list. Use a managed browser in China (country CN): other places can get a slide verification.
+Automatically list Dangdang cart items on dangdang.com. List the items in the Dangdang cart of this browser, with quantity, price and the total in yuan.
 
 - Site: dangdang.com
 - Address: `reduck/dangdang.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy on the Chinese store. The total does not include delivery. The cart lives in the browser, so a new browser has an empty cart. It works best from a managed browser in China. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get Coolblue product
 
-Automatically get Coolblue product on coolblue.nl. Get one product of Coolblue Netherlands (coolblue.nl) by its product number or product link. Returns the title, brand, price and the reference price before the reduction in euros, availability, the review score out of 10 as Coolblue gives it, the review count, the count of reviews for each number of stars and the score for each aspect, the images, the description, pros and cons, highlights, what is in the box, the specifications in their groups, the manufacturer code, the category path, the price of the second-chance (refurbished) offer, Coolblue's choice and the manual link. Texts are in Dutch. An unknown product number fails with an error that says so.
+Automatically get Coolblue product on coolblue.nl. Get the full details of one Coolblue Netherlands product: price, reviews, specifications, pros and cons.
 
 - Site: coolblue.nl
 - Address: `reduck/coolblue.nl/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check one product on coolblue.nl before you buy. You get the price and the price before the reduction, availability, review scores, images, description, pros and cons, what is in the box and the full specifications. It also gives the price of the refurbished offer when there is one. Texts are in Dutch. No account is needed.
 
 ## Run it
 

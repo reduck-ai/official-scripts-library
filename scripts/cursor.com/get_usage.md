@@ -1,11 +1,15 @@
 # Cursor — get usage
 
-Automatically get usage on cursor.com. Read the signed-in Cursor account's usage for the current billing cycle: cycle start and end, plan name and price, membership type, percent of included usage used (total, Auto model, API/named models), included usage used / limit / remaining with its breakdown, on-demand (usage-based) spending, and team on-demand usage for team plans. Read-only; signed out is a clear error.
+Automatically get usage on cursor.com. Get the usage of your Cursor account for the current billing cycle, with your plan and on-demand spending.
 
 - Site: cursor.com
 - Address: `reduck/cursor.com/get_usage`
-- Updated: 2026-11-04 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check how much of your included usage is left before the cycle ends. You get the cycle dates, the plan and its price, the percent used in total and per model type, and on-demand spending, also for the team on team plans. It only reads data. It needs a browser signed in to Cursor.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns included, onDemand, planName, planPrice, teamUsage, isUnlimited, perc
 
 ### Do I need to be logged in to cursor.com?
 
-Yes. It acts as you on cursor.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the cursor.com cookies saved by the Reduck extension.
+Yes. It acts as you on cursor.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for cursor.com.
 
 ### Does it change anything on cursor.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/cursor.com/get_usage, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cursor.com/get_usage

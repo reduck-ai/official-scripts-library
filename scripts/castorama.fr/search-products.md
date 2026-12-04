@@ -1,11 +1,15 @@
 # Search Castorama products
 
-Automatically search Castorama products on castorama.fr. Search castorama.fr by free-text query, with the site's own sort orders and filters (brand, type, seller, delivery option, price band, rating and the product attributes of the category). Returns one page of about 48 results: total result count, current page and has_next_page, the items (product id, name, link, price and struck-through list price in euros, rating, review count, seller, availability, image) and the filters and sort orders the page offers, each with the value to pass back. Prices are those shown to this browser, which can depend on the store or postcode chosen on the site. A search that matches a category opens that category's product list. Stop paging when has_next_page is false. Pass a product id or link to Get Castorama product.
+Automatically search Castorama products on castorama.fr. Search Castorama by keyword and get one page of about 48 products with price in euros, rating, seller and availability.
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare DIY and home products on castorama.fr. You can use the site's sort orders and filters, and the answer gives the filters the page offers. Prices can depend on the store or postcode chosen on the site. A search that matches a category opens that category's list. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Add a product to the Conrad cart
 
-Automatically add a product to the Conrad cart on conrad.de. Add a product of Conrad Germany (conrad.de, the German store) to the shopping cart of this browser, from its Conrad product id (Bestell-Nr.) or product page link, with a quantity, as the product page's add button does. By default it adds the offer in the buy box; pass an offer id from Get Conrad product offers to choose another seller. Returns the product id, the offer id and name added, the units added, and the cart after the add: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price, the item count, the items total, the currency (euros) and whether the prices include VAT. Works as a guest, with no account: lines already in the cart stay. Nothing is ordered or paid. An unknown product, an offer id the product does not have, or an add the site refuses fails with an error that says so.
+Automatically add a product to the Conrad cart on conrad.de. Add a product of Conrad Germany to your cart and get the cart back, with prices in euros.
 
 - Site: conrad.de
 - Address: `reduck/conrad.de/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the Conrad product id or page link and a quantity. It adds the offer in the buy box, or the seller's offer you choose with the Get Conrad product offers script. You get each cart line with its seller and price, and whether the prices include VAT. Lines already in the cart stay. Nothing is ordered or paid. No account is needed.
 
 ## Run it
 

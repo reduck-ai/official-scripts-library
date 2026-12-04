@@ -1,11 +1,15 @@
 # Remove team member (Claude.ai)
 
-Automatically remove team member (Claude.ai) on claude.ai. Remove a member from a Claude.ai Team or organisation by email, with built-in verification. Records the member list before and after and returns removed / verified / collateralLoss, giving you proof the right person was removed and nobody else was affected. The removal is guarded: it proceeds only once the confirmation step names the target email. dryRun (default true) walks up to the confirmation and cancels without removing — set it false to remove for real. Requires being signed in to claude.ai as an organisation owner or admin. Works with the interface in French or English, and reads the current members page, so it suits teams that fit on one page.
+Automatically remove team member (Claude.ai) on claude.ai. Remove a member from a Claude.ai Team or organisation by email, with proof of who was removed.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/delete_user`
-- Updated: 2026-11-02 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it when someone leaves your team. It reads the member list before and after, so you can check that the right person is gone and nobody else. By default it is a dry run that stops at the confirmation: set dry run to false to remove for real. It reads one page of members, so it suits small teams. It needs a browser signed in to claude.ai as an owner or admin.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns gate, after, email, found, before, dryRun, removed, verified, collate
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/delete_user, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/delete_user

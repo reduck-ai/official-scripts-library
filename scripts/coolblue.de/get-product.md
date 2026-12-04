@@ -1,0 +1,95 @@
+# Get Coolblue Germany product
+
+Automatically get Coolblue Germany product on coolblue.de. Get the full details of one Coolblue Germany product: price, score, specifications, pros and cons.
+
+- Site: coolblue.de
+- Address: `reduck/coolblue.de/get-product`
+- Updated: 2026-12-02 (v3)
+- Author: Reduck AI (reduck)
+
+## About
+
+Give it a product number or link. You also get what is in the box, the second-chance price and the manual link. Texts are in German. An unknown product gives an error. No account is needed.
+
+## Run it
+
+Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/coolblue.de/get-product`, or run it from a terminal:
+
+```bash
+npx @reduck-ai/cli@latest run --script reduck/coolblue.de/get-product
+```
+
+## Input
+
+- `product` (string, required): Coolblue product number (the product_id of Search Coolblue Germany products) or a coolblue.de product link, e.g. https://www.coolblue.de/produkt/920184/bluebuilt-hdmi-2-1-kabel-1-5-meter-90-adapter.html.
+
+## Output
+
+- `url` (string | null, required)
+- `title` (string | null, required)
+- `requested` (string, required)
+- `product_id` (string, required)
+- `cons` (array, optional)
+- `pros` (array, optional)
+- `brand` (string | null, optional)
+- `price` (number | null, optional): Price in euros, VAT included.
+- `images` (array, optional)
+- `rating` (number | null, optional): Average review score out of 10; null with no review.
+- `currency` (string | null, optional)
+- `breadcrumb` (array, optional)
+- `highlights` (array, optional)
+- `list_price` (number | null, optional)
+- `manual_url` (string | null, optional)
+- `description` (string | null, optional)
+- `availability` (string | null, optional): Availability as Coolblue codes it, e.g. OnStock.
+- `product_type` (string | null, optional)
+- `review_count` (integer | null, optional)
+- `aspect_ratings` (array, optional)
+- `specifications` (array, optional)
+- `included_in_box` (array, optional)
+- `list_price_type` (string | null, optional)
+- `coolblues_choice` (string | null, optional)
+- `manufacturer_code` (string | null, optional)
+- `rating_distribution` (array, optional)
+- `second_chance_price` (number | null, optional)
+- `expected_release_date` (string | null, optional)
+
+## FAQ
+
+### What does "Get Coolblue Germany product" do?
+
+Get one product of Coolblue Germany (coolblue.de) by its product number or product link. Returns the title, brand, price and the reference price before the reduction in euros, availability, the review score out of 10 as Coolblue gives it, the review count, the count of reviews for each number of stars and the score for each aspect, the images, the description, pros and cons, highlights, what is in the box, the specifications in their groups, the manufacturer code, the category path, the price of the second-chance offer, Coolblue's choice and the manual link. Texts are in German. An unknown product number fails with an error that says so.
+
+### How do I automatically get Coolblue Germany product on coolblue.de?
+
+Ask an AI agent connected to Reduck to run reduck/coolblue.de/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/coolblue.de/get-product
+
+### Is there a coolblue.de API to get Coolblue Germany product?
+
+You do not need one. "Get Coolblue Germany product" drives the real coolblue.de pages in a browser, so it works whether or not coolblue.de offers an API for this.
+
+### What information do I need to provide?
+
+Required: product.
+
+### What does it return?
+
+It returns url, cons, pros, brand, price, title, images, rating, currency, requested, breadcrumb, highlights, list_price, manual_url, product_id, description, availability, product_type, review_count, aspect_ratings, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, rating_distribution, second_chance_price, expected_release_date.
+
+### Do I need to be logged in to coolblue.de?
+
+No. It only uses pages of coolblue.de that are reachable without signing in.
+
+### Does it change anything on coolblue.de, or only read data?
+
+It only reads. It looks things up on coolblue.de and changes nothing there.
+
+### How do I run it?
+
+Ask an AI agent connected to Reduck to run reduck/coolblue.de/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/coolblue.de/get-product
+
+### Who maintains it?
+
+It is one of Reduck's official scripts.
+
+Source: https://reduck.ai/explore/scripts/reduck/coolblue.de/get-product

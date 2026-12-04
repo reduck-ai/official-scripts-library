@@ -1,11 +1,15 @@
 # List Neon organization members and roles
 
-Automatically list Neon organization members and roles on console.neon.tech. Lists the members and pending invites of the Neon organization the console opens for the signed-in account, with role, status, join or invite date and whether MFA is on.
+Automatically list Neon organization members and roles on console.neon.tech. List the members and pending invites of your Neon organization, with roles and MFA status.
 
 - Site: console.neon.tech
 - Address: `reduck/console.neon.tech/list_users_and_roles`
-- Updated: 2026-11-03 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review who has access to your Neon databases. For each person you get the role, status, join or invite date and whether MFA is on. It reads the organization the console opens for your account. It needs a browser signed in to the Neon console.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns org, count, members.
 
 ### Do I need to be logged in to console.neon.tech?
 
-Yes. It acts as you on console.neon.tech: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.neon.tech cookies saved by the Reduck extension.
+Yes. It acts as you on console.neon.tech: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.neon.tech.
 
 ### Does it change anything on console.neon.tech, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/console.neon.tech/list_users_a
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.neon.tech/list_users_and_roles

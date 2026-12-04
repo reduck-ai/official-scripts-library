@@ -1,11 +1,15 @@
 # List Cdiscount cart items
 
-Automatically list Cdiscount cart items on cdiscount.com. List the items in the Cdiscount.com cart: for each line its line id, sku, offer id, name, seller, quantity, unit price and line price, plus the article count and the total in euros. An empty cart returns count 0, total 0 and no lines. Works as a guest: the cart lives with the browser.
+Automatically list Cdiscount cart items on cdiscount.com. List the items in the Cdiscount cart, with seller, quantity, prices and the total in euros.
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or order. Each line gives its ids, name, seller, quantity, unit price and line price. An empty cart gives a count and total of 0. The cart is kept in this browser. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # List Le Chat conversations
 
-Automatically list Le Chat conversations on chat.mistral.ai. List recent Le Chat conversations, newest first.
+Automatically list Le Chat conversations on chat.mistral.ai. List your recent Le Chat conversations on Mistral, newest first.
 
 - Site: chat.mistral.ai
 - Address: `reduck/chat.mistral.ai/list_chats`
-- Updated: 2026-10-26 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a past conversation with Mistral's Le Chat. It only reads the list. It needs a browser signed in to Le Chat.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns items.
 
 ### Do I need to be logged in to chat.mistral.ai?
 
-Yes. It acts as you on chat.mistral.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chat.mistral.ai cookies saved by the Reduck extension.
+Yes. It acts as you on chat.mistral.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chat.mistral.ai.
 
 ### Does it change anything on chat.mistral.ai, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/chat.mistral.ai/list_chats, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chat.mistral.ai/list_chats

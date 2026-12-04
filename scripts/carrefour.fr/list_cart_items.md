@@ -1,11 +1,15 @@
 # List Carrefour cart items
 
-Automatically list Carrefour cart items on carrefour.fr. List the items in the Carrefour.fr cart of this browser (guest or signed in): grocery, home-delivered and marketplace lines, each with its line id, barcode number, offer id, name, seller, quantity, unit price and line price in euros and its review_hash (pass it to Remove Carrefour product from cart), plus the item count and total. An empty cart returns an empty list.
+Automatically list Carrefour cart items on carrefour.fr. List the items in the Carrefour.fr cart of this browser, with prices in euros.
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It lists grocery, home delivery and marketplace lines. For each line you get the name, seller, quantity, unit price and line price, plus the item count and the total. Use the lines with Remove Carrefour product from cart. It works with or without an account.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Search Currys products
 
-Automatically search Currys products on currys.co.uk. Search Currys (currys.co.uk) by free-text query, with the site's sort orders, page size, a price range and the filters it offers for the list (brand, price ranges, delivery or collection and the product's own attributes). Returns one page of products: product number, title, link, brand, barcode number, price and price before the reduction in pounds sterling, rating, review count, image, delivery and store collection availability, stock status, category path and a flag for paid placements, plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. Currys sends some queries (a category word) to a category page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters. A query with no exact match can return a few products the site finds close to it; a search with no result at all returns an empty list.
+Automatically search Currys products on currys.co.uk. Search Currys in the UK and get one page of products with prices, stock and delivery options.
 
 - Site: currys.co.uk
 - Address: `reduck/currys.co.uk/search-products`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare electronics and appliances. For each product you get its number, title, link, brand, price and earlier price in pounds, rating, delivery and store collection availability, stock status and a flag for paid placements. For some category words the site sends you to a category page, and the answer gives its link. A search with no result returns an empty list. No account is needed.
 
 ## Run it
 

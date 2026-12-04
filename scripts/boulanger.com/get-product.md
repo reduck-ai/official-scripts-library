@@ -4,7 +4,7 @@ Automatically get Boulanger product on boulanger.com. Get the details of one Bou
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-03 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 - `title` (string | null, required)
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
-- `attributes` (array, required): Technical characteristics, in page order.
+- `attributes` (array, required): Technical characteristics, in page order, with the rows the page adds about its services.
 - `breadcrumb` (array, required)
 - `list_price` (number | null, required): Struck-through reference price in euros, null when none is shown.
 - `availability` (string | null, required): schema.org availability the page declares, for example InStock or OutOfStock.
@@ -39,8 +39,8 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 - `review_count` (integer | null, required)
 - `ean` (string | null, optional)
 - `brand` (string | null, optional)
-- `seller` (string | null, optional): boulanger, or the marketplace seller.
-- `offer_id` (string | null, optional)
+- `seller` (string | null, optional): boulanger, or the marketplace seller. Null only for a product with no offer.
+- `offer_id` (string | null, optional): The offer the page shows, the input of Add to cart. Null only for a product with no offer.
 - `condition` (string | null, optional): Condition as Boulanger names it, for example neuf.
 - `image_url` (string | null, optional)
 - `description` (string | null, optional)

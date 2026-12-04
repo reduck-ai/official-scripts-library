@@ -1,11 +1,15 @@
 # List ChatGPT models
 
-Automatically list ChatGPT models on chatgpt.com. List the models ChatGPT offers the signed-in account and the lanes its model picker is built from, plus the account's default model. Each model carries its slug, title and description; each lane carries its id, name, default model, the models it holds and the plan it requires. On a free account the picker itself is not shown and only the free lanes come back, which is what the site offers there. A signed-out browser fails with a signed-out error asking to sign in to chatgpt.com.
+Automatically list ChatGPT models on chatgpt.com. Get the models that ChatGPT offers your account, and your default model.
 
 - Site: chatgpt.com
 - Address: `reduck/chatgpt.com/list_models`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see which models your plan gives you. You get each model's title and description, and the groups of the model picker with the plan each one requires. On a free account, only the free groups come back. It needs a browser signed in to ChatGPT.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns lanes, models, defaultModel.
 
 ### Do I need to be logged in to chatgpt.com?
 
-Yes. It acts as you on chatgpt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chatgpt.com cookies saved by the Reduck extension.
+Yes. It acts as you on chatgpt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chatgpt.com.
 
 ### Does it change anything on chatgpt.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/chatgpt.com/list_models, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chatgpt.com/list_models

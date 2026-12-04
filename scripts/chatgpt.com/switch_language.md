@@ -1,11 +1,15 @@
 # ChatGPT switch display language
 
-Switch the ChatGPT web app's display language via Settings, for a signed-in account. Requires an active session.
+Change the display language of the ChatGPT web app.
 
 - Site: chatgpt.com
 - Address: `reduck/chatgpt.com/switch_language`
-- Updated: 2026-11-23 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+It changes the language in your ChatGPT settings. It needs a browser signed in to ChatGPT.
 
 ## Run it
 
@@ -39,7 +43,7 @@ It returns htmlLang.
 
 ### Do I need to be logged in to chatgpt.com?
 
-Yes. It acts as you on chatgpt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chatgpt.com cookies saved by the Reduck extension.
+Yes. It acts as you on chatgpt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chatgpt.com.
 
 ### Does it change anything on chatgpt.com, or only read data?
 
@@ -51,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/chatgpt.com/switch_language, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chatgpt.com/switch_language

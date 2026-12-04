@@ -1,11 +1,15 @@
 # Canva whoami (signed-in account)
 
-Report which Canva account this browser is signed in as: the user id, email, display name and username. Fails with a signed-out error when the browser is not signed in to Canva.
+Check which Canva account this browser is signed in to: user id, email, display name and username.
 
 - Site: canva.com
 - Address: `reduck/canva.com/whoami`
-- Updated: 2026-11-18 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Canva scripts. If the browser is signed out, the run fails with a signed-out error. It reads nothing else from the account.
 
 ## Run it
 
@@ -45,7 +49,7 @@ It returns name, email, userId, evidence, loggedIn, username, displayName.
 
 ### Do I need to be logged in to canva.com?
 
-Yes. It acts as you on canva.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the canva.com cookies saved by the Reduck extension.
+Yes. It acts as you on canva.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for canva.com.
 
 ### Does it change anything on canva.com, or only read data?
 
@@ -57,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/canva.com/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/canva.com/whoami

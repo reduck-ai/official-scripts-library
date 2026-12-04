@@ -1,11 +1,15 @@
 # Get Castorama product
 
-Automatically get Castorama product on castorama.fr. Fetch one castorama.fr product page by its link or its product id (from Search Castorama products). Returns the name, price and struck-through list price in euros, rating and review count, the seller (Castorama or a partner seller), availability and purchasable flag, delivery and pick-up availability, description, highlights, the technical specifications, the images and the breadcrumb. Prices are those shown to this browser, which can depend on the store or postcode chosen on the site. An unknown id or a link that is not a product page fails with an error that says so.
+Automatically get Castorama product on castorama.fr. Get the full detail of one Castorama product: price, stock, delivery, specifications and images.
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product link or a product id from Search Castorama products. You get the name, the price and the list price in euros, the rating, the seller, availability, delivery and pick-up options, the description and the technical specifications. Prices can change with the store or postcode chosen on the site. No account is needed.
 
 ## Run it
 

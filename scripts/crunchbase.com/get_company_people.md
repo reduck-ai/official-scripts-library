@@ -1,11 +1,15 @@
 # Crunchbase: Get Company People
 
-Automatically get Company People on crunchbase.com. Founders, featured current employees, and board members/advisors for one company from Crunchbase, by permalink, with name, role/title, and Crunchbase profile link.
+Automatically get Company People on crunchbase.com. Get the founders, featured employees and board members of a company on Crunchbase.
 
 - Site: crunchbase.com
 - Address: `reduck/crunchbase.com/get_company_people`
-- Updated: 2026-11-04 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the company's Crunchbase name from its link. For each person you get the name, role and Crunchbase profile link. Use it to find who runs a company before you contact it. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/crunchbase.com/get_company_peo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/crunchbase.com/get_company_people

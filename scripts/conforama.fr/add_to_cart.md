@@ -1,11 +1,15 @@
 # Add Conforama product to cart
 
-Automatically add Conforama product to cart on conforama.fr. Add a Conforama product to the shopping cart from its product id or product page link, with an optional quantity, and return the cart as the site holds it afterwards: each line with its product id, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and total. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product page that does not offer the add button (out of stock, not sold online) fails with an error; a link that is not a Conforama product page fails with an error.
+Automatically add Conforama product to cart on conforama.fr. Add a Conforama product to the cart and get the whole cart back, with prices in euros.
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or link and an optional quantity. It adds the product to the cart of the browser, and lines already in the cart stay. Nothing is paid or ordered. A product that is out of stock or not sold online gives an error. No account is needed.
 
 ## Run it
 

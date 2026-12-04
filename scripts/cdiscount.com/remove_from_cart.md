@@ -1,11 +1,15 @@
 # Remove from Cdiscount cart
 
-Automatically remove from Cdiscount cart on cdiscount.com. Remove a Cdiscount.com product from the cart, whatever its quantity (every line of that sku, or only the line of one offer_id), and return the cart after. A product not in the cart returns removed false and changes nothing. Works as a guest: the cart lives with the browser.
+Automatically remove from Cdiscount cart on cdiscount.com. Remove a product from the Cdiscount cart, whatever its quantity, and get the cart back.
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a Cdiscount cart before checkout. It removes every line of the product, or only the line of one offer. A product that is not in the cart changes nothing. It works on the guest cart of the browser, so no account is needed.
 
 ## Run it
 

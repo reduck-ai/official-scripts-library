@@ -1,11 +1,15 @@
 # Search Claude chats
 
-Automatically search Claude chats on claude.ai. Search all your Claude chats by words in their titles and messages, as Claude's Search box does. Returns up to 25 chats with uuid, title, dates, the excerpt that matched and where the words match. Claude's search also returns related chats, so a result does not always contain the words.
+Automatically search Claude chats on claude.ai. Search all your Claude chats by words in their titles and messages.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/search_chats`
-- Updated: 2026-11-09 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+It works as Claude's Search box does. You get up to 25 chats with title, dates and the part that matched. Claude also returns related chats, so a result does not always contain your words. It needs a browser signed in to Claude.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns results, next_page_token.
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/search_chats, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/search_chats

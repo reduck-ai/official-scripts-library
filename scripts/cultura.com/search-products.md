@@ -1,11 +1,15 @@
 # Search Cultura products
 
-Automatically search Cultura products on cultura.com. Search cultura.com by keyword.
+Automatically search Cultura products on cultura.com. Search the Cultura store by keyword and get the matching products.
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products on cultura.com from a few words. The results come from the site's own search. No account is needed.
 
 ## Run it
 

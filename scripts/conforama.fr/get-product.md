@@ -1,11 +1,15 @@
 # Get Conforama product
 
-Automatically get Conforama product on conforama.fr. Fetch one Conforama.fr product page by its product id (for example 769466) or its page link, both returned by Search Conforama products. Returns name, EAN, price and struck-through list price in euros, eco-participation, availability, condition, rating and review count, the seller, description, images, breadcrumb and the main characteristics. A link that is not a Conforama product page fails with an error that says so.
+Automatically get Conforama product on conforama.fr. Get the details of one Conforama product: price in euros, availability, seller, rating and main characteristics.
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product before you buy, or to compare products. You also get the eco-participation, the condition, the description, the images and the category path. A link that is not a Conforama product page fails with an error. No account is needed.
 
 ## Run it
 

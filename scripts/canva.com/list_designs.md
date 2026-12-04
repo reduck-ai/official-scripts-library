@@ -1,11 +1,15 @@
 # Canva — list designs
 
-Automatically list designs on canva.com. List the designs on the signed-in Canva account's Projects page (most recent first, owned or shared with the account): design id, title, edit link, design type (e.g. Video, LinkedIn post, in the account's interface language), page count and creation date. Read-only. Returns the designs the Projects page loads on first view, not the full archive. Signed out is a clear error, not an empty list.
+Automatically list designs on canva.com. Get the designs on your Canva Projects page, with title, edit link, type, page count and creation date.
 
 - Site: canva.com
 - Address: `reduck/canva.com/list_designs`
-- Updated: 2026-11-04 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a design or to feed its edit link to another tool. It lists designs you own or that are shared with you, most recent first. It gives only the designs the Projects page loads on first view, not the full archive. It reads only. It needs a browser signed in to Canva.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns count, designs.
 
 ### Do I need to be logged in to canva.com?
 
-Yes. It acts as you on canva.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the canva.com cookies saved by the Reduck extension.
+Yes. It acts as you on canva.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for canva.com.
 
 ### Does it change anything on canva.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/canva.com/list_designs, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/canva.com/list_designs

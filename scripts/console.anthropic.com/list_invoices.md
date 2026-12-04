@@ -1,11 +1,15 @@
 # List Anthropic Console invoices
 
-Automatically list Anthropic Console invoices on console.anthropic.com. List your Claude API invoices from the Anthropic Console (platform.claude.com): date, type, invoice number, status, amount and each invoice's Stripe-hosted page, plus the organization id and name. Reads the whole invoice history, following pagination, and works whatever language the Console is in. An organization with no invoices returns an empty list; signed out, it stops with a clear error rather than returning nothing. The Stripe links are re-signed on every load, so use them rather than store them; to download a PDF, feed one to invoice.stripe.com/download_invoice_pdf.
+Automatically list Anthropic Console invoices on console.anthropic.com. List your Claude API invoices from the Anthropic Console, with date, number, status and amount.
 
 - Site: console.anthropic.com
 - Address: `reduck/console.anthropic.com/list_invoices`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Claude API invoices for accounting. It reads the full history. Each invoice comes with a payment page link that changes on each load, so use it at once. To get a PDF, give that link to the invoice.stripe.com download script. It needs a browser signed in to the Anthropic Console.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns count, pages, invoices, organizationId, organizationName.
 
 ### Do I need to be logged in to console.anthropic.com?
 
-Yes. It acts as you on console.anthropic.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.anthropic.com cookies saved by the Reduck extension.
+Yes. It acts as you on console.anthropic.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.anthropic.com.
 
 ### Does it change anything on console.anthropic.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/console.anthropic.com/list_inv
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.anthropic.com/list_invoices

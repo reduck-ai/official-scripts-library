@@ -1,11 +1,15 @@
 # Remove Carrefour product from cart
 
-Automatically remove Carrefour product from cart on carrefour.fr. Remove a product's line from this browser's Carrefour.fr cart by barcode number, whatever its quantity, and return the cart left. Takes the line's review_hash from List Carrefour cart items: when it is missing or the line changed since, nothing is removed and the error gives the line as it is now and its hash. When the product is in the cart from several offers, pass the offer id. A product not in the cart returns removed false.
+Automatically remove Carrefour product from cart on carrefour.fr. Remove a product's line from the Carrefour.fr cart of this browser and get the cart that is left.
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a grocery cart. Give the product's barcode number and the check code from the List Carrefour cart items script. If the line changed since you listed it, nothing is removed and the error shows the line as it is now. A product not in the cart is reported as not removed. No account is needed.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically get Amazon seller profile and feedback on amazon.com. Get the publ
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get-seller`
-- Updated: 2026-11-30 (v11)
+- Updated: 2026-12-03 (v12)
 - Author: Reduck AI (reduck)
 
 ## About

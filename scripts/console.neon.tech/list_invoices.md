@@ -1,11 +1,15 @@
 # List Neon invoices
 
-Automatically list Neon invoices on console.neon.tech. List the signed-in Neon organization's billing invoices. Returns org, total, and invoices (reference, issued, total, status, pdfUrl). Each pdfUrl is a public link to the invoice PDF, so treat it as sensitive. Reads the default organization the console opens on; an account with several organizations sees only that one.
+Automatically list Neon invoices on console.neon.tech. List your Neon organization's billing invoices, with a PDF link for each.
 
 - Site: console.neon.tech
 - Address: `reduck/console.neon.tech/list_invoices`
-- Updated: 2026-10-29 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Neon invoices for your accounting. For each invoice you get the reference, date, total and status. The PDF links are public, so keep them private. It reads only the default organization. It needs a browser signed in to Neon.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns org, total, invoices.
 
 ### Do I need to be logged in to console.neon.tech?
 
-Yes. It acts as you on console.neon.tech: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.neon.tech cookies saved by the Reduck extension.
+Yes. It acts as you on console.neon.tech: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.neon.tech.
 
 ### Does it change anything on console.neon.tech, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/console.neon.tech/list_invoice
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.neon.tech/list_invoices

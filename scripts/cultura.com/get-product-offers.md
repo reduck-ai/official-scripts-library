@@ -1,11 +1,15 @@
 # Get Cultura product offers
 
-Automatically get Cultura product offers on cultura.com. List the offers for one cultura.com product: Cultura's own (when it sells it) and the marketplace sellers', new and used.
+Automatically get Cultura product offers on cultura.com. List all the offers for one Cultura product, from Cultura and from marketplace sellers.
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/get-product-offers`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare sellers and prices before you buy. You get the offers of Cultura, when it sells the product, and of marketplace sellers, new and used. No account is needed.
 
 ## Run it
 

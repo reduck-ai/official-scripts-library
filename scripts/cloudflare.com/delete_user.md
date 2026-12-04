@@ -1,11 +1,15 @@
 # Cloudflare: remove member
 
-Automatically remove member on cloudflare.com. Remove a member from one Cloudflare account by email (any letter case). Returns the removed email, accountId and status. Fails with a clear message when the email is not a member, is the signed-in user, or the account is not reachable.
+Automatically remove member on cloudflare.com. Remove a member from a Cloudflare account by email.
 
 - Site: cloudflare.com
 - Address: `reduck/cloudflare.com/delete_user`
-- Updated: 2026-11-19 (v13)
+- Updated: 2026-11-30 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to take away a person's access, for example when they leave the team. It fails with a clear message when the email is not a member, is your own account, or the account is not reachable. It removes the member as you. It needs a browser signed in to Cloudflare.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns email, status, accountId.
 
 ### Do I need to be logged in to cloudflare.com?
 
-Yes. It acts as you on cloudflare.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the cloudflare.com cookies saved by the Reduck extension.
+Yes. It acts as you on cloudflare.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for cloudflare.com.
 
 ### Does it change anything on cloudflare.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/cloudflare.com/delete_user, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/cloudflare.com/delete_user

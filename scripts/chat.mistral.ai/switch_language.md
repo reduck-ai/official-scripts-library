@@ -1,11 +1,15 @@
 # Switch Le Chat display language
 
-Automatically switch Le Chat display language on chat.mistral.ai. Change the signed-in Le Chat account's display language (Préférences), by its own native name (e.g. "English", "Français", "Deutsch", "Español", "Italiano"). Applies immediately, account-wide, and works starting from any current UI language.
+Automatically switch Le Chat display language on chat.mistral.ai. Change the display language of your Mistral Le Chat account.
 
 - Site: chat.mistral.ai
 - Address: `reduck/chat.mistral.ai/switch_language`
-- Updated: 2026-11-23 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the language by its own name, for example English, Français or Deutsch. The change applies at once, on the whole account, from any current language. It changes the setting as you. It needs a browser signed in to Le Chat.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns changed, newLanguage, languageCode, previousLanguage.
 
 ### Do I need to be logged in to chat.mistral.ai?
 
-Yes. It acts as you on chat.mistral.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chat.mistral.ai cookies saved by the Reduck extension.
+Yes. It acts as you on chat.mistral.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chat.mistral.ai.
 
 ### Does it change anything on chat.mistral.ai, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/chat.mistral.ai/switch_languag
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chat.mistral.ai/switch_language

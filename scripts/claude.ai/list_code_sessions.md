@@ -1,11 +1,15 @@
 # List Claude Code sessions
 
-Automatically list Claude Code sessions on claude.ai. List your Claude Code web sessions (the Recents list in the /code sidebar), newest first. Each entry carries the session id used by get_code_session, its full title, and the live status the sidebar dot reports (e.g. Running, Needs input) when it shows one. An account with no sessions yet returns an empty list. Claude Code sessions are not part of /recents ("Chats and tasks") — that page's Cowork filter is a different feature — so this sidebar list is the surface that has them.
+Automatically list Claude Code sessions on claude.ai. List your Claude Code web sessions, newest first, with their title and live status.
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/list_code_sessions`
-- Updated: 2026-11-04 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a session and open it with the get_code_session script. Each entry has its id, its full title and a status such as Running or Needs input, when there is one. An account with no sessions returns an empty list. It needs a browser signed in to Claude.
 
 ## Run it
 
@@ -39,7 +43,7 @@ Optional: limit.
 
 ### Do I need to be logged in to claude.ai?
 
-Yes. It acts as you on claude.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the claude.ai cookies saved by the Reduck extension.
+Yes. It acts as you on claude.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for claude.ai.
 
 ### Does it change anything on claude.ai, or only read data?
 
@@ -51,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/claude.ai/list_code_sessions, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/claude.ai/list_code_sessions

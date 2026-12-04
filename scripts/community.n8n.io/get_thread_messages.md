@@ -1,11 +1,15 @@
 # Get n8n Community forum thread messages
 
-Automatically get n8n Community forum thread messages on community.n8n.io. Read one n8n Community forum thread (community.n8n.io) by its id or url: the thread's title, category, tags, author, dates, views, likes, post count, closed and archived state and accepted answer, and its messages (posts) in thread order, 20 per page. Each message has its post number, url, author username and display name, creation and edit dates, the post it replies to, its like count, whether it is the accepted answer, and its text as Markdown (code blocks, links, images and quotes kept). Moderator actions (a thread closed, pinned, moved) are messages with an `action` code and no text. Pass `page` to read further: nextPage is null on the last page, and a page past the end returns no messages. A thread that does not exist, or is private or deleted, fails with a clear message.
+Automatically get n8n Community forum thread messages on community.n8n.io. Read a thread of the n8n Community forum, with its posts, likes and accepted answer.
 
 - Site: community.n8n.io
 - Address: `reduck/community.n8n.io/get_thread_messages`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the thread's link or id. You get the posts in order, 20 per page, with their text as Markdown, code included. Use it to find how others solved an n8n problem. No account is needed.
 
 ## Run it
 
@@ -77,6 +81,6 @@ Ask an AI agent connected to Reduck to run reduck/community.n8n.io/get_thread_me
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/community.n8n.io/get_thread_messages

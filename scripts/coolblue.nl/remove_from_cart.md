@@ -1,11 +1,15 @@
 # Remove from Coolblue cart
 
-Automatically remove from Coolblue cart on coolblue.nl. Remove a product from the Coolblue Netherlands (coolblue.nl) shopping cart of this browser by its product number or product link, whatever its quantity, and return what is left in the cart: each line with its line id, product number, name, quantity, unit price and line price in euros, plus the item count and total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account. A link that is not a Coolblue product page fails with an error.
+Automatically remove from Coolblue cart on coolblue.nl. Remove a product from this browser's Coolblue Netherlands cart and get what is left in the cart.
 
 - Site: coolblue.nl
 - Address: `reduck/coolblue.nl/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product number or link. It removes the product whatever its quantity. A product that is not in the cart is reported as not removed, and the cart does not change. It works as a guest. No account is needed.
 
 ## Run it
 

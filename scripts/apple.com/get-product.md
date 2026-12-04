@@ -4,7 +4,7 @@ Automatically get Apple Store product on apple.com. Get one Apple Store (US) pro
 
 - Site: apple.com
 - Address: `reduck/apple.com/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-03 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

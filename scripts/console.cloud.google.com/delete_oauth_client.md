@@ -1,11 +1,15 @@
 # Delete OAuth client
 
-Automatically delete OAuth client on console.cloud.google.com. Delete an OAuth 2.0 client from the Google Cloud Console (Google Auth Platform) by its client id. Requires being signed in to the Google Cloud Console. Deletion is immediate, but the client can be restored for 30 days from the console's "Restore deleted OAuth clients" page.
+Automatically delete OAuth client on console.cloud.google.com. Delete an OAuth client from the Google Cloud Console, by its client id.
 
 - Site: console.cloud.google.com
 - Address: `reduck/console.cloud.google.com/delete_oauth_client`
-- Updated: 2026-11-02 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to remove an OAuth client that you no longer use. It deletes the client as you, at once. You can restore it for 30 days from the console. It needs a browser signed in to the Google Cloud Console.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns clientId.
 
 ### Do I need to be logged in to console.cloud.google.com?
 
-Yes. It acts as you on console.cloud.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the console.cloud.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on console.cloud.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for console.cloud.google.com.
 
 ### Does it change anything on console.cloud.google.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/console.cloud.google.com/delet
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/console.cloud.google.com/delete_oauth_client

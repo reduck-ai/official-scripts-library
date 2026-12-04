@@ -1,11 +1,15 @@
 # Google Calendar whoami (signed-in account)
 
-Report which Google account Google Calendar is signed in as in this browser: display name and email. When the browser is signed out, it fails with a sign-in error that says to sign in and retry.
+Check which Google account this browser uses for Google Calendar: name and email.
 
 - Site: calendar.google.com
 - Address: `reduck/calendar.google.com/whoami`
-- Updated: 2026-11-02 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Google Calendar scripts. If the browser is signed out, the run fails and asks you to sign in and try again. It reads nothing else from the calendar.
 
 ## Run it
 
@@ -42,7 +46,7 @@ It returns name, email, authuser, loggedIn.
 
 ### Do I need to be logged in to calendar.google.com?
 
-Yes. It acts as you on calendar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendar.google.com.
 
 ### Does it change anything on calendar.google.com, or only read data?
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/calendar.google.com/whoami, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendar.google.com/whoami

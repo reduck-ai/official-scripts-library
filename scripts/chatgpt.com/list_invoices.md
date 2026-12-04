@@ -1,11 +1,15 @@
 # ChatGPT billing: list your ChatGPT subscription invoices
 
-Automatically list your ChatGPT subscription invoices on chatgpt.com. ChatGPT subscription invoices, not the OpenAI API platform. Lists the billing history of the ChatGPT account currently open in this browser, as its Billing page shows it: only that account's invoices, never those of the user's other accounts. To get another account's invoices, switch ChatGPT to that account, then run this again. A Business, Team or Enterprise workspace open in the browser has no personal Billing page, and the run fails saying so. Each invoice comes with its date, amount, currency, payment status, plan and a link to the invoice; the result also names the active account and lists every account the user belongs to. Amounts are in the currency's smallest unit, so 1917 means 19.17 EUR. The Billing page shows the most recent invoices first and this script cannot page further: when ChatGPT says older invoices exist, complete is false and next_cursor holds the cursor ChatGPT gave, but those older invoices are not returned. When the browser is not signed in to ChatGPT, the run fails with a not-signed-in error. Pass hosted_invoice_url to the Stripe invoice PDF download script to get the PDF.
+Automatically list your ChatGPT subscription invoices on chatgpt.com. List the invoices of the ChatGPT subscription open in this browser, with date, amount, status, plan and link.
 
 - Site: chatgpt.com
 - Address: `reduck/chatgpt.com/list_invoices`
-- Updated: 2026-11-21 (v15)
+- Updated: 2026-11-30 (v15)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your ChatGPT invoices for accounting. It reads only the account open in the browser, and Business, Team or Enterprise workspaces fail. Amounts are in the smallest unit of the currency, so 1917 means 19.17 EUR. It cannot read invoices older than the ones the Billing page shows. It needs a browser signed in to ChatGPT.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns account, accounts, complete, invoices, signed_in, next_cursor.
 
 ### Do I need to be logged in to chatgpt.com?
 
-Yes. It acts as you on chatgpt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the chatgpt.com cookies saved by the Reduck extension.
+Yes. It acts as you on chatgpt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for chatgpt.com.
 
 ### Does it change anything on chatgpt.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/chatgpt.com/list_invoices, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/chatgpt.com/list_invoices

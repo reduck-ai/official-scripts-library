@@ -1,11 +1,15 @@
 # Crunchbase whoami (signed-in account)
 
-Report which Crunchbase account this browser is signed in as: the account email, first name and last name. When the browser is signed out of Crunchbase, the run fails with a signed-out error asking you to sign in to crunchbase.com.
+Check which Crunchbase account this browser is signed in to: email, first name and last name.
 
 - Site: crunchbase.com
 - Address: `reduck/crunchbase.com/whoami`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Crunchbase scripts. If the browser is signed out, the run fails and asks you to sign in to crunchbase.com.
 
 ## Run it
 
@@ -42,7 +46,7 @@ It returns email, lastName, loggedIn, firstName.
 
 ### Do I need to be logged in to crunchbase.com?
 
-Yes. It acts as you on crunchbase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the crunchbase.com cookies saved by the Reduck extension.
+Yes. It acts as you on crunchbase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for crunchbase.com.
 
 ### Does it change anything on crunchbase.com, or only read data?
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/crunchbase.com/whoami, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/crunchbase.com/whoami

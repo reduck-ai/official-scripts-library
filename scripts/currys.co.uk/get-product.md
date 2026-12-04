@@ -1,11 +1,15 @@
 # Get Currys product
 
-Automatically get Currys product on currys.co.uk. Fetch one Currys (currys.co.uk) product page by product number or product link. Returns title, link, brand, barcode number, price and price before the reduction in pounds sterling, rating and review count, stock, delivery and store collection availability, main image and all images, description, category path, delivery options with their cost, technical specifications, and every version of the product (color, size) with its own product number and price. An unknown product number fails with an error that says so.
+Automatically get Currys product on currys.co.uk. Get a Currys product: price in pounds, rating, stock, delivery options, specifications and every version.
 
 - Site: currys.co.uk
 - Address: `reduck/currys.co.uk/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and availability of one product. Give the product number or the link. You also get store collection availability, the barcode and the price before the reduction. An unknown product fails with an error that says so. No account is needed.
 
 ## Run it
 

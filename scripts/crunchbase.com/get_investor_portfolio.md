@@ -1,11 +1,15 @@
 # Crunchbase: Get Investor Portfolio
 
-Automatically get Investor Portfolio on crunchbase.com. Recent portfolio investments for an investor (fund or individual) from Crunchbase, by permalink: company invested in, funding round, amount, lead-investor flag, and date. Returns the 10 most recent investments; full history requires a paid Crunchbase plan.
+Automatically get Investor Portfolio on crunchbase.com. See the 10 most recent investments of a fund or an individual investor on Crunchbase.
 
 - Site: crunchbase.com
 - Address: `reduck/crunchbase.com/get_investor_portfolio`
-- Updated: 2026-11-06 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to research an investor before you contact them. For each investment you get the company, the funding round, the amount, the date and whether the investor led the round. The full history needs a paid Crunchbase plan. It needs a browser signed in to Crunchbase.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns permalink, investments, totalNumInvestments.
 
 ### Do I need to be logged in to crunchbase.com?
 
-Yes. It acts as you on crunchbase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the crunchbase.com cookies saved by the Reduck extension.
+Yes. It acts as you on crunchbase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for crunchbase.com.
 
 ### Does it change anything on crunchbase.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/crunchbase.com/get_investor_po
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/crunchbase.com/get_investor_portfolio

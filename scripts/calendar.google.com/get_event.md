@@ -1,11 +1,15 @@
 # Get Google Calendar event
 
-Automatically get Google Calendar event on calendar.google.com. Read one Google Calendar event by its eid: title, all_day, timezone, start, end, location, description, guests (email addresses) and Meet link. Start and end are wall-clock ISO times in the event's own timezone, or dates for an all-day event. Pass account to read as one of several signed-in Google accounts. An eid this account cannot open is an error that says so.
+Automatically get Google Calendar event on calendar.google.com. Read one Google Calendar event: time, place, description, guests and Meet link.
 
 - Site: calendar.google.com
 - Address: `reduck/calendar.google.com/get_event`
-- Updated: 2026-11-06 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the event id from the list or search scripts. Use it to get all the details of a meeting. Times are in the event's own timezone, or dates for an all-day event. If the browser is signed in to several Google accounts, you can choose one. An event that this account cannot open gives a clear error. It needs a browser signed in to Google Calendar.
 
 ## Run it
 
@@ -60,7 +64,7 @@ It returns eid, end, start, title, guests, account, all_day, eventid, location, 
 
 ### Do I need to be logged in to calendar.google.com?
 
-Yes. It acts as you on calendar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the calendar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on calendar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for calendar.google.com.
 
 ### Does it change anything on calendar.google.com, or only read data?
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/calendar.google.com/get_event,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/calendar.google.com/get_event

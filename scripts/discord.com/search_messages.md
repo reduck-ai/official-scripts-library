@@ -1,11 +1,15 @@
 # Search Discord server messages
 
-Automatically search Discord server messages on discord.com. Search one Discord server's message history with Discord's own search, as the signed-in account, newest first. Search by words (content), and narrow by authors, channels, mentioned users and content type, each given as ids: get user ids from discord.com/get_member_list and channel ids from discord.com/list_channels. Returns one page of up to 25 matching messages with their author, text, time and link, Discord's total count of matches, and next_offset to read the next page (null on the last one). Discord serves only the first 10,000 hits of a search (offset at most 9975): to reach older messages, narrow the search with filters. Fails with a clear error when the browser is not signed in to Discord, when the account is not a member of the server or can see no text channel in it, or when Discord is still indexing the server. Direct messages are not searched.
+Automatically search Discord server messages on discord.com. Search the message history of a Discord server you are in, by words, author or channel, newest first.
 
 - Site: discord.com
 - Address: `reduck/discord.com/search_messages`
-- Updated: 2026-11-22 (v39)
+- Updated: 2026-11-30 (v39)
 - Author: Reduck AI (reduck)
+
+## About
+
+It uses Discord's own search, as your account, so it finds what you could find in the app. Use it to find what was said about a topic, a bug or a person in a server. Results come 25 at a time, each with a link to the message. Direct messages are not searched, and Discord returns only the first 10,000 matches, so add filters to reach older messages.
 
 ## Run it
 
@@ -59,7 +63,7 @@ It returns count, offset, guildId, complete, messages, next_offset, total_result
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/search_messages, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/search_messages

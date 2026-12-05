@@ -1,11 +1,15 @@
 # Get YETI Germany product reviews
 
-Automatically get YETI Germany product reviews on de.yeti.com. Read one page of the customer reviews of a YETI Germany product (de.yeti.com), 8 at a time as the site loads them, sorted most helpful, newest, oldest, highest or lowest rated, optionally only one star rating or only reviews with photos or videos. Each review gives its rating, title, text, pros, cons, author, location, date, language, recommendation, helpful votes, badges, photos, videos and the YETI site it was first posted on (reviews from other YETI stores are shown too, in their own language). Also the product's average rating and rating distribution for the filters, total count and page count. A product id the store has no reviews product for fails with an error that says so. Works on a managed browser without a proxy.
+Automatically get YETI Germany product reviews on de.yeti.com. Read the customer reviews of a YETI Germany product, 8 at a time, with rating, text, pros and cons.
 
 - Site: de.yeti.com
 - Address: `reduck/de.yeti.com/get-product-reviews`
-- Updated: 2026-11-29 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to learn what buyers think of a YETI product. You can sort the reviews and keep only one star rating, or only reviews with photos or videos. Reviews from other YETI stores show too, in their own language. You also get the average rating and the rating distribution. No account is needed.
 
 ## Run it
 

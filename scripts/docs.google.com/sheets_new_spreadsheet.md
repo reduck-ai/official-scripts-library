@@ -1,11 +1,15 @@
 # Create a Google Sheets spreadsheet
 
-Automatically create a Google Sheets spreadsheet on docs.google.com. Create a new Google Spreadsheet in My Drive, optionally with a title. Returns spreadsheetId, url, and firstGid (always 0). The file lands in Drive root (My Drive); moving it elsewhere is a Drive action, not a Sheets one.
+Automatically create a Google Sheets spreadsheet on docs.google.com. Create a new Google Sheets spreadsheet in My Drive and get its id and link.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/sheets_new_spreadsheet`
-- Updated: 2026-11-19 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+You can give it a title. It creates the file as you, in the root of My Drive; to put it in a folder, move it in Drive. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns url, title, firstGid, spreadsheetId, rename_attempts.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/sheets_new_spr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_new_spreadsheet

@@ -1,11 +1,15 @@
 # Add Electro Dépôt product to cart
 
-Automatically add Electro Dépôt product to cart on electrodepot.fr. Add a product of the Electro Dépôt French store (electrodepot.fr) to the shopping cart of this browser, from its product id or product page link, with a quantity from 1 to 10, as the product page's add to cart button does. Returns the cart as the site holds it afterwards, in the shape List Electro Dépôt cart items gives (item count, items total in euros, currency, lines), plus the product id, offer id (always null), name and the units added. Works as a guest, with no account: lines already in the cart stay. A product id or link the site does not know, and a product the site refuses to add, fail with an error that says so. Nothing is paid or ordered.
+Automatically add Electro Dépôt product to cart on electrodepot.fr. Add an Electro Dépôt product to your cart and get the cart back, with prices in euros.
 
 - Site: electrodepot.fr
 - Address: `reduck/electrodepot.fr/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or page link and a quantity from 1 to 10. It adds the product as the add to cart button does, and returns the cart with its lines and total. Lines already in the cart stay. An unknown product, or one the site refuses to add, gives an error. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Doctolib whoami (signed-in account)
 
-Report which Doctolib patient account this browser is signed in as: the account holder's name and email. When the browser is signed out, the run fails with a signed-out error that says to sign in to Doctolib, so it can be used to check a session before running other Doctolib scripts.
+Check which Doctolib patient account this browser is signed in to: name and email.
 
 - Site: doctolib.fr
 - Address: `reduck/doctolib.fr/whoami`
-- Updated: 2026-11-02 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Doctolib scripts. If the browser is signed out, the run fails and asks you to sign in to Doctolib. It needs a browser signed in to Doctolib.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns name, email, loggedIn.
 
 ### Do I need to be logged in to doctolib.fr?
 
-Yes. It acts as you on doctolib.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the doctolib.fr cookies saved by the Reduck extension.
+Yes. It acts as you on doctolib.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for doctolib.fr.
 
 ### Does it change anything on doctolib.fr, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/doctolib.fr/whoami, or run it 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/doctolib.fr/whoami

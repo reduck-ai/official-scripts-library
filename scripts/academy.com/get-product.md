@@ -4,7 +4,7 @@ Automatically get Academy product on academy.com. Get an Academy Sports + Outdoo
 
 - Site: academy.com
 - Address: `reduck/academy.com/get-product`
-- Updated: 2026-12-03 (v4)
+- Updated: 2026-12-04 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/academy.com/get-product
 
 ### What does "Get Academy product" do?
 
-Read one Academy Sports + Outdoors product page from its link or the product name in its link: part number, name, brand, breadcrumb, price range in US dollars, rating and review count, description, features, specifications, and every variant (color, size, volume) with its sku, price, regular price, savings, image, badge and online stock (status and quantity, as the site states them). A product the site does not know fails with an error that says so.
+Read one Academy Sports + Outdoors product page from its link or the product name in its link: part number, name, brand, breadcrumb, price range in US dollars, rating and review count, description, features, specifications, and every variant (color, size, volume) with its sku, price, regular price, savings, image, badge and online stock (status and quantity, as the site states them). A product the site does not know fails with an error that says so. Run it on a managed browser with the country set to US. Without a country, or on a browser outside the US, Academy can show a "Press & Hold" check that no script can pass.
 
 ### How do I automatically get Academy product on academy.com?
 

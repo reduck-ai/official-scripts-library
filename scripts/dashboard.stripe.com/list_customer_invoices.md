@@ -1,11 +1,15 @@
 # List Stripe customer invoices
 
-Automatically list Stripe customer invoices on dashboard.stripe.com. List the invoices your Stripe account has issued to its customers, from the signed-in Stripe dashboard: number, status, customer name and email, amount due, total, currency, creation and due dates, and the hosted invoice link. Choose live or test mode and optionally a status (draft, open, paid, uncollectible, void). Returns the first page of the list and says whether more exist. Reports which mode was actually shown, since Stripe opens test mode on accounts not yet activated for live payments.
+Automatically list Stripe customer invoices on dashboard.stripe.com. List the invoices your Stripe account sent to customers, with status, amounts, dates and invoice link.
 
 - Site: dashboard.stripe.com
 - Address: `reduck/dashboard.stripe.com/list_customer_invoices`
-- Updated: 2026-11-23 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow unpaid or overdue invoices. You can pick live or test mode and filter by status. It returns the first page and says if more exist. Stripe opens test mode on accounts not yet live, so the answer says which mode it read. It needs a browser signed in to Stripe.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns mode, count, hasMore, invoices, accountId.
 
 ### Do I need to be logged in to dashboard.stripe.com?
 
-Yes. It acts as you on dashboard.stripe.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dashboard.stripe.com cookies saved by the Reduck extension.
+Yes. It acts as you on dashboard.stripe.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dashboard.stripe.com.
 
 ### Does it change anything on dashboard.stripe.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/dashboard.stripe.com/list_cust
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dashboard.stripe.com/list_customer_invoices

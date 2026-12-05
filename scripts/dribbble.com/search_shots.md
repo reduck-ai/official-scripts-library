@@ -1,11 +1,15 @@
 # Search Dribbble shots
 
-Automatically search Dribbble shots on dribbble.com. Search Dribbble shots by keyword, returning title, url, owner, thumbnail, likes and views for each result. Sponsored cards are included as the page shows them and flagged with sponsored: true; they can have no title or url, so filter on that flag if you only want regular shots.
+Automatically search Dribbble shots on dribbble.com. Search Dribbble shots by keyword, with title, link, owner, thumbnail, likes and views.
 
 - Site: dribbble.com
 - Address: `reduck/dribbble.com/search_shots`
-- Updated: 2026-11-16 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find design ideas or designers. Sponsored shots are included and marked as sponsored, and some have no title or link. No account is needed.
 
 ## Run it
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/dribbble.com/search_shots, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dribbble.com/search_shots

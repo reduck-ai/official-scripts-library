@@ -1,11 +1,15 @@
 # Add Decathlon product to cart
 
-Automatically add Decathlon product to cart on decathlon.fr. Add a Decathlon.fr product to the shopping cart from its product page link, with an optional quantity, and return the cart as the site holds it afterwards: each line with its product id (the sku id of the exact size), offer id, name, seller, quantity, unit price and line price in euros, plus the item count and the total. Products come in colors and sizes: the link picks the color, and the sku_id picks the size. When the color has several sizes and no sku_id is given, it fails and lists the sizes with their sku_id (Get Decathlon product lists them too). Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product that cannot be bought (unavailable size, out of stock) fails with an error; a link that is not a Decathlon product page fails with an error.
+Automatically add Decathlon product to cart on decathlon.fr. Add a Decathlon France product to the cart and get the cart back.
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/add_to_cart`
-- Updated: 2026-11-25 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an order on decathlon.fr. The product link picks the color, and you choose the size with its id from Get Decathlon product. If the product has several sizes and you give none, it fails and lists the sizes. It adds the product to the cart of this browser and returns the lines and the total in euros. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

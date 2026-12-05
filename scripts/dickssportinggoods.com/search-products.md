@@ -1,11 +1,15 @@
 # Search DICK'S products
 
-Automatically search DICK'S products on dickssportinggoods.com. Search DICK'S Sporting Goods (US) by free-text query, with the site's sort orders, page sizes (48, 96 or 144) and its filters (brand, category, color, price band, rating and the product's own attributes). Returns one page of products in the site's order: product id, name, brand, link, price range and regular price in US dollars, discount, rating, review count, badge and colors, plus the total count, has_next_page and the filters the site offers for the search, each value with its count and the string to pass back. The site sends some queries (a category word such as golf balls) to a category page: then items is empty and landing_page_url gives that page. A query with no match returns an empty list. Works on a managed browser without a proxy.
+Automatically search DICK'S products on dickssportinggoods.com. Search DICK'S Sporting Goods in the US and get one page of products with prices and ratings.
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/search-products`
-- Updated: 2026-11-29 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare sports gear. For each product you get its id, name, brand, link, price range in US dollars, discount, rating, review count, badge and colors, plus the filters the site offers for the search. For some category words the site sends you to a category page: then the list is empty and the answer gives that page's link. No account is needed.
 
 ## Run it
 

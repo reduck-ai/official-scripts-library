@@ -1,11 +1,15 @@
 # Google Sheets: add tab
 
-Automatically add tab on docs.google.com. Add a tab to a Google Spreadsheet, optionally naming it in the same pass. Returns the new tab's gid and final name. Waits for the editor's save before resolving; needs edit rights.
+Automatically add tab on docs.google.com. Add a tab to a Google Spreadsheet, with an optional name, and get its id and final name.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/sheets_add_tab`
-- Updated: 2026-11-19 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before you write data to a new tab. It waits until the editor has saved the change. It changes the spreadsheet as you, and needs a browser signed in to a Google account with edit rights on it.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns gid, name.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/sheets_add_tab
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_add_tab

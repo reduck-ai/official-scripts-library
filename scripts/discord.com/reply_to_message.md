@@ -1,11 +1,15 @@
 # Reply to a Discord message
 
-Automatically reply to a Discord message on discord.com. Reply to a specific Discord message, addressed by its own url. Unlike discord.com/post_message, this creates a proper reply — visible as a reference to the original message rather than a plain new post in the channel. Returns the new message's id, channel id, timestamp and content, plus the id of the message it replied to.
+Automatically reply to a Discord message on discord.com. Reply to a Discord message, so your reply shows a link to the original message.
 
 - Site: discord.com
 - Address: `reduck/discord.com/reply_to_message`
-- Updated: 2026-11-23 (v14)
+- Updated: 2026-12-01 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the link of the message and your text. It posts the reply as you and returns the new message's id, channel, time and content. To post a plain message that is not a reply, use the post_message script. It needs a browser signed in to Discord.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns sent, content, channelId, messageId, repliedTo, timestamp.
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/reply_to_message, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/reply_to_message

@@ -1,11 +1,15 @@
 # Get Dealabs deal
 
-Automatically get Dealabs deal on dealabs.com. Read one deal or voucher posted on Dealabs (France's deal community), from its link or id: title, type, temperature (the community vote), price and previous price in euros, discount, shipping, voucher code, merchant and the merchant page it links to, categories, the full description as text, every image, who posted it, comment count, dates, and whether it is expired or local. A deal that does not exist fails with an error that says so; an expired deal is returned with is_expired true.
+Automatically get Dealabs deal on dealabs.com. Read one Dealabs deal or voucher: price, discount, voucher code, merchant, temperature and full description.
 
 - Site: dealabs.com
 - Address: `reduck/dealabs.com/get_deal`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a deal from France's deal community. Give it the deal link or id. An expired deal is returned and marked as expired; a deal that does not exist gives an error. No account is needed.
 
 ## Run it
 

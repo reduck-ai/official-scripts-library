@@ -1,11 +1,15 @@
 # List Doctolib appointments
 
-Automatically list Doctolib appointments on doctolib.fr. List the appointments of the signed-in Doctolib account, upcoming or past, as the account's appointments page shows them. Each appointment has its id (the one Cancel Doctolib appointment takes), start and end date, practitioner, speciality, profile path, visit motive, patient, and whether it is confirmed, canceled, past or a no-show. Past appointments come 10 at a time, newest first: pass next_cursor back as cursor for the next ones, until it comes back null. Doctolib removes old appointments from the history after some years. No appointment returns an empty list.
+Automatically list Doctolib appointments on doctolib.fr. List your Doctolib appointments, upcoming or past, with practitioner, speciality, patient and status.
 
 - Site: doctolib.fr
 - Address: `reduck/doctolib.fr/list_appointments`
-- Updated: 2026-11-02 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check your next appointments or find the id to cancel one. Past appointments come 10 at a time, newest first, and you can read the older ones. Doctolib removes very old appointments from the history. It needs a browser signed in to Doctolib.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns next_cursor, appointments.
 
 ### Do I need to be logged in to doctolib.fr?
 
-Yes. It acts as you on doctolib.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the doctolib.fr cookies saved by the Reduck extension.
+Yes. It acts as you on doctolib.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for doctolib.fr.
 
 ### Does it change anything on doctolib.fr, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/doctolib.fr/list_appointments,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/doctolib.fr/list_appointments

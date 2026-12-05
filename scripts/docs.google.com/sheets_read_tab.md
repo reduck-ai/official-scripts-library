@@ -1,11 +1,15 @@
 # Sheets: read tab values
 
-Automatically read tab values on docs.google.com. Read one tab of a Google Spreadsheet as a 2D array of display values. Returns values (row-major, '' for empty and non-top-left merged cells), nRows, nCols. Values are display strings after formatting (a date may read as "1.5").
+Automatically read tab values on docs.google.com. Read one tab of a Google Sheet as a table of the values it shows.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/sheets_read_tab`
-- Updated: 2026-11-19 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to give an agent the data of a spreadsheet. You get the values row by row, with the count of rows and columns. Values are the text the sheet displays, so a date or a number can read as it is formatted. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns nCols, nRows, values.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/sheets_read_ta
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_read_tab

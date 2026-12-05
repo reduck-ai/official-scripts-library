@@ -1,11 +1,15 @@
 # Google Docs: find and replace text
 
-Automatically find and replace text on docs.google.com. Find and replace text in a Google Doc you can edit, directly (not as suggestions), with Docs' own Find and replace. Each find/replace pair is applied in order to every match; matching is literal and case-sensitive by default, and accents count. Returns the matches found per pair and reads the document back to confirm. An empty replace deletes the matches. Use dryRun to count matches without changing anything. When the browser is signed in to several Google accounts, pass the account to act as.
+Automatically find and replace text on docs.google.com. Find and replace text in a Google Doc you can edit, and get the number of matches for each pair.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/replace_text`
-- Updated: 2026-11-04 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to update names, dates or terms across a document. It changes the document directly, not as suggestions, and an empty replacement deletes the matches. Matching is case-sensitive by default. A dry run counts the matches and changes nothing. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns dryRun, verified, documentId, accountUsed, replacements, totalMatches
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/replace_text, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/replace_text

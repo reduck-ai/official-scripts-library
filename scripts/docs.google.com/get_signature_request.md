@@ -1,11 +1,15 @@
 # Google Drive: get where a document must be signed
 
-Automatically get where a document must be signed on docs.google.com. Read a Google Docs / Drive eSignature request without signing: who sent it, each signer and whether they have signed, and every field each signer must fill (signature, initials, date, name or text), with its page number and its position on the page (left, top, right, bottom as fractions of the page width and height, from the top-left corner). Text fields also come with their id (pass it to sign_document), the sender's hint, and the value once signed. Says which fields are for the signed-in account. Takes the PDF link from list_signature_requests or the request email. Refuses when the file has no signature request. When the browser is signed in to several Google accounts, pass the account to act as.
+Automatically get where a document must be signed on docs.google.com. See who must sign a Google Docs or Drive eSignature request and where each field is on the page.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/get_signature_request`
-- Updated: 2026-11-10 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the status of a signature request before you sign. You get the sender, each signer and whether they signed, and every field to fill with its type, page and place on the page. It tells you which fields are for your account, and gives the ids of text fields for the sign_document script. It signs nothing. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns title, fileId, status, signers, requestedBy.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/get_signature_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/get_signature_request

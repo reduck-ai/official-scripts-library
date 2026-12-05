@@ -1,11 +1,15 @@
 # List Dropcontact billing invoices
 
-Automatically list Dropcontact billing invoices on dropcontact.com. List the billing invoices of the signed-in Dropcontact account. Returns per invoice: date, amount, status, statusTone and hostedInvoiceUrl (an invoice page with its own download button, so this returns links rather than PDF files). `status` is the wording shown, in whatever language it is served; `statusTone` is the language-independent reading of the same badge ("positive" for a settled invoice). date and amount are nullable. Accounts with no active subscription have no invoices to read and say so.
+Automatically list Dropcontact billing invoices on dropcontact.com. List the billing invoices of your Dropcontact account, with date, amount, status and a link to each invoice.
 
 - Site: dropcontact.com
 - Address: `reduck/dropcontact.com/list_invoices`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect invoices for your accounting. Each invoice has a link to an invoice page with its own download button, so you get links, not PDF files. The date and the amount can be empty. An account with no active subscription has no invoices, and the run says so. It needs a browser signed in to Dropcontact.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns invoices.
 
 ### Do I need to be logged in to dropcontact.com?
 
-Yes. It acts as you on dropcontact.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dropcontact.com cookies saved by the Reduck extension.
+Yes. It acts as you on dropcontact.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dropcontact.com.
 
 ### Does it change anything on dropcontact.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/dropcontact.com/list_invoices,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dropcontact.com/list_invoices

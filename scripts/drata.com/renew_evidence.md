@@ -1,11 +1,15 @@
 # Renew an evidence with a new file (Drata)
 
-Adds a new file to an evidence of the Drata evidence library as a new current artifact, with the creation date you give (today by default). Artifacts that were already current stay current until they are archived. Returns the new artifact's name and creation date, and the evidence's status and renewal date when Drata reports them. Requires being signed in to Drata.
+Add a new file to an evidence in your Drata evidence library, as a new current artifact.
 
 - Site: drata.com
 - Address: `reduck/drata.com/renew_evidence`
-- Updated: 2026-11-20 (v13)
+- Updated: 2026-12-04 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to renew an evidence with a new document. You can set the creation date, which is today by default. The files that were current stay current until you archive them. You get the new artifact's name and date, and the evidence's status and renewal date when Drata gives them. It changes your Drata data as you. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns status, current, renewed, evidenceId, evidenceName.
 
 ### Do I need to be logged in to drata.com?
 
-Yes. It acts as you on drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drata.com.
 
 ### Does it change anything on drata.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/drata.com/renew_evidence, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drata.com/renew_evidence

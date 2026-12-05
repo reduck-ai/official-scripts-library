@@ -1,11 +1,15 @@
 # Find Doctolib practitioners by name
 
-Automatically find Doctolib practitioners by name on doctolib.fr. Look up a practitioner, a medical center or a specialty by name on Doctolib, as the site's search bar suggests them while you type (e.g. "Laurent Coiffier", "Clinique du Mousseau", "dermato"). Returns profiles (practitioners and organizations, with speciality, city and profile_path) and specialities (slug and name). profile_path goes straight into list_slots and get_practitioner; a speciality slug goes into search_practitioners. A query with no match returns two empty lists. Doctolib returns at most about 30 profiles and 10 specialities, with no paging: add a first name or a city word to narrow a common name.
+Automatically find Doctolib practitioners by name on doctolib.fr. Find Doctolib practitioners, medical centers and specialties by name.
 
 - Site: doctolib.fr
 - Address: `reduck/doctolib.fr/suggest`
-- Updated: 2026-11-05 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it as the first step before you look for appointment slots. You get profiles with speciality and city, and specialties, which go into the list_slots, get_practitioner and search_practitioners scripts. Doctolib returns about 30 profiles at most, with no paging, so add a first name or a city for a common name. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/doctolib.fr/suggest, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/doctolib.fr/suggest

@@ -1,11 +1,15 @@
 # Get a Dell product
 
-Automatically get a Dell product on dell.com. Read one product of the Dell US store by its id or link: name, price, list price, availability, rating, images and configurations.
+Automatically get a Dell product on dell.com. Get one product of the Dell US store with its price, availability and configurations.
 
 - Site: dell.com
 - Address: `reduck/dell.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or link. Use it to check a price or compare the configurations of a computer. You get the name, price, list price, availability, rating, images and configurations. No account is needed.
 
 ## Run it
 

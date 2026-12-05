@@ -1,11 +1,15 @@
 # List unread Discord messages
 
-Automatically list unread Discord messages on discord.com. Lists everything the signed-in Discord account has not read yet, as the Inbox's Unreads tab shows it: direct messages, group DMs, server channels, threads and forum posts, in the Inbox's order. Each conversation comes with its server and category, its url, isDm, the mention count, and its unread messages (id, author, time, text), plus the post title for forum posts. Nothing is marked as read. max_channels caps how many conversations are read (default 25); complete is false when more were left. Within one conversation the Inbox loads about the first 15 unread messages; moreMessages says when there are more, which discord.com/read_messages can read. Requires being signed in.
+Automatically list unread Discord messages on discord.com. List everything you have not read yet on Discord: DMs, server channels, threads and forum posts, with the unread messages.
 
 - Site: discord.com
 - Address: `reduck/discord.com/list_unreads`
-- Updated: 2026-11-09 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get what the Inbox's Unreads tab shows, with each conversation's server, mention count and unread messages. Nothing is marked as read. Use it to catch up on Discord in one go, or to let an agent summarize what you missed. It needs a browser signed in to Discord.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, complete, conversations.
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/list_unreads, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/list_unreads

@@ -1,11 +1,15 @@
 # Descript login (Google SSO)
 
-Sign in to Descript with Google, using the Google account already signed in to your browser (pick one with email when several are). Returns the Descript account that is now signed in. Works only on your own paired browser, not on a Reduck cloud browser.
+Sign in to Descript with the Google account that is already signed in to your browser.
 
 - Site: descript.com
 - Address: `reduck/descript.com/login_with_google`
-- Updated: 2026-11-24 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Descript scripts, so they run on a signed-in account. When several Google accounts are signed in, you can choose one by email. It returns the Descript account that is now signed in. It works only on your own browser, through the Reduck extension, not on a Reduck cloud browser.
 
 ## Run it
 

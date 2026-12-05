@@ -1,11 +1,15 @@
 # Get Dust conversation messages
 
-Automatically get Dust conversation messages on dust.tt. Read a Dust conversation's messages by conversation sId (from list_conversations or search_conversations), oldest first. Returns workspaceId, conversationId, title, a truncated flag, and messages: each with sId, role (user or agent), content, created, rank, plus author (the human's name/email on a user turn) and agent (the mentioned agent's id on an agent turn). truncated is true when limit stopped it before the first message, so the oldest turns are missing. An unknown conversation id fails loudly rather than returning an empty transcript. Requires being signed in to dust.tt.
+Automatically get Dust conversation messages on dust.tt. Read the messages of a Dust conversation, oldest first, with who wrote each one.
 
 - Site: dust.tt
 - Address: `reduck/dust.tt/get_conversation_messages`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the conversation id from the list or search scripts. You get the title and each message with its role, text and date. If the limit stops it early, the answer says that the oldest messages are missing. An unknown conversation fails with an error. It needs a browser signed in to Dust.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns title, messages, truncated, workspaceId, conversationId.
 
 ### Do I need to be logged in to dust.tt?
 
-Yes. It acts as you on dust.tt: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dust.tt cookies saved by the Reduck extension.
+Yes. It acts as you on dust.tt: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dust.tt.
 
 ### Does it change anything on dust.tt, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/dust.tt/get_conversation_messa
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dust.tt/get_conversation_messages

@@ -1,11 +1,15 @@
 # Get E.Leclerc product
 
-Automatically get E.Leclerc product on e.leclerc. Read one e.leclerc product by its link or barcode number.
+Automatically get E.Leclerc product on e.leclerc. Get the details of one E.Leclerc product from its link or its barcode number.
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read a product of the French store e.leclerc when you have its page link or its barcode. No account is needed.
 
 ## Run it
 

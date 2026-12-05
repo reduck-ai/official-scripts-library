@@ -1,11 +1,15 @@
 # Search Dribbble jobs
 
-Automatically search Dribbble jobs on dribbble.com. Search Dribbble's job board by keyword, location and job type, returning title, company, location, posted date and url.
+Automatically search Dribbble jobs on dribbble.com. Search Dribbble's job board by keyword, location and job type, with title, company, location, date and link.
 
 - Site: dribbble.com
 - Address: `reduck/dribbble.com/search_jobs`
-- Updated: 2026-11-06 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find design jobs. Each job gives its title, company, location, posted date and link. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/dribbble.com/search_jobs, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dribbble.com/search_jobs

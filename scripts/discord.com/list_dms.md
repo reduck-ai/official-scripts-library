@@ -1,11 +1,15 @@
 # List Discord direct messages
 
-Automatically list Discord direct messages on discord.com. Lists the direct messages (DMs) of the signed-in Discord account, one-to-one and group DMs, most recent first, as the Direct Messages sidebar shows them: the conversation's name, its channelId, its url, whether it has unread messages (unread) and the number on its sidebar badge (mentionCount, 0 when none; in a DM Discord counts each unread message). Reading the list marks nothing as read. Pass a conversation's url to discord.com/read_messages to read it, or use discord.com/list_unreads for the unread messages themselves. Requires being logged in.
+Automatically list Discord direct messages on discord.com. List your Discord direct messages, most recent first, with which ones are unread.
 
 - Site: discord.com
 - Address: `reduck/discord.com/list_dms`
-- Updated: 2026-11-09 (v11)
+- Updated: 2026-12-04 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get your one-to-one and group DMs as the Direct Messages sidebar shows them, with the number of unread messages on each. Nothing is marked as read. To read a conversation, pass its link to the read_messages script. It needs a browser signed in to Discord.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns dms, count.
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/list_dms, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/list_dms

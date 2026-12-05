@@ -1,11 +1,15 @@
 # Search Google Drive
 
-Automatically search Google Drive on drive.google.com. Search Google Drive by free text in names and contents, or filter by name, file type, owner and modified-date range. Returns each match's id, name and link, up to count matches (50 by default, 1000 at most). complete is true when Drive has no more matches to show, false when count was reached first. Drive's own search can show fewer matches than a folder holds for a broad term. Pass authuser to choose the signed-in Google account. No match returns an empty list. Fails when signed out.
+Automatically search Google Drive on drive.google.com. Search your Google Drive by text, or filter files by name, type, owner and date changed.
 
 - Site: drive.google.com
 - Address: `reduck/drive.google.com/search_files`
-- Updated: 2026-11-16 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a file before you open or share it. You get each match's id, name and link, 50 by default and 1000 at most, and a flag that says if Drive has more. Drive's own search can show fewer files than a folder holds for a broad term. If several Google accounts are signed in, you can choose one. It needs a browser signed in to Google Drive.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns url, count, files, query, complete.
 
 ### Do I need to be logged in to drive.google.com?
 
-Yes. It acts as you on drive.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drive.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on drive.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drive.google.com.
 
 ### Does it change anything on drive.google.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/drive.google.com/search_files,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drive.google.com/search_files

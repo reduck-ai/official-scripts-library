@@ -1,11 +1,15 @@
 # Delete a Dust conversation
 
-Automatically delete a Dust conversation on dust.tt. Delete a Dust conversation by its sId — the inverse of ask, for cleaning up conversations a script created. Returns the title it had, deleted, and verified: the conversation is re-read after the delete, so verified:true means it is genuinely gone rather than merely that the request returned 200. A conversation that was already absent comes back as alreadyAbsent:true with deleted:false, so a no-op is never reported as a successful delete. This is destructive and Dust offers no undo — the conversation and its whole message history go.
+Automatically delete a Dust conversation on dust.tt. Delete a Dust conversation and its full message history, with a check that it is gone.
 
 - Site: dust.tt
 - Address: `reduck/dust.tt/delete_conversation`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up conversations that other scripts created, for example after a test with the ask script. It gives the title the conversation had and reads again after the delete to confirm it is gone. If the conversation does not exist, it says so and does not report a delete. Dust has no undo. It needs a browser signed in to Dust.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns title, deleted, verified, workspaceId, alreadyAbsent, conversationId.
 
 ### Do I need to be logged in to dust.tt?
 
-Yes. It acts as you on dust.tt: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dust.tt cookies saved by the Reduck extension.
+Yes. It acts as you on dust.tt: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dust.tt.
 
 ### Does it change anything on dust.tt, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/dust.tt/delete_conversation, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dust.tt/delete_conversation

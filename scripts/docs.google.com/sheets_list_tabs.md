@@ -1,11 +1,15 @@
 # Sheets: list tabs
 
-Automatically list tabs on docs.google.com. List the tabs of a Google Spreadsheet. Returns sheets (name, gid) and the spreadsheet title. gid feeds sheets_read_tab / sheets_write_cells / the edit?gid= URL.
+Automatically list tabs on docs.google.com. Get the title of a Google Spreadsheet and the name and id of each of its tabs.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/sheets_list_tabs`
-- Updated: 2026-10-23 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before you read or write a tab: the tab id goes to the sheets_read_tab and sheets_write_cells scripts. It needs a browser signed in to a Google account that can open the spreadsheet.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns title, sheets.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/sheets_list_ta
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_list_tabs

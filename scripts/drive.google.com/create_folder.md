@@ -1,11 +1,15 @@
 # Create Google Drive folder
 
-Automatically create Google Drive folder on drive.google.com. Create a new folder in Google Drive, optionally inside a given parent folder. Returns the new folder's id and name.
+Automatically create Google Drive folder on drive.google.com. Create a folder in Google Drive and get its id and name.
 
 - Site: drive.google.com
 - Address: `reduck/drive.google.com/create_folder`
-- Updated: 2026-11-19 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare a place for files before you upload or move them. You can put the folder inside a parent folder. It creates the folder as you. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns name, folderId, parentId.
 
 ### Do I need to be logged in to drive.google.com?
 
-Yes. It acts as you on drive.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drive.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on drive.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drive.google.com.
 
 ### Does it change anything on drive.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/drive.google.com/create_folder
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drive.google.com/create_folder

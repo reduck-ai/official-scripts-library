@@ -1,11 +1,15 @@
 # Drata: list my policies
 
-Automatically list my policies on drata.com. List the Drata policies assigned to the signed-in employee, with each policy's name, description, published date and whether (and when) the employee accepted it, plus totals. Read-only; it never accepts a policy.
+Automatically list my policies on drata.com. List the Drata policies assigned to you, with publish date and whether you accepted them.
 
 - Site: drata.com
 - Address: `reduck/drata.com/list_my_policies`
-- Updated: 2026-11-16 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see which company policies you still need to accept. You also get the totals. It only reads: it never accepts a policy. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns total, accepted, policies, workspaceSlug.
 
 ### Do I need to be logged in to drata.com?
 
-Yes. It acts as you on drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drata.com.
 
 ### Does it change anything on drata.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/drata.com/list_my_policies, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drata.com/list_my_policies

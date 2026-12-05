@@ -1,11 +1,15 @@
 # Dealroom: Get Company Profile
 
-Automatically get Company Profile on dealroom.co. Fetch a company's full Dealroom profile by its Dealroom path/slug (as returned by the Search Companies script) — overview, HQ, funding rounds, investors, valuation, industries, technologies and social links.
+Automatically get Company Profile on dealroom.co. Get the full Dealroom profile of a company: overview, headquarters, funding rounds, investors, valuation and more.
 
 - Site: dealroom.co
 - Address: `reduck/dealroom.co/get_company_profile`
-- Updated: 2026-10-29 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to research a company after you find it with the Search Companies script. You get the overview, headquarters, funding rounds, investors, valuation, industries, technologies and social links. Give it the company's Dealroom path. It needs a browser signed in to Dealroom.
 
 ## Run it
 
@@ -70,7 +74,7 @@ It returns name, path, tags, type, uuid, about, tagline, employees, investors, h
 
 ### Do I need to be logged in to dealroom.co?
 
-Yes. It acts as you on dealroom.co: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dealroom.co cookies saved by the Reduck extension.
+Yes. It acts as you on dealroom.co: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dealroom.co.
 
 ### Does it change anything on dealroom.co, or only read data?
 
@@ -82,6 +86,6 @@ Ask an AI agent connected to Reduck to run reduck/dealroom.co/get_company_profil
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dealroom.co/get_company_profile

@@ -1,11 +1,15 @@
 # List Drata platform users
 
-Automatically list Drata platform users on drata.com. List the users of the signed-in Drata workspace (Settings, Role administration): each user's email, first and last name, roles, date added and last login, plus a total. Pass an email to also learn whether that person is still listed, e.g. to confirm an offboarding went through. Needs a Drata session. Read-only: it never changes a user or a role.
+Automatically list Drata platform users on drata.com. List the users of your Drata workspace, with their roles, the date they were added and their last login.
 
 - Site: drata.com
 - Address: `reduck/drata.com/verify_platform_users`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it for an access review, or give it an email to check that a person is still listed, for example after an offboarding. You get each user's email, name, roles and dates, plus a total. It only reads and never changes a user or a role. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns count, total, users, present, checkedEmail, workspaceSlug.
 
 ### Do I need to be logged in to drata.com?
 
-Yes. It acts as you on drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drata.com.
 
 ### Does it change anything on drata.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/drata.com/verify_platform_user
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drata.com/verify_platform_users

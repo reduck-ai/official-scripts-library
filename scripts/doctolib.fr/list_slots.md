@@ -1,11 +1,15 @@
 # List Doctolib slots
 
-Automatically list Doctolib slots on doctolib.fr. List a Doctolib practitioner's bookable appointment slots for one visit motive over a window of up to 15 days (Doctolib's limit); for a longer span, call again with a later start_date. Returns name, motive, bookable, availabilities (slots by day), total, next_slot (the next slot after an empty window), visit_motives, and booking_url. A motive name that matches several motives, an unknown motive id or an unknown profile fails with a message saying what to pass; pass motive_id to target one motive exactly. booking_url only opens the booking funnel; there is no per-slot link.
+Automatically list Doctolib slots on doctolib.fr. See the free appointment slots of a Doctolib practitioner, day by day, for up to 15 days.
 
 - Site: doctolib.fr
 - Address: `reduck/doctolib.fr/list_slots`
-- Updated: 2026-11-12 (v12)
+- Updated: 2026-11-30 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Choose the type of visit, and you get the available slots and the next free slot if the period has none. Use it to watch for an earlier appointment. It does not book anything; it gives you the link to book on Doctolib. No account is needed.
 
 ## Run it
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/doctolib.fr/list_slots, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/doctolib.fr/list_slots

@@ -1,11 +1,15 @@
 # List Dealabs hot deals
 
-Automatically list Dealabs hot deals on dealabs.com. List the deals on the hot tab of Dealabs (France's deal community), one page of 30 at a time, in the order the site shows them. Each deal has its id, link, title, type (deal or voucher), temperature (the community vote), price and previous price in euros, discount, shipping, voucher code, merchant, category, image, who posted it, comment count, dates, and whether it is expired or local. Pass the id or link to Get Dealabs deal for the full description. A page past the last one returns an empty list.
+Automatically list Dealabs hot deals on dealabs.com. List the hot deals on Dealabs, with price, temperature, merchant and voucher code.
 
 - Site: dealabs.com
 - Address: `reduck/dealabs.com/list_hot_deals`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the deals that the French Dealabs community votes up. You get 30 deals per page, in the site's order, with discount, shipping and whether the deal is expired. Pass a deal's id or link to Get Dealabs deal for the full text. No account is needed.
 
 ## Run it
 

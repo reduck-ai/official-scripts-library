@@ -1,11 +1,15 @@
 # Get eBay product offers from all sellers
 
-Automatically get eBay product offers from all sellers on ebay.com. List every seller offering one eBay catalog product.
+Automatically get eBay product offers from all sellers on ebay.com. Get every seller that offers one eBay catalog product.
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/get-product-offers`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare sellers and prices for the same product on eBay. No account is needed.
 
 ## Run it
 

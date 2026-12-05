@@ -1,11 +1,15 @@
 # Google Docs: suggest edits (find and replace in Suggesting mode)
 
-Automatically suggest edits (find and replace in Suggesting mode) on docs.google.com. Edit an existing Google Doc in Suggesting mode: each find/replace pair becomes a tracked suggestion the owner can accept or reject, rather than a direct edit. Returns, per pair, how many matches were found and whether a suggestion was created, plus the Google account that made the suggestions. Matching is literal and case-sensitive by default. Accents count, so "café" does not match "cafe". Use dryRun to count matches without changing anything. Needs comment or edit access to the document.
+Automatically suggest edits (find and replace in Suggesting mode) on docs.google.com. Suggest edits in a Google Doc: each find and replace becomes a tracked suggestion that the owner can accept or reject.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/edit_in_suggestion_mode`
-- Updated: 2026-11-19 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to propose changes to a document without editing it directly. For each pair you get the number of matches and if a suggestion was made. Matching is exact and case-sensitive, and accents count. A dry run counts matches without changing anything. It makes the suggestions as you, and needs a browser signed in to a Google account with comment or edit access to the document.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns dryRun, matchCase, documentId, accountUsed, replacements, totalMatche
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/edit_in_sugges
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/edit_in_suggestion_mode

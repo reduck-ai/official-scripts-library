@@ -4,7 +4,7 @@ Automatically search Carrefour products on carrefour.fr. Search Carrefour.fr pro
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-04 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.fr/search-products
 - `page` (integer, required)
 - `items` (array, required)
 - `query` (string, required)
+- `currency` (string, required): The currency of each item's price, as a code: EUR.
 - `has_next_page` (boolean, required)
 - `total_results` (integer | null, required)
 - `total_pages` (integer | null, optional)
@@ -53,7 +54,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, items, query, total_pages, has_next_page, total_results.
+It returns page, items, query, currency, total_pages, has_next_page, total_results.
 
 ### Do I need to be logged in to carrefour.fr?
 

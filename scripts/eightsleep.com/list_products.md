@@ -1,11 +1,15 @@
 # List Eight Sleep accessories catalogue
 
-Automatically list Eight Sleep accessories catalogue on eightsleep.com. List the products on the Eight Sleep US accessories page, with each product's id, link, name, description, badge, default price and price before discount in US dollars, and its number of offers. Eight Sleep has no search box, so this script gives the full catalogue page. The Pod itself has its own page: pass pod-cover to eightsleep.com/get_product. Use a product id or link with eightsleep.com/get_product to get its sizes and offer ids.
+Automatically list Eight Sleep accessories catalogue on eightsleep.com. List the products on the Eight Sleep US accessories page, with their prices in US dollars.
 
 - Site: eightsleep.com
 - Address: `reduck/eightsleep.com/list_products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Eight Sleep has no search box, so this script gives the full accessories page. For each product you get the name, description, price, price before discount and the number of offers. Pass a product to the get_product script to get its sizes; the Pod has its own page. No account is needed.
 
 ## Run it
 

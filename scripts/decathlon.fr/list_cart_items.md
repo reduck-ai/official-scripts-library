@@ -1,11 +1,15 @@
 # List Decathlon cart items
 
-Automatically list Decathlon cart items on decathlon.fr. List the items in the Decathlon.fr cart of this browser, as the site holds it: for each line its line id, product id (the sku id of the exact size), offer id, name, seller, quantity, unit price and line price in euros, plus the number of items and the total of the cart, delivery not included. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list Decathlon cart items on decathlon.fr. List the items in your Decathlon.fr cart, with prices in euros and the cart total.
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/list_cart_items`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check what is in the cart before you buy. Each line gives the exact size, seller, quantity, unit price and line price. The total does not include delivery. An empty cart gives an empty list. No account is needed.
 
 ## Run it
 

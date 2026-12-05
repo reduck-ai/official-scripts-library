@@ -1,11 +1,15 @@
 # Get E.Leclerc product offers
 
-Automatically get E.Leclerc product offers on e.leclerc. List every seller's offer for one e.leclerc product: price, condition, delivery and seller rating.
+Automatically get E.Leclerc product offers on e.leclerc. See every seller's offer for one E.Leclerc product, with price, condition, delivery and seller rating.
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/get-product-offers`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the best offer for a product on e.leclerc. You get one line for each seller. No account is needed.
 
 ## Run it
 

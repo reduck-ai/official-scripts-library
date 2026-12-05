@@ -1,11 +1,15 @@
 # Google Drive: cancel a signature request you sent
 
-Automatically cancel a signature request you sent on docs.google.com. Cancel a Google Docs / Drive eSignature request that the signed-in account sent, with an optional message to the signers. Signers who have not signed can no longer sign it. Takes the PDF link returned by request_signatures or list_signature_requests (which = sent). Returns the request's status afterwards. Refuses when the account did not send the request, or the request is already completed or cancelled. When the browser is signed in to several Google accounts, pass the account to act as.
+Automatically cancel a signature request you sent on docs.google.com. Cancel a Google Docs eSignature request that you sent, with an optional message to the signers.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/cancel_signature_request`
-- Updated: 2026-11-10 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the PDF link of the request. It cancels the request as you, and signers who did not sign yet can no longer sign. It refuses when you did not send the request, or when it is already completed or cancelled. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns url, title, fileId, message, cancelled, cancelledBy, signersPending.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/cancel_signatu
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/cancel_signature_request

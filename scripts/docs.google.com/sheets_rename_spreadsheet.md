@@ -1,11 +1,15 @@
 # Sheets: rename spreadsheet
 
-Automatically rename spreadsheet on docs.google.com. Rename a Google Spreadsheet (its title, not a tab) and return the title shown after the save. Needs edit rights. Pass authuser when the browser is signed in to several Google accounts.
+Automatically rename spreadsheet on docs.google.com. Rename a Google Spreadsheet and get the new title back.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/sheets_rename_spreadsheet`
-- Updated: 2026-11-09 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+It changes the title of the whole spreadsheet, not of a tab. It saves the change as you, so you need edit rights. When several Google accounts are signed in, you can choose one. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns title, alreadyTitled.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/sheets_rename_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_rename_spreadsheet

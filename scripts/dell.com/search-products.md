@@ -1,11 +1,15 @@
 # Search Dell products
 
-Automatically search Dell products on dell.com. Search the Dell US store and return one page of products with id, name, link, price, list price, rating and review count.
+Automatically search Dell products on dell.com. Search the Dell US store and get one page of products with price, list price and rating.
 
 - Site: dell.com
 - Address: `reduck/dell.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare Dell computers and accessories. Each product has its id, name, link, price, list price, rating and review count. No account is needed.
 
 ## Run it
 

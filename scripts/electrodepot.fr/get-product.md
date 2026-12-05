@@ -1,11 +1,15 @@
 # Get Electro Dépôt product
 
-Automatically get Electro Dépôt product on electrodepot.fr. Read one product of the Electro Dépôt French store (electrodepot.fr) from its product id or its product page link: reference, name, link, brand, price and former price in euros (taxes included), eco-participation, condition, categories, images, description text, the specification table, and availability: home delivery, the delivery fee, and pickup at the store the site chose for this browser (its city, now or later, and in how many days). The site picks that store from where the browser connects; when it has chosen none, as for most new guests, the store fields are null. A product id or link that the site does not know fails with an error that says so. Get product ids from Search Electro Dépôt products.
+Automatically get Electro Dépôt product on electrodepot.fr. Get one Electro Dépôt product with its price in euros, specifications and delivery or pickup availability.
 
 - Site: electrodepot.fr
 - Address: `reduck/electrodepot.fr/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product before you buy it from the French store. Give a product id or link, for example from the Search Electro Dépôt products script. You get the description, the specification table, the delivery fee and the eco-participation. Store pickup details are often empty, because the site picks a store only for some browsers. No account is needed.
 
 ## Run it
 

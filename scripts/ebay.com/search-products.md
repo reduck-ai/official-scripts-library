@@ -1,11 +1,15 @@
 # Search eBay products
 
-Automatically search eBay products on ebay.com. Search eBay (ebay.com) by keyword, one page of 60 listings at a time. Returns eBay's result count, whether a next page exists, and for each listing its item id (the productId other eBay scripts take), title, link, price, currency, shipping cost, image and the card's attribute lines (buying format, location, returns, seller feedback) verbatim. Listings eBay pads a short result with are returned apart in related. A query with no match returns an empty list with eBay's notice when it gives one. A page past the last one returns an empty list. Sold items need a signed-in browser and are not offered.
+Automatically search eBay products on ebay.com. Search eBay by keyword and get one page of 60 listings with price, shipping and seller details.
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Each listing has its item id, title, link, price, shipping cost, image and the lines of the card, such as buying format and location. You also get eBay's result count and whether a next page exists. Sold items are not available. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Send a Dust message
 
-Automatically send a Dust message on dust.tt. Send a follow-up message into an existing Dust conversation and wait for the agent's reply (up to 3 minutes). Takes the conversationId from list_conversations, search_conversations or ask. Returns the reply text, the ids of both the sent message and the reply, the agent that answered, and whether generation completed. The agent defaults to "dust"; pass agent to address another one (list_agents). Like ask, this polls rather than streaming, and completed=false means the wait ran out while the agent was still working — the partial reply is returned and the rest can be read later with get_conversation_messages. Only the new reply is returned, not the whole thread: use get_conversation_messages for that.
+Automatically send a Dust message on dust.tt. Send a follow-up message in a Dust conversation and get the agent's reply.
 
 - Site: dust.tt
 - Address: `reduck/dust.tt/send_message`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to continue a conversation that you started with the ask script or found with a search. You get the reply, the ids of your message and of the reply, and the agent that answered. It sends the message as you and waits up to 3 minutes; if the agent is not finished, you get the partial reply. It returns only the new reply, not the whole thread. It needs a browser signed in to Dust.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns url, agent, reply, completed, sentMessageId, waitedSeconds, conversat
 
 ### Do I need to be logged in to dust.tt?
 
-Yes. It acts as you on dust.tt: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dust.tt cookies saved by the Reduck extension.
+Yes. It acts as you on dust.tt: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dust.tt.
 
 ### Does it change anything on dust.tt, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/dust.tt/send_message, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dust.tt/send_message

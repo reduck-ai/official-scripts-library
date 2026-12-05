@@ -1,11 +1,15 @@
 # Search YETI Germany products
 
-Automatically search YETI Germany products on de.yeti.com. Search the YETI Germany store (de.yeti.com, prices in euros, texts in German) by free-text query, with the site's sort orders and its filters (category, color, collection, size, features, material, lid type, price range). Returns one page of 24 products in the site's order: product id, handle (the id Get YETI Germany product takes), link, series, name, subline, full title, product type, SKU, price and struck-through price in euros, image and the number of colors, plus the total count, page count, has_next_page and the filters the site offers, each value with the string to pass back. Each color of a product is its own result. A search with no match returns an empty list. Works on a managed browser without a proxy.
+Automatically search YETI Germany products on de.yeti.com. Get YETI Germany products that match a search, with prices in euros.
 
 - Site: de.yeti.com
 - Address: `reduck/de.yeti.com/search-products`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare YETI products on the German store, with the site's sort orders and filters such as category, color, size or price range. You get one page of 24 products with name, price, discount price, link and image, plus the total count and the filters you can use. Each color of a product is a separate result, and the texts are in German. No account is needed.
 
 ## Run it
 

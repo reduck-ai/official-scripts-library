@@ -1,11 +1,15 @@
 # Post a Discord message
 
-Automatically post a Discord message on discord.com. Posts a text message, optionally with a file attached (posted under filename when given), in a Discord channel addressed by its URL. Requires being logged in to Discord. Returns `sent` plus the created message's messageId, channelId, timestamp and content as Discord stored it. The message is visible to everyone who can see the channel. Empty messages, messages over 2000 characters and forum channels are refused with a clear reason. Use dry_run to check a channel and message without posting.
+Automatically post a Discord message on discord.com. Post a message, with an optional file, in a Discord channel.
 
 - Site: discord.com
 - Address: `reduck/discord.com/post_message`
-- Updated: 2026-11-24 (v26)
+- Updated: 2026-11-30 (v26)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel's link and your text. Everyone who can see the channel sees the message. You can first do a test run that checks the channel and the message without posting. It posts as you. It needs a browser signed in to Discord.
 
 ## Run it
 

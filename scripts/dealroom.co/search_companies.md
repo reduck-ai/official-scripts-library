@@ -1,11 +1,15 @@
 # Dealroom: Search Companies
 
-Automatically search Companies on dealroom.co. Search Dealroom's company database by technology, industry, HQ location and launch year. Returns each match's tagline, growth stage, funding, valuation, industries and HQ. Free/registered Dealroom accounts see a small number of results per search (observed cap: 6), sorted by Dealroom's own ranking, and are subject to Dealroom's daily search-view limit.
+Automatically search Companies on dealroom.co. Get startups and companies from Dealroom by technology, industry, location and launch year, with funding and valuation.
 
 - Site: dealroom.co
 - Address: `reduck/dealroom.co/search_companies`
-- Updated: 2026-10-28 (v13)
+- Updated: 2026-11-30 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it for market research or to find companies in a sector. Each result gives the tagline, growth stage, funding, valuation, industries and headquarters. A free Dealroom account sees only a few results per search, and Dealroom limits searches per day.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/dealroom.co/search_companies, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dealroom.co/search_companies

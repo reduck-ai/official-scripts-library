@@ -1,11 +1,15 @@
 # DuckDuckGo search
 
-Search DuckDuckGo for a query and return up to `count` web results, optionally scoped to a region via `kl`. Returns total, noResults and results (rank, title, url, snippet). `total` counts the distinct results collected before truncation to `count`, so it can exceed results.length. site: and "quotes" are honoured as hard filters, so an over-constrained query legitimately comes back empty with noResults true. OR binds looser than site:: `site:github.com a OR b` reads as (site:github.com a) OR b and can return other sites; write `site:github.com (a OR b)` to keep the filter on both.
+Search DuckDuckGo and get the web results, each with its rank, title, link and snippet.
 
 - Site: duckduckgo.com
 - Address: `reduck/duckduckgo.com/search`
-- Updated: 2026-10-29 (v14)
+- Updated: 2026-11-30 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it for a plain web search from a script or an agent. You can choose a region. The site: filter and quoted phrases are strict filters, so a narrow query can return no results. No account is needed.
 
 ## Run it
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/duckduckgo.com/search, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/duckduckgo.com/search

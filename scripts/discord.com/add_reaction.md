@@ -1,11 +1,15 @@
 # React to a Discord message
 
-Automatically react to a Discord message on discord.com. React to a Discord message with a unicode emoji, or remove your own reaction with remove:true. Takes the message's url, as copied from Discord or built from discord.com/read_messages. Returns the emoji, the message and channel ids, whether your reaction was already there, and the reaction count afterwards. Reactions are visible to everyone who can see the channel. Supports a set of common emoji (thumbs up/down, heart, fire, eyes, check mark and similar), not every emoji and not custom server emoji. Does not work on a forum post's opening message; react to a reply in the post instead.
+Automatically react to a Discord message on discord.com. Add or remove your emoji reaction on a Discord message, and get the reaction count after.
 
 - Site: discord.com
 - Address: `reduck/discord.com/add_reaction`
-- Updated: 2026-10-22 (v34)
+- Updated: 2026-12-01 (v34)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the message link and a common emoji, such as thumbs up, heart or fire. It reacts as you, and everyone who can see the channel sees the reaction. It does not support every emoji or custom server emoji, and it does not work on the first message of a forum post. It needs a browser signed in to Discord.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns count, emoji, reacted, channelId, messageId, request_seen, already_pr
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/add_reaction, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/add_reaction

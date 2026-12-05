@@ -1,11 +1,15 @@
 # Get current Google Docs/Sheets user
 
-Automatically get current Google Docs/Sheets user on docs.google.com. Report which Google account Google Docs/Sheets is signed in as in this browser: display name and email. When the browser is not signed in to Google, the run fails with a signed-out error that says to sign in, so it can be used to check a session before running other Docs or Sheets scripts.
+Automatically get current Google Docs/Sheets user on docs.google.com. Check which Google account Google Docs and Sheets use in this browser: name and email.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/get_current_user`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Google Docs or Sheets scripts. If the browser is signed out of Google, the run fails and asks you to sign in. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns name, email, loggedIn.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/get_current_us
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/get_current_user

@@ -1,11 +1,15 @@
 # Get emag.ro product
 
-Automatically get emag.ro product on emag.ro. Fetch one emag.ro product page by its product code or link (as Search emag products returns). Returns title, brand, barcode or manufacturer number, category path, price in lei (RON) and the recommended retail price when shown, stock status and whether it can be ordered, the seller of the offer shown with its rating, the product rating and review count, how many offers exist, the main image, the description and the technical attributes. An unknown product fails with an error that says so.
+Automatically get emag.ro product on emag.ro. Get one eMAG Romania product with its price in lei, stock, seller, rating, description and technical details.
 
 - Site: emag.ro
 - Address: `reduck/emag.ro/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product before you buy, or to track its price. Give the product code or link from the search script. You also get the number of offers and the recommended price when the page shows it. An unknown product fails with an error that says so. No account is needed.
 
 ## Run it
 

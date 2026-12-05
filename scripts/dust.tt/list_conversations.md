@@ -1,11 +1,15 @@
 # List Dust conversations
 
-Automatically list Dust conversations on dust.tt. List the signed-in Dust workspace's conversations, newest first. Returns workspaceId and conversations (sId, title, created, updated, unread, hasError, actionRequired, isRunningAgentLoop, spaceId), plus hasMore and nextCursor for paging. sId is the join key for get_conversation_messages. Pass workspaceId to target a specific workspace when the account belongs to several; it defaults to the first workspace on the account. Paginate with cursor (pass back the nextCursor you were given) rather than an offset — the list is ordered by last update, so an offset would skip or repeat rows as conversations move. Requires being signed in to dust.tt.
+Automatically list Dust conversations on dust.tt. List the conversations of your Dust workspace, newest first.
 
 - Site: dust.tt
 - Address: `reduck/dust.tt/list_conversations`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a conversation, then read it with the get_conversation_messages script. Each conversation gives its title, dates, and whether it is unread, has an error or waits for an action. If your account has several workspaces, you can choose one. It needs a browser signed in to Dust.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns hasMore, nextCursor, workspaceId, conversations.
 
 ### Do I need to be logged in to dust.tt?
 
-Yes. It acts as you on dust.tt: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dust.tt cookies saved by the Reduck extension.
+Yes. It acts as you on dust.tt: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dust.tt.
 
 ### Does it change anything on dust.tt, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/dust.tt/list_conversations, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dust.tt/list_conversations

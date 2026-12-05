@@ -1,11 +1,15 @@
 # Remove product from Electro Dépôt cart
 
-Automatically remove product from Electro Dépôt cart on electrodepot.fr. Remove a product from the shopping cart of this browser on the Electro Dépôt French store (electrodepot.fr), by its product id (as List Electro Dépôt cart items returns it), whatever its quantity, as the cart page's delete button does. Pass a line id to remove one line only. Returns removed and the cart as it is after the removal: item count, items total in euros, currency, and each line with its line id, product id, offer id, name, seller, quantity, unit price and line price. A product that is not in the cart gives removed false and the cart unchanged, not an error. Works as a guest, with no account.
+Automatically remove product from Electro Dépôt cart on electrodepot.fr. Remove a product from the Electro Dépôt France cart of this browser and get the cart as it is after.
 
 - Site: electrodepot.fr
 - Address: `reduck/electrodepot.fr/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean the cart before you buy. Give the product's id, or a line id to remove one line only. It removes the product whatever its quantity, as the delete button of the cart page does. A product that is not in the cart leaves the cart unchanged. No account is needed.
 
 ## Run it
 

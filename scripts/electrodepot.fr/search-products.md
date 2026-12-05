@@ -1,11 +1,15 @@
 # Search Electro Dépôt products
 
-Automatically search Electro Dépôt products on electrodepot.fr. Search the Electro Dépôt French store (electrodepot.fr) by free text and return one page of results as the site shows them, in its own order. For each product: product id, reference, name, link, price and former price in euros (taxes included), eco-participation, brand, condition, rating, review count, tag, key features, categories, image and a last items flag. When the text matches one of its categories, the site shows that category page instead: the result then gives the category name and the page link. Stop paging when has_next_page is false; a page past the last one returns an empty list. A search with no match returns an empty list. Prices are those the site shows to a new guest. Pass a product id to Get Electro Dépôt product.
+Automatically search Electro Dépôt products on electrodepot.fr. Search Electro Dépôt and get one page of products with price, former price, brand, rating and key features.
 
 - Site: electrodepot.fr
 - Address: `reduck/electrodepot.fr/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare appliances and electronics in euros. When the text matches a category, you get the category name and link instead. Prices are those shown to a new guest. No account is needed.
 
 ## Run it
 

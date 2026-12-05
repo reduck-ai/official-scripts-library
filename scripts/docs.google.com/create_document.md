@@ -1,11 +1,15 @@
 # Google Docs: create a document
 
-Automatically create a document on docs.google.com. Create a new Google Doc in the signed-in account's Drive, with a title and optional text, and return its id, link and the account it was created in. Each line of the text becomes a paragraph, added exactly as given (no automatic lists or curly quotes). When the browser is signed in to several Google accounts, pass the account to create it in; otherwise Google Docs picks one.
+Automatically create a document on docs.google.com. Create a new Google Doc with a title and optional text, and get its id and link.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/create_document`
-- Updated: 2026-11-09 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to save notes, reports or drafts from an agent into Google Drive. It creates the document as you, in your Drive. Each line of the text becomes a paragraph, exactly as given. If several Google accounts share the browser, give the account to use. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns id, url, text, title, verified, accountUsed.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/create_documen
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/create_document

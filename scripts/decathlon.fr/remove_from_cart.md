@@ -1,11 +1,15 @@
 # Remove Decathlon product from cart
 
-Automatically remove Decathlon product from cart on decathlon.fr. Remove a product from the Decathlon.fr cart of this browser by its product id (the sku id of the exact size, as returned by List Decathlon cart items), whatever its quantity, and return what is left in the cart: each line with its product id, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and the total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove Decathlon product from cart on decathlon.fr. Remove a product from the Decathlon.fr cart and see what is left in it, with prices in euros.
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/remove_from_cart`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the id of the exact size, from List Decathlon cart items. It removes the product whatever its quantity. A product that is not in the cart is reported as not removed, and the cart does not change. It works as a guest, so no account is needed.
 
 ## Run it
 

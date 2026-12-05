@@ -1,11 +1,15 @@
 # Get eBay seller storefront details
 
-Automatically get eBay seller storefront details on ebay.com. Fetch an eBay seller's storefront: name, positive feedback percentage, items sold, and follower count. No login required.
+Automatically get eBay seller storefront details on ebay.com. Get an eBay seller's name, positive feedback score, items sold and follower count.
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/get_seller`
-- Updated: 2026-11-23 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a seller before you buy, or to compare sellers. It reads the seller's public storefront. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/ebay.com/get_seller, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ebay.com/get_seller

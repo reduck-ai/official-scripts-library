@@ -1,11 +1,15 @@
 # Remove team member (Stripe)
 
-Automatically remove team member (Stripe) on dashboard.stripe.com. Remove a member from a Stripe team by email, or cancel an invitation they never accepted. It reads the team list before and after, so it reports whether the person is gone and whether anyone else changed, along with their role and last sign-in. It only removes the person the confirmation names. By default it stops at the confirmation without removing; set dryRun to false to remove. The account owner cannot be removed. Requires being signed into Stripe with team permissions.
+Automatically remove team member (Stripe) on dashboard.stripe.com. Remove a member from your Stripe team by email, or cancel their invitation.
 
 - Site: dashboard.stripe.com
 - Address: `reduck/dashboard.stripe.com/delete_user`
-- Updated: 2026-11-04 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it when someone leaves your team. It reads the team list before and after, so it tells you whether the person is gone and whether anyone else changed. By default it stops at the confirmation and removes nobody: set dry run to false to remove for real. You cannot remove the account owner. It needs a browser signed in to Stripe with team permissions.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns role, after, email, found, before, dryRun, removed, verified, lastSig
 
 ### Do I need to be logged in to dashboard.stripe.com?
 
-Yes. It acts as you on dashboard.stripe.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dashboard.stripe.com cookies saved by the Reduck extension.
+Yes. It acts as you on dashboard.stripe.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dashboard.stripe.com.
 
 ### Does it change anything on dashboard.stripe.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/dashboard.stripe.com/delete_us
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dashboard.stripe.com/delete_user

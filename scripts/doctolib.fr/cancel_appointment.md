@@ -1,11 +1,15 @@
 # Cancel Doctolib appointment
 
-Automatically cancel Doctolib appointment on doctolib.fr. Cancel an upcoming Doctolib appointment of the signed-in account by its id, as Book Doctolib appointment or List Doctolib appointments return it, and confirm on Doctolib that it is canceled. Returns the appointment as Doctolib shows it afterwards. It fails with a clear message when the id is not an upcoming appointment of this account (past, already canceled, or of another account), or when Doctolib no longer lets it be canceled online because it is too close; then the result names the practice's phone number when Doctolib shows one.
+Automatically cancel Doctolib appointment on doctolib.fr. Cancel an upcoming Doctolib appointment and get its status after the cancellation.
 
 - Site: doctolib.fr
 - Address: `reduck/doctolib.fr/cancel_appointment`
-- Updated: 2026-11-02 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the appointment id from List Doctolib appointments or Book Doctolib appointment. It cancels the appointment as you and checks on Doctolib that it is canceled. If the appointment is too close to cancel online, it fails and gives the practice phone number when Doctolib shows one. It needs a browser signed in to Doctolib.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns appointment.
 
 ### Do I need to be logged in to doctolib.fr?
 
-Yes. It acts as you on doctolib.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the doctolib.fr cookies saved by the Reduck extension.
+Yes. It acts as you on doctolib.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for doctolib.fr.
 
 ### Does it change anything on doctolib.fr, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/doctolib.fr/cancel_appointment
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/doctolib.fr/cancel_appointment

@@ -1,11 +1,15 @@
 # Ask Dust
 
-Automatically ask Dust on dust.tt. Start a new Dust conversation, send one question to an agent, and wait for the answer to finish (up to 3 minutes). Returns the answer text, the conversation and message ids, the conversation URL, which agent answered, and whether generation completed. Requires a signed-in dust.tt session. The agent defaults to "dust", the workspace's general-purpose agent; pass agent to address another one by its sId (list them with list_agents). Dust answers asynchronously, so this polls the conversation until the agent's turn stops changing: completed=false means the 3-minute budget ran out while the agent was still working, and the partial answer is returned rather than an error — re-read it later with get_conversation_messages using the conversationId. This creates a real conversation in the workspace; delete it with delete_conversation if it was only a test.
+Automatically ask Dust on dust.tt. Ask a question to a Dust agent in a new conversation and get its answer.
 
 - Site: dust.tt
 - Address: `reduck/dust.tt/ask`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to query your workspace's Dust agents from an automation. It uses the general agent "dust" by default, or another agent that you choose. You get the answer, the conversation link and ids, and the agent that answered. It waits up to 3 minutes: if the agent is not finished, you get the partial answer and can read the rest later. It creates a real conversation as you. It needs a browser signed in to Dust.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns url, agent, answer, completed, messageId, userMessageId, waitedSecond
 
 ### Do I need to be logged in to dust.tt?
 
-Yes. It acts as you on dust.tt: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dust.tt cookies saved by the Reduck extension.
+Yes. It acts as you on dust.tt: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dust.tt.
 
 ### Does it change anything on dust.tt, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/dust.tt/ask, or run it from a 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dust.tt/ask

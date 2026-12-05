@@ -1,11 +1,15 @@
 # Search Decathlon products
 
-Automatically search Decathlon products on decathlon.fr. Search Decathlon.fr (French sports retailer and marketplace) by free-text query, with the site's own sort orders and filters. Returns one page of 40 results: the total number of results, the page count and has_next_page, then for each product its sku id, title, link, brand, price and struck-through list price in euros, discount, rating, review count, image, the seller (Decathlon or a marketplace seller), the sizes on offer and whether it can be bought online. Also returns the filters that apply and the filters the page offers for this search (brand, color, size, sport, seller and the product's own attributes), each value with its result count and the facet to pass back in facets. A query with no match gives an empty list. Pass a link to Get Decathlon product or Add Decathlon product to cart.
+Automatically search Decathlon products on decathlon.fr. Search Decathlon.fr products, with the site's sort orders and filters, 40 results a page.
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/search-products`
-- Updated: 2026-11-28 (v4)
+- Updated: 2026-12-02 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare sports products. Each product gives its title, link, brand, price and old price in euros, discount, rating, seller (Decathlon or a marketplace seller) and sizes. It also lists the filters you can apply, such as brand, color, size or sport. A query with no match gives an empty list. No account is needed.
 
 ## Run it
 

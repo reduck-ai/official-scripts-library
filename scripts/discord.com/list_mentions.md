@@ -1,11 +1,15 @@
 # List Discord mentions
 
-Automatically list Discord mentions on discord.com. Lists the recent messages that mention the signed-in Discord account, newest first, as the Inbox's Mentions tab shows them, read or not. Discord keeps mentions there for about 7 days. Filter to one server with guild_id (from discord.com/list_servers), and choose whether @everyone/@here and role mentions count. Returns up to 25 per page; pass the last message's id as before to read the next page (next_before is null on the last page). Each mention gives the message id, its channel and server (ids and names), author, time, text and link. Nothing is marked as read. Requires being signed in.
+Automatically list Discord mentions on discord.com. List the recent Discord messages that mention you, newest first, as the Mentions tab of the Inbox shows them.
 
 - Site: discord.com
 - Address: `reduck/discord.com/list_mentions`
-- Updated: 2026-11-09 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to catch up on what people asked you. Each mention has its server, channel, author, time, text and link. Discord keeps mentions for about 7 days. You get up to 25 per page, and you can filter to one server. Nothing is marked as read. It needs a browser signed in to Discord.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns count, mentions, next_before.
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/list_mentions, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/list_mentions

@@ -1,11 +1,15 @@
 # Invite team member (Stripe)
 
-Automatically invite team member (Stripe) on dashboard.stripe.com. Invite someone into a Stripe team by email, with built-in verification. It records the member list and the pending invitations before and after the action, returning invited / verified / collateralChange — proof the right person was added and nobody else moved. Stripe membership is invite-based: the invitee stays pending until they accept, so this reports an invitation, not an active member. The role you ask for is matched against your account's own role list and defaults to the least privileged one; roles your account is not allowed to grant are reported up front with the list of ones it can. Stripe sometimes asks you to confirm your identity before it will apply a team change — when that happens the invitation is refused and this stops with a clear explanation instead of reporting success, so complete that confirmation in the dashboard and run it again. dryRun (default true) fills the form and stops before sending. Requires being signed into Stripe with team permissions. Pair with dashboard.stripe.com/delete_user, which also cancels a pending invite.
+Automatically invite team member (Stripe) on dashboard.stripe.com. Invite someone to your Stripe team by email, and get proof that the right person was invited and nobody else changed.
 
 - Site: dashboard.stripe.com
 - Address: `reduck/dashboard.stripe.com/create_user`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+The invitee stays pending until they accept. The role is matched to your account's roles and defaults to the one with the fewest rights. A dry run is the default: it fills the form and stops before it sends. If Stripe asks you to confirm your identity, it stops and explains. It needs a browser signed in to Stripe with team rights.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns after, email, before, dryRun, invited, verified, roleMatched, roleReq
 
 ### Do I need to be logged in to dashboard.stripe.com?
 
-Yes. It acts as you on dashboard.stripe.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dashboard.stripe.com cookies saved by the Reduck extension.
+Yes. It acts as you on dashboard.stripe.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dashboard.stripe.com.
 
 ### Does it change anything on dashboard.stripe.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/dashboard.stripe.com/create_us
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dashboard.stripe.com/create_user

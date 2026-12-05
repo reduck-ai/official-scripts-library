@@ -1,11 +1,15 @@
 # Get Darty product
 
-Automatically get Darty product on darty.com. Fetch one Darty.com product page by its id (the product code that Search Darty products returns, for example 8194050). Returns title, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, condition, seller, the number of sellers, shipping price, category, breadcrumb, images, description and the technical characteristics. An unknown id fails with an error that says so.
+Automatically get Darty product on darty.com. Get one Darty.com product with its price in euros, availability, sellers and technical characteristics.
 
 - Site: darty.com
 - Address: `reduck/darty.com/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-03 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product code that Search Darty products returns. Use it to check a price, compare products or read the full specifications. You get the title, brand, barcode, prices, rating, reviews count, availability, seller, shipping price, category, images and description. An unknown id fails with an error that says so. No account is needed.
 
 ## Run it
 
@@ -47,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product
 
 ### What does "Get Darty product" do?
 
-Fetch one Darty.com product page by its id (the product code that Search Darty products returns, for example 8194050). Returns title, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, condition, seller, the number of sellers, shipping price, category, breadcrumb, images, description and the technical characteristics. An unknown id fails with an error that says so.
+Fetch one Darty.com product page by its id (the product code that Search Darty products returns, for example 8194050). Returns title, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, condition, seller, the number of sellers, shipping price, category, breadcrumb, images, description and the technical characteristics. An unknown id fails with an error that says so. On a managed browser, the site often blocks the run. Use your own browser (a paired device) for reliable runs.
 
 ### How do I automatically get Darty product on darty.com?
 

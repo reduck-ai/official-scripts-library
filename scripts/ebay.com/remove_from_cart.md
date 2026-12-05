@@ -1,11 +1,15 @@
 # Remove eBay item from cart
 
-Automatically remove eBay item from cart on ebay.com. Remove an item from your eBay (ebay.com) cart by item id (and variation_id for a multi-variation listing), whatever its quantity, and return what is left in the cart (lines, item count, subtotal). An item that is not in the cart is reported as not present, and nothing is changed.
+Automatically remove eBay item from cart on ebay.com. Remove an item from your eBay cart and get what is left in it.
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean your ebay.com cart before checkout. It removes the whole item, whatever its quantity, and returns the remaining lines, item count and subtotal. If the item is not in the cart, it says so and changes nothing. No account is needed.
 
 ## Run it
 

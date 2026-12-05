@@ -4,7 +4,7 @@ Automatically get Carrefour product on carrefour.fr. Get the full details of one
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-04 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,9 +27,10 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.fr/get-product
 
 - `id` (string, required)
 - `url` (string, required)
+- `name` (string, required)
 - `price` (number | null, required)
-- `title` (string, required)
 - `seller` (string, required)
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `available` (boolean, required)
 - `brand` (string | null, optional)
 - `images` (array, optional)
@@ -63,7 +64,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, brand, price, title, images, rating, seller, category, offer_id, available, description, max_quantity, other_offers, review_count, unit_price_label, best_other_offer_price.
+It returns id, url, name, brand, price, images, rating, seller, category, currency, offer_id, available, description, max_quantity, other_offers, review_count, unit_price_label, best_other_offer_price.
 
 ### Do I need to be logged in to carrefour.fr?
 

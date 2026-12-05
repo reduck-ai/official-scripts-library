@@ -1,11 +1,15 @@
 # Get Decathlon product
 
-Automatically get Decathlon product on decathlon.fr. Fetch one Decathlon.fr product page from its link (as returned by Search Decathlon products). Returns the title, brand, description, rating and review count, the color shown, the images, and the variants of that color: each size with its sku id (the id that Add Decathlon product to cart takes), offer id, price and struck-through list price in euros, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a Decathlon product page fails with an error that says so.
+Automatically get Decathlon product on decathlon.fr. Get a Decathlon.fr product's details, prices and sizes from its link.
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/get-product`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product before you buy. You get the title, brand, description, rating, images, and each size of the color shown with its price in euros, seller and whether it can be bought. It also lists the other colors with their links. The size id goes into the Add Decathlon product to cart script. A link that is not a Decathlon product page fails. No account is needed.
 
 ## Run it
 

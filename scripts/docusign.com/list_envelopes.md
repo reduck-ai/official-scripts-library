@@ -1,11 +1,15 @@
 # DocuSign — list envelopes
 
-Automatically list envelopes on docusign.com. List the envelopes (documents sent for signature) on the signed-in DocuSign account's Agreements page — the last 6 months, first page: each envelope's id, subject, status, sender, and created / sent / completed / last-modified dates — plus the account's folders (Drafts, Inbox, Sent, Deleted…) with their item counts. Read-only; signed out is a clear error. An account with no envelopes returns an empty list.
+Automatically list envelopes on docusign.com. List the envelopes on your DocuSign account, with their status, sender and dates, plus your folders.
 
 - Site: docusign.com
 - Address: `reduck/docusign.com/list_envelopes`
-- Updated: 2026-10-23 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see which documents were sent for signature and where each one stands. For each envelope you get its id, subject, status, sender and its created, sent, completed and last changed dates. It reads only the first page of the last 6 months, and it gives the item count of each folder. It changes nothing. It needs a browser signed in to DocuSign.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns total, folders, envelopes, nextStartPosition.
 
 ### Do I need to be logged in to docusign.com?
 
-Yes. It acts as you on docusign.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docusign.com cookies saved by the Reduck extension.
+Yes. It acts as you on docusign.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docusign.com.
 
 ### Does it change anything on docusign.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/docusign.com/list_envelopes, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docusign.com/list_envelopes

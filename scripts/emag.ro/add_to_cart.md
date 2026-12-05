@@ -1,11 +1,15 @@
 # Add product to emag.ro cart
 
-Automatically add product to emag.ro cart on emag.ro. Add an emag.ro product to the shopping cart from its product page link or product code, with an optional quantity, and return the cart as the site holds it afterwards: each line with its product id, offer id, name, seller, quantity, unit price and line price in lei (RON), plus the item count and products total. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product page that does not offer the add button (out of stock, no longer listed) fails with an error; a link that is not an emag.ro product page fails with an error.
+Automatically add product to emag.ro cart on emag.ro. Add an emag.ro product to your cart and get the cart with its prices in lei.
 
 - Site: emag.ro
 - Address: `reduck/emag.ro/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a product link or code, and a quantity if you want. It adds the product to the cart of this browser, and the lines already in it stay. Nothing is paid or ordered. A product that cannot be added, for example out of stock, fails with an error. No account is needed.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically search Academy products on academy.com. Search Academy Sports + Ou
 
 - Site: academy.com
 - Address: `reduck/academy.com/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-04 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -42,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/academy.com/search-products
 
 ### What does "Search Academy products" do?
 
-Search Academy Sports + Outdoors (academy.com, US) by free-text query, with the site's sort orders and its filters (product type, brand, color, deals, price band and the product's own attributes). Returns one page of about 30 products in the site's order: product link name (the id Get Academy product takes), part number (the id Get Academy product reviews takes), name, brand, link, image, price range in US dollars, the site's price notes (for example a lower price shown in the cart), rating, review count, color count and free shipping, plus the total count, page count, has_next_page and the filters the site offers, each value with its count and the string to pass back. A query that matches nothing can still list products the site finds close to it. Works on a managed browser without a proxy.
+Search Academy Sports + Outdoors (academy.com, US) by free-text query, with the site's sort orders and its filters (product type, brand, color, deals, price band and the product's own attributes). Returns one page of about 30 products in the site's order: product link name (the id Get Academy product takes), part number (the id Get Academy product reviews takes), name, brand, link, image, price range in US dollars, the site's price notes (for example a lower price shown in the cart), rating, review count, color count and free shipping, plus the total count, page count, has_next_page and the filters the site offers, each value with its count and the string to pass back. A query that matches nothing can still list products the site finds close to it. Run it on a managed browser with the country set to US. Without a country, or on a browser outside the US, Academy can show a "Press & Hold" check that no script can pass.
 
 ### How do I automatically search Academy products on academy.com?
 

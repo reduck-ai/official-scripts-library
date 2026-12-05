@@ -1,11 +1,15 @@
 # List a Google Drive folder
 
-Automatically list a Google Drive folder on drive.google.com. List the files and sub-folders directly inside a Google Drive folder, without recursing or downloading anything. Returns each item's id, name, type, size, dates, owner and link, with folders and files in separate lists, all in one answer for folders of up to 1000 items; a larger folder fails. Omit folderId to list My Drive's root (its folderName is null). Pass authuser to choose the signed-in Google account. An empty folder returns empty lists. Fails when signed out, and on an id that is unknown or names a file.
+Automatically list a Google Drive folder on drive.google.com. List the files and sub-folders directly inside a Google Drive folder, with their name, type, size, dates, owner and link.
 
 - Site: drive.google.com
 - Address: `reduck/drive.google.com/list_folder`
-- Updated: 2026-11-16 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what a folder holds before you open or share files. It does not go into sub-folders and downloads nothing. Without a folder id, it lists the root of My Drive. A folder with more than 1000 items fails. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns url, count, files, folders, folderId, folderName.
 
 ### Do I need to be logged in to drive.google.com?
 
-Yes. It acts as you on drive.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drive.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on drive.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drive.google.com.
 
 ### Does it change anything on drive.google.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/drive.google.com/list_folder, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drive.google.com/list_folder

@@ -1,11 +1,15 @@
 # Get El Corte Inglés product
 
-Automatically get El Corte Inglés product on elcorteingles.es. Fetch one El Corte Inglés Spain (elcorteingles.es) product page by product id or product link. Returns title, link, brand, barcode number, price and struck-through price in euros, discount, main image and all images, status, seller (El Corte Inglés or a marketplace seller), category path, description, technical data, every colour and size with its own reference, price and status, and the offers of the marketplace sellers when the page lists them. Texts are in Spanish. An unknown product id fails with an error that says so. Ratings are not returned: the site does not give them with the product data.
+Automatically get El Corte Inglés product on elcorteingles.es. Get the full data of one El Corte Inglés Spain product: price, discount, colours, sizes and sellers.
 
 - Site: elcorteingles.es
 - Address: `reduck/elcorteingles.es/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a product id or link. You get the title, brand, barcode number, prices in euros, images, category, description, technical data and each colour and size with its own price and status. It also gives the marketplace sellers' offers when the page lists them. Texts are in Spanish, and ratings are not returned. No account is needed.
 
 ## Run it
 

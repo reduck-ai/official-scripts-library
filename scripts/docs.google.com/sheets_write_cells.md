@@ -1,11 +1,15 @@
 # Sheets: write cells
 
-Automatically write cells on docs.google.com. Write a 2D block of values into one tab of a Google Spreadsheet, top-left at startCell, like the Sheets API: null leaves a cell as it is, "" clears it, anything else replaces it as if typed (dropdown rules and formatting stay; clearing a dropdown cell removes its dropdown). Returns range, rows, cols, saved once every edit is saved. A value the sheet refuses (data validation, outside the grid) stops the run with the sheet's own message. Values are parsed per the spreadsheet locale ("1.5" in a FR sheet becomes 1 May; prefix ' to force text); leading = enters a formula; needs edit rights.
+Automatically write cells on docs.google.com. Write a block of values into a tab of a Google Sheet, from a start cell.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/sheets_write_cells`
-- Updated: 2026-11-27 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill or update a spreadsheet from an agent. It types the values as you: an empty value leaves a cell as it is, an empty text clears it, and a value that starts with = becomes a formula. Values are read in the spreadsheet's locale, so start a value with ' to keep it as text. If the sheet refuses a value, the run stops with the sheet's message. It needs a browser signed in to Google, with edit rights on the sheet.
 
 ## Run it
 

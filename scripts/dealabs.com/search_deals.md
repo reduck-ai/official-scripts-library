@@ -1,11 +1,15 @@
 # Search Dealabs deals
 
-Automatically search Dealabs deals on dealabs.com. Search the deals and vouchers posted on Dealabs (France's deal community) by keyword, with the site's own filters: sort order, hide expired or local offers, price range, minimum temperature (the community vote) and period. Returns one page of 30 results with the page count. Each deal has its id, link, title, type, temperature, price and previous price in euros, discount, shipping, voucher code, merchant, category, image, who posted it, comment count, dates, and whether it is expired or local. Without a period, Dealabs searches the last year. A search with no match returns an empty list.
+Automatically search Dealabs deals on dealabs.com. Search Dealabs deals and vouchers by keyword, with price, temperature, merchant and voucher code.
 
 - Site: dealabs.com
 - Address: `reduck/dealabs.com/search_deals`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find current deals on a product in France. You can sort, set a price range, set a minimum temperature (the community vote) and hide expired or local offers. Each page has 30 deals. Without a period, Dealabs searches the last year. No account is needed.
 
 ## Run it
 

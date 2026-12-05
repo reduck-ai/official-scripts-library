@@ -1,11 +1,15 @@
 # ngrok whoami (signed-in account)
 
-Report which ngrok dashboard account this browser is signed in as: the email, numeric account id and plan (Free, Personal, Pro…). Fails with a signed-out error when the browser is not signed in to ngrok.
+Check which ngrok account this browser is signed in to: email, account id and plan.
 
 - Site: dashboard.ngrok.com
 - Address: `reduck/dashboard.ngrok.com/whoami`
-- Updated: 2026-11-18 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other ngrok scripts. If the browser is signed out, the run fails with an error that says so. It reads nothing else from the account.
 
 ## Run it
 
@@ -44,7 +48,7 @@ It returns plan, email, userId, evidence, loggedIn, accountId.
 
 ### Do I need to be logged in to dashboard.ngrok.com?
 
-Yes. It acts as you on dashboard.ngrok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dashboard.ngrok.com cookies saved by the Reduck extension.
+Yes. It acts as you on dashboard.ngrok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dashboard.ngrok.com.
 
 ### Does it change anything on dashboard.ngrok.com, or only read data?
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/dashboard.ngrok.com/whoami, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dashboard.ngrok.com/whoami

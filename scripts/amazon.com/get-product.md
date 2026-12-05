@@ -4,7 +4,7 @@ Automatically get Amazon product on amazon.com. Get the details of one Amazon pr
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get-product`
-- Updated: 2026-12-03 (v24)
+- Updated: 2026-12-04 (v25)
 - Author: Reduck AI (reduck)
 
 ## About

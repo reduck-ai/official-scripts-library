@@ -1,11 +1,15 @@
 # Delete Discord message
 
-Automatically delete Discord message on discord.com. Deletes a single Discord message by id (e.g. to clean up a message you sent). Requires being logged in as the message's author or having Manage Messages in the channel.
+Automatically delete Discord message on discord.com. Delete one Discord message by its id.
 
 - Site: discord.com
 - Address: `reduck/discord.com/delete_message`
-- Updated: 2026-11-27 (v13)
+- Updated: 2026-11-30 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a message, for example one you sent. It deletes the message as you. You must be the author of the message or have the Manage Messages permission in the channel. It needs a browser signed in to Discord.
 
 ## Run it
 

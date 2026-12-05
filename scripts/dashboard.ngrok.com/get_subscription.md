@@ -1,11 +1,15 @@
 # ngrok — get subscription
 
-Automatically get subscription on dashboard.ngrok.com. Read the signed-in ngrok account's subscription: current plan, billing interval, renewal date, the plan scheduled for the next period, the current billing period, and the credit balance with its original grant and expiry. Read-only; signed out is a clear error.
+Automatically get subscription on dashboard.ngrok.com. Read your ngrok subscription: plan, billing interval, renewal date and credit balance.
 
 - Site: dashboard.ngrok.com
 - Address: `reduck/dashboard.ngrok.com/get_subscription`
-- Updated: 2026-11-23 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check what you pay for ngrok and when it renews. You also get the plan set for the next period and when the credits expire. It only reads. It needs a browser signed in to ngrok.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns plan, renewsAt, scheduledPlan, intervalMonths, creditExpiresAt, curre
 
 ### Do I need to be logged in to dashboard.ngrok.com?
 
-Yes. It acts as you on dashboard.ngrok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dashboard.ngrok.com cookies saved by the Reduck extension.
+Yes. It acts as you on dashboard.ngrok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dashboard.ngrok.com.
 
 ### Does it change anything on dashboard.ngrok.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/dashboard.ngrok.com/get_subscr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dashboard.ngrok.com/get_subscription

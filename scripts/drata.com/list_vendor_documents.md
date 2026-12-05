@@ -1,11 +1,15 @@
 # List a Drata vendor's documents and security reviews
 
-Automatically list a Drata vendor's documents and security reviews on drata.com. Lists what Drata holds for one vendor: its status, type, risk levels, sub-processor and PII flags, the documents attached to it (name, type, date added, who added it) and its security reviews. Takes the vendor's Drata id. Read-only. Requires being signed in to Drata.
+Automatically list a Drata vendor's documents and security reviews on drata.com. See what Drata holds for one vendor: its status, risk levels, documents and security reviews.
 
 - Site: drata.com
 - Address: `reduck/drata.com/list_vendor_documents`
-- Updated: 2026-11-17 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare a vendor review or an audit. For each document you get its name, type, the date it was added and who added it. You also see if the vendor is a sub-processor or handles personal data. Give it the vendor's Drata id. It only reads data. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -59,7 +63,7 @@ It returns name, risk, type, hasPii, status, vendorId, documents, impactLevel, d
 
 ### Do I need to be logged in to drata.com?
 
-Yes. It acts as you on drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drata.com.
 
 ### Does it change anything on drata.com, or only read data?
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/drata.com/list_vendor_document
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drata.com/list_vendor_documents

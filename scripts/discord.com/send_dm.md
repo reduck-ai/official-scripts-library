@@ -1,11 +1,15 @@
 # Send Discord DM
 
-Automatically send Discord DM on discord.com. Send a direct message to a Discord user, addressed by their username. Opens (or reuses) the one-to-one DM conversation and posts the message there. Returns sent, the created message's messageId, the DM channelId, timestamp, and the content as Discord stored it, plus the recipient's resolved handle so the message is provably not sent to a near-name match. This is a write and the recipient is notified: confirm the exact recipient and text with the user before running, and note that approval for one message does not carry over to another.
+Automatically send Discord DM on discord.com. Send a direct message to a Discord user by their username.
 
 - Site: discord.com
 - Address: `reduck/discord.com/send_dm`
-- Updated: 2026-11-23 (v16)
+- Updated: 2026-11-30 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+It opens or reuses the one-to-one conversation with that user and posts your message as you. You get the message id, the time it was sent, the text as Discord stored it and the recipient's resolved handle, so you can check it went to the right person. The recipient gets a notification, so confirm the recipient and the text before each run. It needs a browser signed in to Discord.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns sent, content, dry_run, channelId, messageId, recipient, timestamp.
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/send_dm, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/send_dm

@@ -1,11 +1,15 @@
 # List the Dell cart
 
-Automatically list the Dell cart on dell.com. Read the Dell US store cart of this browser: each line with product id, name, quantity, unit price and line price, plus the item subtotal.
+Automatically list the Dell cart on dell.com. Read the Dell US cart of this browser, with each product, quantity and price.
 
 - Site: dell.com
 - Address: `reduck/dell.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check what is in the Dell cart before you go on. Each line has the product id, name, quantity, unit price and line price, with the subtotal. No account is needed.
 
 ## Run it
 

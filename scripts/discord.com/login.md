@@ -1,11 +1,15 @@
 # Discord login
 
-Opens the Discord web app on the signed-in session and returns the username and display name it is signed in as. Run this first: the other Discord scripts need a signed-in session. Fails with a signed-out error when the browser is not signed in to Discord, or when Discord is open in another tab of the same account.
+Check that this browser is signed in to Discord, and with which account.
 
 - Site: discord.com
 - Address: `reduck/discord.com/login`
-- Updated: 2026-10-19 (v17)
+- Updated: 2026-11-30 (v17)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it first: the other Discord scripts need a signed-in browser. If the browser is signed out, or if Discord is open in another tab of the same account, the run fails and says so.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns url, username, displayName.
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/login, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/login

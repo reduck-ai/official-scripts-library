@@ -1,11 +1,15 @@
 # Book Doctolib appointment
 
-Automatically book Doctolib appointment on doctolib.fr. Book a Doctolib appointment for the signed-in account holder: one practitioner practice, one visit motive and one slot, as List Doctolib slots returns them. By default it stops at Doctolib's checkout without booking: Doctolib then holds the slot for 15 minutes in this browser, and the result shows the practitioner, address, motive, patient, price and the questions Doctolib asks before it books. With confirm set to true it books the slot and returns the appointment, whose id Cancel Doctolib appointment takes. A run with confirm true within those 15 minutes books the held slot. Doctolib asks some practitioners' patients whether they have consulted before: pass new_patient for those. It fails with a clear message when the slot is no longer free, when another booking is still held in this browser, or when the practitioner asks questions this script cannot answer.
+Automatically book Doctolib appointment on doctolib.fr. Book a Doctolib appointment with a practitioner, for a visit reason and a time slot.
 
 - Site: doctolib.fr
 - Address: `reduck/doctolib.fr/book_appointment`
-- Updated: 2026-11-02 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Take the practice, reason and slot from List Doctolib slots. By default it stops before booking and shows the practitioner, address, price and the questions Doctolib asks, while Doctolib holds the slot for 15 minutes. With confirm set to true, it books the appointment as you. It fails with a clear message when the slot is no longer free. It needs a browser signed in to Doctolib.
 
 ## Run it
 
@@ -62,7 +66,7 @@ It returns price, stage, motive, address, patient, questions, start_date, telehe
 
 ### Do I need to be logged in to doctolib.fr?
 
-Yes. It acts as you on doctolib.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the doctolib.fr cookies saved by the Reduck extension.
+Yes. It acts as you on doctolib.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for doctolib.fr.
 
 ### Does it change anything on doctolib.fr, or only read data?
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/doctolib.fr/book_appointment, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/doctolib.fr/book_appointment

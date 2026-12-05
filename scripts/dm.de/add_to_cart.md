@@ -1,11 +1,15 @@
 # Add a product to the dm cart
 
-Automatically add a product to the dm cart on dm.de. Add a product to the guest shopping cart of this browser on dm Germany (dm.de, the German store), by product id or product link, with a quantity from 1 to 10. Returns the cart after the add (number of articles, value of the articles and currency, every line) and the product and quantity that were added. Prices are the online shop prices dm shows a new guest with no dm store chosen. A product the online shop does not sell now, an unknown product id, or a link that is not a product page fails with an error that says so. No sign-in needed; nothing is ordered or paid.
+Automatically add a product to the dm cart on dm.de. Add a dm Germany product to your cart and see the cart afterwards.
 
 - Site: dm.de
 - Address: `reduck/dm.de/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a dm cart for a later checkout. It adds 1 to 10 units, as a guest. Prices are the online prices for a new guest with no dm store chosen. A product the online shop does not sell now fails with an error. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

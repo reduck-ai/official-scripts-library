@@ -1,11 +1,15 @@
 # Search emag.ro products
 
-Automatically search emag.ro products on emag.ro. Search emag.ro by free-text query and return one page of results in emag's own order: the total result count, whether a next page exists, and the items (product id, offer id, product code, title, link, price in lei (RON), rating, review count, stock status). Results include sponsored products. Stop paging when has_next_page is false. Pass a product code or link to Get emag.ro product.
+Automatically search emag.ro products on emag.ro. Search emag.ro and get one page of products with price in lei, rating, review count and stock.
 
 - Site: emag.ro
 - Address: `reduck/emag.ro/search-products`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products and prices on eMAG Romania. Results include sponsored products and come in eMAG's own order. Stop when there is no next page. Pass a product code or link to the Get emag.ro product script for details. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # DocuSign — upload a document as a draft envelope
 
-Automatically upload a document as a draft envelope on docusign.com. Upload a document to DocuSign as a new draft envelope on the signed-in account and return the envelope id, the document's id and name, and its page count. It only creates the draft: no recipients are added and nothing is sent. Signed out is a clear error.
+Automatically upload a document as a draft envelope on docusign.com. Upload a document to DocuSign as a new draft envelope and get its envelope id and page count.
 
 - Site: docusign.com
 - Address: `reduck/docusign.com/upload_document`
-- Updated: 2026-10-29 (v21)
+- Updated: 2026-12-01 (v21)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it as the first step to prepare a document for signature. You get the envelope id, the document's id and name, and its page count. It only creates the draft as you: it adds no recipients and sends nothing. It needs a browser signed in to DocuSign.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns status, document, draftUrl, accountId, envelopeId.
 
 ### Do I need to be logged in to docusign.com?
 
-Yes. It acts as you on docusign.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docusign.com cookies saved by the Reduck extension.
+Yes. It acts as you on docusign.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docusign.com.
 
 ### Does it change anything on docusign.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/docusign.com/upload_document, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docusign.com/upload_document

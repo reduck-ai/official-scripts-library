@@ -1,11 +1,15 @@
 # List Dropbox invoices
 
-Automatically list Dropbox invoices on dropbox.com. List Dropbox billing history for the signed-in account (Manage › Billing), with per-entry date, description, status and amount. Returns invoiceUrl and receiptUrl per payment, both session-gated HTML pages. Dropbox exposes no direct PDF, so print-to-PDF to archive.
+Automatically list Dropbox invoices on dropbox.com. List the Dropbox billing history of your account, with the date, description, status and amount of each entry.
 
 - Site: dropbox.com
 - Address: `reduck/dropbox.com/list_invoices`
-- Updated: 2026-11-06 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Dropbox invoices for accounting. Each payment has links to its invoice and receipt pages. Dropbox gives no PDF file, so print the page to PDF to keep a copy. It needs a browser signed in to Dropbox.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns count, invoices.
 
 ### Do I need to be logged in to dropbox.com?
 
-Yes. It acts as you on dropbox.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dropbox.com cookies saved by the Reduck extension.
+Yes. It acts as you on dropbox.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dropbox.com.
 
 ### Does it change anything on dropbox.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/dropbox.com/list_invoices, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dropbox.com/list_invoices

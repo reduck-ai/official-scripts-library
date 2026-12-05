@@ -1,11 +1,15 @@
 # Google Docs: sign a document sent for eSignature
 
-Sign a Google Docs / Drive eSignature request addressed to the signed-in account: fills every field the signer has, on any page. Signature and initials are generated from the full name and initials you give, name fields print the full name, text fields take your values by field id (from get_signature_request), and date fields fill themselves. Then it completes the signing and checks the text Google received. Returns the account that signed, each field with its page (and text values), and how many other signers are still pending. Refuses when the account is not a signer, has already signed, or the request was cancelled, and when initials or a text value are needed but not given. Google asks the signer to accept its eSignature terms before completing: pass acceptTerms only when the user agrees to them, otherwise nothing is signed. When the browser is signed in to several Google accounts, pass the account to act as.
+Sign a Google Docs eSignature request that was sent to your account.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/sign_document`
-- Updated: 2026-11-19 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to sign a contract or a form from an agent. It fills every field for you, makes the signature and initials from the name you give, completes the signing as you and checks what Google received. It refuses when you are not a signer, have already signed, or the request was cancelled. Google asks you to accept its eSignature terms, and nothing is signed unless you agree. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns url, title, fields, fileId, signed, signedAs, fieldsSigned, otherSign
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/sign_document,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/sign_document

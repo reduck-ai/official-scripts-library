@@ -1,11 +1,15 @@
 # Google Docs: request eSignatures on a document
 
-Automatically request eSignatures on a document on docs.google.com. Send a Google Doc out for eSignature: Google makes a PDF copy and emails each signer a link to sign it. Signers are given in the order of the document's signer roles. When the document has no fields yet, it adds one signer role per email (up to 10, all different), named after the signer, and one Signature field per signer. Pass signatureLine (for example the underscores after "Signature:") to put each signer's box on the document's own signature lines, in order; without it the boxes go at the end of the document with the signer's name above each. Pass signerNames to use names instead of emails. Returns the PDF's link, which sign_document, get_signature_request and cancel_signature_request take. Google asks to confirm before sharing with signers outside the sender's organisation: pass allowExternal only when the user agrees, otherwise nothing is sent. Use dryRun to check the request without sending it. Needs edit access and a Google account that has eSignature (most Workspace plans and Google One Premium). When the browser is signed in to several Google accounts, pass the account to act as.
+Automatically request eSignatures on a document on docs.google.com. Send a Google Doc out for eSignature, so each signer gets an email with a link to sign a PDF copy.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/request_signatures`
-- Updated: 2026-11-19 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+It sends the request as you, and adds signer roles and signature boxes when the document has none yet, up to 10 signers. You get the PDF's link, which the other eSignature scripts take. Signers outside your organisation get nothing unless you allow it, and a dry run checks the request without sending it. It needs a browser signed in to a Google account that has eSignature and edit access to the document.
 
 ## Run it
 
@@ -63,7 +67,7 @@ It returns id, sent, pdfId, pdfUrl, signers, fieldAdded, accountUsed, signerRole
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -75,6 +79,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/request_signat
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/request_signatures

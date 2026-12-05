@@ -1,11 +1,15 @@
 # Get DICK'S product reviews
 
-Automatically get DICK'S product reviews on dickssportinggoods.com. Read one page of the customer reviews of a DICK'S Sporting Goods product, 15 at a time as the site loads them, with the site's sort orders and its filters (star rating, with images or videos, verified purchases). Each review gives its rating, title, text, author, date, recommendation, helpful votes, verified and incentivized badges, the site it was first posted on, photos and the secondary ratings (quality, value, fit). total_results is the count for the filters. A product with no review returns an empty list, and so does a product id the site does not know: the site answers both the same way.
+Automatically get DICK'S product reviews on dickssportinggoods.com. Read the customer reviews of a DICK'S Sporting Goods product, with rating, text and photos.
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/get-product-reviews`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get 15 reviews per page, with the site's sort orders and filters, such as star rating or verified purchases. Each review has its author, date, helpful votes and the other ratings, such as quality and fit. An empty list can mean no reviews or an unknown product. No account is needed.
 
 ## Run it
 

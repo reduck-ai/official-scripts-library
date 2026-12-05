@@ -1,11 +1,15 @@
 # Switch Discord display language
 
-Automatically switch Discord display language on discord.com. Change the display language of the signed-in Discord account, via User Settings &gt; Language &amp; Time. Accepts en, fr, de, it and es, and reads the new setting back off the settings page so the result confirms the change rather than echoing the request. It works whatever language the account is currently displaying in. This changes account-level state for everyone using that account. Requires being logged in.
+Automatically switch Discord display language on discord.com. Change the display language of your Discord account to English, French, German, Italian or Spanish.
 
 - Site: discord.com
 - Address: `reduck/discord.com/switch_language`
-- Updated: 2026-11-23 (v12)
+- Updated: 2026-12-02 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to set a known language before other Discord scripts. It changes the setting as you, and reads it back to confirm the change. The change applies to the whole account, for everyone who uses it. It needs a browser signed in to Discord.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns language, confirmedNative.
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/switch_language, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/switch_language

@@ -1,11 +1,15 @@
 # Doctolib location autocomplete
 
-Doctolib place suggestions for a free-text location (city, neighborhood, street): each with the label and city as Doctolib shows them, the context line, the address for a street, the country and the Google place id. Returns [] when Doctolib suggests nothing.
+Get the place suggestions that Doctolib gives for a city, neighborhood or street.
 
 - Site: doctolib.fr
 - Address: `reduck/doctolib.fr/autocomplete`
-- Updated: 2026-11-06 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to turn a free-text location into a place Doctolib knows, before a search. Each suggestion comes with its label, city, country and Google place id, and the address for a street. If Doctolib suggests nothing, the list is empty. No account is needed.
 
 ## Run it
 
@@ -51,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/doctolib.fr/autocomplete, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/doctolib.fr/autocomplete

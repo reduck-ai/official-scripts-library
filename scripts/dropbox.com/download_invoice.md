@@ -1,11 +1,15 @@
 # Download Dropbox invoice as PDF
 
-Automatically download Dropbox invoice as PDF on dropbox.com. Download one Dropbox invoice or receipt as a PDF. Pass the invoiceUrl or receiptUrl from dropbox.com/list_invoices (or either one as url). Returns the file name and where the PDF was saved: a path in the browser's downloads folder, or a url to the file on a managed browser. A browser not signed in to Dropbox fails with a message saying so.
+Automatically download Dropbox invoice as PDF on dropbox.com. Download one Dropbox invoice or receipt as a PDF file.
 
 - Site: dropbox.com
 - Address: `reduck/dropbox.com/download_invoice`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Dropbox invoices for your accounting. Give it the invoice or receipt link from the list_invoices script. You get the file name and where the PDF was saved: a path in the browser's downloads folder, or a link to the file on a managed browser. It needs a browser signed in to Dropbox.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns url, path, filename.
 
 ### Do I need to be logged in to dropbox.com?
 
-Yes. It acts as you on dropbox.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dropbox.com cookies saved by the Reduck extension.
+Yes. It acts as you on dropbox.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dropbox.com.
 
 ### Does it change anything on dropbox.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/dropbox.com/download_invoice, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dropbox.com/download_invoice

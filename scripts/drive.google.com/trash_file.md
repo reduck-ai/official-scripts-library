@@ -1,11 +1,15 @@
 # Move a Google Drive file to the Bin
 
-Automatically move a Google Drive file to the Bin on drive.google.com. Moves a file to Drive's Bin (never a permanent delete), given just the file's id — its parent folder is resolved automatically.
+Automatically move a Google Drive file to the Bin on drive.google.com. Move a Google Drive file to the Bin, from the file's id.
 
 - Site: drive.google.com
 - Address: `reduck/drive.google.com/trash_file`
-- Updated: 2026-11-19 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up your Drive. It moves the file as you and never deletes it for good. It needs a browser signed in to Google Drive.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns fileId, trashed.
 
 ### Do I need to be logged in to drive.google.com?
 
-Yes. It acts as you on drive.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drive.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on drive.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drive.google.com.
 
 ### Does it change anything on drive.google.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/drive.google.com/trash_file, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drive.google.com/trash_file

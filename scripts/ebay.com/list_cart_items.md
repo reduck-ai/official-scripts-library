@@ -1,11 +1,15 @@
 # List eBay cart items
 
-Automatically list eBay cart items on ebay.com. List the items in your eBay (ebay.com) cart: for each line its item id, variation, title, seller, condition, quantity, unit price, line total and shipping cost, plus the cart's item count, subtotal and currency, and whether it is this browser's guest cart. An empty cart returns an empty list. Saved-for-later items are not included.
+Automatically list eBay cart items on ebay.com. List the items in your eBay cart, with price, shipping cost and seller for each line.
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a cart before you check out. You also get the subtotal and if it is the browser's guest cart. Saved-for-later items are not included. No account is needed.
 
 ## Run it
 

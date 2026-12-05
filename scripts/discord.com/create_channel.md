@@ -1,11 +1,15 @@
 # create_channel
 
-Create a channel in a Discord server — text, voice, announcement, stage or forum — optionally inside a category. Requires the Manage Channels permission in that server. Returns the new channel's channelId, name, type, url, parentId and guildId. If a channel with the same name and type already exists in that category, it is reported with already_present instead of creating a duplicate. Discord lowercases and hyphenates text and forum channel names, so the returned name may differ from the one you passed.
+Create a text, voice, announcement, stage or forum channel in a Discord server.
 
 - Site: discord.com
 - Address: `reduck/discord.com/create_channel`
-- Updated: 2026-10-22 (v16)
+- Updated: 2026-12-01 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+You can put the channel in a category. It creates the channel as you, so you need the Manage Channels permission in that server. If a channel with the same name and type is already in that category, it tells you and creates no copy. Discord can change the name to lowercase with hyphens. It needs a browser signed in to Discord.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns url, name, type, guildId, parentId, typeCode, channelId, already_pres
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/create_channel, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/create_channel

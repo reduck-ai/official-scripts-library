@@ -1,11 +1,15 @@
 # Sheets: clear range
 
-Automatically clear range on docs.google.com. Clear the values of an A1 range in one tab of a Google Spreadsheet (values only, formatting stays). Returns range and cleared. Clearing an already-empty range is a safe no-op; needs edit rights.
+Automatically clear range on docs.google.com. Clear the values of a range in one tab of a Google Sheets spreadsheet, and keep the formatting.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/sheets_clear_range`
-- Updated: 2026-11-19 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to empty a block of cells before you write new data. Give the range in A1 notation, for example B2:D20. It deletes the values in the spreadsheet as you. Clearing a range that is already empty changes nothing. It needs a browser signed in to Google, with edit rights on the spreadsheet.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns range, cleared.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/sheets_clear_r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_clear_range

@@ -1,11 +1,15 @@
 # Remove product from emag.ro cart
 
-Automatically remove product from emag.ro cart on emag.ro. Remove a product from the emag.ro cart of this browser by its product id, whatever its quantity, and return what is left in the cart: each line with its product id, offer id, name, seller, quantity, unit price and line price in lei (RON), plus the item count and products total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. When the same product is in the cart from several sellers, pass the offer id to pick the line.
+Automatically remove product from emag.ro cart on emag.ro. Remove a product from your emag.ro cart, whatever its quantity, and get what is left in lei.
 
 - Site: emag.ro
 - Address: `reduck/emag.ro/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id. If the same product is in the cart from several sellers, give the offer id to pick the line. If the product is not in the cart, the cart does not change and the result says so. It removes the product from the cart of this browser.
 
 ## Run it
 

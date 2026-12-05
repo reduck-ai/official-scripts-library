@@ -1,11 +1,15 @@
 # List Discord forum posts
 
-Automatically list Discord forum posts on discord.com. List the posts (threads) of a Discord forum channel, newest first, active and archived alike, optionally only those Discord's forum search matches for a text. Large forums are read in full: limit sets how many come back in one call, and next_offset, passed back as offset, reads the next ones; total_results is Discord's count of matching posts. Per post: threadId, name, url, createdAt, the author (id, username, and the name the server shows), Discord's message count, the opening message, tags (id and name), and whether it is archived, locked or pinned. Pass a post's url to discord.com/read_messages to read its replies. Reading marks nothing as read. Fails with a clear error when the channel is a text channel (use discord.com/read_messages), when the account is not in the server, or when its roles do not let it read the forum's posts. Requires being signed in.
+Automatically list Discord forum posts on discord.com. List the posts of a Discord forum channel, newest first, with their author, tags and opening message.
 
 - Site: discord.com
 - Address: `reduck/discord.com/list_forum_posts`
-- Updated: 2026-11-11 (v21)
+- Updated: 2026-11-30 (v21)
 - Author: Reduck AI (reduck)
+
+## About
+
+It reads active and archived posts, and you can keep only the posts that match a text search. Large forums are read in full, page by page. To read the replies of a post, pass its link to the read_messages script. Nothing is marked as read. It needs a browser signed in to Discord.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns count, posts, complete, channelId, next_offset, total_results.
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/list_forum_posts, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/list_forum_posts

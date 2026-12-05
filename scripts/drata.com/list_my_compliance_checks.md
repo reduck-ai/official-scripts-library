@@ -1,11 +1,15 @@
 # Drata: list my compliance checks
 
-Automatically list my compliance checks on drata.com. List the signed-in employee's own Drata compliance checks (the items on the Drata employee hub): each check's type, pass/fail status, completion date, last check and expiry, plus totals. Read-only; changes nothing in Drata.
+Automatically list my compliance checks on drata.com. List your own Drata compliance checks, with their status and expiry dates.
 
 - Site: drata.com
 - Address: `reduck/drata.com/list_my_compliance_checks`
-- Updated: 2026-10-02 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see which employee checks you still have to do. Each check gives its type, pass or fail status, completion date, last check and expiry, with totals. It changes nothing in Drata. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns total, checks, passing, startDate, workspaceSlug, employmentStatus.
 
 ### Do I need to be logged in to drata.com?
 
-Yes. It acts as you on drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drata.com.
 
 ### Does it change anything on drata.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/drata.com/list_my_compliance_c
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drata.com/list_my_compliance_checks

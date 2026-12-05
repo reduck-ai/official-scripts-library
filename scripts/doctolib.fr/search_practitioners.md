@@ -1,11 +1,15 @@
 # Search Doctolib practitioners
 
-Automatically search Doctolib practitioners on doctolib.fr. Search Doctolib practitioners by specialty and location. Returns total, page, and providers with full_name, specialty, address, sector, payment_means, languages, telehealth, online_booking, matched_visit_motive, and profile_path. There are 20 providers per page and the order is server-ranked; profile_path (including ?pid=practice-N) is the join key for get_practitioner and list_slots.
+Automatically search Doctolib practitioners on doctolib.fr. Search Doctolib for practitioners by specialty and location, with address, languages and booking options.
 
 - Site: doctolib.fr
 - Address: `reduck/doctolib.fr/search_practitioners`
-- Updated: 2026-11-05 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a doctor or other practitioner in France. You get 20 results per page, in Doctolib's order, with the specialty, address, sector, payment means, languages, video consultation and online booking. Each result has a profile link for the get_practitioner and list_slots scripts. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/doctolib.fr/search_practitione
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/doctolib.fr/search_practitioners

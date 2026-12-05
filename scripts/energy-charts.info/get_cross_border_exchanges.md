@@ -1,11 +1,15 @@
 # Get Energy-Charts cross-border electricity exchanges
 
-Automatically get Energy-Charts cross-border electricity exchanges on energy-charts.info. Read the Energy-Charts (Fraunhofer ISE) import and export chart of a European country for a year, half-year, quarter, meteorological season or month: the electricity, in GWh, that each country of the chart exported to each other one, for the country and its neighbours. Choose the scheduled commercial exchanges (cross-border trading, the default) or the measured physical flows. Use country "all" or "eu" for every European country or the EU. Each exchange is one direction (from, to), so a border has up to two; pairs with no exchange are left out, so a future period gives an empty list. Data starts in 2015.
+Automatically get Energy-Charts cross-border electricity exchanges on energy-charts.info. Get the electricity, in GWh, that European countries export to each other, from Energy-Charts (Fraunhofer ISE).
 
 - Site: energy-charts.info
 - Address: `reduck/energy-charts.info/get_cross_border_exchanges`
-- Updated: 2026-11-07 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to study the electricity trade of a country and its neighbours for a year, half-year, quarter, season or month. Choose the scheduled commercial exchanges (the default) or the measured physical flows. Use "all" or "eu" for every European country or for the EU. Data starts in 2015, and a future period gives an empty list. No account is needed.
 
 ## Run it
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/energy-charts.info/get_cross_b
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/energy-charts.info/get_cross_border_exchanges

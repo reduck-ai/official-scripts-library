@@ -1,11 +1,15 @@
 # Get Dribbble shot
 
-Automatically get Dribbble shot on dribbble.com. Fetch a Dribbble shot's details from its url: title, description, owner, images and comment count.
+Automatically get Dribbble shot on dribbble.com. Get a Dribbble shot from its link: title, description, designer, images and comment count.
 
 - Site: dribbble.com
 - Address: `reduck/dribbble.com/get_shot`
-- Updated: 2026-11-23 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to save or share design work you find on Dribbble. Give it the shot's link. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/dribbble.com/get_shot, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dribbble.com/get_shot

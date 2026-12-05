@@ -1,11 +1,15 @@
 # Search Dust conversations
 
-Automatically search Dust conversations on dust.tt. Search the signed-in Dust workspace's conversations by title text. Returns workspaceId and the matching conversations (sId, title, created, updated, spaceName), newest-updated first, with hasMore and nextCursor. sId is the join key for get_messages. The search covers conversation titles, not message bodies, so a word spoken inside a chat will not match unless it is also in the title — and Dust titles conversations automatically, so titles are paraphrases of the opening message. An empty match list is a real answer about the query, not a failure. Requires being signed in to dust.tt.
+Automatically search Dust conversations on dust.tt. Search the conversations of your Dust workspace by title, newest updated first.
 
 - Site: dust.tt
 - Address: `reduck/dust.tt/search_conversations`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a past conversation and then read its messages. For each match you get its id, title, created and updated dates, and its space. It searches titles only, not the text of the messages, and Dust writes the titles automatically. It needs a browser signed in to Dust.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns query, hasMore, nextCursor, workspaceId, conversations.
 
 ### Do I need to be logged in to dust.tt?
 
-Yes. It acts as you on dust.tt: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dust.tt cookies saved by the Reduck extension.
+Yes. It acts as you on dust.tt: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dust.tt.
 
 ### Does it change anything on dust.tt, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/dust.tt/search_conversations, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dust.tt/search_conversations

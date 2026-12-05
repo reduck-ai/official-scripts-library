@@ -1,11 +1,15 @@
 # Add eBay item to cart
 
-Automatically add eBay item to cart on ebay.com. Add an eBay (ebay.com) Buy It Now item to your cart by item id, with an optional quantity, as a guest or signed in. For a listing with variations (size, color...), pass variation_id. Returns the item's cart line after the add (title, seller, quantity, unit price, line total, shipping), the cart's item count and subtotal, and whether it is a guest cart. A listing that does not exist, has ended, or sells only by auction fails with a message that says so. Never checks out.
+Automatically add eBay item to cart on ebay.com. Add an eBay Buy It Now item to your cart and get the cart line and subtotal.
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill an eBay cart by item id, as a guest or signed in. For a listing with sizes or colors, give the variation id. An item that does not exist, has ended or sells only by auction fails with a message. It never checks out. No account is needed.
 
 ## Run it
 

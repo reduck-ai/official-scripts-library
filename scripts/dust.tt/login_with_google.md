@@ -1,11 +1,15 @@
 # Dust login (Google SSO)
 
-Log into Dust with Continue with Google, handling the Google account chooser and consent screen, and land in your Dust workspace. Returns straight away if you are already signed in, and reports the Dust account and workspace. Optionally pass which Google account to use. Needs a browser that is already signed in to Google.
+Sign in to Dust with your Google account and land in your Dust workspace.
 
 - Site: dust.tt
 - Address: `reduck/dust.tt/login_with_google`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Dust scripts. It goes through the Google account chooser and consent screen as you. If you are already signed in, it returns at once with the Dust account and workspace. You can choose which Google account to use. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/dust.tt/login_with_google, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dust.tt/login_with_google

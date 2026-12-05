@@ -1,11 +1,15 @@
 # List E.Leclerc cart items
 
-Automatically list E.Leclerc cart items on e.leclerc. List the products in the e.leclerc basket.
+Automatically list E.Leclerc cart items on e.leclerc. List the products in your E.Leclerc basket.
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check what is in the basket before you add, remove or order. It reads the basket of this browser. No account is needed.
 
 ## Run it
 

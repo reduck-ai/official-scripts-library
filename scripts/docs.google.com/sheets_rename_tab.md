@@ -1,11 +1,15 @@
 # Google Sheets: rename tab
 
-Automatically rename tab on docs.google.com. Rename one tab of a Google Spreadsheet by gid. Returns the gid and the name as displayed after the rename. If no tab in the spreadsheet has that gid it stops with a clear error instead of renaming a different tab. Waits for the editor's save before resolving; needs edit rights.
+Automatically rename tab on docs.google.com. Rename one tab of a Google Sheets spreadsheet and get the name as it shows after the change.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/sheets_rename_tab`
-- Updated: 2026-11-19 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the spreadsheet and the tab's gid. It renames the tab as you and waits until the editor saves. If no tab has that gid, it stops with an error and changes nothing. It needs a browser signed in to Google with edit rights on the spreadsheet.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns gid, name.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/sheets_rename_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_rename_tab

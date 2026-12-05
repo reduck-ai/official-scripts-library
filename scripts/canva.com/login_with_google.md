@@ -4,7 +4,7 @@ Sign in to Canva with your Google account and get the signed-in Canva account.
 
 - Site: canva.com
 - Address: `reduck/canva.com/login_with_google`
-- Updated: 2026-12-01 (v18)
+- Updated: 2026-12-04 (v19)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,7 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/canva.com/login_with_google
 
 - `url` (string, required)
 - `loggedIn` (boolean, required)
-- `account` (string | null, optional): The signed-in Canva account, read back from the app document (Canva embeds the session email in the /projects shell) — never an unverified echo of the `email` argument. Null only when no address could be read.
+- `account` (string | null, optional): The signed-in Canva account, read back from Canva's account settings page (/settings/your-account) — never an unverified echo of the `email` argument. Null only when no address could be read.
 
 ## FAQ
 

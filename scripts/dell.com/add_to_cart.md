@@ -1,11 +1,15 @@
 # Add a Dell product to the cart
 
-Automatically add a Dell product to the cart on dell.com. Add a product of the Dell US store to the cart, by its id or link, and return the cart.
+Automatically add a Dell product to the cart on dell.com. Add a product of the Dell US store to the cart, and get the cart back.
 
 - Site: dell.com
 - Address: `reduck/dell.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a Dell cart from an agent. Give it the product's id or link. It adds the product to the cart of this browser and returns the cart. No account is needed.
 
 ## Run it
 

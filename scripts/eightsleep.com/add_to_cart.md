@@ -1,11 +1,15 @@
 # Add an Eight Sleep offer to the cart
 
-Automatically add an Eight Sleep offer to the cart on eightsleep.com. Add one Eight Sleep US offer (a size, zone or pack option of a product) to the guest cart of this browser, in the quantity given, and return the cart after the add with the product id, offer id and name of the line added. Get offer ids from eightsleep.com/get_product. An offer id that the store does not sell, or a quantity below 1, is refused before the cart changes. The script does not add the items the site asks for with some products, for example the Autopilot plan with a Pod, and it does not go to checkout.
+Automatically add an Eight Sleep offer to the cart on eightsleep.com. Add an Eight Sleep US product option to the cart of this browser and get the cart as it is after.
 
 - Site: eightsleep.com
 - Address: `reduck/eightsleep.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an order. Give the offer id from the get_product script and a quantity. An offer the store does not sell, or a quantity below 1, is refused before the cart changes. It does not add the extra items that the site asks for with some products, and it does not go to checkout. No account is needed.
 
 ## Run it
 

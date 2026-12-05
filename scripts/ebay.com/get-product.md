@@ -1,11 +1,15 @@
 # Get eBay product
 
-Automatically get eBay product on ebay.com. Fetch one eBay (ebay.com) listing from its item id or link: title, price, currency, availability, condition, brand, images, rating and review count of the catalog product when eBay shows them, the seller with feedback score and positive percentage, the variations of a multi-variation listing, and the catalog product id (epid) to pass to get-product-offers when the listing is tied to one. An id that does not exist or a link that is not a listing fails with an error that says so. No sign-in needed.
+Automatically get eBay product on ebay.com. Get one eBay listing: title, price, condition, brand, images, seller feedback and variations.
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/get-product`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-02 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the item id or link. When the listing is tied to a catalog product, you also get its rating and its id, for the get-product-offers script. An id that does not exist gives a clear error. No account is needed.
 
 ## Run it
 
@@ -23,20 +27,33 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.com/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
+- `shipping` (object, required)
+- `variants` (array, required): Every variant of a multi-variation listing, one value per menu, with its own price and stock; empty otherwise.
 - `productId` (string, required): eBay item id.
+- `specifics` (array, required): The item specifics in page order, for example Brand, MPN, UPC, Model, Seller Notes.
+- `mpn` (string | null, optional): The MPN of the item specifics, as the seller wrote it (it can name several).
 - `epid` (string | null, optional): eBay catalog product id when the listing is tied to one; pass it to get-product-offers.
+- `gtin` (string | null, optional): The UPC, EAN or ISBN of the item specifics.
 - `brand` (string | null, optional)
-- `price` (number | null, optional)
+- `price` (number | null, optional): The Buy It Now price as shown. On a listing with variations, the price of the variant eBay selects first: each variant's own price is in variants.
+- `coupon` (object | null, optional): The seller's coupon shown with the price. Null when there is none.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (object, optional)
+- `auction` (object | null, optional): The auction of a listing sold by bids. Null for a listing with only Buy It Now; price is then the Buy It Now price, when the auction has one.
+- `returns` (string | null, optional): The return policy as shown, for example 30 days returns. Seller pays for return shipping.
+- `signals` (array, optional): The notes eBay shows under the buy buttons, as shown, for example 476 people are watching this.
 - `currency` (string | null, optional)
-- `condition` (string | null, optional)
+- `location` (string | null, optional): Where the item ships from, for example Rogers, Arkansas, United States.
+- `bestOffer` (boolean, optional): True when the seller accepts offers (or Best Offer).
+- `condition` (string | null, optional): The condition as shown, for example New, Open box, Used.
 - `listPrice` (number | null, optional): Struck-through price when eBay shows one.
 - `variations` (array, optional): Option menus of a multi-variation listing (size, color...), each with its values; empty otherwise.
 - `description` (string | null, optional): Short description from the listing's data, when present.
 - `reviewCount` (integer | null, optional)
 - `availability` (string | null, optional): schema.org availability, e.g. InStock, OutOfStock.
+- `quantitySold` (integer | null, optional)
+- `quantityAvailable` (integer | null, optional): Quantity available as shown. Null when eBay does not show a number, for example More than 10 available.
 
 ## FAQ
 
@@ -58,7 +75,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, epid, name, brand, price, images, rating, seller, currency, condition, listPrice, productId, variations, description, reviewCount, availability.
+It returns mpn, url, epid, gtin, name, brand, price, coupon, images, rating, seller, auction, returns, signals, currency, location, shipping, variants, bestOffer, condition, listPrice, productId, specifics, variations, description, reviewCount, availability, quantitySold, quantityAvailable.
 
 ### Do I need to be logged in to ebay.com?
 

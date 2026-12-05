@@ -1,11 +1,15 @@
 # DocuSign — place signature fields on a draft
 
-Find where signatures and dates belong across every page of a DocuSign draft's document and place Sign Here and Date Signed fields there. Each spot is matched to the party who fills it (Client, Provider, Witness…), so a person who signs several times gets all of their spots; give signers a role to match explicitly. The draft is saved, never sent, and a dry run only reports the spots it found. Signed out is a clear error.
+Place Sign Here and Date Signed fields on a DocuSign draft, at the right spots for each signer.
 
 - Site: docusign.com
 - Address: `reduck/docusign.com/place_signature_fields`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+It looks at every page of the draft's document and finds where signatures and dates go. It matches each spot to the party who fills it, such as Client, Provider or Witness, so a person who signs several times gets all their spots. It saves the draft as you and never sends it. A dry run only reports the spots it found. It needs a browser signed in to DocuSign.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns dryRun, placed, parties, detected, envelopeId, signersWithoutSpot, un
 
 ### Do I need to be logged in to docusign.com?
 
-Yes. It acts as you on docusign.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docusign.com cookies saved by the Reduck extension.
+Yes. It acts as you on docusign.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docusign.com.
 
 ### Does it change anything on docusign.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/docusign.com/place_signature_f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docusign.com/place_signature_fields

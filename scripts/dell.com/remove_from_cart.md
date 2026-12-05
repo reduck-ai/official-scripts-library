@@ -1,11 +1,15 @@
 # Remove a product from the Dell cart
 
-Automatically remove a product from the Dell cart on dell.com. Remove every cart line of one product from the Dell US store cart, whatever its quantity, and return the cart. A product that is not in the cart leaves the cart unchanged and returns removed false.
+Automatically remove a product from the Dell cart on dell.com. Remove a product from the Dell US store cart, whatever its quantity, and get the cart back.
 
 - Site: dell.com
 - Address: `reduck/dell.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a Dell cart. It removes every cart line of that product. A product that is not in the cart is reported as not removed, and the cart stays the same. No account is needed.
 
 ## Run it
 

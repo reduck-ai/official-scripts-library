@@ -4,7 +4,7 @@ Automatically search Amazon.fr products on amazon.fr. Search Amazon.fr products 
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/search-products`
-- Updated: 2026-12-02 (v6)
+- Updated: 2026-12-04 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

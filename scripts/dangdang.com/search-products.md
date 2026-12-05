@@ -1,11 +1,15 @@
 # Search Dangdang products
 
-Automatically search Dangdang products on dangdang.com. Search the Dangdang Chinese store (dangdang.com), books, home, fashion, electronics and more, by free text (Chinese words work best) and return one page of results in the site's own order, 60 a page, up to page 100: the total result count, has_next_page, and for each product its product id, name, link, price and list price in yuan, review count, seller (Dangdang itself or a marketplace shop, with its shop id), book details when the site shows them, the promotion line and image. Stop paging when has_next_page is false; a page past the last one returns an empty list. A search with no match returns an empty list, not the products the site suggests instead. Use a managed browser in China (country CN). Pass a product id to Get Dangdang product.
+Automatically search Dangdang products on dangdang.com. Search the Dangdang store in China and get products with price in yuan, reviews and seller.
 
 - Site: dangdang.com
 - Address: `reduck/dangdang.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find books and other products on dangdang.com. You get 60 products per page, up to page 100, with book details when the site shows them. Chinese words give the best results. It needs a managed browser in China. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Download a Google Drive file
 
-Automatically download a Google Drive file on drive.google.com. Download one Google Drive file by id, or by a Drive or Docs URL, to the machine running the browser. Files stored as bytes (PDFs, images, video, Office documents) download as they are; Google Docs, Sheets and Slides are exported, so pass format to choose pdf, docx, xlsx, csv and the rest. Returns the file's name and type in Drive and where it was saved. For a whole folder, list it first and call this once per file.
+Automatically download a Google Drive file on drive.google.com. Download one Google Drive file to the computer that runs the browser.
 
 - Site: drive.google.com
 - Address: `reduck/drive.google.com/download_file`
-- Updated: 2026-11-16 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a file id or a Drive or Docs link. PDFs, images, videos and Office files download as they are. Google Docs, Sheets and Slides are exported, and you can choose the format, for example pdf, docx, xlsx or csv. For a folder, list it first and download each file. It needs a browser signed in to Google Drive.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns url, kind, name, path, fileId, format, filename, mimeType, formatIgno
 
 ### Do I need to be logged in to drive.google.com?
 
-Yes. It acts as you on drive.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drive.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on drive.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drive.google.com.
 
 ### Does it change anything on drive.google.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/drive.google.com/download_file
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drive.google.com/download_file

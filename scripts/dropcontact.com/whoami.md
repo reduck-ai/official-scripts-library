@@ -1,11 +1,15 @@
 # Dropcontact whoami (signed-in account)
 
-Report which Dropcontact account this browser is signed in as: the account id and email. When the browser is signed out of Dropcontact, the run fails with a signed-out error that asks to sign in, so it can be used to check a session before running other Dropcontact scripts.
+Check which Dropcontact account this browser is signed in to: account id and email.
 
 - Site: dropcontact.com
 - Address: `reduck/dropcontact.com/whoami`
-- Updated: 2026-11-18 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Dropcontact scripts. If the browser is signed out, the run fails and asks you to sign in. It reads nothing else from the account.
 
 ## Run it
 
@@ -43,7 +47,7 @@ It returns id, email, userId, evidence, loggedIn.
 
 ### Do I need to be logged in to dropcontact.com?
 
-Yes. It acts as you on dropcontact.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dropcontact.com cookies saved by the Reduck extension.
+Yes. It acts as you on dropcontact.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dropcontact.com.
 
 ### Does it change anything on dropcontact.com, or only read data?
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/dropcontact.com/whoami, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dropcontact.com/whoami

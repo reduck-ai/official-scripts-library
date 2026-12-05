@@ -1,11 +1,15 @@
 # Remove a product from the dm cart
 
-Automatically remove a product from the dm cart on dm.de. Remove a product from the guest shopping cart of this browser on dm Germany (dm.de, the German store), by product id or product link, whatever its quantity. Returns the cart after the removal (number of articles, value of the articles and currency, every line) and removed true; a product that is not in the cart leaves the cart as it is and returns removed false. Other lines are never touched. No sign-in needed.
+Automatically remove a product from the dm cart on dm.de. Remove a product from the dm Germany cart of this browser and get the cart as it is after.
 
 - Site: dm.de
 - Address: `reduck/dm.de/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean the cart before you buy. Give the product's id or link; it removes the product whatever its quantity. Other lines are not touched. A product that is not in the cart leaves the cart unchanged. No account is needed.
 
 ## Run it
 

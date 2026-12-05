@@ -1,11 +1,15 @@
 # DocuSign whoami (signed-in account)
 
-Report which DocuSign account this browser is signed in as: the user id, email, name, admin flag and permission profile, the current account's number, id and name, its regional DocuSign server, and every account the user belongs to. When the browser is signed out, the run fails with a signed-out error that asks to sign in to DocuSign. Only a sign-in that persists in the browser ("keep me signed in") is visible to runs.
+Check which DocuSign account this browser is signed in to, with its accounts, role and server.
 
 - Site: docusign.com
 - Address: `reduck/docusign.com/whoami`
-- Updated: 2026-11-18 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get the user id, email, name, admin flag and permission profile, the current account and its regional server, and every account you belong to. If the browser is signed out, the run fails. Only a sign-in with "keep me signed in" is visible to runs. It needs a browser signed in to DocuSign.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns name, email, userId, isAdmin, accounts, evidence, loggedIn, accountId
 
 ### Do I need to be logged in to docusign.com?
 
-Yes. It acts as you on docusign.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docusign.com cookies saved by the Reduck extension.
+Yes. It acts as you on docusign.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docusign.com.
 
 ### Does it change anything on docusign.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/docusign.com/whoami, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docusign.com/whoami

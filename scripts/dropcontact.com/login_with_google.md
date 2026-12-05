@@ -1,11 +1,15 @@
 # Dropcontact login (Google SSO)
 
-Log into Dropcontact with Log In with Google, handling the Google account chooser and consent screen, and land on your Dropcontact dashboard. Returns straight away if you are already signed in, and reports the Dropcontact account. Optionally pass which Google account to use. Needs a browser that is already signed in to Google.
+Sign in to Dropcontact with your Google account and land on your dashboard.
 
 - Site: dropcontact.com
 - Address: `reduck/dropcontact.com/login_with_google`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Dropcontact scripts. It goes through the Google account chooser and consent screen for you, and reports the Dropcontact account. If you are already signed in, it returns at once. You can choose which Google account to use. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/dropcontact.com/login_with_goo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dropcontact.com/login_with_google

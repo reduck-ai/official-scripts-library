@@ -1,11 +1,15 @@
 # Google Sheets: delete tab
 
-Automatically delete tab on docs.google.com. Delete one tab of a Google Spreadsheet by gid. Returns deletedGid and remainingTabs (names left). The sheet's data goes with it (recover via Undo / Drive history); an unknown gid throws rather than risk deleting the wrong sheet; needs edit rights.
+Automatically delete tab on docs.google.com. Delete one tab of a Google Sheets spreadsheet and get the names of the tabs that are left.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/sheets_delete_tab`
-- Updated: 2026-11-19 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the spreadsheet and the id of the tab. It deletes the tab and its data as you. You can get the data back with Undo or the version history. An unknown tab id fails, so no other tab is deleted. It needs a browser signed in to Google, with edit rights on the spreadsheet.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns deletedGid, remainingTabs.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/sheets_delete_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_delete_tab

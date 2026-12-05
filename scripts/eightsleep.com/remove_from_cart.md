@@ -1,11 +1,15 @@
 # Remove a line from the Eight Sleep cart
 
-Automatically remove a line from the Eight Sleep cart on eightsleep.com. Remove one line, with all its quantity, from the Eight Sleep US guest cart of this browser, and return the cart after the change. Get line ids from eightsleep.com/list_cart_items. When the cart has no such line, the cart does not change and removed is false.
+Automatically remove a line from the Eight Sleep cart on eightsleep.com. Remove one line from your Eight Sleep US cart and get the cart as it is after.
 
 - Site: eightsleep.com
 - Address: `reduck/eightsleep.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a line id from the list_cart_items script. It removes the line with all its quantity. If the cart has no such line, nothing changes and the result says so. It removes the line from the guest cart of this browser. No account is needed.
 
 ## Run it
 

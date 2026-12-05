@@ -1,11 +1,15 @@
 # Dealroom whoami
 
-Report which Dealroom account this browser is signed in as: email, name and user id. When the browser is signed out of Dealroom, the run fails with a signed-out error asking you to sign in to app.dealroom.co.
+Check which Dealroom account this browser is signed in to: email, name and user id.
 
 - Site: dealroom.co
 - Address: `reduck/dealroom.co/whoami`
-- Updated: 2026-11-18 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Dealroom scripts. If the browser is signed out, the run fails and asks you to sign in to app.dealroom.co. It needs a browser signed in to Dealroom.
 
 ## Run it
 
@@ -43,7 +47,7 @@ It returns id, name, email, userId, loggedIn.
 
 ### Do I need to be logged in to dealroom.co?
 
-Yes. It acts as you on dealroom.co: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dealroom.co cookies saved by the Reduck extension.
+Yes. It acts as you on dealroom.co: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dealroom.co.
 
 ### Does it change anything on dealroom.co, or only read data?
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/dealroom.co/whoami, or run it 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dealroom.co/whoami

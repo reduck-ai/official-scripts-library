@@ -1,11 +1,15 @@
 # Get DICK'S product
 
-Automatically get DICK'S product on dickssportinggoods.com. Read one DICK'S Sporting Goods product page from its product id or link: name, brand, link, price range and regular price in US dollars, rating and review count, description, highlights, specifications, and every variant (color, size) with its own sku, price, regular price, discount, image and the quantity the site can ship online. An id or link the site does not know fails with an error that says so. On a managed browser, set country US: the site refuses datacenter addresses.
+Automatically get DICK'S product on dickssportinggoods.com. Get the details of one DICK'S Sporting Goods product, with the price and stock of each color and size.
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/get-product`
-- Updated: 2026-11-29 (v2)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check prices or stock before you buy. You get the name, brand, price range and regular price in US dollars, rating, reviews, description, highlights, specifications and each variant with its price, discount, image and online stock. Give the product's id or link. On a managed browser, set the country to US. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Google Docs whoami (signed-in account)
 
-Report which Google account Google Docs/Sheets is signed in as in this browser: display name and email. When the browser is signed out, the run fails with a signed-out error that says to sign in to Google Docs and retry.
+Check which Google account Google Docs and Sheets use in this browser: name and email.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/whoami`
-- Updated: 2026-11-04 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Google Docs or Sheets scripts. If the browser is signed out, the run fails and asks you to sign in to Google Docs. It reads nothing else from the account.
 
 ## Run it
 
@@ -42,7 +46,7 @@ It returns name, email, accounts, loggedIn.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/whoami, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/whoami

@@ -1,11 +1,15 @@
 # List dm cart items
 
-Automatically list dm cart items on dm.de. Read the guest shopping cart of this browser on dm Germany (dm.de, the German store): number of articles, value of the articles and currency, and every line with its product id, name, seller (dm), quantity, unit price and line price in euros. The total is the value of the articles before the shipping cost that the checkout adds. Prices are the online shop prices dm shows a new guest with no dm store chosen. An empty cart returns count 0 and no lines. No sign-in needed.
+Automatically list dm cart items on dm.de. Read the dm Germany cart: each product with its quantity and price in euros, and the value of the articles.
 
 - Site: dm.de
 - Address: `reduck/dm.de/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before checkout. The total is before the shipping cost. Prices are the online prices that dm shows to a new guest with no store chosen. No account is needed.
 
 ## Run it
 

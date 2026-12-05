@@ -4,7 +4,7 @@ Automatically read Discord messages on discord.com. Pull the latest messages of 
 
 - Site: discord.com
 - Address: `reduck/discord.com/read_messages`
-- Updated: 2026-11-25 (v33)
+- Updated: 2026-12-04 (v35)
 - Author: Reduck AI (reduck)
 
 ## About

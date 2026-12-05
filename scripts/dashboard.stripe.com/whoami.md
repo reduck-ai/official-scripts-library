@@ -1,11 +1,15 @@
 # Stripe Dashboard whoami (signed-in account)
 
-Report which Stripe Dashboard user this browser is signed in as: the user email. Being signed out is reported as a normal answer (loggedIn false), not an error, so it can be used to check a session before running other Stripe Dashboard scripts.
+Check which Stripe Dashboard user this browser is signed in as, by email.
 
 - Site: dashboard.stripe.com
 - Address: `reduck/dashboard.stripe.com/whoami`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Stripe Dashboard scripts. If the browser is signed out, the answer says so and the run does not fail. It reads nothing else from the account.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns email, evidence, loggedIn.
 
 ### Do I need to be logged in to dashboard.stripe.com?
 
-Yes. It acts as you on dashboard.stripe.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dashboard.stripe.com cookies saved by the Reduck extension.
+Yes. It acts as you on dashboard.stripe.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dashboard.stripe.com.
 
 ### Does it change anything on dashboard.stripe.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/dashboard.stripe.com/whoami, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dashboard.stripe.com/whoami

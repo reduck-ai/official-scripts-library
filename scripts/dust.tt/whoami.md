@@ -1,11 +1,15 @@
 # Dust whoami (signed-in account)
 
-Report which Dust account this browser is signed in as: the user id, email, username and name. When the browser is signed out of Dust, the run fails with a signed-out error asking you to sign in to dust.tt.
+Check which Dust account this browser is signed in to: user id, email, username and name.
 
 - Site: dust.tt
 - Address: `reduck/dust.tt/whoami`
-- Updated: 2026-11-18 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Dust scripts. If the browser is signed out, the run fails and asks you to sign in to dust.tt. It reads nothing else from the account.
 
 ## Run it
 
@@ -45,7 +49,7 @@ It returns id, name, email, userId, evidence, loggedIn, username.
 
 ### Do I need to be logged in to dust.tt?
 
-Yes. It acts as you on dust.tt: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the dust.tt cookies saved by the Reduck extension.
+Yes. It acts as you on dust.tt: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for dust.tt.
 
 ### Does it change anything on dust.tt, or only read data?
 
@@ -57,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/dust.tt/whoami, or run it from
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dust.tt/whoami

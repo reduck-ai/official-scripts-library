@@ -1,11 +1,15 @@
 # Get Doctolib practitioner
 
-Automatically get Doctolib practitioner on doctolib.fr. Fetch a Doctolib practitioner's full profile from their profile_path. Returns name, specialty, bio, phone, fees, payment_means, languages, formations, experience, legals (RPPS/ADELI), and addresses with structured opening_hours.
+Automatically get Doctolib practitioner on doctolib.fr. Get the full Doctolib profile of a practitioner: specialty, fees, languages, addresses and opening hours.
 
 - Site: doctolib.fr
 - Address: `reduck/doctolib.fr/get_practitioner`
-- Updated: 2026-11-12 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a health practitioner before you book. You get the name, specialty, bio, phone, fees, payment means, languages, training, experience and legal ids. Each address comes with its opening hours. Give it the path of the practitioner's profile. No account is needed.
 
 ## Run it
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/doctolib.fr/get_practitioner, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/doctolib.fr/get_practitioner

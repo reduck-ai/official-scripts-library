@@ -1,11 +1,15 @@
 # Update a Drata vendor
 
-Automatically update a Drata vendor on drata.com. Changes fields of an existing vendor in Drata (Vendors, Current): status (e.g. bring an offboarded vendor back to Active), sub-processor and PII flags, trust center, website, privacy and terms links, services, stored data and risk levels. Only the fields you pass are changed. Takes the vendor number from its Drata page URL. Returns the vendor before and after. Requires being signed in to Drata.
+Automatically update a Drata vendor on drata.com. Change the fields of a vendor in Drata, such as its status, risk levels or links.
 
 - Site: drata.com
 - Address: `reduck/drata.com/update_vendor`
-- Updated: 2026-11-17 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep your vendor list up to date, for example to make an offboarded vendor Active again. Only the fields you give are changed. You get the vendor before and after the change. It changes your Drata data as you. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -62,7 +66,7 @@ It returns after, before, changed, vendorPage.
 
 ### Do I need to be logged in to drata.com?
 
-Yes. It acts as you on drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drata.com.
 
 ### Does it change anything on drata.com, or only read data?
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/drata.com/update_vendor, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drata.com/update_vendor

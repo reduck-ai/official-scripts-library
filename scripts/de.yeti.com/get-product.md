@@ -1,11 +1,15 @@
 # Get YETI Germany product
 
-Automatically get YETI Germany product on de.yeti.com. Read one product of the YETI Germany store (de.yeti.com, prices in euros, texts in German) from its handle or product link: product id, title, series, name, subline, product type, price and struck-through price in euros, whether it can be bought, its color, its variants with SKU, barcode and availability, the other colors and sizes of the product (each its own product, with its handle and link), description, features, breadcrumb, images, and the rating, review count and rating distribution from its reviews, with the id Get YETI Germany product reviews takes. A handle the store does not know fails with an error that says so. Works on a managed browser without a proxy.
+Automatically get YETI Germany product on de.yeti.com. Get one product of the YETI Germany store, with its price in euros, variants, colors and rating.
 
 - Site: de.yeti.com
 - Address: `reduck/de.yeti.com/get-product`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a YETI product, its colors and its stock on de.yeti.com. Give it the product handle or link. Texts come in German. You also get the id that Get YETI Germany product reviews takes. A handle the store does not know fails with an error. No account is needed.
 
 ## Run it
 

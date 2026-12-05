@@ -1,11 +1,15 @@
 # List emag.ro cart items
 
-Automatically list emag.ro cart items on emag.ro. List the items in the emag.ro cart of this browser, as the site holds it: for each line its product id, offer id, name, seller, quantity, unit price and line price in lei (RON), plus the number of items and the products total. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list emag.ro cart items on emag.ro. List the items in your emag.ro cart, with seller, quantity and prices in lei.
 
 - Site: emag.ro
 - Address: `reduck/emag.ro/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. You get each line with its product, seller, quantity, unit price and line price, plus the number of items and the products total. An empty cart gives an empty list and a zero count. No account is needed: it reads the guest cart of the browser.
 
 ## Run it
 

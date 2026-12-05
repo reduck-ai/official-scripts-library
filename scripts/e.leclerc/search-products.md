@@ -1,11 +1,15 @@
 # Search E.Leclerc products
 
-Automatically search E.Leclerc products on e.leclerc. Search e.leclerc by keyword.
+Automatically search E.Leclerc products on e.leclerc. Search E.Leclerc products by keyword.
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products in the E.Leclerc online catalogue. No account is needed.
 
 ## Run it
 

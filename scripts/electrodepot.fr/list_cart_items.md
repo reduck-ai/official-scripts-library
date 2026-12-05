@@ -1,11 +1,15 @@
 # List Electro Dépôt cart items
 
-Automatically list Electro Dépôt cart items on electrodepot.fr. List the items in the shopping cart of this browser on the Electro Dépôt French store (electrodepot.fr): the item count, the items total in euros (taxes included, delivery not included), the currency, and each line with its line id, product id, offer id (always null), name, seller, quantity, unit price and line price. Works as a guest, with no account: the cart lives in the browser, so a new browser has an empty cart. An empty cart returns an empty list.
+Automatically list Electro Dépôt cart items on electrodepot.fr. List the items in the Electro Dépôt France cart of this browser, with quantity, price and the total in euros.
 
 - Site: electrodepot.fr
 - Address: `reduck/electrodepot.fr/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy, or to get the product ids that the remove script needs. The total includes taxes but not delivery. The cart lives in the browser, so a new browser has an empty cart. No account is needed.
 
 ## Run it
 

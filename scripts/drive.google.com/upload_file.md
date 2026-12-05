@@ -1,11 +1,15 @@
 # Upload a file to Google Drive
 
-Automatically upload a file to Google Drive on drive.google.com. Upload one file into a Google Drive folder, or into My Drive when no folder is given, and return the stored file's id, name and link. Pass filename to choose the name it is stored under. When the folder already holds a file with that name, ifExists decides: fail (the default) uploads nothing, keepBoth adds a second file with a numbered name, replace adds a new version of the existing file and keeps its id.
+Automatically upload a file to Google Drive on drive.google.com. Upload a file into a Google Drive folder, or into My Drive, and get its id, name and link.
 
 - Site: drive.google.com
 - Address: `reduck/drive.google.com/upload_file`
-- Updated: 2026-11-16 (v16)
+- Updated: 2026-12-03 (v17)
 - Author: Reduck AI (reduck)
+
+## About
+
+You can choose the name of the stored file. When the folder already holds a file with that name, you choose: stop without upload, keep both files, or add a new version of the existing file. It uploads to your Drive as you. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns url, name, fileId, folderId, mimeType, replaced, sizeBytes.
 
 ### Do I need to be logged in to drive.google.com?
 
-Yes. It acts as you on drive.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drive.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on drive.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drive.google.com.
 
 ### Does it change anything on drive.google.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/drive.google.com/upload_file, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drive.google.com/upload_file

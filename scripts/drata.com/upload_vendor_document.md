@@ -1,11 +1,15 @@
 # Upload a document to a Drata vendor
 
-Automatically upload a document to a Drata vendor on drata.com. Uploads a file (a DPA, a SOC 2 report, a certificate) to a vendor's Reports and documents tab in Drata, through the Add files dialog. Takes the vendor number from its Drata page URL and keeps the file's own name. Returns the document as Drata stores it. Requires being signed in to Drata.
+Automatically upload a document to a Drata vendor on drata.com. Upload a document, like a DPA or a SOC 2 report, to a vendor in Drata.
 
 - Site: drata.com
 - Address: `reduck/drata.com/upload_vendor_document`
-- Updated: 2026-11-17 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep vendor compliance files up to date. Give it the vendor number from its Drata page and the file. It uploads the file as you, with its own name, to the vendor's reports and documents tab. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns status, document, uploaded.
 
 ### Do I need to be logged in to drata.com?
 
-Yes. It acts as you on drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drata.com.
 
 ### Does it change anything on drata.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/drata.com/upload_vendor_docume
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drata.com/upload_vendor_document

@@ -1,11 +1,15 @@
 # Get dm product
 
-Automatically get dm product on dm.de. Fetch one dm Germany (dm.de, the German store) product page by product id or product link. Returns title, brand, barcode number, link, price in euros, unit price text, the price note dm shows (for example since when the price did not go up), category path, images, labels, the description sections (description, features, ingredients, use and others), online availability with the quantities the shop lets a person order, the other sizes or colors with their product ids, rating and review count. Prices and availability are what dm shows a new guest with no dm store chosen; availability in one dm store is not part of it. Texts are in German. An unknown product id fails with an error that says so.
+Automatically get dm product on dm.de. Get a dm Germany product with its price in euros, unit price, ingredients, availability and rating.
 
 - Site: dm.de
 - Address: `reduck/dm.de/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product on dm.de from its id or link. You also get the barcode, the other sizes or colors and the description sections, in German. Prices and availability are those for a guest with no store chosen; stock in one dm store is not included. No account is needed.
 
 ## Run it
 

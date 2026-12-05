@@ -1,11 +1,15 @@
 # Google Docs: add text at the end of a document
 
-Automatically add text at the end of a document on docs.google.com. Add text at the end of a Google Doc you can edit, then read the document back to confirm it. Each line becomes a paragraph after the last one, added exactly as given (no automatic lists or curly quotes). Refuses when the account can only view or the document is in Suggesting mode. When the browser is signed in to several Google accounts, pass the account to act as.
+Automatically add text at the end of a document on docs.google.com. Add text at the end of a Google Doc you can edit, then read the document back to confirm.
 
 - Site: docs.google.com
 - Address: `reduck/docs.google.com/append_text`
-- Updated: 2026-11-03 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to log notes or results into a document. Each line becomes a new paragraph, added exactly as you give it. It refuses when you can only view the document or when it is in Suggesting mode. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns id, url, added, title, verified, accountUsed.
 
 ### Do I need to be logged in to docs.google.com?
 
-Yes. It acts as you on docs.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the docs.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on docs.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for docs.google.com.
 
 ### Does it change anything on docs.google.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/docs.google.com/append_text, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/docs.google.com/append_text

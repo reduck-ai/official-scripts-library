@@ -1,11 +1,15 @@
 # Add to E.Leclerc cart
 
-Automatically add to E.Leclerc cart on e.leclerc. Add a product to the e.leclerc basket, from the featured offer or a chosen seller's offer.
+Automatically add to E.Leclerc cart on e.leclerc. Add a product to the E.Leclerc basket, from the main offer or a seller you choose.
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an order on e.leclerc. It adds the product to the basket of this browser. No account is needed.
 
 ## Run it
 

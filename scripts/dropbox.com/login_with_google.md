@@ -1,11 +1,15 @@
 # Dropbox login
 
-Log into Dropbox via Google SSO. Drives Dropbox's Continue-with-Google flow, picks the account (optional email arg), clears consent, and lands on the Dropbox home. Requires an active Google session in the browser; not available on cloud/managed browsers.
+Sign in to Dropbox with your Google account and land on the Dropbox home page.
 
 - Site: dropbox.com
 - Address: `reduck/dropbox.com/login_with_google`
-- Updated: 2026-10-23 (v13)
+- Updated: 2026-12-01 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Dropbox scripts when the browser is signed out. It goes through the Continue with Google steps, picks the Google account you name and clears the consent screen. It needs a browser signed in to Google, and it does not work in a cloud browser.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/dropbox.com/login_with_google,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/dropbox.com/login_with_google

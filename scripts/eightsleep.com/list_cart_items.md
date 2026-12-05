@@ -1,11 +1,15 @@
 # List Eight Sleep cart items
 
-Automatically list Eight Sleep cart items on eightsleep.com. List the lines of the Eight Sleep US guest cart in this browser: each line's id, product id, offer id, name, seller, quantity, unit price and line price, plus the item count and the cart total before tax, in US dollars. A browser with no cart gives an empty list and a total of 0. Pass a line id to eightsleep.com/remove_from_cart.
+Automatically list Eight Sleep cart items on eightsleep.com. List the lines of the Eight Sleep US cart, with quantity and price in US dollars, and the total before tax.
 
 - Site: eightsleep.com
 - Address: `reduck/eightsleep.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before checkout, or to get the line id that the remove_from_cart script takes. It reads the guest cart of this browser. A browser with no cart gives an empty list. No account is needed.
 
 ## Run it
 

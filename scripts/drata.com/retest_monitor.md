@@ -1,11 +1,15 @@
 # Retest a monitor (Drata)
 
-Re-runs one Drata monitoring test right away (the "Test now" button) instead of waiting for the daily check, then waits for the new result and returns the status before and after, with the failing and excluded resource counts. Takes the test number shown in the Drata UI (e.g. 7 for "Only Authorized Employees Change Code"). Requires being signed in to Drata.
+Run a Drata monitoring test now and get its status before and after.
 
 - Site: drata.com
 - Address: `reduck/drata.com/retest_monitor`
-- Updated: 2026-11-02 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a fix at once instead of waiting for the daily test. It clicks "Test now" as you, waits for the new result, and gives the counts of failing and excluded resources. Give the test number shown in Drata. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -46,7 +50,7 @@ It returns name, after, before, testId, completed, triggered.
 
 ### Do I need to be logged in to drata.com?
 
-Yes. It acts as you on drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drata.com.
 
 ### Does it change anything on drata.com, or only read data?
 
@@ -58,6 +62,6 @@ Ask an AI agent connected to Reduck to run reduck/drata.com/retest_monitor, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drata.com/retest_monitor

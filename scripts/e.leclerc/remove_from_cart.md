@@ -1,11 +1,15 @@
 # Remove from E.Leclerc cart
 
-Automatically remove from E.Leclerc cart on e.leclerc. Remove one offer line from the e.leclerc basket, after checking it is still the line you reviewed.
+Automatically remove from E.Leclerc cart on e.leclerc. Remove one offer line from the E.Leclerc basket, after a check that it is the line you reviewed.
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up an E.Leclerc basket. If the line changed since you read the basket, nothing is removed. It works on the basket of this browser. No account is needed.
 
 ## Run it
 

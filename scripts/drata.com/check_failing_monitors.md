@@ -1,11 +1,15 @@
 # List failing Drata monitoring tests
 
-Automatically list failing Drata monitoring tests on drata.com. List the Drata monitoring tests that are currently failing in production, each with its failing resources or people: name, account, region and severity, plus how many findings and exclusions it has. Needs a Drata session. Read-only: it changes nothing in Drata.
+Automatically list failing Drata monitoring tests on drata.com. List the Drata monitoring tests that fail in production, with their failing resources or people.
 
 - Site: drata.com
 - Address: `reduck/drata.com/check_failing_monitors`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what to fix before an audit. For each failing item you get the name, account, region and severity, plus the number of findings and exclusions. It changes nothing in Drata. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns tests, checkedAt, failingCount.
 
 ### Do I need to be logged in to drata.com?
 
-Yes. It acts as you on drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drata.com.
 
 ### Does it change anything on drata.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/drata.com/check_failing_monito
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drata.com/check_failing_monitors

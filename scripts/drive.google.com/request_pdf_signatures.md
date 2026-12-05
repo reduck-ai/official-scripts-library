@@ -1,11 +1,15 @@
 # Google Drive: request eSignatures on a PDF
 
-Automatically request eSignatures on a PDF on drive.google.com. Send a PDF stored in Google Drive out for eSignature: places each field you give (signature, initials, name, text or date) on its page and position for its signer, then Google makes a copy of the PDF and emails each signer a link to sign it. Positions are fractions of the page width and height from the top-left corner, as get_signature_request returns them. Signers are numbered in the order given (signer 1 is the first email); up to 10. Returns the copy's link, which sign_document signs (send it to yourself to sign your own PDF). Google asks to confirm before sharing with signers outside the sender's organisation: pass allowExternal only when the user agrees, otherwise nothing is sent. Use dryRun to place the fields and fill the request without sending it. Needs a Google account that has eSignature. When the browser is signed in to several Google accounts, pass the account to act as.
+Automatically request eSignatures on a PDF on drive.google.com. Send a PDF from Google Drive for eSignature, with fields placed for up to 10 signers.
 
 - Site: drive.google.com
 - Address: `reduck/drive.google.com/request_pdf_signatures`
-- Updated: 2026-11-19 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+You place each field, such as a signature, initials or date, on its page for its signer. Google then makes a copy and emails each signer a link, as you. Signers outside your organization need your consent first. A dry run fills in the request without sending it. It needs a browser signed in to a Google account that has eSignature.
 
 ## Run it
 
@@ -61,7 +65,7 @@ It returns sent, pdfId, fields, fileId, pdfUrl, signers, accountUsed.
 
 ### Do I need to be logged in to drive.google.com?
 
-Yes. It acts as you on drive.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drive.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on drive.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drive.google.com.
 
 ### Does it change anything on drive.google.com, or only read data?
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/drive.google.com/request_pdf_s
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drive.google.com/request_pdf_signatures

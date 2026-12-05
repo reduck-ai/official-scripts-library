@@ -1,11 +1,15 @@
 # Move a Google Drive file to another folder
 
-Automatically move a Google Drive file to another folder on drive.google.com. Move a file to a different folder in Google Drive, given the file's id and the destination folder's id.
+Automatically move a Google Drive file to another folder on drive.google.com. Move a file to another folder in your Google Drive.
 
 - Site: drive.google.com
 - Address: `reduck/drive.google.com/move_file`
-- Updated: 2026-11-19 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to sort files into folders. Give the file's id and the id of the destination folder. It moves the file as you. It needs a browser signed in to Google Drive.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns fileId, folderId.
 
 ### Do I need to be logged in to drive.google.com?
 
-Yes. It acts as you on drive.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drive.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on drive.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drive.google.com.
 
 ### Does it change anything on drive.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/drive.google.com/move_file, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drive.google.com/move_file

@@ -1,11 +1,15 @@
 # List expiring evidence (Drata)
 
-Automatically list expiring evidence (Drata) on drata.com. Lists the Drata evidence library items that need attention: those whose renewal date falls within the next N days, those already expired, and optionally those that never received an artifact. For each item returns its name, status, renewal date and schedule, linked controls and a link to its page. Read-only.
+Automatically list expiring evidence (Drata) on drata.com. List the Drata evidence items that expire soon, have expired or have no file yet.
 
 - Site: drata.com
 - Address: `reduck/drata.com/list_expiring_evidence`
-- Updated: 2026-10-09 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep your compliance evidence up to date. You choose how many days ahead to look. For each item you get its name, status, renewal date and schedule, linked controls and a link. It only reads. It needs a browser signed in to Drata.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns count, items, totals, checkedAt.
 
 ### Do I need to be logged in to drata.com?
 
-Yes. It acts as you on drata.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the drata.com cookies saved by the Reduck extension.
+Yes. It acts as you on drata.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for drata.com.
 
 ### Does it change anything on drata.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/drata.com/list_expiring_eviden
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/drata.com/list_expiring_evidence

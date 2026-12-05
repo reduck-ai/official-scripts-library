@@ -1,11 +1,15 @@
 # delete_channel
 
-Delete a Discord channel by its id — text, voice, announcement, stage or forum. Requires the Manage Channels permission in that server. This cannot be undone: the channel and all of its message history are removed. Category ids are refused. The script makes sure it is deleting exactly the channel you asked for; pass expectedName to also require that the channel has that name. Returns whether Discord confirmed the deletion and the name of the channel removed.
+Delete a Discord channel by its id, with all its message history.
 
 - Site: discord.com
 - Address: `reduck/discord.com/delete_channel`
-- Updated: 2026-10-22 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+It works for text, voice, announcement, stage and forum channels, not for categories. It deletes the channel as you, and you cannot undo this. You can also give the expected channel name as a safety check. It needs a browser signed in to Discord, with the Manage Channels permission in that server.
 
 ## Run it
 
@@ -45,7 +49,7 @@ It returns name, deleted, guildId, channelId, verified_gone.
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -57,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/delete_channel, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/discord.com/delete_channel

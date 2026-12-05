@@ -1,11 +1,15 @@
 # Search dm products
 
-Automatically search dm products on dm.de. Search dm Germany (dm.de, the German store) by free-text query, with the site's sort orders, a price range and the filters of its filter bar (category, brand, popular filters, product features and others). Returns one page of 30 products: product id, barcode number, title, brand, link, price in euros, unit price text, rating, review count and image, plus the total count, the page count, has_next_page and the filter values the site offers, each with the filter string to pass back. The online pharmacy products that dm shows in its own tab for the same query come in pharmacy_items. Prices are the online shop prices dm shows a new guest with no dm store chosen. A query with no exact match can still return products the site finds close to it. A page past the last one returns no items. Texts are in German.
+Automatically search dm products on dm.de. Search dm Germany and get 30 products per page with price, unit price, rating and barcode.
 
 - Site: dm.de
 - Address: `reduck/dm.de/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use the site's filters, sort orders and a price range to narrow the list. Online pharmacy products for the same query come in a separate list. Prices are the online shop prices for a guest with no store chosen. Texts are in German. No account is needed.
 
 ## Run it
 

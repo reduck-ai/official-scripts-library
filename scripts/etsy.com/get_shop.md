@@ -1,11 +1,15 @@
 # Etsy get shop
 
-Reads an Etsy shop's name, rating, sales, years active, location and featured items from its public storefront page.
+Get an Etsy shop's rating, sales, years active, location and featured items.
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/get_shop`
-- Updated: 2026-11-05 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a seller before you buy or to study a competitor. It reads the shop's public page. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/etsy.com/get_shop, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/etsy.com/get_shop

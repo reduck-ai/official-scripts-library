@@ -1,11 +1,15 @@
 # Get YETI France product
 
-Automatically get YETI France product on fr.yeti.com. Read one product of the YETI France store (fr.yeti.com, prices in euros, texts in French) from its handle or product link: product id, title, series, name, subline, product type, price and struck-through price in euros, whether it can be bought, its color, its variants with SKU, barcode and availability, the other colors and sizes of the product (each its own product, with its handle and link), description, features, breadcrumb, images, and the rating, review count and rating distribution from its reviews, with the id Get YETI France product reviews takes. A handle the store does not know fails with an error that says so. Works on a managed browser without a proxy.
+Automatically get YETI France product on fr.yeti.com. Get the full details of a YETI France product: price in euros, variants, colors, stock and ratings.
 
 - Site: fr.yeti.com
 - Address: `reduck/fr.yeti.com/get-product`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product handle or link. You get the title, price, variants with their availability, the other colors and sizes, the description, features, images and the review summary. The texts are in French. A handle the store does not know fails with an error. No account is needed.
 
 ## Run it
 

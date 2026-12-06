@@ -4,7 +4,7 @@ Automatically get Coolblue product on coolblue.nl. Get the full details of one C
 
 - Site: coolblue.nl
 - Address: `reduck/coolblue.nl/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.nl/get-product
 ## Output
 
 - `url` (string | null, required)
-- `title` (string | null, required)
+- `name` (string | null, required)
 - `requested` (string, required): The product number or link as the caller gave it.
 - `product_id` (string, required)
 - `cons` (array, optional)
@@ -74,7 +74,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, cons, pros, brand, price, title, images, rating, currency, requested, breadcrumb, highlights, list_price, manual_url, product_id, description, availability, product_type, review_count, aspect_ratings, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, rating_distribution, second_chance_price, expected_release_date.
+It returns url, cons, name, pros, brand, price, images, rating, currency, requested, breadcrumb, highlights, list_price, manual_url, product_id, description, availability, product_type, review_count, aspect_ratings, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, rating_distribution, second_chance_price, expected_release_date.
 
 ### Do I need to be logged in to coolblue.nl?
 

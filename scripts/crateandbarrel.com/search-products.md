@@ -4,7 +4,7 @@ Automatically search Crate & Barrel products on crateandbarrel.com. Search the C
 
 - Site: crateandbarrel.com
 - Address: `reduck/crateandbarrel.com/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

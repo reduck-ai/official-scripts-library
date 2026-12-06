@@ -4,7 +4,7 @@ Automatically search B&H products on bhphotovideo.com. Get the B&H Photo Video p
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

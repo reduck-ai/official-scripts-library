@@ -1,11 +1,15 @@
 # Etsy search listings
 
-Searches Etsy listings by keyword and returns every listing on one results page (about 60, ads included as Etsy shows them) with title, link, price, original price when on sale, currency, shop and image, plus Etsy's total match count. Use page to go further. Etsy always suggests near matches, so an empty list is rare; availability is not shown in search results and comes back null. On a managed browser, set country to US: Etsy blocks managed browsers that have no country.
+Search Etsy listings by keyword and get titles, prices, shops and images.
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/search_listings`
-- Updated: 2026-11-28 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to research products and prices on Etsy. You get one results page, about 60 listings with ads as Etsy shows them, and Etsy's total count of matches. Stock is not shown in search results. On a managed browser, set the country to US. No account is needed.
 
 ## Run it
 

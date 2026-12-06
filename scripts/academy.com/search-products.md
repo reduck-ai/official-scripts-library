@@ -4,7 +4,7 @@ Automatically search Academy products on academy.com. Search Academy Sports + Ou
 
 - Site: academy.com
 - Address: `reduck/academy.com/search-products`
-- Updated: 2026-12-04 (v4)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,6 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/academy.com/search-products
 - `items` (array, required): The products of the page, in the site's order.
 - `query` (string, required)
 - `filters` (array, required)
+- `currency` (string, required): The currency of price, as a code: USD.
 - `page_count` (integer, required)
 - `has_next_page` (boolean, required)
 - `total_results` (integer, required): The site's count of products for the search and filters.
@@ -58,7 +59,7 @@ Required: query. Optional: page, sort, filters.
 
 ### What does it return?
 
-It returns page, items, query, filters, page_count, has_next_page, total_results, suggested_terms, landing_page_url.
+It returns page, items, query, filters, currency, page_count, has_next_page, total_results, suggested_terms, landing_page_url.
 
 ### Do I need to be logged in to academy.com?
 

@@ -1,11 +1,15 @@
 # Get the comments and reactions of a Facebook post
 
-Automatically get the comments and reactions of a Facebook post on facebook.com. Get the engagement of a Facebook post from its link: total reactions, the count per reaction type, the number of comments and shares, and the comments themselves with author, text, reactions and whether each is a reply. Comments come in the order Facebook shows them (most relevant first) and are capped by commentLimit. For a reel, only the counts are returned. A post that is deleted, private or not visible to the browser returns a clear error.
+Automatically get the comments and reactions of a Facebook post on facebook.com. Get the reactions, comment and share counts of a Facebook post, and its comments.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/get_post_engagement`
-- Updated: 2026-11-23 (v16)
+- Updated: 2026-11-30 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to measure how a post performs or to read what people say. You get the count per reaction type and the comments with author, text and reactions, in the order Facebook shows them, up to the limit you set. For a reel, you get only the counts. A deleted or private post gives a clear error. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/get_post_engageme
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/get_post_engagement

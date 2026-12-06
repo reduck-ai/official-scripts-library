@@ -4,7 +4,7 @@ Automatically search AJIO products on ajio.com. Search AJIO products by keywords
 
 - Site: ajio.com
 - Address: `reduck/ajio.com/search-products`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-05 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,8 +27,8 @@ npx @reduck-ai/cli@latest run --script reduck/ajio.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
-- `products` (array, required)
 - `total_pages` (integer, required)
 - `has_next_page` (boolean, required)
 - `total_results` (integer, required)
@@ -53,7 +53,7 @@ Required: query, page.
 
 ### What does it return?
 
-It returns page, query, products, total_pages, has_next_page, total_results.
+It returns page, items, query, total_pages, has_next_page, total_results.
 
 ### Do I need to be logged in to ajio.com?
 

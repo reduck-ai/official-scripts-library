@@ -4,7 +4,7 @@ Automatically search Coolblue Germany products on coolblue.de. Search Coolblue G
 
 - Site: coolblue.de
 - Address: `reduck/coolblue.de/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.de/search-products
 - `items` (array, required)
 - `query` (string, required)
 - `facets` (array, required)
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `page_count` (integer | null, required)
 - `price_range` (object | null, required)
 - `redirect_url` (string | null, required): Set when Coolblue opened a category, brand or landing page for this query instead of the search results.
@@ -45,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.de/search-products
 
 ### What does "Search Coolblue Germany products" do?
 
-Search Coolblue Germany (coolblue.de) by free-text query, with the site's sort orders, a price range and the filters of its filter column. Returns one page of products: product number, title, link, brand, price and the reference price before the reduction in euros, review score out of 10 as Coolblue gives it, review count, image, availability, Coolblue's choice, promotion label and a sponsored flag, plus the total count, page count, has_next_page, the filter values the site offers (each with the filter string to pass back and its count) and the price range of the list. Some queries open a category or brand page instead: then redirect_url gives it. A search with no result returns an empty list.
+Search Coolblue Germany (coolblue.de) by free-text query, with the site's sort orders, a price range and the filters of its filter column. Returns one page of products: product number, name, link, brand, price and the reference price before the reduction in euros, review score out of 10 as Coolblue gives it, review count, image, availability, Coolblue's choice, promotion label and a sponsored flag, plus the total count, page count, has_next_page, the filter values the site offers (each with the filter string to pass back and its count) and the price range of the list. Some queries open a category or brand page instead: then redirect_url gives it. A search with no result returns an empty list.
 
 ### How do I automatically search Coolblue Germany products on coolblue.de?
 
@@ -61,7 +62,7 @@ Required: query. Optional: page, sort, filters, price_max, price_min.
 
 ### What does it return?
 
-It returns url, page, items, query, facets, page_count, price_range, redirect_url, has_next_page, total_results.
+It returns url, page, items, query, facets, currency, page_count, price_range, redirect_url, has_next_page, total_results.
 
 ### Do I need to be logged in to coolblue.de?
 

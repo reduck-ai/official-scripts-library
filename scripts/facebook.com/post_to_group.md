@@ -1,11 +1,15 @@
 # Post to a Facebook group without the Groups API
 
-Automatically post to a Facebook group without the Groups API on facebook.com. Publish to Facebook groups from an agent without Graph API group posting permissions, which Meta removed in v19: this acts as the signed-in member, so it needs no app review. Publish a post to a Facebook group, optionally with a photo (imageUrl fetched in-page, or imageBase64). Works on discussion and buy/sell groups. Returns posted, photoAttached, and verified — the post is looked up on the group's "your content" page after publishing, so verified:false flags posts held for admin approval. dryRun arms the composer without publishing.
+Automatically post to a Facebook group without the Groups API on facebook.com. Post to a Facebook group as you, with an optional photo, without the Groups API.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/post_to_group`
-- Updated: 2026-10-22 (v18)
+- Updated: 2026-12-01 (v18)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to share a message in a group from an agent. It works on discussion groups and buy and sell groups. It publishes the post as you, then checks that it appears, so you know if the post waits for admin approval. A dry run prepares the post but does not publish it. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -59,7 +63,7 @@ It returns name, dryRun, posted, groupId, verified, alreadyPosted, photoAttached
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/post_to_group, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/post_to_group

@@ -4,7 +4,7 @@ Automatically get Alza.cz product on alza.cz. Get the name, brand, price in Czec
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,8 +30,8 @@ npx @reduck-ai/cli@latest run --script reduck/alza.cz/get-product
 - `name` (string | null, required)
 - `brand` (string | null, required)
 - `price` (number | null, required): Current price in Czech crowns, taxes included.
+- `images` (array, required)
 - `currency` (string | null, required)
-- `imageUrl` (string | null, required)
 - `productId` (string, required)
 - `description` (string | null, required)
 - `ratingCount` (integer | null, required)
@@ -58,7 +58,7 @@ Required: url.
 
 ### What does it return?
 
-It returns url, code, name, brand, price, currency, imageUrl, productId, description, ratingCount, ratingValue, availability.
+It returns url, code, name, brand, price, images, currency, productId, description, ratingCount, ratingValue, availability.
 
 ### Do I need to be logged in to alza.cz?
 

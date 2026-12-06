@@ -4,7 +4,7 @@ Bing's search results for any query, one page at a time, with title, link, snipp
 
 - Site: bing.com
 - Address: `reduck/bing.com/search`
-- Updated: 2026-11-30 (v56)
+- Updated: 2026-12-05 (v57)
 - Author: Reduck AI (reduck)
 
 ## About

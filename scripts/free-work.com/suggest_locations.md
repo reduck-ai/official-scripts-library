@@ -1,11 +1,15 @@
 # Suggest Free-Work job locations
 
-Automatically suggest Free-Work job locations on free-work.com. Look up places on Free-Work by name, as its job search's place box suggests them: each with its location key (pass it to free-work.com/search_jobs) and its label. A name Free-Work does not know returns an empty list. Names in several countries come back as several places (Lyon in France and in the United States).
+Automatically suggest Free-Work job locations on free-work.com. Look up places on Free-Work by name to use in its job search.
 
 - Site: free-work.com
 - Address: `reduck/free-work.com/suggest_locations`
-- Updated: 2026-11-23 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before the free-work.com search_jobs script to get the right location key. Each place comes with its key and label. A name that exists in several countries gives several places. A name Free-Work does not know gives an empty list. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/free-work.com/suggest_location
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/free-work.com/suggest_locations

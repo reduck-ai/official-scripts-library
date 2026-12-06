@@ -1,11 +1,15 @@
 # Get Facebook Marketplace listing
 
-Automatically get Facebook Marketplace listing on facebook.com. Read one Facebook Marketplace listing by its id or link: title, price, description, condition and other attributes, place, all photos, listing date, status (available, pending, sold) and delivery options, plus the seller's name, id and rating figures. A listing that was removed or is not visible to this account returns an error rather than an empty record. Opening it does not message the seller.
+Automatically get Facebook Marketplace listing on facebook.com. Read one Facebook Marketplace listing: price, description, condition, photos, status and seller.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/get_marketplace_listing`
-- Updated: 2026-11-23 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a listing link or id. You also get the listing date, the delivery options and the seller's rating. Use it to check a listing in detail before you contact the seller. Opening it does not message the seller. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -68,7 +72,7 @@ It returns id, url, price, title, isSold, photos, seller, status, isYours, curre
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -80,6 +84,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/get_marketplace_l
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/get_marketplace_listing

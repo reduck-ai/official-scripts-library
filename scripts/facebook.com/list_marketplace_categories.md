@@ -1,11 +1,15 @@
 # List Facebook Marketplace categories
 
-Automatically list Facebook Marketplace categories on facebook.com. List the top-level Facebook Marketplace categories shown in the search sidebar, with the category id that search_marketplace_listings takes. Special sections without a category id (free items, property rentals) come back with categoryId null and their section. Names follow the account's interface language.
+Automatically list Facebook Marketplace categories on facebook.com. List the Facebook Marketplace categories with the id that the search script takes.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/list_marketplace_categories`
-- Updated: 2026-11-16 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before search_marketplace_listings, to search in one category. You get the top-level categories of the search sidebar with their ids. Special sections, such as free items, have no category id. Names follow the language of the account. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns categories.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/list_marketplace_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/list_marketplace_categories

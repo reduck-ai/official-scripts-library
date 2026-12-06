@@ -1,11 +1,15 @@
 # List Etsy cart items
 
-Automatically list Etsy cart items on etsy.com. List the items in your Etsy (etsy.com) cart: for each line its listing id, inventory (variation) id, chosen option ids, title, shop, quantity, unit price, regular price, line total and availability, plus the cart's item count, items total, estimated shipping, total and currency. An empty cart returns an empty list. Saved-for-later items are not included.
+Automatically list Etsy cart items on etsy.com. List what is in your Etsy cart, with shops, options, prices, shipping and total.
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or go to checkout. You get each line with its listing, chosen options, shop, quantity, prices and availability, plus the items total, estimated shipping and total. Items saved for later are not included. No account is needed.
 
 ## Run it
 

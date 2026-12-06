@@ -4,7 +4,7 @@ Automatically get emag.ro product on emag.ro. Get one eMAG Romania product with 
 
 - Site: emag.ro
 - Address: `reduck/emag.ro/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,17 +27,17 @@ npx @reduck-ai/cli@latest run --script reduck/emag.ro/get-product
 
 - `pnk` (string, required)
 - `url` (string, required)
-- `title` (string | null, required)
+- `name` (string | null, required)
 - `offerId` (string | null, required)
 - `productId` (string, required)
 - `mpn` (string | null, optional): Barcode or manufacturer number as the page gives it.
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
+- `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string | null, optional)
 - `category` (string | null, optional)
 - `currency` (string | null, optional)
-- `image_url` (string | null, optional)
 - `orderable` (boolean | null, optional)
 - `seller_id` (string | null, optional)
 - `attributes` (array, optional)
@@ -69,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns mpn, pnk, url, brand, price, title, rating, seller, offerId, category, currency, image_url, orderable, productId, seller_id, attributes, breadcrumb, list_price, description, availability, offers_count, review_count, seller_rating.
+It returns mpn, pnk, url, name, brand, price, images, rating, seller, offerId, category, currency, orderable, productId, seller_id, attributes, breadcrumb, list_price, description, availability, offers_count, review_count, seller_rating.
 
 ### Do I need to be logged in to emag.ro?
 

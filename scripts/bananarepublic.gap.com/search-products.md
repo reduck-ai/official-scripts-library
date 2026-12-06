@@ -4,7 +4,7 @@ Automatically search Banana Republic products on bananarepublic.gap.com. Search 
 
 - Site: bananarepublic.gap.com
 - Address: `reduck/bananarepublic.gap.com/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

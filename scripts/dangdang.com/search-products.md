@@ -4,7 +4,7 @@ Automatically search Dangdang products on dangdang.com. Search the Dangdang stor
 
 - Site: dangdang.com
 - Address: `reduck/dangdang.com/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

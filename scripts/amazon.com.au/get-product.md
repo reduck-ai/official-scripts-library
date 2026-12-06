@@ -4,7 +4,7 @@ Automatically get Amazon.com.au product on amazon.com.au. Get the details of one
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,11 +30,13 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/get-product
 - `zip` (string, required): Australian postcode the store was pinned to for this fetch.
 - `asin` (string | null, required): ASIN displayed (differs from the requested one when Amazon resolves a variant).
 - `deal` (object | null, required): The deal that the page shows for this product. Null when there is no deal. A deal can apply to one variant only: then only the ASIN of that variant shows it.
-- `price` (object | null, required): Featured-offer price as {value, currency}, in AUD. Null when no buy-now price shows.
-- `title` (string | null, required)
+- `name` (string | null, required)
+- `price` (number | null, required): Featured-offer price, in currency. Null when no buy-now price shows (e.g. a Kindle title not available for purchase).
 - `badges` (array, required): Badges next to the title, other than the deal. Empty when there are none.
 - `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
 - `seller` (object | null, required): Sold-by seller {name, id}; id is null for Amazon Retail or when no seller link is shown.
+- `currency` (string | null, required): ISO 4217 code of price and list_price, as the store shows them. Null when the page shows no price.
+- `price_text` (string | null, required): The featured-offer price as the page writes it.
 - `variant_asins` (array, required)
 - `requested_asin` (string, required)
 - `brand` (string | null, optional)
@@ -43,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/get-product
 - `image_url` (string | null, optional)
 - `attributes` (object, optional)
 - `breadcrumb` (array, optional)
-- `list_price` (object | null, optional): Struck-through list price as {value, currency}, when shown.
+- `list_price` (number | null, optional): Struck-through list price, in currency, when shown.
 - `description` (string | null, optional)
 - `availability` (string | null, optional)
 - `review_count` (integer | null, optional)
@@ -56,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/get-product
 
 ### What does "Get Amazon.com.au product" do?
 
-Fetch one Amazon.com.au product page by ASIN: title, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Black Friday Deal" or "Limited time deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. Prices and availability are pinned to an Australian postcode. The returned asin can differ from the requested one when Amazon resolves a variant.
+Fetch one Amazon.com.au product page by ASIN: name, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Black Friday Deal" or "Limited time deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. Prices and availability are pinned to an Australian postcode. The returned asin can differ from the requested one when Amazon resolves a variant.
 
 ### How do I automatically get Amazon.com.au product on amazon.com.au?
 
@@ -72,7 +74,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, brand, price, title, badges, byline, images, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.com.au?
 

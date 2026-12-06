@@ -4,7 +4,7 @@ Automatically get dm product on dm.de. Get a dm Germany product with its price i
 
 - Site: dm.de
 - Address: `reduck/dm.de/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,8 +26,8 @@ npx @reduck-ai/cli@latest run --script reduck/dm.de/get-product
 ## Output
 
 - `url` (string | null, required)
+- `name` (string | null, required)
 - `price` (number | null, required): Price, VAT included.
-- `title` (string | null, required)
 - `currency` (string | null, required): Currency of the price, EUR.
 - `requested` (string, required): The product argument as given.
 - `product_id` (string, required): dm product id (dm article number).
@@ -67,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, gtin, brand, price, title, images, labels, rating, currency, sections, variants, requested, breadcrumb, price_note, product_id, is_pharmacy, purchasable, availability, review_count, unit_price_text, quantity_options.
+It returns url, gtin, name, brand, price, images, labels, rating, currency, sections, variants, requested, breadcrumb, price_note, product_id, is_pharmacy, purchasable, availability, review_count, unit_price_text, quantity_options.
 
 ### Do I need to be logged in to dm.de?
 

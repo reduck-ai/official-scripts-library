@@ -4,7 +4,7 @@ Automatically get Cdiscount product on cdiscount.com. Get a Cdiscount.com produc
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,12 +27,13 @@ npx @reduck-ai/cli@latest run --script reduck/cdiscount.com/get-product
 
 - `sku` (string, required): Sku of the product the page shows.
 - `url` (string, required)
+- `name` (string | null, required)
 - `deals` (array, required): Sales operations on the offer shown, for example Black Week. Empty when there are none.
 - `price` (number | null, required): Price in euros of the offer shown.
-- `title` (string | null, required)
 - `images` (array, required): All product images, large size.
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
 - `seller` (object | null, required)
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `variants` (array, required): Every variant of the product, this one included. Empty when the product has no variants.
 - `attributes` (array, required): Technical specifications, in page order.
 - `breadcrumb` (array, required)
@@ -73,7 +74,7 @@ Required: sku.
 
 ### What does it return?
 
-It returns ean, mpn, sku, url, brand, deals, price, title, images, rating, seller, offer_id, variants, available, condition, image_url, attributes, breadcrumb, highlights, list_price, description, availability, other_offers, review_count, free_shipping, requested_sku, rating_breakdown.
+It returns ean, mpn, sku, url, name, brand, deals, price, images, rating, seller, currency, offer_id, variants, available, condition, image_url, attributes, breadcrumb, highlights, list_price, description, availability, other_offers, review_count, free_shipping, requested_sku, rating_breakdown.
 
 ### Do I need to be logged in to cdiscount.com?
 

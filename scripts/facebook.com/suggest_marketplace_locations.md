@@ -1,11 +1,15 @@
 # Suggest Facebook Marketplace locations
 
-Automatically suggest Facebook Marketplace locations on facebook.com. Look up the places Facebook Marketplace offers for a typed city, neighbourhood or postal code, with the location id that search_marketplace_listings takes. Returns each suggestion's name, subtitle, city, postal code and coordinates. An empty list means Facebook proposed nothing. Changes nothing on the account: the location picker is closed without applying.
+Automatically suggest Facebook Marketplace locations on facebook.com. Find the places Facebook Marketplace offers for a city, area or postal code, with their location ids.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/suggest_marketplace_locations`
-- Updated: 2026-11-16 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before a Marketplace search to filter by a place: pass a location id to the search_marketplace_listings script. It changes nothing on your account. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns locations.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/suggest_marketpla
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/suggest_marketplace_locations

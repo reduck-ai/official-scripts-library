@@ -4,7 +4,7 @@ Automatically search Cdiscount products on cdiscount.com. Search Cdiscount produ
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/search-products`
-- Updated: 2026-12-02 (v7)
+- Updated: 2026-12-05 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/cdiscount.com/search-products
 - `items` (array, required): The results in page order, sponsored ones included.
 - `query` (string, required)
 - `filters` (array, required): Filters the page offers for this search, in page order.
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `total_pages` (integer | null, required)
 - `has_next_page` (boolean, required): True when Cdiscount has a page after this one.
 - `total_results` (integer | null, required): Number of products that match, as Cdiscount states it.
@@ -43,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/cdiscount.com/search-products
 
 ### What does "Search Cdiscount products" do?
 
-Search Cdiscount.com by free-text query, with Cdiscount's own sort order and filters (category, brand, price band, seller, delivery, customer rating, condition and the product's attributes). Returns one page of results: the total result and page counts, has_next_page, the filters that apply, the items (sku, offer_id, title, url, price, list_price, rating, review_count, image_url, sponsored, seller, condition, free_shipping and deals such as Black Friday operations with their end time), and the filters the page offers for this search, each value with the id to pass back in filters and its result count. Prices are in euros. A page has about 45 to 65 items, sponsored ones included. Stop paging when has_next_page is false: Cdiscount refuses a page far past the last one, and the run then fails. When few products match, Cdiscount shows loosely related products; a filter id that matches nothing gives an empty items list with total_results 0. Pass a sku to Get Cdiscount product or Get Cdiscount product reviews.
+Search Cdiscount.com by free-text query, with Cdiscount's own sort order and filters (category, brand, price band, seller, delivery, customer rating, condition and the product's attributes). Returns one page of results: the total result and page counts, has_next_page, the filters that apply, the items (sku, offer_id, name, url, price, list_price, rating, review_count, images, sponsored, seller, condition, free_shipping and deals such as Black Friday operations with their end time), and the filters the page offers for this search, each value with the id to pass back in filters and its result count. Prices are in euros. A page has about 45 to 65 items, sponsored ones included. Stop paging when has_next_page is false: Cdiscount refuses a page far past the last one, and the run then fails. When few products match, Cdiscount shows loosely related products; a filter id that matches nothing gives an empty items list with total_results 0. Pass a sku to Get Cdiscount product or Get Cdiscount product reviews.
 
 ### How do I automatically search Cdiscount products on cdiscount.com?
 
@@ -59,7 +60,7 @@ Required: query. Optional: page, sort, filters.
 
 ### What does it return?
 
-It returns url, page, sort, items, query, filters, total_pages, has_next_page, total_results, applied_filters.
+It returns url, page, sort, items, query, filters, currency, total_pages, has_next_page, total_results, applied_filters.
 
 ### Do I need to be logged in to cdiscount.com?
 

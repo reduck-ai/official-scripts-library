@@ -4,7 +4,7 @@ Automatically search ASOS products on asos.com. Search ASOS UK products and get 
 
 - Site: asos.com
 - Address: `reduck/asos.com/search-products`
-- Updated: 2026-12-02 (v5)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

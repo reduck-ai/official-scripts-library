@@ -4,7 +4,7 @@ Automatically get Container Store product on containerstore.com. Get the details
 
 - Site: containerstore.com
 - Address: `reduck/containerstore.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,15 +28,18 @@ npx @reduck-ai/cli@latest run --script reduck/containerstore.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
+- `price` (number | null, required): The price the page shows first, in USD: the sale price of the variant the page opens on (selected_variant_id), for the unit its price text names (each or package). Null when the page shows no price.
+- `images` (array, required): The pictures of the page's gallery: those of the selected variant first, then those of the product. Video previews are left out.
+- `currency` (string | null, required): The currency of price, as a code: USD. Null when price is null.
 - `variants` (array, required)
 - `brand` (string | null, optional)
-- `images` (array, optional)
 - `on_sale` (boolean | null, optional)
 - `options` (array, optional)
 - `category` (string | null, optional)
-- `price_text` (string | null, optional)
+- `price_text` (string | null, optional): The price range of all variants, as the site writes it, for example "$5.59 - $86.30/ea.".
 - `description` (string | null, optional)
-- `list_price_text` (string | null, optional)
+- `list_price_text` (string | null, optional): The regular price range of all variants, as the site writes it.
+- `selected_variant_id` (string | null, optional): The variant (SKU) the page opens on, whose price is price.
 
 ## FAQ
 
@@ -58,7 +61,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, images, on_sale, options, category, variants, price_text, description, list_price_text.
+It returns id, url, name, brand, price, images, on_sale, options, category, currency, variants, price_text, description, list_price_text, selected_variant_id.
 
 ### Do I need to be logged in to containerstore.com?
 

@@ -1,11 +1,15 @@
 # Get Facebook profile info
 
-Automatically get Facebook profile info on facebook.com. Get header and intro info for a Facebook profile or page (pass a URL or a bare id/username). Returns the type (profile or page), the name, friends, likes and follower counts as displayed, mutual friends, and the intro lines: bio, then city, work and education for people or the description for pages, then links and contact lines. Counts come back as the strings Facebook shows (e.g. "11 K") and intro lines are returned as they appear, not sorted into fields. Works in any interface language. An id or username Facebook will not serve returns a clear error rather than an empty record.
+Automatically get Facebook profile info on facebook.com. Get the header and intro of a Facebook profile or page: name, friends, likes, followers and bio.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/get_profile`
-- Updated: 2026-11-23 (v18)
+- Updated: 2026-11-30 (v18)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a link, an id or a username. You get the type (profile or page), the counts and the intro lines, such as city, work, education, links and contact lines. Counts come back as Facebook shows them, for example "11 K". If Facebook does not show the profile, you get a clear error. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/get_profile, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/get_profile

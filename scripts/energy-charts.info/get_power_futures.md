@@ -1,11 +1,15 @@
 # Get Energy-Charts electricity futures prices
 
-Automatically get Energy-Charts electricity futures prices on energy-charts.info. Read the Energy-Charts (Fraunhofer ISE) electricity futures chart for Germany, France, Austria or Switzerland: the daily settlement price, in EUR/MWh, of each base-load contract for a delivery year, quarter, month or week (for example "2027", "Q1 2027", "01.2027"), on each trading day. This is what the market pays today for power delivered later, so it shows the expected cost ahead. A contract has a null price on the days it was not traded, before it opened or after its delivery started. Pass from and to (trading dates) to get only a range of trading days, as the chart's date range selector does. Without them, every trading day since 2021 is returned, which is a large answer. A range where the site has no trading days gives empty lists.
+Automatically get Energy-Charts electricity futures prices on energy-charts.info. Get the daily settlement prices of base-load electricity futures from Energy-Charts, in EUR/MWh.
 
 - Site: energy-charts.info
 - Address: `reduck/energy-charts.info/get_power_futures`
-- Updated: 2026-11-07 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It covers Germany, France, Austria and Switzerland, for contracts on a delivery year, quarter, month or week. It shows what the market pays today for power delivered later. Give a range of trading dates, because without it you get every trading day since 2021. A contract has no price on the days it was not traded. No account is needed.
 
 ## Run it
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/energy-charts.info/get_power_f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/energy-charts.info/get_power_futures

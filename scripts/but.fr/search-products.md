@@ -4,7 +4,7 @@ Automatically search BUT.fr products on but.fr. Search BUT.fr for furniture, mat
 
 - Site: but.fr
 - Address: `reduck/but.fr/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/but.fr/search-products
 
 ### What does "Search BUT.fr products" do?
 
-Search BUT.fr (furniture, mattresses, home appliances, TV and hi-fi) by free-text query and return one page of 40 results, in euros: the total result and page counts, has_next_page, and for each product its id, title, link, brand, price, struck-through list price, discount, rating, review count, image and seller. Pass page to read further. A very generic query that BUT.fr treats as a product category (for example a plain product type) is refused with an error that asks for a more specific query. Pass the id or link to Get BUT product.
+Search BUT.fr (furniture, mattresses, home appliances, TV and hi-fi) by free-text query and return one page of 40 results, in euros: the total result and page counts, has_next_page, and for each product its id, name, link, brand, price, struck-through list price, discount, rating, review count, image and seller. Pass page to read further. A very generic query that BUT.fr treats as a product category (for example a plain product type) is refused with an error that asks for a more specific query. Pass the id or link to Get BUT product.
 
 ### How do I automatically search BUT.fr products on but.fr?
 

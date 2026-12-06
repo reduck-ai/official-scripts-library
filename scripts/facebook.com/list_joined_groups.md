@@ -1,11 +1,15 @@
 # Export the list of Facebook groups you're in
 
-Automatically export the list of Facebook groups you're in on facebook.com. Export the list of Facebook groups you are a member of without waiting for Facebook's Download Your Information archive. List the Facebook groups you belong to, and separately the ones you asked to join and are still waiting on. Each entry gives the group's id, link, name, and the line the page shows beneath it — when you last visited for a membership, how long ago the request was sent for a pending one. The counts Facebook displays come back too, so you can tell a capped read from a complete one. Handy for auditing a large account, or for spotting join requests that have been waiting too long.
+Automatically export the list of Facebook groups you're in on facebook.com. Export the list of Facebook groups you are a member of, and the join requests still waiting.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/list_joined_groups`
-- Updated: 2026-11-16 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to audit a large account or to find join requests that waited too long. Each group gives its name, link and the line Facebook shows under it, such as your last visit. The counts Facebook shows come back too, so you can see if the list is complete. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns groups, totalDeclared, pendingDeclared, pendingRequests.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/list_joined_group
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/list_joined_groups

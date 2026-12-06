@@ -1,11 +1,15 @@
 # Publish a Facebook Marketplace listing
 
-Create a listing on Facebook Marketplace as the signed-in account: photos, title, price, category, condition, description and place. With publish false (the default) the whole form is filled and checked up to the final "publish elsewhere" step and nothing is posted; with publish true the listing goes live on Marketplace only, not in any group. Category is given as the menu labels to click in order, and condition and place as the labels the form shows. Confirm the result with list_my_marketplace_listings.
+Create a Facebook Marketplace listing with photos, title, price, category, condition, description and place.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/publish_marketplace_listing`
-- Updated: 2026-11-05 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to sell an item without filling the form by hand. By default it fills and checks the whole form and posts nothing, as a test run. With publish set to true, it posts the listing on Marketplace as you, not in any group. Check the result with list_my_marketplace_listings. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -62,7 +66,7 @@ It returns price, title, category, finalUrl, location, condition, listingId, pub
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/publish_marketpla
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/publish_marketplace_listing

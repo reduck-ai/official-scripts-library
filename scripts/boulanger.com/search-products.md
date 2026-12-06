@@ -4,7 +4,7 @@ Automatically search Boulanger products on boulanger.com. Search Boulanger.com a
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/search-products`
-- Updated: 2026-12-03 (v6)
+- Updated: 2026-12-05 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/search-products
 - `items` (array, required): The results in page order, without the advertising cards.
 - `query` (string, required)
 - `filters` (array, required): Filters the page offers for this search, in page order.
+- `currency` (string, required): The currency of each item's price, as a code: EUR.
 - `has_next_page` (boolean, required)
 - `total_results` (integer | null, required): Number of products that match, as Boulanger states it. 0 when nothing matches.
 - `applied_filters` (array, required)
@@ -43,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/search-products
 
 ### What does "Search Boulanger products" do?
 
-Search Boulanger.com by free-text query, with Boulanger's own sort order, a price range and the filters of its left column (brand, seller, condition, customer rating, product type and the product's attributes). Returns one page of up to 40 results: the total result count, has_next_page, the filters that apply, the items (id, offer_id, title, url, price, list_price, rating, review_count, image_url, brand, seller, condition, available, badges such as Black Friday) and the filters the page offers for this search, each value with the id to pass back in filters and its result count. Prices are in euros. Advertising cards between the results are left out. A search with no match, and a page past the last one, give an empty items list. Pass an id to Get Boulanger product.
+Search Boulanger.com by free-text query, with Boulanger's own sort order, a price range and the filters of its left column (brand, seller, condition, customer rating, product type and the product's attributes). Returns one page of up to 40 results: the total result count, has_next_page, the filters that apply, the items (id, offer_id, name, url, price, list_price, rating, review_count, images, brand, seller, condition, available, badges such as Black Friday) and the filters the page offers for this search, each value with the id to pass back in filters and its result count. Prices are in euros. Advertising cards between the results are left out. A search with no match, and a page past the last one, give an empty items list. Pass an id to Get Boulanger product.
 
 ### How do I automatically search Boulanger products on boulanger.com?
 
@@ -59,7 +60,7 @@ Required: query. Optional: page, sort, filters, price_max, price_min.
 
 ### What does it return?
 
-It returns url, page, items, query, filters, has_next_page, total_results, applied_filters.
+It returns url, page, items, query, filters, currency, has_next_page, total_results, applied_filters.
 
 ### Do I need to be logged in to boulanger.com?
 

@@ -1,11 +1,15 @@
 # Set the Facebook account language
 
-Automatically set the Facebook account language on facebook.com. Change the interface language of the signed-in Facebook account, picking it by its native name exactly as Facebook lists it (for example English (US) or Français (France)). Returns the language that was selected before and the one selected now, and fails with the list of available names when the requested one does not exist. The change applies to the whole account, including emails and notifications, until it is changed again.
+Automatically set the Facebook account language on facebook.com. Change the interface language of your Facebook account.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/set_facebook_language`
-- Updated: 2026-11-05 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the language by its name as Facebook lists it, for example English (US) or Français (France). You get the language before and after the change. If the name does not exist, the run fails and gives the list of available names. The change applies to the whole account, also to emails and notifications. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns changed, current, previous.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/set_facebook_lang
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/set_facebook_language

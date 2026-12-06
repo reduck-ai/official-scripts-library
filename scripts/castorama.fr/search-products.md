@@ -4,7 +4,7 @@ Automatically search Castorama products on castorama.fr. Search Castorama by key
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/castorama.fr/search-products
 
 - `page` (integer, required)
 - `items` (array, required)
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `has_next_page` (boolean, required)
 - `query` (string, optional)
 - `sorts` (array, optional)
@@ -57,7 +58,7 @@ Required: query. Optional: page, sort, filters.
 
 ### What does it return?
 
-It returns page, items, query, sorts, filters, page_size, has_next_page, total_results.
+It returns page, items, query, sorts, filters, currency, page_size, has_next_page, total_results.
 
 ### Do I need to be logged in to castorama.fr?
 

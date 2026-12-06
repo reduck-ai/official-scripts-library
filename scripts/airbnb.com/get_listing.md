@@ -4,7 +4,7 @@ Automatically get Airbnb listing on airbnb.com. Get one Airbnb listing in full: 
 
 - Site: airbnb.com
 - Address: `reduck/airbnb.com/get_listing`
-- Updated: 2026-11-30 (v18)
+- Updated: 2026-12-05 (v20)
 - Author: Reduck AI (reduck)
 
 ## About

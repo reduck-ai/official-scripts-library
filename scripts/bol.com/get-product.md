@@ -4,7 +4,7 @@ Automatically get bol.com product on bol.com. Get one bol.com product: title, br
 
 - Site: bol.com
 - Address: `reduck/bol.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,27 +25,27 @@ npx @reduck-ai/cli@latest run --script reduck/bol.com/get-product
 
 ## Output
 
-- `url` (string | null, required)
+- `url` (string | null, required): The product page link, in the form this script takes.
+- `name` (string | null, required): The product name as the page writes it.
 - `brand` (string | null, required)
-- `price` (number | null, required)
-- `title` (string | null, required)
+- `price` (number | null, required): The price of the best offer, the one the page shows first. Null when no offer is on sale.
+- `images` (array, required): Every picture of the product page, main one first, each in its largest size.
 - `rating` (number | null, required)
 - `seller` (string | null, required)
 - `offerId` (string | null, required)
-- `currency` (string | null, required)
-- `imageUrl` (string | null, required)
+- `currency` (string | null, required): The currency of price (EUR). Null when price is null.
 - `available` (boolean, required)
 - `productId` (string, required)
 - `description` (string | null, required)
 - `reviewCount` (integer | null, required)
-- `selectPrice` (number | null, required)
+- `selectPrice` (number | null, required): The price for Select members, when the page shows one.
 - `deliveryDescription` (string | null, required)
 
 ## FAQ
 
 ### What does "Get bol.com product" do?
 
-Fetch one bol.com product page (Netherlands, Dutch site) by product id or page link: title, link, brand, seller of the best offer, offer id, price in euros and the price for Select members, rating, review count, delivery promise, image link and description, and whether an offer is on sale now. A product with no offer returns available false and no price. An id or link that is not a bol.com product fails with an error that says so.
+Fetch one bol.com product page (Netherlands, Dutch site) by product id or page link: name, link, brand, seller of the best offer, offer id, price in euros and the price for Select members, rating, review count, delivery promise, every picture (main one first) and description, and whether an offer is on sale now. A product with no offer returns available false and no price. An id or link that is not a bol.com product fails with an error that says so. On a cloud browser, run it with country "NL": bol.com shows an "Access blocked" page to datacenter browsers, and the script then fails with an error that says so.
 
 ### How do I automatically get bol.com product on bol.com?
 
@@ -61,7 +61,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, brand, price, title, rating, seller, offerId, currency, imageUrl, available, productId, description, reviewCount, selectPrice, deliveryDescription.
+It returns url, name, brand, price, images, rating, seller, offerId, currency, available, productId, description, reviewCount, selectPrice, deliveryDescription.
 
 ### Do I need to be logged in to bol.com?
 

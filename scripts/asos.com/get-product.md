@@ -4,7 +4,7 @@ Automatically get ASOS product on asos.com. Get the details of one ASOS UK produ
 
 - Site: asos.com
 - Address: `reduck/asos.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/asos.com/get-product
 ## Output
 
 - `fit` (string | null, required)
-- `link` (string, required)
+- `url` (string, required)
 - `name` (string | null, required)
 - `brand` (string | null, required)
 - `price` (number | null, required): Price now, in the currency of the store (GBP on the UK store).
@@ -78,7 +78,7 @@ Required: product.
 
 ### What does it return?
 
-It returns fit, link, name, brand, price, colour, gender, images, rating, aboutMe, inStock, oneSize, careInfo, currency, variants, productId, categories, sizeAndFit, description, productCode, productType, reviewCount, sellingFast, discontinued, otherColours, previousPrice, brandDescription, discountPercentage, countryOfManufacture, percentageRecommended, recommendedRetailPrice, lowestPriceInLast30Days.
+It returns fit, url, name, brand, price, colour, gender, images, rating, aboutMe, inStock, oneSize, careInfo, currency, variants, productId, categories, sizeAndFit, description, productCode, productType, reviewCount, sellingFast, discontinued, otherColours, previousPrice, brandDescription, discountPercentage, countryOfManufacture, percentageRecommended, recommendedRetailPrice, lowestPriceInLast30Days.
 
 ### Do I need to be logged in to asos.com?
 

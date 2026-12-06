@@ -1,11 +1,15 @@
 # Etsy get listing
 
-Reads an Etsy listing's title, description, images, price, availability, rating and shop from its public product page. On a managed browser, set country to US: Etsy blocks managed browsers that have no country.
+Get an Etsy listing's title, description, images, price, availability, rating and shop.
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/get_listing`
-- Updated: 2026-11-25 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products or follow a price. It reads the public product page. On a managed browser, set the country to US, because Etsy blocks managed browsers with no country. No account is needed.
 
 ## Run it
 

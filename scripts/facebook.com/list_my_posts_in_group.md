@@ -1,11 +1,15 @@
 # List my Facebook posts in a group
 
-Automatically list my Facebook posts in a group on facebook.com. List your own posts in one Facebook group, with each post's moderation status: pending admin approval, published, declined, or removed. This is how you check whether a post you submitted was accepted, without scrolling the group feed. Reflects the identity the browser is currently acting as.
+Automatically list my Facebook posts in a group on facebook.com. List your own posts in one Facebook group, with the status of each: pending, published, declined or removed.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/list_my_posts_in_group`
-- Updated: 2026-11-13 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check if a group admin accepted a post you submitted, without scrolling the group feed. It shows the posts of the identity the browser acts as. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns posts, groupUrl.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/list_my_posts_in_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/list_my_posts_in_group

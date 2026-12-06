@@ -1,11 +1,15 @@
 # Search Eventbrite events
 
-Automatically search Eventbrite events on eventbrite.com. Search Eventbrite for events by keyword in a city, or online, one results page at a time. Returns each event's id, name, link, dates and times, time zone, venue and address, whether it is online, its summary, organizer id, categories and image, plus the total number of matching events and pages.
+Automatically search Eventbrite events on eventbrite.com. Search Eventbrite events by keyword in a city or online, one results page at a time.
 
 - Site: eventbrite.com
 - Address: `reduck/eventbrite.com/search_events`
-- Updated: 2026-11-03 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find events to go to or to follow a topic. For each event you get its name, link, dates and times, venue and address, if it is online, summary, categories and image, plus the total number of events and pages. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/eventbrite.com/search_events, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/eventbrite.com/search_events

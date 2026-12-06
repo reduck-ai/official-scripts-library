@@ -1,11 +1,15 @@
 # Set the price of a Facebook Marketplace listing
 
-Automatically set the price of a Facebook Marketplace listing on facebook.com. Change the price of one of your own Facebook Marketplace listings, by its listing id from list_my_marketplace_listings. Only the price changes: the title and the other fields are left as they are, and the script refuses to save if the title moved. Facebook shows the old price struck through next to the new one. Returns the title, the price before and the price after as read back from the listing.
+Automatically set the price of a Facebook Marketplace listing on facebook.com. Change the price of one of your Facebook Marketplace listings and get the price before and after.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/set_marketplace_listing_price`
-- Updated: 2026-11-18 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a listing id from the list_my_marketplace_listings script and the new price. Only the price changes, and the script refuses to save if the title moved. Facebook shows the old price struck through next to the new one. It edits your listing as you, so it needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns title, listingId, priceAfter, priceBefore.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/set_marketplace_l
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/set_marketplace_listing_price

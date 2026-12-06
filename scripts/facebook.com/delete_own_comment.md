@@ -1,11 +1,15 @@
 # Delete your own comment on a Facebook post
 
-Automatically delete your own comment on a Facebook post on facebook.com. Delete a comment you left on a Facebook post. Pass the post's URL and the exact text of the comment. Only your own comments can be deleted: on someone else's comment Facebook offers no delete option and the script says so instead of clicking anything. Returns deleted once the comment is gone from the page, or already_gone when no comment with that text was there to begin with. Works in any interface language.
+Automatically delete your own comment on a Facebook post on facebook.com. Delete a comment you left on a Facebook post.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/delete_own_comment`
-- Updated: 2026-11-13 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up an old comment. Give it the post link and the exact text of the comment. It deletes the comment as you and tells you if it is gone, or if no comment with that text was there. It can delete only your own comments. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns text, status, accountId.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/delete_own_commen
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/delete_own_comment

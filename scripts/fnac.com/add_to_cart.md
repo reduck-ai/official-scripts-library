@@ -1,11 +1,15 @@
 # Add a Fnac product to the cart
 
-Automatically add a Fnac product to the cart on fnac.com. Add a Fnac.com product to the shopping cart from its id (a<number> or mp<number>, as Search Fnac products returns) or its product page link, with a quantity from 1 to 10, and return the cart as the site holds it afterwards: each line with its product id, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and total. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. The product is added from the offer Fnac shows first; to buy from another seller, pass the offer id from Get Fnac product's offers, or a link that carries it. The seller of each line is named in the cart. Nothing is paid or ordered. A product that has no add button (unavailable) fails with an error, and so does a link that is not a Fnac product page.
+Automatically add a Fnac product to the cart on fnac.com. Add a Fnac.com product to the cart and get the cart as the site holds it.
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a Fnac cart from a product's id or link, 1 to 10 units. It adds the offer Fnac shows first, or another seller's offer from the Get Fnac product script. Each cart line names its seller. An unavailable product fails with an error. Nothing is paid or ordered. No account is needed: the cart stays in the browser.
 
 ## Run it
 

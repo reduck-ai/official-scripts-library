@@ -4,7 +4,7 @@ Automatically search DICK'S products on dickssportinggoods.com. Search DICK'S Sp
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

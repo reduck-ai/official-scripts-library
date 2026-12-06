@@ -4,7 +4,7 @@ Automatically get Darty product on darty.com. Get one Darty.com product with its
 
 - Site: darty.com
 - Address: `reduck/darty.com/get-product`
-- Updated: 2026-12-03 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,10 +27,11 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product
 
 - `id` (string, required)
 - `url` (string, required)
+- `name` (string | null, required)
 - `price` (number | null, required): Price in euros.
-- `title` (string | null, required)
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `attributes` (array, required): Technical characteristics, in page order. Several values of one characteristic are joined with commas.
 - `breadcrumb` (array, required)
 - `list_price` (number | null, required): Struck-through reference price in euros, null when none is shown.
@@ -67,7 +68,7 @@ Required: id.
 
 ### What does it return?
 
-It returns id, ean, url, brand, price, title, images, rating, seller, category, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, seller_count, shipping_price.
+It returns id, ean, url, name, brand, price, images, rating, seller, category, currency, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, seller_count, shipping_price.
 
 ### Do I need to be logged in to darty.com?
 

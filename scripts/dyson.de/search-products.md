@@ -4,7 +4,7 @@ Automatically search Dyson products (Germany) on dyson.de. Search the Dyson Germ
 
 - Site: dyson.de
 - Address: `reduck/dyson.de/search-products`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-05 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

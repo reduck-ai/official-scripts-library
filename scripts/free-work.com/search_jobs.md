@@ -1,11 +1,15 @@
 # Search Free-Work jobs
 
-Automatically search Free-Work jobs on free-work.com. Search IT and freelance job listings on Free-Work, with no sign-in. Filter by keyword and by place, given as a location key from free-work.com/suggest_locations (all of France when none is given; the place is searched within 10 km, as on the site). Returns each job's title, description, company, contract types, experience level, remote policy, daily and annual salary ranges, skills, city, publish date and link, plus the total number of matches. 16 jobs per page; asking for a page past the last one is refused.
+Automatically search Free-Work jobs on free-work.com. Search IT and freelance jobs on Free-Work, with salary ranges, remote policy and skills.
 
 - Site: free-work.com
 - Address: `reduck/free-work.com/search_jobs`
-- Updated: 2026-11-23 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find tech or freelance missions in France by keyword and place. You get each job's title, description, company, contract types, experience level, remote policy, daily and annual salary ranges, skills, city, date and link, plus the total number of matches. It gives 16 jobs per page, and a page past the last one is refused. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/free-work.com/search_jobs, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/free-work.com/search_jobs

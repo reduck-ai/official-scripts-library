@@ -4,7 +4,7 @@ Automatically get Dyson product (US) on dyson.com. Get the full details of one p
 
 - Site: dyson.com
 - Address: `reduck/dyson.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,6 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/dyson.com/get-product
 - `badge` (string | null, optional): The label on the product, for example Cyber Week.
 - `price` (number | null, optional): Price to pay, in currency.
 - `family` (string | null, optional): The product line, for example V15 Detect.
+- `images` (array, optional)
 - `rating` (number | null, optional): Average rating out of 5.
 - `eco_tax` (number | null, optional): The recycling fee included in the price, where the store shows one.
 - `savings` (number | null, optional): Amount saved, as the store shows it.
@@ -42,7 +43,6 @@ npx @reduck-ai/cli@latest run --script reduck/dyson.com/get-product
 - `currency` (string | null, optional): ISO 4217 code, for example USD or EUR.
 - `included` (string | null, optional): What comes with it, as the store writes it.
 - `warranty` (string | null, optional)
-- `image_url` (string | null, optional): The product's main image.
 - `promotion` (string | null, optional)
 - `review_id` (string | null, optional): The product's id in the review service.
 - `highlights` (array, optional)
@@ -76,7 +76,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, new, url, name, type, badge, price, family, rating, country, eco_tax, savings, summary, category, currency, included, warranty, image_url, promotion, review_id, highlights, list_price, description, instalments, review_count, stock_status, sub_category, rating_breakdown, recommended_percent, repairability_index.
+It returns id, new, url, name, type, badge, price, family, images, rating, country, eco_tax, savings, summary, category, currency, included, warranty, promotion, review_id, highlights, list_price, description, instalments, review_count, stock_status, sub_category, rating_breakdown, recommended_percent, repairability_index.
 
 ### Do I need to be logged in to dyson.com?
 

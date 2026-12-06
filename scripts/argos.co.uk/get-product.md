@@ -4,7 +4,7 @@ Automatically get Argos product on argos.co.uk. Get one Argos product with its p
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,8 +26,9 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/get-product
 ## Output
 
 - `url` (string, required)
+- `name` (string | null, required)
 - `price` (number | null, required): Price in pounds sterling (GBP), VAT included.
-- `title` (string | null, required)
+- `currency` (string, required): The currency of price, as a code: GBP.
 - `requested` (string, required)
 - `product_id` (string, required)
 - `ean` (string | null, optional): EAN barcode.
@@ -68,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, brand, price, title, images, rating, seller, variants, image_url, requested, breadcrumb, list_price, offer_text, product_id, collectable, deliverable, description, out_of_stock, review_count, delivery_cost, free_delivery.
+It returns ean, url, name, brand, price, images, rating, seller, currency, variants, image_url, requested, breadcrumb, list_price, offer_text, product_id, collectable, deliverable, description, out_of_stock, review_count, delivery_cost, free_delivery.
 
 ### Do I need to be logged in to argos.co.uk?
 

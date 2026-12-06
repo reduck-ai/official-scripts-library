@@ -4,7 +4,7 @@ Automatically get eBay product on ebay.com. Get one eBay listing: title, price, 
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/get-product`
-- Updated: 2026-12-02 (v6)
+- Updated: 2026-12-05 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,8 +25,8 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.com/get-product
 
 ## Output
 
-- `url` (string, required)
-- `name` (string | null, required)
+- `url` (string, required): The listing's page, https://www.ebay.com/itm/<item id>.
+- `name` (string | null, required): The listing's title as the page writes it.
 - `shipping` (object, required)
 - `variants` (array, required): Every variant of a multi-variation listing, one value per menu, with its own price and stock; empty otherwise.
 - `productId` (string, required): eBay item id.
@@ -37,13 +37,13 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.com/get-product
 - `brand` (string | null, optional)
 - `price` (number | null, optional): The Buy It Now price as shown. On a listing with variations, the price of the variant eBay selects first: each variant's own price is in variants.
 - `coupon` (object | null, optional): The seller's coupon shown with the price. Null when there is none.
-- `images` (array, optional)
+- `images` (array, optional): Every picture of the listing's gallery, full size, main picture first.
 - `rating` (number | null, optional)
 - `seller` (object, optional)
 - `auction` (object | null, optional): The auction of a listing sold by bids. Null for a listing with only Buy It Now; price is then the Buy It Now price, when the auction has one.
 - `returns` (string | null, optional): The return policy as shown, for example 30 days returns. Seller pays for return shipping.
 - `signals` (array, optional): The notes eBay shows under the buy buttons, as shown, for example 476 people are watching this.
-- `currency` (string | null, optional)
+- `currency` (string | null, optional): The code of the price's currency (USD on ebay.com), from the listing's data.
 - `location` (string | null, optional): Where the item ships from, for example Rogers, Arkansas, United States.
 - `bestOffer` (boolean, optional): True when the seller accepts offers (or Best Offer).
 - `condition` (string | null, optional): The condition as shown, for example New, Open box, Used.
@@ -59,7 +59,7 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.com/get-product
 
 ### What does "Get eBay product" do?
 
-Fetch one eBay (ebay.com) listing from its item id or link: title, price, currency, availability, condition, brand, images, rating and review count of the catalog product when eBay shows them, the seller with feedback score and positive percentage, the variations of a multi-variation listing, and the catalog product id (epid) to pass to get-product-offers when the listing is tied to one. An id that does not exist or a link that is not a listing fails with an error that says so. No sign-in needed.
+Fetch one eBay (ebay.com) listing from its item id or link: name, price, currency, availability, condition, brand, images, rating and review count of the catalog product when eBay shows them, the seller with feedback score and positive percentage, the variations of a multi-variation listing, and the catalog product id (epid) to pass to get-product-offers when the listing is tied to one. An id that does not exist or a link that is not a listing fails with an error that says so. No sign-in needed.
 
 ### How do I automatically get eBay product on ebay.com?
 

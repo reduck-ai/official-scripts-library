@@ -4,7 +4,7 @@ Automatically search Back Market France products on backmarket.fr. Search Back M
 
 - Site: backmarket.fr
 - Address: `reduck/backmarket.fr/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/backmarket.fr/search-products
 
 ### What does "Search Back Market France products" do?
 
-Search backmarket.fr by free text and return one page of results: for each the product id, the offer shown (offer id, price in euros, condition grade, warranty), the seller id, rating, review count, stock, image and product page link. Pass page to read further ones; a page past the last returns an empty list. Also returns the total number of products found over all pages. A search with no match returns an empty list. Pass a product link to Get Back Market France product, or to Add Back Market France product to cart.
+Search backmarket.fr by free text and return one page of results: for each the name, product id, the offer the card shows (offer id, price in EUR, condition grade, warranty), the price when new that the card shows struck through, the seller id, rating, review count, stock, picture and product page link. Pass page to read further ones; a page past the last returns an empty list. Also returns the total number of products found over all pages. A search with no match returns an empty list. Pass a product link to Get Back Market France product, or to Add Back Market France product to cart. Works on a cloud browser without a proxy (region eu-central-1): it waits for the Cloudflare check the site shows first.
 
 ### How do I automatically search Back Market France products on backmarket.fr?
 

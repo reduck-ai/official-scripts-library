@@ -4,7 +4,7 @@ Automatically get DICK'S product on dickssportinggoods.com. Get the details of o
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,12 +28,14 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/get-product
 - `id` (string, required): The site's product id.
 - `url` (string, required)
 - `name` (string, required)
+- `images` (array, required): The pictures of the page's gallery, main one first, for the color the page shows: the color of the link's color parameter, else the first color swatch.
+- `currency` (string, required): The currency of price, as a code: USD.
 - `variants` (array, required): Every variant of the product, as the site lists them. Two variants can share a color: the site sells both.
 - `brand` (string | null, optional)
-- `price` (number | null, optional): Lowest price of the variants, in US dollars.
+- `price` (number | null, optional): The lowest price the product sells for now, in US dollars (the site's lowest offer price across its variants). It is the first price of the search card. The product page can first show the price range of the colors at their regular price, and a lower sale price beside the swatch of each color on sale.
 - `rating` (number | null, optional): Average stars out of 5.
 - `clearance` (boolean, optional)
-- `price_max` (number | null, optional)
+- `price_max` (number | null, optional): Highest price of the variants, in US dollars.
 - `highlights` (array, optional)
 - `list_price` (number | null, optional): Lowest regular price before a discount, in US dollars.
 - `description` (string | null, optional): The product description as text.
@@ -46,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/get-product
 
 ### What does "Get DICK'S product" do?
 
-Read one DICK'S Sporting Goods product page from its product id or link: name, brand, link, price range and regular price in US dollars, rating and review count, description, highlights, specifications, and every variant (color, size) with its own sku, price, regular price, discount, image and the quantity the site can ship online. An id or link the site does not know fails with an error that says so. On a managed browser, set country US: the site refuses datacenter addresses.
+Read one DICK'S Sporting Goods product from its product id or link: name, brand, link, price range and regular price in US dollars, the pictures of its gallery, rating and review count, description, highlights, specifications, and every variant (color, size) with its own sku, price, regular price, discount, image and the quantity the site can ship online. A link with a color parameter gives the pictures of that color. An id or link the site does not know fails with an error that says so. Works on a managed browser without a proxy.
 
 ### How do I automatically get DICK'S product on dickssportinggoods.com?
 
@@ -62,7 +64,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, rating, variants, clearance, price_max, highlights, list_price, description, product_type, review_count, list_price_max, specifications.
+It returns id, url, name, brand, price, images, rating, currency, variants, clearance, price_max, highlights, list_price, description, product_type, review_count, list_price_max, specifications.
 
 ### Do I need to be logged in to dickssportinggoods.com?
 

@@ -4,7 +4,7 @@ Automatically search Container Store products on containerstore.com. Search The 
 
 - Site: containerstore.com
 - Address: `reduck/containerstore.com/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

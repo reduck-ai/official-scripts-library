@@ -1,11 +1,15 @@
 # Get G2 product alternatives
 
-Automatically get G2 product alternatives on g2.com. List a G2 product's alternatives/competitors from its Alternatives page: name, product slug, and G2 rating. No login required.
+Automatically get G2 product alternatives on g2.com. Get the alternatives and competitors of a product on G2, with their G2 rating.
 
 - Site: g2.com
 - Address: `reduck/g2.com/get_alternatives`
-- Updated: 2026-11-06 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find tools that compete with a product, for a comparison or market research. It reads the product's Alternatives page on G2 and gives each alternative's name and rating. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/g2.com/get_alternatives, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/g2.com/get_alternatives

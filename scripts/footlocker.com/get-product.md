@@ -1,11 +1,15 @@
 # Get Foot Locker product
 
-Automatically get Foot Locker product on footlocker.com. Get one Foot Locker (footlocker.com, US) product by its id or link: name, brand, color, price and list price in USD, stock, rating, description, its sizes with stock and price, and every color and size variant of the model. An id that Foot Locker does not have gives an error that says so.
+Automatically get Foot Locker product on footlocker.com. Get a Foot Locker US product with its price in US dollars, rating, and every size and color with stock.
 
 - Site: footlocker.com
 - Address: `reduck/footlocker.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check sizes and stock on footlocker.com. Give it the product id or link. An id that Foot Locker does not have gives an error. No account is needed.
 
 ## Run it
 
@@ -29,13 +33,13 @@ npx @reduck-ai/cli@latest run --script reduck/footlocker.com/get-product
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
 - `price` (number | null, optional): Price now, in USD.
+- `images` (array, optional)
 - `rating` (number | null, optional)
 - `genders` (array, optional)
 - `on_sale` (boolean | null, optional)
 - `currency` (string, optional)
 - `model_id` (string | null, optional)
 - `available` (boolean | null, optional)
-- `image_url` (string | null, optional)
 - `categories` (array, optional)
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
@@ -63,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, rating, genders, on_sale, currency, model_id, variants, available, image_url, categories, list_price, description, launch_date, review_count, available_to_ship.
+It returns id, url, name, brand, color, price, sizes, images, rating, genders, on_sale, currency, model_id, variants, available, categories, list_price, description, launch_date, review_count, available_to_ship.
 
 ### Do I need to be logged in to footlocker.com?
 

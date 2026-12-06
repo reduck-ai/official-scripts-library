@@ -1,11 +1,15 @@
 # Get Fnac product offers
 
-Automatically get Fnac product offers on fnac.com. List every offer for one fnac.com product, 10 sellers a page: price, condition, seller name and id, ships from, shipping price and delivery date. Fnac's own offer comes first on page 1.
+Automatically get Fnac product offers on fnac.com. List every seller offer for one Fnac product: price, condition, seller, shipping and delivery date.
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/get-product-offers`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare sellers before you buy on fnac.com. Offers come 10 sellers a page, with Fnac's own offer first on page 1. You also get where each offer ships from and the shipping price. No account is needed.
 
 ## Run it
 

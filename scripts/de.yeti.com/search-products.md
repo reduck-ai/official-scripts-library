@@ -4,7 +4,7 @@ Automatically search YETI Germany products on de.yeti.com. Get YETI Germany prod
 
 - Site: de.yeti.com
 - Address: `reduck/de.yeti.com/search-products`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-05 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

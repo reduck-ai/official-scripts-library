@@ -4,7 +4,7 @@ Automatically search Allbirds products on allbirds.com. Search the Allbirds stor
 
 - Site: allbirds.com
 - Address: `reduck/allbirds.com/search-products`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-05 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,9 +27,9 @@ npx @reduck-ai/cli@latest run --script reduck/allbirds.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `total` (integer, required)
-- `products` (array, required)
 
 ## FAQ
 
@@ -51,7 +51,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, query, total, products.
+It returns page, items, query, total.
 
 ### Do I need to be logged in to allbirds.com?
 

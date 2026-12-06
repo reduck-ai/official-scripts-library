@@ -1,11 +1,15 @@
 # Get G2 product reviews
 
-Automatically get G2 product reviews on g2.com. Fetch reviews for a G2 product from its Reviews page: reviewer name, role, rating, date, title, and the like/dislike/problems-solved answer sections. No login required.
+Automatically get G2 product reviews on g2.com. Get the reviews of a software product on G2: reviewer, role, rating, date, likes and dislikes.
 
 - Site: g2.com
 - Address: `reduck/g2.com/get_product_reviews`
-- Updated: 2026-10-28 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to learn what users say about a tool. Each review also has its title and the answers on the problems it solves. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/g2.com/get_product_reviews, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/g2.com/get_product_reviews

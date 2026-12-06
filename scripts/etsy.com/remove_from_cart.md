@@ -1,11 +1,15 @@
 # Remove Etsy listing from cart
 
-Automatically remove Etsy listing from cart on etsy.com. Remove a listing from your Etsy (etsy.com) cart by listing id, every line of it or only one variation (inventory_id from list_cart_items), and return what is left in the cart. A listing that is not in the cart is reported as not present, and nothing is changed.
+Automatically remove Etsy listing from cart on etsy.com. Remove a listing from your Etsy cart and see what is left in it.
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a cart before you check out. Give it the listing id. It can remove all lines of the listing or only one variation. A listing that is not in the cart is reported as not present, and nothing changes. No account is needed.
 
 ## Run it
 

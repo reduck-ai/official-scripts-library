@@ -4,7 +4,7 @@ Automatically get Boulanger product on boulanger.com. Get the details of one Bou
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/get-product`
-- Updated: 2026-12-03 (v5)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,10 +27,11 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 
 - `id` (string, required)
 - `url` (string, required)
+- `name` (string | null, required)
 - `price` (number | null, required): Price in euros.
-- `title` (string | null, required)
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `attributes` (array, required): Technical characteristics, in page order, with the rows the page adds about its services.
 - `breadcrumb` (array, required)
 - `list_price` (number | null, required): Struck-through reference price in euros, null when none is shown.
@@ -65,7 +66,7 @@ Required: id.
 
 ### What does it return?
 
-It returns id, ean, url, brand, price, title, images, rating, seller, offer_id, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count.
+It returns id, ean, url, name, brand, price, images, rating, seller, currency, offer_id, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count.
 
 ### Do I need to be logged in to boulanger.com?
 

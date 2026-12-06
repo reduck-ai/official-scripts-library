@@ -4,7 +4,7 @@ Automatically search Darty products on darty.com. Search Darty and get up to 30 
 
 - Site: darty.com
 - Address: `reduck/darty.com/search-products`
-- Updated: 2026-12-02 (v5)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/search-products
 - `items` (array, required)
 - `query` (string, required)
 - `filters` (array, required): Filter values the page offers for this search, in page order.
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `has_next_page` (boolean, required)
 - `total_results` (integer | null, required): Number of products that match, as Darty states it. 0 when nothing matches.
 - `applied_filters` (array, required)
@@ -41,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/search-products
 
 ### What does "Search Darty products" do?
 
-Search Darty.com by free-text query, with Darty's own sort order and filters (brand, category, seller, condition, customer rating, availability and the product's characteristics). Returns one page of up to 30 results: the total result count, has_next_page, the items (id, title, brand, url, price, list_price, rating, review_count, image_url, marketplace_seller) and the filters the page offers for this search, each value with the id to pass back in filters. Prices are in euros. A search with no match gives an empty items list with total_results 0. Pass an id to Get Darty product. On a managed browser, DataDome often blocks this site, at once or after its slider check. Use your own browser (a paired device) for reliable runs.
+Search Darty.com by free-text query, with Darty's own sort order and filters (brand, category, seller, condition, customer rating, availability and the product's characteristics). Returns one page of up to 30 results: the total result count, has_next_page, the items (id, name, brand, url, price, list_price, rating, review_count, images, marketplace_seller) and the filters the page offers for this search, each value with the id to pass back in filters. Prices are in euros. A search with no match gives an empty items list with total_results 0. Pass an id to Get Darty product. On a managed browser, DataDome often blocks this site, at once or after its slider check. Use your own browser (a paired device) for reliable runs.
 
 ### How do I automatically search Darty products on darty.com?
 
@@ -57,7 +58,7 @@ Required: query. Optional: page, sort, filters.
 
 ### What does it return?
 
-It returns url, page, items, query, filters, has_next_page, total_results, applied_filters.
+It returns url, page, items, query, filters, currency, has_next_page, total_results, applied_filters.
 
 ### Do I need to be logged in to darty.com?
 

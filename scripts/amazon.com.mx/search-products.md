@@ -4,7 +4,7 @@ Automatically search Amazon.com.mx products on amazon.com.mx. Search Amazon.com.
 
 - Site: amazon.com.mx
 - Address: `reduck/amazon.com.mx/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.mx/search-products
 
 ### What does "Search Amazon.com.mx products" do?
 
-Search Amazon.com.mx by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card. Prices are in the currency the store displays, returned as currency: Mexican pesos unless the browser prefers another. Pinned to a Mexican postcode.
+Search Amazon.com.mx by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card. Prices are in the currency the store displays, returned as currency: Mexican pesos unless the browser prefers another. Pinned to a Mexican postcode.
 
 ### How do I automatically search Amazon.com.mx products on amazon.com.mx?
 

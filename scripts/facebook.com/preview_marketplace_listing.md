@@ -1,11 +1,15 @@
 # Preview a Facebook Marketplace listing
 
-Fill the Facebook Marketplace "sell an item" form with a photo, title, price, category, condition and description, and return what the form and its preview hold, without publishing or saving a draft. Use it to check a listing before posting it. Category and condition are the labels the form shows in the account's interface language. Leaving the page discards everything; nothing is created on the account.
+Fill the Facebook Marketplace sell form and see the preview of your listing, without publishing it.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/preview_marketplace_listing`
-- Updated: 2026-11-05 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a listing before you post it. Give a photo, title, price, category, condition and description. Category and condition must use the words of your account's language. Nothing is published or saved as a draft. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns price, title, category, condition, published, photoCount, description
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/preview_marketpla
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/preview_marketplace_listing

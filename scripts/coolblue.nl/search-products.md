@@ -4,7 +4,7 @@ Automatically search Coolblue products on coolblue.nl. Search the products of Co
 
 - Site: coolblue.nl
 - Address: `reduck/coolblue.nl/search-products`
-- Updated: 2026-12-02 (v5)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.nl/search-products
 - `items` (array, required): Products of this page in the site's order.
 - `query` (string, required)
 - `facets` (array, required): The filter values the site offers for this list, with the filter string to pass back in filters. Price is the price_min and price_max arguments.
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `page_count` (integer | null, required)
 - `price_range` (object | null, required): Lowest and highest price in the list, and the price range applied.
 - `redirect_url` (string | null, required): Set when Coolblue opened one of its category, brand or landing pages for this query instead of the search results. Null for a normal search.
@@ -45,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.nl/search-products
 
 ### What does "Search Coolblue products" do?
 
-Search Coolblue Netherlands (coolblue.nl) by free-text query, with the site's sort orders, a price range and the filters of its filter column (category, brand, review score and the product's own attributes). Returns one page of products: product number, title, link, brand, price and the reference price before the reduction in euros, review score, review count, image, availability, Coolblue's choice, promotion label and a flag for sponsored products, plus the total count, page count, has_next_page, the filter values the site offers (each with the filter string to pass back and its count) and the price range of the list. Coolblue rates products out of 10, and rating is returned as the site gives it. Coolblue sends some queries (a category word or a brand) to a category or brand page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a landing page without a list. A search with no result returns an empty list.
+Search Coolblue Netherlands (coolblue.nl) by free-text query, with the site's sort orders, a price range and the filters of its filter column (category, brand, review score and the product's own attributes). Returns one page of products: product number, name, link, brand, price and the reference price before the reduction in euros, review score, review count, image, availability, Coolblue's choice, promotion label and a flag for sponsored products, plus the total count, page count, has_next_page, the filter values the site offers (each with the filter string to pass back and its count) and the price range of the list. Coolblue rates products out of 10, and rating is returned as the site gives it. Coolblue sends some queries (a category word or a brand) to a category or brand page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a landing page without a list. A search with no result returns an empty list.
 
 ### How do I automatically search Coolblue products on coolblue.nl?
 
@@ -61,7 +62,7 @@ Required: query. Optional: page, sort, filters, price_max, price_min.
 
 ### What does it return?
 
-It returns url, page, items, query, facets, page_count, price_range, redirect_url, has_next_page, total_results.
+It returns url, page, items, query, facets, currency, page_count, price_range, redirect_url, has_next_page, total_results.
 
 ### Do I need to be logged in to coolblue.nl?
 

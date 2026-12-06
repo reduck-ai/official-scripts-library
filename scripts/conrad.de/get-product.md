@@ -4,7 +4,7 @@ Automatically get Conrad product on conrad.de. Get the details of one Conrad Ger
 
 - Site: conrad.de
 - Address: `reduck/conrad.de/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,9 +30,11 @@ npx @reduck-ai/cli@latest run --script reduck/conrad.de/get-product
 - `name` (string | null, required)
 - `brand` (string | null, required)
 - `offer` (any, required): The offer in the buy box, or null when no seller offers the product.
+- `price` (number | null, required): The unit price of the buy box offer, the price the page shows first. A browser with no account sees the business customer store, so it is a net price without VAT (see offer.priceIncludesVat). Null when no seller offers the product.
+- `images` (array, required): Every product picture of the page, main one first.
 - `buyable` (boolean | null, required)
 - `category` (string | null, required)
-- `imageUrls` (array, required)
+- `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
 - `productId` (string, required)
 - `offerCount` (integer, required): How many offers the product page lists.
 - `reviewCount` (integer | null, required)
@@ -59,7 +61,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, name, brand, offer, buyable, category, imageUrls, productId, offerCount, reviewCount, technicalDetails, manufacturerPartNumber.
+It returns ean, url, name, brand, offer, price, images, buyable, category, currency, productId, offerCount, reviewCount, technicalDetails, manufacturerPartNumber.
 
 ### Do I need to be logged in to conrad.de?
 

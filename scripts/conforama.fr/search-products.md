@@ -4,7 +4,7 @@ Automatically search Conforama products on conforama.fr. Search Conforama produc
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/conforama.fr/search-products
 - `query` (string, required)
 - `sorts` (array, required)
 - `filters` (array, required)
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `total_pages` (integer | null, required)
 - `has_next_page` (boolean, required)
 - `total_results` (integer | null, required)
@@ -58,7 +59,7 @@ Required: query. Optional: page, sort, filters.
 
 ### What does it return?
 
-It returns page, items, query, sorts, filters, total_pages, has_next_page, total_results, applied_filters.
+It returns page, items, query, sorts, filters, currency, total_pages, has_next_page, total_results, applied_filters.
 
 ### Do I need to be logged in to conforama.fr?
 

@@ -4,7 +4,7 @@ Automatically get Amazon.de product on amazon.de. Get the details of one Amazon.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/get-product`
-- Updated: 2026-12-02 (v5)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,18 +30,20 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.de/get-product
 - `zip` (string, required): German postcode the store was pinned to for this fetch.
 - `asin` (string | null, required): ASIN actually displayed (differs from requested when Amazon resolves a variant).
 - `deal` (object | null, required): The deal that the page shows for this product. Null when there is no deal. A deal can apply to one variant only: then only the ASIN of that variant shows it.
+- `name` (string | null, required)
 - `brand` (string | null, required): Brand parsed from the byline. Null for books, whose byline names authors instead.
-- `price` (object | null, required): Featured-offer price as {value, currency}. Null when no buy-now price shows (e.g. a Kindle title not available for purchase). {raw,value:null} when a currency symbol couldn't be parsed.
-- `title` (string | null, required)
+- `price` (number | null, required): Featured-offer price, in currency. Null when no buy-now price shows (e.g. a Kindle title not available for purchase).
 - `badges` (array, required): Badges next to the title, other than the deal. Empty when there are none.
 - `byline` (string | null, required): Verbatim byline — e.g. "Visit the Anker Store", "by Author (Author)".
 - `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
 - `rating` (number | null, required): Average stars out of 5.
 - `seller` (object | null, required): Sold-by seller {name, id}, e.g. {name: "Amazon.de", id: null}; id is null for Amazon Retail / when no seller link is shown. Both null when the page shows no seller.
+- `currency` (string | null, required): ISO 4217 code of price and list_price, as the store shows them. Null when the page shows no price.
 - `image_url` (string | null, required): Main product image (high-res when available).
 - `attributes` (object, required): Product-overview spec table; empty when not rendered.
 - `breadcrumb` (array, required): Category path; empty when no wayfinding breadcrumb (e.g. Amazon devices).
-- `list_price` (object | null, required): Struck-through list price as {value, currency}, when shown.
+- `list_price` (number | null, required): Struck-through list price, in currency, when shown.
+- `price_text` (string | null, required): The featured-offer price as the page writes it.
 - `description` (string | null, required): Product description block, when present.
 - `availability` (string | null, required): Visible availability message — "In Stock", "Only N left", or the unshippable message.
 - `review_count` (integer | null, required)
@@ -56,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.de/get-product
 
 ### What does "Get Amazon.de product" do?
 
-Fetch a single Amazon.de product page by ASIN. Returns title, byline, brand, price and its currency, list_price, rating, review_count, rating_breakdown, availability, breadcrumb, image_url, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Befristetes Angebot" or "Black Friday Deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. Audible audiobook ASINs open Audible's own product page instead, so they fail at once with an error that gives that page's URL.
+Fetch a single Amazon.de product page by ASIN. Returns name, byline, brand, price and its currency, list_price, rating, review_count, rating_breakdown, availability, breadcrumb, image_url, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Befristetes Angebot" or "Black Friday Deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. Audible audiobook ASINs open Audible's own product page instead, so they fail at once with an error that gives that page's URL.
 
 ### How do I automatically get Amazon.de product on amazon.de?
 
@@ -72,7 +74,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, brand, price, title, badges, byline, images, rating, seller, image_url, attributes, breadcrumb, list_price, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.de?
 

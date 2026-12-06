@@ -1,11 +1,15 @@
 # Search Flipkart products
 
-Automatically search Flipkart products on flipkart.com. Search Flipkart India (flipkart.com) by free-text query, with Flipkart's sort order, a price range in rupees and a brand filter. Returns one page of results: query, searched_query, page, total_results, total_pages, has_next_page and items (product_id, title, brand, url, price, list_price, currency, rating, rating_count, review_count, image_url, availability, flipkart_assured, sponsored). Prices are in Indian rupees (INR); price is the selling price the card shows, list_price the struck-through maximum retail price. Sponsored results are included and marked. When Flipkart finds no match for the query, it searches for a corrected or shorter query instead: searched_query says which. Other Flipkart filters (category-specific attributes, rating, discount, Flipkart Assured) are not offered.
+Automatically search Flipkart products on flipkart.com. Search Flipkart India and get one page of products with prices in rupees, ratings and availability.
 
 - Site: flipkart.com
 - Address: `reduck/flipkart.com/search-products`
-- Updated: 2026-11-26 (v2)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products on Flipkart. You can sort, set a price range and filter by brand. You get each product's title, brand, link, price, list price, rating, reviews, image, availability and whether it is sponsored. If Flipkart finds no match, it searches a corrected query and the result says which. No account is needed.
 
 ## Run it
 
@@ -39,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/flipkart.com/search-products
 
 ### What does "Search Flipkart products" do?
 
-Search Flipkart India (flipkart.com) by free-text query, with Flipkart's sort order, a price range in rupees and a brand filter. Returns one page of results: query, searched_query, page, total_results, total_pages, has_next_page and items (product_id, title, brand, url, price, list_price, currency, rating, rating_count, review_count, image_url, availability, flipkart_assured, sponsored). Prices are in Indian rupees (INR); price is the selling price the card shows, list_price the struck-through maximum retail price. Sponsored results are included and marked. When Flipkart finds no match for the query, it searches for a corrected or shorter query instead: searched_query says which. Other Flipkart filters (category-specific attributes, rating, discount, Flipkart Assured) are not offered.
+Search Flipkart India (flipkart.com) by free-text query, with Flipkart's sort order, a price range in rupees and a brand filter. Returns one page of results: query, searched_query, page, total_results, total_pages, has_next_page and items (product_id, name, brand, url, price, list_price, currency, rating, rating_count, review_count, images, availability, flipkart_assured, sponsored). Prices are in Indian rupees (INR); price is the selling price the card shows, list_price the struck-through maximum retail price. Sponsored results are included and marked. When Flipkart finds no match for the query, it searches for a corrected or shorter query instead: searched_query says which. Other Flipkart filters (category-specific attributes, rating, discount, Flipkart Assured) are not offered.
 
 ### How do I automatically search Flipkart products on flipkart.com?
 

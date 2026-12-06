@@ -4,7 +4,7 @@ Automatically search Dyson products (US) on dyson.com. Search the Dyson US store
 
 - Site: dyson.com
 - Address: `reduck/dyson.com/search-products`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-05 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

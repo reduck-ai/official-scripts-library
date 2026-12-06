@@ -1,11 +1,15 @@
 # Get Eventbrite event details
 
-Automatically get Eventbrite event details on eventbrite.com. Get the details of an Eventbrite event from its link or id: name, description, start and end times, venue and address or online status, organizer, ticket price range and currency, availability and sale end, status, language and image.
+Automatically get Eventbrite event details on eventbrite.com. Get the full details of an Eventbrite event from its link or id.
 
 - Site: eventbrite.com
 - Address: `reduck/eventbrite.com/get_event`
-- Updated: 2026-11-19 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check an event before you go or share it. You get the name, description, start and end times, venue and address or online status, organizer, ticket price range, availability, sale end, status, language and image. No account is needed.
 
 ## Run it
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/eventbrite.com/get_event, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/eventbrite.com/get_event

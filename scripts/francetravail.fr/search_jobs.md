@@ -1,11 +1,15 @@
 # Search France Travail jobs
 
-Automatically search France Travail jobs on francetravail.fr. Search France Travail (formerly Pôle Emploi) public job listings by keyword, optional free-text location (city or department) or location code, and page (20 offers/page). Returns jobs (jobId, title, company, location, description, contract, postedAgo, url) and, on page 1 only, the total match count. An ambiguous or unrecognized location is refused rather than silently searching nationwide.
+Automatically search France Travail jobs on francetravail.fr. Search public job offers on France Travail (formerly Pôle Emploi) by keyword and place.
 
 - Site: francetravail.fr
 - Address: `reduck/francetravail.fr/search_jobs`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find jobs in a city or department of France. You get 20 offers per page, each with its title, company, place, description, contract type, age and link, and the total number of matches on the first page. A place that is not clear or not known is refused, not searched across the whole country. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/francetravail.fr/search_jobs, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/francetravail.fr/search_jobs

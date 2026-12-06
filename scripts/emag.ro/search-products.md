@@ -4,7 +4,7 @@ Automatically search emag.ro products on emag.ro. Search emag.ro and get one pag
 
 - Site: emag.ro
 - Address: `reduck/emag.ro/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/emag.ro/search-products
 
 ### What does "Search emag.ro products" do?
 
-Search emag.ro by free-text query and return one page of results in emag's own order: the total result count, whether a next page exists, and the items (product id, offer id, product code, title, link, price in lei (RON), rating, review count, stock status). Results include sponsored products. Stop paging when has_next_page is false. Pass a product code or link to Get emag.ro product.
+Search emag.ro by free-text query and return one page of results in emag's own order: the total result count, whether a next page exists, and the items (product id, offer id, product code, name, link, price in lei (RON), rating, review count, stock status). Results include sponsored products. Stop paging when has_next_page is false. Pass a product code or link to Get emag.ro product.
 
 ### How do I automatically search emag.ro products on emag.ro?
 

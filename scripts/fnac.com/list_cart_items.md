@@ -1,11 +1,15 @@
 # List the Fnac cart items
 
-Automatically list the Fnac cart items on fnac.com. List the items in the Fnac.com cart of this browser, as the site holds it: for each line its product id, offer id, name, seller (Fnac itself or the marketplace seller), quantity, unit price and line price in euros, plus the number of items and the cart total. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list the Fnac cart items on fnac.com. List the items in this browser's Fnac cart, with seller, prices in euros and the cart total.
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/list_cart_items`
-- Updated: 2026-11-26 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a cart before you order. Each line gives the product, the seller (Fnac or a marketplace seller), the quantity, the unit price and the line price. The cart is the guest cart of the browser, so no account is needed. An empty cart returns an empty list.
 
 ## Run it
 

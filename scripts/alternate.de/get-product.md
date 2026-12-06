@@ -4,7 +4,7 @@ Automatically get Alternate product on alternate.de. Get an Alternate Germany pr
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,11 +30,11 @@ npx @reduck-ai/cli@latest run --script reduck/alternate.de/get-product
 - `name` (string | null, required)
 - `brand` (string | null, required)
 - `price` (number | null, required): Price in the currency given, VAT included.
+- `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5.
 - `seller` (string | null, required)
 - `category` (string | null, required)
 - `currency` (string | null, required)
-- `imageUrl` (string | null, required)
 - `condition` (string | null, required): For example NewCondition.
 - `productId` (string, required)
 - `description` (string | null, required)
@@ -63,7 +63,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, rating, seller, category, currency, imageUrl, condition, productId, description, ratingCount, availability, canAddToCart, manufacturerPartNumber.
+It returns ean, url, name, brand, price, images, rating, seller, category, currency, condition, productId, description, ratingCount, availability, canAddToCart, manufacturerPartNumber.
 
 ### Do I need to be logged in to alternate.de?
 

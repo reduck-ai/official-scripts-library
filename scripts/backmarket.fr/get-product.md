@@ -4,7 +4,7 @@ Automatically get Back Market France product on backmarket.fr. Get a Back Market
 
 - Site: backmarket.fr
 - Address: `reduck/backmarket.fr/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,27 +25,28 @@ npx @reduck-ai/cli@latest run --script reduck/backmarket.fr/get-product
 
 ## Output
 
-- `url` (string, required)
-- `images` (array, required)
+- `url` (string, required): The product page link, with the grade in its l parameter.
+- `price` (number | null, required): The price to pay that the page shows first: the price of the offer for the grade and options the link selects. Null when the page shows no offer (out of stock).
+- `images` (array, required): Every picture of the product gallery, main one first.
 - `choices` (array, required): The grade and variant pickers of the page, as the site gives them.
 - `productId` (string, required)
+- `name` (string | null, optional)
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
 - `model` (string | null, optional)
-- `offer` (object | null, optional)
-- `title` (string | null, optional)
+- `offer` (object | null, optional): The offer the page shows for the selected grade and options. Null when the product is out of stock.
 - `category` (string | null, optional)
-- `currency` (string | null, optional)
+- `currency` (string | null, optional): The currency of price, as a code (EUR). Null when price is null.
 - `description` (string | null, optional)
 - `productType` (string | null, optional)
 - `isOutOfStock` (boolean | null, optional)
-- `priceWhenNew` (number | null, optional)
+- `priceWhenNew` (number | null, optional): The price of the product when new, in euros, that the page shows struck through beside the price.
 
 ## FAQ
 
 ### What does "Get Back Market France product" do?
 
-Fetch one backmarket.fr product page from its link (as Search Back Market France products returns it, the grade is the l parameter). Returns the title, brand, model, color, type (new or refurbished), the price when new, and the offer the page shows for that grade: offer id, price in euros, condition grade, seller (name, country, city, seller since), warranty, delivery dates and whether delivery is free. Also returns the grade and variant choices the page offers and whether the product is out of stock. A link that is not a product page fails with an error.
+Fetch one backmarket.fr product page from its link (as Search Back Market France products returns it, the grade is the l parameter). Returns the title, brand, model, color, type (new or refurbished), the price to pay (the price of the offer the page shows for that grade and options) in EUR, the price when new, every picture of the gallery, and that offer: offer id, price, condition grade, seller (name, country, city, seller since), warranty, delivery dates and whether delivery is free. Also returns the grade and variant choices the page offers, each with its price, and whether the product is out of stock. A link that is not a product page fails with an error. Works on a cloud browser without a proxy (region eu-central-1): it waits for the Cloudflare check the site shows first.
 
 ### How do I automatically get Back Market France product on backmarket.fr?
 
@@ -61,7 +62,7 @@ Required: link.
 
 ### What does it return?
 
-It returns url, brand, color, model, offer, title, images, choices, category, currency, productId, description, productType, isOutOfStock, priceWhenNew.
+It returns url, name, brand, color, model, offer, price, images, choices, category, currency, productId, description, productType, isOutOfStock, priceWhenNew.
 
 ### Do I need to be logged in to backmarket.fr?
 

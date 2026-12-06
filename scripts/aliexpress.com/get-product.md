@@ -4,7 +4,7 @@ Automatically get AliExpress product on aliexpress.com. Get the details of one A
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,8 +26,8 @@ npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product
 ## Output
 
 - `url` (string, required)
+- `name` (string | null, required)
 - `price` (number | null, required): Price of the variant the page selects.
-- `title` (string | null, required)
 - `currency` (string | null, required)
 - `variants` (array, required)
 - `available` (boolean, required): True when the product has stock and can be bought.
@@ -61,7 +61,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, price, title, images, rating, seller, sku_id, currency, variants, available, productId, sold_text, price_text, category_id, review_count.
+It returns url, name, price, images, rating, seller, sku_id, currency, variants, available, productId, sold_text, price_text, category_id, review_count.
 
 ### Do I need to be logged in to aliexpress.com?
 

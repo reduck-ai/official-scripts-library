@@ -4,7 +4,7 @@ Automatically search Dyson products (France) on dyson.fr. Search the Dyson Franc
 
 - Site: dyson.fr
 - Address: `reduck/dyson.fr/search-products`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-05 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

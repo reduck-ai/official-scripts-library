@@ -1,11 +1,15 @@
 # Delete your own Facebook post
 
-Automatically delete your own Facebook post on facebook.com. Delete one of your own Facebook posts (typically a group post) from its link, as the signed-in account. Only your own posts can be deleted: on someone else's post the script refuses and says so. Returns deleted once Facebook confirms it and the post is gone, already_gone when the post no longer existed, or not_own_post. To delete several posts, call it once per post. Works in any interface language.
+Automatically delete your own Facebook post on facebook.com. Delete one of your own Facebook posts, for example a group post.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/delete_own_post`
-- Updated: 2026-11-13 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up old posts. Give it the post link. It deletes the post as you, and this cannot be undone. On a post by someone else, it refuses and says so. To delete several posts, run it once per post. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns status.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/delete_own_post, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/delete_own_post

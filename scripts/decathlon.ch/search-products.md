@@ -4,7 +4,7 @@ Automatically search Decathlon Switzerland products on decathlon.ch. Search Deca
 
 - Site: decathlon.ch
 - Address: `reduck/decathlon.ch/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,7 +32,9 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.ch/search-products
 - `items` (array, required)
 - `query` (string, required)
 - `filters` (array, required)
+- `currency` (string, required): The currency of every price, as a code: CHF.
 - `total_pages` (integer | null, required)
+- `category_url` (string | null, required): The category page the site opened for this query instead of search results, whose listing the items are. Null for ordinary search results. A category page does not take the sort.
 - `has_next_page` (boolean, required)
 - `total_results` (integer | null, required)
 - `applied_filters` (array, required)
@@ -41,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.ch/search-products
 
 ### What does "Search Decathlon Switzerland products" do?
 
-Search Decathlon Switzerland (decathlon.ch, French site, prices in Swiss francs; sports retailer and marketplace) by free-text query, with the site's own sort orders and filters. Returns one page of 40 results: the total number of results, the page count and has_next_page, then for each product its sku id, title, link, brand, price and struck-through list price in CHF, discount, rating, review count, image, the seller (Decathlon or a marketplace seller), the sizes on offer and whether it can be bought online. Also returns the filters that apply and the filters the page offers (brand, color, size, sport, seller and more), each value with its result count and the facet to pass back in facets. A query with no match gives an empty list. Pass a link to Get Decathlon Switzerland product. Works in your own browser (the extension), not in a cloud browser.
+Search Decathlon Switzerland (decathlon.ch, French site, prices in Swiss francs; sports retailer and marketplace) by free-text query, with the site's own sort orders and filters. Returns one page of 40 results: the total number of results, the page count and has_next_page, then for each product its sku id, name, link, brand, price and struck-through list price in CHF, discount, rating, review count, pictures, the seller (Decathlon or a marketplace seller), the sizes on offer and whether it can be bought online. Also returns the filters that apply and the filters the page offers (brand, color, size, sport, seller and more), each value with its result count and the facet to pass back in facets. A query the site sends to a category page returns that category's products, with its link in category_url. A query with no match gives an empty list. Pass a link to Get Decathlon Switzerland product. Works on a cloud browser (region eu-central-1, no proxy) and in your own browser.
 
 ### How do I automatically search Decathlon Switzerland products on decathlon.ch?
 
@@ -57,7 +59,7 @@ Required: query. Optional: page, sort, facets.
 
 ### What does it return?
 
-It returns page, items, query, filters, total_pages, has_next_page, total_results, applied_filters.
+It returns page, items, query, filters, currency, total_pages, category_url, has_next_page, total_results, applied_filters.
 
 ### Do I need to be logged in to decathlon.ch?
 

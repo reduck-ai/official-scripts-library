@@ -4,7 +4,7 @@ Automatically get Alibaba.com product on alibaba.com. Get one Alibaba.com produc
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/alibaba.com/get-product
 ## Output
 
 - `url` (string, required)
-- `title` (string, required)
+- `name` (string, required)
 - `currency` (string | null, required): Three-letter code of the display currency the prices are in, for example EUR.
 - `shipping` (object | null, required): Shipping as the page quotes it for the minimum order quantity.
 - `supplier` (object, required)
@@ -34,11 +34,11 @@ npx @reduck-ai/cli@latest run --script reduck/alibaba.com/get-product
 - `product_id` (string, required)
 - `price_tiers` (array, required): Unit price by order quantity, lowest quantity first. Empty when the price depends on the variant only.
 - `unit` (string | null, optional): The unit the quantities count, for example piece.
+- `price` (number | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `category` (array, optional)
 - `price_max` (number | null, optional)
-- `price_min` (number | null, optional)
 - `sold_text` (string | null, optional)
 - `attributes` (array, optional)
 - `price_text` (string | null, optional): The price as the page shows it, for example "€6.47-7.40".
@@ -51,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/alibaba.com/get-product
 
 ### What does "Get Alibaba.com product" do?
 
-Read one Alibaba.com product page by product id or product link: title, price tiers (quantity range and unit price), price range, display currency, minimum order quantity and unit, whether it can go in the cart, the variant attributes and every variant with its variant id, price and stock, the supplier (name, company id, country, years on Alibaba.com, verified mark, response time, on-time delivery rate, rating, business type, store link), the shipping options to the browser's ship-to country (method, fee, delivery time), images, key attributes, category path, rating, review count and sold text. Prices are in the display currency that Alibaba.com sets for the browser. A product that does not exist or is no longer on sale fails with an error that says so. Products that only take a quote request have no shipping options and can_add_to_cart false.
+Read one Alibaba.com product page by product id or product link: name, price tiers (quantity range and unit price), price range, display currency, minimum order quantity and unit, whether it can go in the cart, the variant attributes and every variant with its variant id, price and stock, the supplier (name, company id, country, years on Alibaba.com, verified mark, response time, on-time delivery rate, rating, business type, store link), the shipping options to the browser's ship-to country (method, fee, delivery time), images, key attributes, category path, rating, review count and sold text. Prices are in the display currency that Alibaba.com sets for the browser. A product that does not exist or is no longer on sale fails with an error that says so. Products that only take a quote request have no shipping options and can_add_to_cart false.
 
 ### How do I automatically get Alibaba.com product on alibaba.com?
 
@@ -67,7 +67,7 @@ Required: product_id.
 
 ### What does it return?
 
-It returns url, unit, title, images, rating, category, currency, shipping, supplier, variants, price_max, price_min, sold_text, attributes, price_text, product_id, price_tiers, review_count, can_add_to_cart, variant_attributes, minimum_order_quantity.
+It returns url, name, unit, price, images, rating, category, currency, shipping, supplier, variants, price_max, sold_text, attributes, price_text, product_id, price_tiers, review_count, can_add_to_cart, variant_attributes, minimum_order_quantity.
 
 ### Do I need to be logged in to alibaba.com?
 

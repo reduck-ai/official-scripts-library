@@ -4,7 +4,7 @@ Automatically search CVS products on cvs.com. Search CVS shop products and get a
 
 - Site: cvs.com
 - Address: `reduck/cvs.com/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

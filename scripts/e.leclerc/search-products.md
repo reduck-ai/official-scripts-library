@@ -4,7 +4,7 @@ Automatically search E.Leclerc products on e.leclerc. Search E.Leclerc products 
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

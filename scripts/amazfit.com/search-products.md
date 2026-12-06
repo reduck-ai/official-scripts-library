@@ -4,7 +4,7 @@ Automatically search Amazfit products on amazfit.com. Search the Amazfit US stor
 
 - Site: amazfit.com
 - Address: `reduck/amazfit.com/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazfit.com/search-products
 
 ### What does "Search Amazfit products" do?
 
-Search the Amazfit US store (us.amazfit.com) by keywords, 24 products a page, in the store's own order: for each product its handle (pass it to Get Amazfit product or Add to Amazfit cart), title, type, link, price and struck-through price in US dollars, whether it is available, its number of variants and its image, plus the total number of results and whether another page follows. A search with no match, or a page after the last, gives an empty list.
+Search the Amazfit US store (us.amazfit.com) by keywords, 24 products a page, in the store's own order: for each product its handle (pass it to Get Amazfit product or Add to Amazfit cart), name, type, link, price and struck-through price in US dollars, whether it is available, its number of variants and its image, plus the total number of results and whether another page follows. A search with no match, or a page after the last, gives an empty list.
 
 ### How do I automatically search Amazfit products on amazfit.com?
 

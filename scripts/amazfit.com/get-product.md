@@ -4,7 +4,7 @@ Automatically get Amazfit product on amazfit.com. Get the details of one product
 
 - Site: amazfit.com
 - Address: `reduck/amazfit.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazfit.com/get-product
 ## Output
 
 - `url` (string, required)
-- `title` (string | null, required)
+- `name` (string | null, required)
 - `handle` (string, required)
 - `variants` (array, required)
 - `product_id` (string, required)
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazfit.com/get-product
 
 ### What does "Get Amazfit product" do?
 
-Get one product of the Amazfit US store (us.amazfit.com) by its handle or product link: title, type, tags, link, price and struck-through price in US dollars, availability, description, options (e.g. colour) and every variant with its id (pass it to Add to Amazfit cart), title, SKU, price and availability, and the images. An unknown handle fails with an error that says so.
+Get one product of the Amazfit US store (us.amazfit.com) by its handle or product link: name, type, tags, link, price and struck-through price in US dollars, availability, description, options (e.g. colour) and every variant with its id (pass it to Add to Amazfit cart), name, SKU, price and availability, and the images. An unknown handle fails with an error that says so.
 
 ### How do I automatically get Amazfit product on amazfit.com?
 
@@ -60,7 +60,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, tags, type, price, title, handle, images, options, currency, variants, available, list_price, product_id, description.
+It returns url, name, tags, type, price, handle, images, options, currency, variants, available, list_price, product_id, description.
 
 ### Do I need to be logged in to amazfit.com?
 

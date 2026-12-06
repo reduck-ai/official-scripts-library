@@ -1,11 +1,15 @@
 # Get Etsy product
 
-Automatically get Etsy product on etsy.com. Fetch one Etsy (etsy.com) listing from its id or link: title, description, images, price and original price when on sale, currency, availability, rating and review count, shop, category, where it ships from, and its option menus (size, color...) with each option's label, id and whether it is sold out, as add_to_cart takes them. Each Etsy listing is sold by one shop. A listing that does not exist or a link that is not a listing fails with an error that says so. On a managed browser, set a country (for example US): Etsy refuses managed browsers without one (datacenter addresses) with a block page.
+Automatically get Etsy product on etsy.com. Get one Etsy listing: title, description, images, price, rating, shop and its option menus.
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/get-product`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the listing id or link. You also get availability, the category, where it ships from, and each option such as size or color, with whether it is sold out. Use the options with the add_to_cart script. On a managed browser, set a country, or Etsy blocks the page. No account is needed.
 
 ## Run it
 
@@ -42,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/etsy.com/get-product
 
 ### What does "Get Etsy product" do?
 
-Fetch one Etsy (etsy.com) listing from its id or link: title, description, images, price and original price when on sale, currency, availability, rating and review count, shop, category, where it ships from, and its option menus (size, color...) with each option's label, id and whether it is sold out, as add_to_cart takes them. Each Etsy listing is sold by one shop. A listing that does not exist or a link that is not a listing fails with an error that says so. On a managed browser, set a country (for example US): Etsy refuses managed browsers without one (datacenter addresses) with a block page.
+Fetch one Etsy (etsy.com) listing from its id or link: name, description, images, price and original price when on sale, currency, availability, rating and review count, shop, category, where it ships from, and its option menus (size, color...) with each option's label, id and whether it is sold out, as add_to_cart takes them. Each Etsy listing is sold by one shop. A listing that does not exist or a link that is not a listing fails with an error that says so. On a managed browser, set a country (for example US): Etsy refuses managed browsers without one (datacenter addresses) with a block page.
 
 ### How do I automatically get Etsy product on etsy.com?
 

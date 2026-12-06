@@ -4,7 +4,7 @@ Automatically search Argos products on argos.co.uk. Search Argos by keywords and
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/search-products
 - `items` (array, required): Products of this page in the site's order. Empty when nothing matches.
 - `query` (string, required)
 - `facets` (array, required): The filters the site offers for this search (category, brand, price ranges, customer rating and the product's own attributes), with the filter string to pass back in filters. Argos can apply a category by itself: it then shows in facets.
+- `currency` (string, required): The currency of price, as a code: GBP.
 - `page_count` (integer, required)
 - `redirect_url` (string | null, required): Set when Argos opened one of its curated list pages for this query instead of the search results. Null for a normal search.
 - `has_next_page` (boolean, required)
@@ -42,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/search-products
 
 ### What does "Search Argos products" do?
 
-Search Argos (argos.co.uk) by free-text query, with the site's sort orders and the filters it offers for the search (category, brand, price range, customer rating and the product's own attributes). Returns one page of up to 60 products: product number, title, link, brand, price and earlier price in pounds sterling, offer text, rating, review count, image, delivery cost, delivery and store reservation flags, clearance and variant flags, plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. Argos sends some queries to a curated list page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters. Argos can also apply a category to a search by itself. When nothing matches, items is empty.
+Search Argos (argos.co.uk) by free-text query, with the site's sort orders and the filters it offers for the search (category, brand, price range, customer rating and the product's own attributes). Returns one page of up to 60 products: product number, name, link, brand, price and earlier price in pounds sterling, offer text, rating, review count, image, delivery cost, delivery and store reservation flags, clearance and variant flags, plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. Argos sends some queries to a curated list page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters. Argos can also apply a category to a search by itself. When nothing matches, items is empty.
 
 ### How do I automatically search Argos products on argos.co.uk?
 
@@ -58,7 +59,7 @@ Required: query. Optional: page, sort, filters.
 
 ### What does it return?
 
-It returns url, page, items, query, facets, page_count, redirect_url, has_next_page, total_results.
+It returns url, page, items, query, facets, currency, page_count, redirect_url, has_next_page, total_results.
 
 ### Do I need to be logged in to argos.co.uk?
 

@@ -1,11 +1,15 @@
 # Search the Meta (Facebook) Ad Library
 
-Automatically search the Meta (Facebook) Ad Library on facebook.com. Search Meta's public Ad Library for ads running on Facebook, Instagram, Messenger and Threads, by keyword or by advertiser page, in one country or all. Returns each ad's library id and link, advertiser page, active status, start and end dates, platforms, ad text, headline, landing link, call to action, image and video links, and how many versions it has. No account needed.
+Automatically search the Meta (Facebook) Ad Library on facebook.com. Search the Meta Ad Library for ads on Facebook, Instagram, Messenger and Threads, by keyword or advertiser page.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/ads_library_search`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see which ads a brand or a market runs, in one country or in all. For each ad you get its library link, the advertiser page, whether it is active, its start and end dates, platforms, text, headline, landing link, call to action, image and video links, and its number of versions. No account is needed.
 
 ## Run it
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/ads_library_searc
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/ads_library_search

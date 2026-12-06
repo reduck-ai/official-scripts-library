@@ -4,7 +4,7 @@ Automatically get Allegro product on allegro.pl. Get one Allegro offer with its 
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/allegro.pl/get-product
 ## Output
 
 - `url` (string, required)
-- `title` (string, required)
+- `name` (string, required)
 - `product_id` (string, required): Allegro offer number.
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
@@ -67,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, gtin, brand, price, title, images, rating, seller, currency, condition, image_url, list_price, parameters, product_id, description, availability, rating_count, review_count, category_path, available_quantity, catalog_product_id.
+It returns url, gtin, name, brand, price, images, rating, seller, currency, condition, image_url, list_price, parameters, product_id, description, availability, rating_count, review_count, category_path, available_quantity, catalog_product_id.
 
 ### Do I need to be logged in to allegro.pl?
 

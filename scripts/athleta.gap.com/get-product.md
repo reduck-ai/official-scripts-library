@@ -4,7 +4,7 @@ Automatically get Athleta product on athleta.gap.com. Get one Athleta US product
 
 - Site: athleta.gap.com
 - Address: `reduck/athleta.gap.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,9 +26,12 @@ npx @reduck-ai/cli@latest run --script reduck/athleta.gap.com/get-product
 
 ## Output
 
-- `url` (string, required)
+- `url` (string, required): The product page of the selected color, in the form that productId or url takes.
 - `name` (string | null, required)
+- `price` (number | null, required): The price in US dollars of the selected color (selectedColorId), the lowest of its sizes, as the page shows it. Each color has its own price in colors. Null when the page shows no price for that color.
 - `colors` (array, required)
+- `images` (array, required): Every picture of the selected color, main picture first, over https.
+- `currency` (string, required): The currency of price, as a code: USD.
 - `variants` (array, required)
 - `productId` (string, required)
 - `selectedColorId` (string | null, required)
@@ -60,7 +63,7 @@ Optional: url, productId.
 
 ### What does it return?
 
-It returns url, fits, name, brand, colors, rating, details, variants, productId, sizeLabels, description, reviewCount, selectedColorId.
+It returns url, fits, name, brand, price, colors, images, rating, details, currency, variants, productId, sizeLabels, description, reviewCount, selectedColorId.
 
 ### Do I need to be logged in to athleta.gap.com?
 

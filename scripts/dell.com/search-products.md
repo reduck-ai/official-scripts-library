@@ -4,7 +4,7 @@ Automatically search Dell products on dell.com. Search the Dell US store and get
 
 - Site: dell.com
 - Address: `reduck/dell.com/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/dell.com/search-products
 - `page` (integer, required)
 - `items` (array, required)
 - `query` (string, required)
+- `currency` (string, required): The currency of price, as a code: USD.
 - `total_pages` (integer | null, required)
 - `has_next_page` (boolean, required)
 - `total_results` (integer | null, required)
@@ -53,7 +54,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, items, query, total_pages, has_next_page, total_results.
+It returns page, items, query, currency, total_pages, has_next_page, total_results.
 
 ### Do I need to be logged in to dell.com?
 

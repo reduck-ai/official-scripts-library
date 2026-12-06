@@ -4,7 +4,7 @@ Automatically search Conrad products on conrad.de. Search products on Conrad Ger
 
 - Site: conrad.de
 - Address: `reduck/conrad.de/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,7 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/conrad.de/search-products
 - `query` (string, required)
 - `total` (integer | null, required): The number of results Conrad gives for the search.
 - `pageSize` (integer | null, required): The number of results Conrad asked for on this page.
-- `redirectUrl` (string | null, required): When Conrad sends this search to a category or brand page instead of results, the link of that page. Then products is empty.
+- `redirectUrl` (string | null, required): When Conrad sends this search to a category or brand page instead of results, the link of that page. Then items is empty.
 - `totalIsExact` (boolean | null, required): False when Conrad gives the total as a lower bound (it stops counting at 2000).
 - `correctedQuery` (string | null, required): The words Conrad searched instead, when it corrected the query.
 

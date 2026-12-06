@@ -4,7 +4,7 @@ Automatically search Amazon.pl products on amazon.pl. Search Amazon.pl and get o
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.pl/search-products
 
 ### What does "Search Amazon.pl products" do?
 
-Search Amazon.pl by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: złoty unless the browser prefers another. Pinned to a Polish postcode.
+Search Amazon.pl by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: złoty unless the browser prefers another. Pinned to a Polish postcode.
 
 ### How do I automatically search Amazon.pl products on amazon.pl?
 

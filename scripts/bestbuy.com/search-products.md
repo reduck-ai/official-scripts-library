@@ -4,7 +4,7 @@ Automatically search Best Buy products on bestbuy.com. Search Best Buy (US) prod
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/search-products`
-- Updated: 2026-12-02 (v12)
+- Updated: 2026-12-05 (v13)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.com/search-products
 
 ### What does "Search Best Buy products" do?
 
-Search Best Buy (US) by free-text query, with its own filters: price range, sort order, every left-column refinement (sold and shipped by Best Buy, brand, condition, rating, deals, the product's own attributes) whose values List Best Buy search filters gives, and whether to search all categories instead of the one Best Buy picks for the query. Returns one page of 18 results: total_results, the category Best Buy narrowed to, has_next_page, and per product its SKU, title, link, image, brand, model, price, regular price, savings, rating, review count, condition, whether Best Buy sells it or a Marketplace seller does, and whether it is a sponsored slot. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false.
+Search Best Buy (US) by free-text query, with its own filters: price range, sort order, every left-column refinement (sold and shipped by Best Buy, brand, condition, rating, deals, the product's own attributes) whose values List Best Buy search filters gives, and whether to search all categories instead of the one Best Buy picks for the query. Returns one page of 18 results: total_results, the category Best Buy narrowed to, has_next_page, and per product its SKU, name, link, image, brand, model, price, regular price, savings, rating, review count, condition, whether Best Buy sells it or a Marketplace seller does, and whether it is a sponsored slot. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false.
 
 ### How do I automatically search Best Buy products on bestbuy.com?
 

@@ -1,11 +1,15 @@
 # List Facebook Messenger conversations
 
-Automatically list Facebook Messenger conversations on facebook.com. List the most recent conversations of the signed-in Facebook account's Messenger inbox: id, link, name, the other participants, whether it is a group, the latest message preview, the time of the latest activity and whether it is unread. Reading the list marks nothing as read. Facebook serves around 30 conversations with the page; limit caps how many are returned and served says how many were available. End-to-end encrypted conversations are listed without a preview. Works in any interface language.
+Automatically list Facebook Messenger conversations on facebook.com. List your recent Facebook Messenger conversations, with the latest message and if it is unread.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/get_messenger_inbox`
-- Updated: 2026-11-13 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see who wrote to you and which conversations need a reply. It returns about 30 conversations, the number Facebook loads with the page. Reading the list marks nothing as read. End-to-end encrypted conversations show no message preview. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns served, conversations.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/get_messenger_inb
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/get_messenger_inbox

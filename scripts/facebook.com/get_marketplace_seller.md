@@ -1,11 +1,15 @@
 # Get Facebook Marketplace seller profile
 
-Automatically get Facebook Marketplace seller profile on facebook.com. Read a seller's Facebook Marketplace profile by user id or profile link: name, join date, number of active listings, follower count, rating figures when public, and their active listings with id, title, price and place. Get the seller id from search_marketplace_listings or get_marketplace_listing. Ratings are null when the seller keeps them private. Does not follow or message the seller.
+Automatically get Facebook Marketplace seller profile on facebook.com. Read a Facebook Marketplace seller's profile and their active listings.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/get_marketplace_seller`
-- Updated: 2026-11-18 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a seller before you buy. You get the name, join date, follower count, number of active listings, rating figures when they are public, and each listing with its title, price and place. It does not follow or message the seller. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns id, name, joinedAt, listings, followers, ratingCount, ratingAverage, 
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/get_marketplace_s
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/get_marketplace_seller

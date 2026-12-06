@@ -4,7 +4,7 @@ Automatically search Alibaba.com products on alibaba.com. Search Alibaba.com pro
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -51,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/alibaba.com/search-products
 
 ### What does "Search Alibaba.com products" do?
 
-Search Alibaba.com products by free-text query, with the site's own filters: verified supplier, Trade Assurance, instant order, a highest minimum order quantity, a price range, a lowest supplier rating, supplier countries, a category, and every other filter the result lists in filters. Returns one page of about 60 products: per product its id, title, link, price text and price range, minimum order quantity, supplier name, company id, country, years on Alibaba.com, verified mark, supplier rating, review count, sold text, image and whether it is a sponsored slot. Also returns the display currency and ship-to country of this browser, the total of results, the page count and has_next_page. Prices are in the display currency that Alibaba.com sets for the browser. Alibaba.com has no sort control on this search. Its search finds related products for nearly any query, so a query with no exact match can still return a full page; a page with no product returns an empty list.
+Search Alibaba.com products by free-text query, with the site's own filters: verified supplier, Trade Assurance, instant order, a highest minimum order quantity, a price range, a lowest supplier rating, supplier countries, a category, and every other filter the result lists in filters. Returns one page of about 60 products: per product its id, name, link, price text and price range, minimum order quantity, supplier name, company id, country, years on Alibaba.com, verified mark, supplier rating, review count, sold text, image and whether it is a sponsored slot. Also returns the display currency and ship-to country of this browser, the total of results, the page count and has_next_page. Prices are in the display currency that Alibaba.com sets for the browser. Alibaba.com has no sort control on this search. Its search finds related products for nearly any query, so a query with no exact match can still return a full page; a page with no product returns an empty list.
 
 ### How do I automatically search Alibaba.com products on alibaba.com?
 

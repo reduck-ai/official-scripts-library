@@ -4,7 +4,7 @@ Automatically get Bershka product on bershka.com. Get a Bershka France product w
 
 - Site: bershka.com
 - Address: `reduck/bershka.com/get-product`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,7 +27,9 @@ npx @reduck-ai/cli@latest run --script reduck/bershka.com/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
+- `price` (number | null, required): Price in euros of the colour the page shows first: the colour of the link (its colorId), else the product's own colour.
 - `colors` (array, required): Every colour of the product, each with every size.
+- `images` (array, required): Every picture of the colour the page shows first, in the order of the page, main picture first.
 - `currency` (string, required): Currency of the prices, as an ISO code (euro).
 - `productId` (string, required)
 - `description` (string | null, required)
@@ -53,7 +55,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, colors, currency, productId, description, displayReference.
+It returns url, name, price, colors, images, currency, productId, description, displayReference.
 
 ### Do I need to be logged in to bershka.com?
 

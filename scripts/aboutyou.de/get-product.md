@@ -4,7 +4,7 @@ Automatically get About You product on aboutyou.de. Get the details of one About
 
 - Site: aboutyou.de
 - Address: `reduck/aboutyou.de/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,6 +28,8 @@ npx @reduck-ai/cli@latest run --script reduck/aboutyou.de/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `brand` (string | null, required)
+- `price` (number | null, required): Null: the page shows no price for the product as a whole.
+- `images` (array, required): Empty: the script does not read the pictures.
 - `category` (string | null, required)
 - `currency` (string | null, required): Currency of the prices, as a code (euro).
 - `variants` (array, required)
@@ -54,7 +56,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, brand, category, currency, variants, productId, description.
+It returns url, name, brand, price, images, category, currency, variants, productId, description.
 
 ### Do I need to be logged in to aboutyou.de?
 

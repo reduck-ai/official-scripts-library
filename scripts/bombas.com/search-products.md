@@ -4,7 +4,7 @@ Automatically search Bombas products on bombas.com. Search the Bombas US store b
 
 - Site: bombas.com
 - Address: `reduck/bombas.com/search-products`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-05 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,9 +28,9 @@ npx @reduck-ai/cli@latest run --script reduck/bombas.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `total` (integer, required)
-- `products` (array, required)
 
 ## FAQ
 
@@ -52,7 +52,7 @@ Required: query. Optional: page, page_size.
 
 ### What does it return?
 
-It returns page, query, total, products.
+It returns page, items, query, total.
 
 ### Do I need to be logged in to bombas.com?
 

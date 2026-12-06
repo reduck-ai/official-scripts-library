@@ -4,7 +4,7 @@ Automatically get Cultura product on cultura.com. Get the details of one Cultura
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,28 +25,28 @@ npx @reduck-ai/cli@latest run --script reduck/cultura.com/get-product
 
 ## Output
 
-- `id` (string, required)
-- `url` (string, required)
-- `ean` (string | null, optional)
-- `name` (string | null, optional)
-- `price` (number | null, optional)
-- `rating` (number | null, optional)
-- `category` (string | null, optional)
-- `currency` (string, optional)
-- `in_stock` (boolean, optional)
-- `image_url` (string | null, optional)
-- `list_price` (number | null, optional)
-- `description` (string | null, optional)
+- `id` (string, required): Cultura product id (sku), used by add_to_cart and get-product-offers.
+- `url` (string, required): The product page, in the form get-product takes.
+- `ean` (string | null, optional): The product's barcode.
+- `name` (string | null, optional): The name as the page writes it.
+- `price` (number | null, optional): The price the page shows first: Cultura's own price, or the lowest one when the product has variants. Null when the page shows no price.
+- `images` (array, optional): Every picture of the product's gallery, main picture first, as https links on cdn.cultura.com.
+- `rating` (number | null, optional): Average rating out of 5.
+- `category` (string | null, optional): The category path, from the top level down.
+- `currency` (string, optional): The currency of the prices: EUR.
+- `in_stock` (boolean, optional): True when Cultura itself has it in stock.
+- `list_price` (number | null, optional): The price before a discount, when the page shows one.
+- `description` (string | null, optional): The product description as plain text.
 - `review_count` (integer | null, optional)
-- `author_or_brand` (string | null, optional)
-- `marketplace_offers` (integer, optional)
-- `cheapest_marketplace_price` (number | null, optional)
+- `author_or_brand` (string | null, optional): The line under the name: the author of a book, the brand of other products.
+- `marketplace_offers` (integer, optional): How many marketplace sellers offer it.
+- `cheapest_marketplace_price` (number | null, optional): The lowest price of a marketplace seller, without shipping.
 
 ## FAQ
 
 ### What does "Get Cultura product" do?
 
-Read one cultura.com product by its link or product id.
+Read one cultura.com product by its link or product id: name, price in EUR, every picture, stock, rating, category and marketplace offers. On a cloud browser, run it with country "FR": without a French address, Cultura's anti-bot check (DataDome) often blocks the browser. It can still block a run with a French address now and then: run it again.
 
 ### How do I automatically get Cultura product on cultura.com?
 
@@ -62,7 +62,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, ean, url, name, price, rating, category, currency, in_stock, image_url, list_price, description, review_count, author_or_brand, marketplace_offers, cheapest_marketplace_price.
+It returns id, ean, url, name, price, images, rating, category, currency, in_stock, list_price, description, review_count, author_or_brand, marketplace_offers, cheapest_marketplace_price.
 
 ### Do I need to be logged in to cultura.com?
 

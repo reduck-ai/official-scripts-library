@@ -1,11 +1,15 @@
 # Reply to a Facebook comment
 
-Automatically reply to a Facebook comment on facebook.com. Reply to a comment on a Facebook post, as the signed-in account. Pass the comment's link (from list_notifications, or the comment's own timestamp link), the commenter's display name and the reply text. Nothing is posted when the comment the link names is by someone else, and when the same reply is already in the thread it is not posted again. Returns the link to the reply, which delete_own_comment takes to remove it. Works in any interface language.
+Automatically reply to a Facebook comment on facebook.com. Reply to a comment on a Facebook post, and get the link to your reply.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/reply_to_comment`
-- Updated: 2026-11-13 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the comment's link, the commenter's name and your reply. It posts the reply as you. Nothing is posted when the comment is by someone else than the name you give, or when the same reply is already in the thread. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns status, replyUrl.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/reply_to_comment,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/reply_to_comment

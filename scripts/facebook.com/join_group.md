@@ -1,11 +1,15 @@
 # Join Facebook groups automatically
 
-Automatically join Facebook groups automatically on facebook.com. Join Facebook groups automatically from an agent, one group per call, including private groups with entry questions. Join a Facebook group by id/slug. Returns status (joined / pending / already_member) and name. Pending means a private-group request was sent, not membership.
+Automatically join Facebook groups automatically on facebook.com. Join a Facebook group from its id or name in the link, and get the result: joined, pending or already a member.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/join_group`
-- Updated: 2026-10-02 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to join groups one by one from an agent, including private groups with entry questions. It sends the join request as you. Pending means a request to a private group was sent, not that you are a member yet. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns name, status, groupId.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/join_group, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/join_group

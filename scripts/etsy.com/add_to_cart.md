@@ -1,11 +1,15 @@
 # Add Etsy listing to cart
 
-Automatically add Etsy listing to cart on etsy.com. Add an Etsy (etsy.com) listing to your cart by listing id, with an optional quantity, as a guest or signed in. A listing with option menus (size, color...) needs one choice per menu in options; a missing or wrong choice fails with the menus and their options. Returns the listing's cart line after the add (variation, quantity, unit price, line total, shop), the cart's item count and totals. A sold-out or removed listing fails with a message that says so. Listings that need personalization text are not supported. Never checks out.
+Automatically add Etsy listing to cart on etsy.com. Add an Etsy listing to your cart by its id and get the cart line and totals.
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill an Etsy cart, as a guest or signed in. A listing with options such as size or color needs one choice per option. A sold-out or removed listing fails with a message. Listings that need personalization text are not supported. It never checks out. No account is needed.
 
 ## Run it
 

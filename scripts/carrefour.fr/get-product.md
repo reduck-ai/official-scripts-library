@@ -4,7 +4,7 @@ Automatically get Carrefour product on carrefour.fr. Get the full details of one
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/get-product`
-- Updated: 2026-12-04 (v4)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -48,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.fr/get-product
 
 ### What does "Get Carrefour product" do?
 
-Read one Carrefour.fr product from its barcode number (as Search Carrefour products returns it) or its product link: title, brand, link, price in euros and unit price of the offer shown, seller, availability, purchase limit, category path, images, description, rating, and how many other offers it has with the best one. An unknown barcode number fails with an error that says so.
+Read one Carrefour.fr product from its barcode number (as Search Carrefour products returns it) or its product link: name, brand, link, price in euros and unit price of the offer shown, seller, availability, purchase limit, category path, images, description, rating, and how many other offers it has with the best one. An unknown barcode number fails with an error that says so.
 
 ### How do I automatically get Carrefour product on carrefour.fr?
 

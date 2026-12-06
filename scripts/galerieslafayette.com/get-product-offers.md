@@ -1,11 +1,15 @@
 # Get Galeries Lafayette product offers
 
-Automatically get Galeries Lafayette product offers on galerieslafayette.com. List the sellers' offers for one size of a galerieslafayette.com product: price, shipping, stock and lead time.
+Automatically get Galeries Lafayette product offers on galerieslafayette.com. List the sellers' offers for one size of a Galeries Lafayette product, with price, shipping and stock.
 
 - Site: galerieslafayette.com
 - Address: `reduck/galerieslafayette.com/get-product-offers`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare sellers before you buy. Each offer gives its price, shipping, stock and lead time. It reads one size at a time. No account is needed.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically search AutoZone products on autozone.com. Search AutoZone by keywo
 
 - Site: autozone.com
 - Address: `reduck/autozone.com/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v9)
 - Author: Reduck AI (reduck)
 
 ## About

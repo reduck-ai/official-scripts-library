@@ -1,11 +1,15 @@
 # Scrape posts from a Facebook group or page
 
-Automatically scrape posts from a Facebook group or page on facebook.com. Scrape posts from a Facebook group or page feed as structured data: author, text, reactions, comments, shares. List posts from a Facebook group or page feed (pass its full URL). Returns per post postId, url, author, authorUrl, reactions, comments, shares, createdTime and text. Counts are the site's displayed strings (e.g. "1,2 k"); the feed is a capped sample (by limit) in the default relevance order, not strict reverse-chronological.
+Automatically scrape posts from a Facebook group or page on facebook.com. Get posts from a Facebook group or page as data: author, text, reactions, comments and shares.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/list_posts`
-- Updated: 2026-11-23 (v15)
+- Updated: 2026-12-03 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow a community or to study what a page publishes. Give it the full link of the group or page. You get a sample of posts, up to your limit, in Facebook's relevance order and not strictly newest first. Counts come as Facebook shows them, for example "1,2 k". It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -41,7 +45,7 @@ Required: url. Optional: limit, withStatus.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/list_posts, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/list_posts

@@ -1,11 +1,15 @@
 # Find Facebook groups by keyword
 
-Automatically find Facebook groups by keyword on facebook.com. Find Facebook groups by keyword with member counts and posting activity, as structured data. Search Facebook groups by keyword. Returns groupId, name, url, privacy, members, postsPerDay. Results are infinite-scroll, capped by limit.
+Automatically find Facebook groups by keyword on facebook.com. Find Facebook groups by keyword, with their number of members and posts per day.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/search_groups`
-- Updated: 2026-11-15 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the groups where your audience talks, and to pick the most active ones. Each group comes with its link and whether it is public or private. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -40,7 +44,7 @@ Required: query. Optional: limit.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -52,6 +56,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/search_groups, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/search_groups

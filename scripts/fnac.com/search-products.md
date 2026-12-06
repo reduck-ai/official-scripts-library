@@ -1,11 +1,15 @@
 # Search Fnac products
 
-Automatically search Fnac products on fnac.com. Search Fnac.com by free-text query, with Fnac's own sort order and filters (price band, brand, sold by Fnac and the product's attributes). Returns one page of 20 results: the total result and page counts, has_next_page, the items (id, title, url, price, list_price, rating, review_count, image_url, brand, seller, seller_type, condition, availability as Fnac writes it, badges such as Black Friday, and the number of other offers shown under the card), and the filters the page offers for this search, each value with the id to pass back in filters. Prices are in euros. Results include marketplace sellers. A search with no match gives an empty items list with total_results 0, and a page past the last one gives an empty list too. Pass an id to Get Fnac product.
+Automatically search Fnac products on fnac.com. Search Fnac products with Fnac's own filters, and get the price, rating, seller and availability of each result.
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/search-products`
-- Updated: 2026-11-28 (v4)
+- Updated: 2026-12-05 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get 20 products per page, with marketplace sellers included and deals such as Black Friday marked. Use it to compare products or follow prices on Fnac. Prices are in euros. No account is needed.
 
 ## Run it
 
@@ -29,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/fnac.com/search-products
 - `items` (array, required): The results in page order.
 - `query` (string, required)
 - `filters` (array, required): Filters the page offers for this search, in page order.
+- `currency` (string, required): The currency of each item's prices, as a code: EUR.
 - `total_pages` (integer | null, required)
 - `has_next_page` (boolean, required)
 - `total_results` (integer | null, required): Number of products that match, as Fnac states it.
@@ -38,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/fnac.com/search-products
 
 ### What does "Search Fnac products" do?
 
-Search Fnac.com by free-text query, with Fnac's own sort order and filters (price band, brand, sold by Fnac and the product's attributes). Returns one page of 20 results: the total result and page counts, has_next_page, the items (id, title, url, price, list_price, rating, review_count, image_url, brand, seller, seller_type, condition, availability as Fnac writes it, badges such as Black Friday, and the number of other offers shown under the card), and the filters the page offers for this search, each value with the id to pass back in filters. Prices are in euros. Results include marketplace sellers. A search with no match gives an empty items list with total_results 0, and a page past the last one gives an empty list too. Pass an id to Get Fnac product.
+Search Fnac.com by free-text query, with Fnac's own sort order and filters (price band, brand, sold by Fnac and the product's attributes). Returns one page of 20 results: the total result and page counts, has_next_page, the items (id, name, url, price, member_price, list_price, rating, review_count, images, brand, seller, seller_type, condition, availability as Fnac writes it, badges such as Black Friday, and the number of other offers shown under the card), and the filters the page offers for this search, each value with the id to pass back in filters. Prices are in euros. On a card with a Fnac member price, price is the standard price and member_price the member price. Each item has the picture its card shows. Results include marketplace sellers. A search with no match gives an empty items list with total_results 0, and a page past the last one gives an empty list too. Pass an id to Get Fnac product. It works on a managed browser in region eu-central-1 with no proxy. Fnac's bot protection sometimes blocks one browser with no challenge: run it again.
 
 ### How do I automatically search Fnac products on fnac.com?
 
@@ -54,7 +59,7 @@ Required: query. Optional: page, sort, filters.
 
 ### What does it return?
 
-It returns url, page, items, query, filters, total_pages, has_next_page, total_results, applied_filters.
+It returns url, page, items, query, filters, currency, total_pages, has_next_page, total_results, applied_filters.
 
 ### Do I need to be logged in to fnac.com?
 

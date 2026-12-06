@@ -4,7 +4,7 @@ Automatically get Decathlon product on decathlon.fr. Get a Decathlon.fr product'
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,12 +25,14 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.fr/get-product
 
 ## Output
 
-- `url` (string, required)
-- `title` (string | null, required)
-- `variants` (array, required)
+- `url` (string, required): The product page link, without its query: the form this script takes.
+- `name` (string | null, required): The product name, as the page writes it.
+- `price` (number | null, required): The price the page shows first, in euros: that of the first size of the color the link opens (the price of each size is in variants). Null when no size has a price.
+- `images` (array, required): Every picture of the color the link opens, main one first.
+- `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
+- `variants` (array, required): The sizes of the color the link opens, in the page's order.
 - `brand` (string | null, optional)
-- `color` (string | null, optional)
-- `images` (array, optional)
+- `color` (string | null, optional): The color the link opens.
 - `rating` (number | null, optional)
 - `model_id` (string | null, optional)
 - `description` (string | null, optional)
@@ -42,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.fr/get-product
 
 ### What does "Get Decathlon product" do?
 
-Fetch one Decathlon.fr product page from its link (as returned by Search Decathlon products). Returns the title, brand, description, rating and review count, the color shown, the images, and the variants of that color: each size with its sku id (the id that Add Decathlon product to cart takes), offer id, price and struck-through list price in euros, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a Decathlon product page fails with an error that says so.
+Fetch one Decathlon.fr product page from its link (as returned by Search Decathlon products). Returns the name, brand, description, rating and review count, the color the link opens, the price the page shows first (that of the first size) in euros, every picture of that color, and the sizes of that color: each with its sku id (the id that Add Decathlon product to cart takes), offer id, price and struck-through list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a Decathlon product page fails with an error that says so. Works on a cloud browser (region eu-central-1, no proxy) and in your own browser.
 
 ### How do I automatically get Decathlon product on decathlon.fr?
 
@@ -58,7 +60,7 @@ Required: url.
 
 ### What does it return?
 
-It returns url, brand, color, title, images, rating, model_id, variants, description, other_colors, review_count, item_group_id.
+It returns url, name, brand, color, price, images, rating, currency, model_id, variants, description, other_colors, review_count, item_group_id.
 
 ### Do I need to be logged in to decathlon.fr?
 

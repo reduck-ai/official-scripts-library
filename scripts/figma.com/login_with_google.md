@@ -1,11 +1,15 @@
 # Figma login
 
-Log into Figma via Google SSO, driving the OAuth popup and landing in the Figma files dashboard.
+Sign in to Figma with your Google account and land on your Figma files.
 
 - Site: figma.com
 - Address: `reduck/figma.com/login_with_google`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Figma scripts when the browser is signed out. It goes through the Google sign-in window and opens the Figma files dashboard. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -42,7 +46,7 @@ It returns url, account, loggedIn, accountName.
 
 ### Do I need to be logged in to figma.com?
 
-Yes. It acts as you on figma.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the figma.com cookies saved by the Reduck extension.
+Yes. It acts as you on figma.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for figma.com.
 
 ### Does it change anything on figma.com, or only read data?
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/figma.com/login_with_google, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/figma.com/login_with_google

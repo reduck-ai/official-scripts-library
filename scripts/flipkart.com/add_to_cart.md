@@ -1,11 +1,15 @@
 # Add a product to the Flipkart cart
 
-Automatically add a product to the Flipkart cart on flipkart.com. Add a Flipkart India (flipkart.com) product to the cart of this browser, by product id (or product link) and, to choose the seller, an offer id from Get the sellers of a Flipkart product, with a quantity from 1 to 10. Without an offer id, the offer Flipkart picks by default is added. Returns the whole cart afterwards (each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in Indian rupees, the item count and the total amount), plus the product id, offer id and name of what was added and the quantity added. Works as a guest, with no account. Nothing is paid or ordered. An unknown product id, an offer id that is not one of the product's sellers, and a quantity Flipkart refuses fail with an error that says so.
+Automatically add a product to the Flipkart cart on flipkart.com. Add a Flipkart India product to your cart, from the seller you choose, and see the cart in Indian rupees.
 
 - Site: flipkart.com
 - Address: `reduck/flipkart.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a Flipkart cart for a later checkout. It adds 1 to 10 units, as a guest. Without a seller choice, Flipkart's default offer is added. An unknown product or a seller that does not sell it fails with an error. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

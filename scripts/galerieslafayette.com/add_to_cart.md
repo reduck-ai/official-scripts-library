@@ -1,11 +1,15 @@
 # Add to Galeries Lafayette cart
 
-Automatically add to Galeries Lafayette cart on galerieslafayette.com. Add one size of a galerieslafayette.com product to the basket, from the best offer or a chosen seller.
+Automatically add to Galeries Lafayette cart on galerieslafayette.com. Add one size of a galerieslafayette.com product to the basket, from the best offer or a seller you choose.
 
 - Site: galerieslafayette.com
 - Address: `reduck/galerieslafayette.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an order on galerieslafayette.com. It adds the size you give to the basket of the browser. No account is needed.
 
 ## Run it
 

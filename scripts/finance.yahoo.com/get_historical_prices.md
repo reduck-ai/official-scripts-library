@@ -1,11 +1,15 @@
 # Get Yahoo Finance historical prices
 
-Automatically get Yahoo Finance historical prices on finance.yahoo.com. OHLCV price history for a single Yahoo Finance symbol (stock, crypto, index, future) over a range/interval, matching the site's own chart affordance.
+Automatically get Yahoo Finance historical prices on finance.yahoo.com. Get the price history of a Yahoo Finance symbol: open, high, low, close and volume.
 
 - Site: finance.yahoo.com
 - Address: `reduck/finance.yahoo.com/get_historical_prices`
-- Updated: 2026-10-30 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it for a stock, a crypto, an index or a future. Choose the range and the interval, as on the site's chart. You get one symbol per run. No account is needed.
 
 ## Run it
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/finance.yahoo.com/get_historic
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/finance.yahoo.com/get_historical_prices

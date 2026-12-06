@@ -1,11 +1,15 @@
 # Search Facebook Marketplace listings
 
-Automatically search Facebook Marketplace listings on facebook.com. Search Facebook Marketplace listings by keyword, with the site's filters: place, price range, sort order, condition, listing age, delivery method, availability and category. Returns each listing's id, link, title, price, city, photo, seller, listing date and status. Without locationId the search uses the account's current Marketplace place and radius; get ids from suggest_marketplace_locations and category ids from list_marketplace_categories. Results load by scroll: count caps how many are returned and complete is true only when Facebook had no more to give. An empty list means nothing matched.
+Automatically search Facebook Marketplace listings on facebook.com. Search Facebook Marketplace listings with the site's filters, and get each listing's price, place, photo and seller.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/search_marketplace_listings`
-- Updated: 2026-11-18 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+You can filter by place, price, condition, listing age, delivery method, category and more, and sort as on the site. Use it to find deals or follow new listings for an item. Without a place, it uses the place set on your Marketplace account. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -60,7 +64,7 @@ It returns complete, listings, searchUrl.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/search_marketplac
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/search_marketplace_listings

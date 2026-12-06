@@ -4,7 +4,7 @@ Automatically get Currys product on currys.co.uk. Get a Currys product: price in
 
 - Site: currys.co.uk
 - Address: `reduck/currys.co.uk/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,8 +26,9 @@ npx @reduck-ai/cli@latest run --script reduck/currys.co.uk/get-product
 ## Output
 
 - `url` (string, required)
+- `name` (string | null, required)
 - `price` (number | null, required): Price in pounds sterling (GBP), VAT included.
-- `title` (string | null, required)
+- `currency` (string, required): The currency of price, as a code: GBP.
 - `requested` (string, required)
 - `product_id` (string, required)
 - `ean` (string | null, optional)
@@ -66,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, brand, price, title, images, rating, shipping, variants, image_url, requested, breadcrumb, list_price, product_id, description, availability, review_count, specifications, delivery_available, collection_available.
+It returns ean, url, name, brand, price, images, rating, currency, shipping, variants, image_url, requested, breadcrumb, list_price, product_id, description, availability, review_count, specifications, delivery_available, collection_available.
 
 ### Do I need to be logged in to currys.co.uk?
 

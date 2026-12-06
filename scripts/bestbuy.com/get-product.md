@@ -4,7 +4,7 @@ Automatically get Best Buy product on bestbuy.com. Get one Best Buy (US) product
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/get-product`
-- Updated: 2026-12-02 (v7)
+- Updated: 2026-12-05 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,8 +28,8 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.com/get-product
 
 - `sku` (string, required)
 - `url` (string, required): The product page of this SKU.
+- `name` (string, required)
 - `price` (number | null, required): Price in US dollars, before tax and shipping. Null when the product is inactive or Best Buy shows the price only in the cart (price_message).
-- `title` (string, required)
 - `offers` (array, required): Every offer the page lists for this product, this SKU's included: other sellers and conditions, each its own SKU. Empty for an inactive product.
 - `seller` (string | null, required): "Best Buy", or the Marketplace seller's name. Null when the page names none (inactive product).
 - `status` (string, required): active, or inactive for a product Best Buy no longer sells.
@@ -57,7 +57,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.com/get-product
 
 ### What does "Get Best Buy product" do?
 
-Fetch one Best Buy (US) product page by SKU: title, link, main image and all images, brand, model, UPC, category, description, price, regular price, savings, condition, seller (Best Buy or the Marketplace seller's name), rating, review count, specifications, whether it can be added to the cart, the shipping options and delivery dates to a US ZIP code, and the other offers of the same product (other sellers and conditions, each with its own SKU, price and seller), which can be cheaper. A product Best Buy no longer sells comes back with status inactive and no price. An unknown SKU fails with an error that says so.
+Fetch one Best Buy (US) product page by SKU: name, link, main image and all images, brand, model, UPC, category, description, price, regular price, savings, condition, seller (Best Buy or the Marketplace seller's name), rating, review count, specifications, whether it can be added to the cart, the shipping options and delivery dates to a US ZIP code, and the other offers of the same product (other sellers and conditions, each with its own SKU, price and seller), which can be cheaper. A product Best Buy no longer sells comes back with status inactive and no price. An unknown SKU fails with an error that says so.
 
 ### How do I automatically get Best Buy product on bestbuy.com?
 
@@ -73,7 +73,7 @@ Required: sku. Optional: zipCode.
 
 ### What does it return?
 
-It returns sku, upc, url, brand, model, price, title, images, offers, rating, seller, status, savings, category, currency, shipping, condition, image_url, description, button_state, review_count, price_message, regular_price, specifications, can_add_to_cart, sold_by_best_buy.
+It returns sku, upc, url, name, brand, model, price, images, offers, rating, seller, status, savings, category, currency, shipping, condition, image_url, description, button_state, review_count, price_message, regular_price, specifications, can_add_to_cart, sold_by_best_buy.
 
 ### Do I need to be logged in to bestbuy.com?
 

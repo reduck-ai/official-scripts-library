@@ -4,7 +4,7 @@ Automatically get E.Leclerc product on e.leclerc. Get the details of one E.Lecle
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,11 +32,11 @@ npx @reduck-ai/cli@latest run --script reduck/e.leclerc/get-product
 - `currency` (string, required)
 - `brand` (string | null, optional)
 - `specs` (object, optional): Labelled product facts, e.g. Marque, Nombre de pièces
+- `images` (array, optional)
 - `seller` (string | null, optional)
 - `category` (string | null, optional)
 - `in_stock` (boolean, optional)
 - `offer_id` (string | null, optional)
-- `image_url` (string | null, optional)
 - `image_urls` (array, optional)
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
@@ -62,7 +62,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, specs, seller, category, currency, in_stock, offer_id, image_url, image_urls, list_price, description, offers_count.
+It returns id, url, name, brand, price, specs, images, seller, category, currency, in_stock, offer_id, image_urls, list_price, description, offers_count.
 
 ### Do I need to be logged in to e.leclerc?
 

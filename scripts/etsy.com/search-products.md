@@ -1,11 +1,15 @@
 # Search Etsy products
 
-Automatically search Etsy products on etsy.com. Search Etsy (etsy.com) listings by keyword, one results page (about 60 listings, ads included as Etsy shows them) at a time. Returns Etsy's match total, whether a next page exists, and for each listing its id (the productId other Etsy scripts take), title, link, price, original price when on sale, currency, shop and image. Digital downloads are excluded, as Etsy does by default. A query with no match returns an empty list; Etsy often shows near matches instead. A page past the last one returns an empty list.
+Automatically search Etsy products on etsy.com. Search Etsy listings by keyword and get one page of about 60 results with prices and shops.
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find handmade or vintage items, or to compare prices. For each listing you get its id, title, link, price, original price when on sale, currency, shop and image, plus the total count. Ads are included as Etsy shows them, and digital downloads are left out. No account is needed.
 
 ## Run it
 
@@ -32,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/etsy.com/search-products
 
 ### What does "Search Etsy products" do?
 
-Search Etsy (etsy.com) listings by keyword, one results page (about 60 listings, ads included as Etsy shows them) at a time. Returns Etsy's match total, whether a next page exists, and for each listing its id (the productId other Etsy scripts take), title, link, price, original price when on sale, currency, shop and image. Digital downloads are excluded, as Etsy does by default. A query with no match returns an empty list; Etsy often shows near matches instead. A page past the last one returns an empty list.
+Search Etsy (etsy.com) listings by keyword, one results page (about 60 listings, ads included as Etsy shows them) at a time. Returns Etsy's match total, whether a next page exists, and for each listing its id (the productId other Etsy scripts take), name, link, price, original price when on sale, currency, shop and image. Digital downloads are excluded, as Etsy does by default. A query with no match returns an empty list; Etsy often shows near matches instead. A page past the last one returns an empty list. On a managed browser, set the country to US, or run it on your paired browser: Etsy blocks the search from a datacenter address.
 
 ### How do I automatically search Etsy products on etsy.com?
 

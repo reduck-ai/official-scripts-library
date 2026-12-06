@@ -1,11 +1,15 @@
 # Get Flipkart product reviews
 
-Automatically get Flipkart product reviews on flipkart.com. Fetch the customer reviews of one Flipkart India (flipkart.com) product, 10 at a time, by its id (the product_id of Search Flipkart products) or its flipkart.com product link. Takes Flipkart's sort orders (most helpful, newest, positive first, negative first) and a verified purchases filter. Returns the product's rating summary (average, rating count, review count, count per star), page, has_next_page and reviews (id, rating, title, text, author, location, date, verified_purchase, helpful_count, unhelpful_count, variant, images). Flipkart pools the reviews of all variants of a product (colors, sizes), so variant says which one the reviewer bought. date is the text Flipkart shows, either relative ("29 days ago") or a month and year ("Sep, 2024").
+Automatically get Flipkart product reviews on flipkart.com. Get the customer reviews of one Flipkart India product, 10 at a time, with its rating summary.
 
 - Site: flipkart.com
 - Address: `reduck/flipkart.com/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what buyers say before you buy. You can sort by most helpful, newest, positive or negative, and keep only verified purchases. Flipkart mixes the reviews of all variants, so each review says which variant the buyer got. No account is needed.
 
 ## Run it
 

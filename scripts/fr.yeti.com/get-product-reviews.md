@@ -1,11 +1,15 @@
 # Get YETI France product reviews
 
-Automatically get YETI France product reviews on fr.yeti.com. Read one page of the customer reviews of a YETI France product (fr.yeti.com), 8 at a time as the site loads them, sorted most helpful, newest, oldest, highest or lowest rated, optionally only one star rating or only reviews with photos or videos. Each review gives its rating, title, text, pros, cons, author, location, date, language, recommendation, helpful votes, badges, photos, videos and the YETI site it was first posted on (reviews from other YETI stores are shown too, in their own language). Also the product's average rating and rating distribution for the filters, total count and page count. A product id the store has no reviews product for fails with an error that says so. Works on a managed browser without a proxy.
+Automatically get YETI France product reviews on fr.yeti.com. Read the customer reviews of a YETI France product, 8 per page, with ratings, text and photos.
 
 - Site: fr.yeti.com
 - Address: `reduck/fr.yeti.com/get-product-reviews`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to study what buyers say about a product. You can sort the reviews and keep only one star rating or only reviews with photos or videos. Each review gives the rating, title, text, pros, cons, author, date and helpful votes, and you also get the average rating and the rating distribution. Reviews from other YETI stores show in their own language. No account is needed.
 
 ## Run it
 

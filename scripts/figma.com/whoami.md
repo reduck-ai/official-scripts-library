@@ -1,11 +1,15 @@
 # Figma whoami (signed-in account)
 
-Report which Figma account this browser is signed in as: the user id, email and name. When the browser is signed out of Figma, the run fails with a signed-out error asking you to sign in to figma.com.
+Check which Figma account this browser is signed in to: name, email and user id.
 
 - Site: figma.com
 - Address: `reduck/figma.com/whoami`
-- Updated: 2026-11-18 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Figma scripts. If the browser is signed out, the run fails and asks you to sign in to figma.com. It reads nothing else from the account.
 
 ## Run it
 
@@ -44,7 +48,7 @@ It returns id, name, email, userId, evidence, loggedIn.
 
 ### Do I need to be logged in to figma.com?
 
-Yes. It acts as you on figma.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the figma.com cookies saved by the Reduck extension.
+Yes. It acts as you on figma.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for figma.com.
 
 ### Does it change anything on figma.com, or only read data?
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/figma.com/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/figma.com/whoami

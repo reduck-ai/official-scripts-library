@@ -1,11 +1,15 @@
 # Remove a product from the Fnac cart
 
-Automatically remove a product from the Fnac cart on fnac.com. Remove a product from the Fnac.com cart of this browser by its product id, whatever its quantity, and return what is left in the cart: each line with its product id, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. When the same product is in the cart from several sellers, pass the offer id to pick the line.
+Automatically remove a product from the Fnac cart on fnac.com. Remove a product from this browser's Fnac.com cart and get what is left in the cart.
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id. It removes the product whatever its quantity, and returns each remaining line with its price in euros, plus the item count and total. If the product is not in the cart, it says so and changes nothing. When the same product is in the cart from several sellers, give the offer id to pick the line. No account is needed.
 
 ## Run it
 

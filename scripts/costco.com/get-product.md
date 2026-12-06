@@ -4,7 +4,7 @@ Automatically get Costco product on costco.com. Get the details of one Costco pr
 
 - Site: costco.com
 - Address: `reduck/costco.com/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -31,10 +31,10 @@ npx @reduck-ai/cli@latest run --script reduck/costco.com/get-product
 - `product_id` (string, required)
 - `brand` (string | null, optional)
 - `price` (number | null, optional): Online price as the page states it.
+- `images` (array, optional)
 - `rating` (number | null, optional)
 - `currency` (string | null, optional)
 - `features` (array, optional)
-- `image_url` (string | null, optional)
 - `breadcrumb` (array, optional)
 - `description` (string | null, optional)
 - `item_number` (string | null, optional): Costco item number (the page's Item #).
@@ -61,7 +61,7 @@ Optional: product, product_id.
 
 ### What does it return?
 
-It returns url, name, brand, price, rating, currency, features, image_url, breadcrumb, product_id, description, item_number, availability, rating_count.
+It returns url, name, brand, price, images, rating, currency, features, breadcrumb, product_id, description, item_number, availability, rating_count.
 
 ### Do I need to be logged in to costco.com?
 

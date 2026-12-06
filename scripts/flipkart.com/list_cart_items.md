@@ -1,11 +1,15 @@
 # List the items in the Flipkart cart
 
-Automatically list the items in the Flipkart cart on flipkart.com. List the items in the Flipkart India (flipkart.com) cart of this browser, as the site holds it: for each line its line id, product id, offer id (the seller's listing), name, seller, quantity, unit price and line price in Indian rupees (INR), plus the number of items and the total amount Flipkart shows (it includes the platform fee). The cart is the guest cart of the browser, so no sign-in is needed. Only the main Flipkart cart is read, not the Flipkart Minutes grocery cart. An empty cart returns an empty list, a zero count and a zero total.
+Automatically list the items in the Flipkart cart on flipkart.com. List the items in the Flipkart India cart of this browser, with prices in rupees.
 
 - Site: flipkart.com
 - Address: `reduck/flipkart.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+For each line you get the product, seller, quantity, unit price and line price, plus the item count and the total Flipkart shows, platform fee included. It reads only the main cart, not the Flipkart Minutes grocery cart. An empty cart gives an empty list. No account is needed.
 
 ## Run it
 

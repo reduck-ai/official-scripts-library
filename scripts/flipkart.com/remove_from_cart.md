@@ -1,11 +1,15 @@
 # Remove a product from the Flipkart cart
 
-Automatically remove a product from the Flipkart cart on flipkart.com. Remove a product from the Flipkart India (flipkart.com) cart of this browser, by offer id (one seller's listing, as List the items in the Flipkart cart gives it) or by product id (every line of that product). Returns whether something was removed and the whole cart afterwards: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in Indian rupees, the item count and the total amount. A product that is not in the cart gives removed false and changes nothing. Works as a guest, with no account.
+Automatically remove a product from the Flipkart cart on flipkart.com. Remove a product from the Flipkart India cart of this browser and get the cart as it is after.
 
 - Site: flipkart.com
 - Address: `reduck/flipkart.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean the cart before you buy. Give an offer id to remove one seller's listing, or a product id to remove every line of that product. A product that is not in the cart changes nothing. Prices are in Indian rupees. No account is needed.
 
 ## Run it
 

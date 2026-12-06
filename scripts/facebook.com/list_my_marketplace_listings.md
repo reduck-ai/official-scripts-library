@@ -1,11 +1,15 @@
 # List my Facebook Marketplace listings
 
-Automatically list my Facebook Marketplace listings on facebook.com. List the items the signed-in account is selling on Facebook Marketplace: id, link, title, price, status (available, in review, sold), whether it is sold and when it was created. Scrolls to load the whole list. An account with nothing for sale returns an empty list. Read only.
+Automatically list my Facebook Marketplace listings on facebook.com. List the items you sell on Facebook Marketplace, with their price, status and creation date.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/list_my_marketplace_listings`
-- Updated: 2026-11-18 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep track of what you sell. For each item you get its id, link, title, price, status (available, in review or sold) and when you created it. It loads the whole list. If you sell nothing, the list is empty. It changes nothing. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns listings.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/list_my_marketpla
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/list_my_marketplace_listings

@@ -1,11 +1,15 @@
 # Get the sellers of a Flipkart product
 
-Automatically get the sellers of a Flipkart product on flipkart.com. List every seller that sells one Flipkart India (flipkart.com) product, as its "All sellers" page shows them, by product id (the product_id of Search Flipkart products) or product link. For each offer: the offer id (pass it to Add a product to the Flipkart cart), seller name and id, new seller flag, price and maximum retail price in Indian rupees (INR), whether it is the offer Flipkart picks by default, cash on delivery, free delivery, Flipkart Assured and the delivery message. Also gives the product name, brand, number of sellers and lowest price. Prices and delivery are those a visitor with no delivery pincode sees. An unknown product id fails with an error that says so.
+Automatically get the sellers of a Flipkart product on flipkart.com. List every seller of a Flipkart India product, with price in rupees, delivery and Flipkart Assured status.
 
 - Site: flipkart.com
 - Address: `reduck/flipkart.com/get-product-offers`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the best seller for one product. Each offer gives its id for Add a product to the Flipkart cart, the seller, the price and cash on delivery. You also get the number of sellers and the lowest price. Prices and delivery are those for a visitor with no delivery pincode. No account is needed.
 
 ## Run it
 

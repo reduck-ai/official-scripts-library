@@ -4,7 +4,7 @@ Automatically get El Corte Inglés product on elcorteingles.es. Get the full dat
 
 - Site: elcorteingles.es
 - Address: `reduck/elcorteingles.es/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,10 +26,11 @@ npx @reduck-ai/cli@latest run --script reduck/elcorteingles.es/get-product
 ## Output
 
 - `url` (string | null, required)
+- `name` (string | null, required)
 - `price` (number | null, required): Price in euros, VAT included, of the colour and size the page shows first.
-- `title` (string | null, required)
 - `offers` (array, required): The marketplace sellers that offer the version the page shows first, each with its price. Empty when El Corte Inglés sells it alone.
 - `seller` (string | null, required): El Corte Inglés, or the name of the marketplace seller.
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `variants` (array, required): Every colour and size of the product, each with its own reference. One entry when the product has a single version.
 - `requested` (string, required): The product argument as given.
 - `product_id` (string, required)
@@ -65,7 +66,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, brand, price, title, images, offers, seller, variants, image_url, requested, breadcrumb, list_price, product_id, description, marketplace, availability, specifications, discount_percentage.
+It returns ean, url, name, brand, price, images, offers, seller, currency, variants, image_url, requested, breadcrumb, list_price, product_id, description, marketplace, availability, specifications, discount_percentage.
 
 ### Do I need to be logged in to elcorteingles.es?
 

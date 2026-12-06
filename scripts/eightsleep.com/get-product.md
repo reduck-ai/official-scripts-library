@@ -4,7 +4,7 @@ Automatically get Eight Sleep product and its offers on eightsleep.com. Get an E
 
 - Site: eightsleep.com
 - Address: `reduck/eightsleep.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/eightsleep.com/get-product
 ## Output
 
 - `url` (string, required)
+- `price` (number | null, required): Null: the page shows no price for the product as a whole.
 - `offers` (array, required)
 - `productId` (string, required): The store's product id, the productId of the cart lines.
 - `name` (string | null, optional)
@@ -57,7 +58,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, images, offers, rating, category, currency, catalogId, productId, description, reviewCount.
+It returns url, name, price, images, offers, rating, category, currency, catalogId, productId, description, reviewCount.
 
 ### Do I need to be logged in to eightsleep.com?
 

@@ -4,7 +4,7 @@ Automatically get Academy product on academy.com. Get an Academy Sports + Outdoo
 
 - Site: academy.com
 - Address: `reduck/academy.com/get-product`
-- Updated: 2026-12-04 (v4)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,6 +28,8 @@ npx @reduck-ai/cli@latest run --script reduck/academy.com/get-product
 - `id` (string, required): The product's name in its link.
 - `url` (string, required)
 - `name` (string, required)
+- `images` (array, required): Empty: the script does not read the pictures.
+- `currency` (string, required): The currency of price, as a code: USD.
 - `variants` (array, required)
 - `part_number` (string, required): The site's product number, as Get Academy product reviews takes it.
 - `brand` (string | null, optional)
@@ -60,7 +62,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, rating, features, variants, price_max, breadcrumb, description, part_number, review_count, specifications.
+It returns id, url, name, brand, price, images, rating, currency, features, variants, price_max, breadcrumb, description, part_number, review_count, specifications.
 
 ### Do I need to be logged in to academy.com?
 

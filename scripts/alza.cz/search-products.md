@@ -4,7 +4,7 @@ Automatically search Alza.cz products on alza.cz. Search Alza.cz by keyword and 
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

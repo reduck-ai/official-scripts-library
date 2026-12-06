@@ -4,7 +4,7 @@ Automatically search Currys products on currys.co.uk. Search Currys in the UK an
 
 - Site: currys.co.uk
 - Address: `reduck/currys.co.uk/search-products`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,6 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/currys.co.uk/search-products
 - `items` (array, required): Products of this page in the site's order, paid placements included and marked. Empty when nothing matches.
 - `query` (string, required)
 - `facets` (array, required): The filter values the site offers for this list (category, brand, price ranges, delivery or collection, customer rating, stock and the product's own attributes), grouped by filter, with the filter string to pass back in filters.
+- `currency` (string, required): The currency of price, as a code: GBP.
 - `page_count` (integer, required)
 - `redirect_url` (string | null, required): Set when Currys opened one of its category pages for this query instead of the search results. Null for a normal search.
 - `has_next_page` (boolean, required)
@@ -45,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/currys.co.uk/search-products
 
 ### What does "Search Currys products" do?
 
-Search Currys (currys.co.uk) by free-text query, with the site's sort orders, page size, a price range and the filters it offers for the list (brand, price ranges, delivery or collection and the product's own attributes). Returns one page of products: product number, title, link, brand, barcode number, price and price before the reduction in pounds sterling, rating, review count, image, delivery and store collection availability, stock status, category path and a flag for paid placements, plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. Currys sends some queries (a category word) to a category page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters. A query with no exact match can return a few products the site finds close to it; a search with no result at all returns an empty list.
+Search Currys (currys.co.uk) by free-text query, with the site's sort orders, page size, a price range and the filters it offers for the list (brand, price ranges, delivery or collection and the product's own attributes). Returns one page of products: product number, name, link, brand, barcode number, price and price before the reduction in pounds sterling, rating, review count, image, delivery and store collection availability, stock status, category path and a flag for paid placements, plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. Currys sends some queries (a category word) to a category page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters. A query with no exact match can return a few products the site finds close to it; a search with no result at all returns an empty list.
 
 ### How do I automatically search Currys products on currys.co.uk?
 
@@ -61,7 +62,7 @@ Required: query. Optional: page, sort, filters, page_size, price_max, price_min.
 
 ### What does it return?
 
-It returns url, page, items, query, facets, page_count, redirect_url, has_next_page, total_results.
+It returns url, page, items, query, facets, currency, page_count, redirect_url, has_next_page, total_results.
 
 ### Do I need to be logged in to currys.co.uk?
 

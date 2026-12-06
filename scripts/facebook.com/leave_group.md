@@ -1,11 +1,15 @@
 # Leave multiple Facebook groups at once
 
-Automatically leave multiple Facebook groups at once on facebook.com. Leave several Facebook groups at once by calling this once per group from an agent, instead of clicking through each one. Leave a Facebook group, or withdraw a pending join request, as the signed-in identity. Pass the group's id, short name or URL. Returns what actually happened: left, request_cancelled, not_member (you weren't a member — nothing to do), or unavailable (the group no longer exists or your account cannot see it).
+Automatically leave multiple Facebook groups at once on facebook.com. Leave a Facebook group, or cancel a pending join request, one group per run.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/leave_group`
-- Updated: 2026-09-19 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the group's id, short name or link. An agent can run it once for each group to leave many groups fast. It acts as you and tells you what happened: you left, your request was cancelled, you were not a member, or the group is not available. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -48,11 +52,11 @@ It returns name, status.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
-It makes changes on facebook.com, like sending, posting or booking something.
+It makes changes on facebook.com, like sending, posting, booking or buying something.
 
 ### How do I run it?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/leave_group, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/leave_group

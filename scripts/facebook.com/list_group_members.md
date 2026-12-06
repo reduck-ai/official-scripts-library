@@ -1,11 +1,15 @@
 # Export a Facebook group member list
 
-Automatically export a Facebook group member list on facebook.com. Export the member list of a Facebook group as structured data, the CSV-style export Facebook itself does not offer. List members of a Facebook group with name, userId, profileUrl, and a subtitle (a role like "Admin", a bio, mutual friends, or how long ago they joined, as Facebook shows it). Order follows Facebook's own members view (admins and group contributors, then recent members), so it doubles as a "who's active / who to connect with" surface. Results load as you scroll and are capped by limit.
+Automatically export a Facebook group member list on facebook.com. Export the member list of a Facebook group, with names, profile links and roles.
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/list_group_members`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see who is in a group and who to connect with. Each member gives the name, user id, profile link and the line Facebook shows, such as a role, a bio or when they joined. The order is Facebook's own: admins and contributors first, then recent members. You choose the maximum number of members. It needs a browser signed in to Facebook.
 
 ## Run it
 
@@ -40,7 +44,7 @@ Required: groupId. Optional: limit.
 
 ### Do I need to be logged in to facebook.com?
 
-Yes. It acts as you on facebook.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the facebook.com cookies saved by the Reduck extension.
+Yes. It acts as you on facebook.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for facebook.com.
 
 ### Does it change anything on facebook.com, or only read data?
 
@@ -52,6 +56,6 @@ Ask an AI agent connected to Reduck to run reduck/facebook.com/list_group_member
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/facebook.com/list_group_members

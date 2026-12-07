@@ -1,11 +1,15 @@
 # Get Instagram profile highlights
 
-Automatically get Instagram profile highlights on instagram.com. List an Instagram user's Story Highlights by username (from get_profile). Returns each highlight's id, title and cover image, as the profile's highlights tray shows them; a profile with no highlights returns an empty list. This is the tray on the profile, not the story items inside each highlight. Fails with a clear error when the browser is not signed in to Instagram or the username does not exist.
+Automatically get Instagram profile highlights on instagram.com. List the Story Highlights on an Instagram profile, with their titles and cover images.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_highlights`
-- Updated: 2026-10-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a username, for example from the get_profile script. You get each highlight's id, title and cover image, as the profile shows them. It does not read the stories inside each highlight. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns username, highlights.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_highlights, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_highlights

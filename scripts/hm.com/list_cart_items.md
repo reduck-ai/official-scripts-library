@@ -1,11 +1,15 @@
 # List H&M cart items
 
-Automatically list H&M cart items on hm.com. List the items in the guest cart of this browser in an H&M shop (France, United States or Germany, chosen with market; each shop has its own cart), as the shop holds it: the item count, the items total after discounts and before delivery, its currency, and each line with its product id, variant id (offerId, which names the size), name, seller, quantity, unit price and line price. No sign-in is needed. An empty cart returns no lines and a count of 0.
+Automatically list H&M cart items on hm.com. List the items in this browser's H&M cart, with prices, quantities and the cart total.
 
 - Site: hm.com
 - Address: `reduck/hm.com/list_cart_items`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+It works for the H&M shops of France, the United States and Germany, and each shop has its own cart. Each line has its product id, size, name, quantity, unit price and line price. The total is after discounts and before delivery. No account is needed.
 
 ## Run it
 

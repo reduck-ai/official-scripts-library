@@ -1,11 +1,15 @@
 # List GameStop cart items
 
-Automatically list GameStop cart items on gamestop.com. List the lines of the GameStop cart of the browser, with quantities, prices and the item subtotal.
+Automatically list GameStop cart items on gamestop.com. Get the lines of the GameStop cart of your browser, with quantities, prices and the item subtotal.
 
 - Site: gamestop.com
 - Address: `reduck/gamestop.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or buy. It reads only. No account is needed.
 
 ## Run it
 

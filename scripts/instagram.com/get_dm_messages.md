@@ -1,11 +1,15 @@
 # Get Instagram DM messages
 
-Automatically get Instagram DM messages on instagram.com. Read the messages of a DM conversation by thread_id (get the thread_id from get_inbox). count=0 fetches every page. Returns thread_id, title, users, last_seen_at, count, and messages in chronological order (oldest to newest), each with id, sent_by_me, sender, type (Instagram's own content type for text, images, videos, GIFs, shared posts and so on), text, timestamp, date (ISO), status and reactions. Timestamps are microsecond epochs; text is null for messages without text; sender is null for your own messages (sent_by_me=true). Reactions carry no time.
+Automatically get Instagram DM messages on instagram.com. Read the messages of one Instagram DM conversation, from oldest to newest.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_dm_messages`
-- Updated: 2026-11-23 (v18)
+- Updated: 2026-12-01 (v18)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read, archive or summarize a conversation. Get the conversation's id from the get_inbox script first. Each message gives its sender, type (text, image, video, shared post and more), text, time, status and reactions. Reactions have no time. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns count, title, users, complete, messages, thread_id, last_seen_at.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_dm_messages,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_dm_messages

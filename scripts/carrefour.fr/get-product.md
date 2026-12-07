@@ -4,7 +4,7 @@ Automatically get Carrefour product on carrefour.fr. Get the full details of one
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-06 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,25 +22,34 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.fr/get-product
 ## Input
 
 - `product` (string, required): Barcode number of the product (8 to 14 digits), or a carrefour.fr/p/... link.
+- `postal_code` (string, optional): A French postal code, for example "75011". When you give it, pickup_stores lists the Carrefour stores near it and whether each one has the product in stock, as the page's store availability search shows them.
 
 ## Output
 
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
+- `price` (number | null, required): Price in euros of the offer of fulfillment. With a struck-through promotion, the price after the promotion.
 - `seller` (string, required)
 - `currency` (string, required): The currency of price, as a code: EUR.
-- `available` (boolean, required)
+- `available` (boolean, required): Whether the offer can be bought in its fulfillment mode, and only in that mode. Without postal_code, a store_pickup offer is the virtual store's (store.is_virtual): true does not mean that a real store has it. With postal_code, store_pickup is kept only when a store of pickup_stores has the product in stock; otherwise the offer is the next available option of the buy box (Livraison, then Vendeurs partenaires), or store_pickup with false when there is none.
+- `fulfillment` (string | null, required): How the buyer gets the offer: store_pickup (pickup in a store), home_delivery (Carrefour delivers), marketplace_delivery (a partner seller delivers), or drive_or_delivery (a grocery item of the store, for its Drive or its delivery). Without postal_code, the option the buy box selects first for a visitor with no store. Null when the product has no offer.
+- `purchase_options` (array, required): The option buttons of the buy box ("Options d'achat et de livraison") as a visitor with no store sees them, in page order, whatever postal_code is. A non-food page has "Retrait magasin" and "Livraison", and "Vendeurs partenaires" when partner sellers sell it. A grocery page has one "Drive ou Livraison" block. Empty when the page shows only partner sellers.
+- `fulfillment_label` (string | null, required): The page's label for fulfillment: "Retrait magasin", "Livraison", "Vendeurs partenaires" or "Drive ou Livraison".
 - `brand` (string | null, optional)
+- `store` (any, optional): The store of the offer, for store_pickup and drive_or_delivery. Null for a delivery offer. A visitor who chose no store gets the virtual store (is_virtual): its offer is not the stock of a real store, and pickup_stores gives the real ones.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `category` (array, optional)
-- `offer_id` (string | null, optional)
+- `offer_id` (string | null, optional): The offer of fulfillment. Without postal_code it is the offer the buy box shows first, which Add Carrefour product to cart adds when you give no offer id.
+- `list_price` (number | null, optional): The struck-through price ("au lieu de") next to price, in euros. Null when the page shows none.
 - `description` (string | null, optional)
 - `max_quantity` (integer | null, optional)
 - `other_offers` (integer, optional)
 - `review_count` (integer | null, optional)
+- `pickup_stores` (array | null, optional): Only with postal_code: the stores near it, nearest first, as the page's store availability search lists them. An empty list when no store near it has the product (the page says "Ce produit n'est pas disponible à proximité"). Null without postal_code.
+- `delivery_terms` (string | null, optional): Carrefour's home delivery terms for this product as plain text (delays, fees, pickup points), as the page shows them behind "En savoir plus". The page gives no delivery price or date for one offer of Carrefour: the fee depends on the cart. Null when home delivery is not available.
+- `promotion_labels` (array, optional): The promotion badges of the offer, as the page writes them, for example "1 acheté = 70€ de remise" or "Vu en catalogue".
 - `unit_price_label` (string | null, optional)
 - `best_other_offer_price` (number | null, optional)
 
@@ -48,7 +57,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.fr/get-product
 
 ### What does "Get Carrefour product" do?
 
-Read one Carrefour.fr product from its barcode number (as Search Carrefour products returns it) or its product link: name, brand, link, price in euros and unit price of the offer shown, seller, availability, purchase limit, category path, images, description, rating, and how many other offers it has with the best one. An unknown barcode number fails with an error that says so.
+Read one Carrefour.fr product from its barcode number (as Search Carrefour products returns it) or its product link, as the product page shows it to a visitor who chose no store: name, brand, link, price in euros with the struck-through price and promotion badges, unit price, seller, availability and how the buyer gets the offer (fulfillment: store pickup, home delivery, partner seller, or grocery Drive or delivery) and from which store, the buttons of the buy box (Retrait magasin, Livraison, Vendeurs partenaires) each with its availability text, Carrefour's home delivery terms, purchase limit, category path, images, description, rating, and the other offers. A visitor with no store gets Carrefour's virtual store: its pickup offer is not the stock of a real store. Give a postal_code to list the stores near it with their stock; then the product offers pickup only when one of them has it in stock, else the next option of the buy box. An unknown barcode number fails with an error that says so.
 
 ### How do I automatically get Carrefour product on carrefour.fr?
 
@@ -60,11 +69,11 @@ You do not need one. "Get Carrefour product" drives the real carrefour.fr pages 
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: postal_code.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, seller, category, currency, offer_id, available, description, max_quantity, other_offers, review_count, unit_price_label, best_other_offer_price.
+It returns id, url, name, brand, price, store, images, rating, seller, category, currency, offer_id, available, list_price, description, fulfillment, max_quantity, other_offers, review_count, pickup_stores, delivery_terms, promotion_labels, purchase_options, unit_price_label, fulfillment_label, best_other_offer_price.
 
 ### Do I need to be logged in to carrefour.fr?
 

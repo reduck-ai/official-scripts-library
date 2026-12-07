@@ -1,11 +1,15 @@
 # List Gifi cart items
 
-Automatically list Gifi cart items on gifi.fr. List the items in the Gifi.fr cart of this browser: the unit count, the item subtotal in euros (without delivery) and each line with its line id, product id, offer id, name, seller, quantity, unit price and line price. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns no lines and a count of 0.
+Automatically list Gifi cart items on gifi.fr. List the items in your Gifi.fr cart with their prices and the subtotal in euros.
 
 - Site: gifi.fr
 - Address: `reduck/gifi.fr/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review the cart before you change or order it. Each line has its name, seller, quantity, unit price and line price. The subtotal does not include delivery. An empty cart gives no lines. No account is needed.
 
 ## Run it
 

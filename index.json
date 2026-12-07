@@ -1,5 +1,5 @@
 {
-	"count": 2201,
+	"count": 2228,
 	"scripts": [
 		{
 			"address": "@reduck/99designs.com/login_with_google",
@@ -947,7 +947,7 @@
 			"address": "@reduck/amazon.com/list_search_filters",
 			"path": "scripts/amazon.com/list_search_filters.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.com/list_search_filters",
-			"lastmod": "2026-11-30"
+			"lastmod": "2026-12-06"
 		},
 		{
 			"address": "@reduck/amazon.com/list-category",
@@ -2867,19 +2867,19 @@
 			"address": "@reduck/carrefour.fr/add_to_cart",
 			"path": "scripts/carrefour.fr/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/carrefour.fr/add_to_cart",
-			"lastmod": "2026-11-30"
+			"lastmod": "2026-12-06"
 		},
 		{
 			"address": "@reduck/carrefour.fr/get-product-offers",
 			"path": "scripts/carrefour.fr/get-product-offers.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/carrefour.fr/get-product-offers",
-			"lastmod": "2026-12-02"
+			"lastmod": "2026-12-06"
 		},
 		{
 			"address": "@reduck/carrefour.fr/get-product",
 			"path": "scripts/carrefour.fr/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/carrefour.fr/get-product",
-			"lastmod": "2026-12-05"
+			"lastmod": "2026-12-06"
 		},
 		{
 			"address": "@reduck/carrefour.fr/list_cart_items",
@@ -2897,7 +2897,7 @@
 			"address": "@reduck/carrefour.fr/search-products",
 			"path": "scripts/carrefour.fr/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/carrefour.fr/search-products",
-			"lastmod": "2026-12-05"
+			"lastmod": "2026-12-06"
 		},
 		{
 			"address": "@reduck/castorama.fr/add_to_cart",
@@ -2969,7 +2969,7 @@
 			"address": "@reduck/cdiscount.com/search-products",
 			"path": "scripts/cdiscount.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/cdiscount.com/search-products",
-			"lastmod": "2026-12-05"
+			"lastmod": "2026-12-06"
 		},
 		{
 			"address": "@reduck/chat.mistral.ai/ask",
@@ -5540,6 +5540,18 @@
 			"lastmod": "2026-12-05"
 		},
 		{
+			"address": "@reduck/galaxus.de/get-product",
+			"path": "scripts/galaxus.de/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.de/get-product",
+			"lastmod": "2026-12-06"
+		},
+		{
+			"address": "@reduck/galaxus.de/search-products",
+			"path": "scripts/galaxus.de/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.de/search-products",
+			"lastmod": "2026-12-06"
+		},
+		{
 			"address": "@reduck/galerieslafayette.com/add_to_cart",
 			"path": "scripts/galerieslafayette.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/galerieslafayette.com/add_to_cart",
@@ -5555,247 +5567,283 @@
 			"address": "@reduck/galerieslafayette.com/get-product",
 			"path": "scripts/galerieslafayette.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/galerieslafayette.com/get-product",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/galerieslafayette.com/list_cart_items",
 			"path": "scripts/galerieslafayette.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/galerieslafayette.com/list_cart_items",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/galerieslafayette.com/remove_from_cart",
 			"path": "scripts/galerieslafayette.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/galerieslafayette.com/remove_from_cart",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/galerieslafayette.com/search-products",
 			"path": "scripts/galerieslafayette.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/galerieslafayette.com/search-products",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/gamestop.com/add_to_cart",
 			"path": "scripts/gamestop.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gamestop.com/add_to_cart",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/gamestop.com/get-product",
 			"path": "scripts/gamestop.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gamestop.com/get-product",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/gamestop.com/list_cart_items",
 			"path": "scripts/gamestop.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gamestop.com/list_cart_items",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/gamestop.com/remove_from_cart",
 			"path": "scripts/gamestop.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gamestop.com/remove_from_cart",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/gamestop.com/search-products",
 			"path": "scripts/gamestop.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gamestop.com/search-products",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/gap.com/add_to_cart",
 			"path": "scripts/gap.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gap.com/add_to_cart",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/gap.com/get-product",
 			"path": "scripts/gap.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gap.com/get-product",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/gap.com/list_cart_items",
 			"path": "scripts/gap.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gap.com/list_cart_items",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/gap.com/remove_from_cart",
 			"path": "scripts/gap.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gap.com/remove_from_cart",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/gap.com/search-products",
 			"path": "scripts/gap.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gap.com/search-products",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/garmin.com/add_to_cart",
+			"path": "scripts/garmin.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/garmin.com/add_to_cart",
+			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/garmin.com/get-product",
+			"path": "scripts/garmin.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/garmin.com/get-product",
+			"lastmod": "2026-12-02"
+		},
+		{
+			"address": "@reduck/garmin.com/list_cart_items",
+			"path": "scripts/garmin.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/garmin.com/list_cart_items",
+			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/garmin.com/remove_from_cart",
+			"path": "scripts/garmin.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/garmin.com/remove_from_cart",
+			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/garmin.com/search-products",
+			"path": "scripts/garmin.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/garmin.com/search-products",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/geizhals.de/search-products",
+			"path": "scripts/geizhals.de/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/geizhals.de/search-products",
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/gemini.google.com/ask",
 			"path": "scripts/gemini.google.com/ask.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gemini.google.com/ask",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/gemini.google.com/delete_chat",
 			"path": "scripts/gemini.google.com/delete_chat.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gemini.google.com/delete_chat",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/gemini.google.com/get_chat_messages",
 			"path": "scripts/gemini.google.com/get_chat_messages.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gemini.google.com/get_chat_messages",
-			"lastmod": "2026-11-05"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/gemini.google.com/list_chats",
 			"path": "scripts/gemini.google.com/list_chats.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gemini.google.com/list_chats",
-			"lastmod": "2026-11-04"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/gemini.google.com/search_chats",
 			"path": "scripts/gemini.google.com/search_chats.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gemini.google.com/search_chats",
-			"lastmod": "2026-11-06"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/gemini.google.com/whoami",
 			"path": "scripts/gemini.google.com/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gemini.google.com/whoami",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/gifi.fr/add_to_cart",
 			"path": "scripts/gifi.fr/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gifi.fr/add_to_cart",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/gifi.fr/get-product",
 			"path": "scripts/gifi.fr/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gifi.fr/get-product",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/gifi.fr/list_cart_items",
 			"path": "scripts/gifi.fr/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gifi.fr/list_cart_items",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/gifi.fr/remove_from_cart",
 			"path": "scripts/gifi.fr/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gifi.fr/remove_from_cart",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/gifi.fr/search-products",
 			"path": "scripts/gifi.fr/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gifi.fr/search-products",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/github.com/change_role",
 			"path": "scripts/github.com/change_role.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/change_role",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/github.com/create_issue",
 			"path": "scripts/github.com/create_issue.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/create_issue",
-			"lastmod": "2026-11-04"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/github.com/create_user",
 			"path": "scripts/github.com/create_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/create_user",
-			"lastmod": "2026-11-02"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/github.com/delete_user",
 			"path": "scripts/github.com/delete_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/delete_user",
-			"lastmod": "2026-11-02"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/github.com/download-invoice",
 			"path": "scripts/github.com/download-invoice.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/download-invoice",
-			"lastmod": "2026-09-29"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/github.com/get_current_user",
 			"path": "scripts/github.com/get_current_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/get_current_user",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/github.com/get_trending",
 			"path": "scripts/github.com/get_trending.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/get_trending",
-			"lastmod": "2026-10-28"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/github.com/list_issues",
 			"path": "scripts/github.com/list_issues.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/list_issues",
-			"lastmod": "2026-11-04"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/github.com/list_pull_requests",
 			"path": "scripts/github.com/list_pull_requests.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/list_pull_requests",
-			"lastmod": "2026-11-04"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/github.com/list_users_and_roles",
 			"path": "scripts/github.com/list_users_and_roles.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/list_users_and_roles",
-			"lastmod": "2026-10-23"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/github.com/list-invoices",
 			"path": "scripts/github.com/list-invoices.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/list-invoices",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/github.com/login_with_google",
 			"path": "scripts/github.com/login_with_google.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/login_with_google",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/github.com/whoami",
 			"path": "scripts/github.com/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/github.com/whoami",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/glassdoor.com/get_company",
 			"path": "scripts/glassdoor.com/get_company.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/glassdoor.com/get_company",
-			"lastmod": "2026-11-18"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/glassdoor.com/get_salaries",
 			"path": "scripts/glassdoor.com/get_salaries.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/glassdoor.com/get_salaries",
-			"lastmod": "2026-11-03"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/glassdoor.com/search_companies",
 			"path": "scripts/glassdoor.com/search_companies.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/glassdoor.com/search_companies",
-			"lastmod": "2026-11-18"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/glassdoor.com/search_jobs",
@@ -5807,193 +5855,235 @@
 			"address": "@reduck/google.com/admin_create_user",
 			"path": "scripts/google.com/admin_create_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/admin_create_user",
-			"lastmod": "2026-10-23"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/google.com/admin_delete_user",
 			"path": "scripts/google.com/admin_delete_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/admin_delete_user",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/google.com/ask_ai_mode",
 			"path": "scripts/google.com/ask_ai_mode.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/ask_ai_mode",
-			"lastmod": "2026-11-20"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/google.com/get_ai_overview",
 			"path": "scripts/google.com/get_ai_overview.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/get_ai_overview",
-			"lastmod": "2026-11-22"
+			"lastmod": "2026-12-03"
 		},
 		{
 			"address": "@reduck/google.com/get_current_user",
 			"path": "scripts/google.com/get_current_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/get_current_user",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/google.com/get_directions",
 			"path": "scripts/google.com/get_directions.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/get_directions",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/google.com/get_hotel_prices",
 			"path": "scripts/google.com/get_hotel_prices.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/get_hotel_prices",
-			"lastmod": "2026-11-29"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/google.com/get_place_reviews",
 			"path": "scripts/google.com/get_place_reviews.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/get_place_reviews",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/google.com/get_place",
 			"path": "scripts/google.com/get_place.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/get_place",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/google.com/get-offers",
+			"path": "scripts/google.com/get-offers.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/google.com/get-offers",
+			"lastmod": "2026-12-06"
 		},
 		{
 			"address": "@reduck/google.com/save_place",
 			"path": "scripts/google.com/save_place.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/save_place",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/google.com/search_flights",
 			"path": "scripts/google.com/search_flights.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/search_flights",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/google.com/search_hotels",
 			"path": "scripts/google.com/search_hotels.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/search_hotels",
-			"lastmod": "2026-11-29"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/google.com/search_places",
 			"path": "scripts/google.com/search_places.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/search_places",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/google.com/search_site",
 			"path": "scripts/google.com/search_site.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/search_site",
-			"lastmod": "2026-11-22"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/google.com/search_suggestions",
 			"path": "scripts/google.com/search_suggestions.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/search_suggestions",
-			"lastmod": "2026-11-10"
+			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/google.com/search-offers",
+			"path": "scripts/google.com/search-offers.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/google.com/search-offers",
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/google.com/unsave_place",
 			"path": "scripts/google.com/unsave_place.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/unsave_place",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/google.com/whoami",
 			"path": "scripts/google.com/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/whoami",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/greenhouse.io/get_company_jobs",
 			"path": "scripts/greenhouse.io/get_company_jobs.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/greenhouse.io/get_company_jobs",
-			"lastmod": "2026-11-03"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/grok.com/ask",
 			"path": "scripts/grok.com/ask.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/grok.com/ask",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/grok.com/delete_chat",
 			"path": "scripts/grok.com/delete_chat.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/grok.com/delete_chat",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/grok.com/get_chat_messages",
 			"path": "scripts/grok.com/get_chat_messages.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/grok.com/get_chat_messages",
-			"lastmod": "2026-11-19"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/grok.com/list_chats",
 			"path": "scripts/grok.com/list_chats.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/grok.com/list_chats",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/grok.com/login_with_google",
 			"path": "scripts/grok.com/login_with_google.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/grok.com/login_with_google",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/grok.com/whoami",
 			"path": "scripts/grok.com/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/grok.com/whoami",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/guide.michelin.com/search",
 			"path": "scripts/guide.michelin.com/search.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/guide.michelin.com/search",
-			"lastmod": "2026-11-02"
+			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/gymshark.com/add_to_cart",
+			"path": "scripts/gymshark.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/gymshark.com/add_to_cart",
+			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/gymshark.com/get-product",
+			"path": "scripts/gymshark.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/gymshark.com/get-product",
+			"lastmod": "2026-12-02"
+		},
+		{
+			"address": "@reduck/gymshark.com/list_cart_items",
+			"path": "scripts/gymshark.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/gymshark.com/list_cart_items",
+			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/gymshark.com/remove_from_cart",
+			"path": "scripts/gymshark.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/gymshark.com/remove_from_cart",
+			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/gymshark.com/search-products",
+			"path": "scripts/gymshark.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/gymshark.com/search-products",
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/hal.stationf.co/download_invoice_pdf",
 			"path": "scripts/hal.stationf.co/download_invoice_pdf.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hal.stationf.co/download_invoice_pdf",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hal.stationf.co/whoami",
 			"path": "scripts/hal.stationf.co/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hal.stationf.co/whoami",
-			"lastmod": "2026-11-10"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/harborfreight.com/add_to_cart",
 			"path": "scripts/harborfreight.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/harborfreight.com/add_to_cart",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/harborfreight.com/get-product",
 			"path": "scripts/harborfreight.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/harborfreight.com/get-product",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/harborfreight.com/list_cart_items",
 			"path": "scripts/harborfreight.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/harborfreight.com/list_cart_items",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/harborfreight.com/remove_from_cart",
 			"path": "scripts/harborfreight.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/harborfreight.com/remove_from_cart",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/harborfreight.com/search-products",
 			"path": "scripts/harborfreight.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/harborfreight.com/search-products",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/hellowork.com/search_jobs",
@@ -6005,307 +6095,379 @@
 			"address": "@reduck/hepsiburada.com/get-product-reviews",
 			"path": "scripts/hepsiburada.com/get-product-reviews.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hepsiburada.com/get-product-reviews",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/hepsiburada.com/get-product",
 			"path": "scripts/hepsiburada.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hepsiburada.com/get-product",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/himalayas.app/search_jobs",
 			"path": "scripts/himalayas.app/search_jobs.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/himalayas.app/search_jobs",
-			"lastmod": "2026-11-19"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/hm.com/add_to_cart",
 			"path": "scripts/hm.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hm.com/add_to_cart",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/hm.com/get-product",
 			"path": "scripts/hm.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hm.com/get-product",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/hm.com/list_cart_items",
 			"path": "scripts/hm.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hm.com/list_cart_items",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/hm.com/remove_from_cart",
 			"path": "scripts/hm.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hm.com/remove_from_cart",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/hm.com/search-products",
 			"path": "scripts/hm.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hm.com/search-products",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/hn.algolia.com/get_item",
 			"path": "scripts/hn.algolia.com/get_item.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hn.algolia.com/get_item",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hn.algolia.com/search",
 			"path": "scripts/hn.algolia.com/search.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hn.algolia.com/search",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hollandandbarrett.com/add_to_cart",
 			"path": "scripts/hollandandbarrett.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hollandandbarrett.com/add_to_cart",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hollandandbarrett.com/get-product",
 			"path": "scripts/hollandandbarrett.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hollandandbarrett.com/get-product",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/hollandandbarrett.com/list_cart_items",
 			"path": "scripts/hollandandbarrett.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hollandandbarrett.com/list_cart_items",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hollandandbarrett.com/remove_from_cart",
 			"path": "scripts/hollandandbarrett.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hollandandbarrett.com/remove_from_cart",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hollandandbarrett.com/search-products",
 			"path": "scripts/hollandandbarrett.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hollandandbarrett.com/search-products",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/homedepot.com/add_to_cart",
 			"path": "scripts/homedepot.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/homedepot.com/add_to_cart",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/homedepot.com/get-product",
 			"path": "scripts/homedepot.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/homedepot.com/get-product",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/homedepot.com/list_cart_items",
 			"path": "scripts/homedepot.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/homedepot.com/list_cart_items",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/homedepot.com/remove_from_cart",
 			"path": "scripts/homedepot.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/homedepot.com/remove_from_cart",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/homedepot.com/search-products",
 			"path": "scripts/homedepot.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/homedepot.com/search-products",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/hostinger.com/download_invoice",
 			"path": "scripts/hostinger.com/download_invoice.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hostinger.com/download_invoice",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hostinger.com/list_invoices",
 			"path": "scripts/hostinger.com/list_invoices.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hostinger.com/list_invoices",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hostinger.com/login_with_google",
 			"path": "scripts/hostinger.com/login_with_google.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hostinger.com/login_with_google",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hostinger.com/whoami",
 			"path": "scripts/hostinger.com/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hostinger.com/whoami",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/hotels.com/search_hotels",
 			"path": "scripts/hotels.com/search_hotels.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hotels.com/search_hotels",
-			"lastmod": "2026-11-29"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/hottopic.com/add_to_cart",
 			"path": "scripts/hottopic.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hottopic.com/add_to_cart",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hottopic.com/get-product",
 			"path": "scripts/hottopic.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hottopic.com/get-product",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/hottopic.com/list_cart_items",
 			"path": "scripts/hottopic.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hottopic.com/list_cart_items",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hottopic.com/remove_from_cart",
 			"path": "scripts/hottopic.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hottopic.com/remove_from_cart",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hottopic.com/search-products",
 			"path": "scripts/hottopic.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hottopic.com/search-products",
-			"lastmod": "2026-11-27"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/hotukdeals.com/get_deal",
 			"path": "scripts/hotukdeals.com/get_deal.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hotukdeals.com/get_deal",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hotukdeals.com/list_hot_deals",
 			"path": "scripts/hotukdeals.com/list_hot_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hotukdeals.com/list_hot_deals",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hotukdeals.com/search_deals",
 			"path": "scripts/hotukdeals.com/search_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hotukdeals.com/search_deals",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hp.com/add_to_cart",
 			"path": "scripts/hp.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hp.com/add_to_cart",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/hp.com/get-product",
 			"path": "scripts/hp.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hp.com/get-product",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/hp.com/list_cart_items",
 			"path": "scripts/hp.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hp.com/list_cart_items",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hp.com/remove_from_cart",
 			"path": "scripts/hp.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hp.com/remove_from_cart",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/hp.com/search-products",
 			"path": "scripts/hp.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hp.com/search-products",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/huggingface.co/get_repo",
 			"path": "scripts/huggingface.co/get_repo.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/huggingface.co/get_repo",
-			"lastmod": "2026-11-19"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/huggingface.co/list_invoices",
 			"path": "scripts/huggingface.co/list_invoices.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/huggingface.co/list_invoices",
-			"lastmod": "2026-10-29"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/huggingface.co/list_user_repos",
 			"path": "scripts/huggingface.co/list_user_repos.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/huggingface.co/list_user_repos",
-			"lastmod": "2026-11-04"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/huggingface.co/whoami",
 			"path": "scripts/huggingface.co/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/huggingface.co/whoami",
-			"lastmod": "2026-11-18"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/hunter.io/find_email",
 			"path": "scripts/hunter.io/find_email.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hunter.io/find_email",
-			"lastmod": "2026-11-23"
+			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/idealo.co.uk/get-deals",
+			"path": "scripts/idealo.co.uk/get-deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.co.uk/get-deals",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.co.uk/get-offers",
+			"path": "scripts/idealo.co.uk/get-offers.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.co.uk/get-offers",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.co.uk/search-offers",
+			"path": "scripts/idealo.co.uk/search-offers.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.co.uk/search-offers",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.de/get-deals",
+			"path": "scripts/idealo.de/get-deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.de/get-deals",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.de/get-offers",
+			"path": "scripts/idealo.de/get-offers.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.de/get-offers",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.de/get-price-history",
+			"path": "scripts/idealo.de/get-price-history.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.de/get-price-history",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.de/search-offers",
+			"path": "scripts/idealo.de/search-offers.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.de/search-offers",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.fr/get-deals",
+			"path": "scripts/idealo.fr/get-deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.fr/get-deals",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.fr/get-offers",
+			"path": "scripts/idealo.fr/get-offers.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.fr/get-offers",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.fr/get-price-history",
+			"path": "scripts/idealo.fr/get-price-history.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.fr/get-price-history",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.fr/search-offers",
+			"path": "scripts/idealo.fr/search-offers.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.fr/search-offers",
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/idealo.it/search-offers",
+			"path": "scripts/idealo.it/search-offers.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/idealo.it/search-offers",
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/ikea.com/add_to_cart",
 			"path": "scripts/ikea.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ikea.com/add_to_cart",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/ikea.com/get-product",
 			"path": "scripts/ikea.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ikea.com/get-product",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/ikea.com/list_cart_items",
 			"path": "scripts/ikea.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ikea.com/list_cart_items",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/ikea.com/remove_from_cart",
 			"path": "scripts/ikea.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ikea.com/remove_from_cart",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/ikea.com/search-products",
 			"path": "scripts/ikea.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ikea.com/search-products",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/imdb.com/get_title",
 			"path": "scripts/imdb.com/get_title.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/imdb.com/get_title",
-			"lastmod": "2026-10-21"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/imdb.com/search_titles",
 			"path": "scripts/imdb.com/search_titles.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/imdb.com/search_titles",
-			"lastmod": "2026-10-21"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/indeed.com/get_company_reviews",
 			"path": "scripts/indeed.com/get_company_reviews.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/indeed.com/get_company_reviews",
-			"lastmod": "2026-11-19"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/indeed.com/search_jobs",
@@ -6317,127 +6479,127 @@
 			"address": "@reduck/infogreffe.fr/get_company",
 			"path": "scripts/infogreffe.fr/get_company.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/infogreffe.fr/get_company",
-			"lastmod": "2026-11-03"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/instacart.com/add_to_cart",
 			"path": "scripts/instacart.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instacart.com/add_to_cart",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instacart.com/get-product-offers",
 			"path": "scripts/instacart.com/get-product-offers.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instacart.com/get-product-offers",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/instacart.com/get-product",
 			"path": "scripts/instacart.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instacart.com/get-product",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/instacart.com/list_cart_items",
 			"path": "scripts/instacart.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instacart.com/list_cart_items",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instacart.com/remove_from_cart",
 			"path": "scripts/instacart.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instacart.com/remove_from_cart",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instacart.com/search-products",
 			"path": "scripts/instacart.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instacart.com/search-products",
-			"lastmod": "2026-11-26"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/instagram.com/block_user",
 			"path": "scripts/instagram.com/block_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/block_user",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/create_post",
 			"path": "scripts/instagram.com/create_post.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/create_post",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/create_reel",
 			"path": "scripts/instagram.com/create_reel.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/create_reel",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/create_story",
 			"path": "scripts/instagram.com/create_story.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/create_story",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/delete_comment",
 			"path": "scripts/instagram.com/delete_comment.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/delete_comment",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/delete_post",
 			"path": "scripts/instagram.com/delete_post.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/delete_post",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/edit_own_profile",
 			"path": "scripts/instagram.com/edit_own_profile.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/edit_own_profile",
-			"lastmod": "2026-11-23"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/edit_post_caption",
 			"path": "scripts/instagram.com/edit_post_caption.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/edit_post_caption",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/follow_user",
 			"path": "scripts/instagram.com/follow_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/follow_user",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_comment_replies",
 			"path": "scripts/instagram.com/get_comment_replies.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_comment_replies",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_dm_attachment",
 			"path": "scripts/instagram.com/get_dm_attachment.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_dm_attachment",
-			"lastmod": "2026-10-14"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_dm_messages",
 			"path": "scripts/instagram.com/get_dm_messages.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_dm_messages",
-			"lastmod": "2026-11-23"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_dm_participants",
 			"path": "scripts/instagram.com/get_dm_participants.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_dm_participants",
-			"lastmod": "2026-10-14"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_feed",
 			"path": "scripts/instagram.com/get_feed.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_feed",
-			"lastmod": "2026-10-23"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_followers",
@@ -6449,55 +6611,55 @@
 			"address": "@reduck/instagram.com/get_following",
 			"path": "scripts/instagram.com/get_following.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_following",
-			"lastmod": "2026-11-11"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/instagram.com/get_hashtag_posts",
 			"path": "scripts/instagram.com/get_hashtag_posts.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_hashtag_posts",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/instagram.com/get_highlights",
 			"path": "scripts/instagram.com/get_highlights.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_highlights",
-			"lastmod": "2026-10-23"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_inbox",
 			"path": "scripts/instagram.com/get_inbox.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_inbox",
-			"lastmod": "2026-11-23"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_location_posts",
 			"path": "scripts/instagram.com/get_location_posts.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_location_posts",
-			"lastmod": "2026-09-18"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_own_profile",
 			"path": "scripts/instagram.com/get_own_profile.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_own_profile",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_post_comments",
 			"path": "scripts/instagram.com/get_post_comments.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_post_comments",
-			"lastmod": "2026-11-11"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/instagram.com/get_post_likers",
 			"path": "scripts/instagram.com/get_post_likers.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_post_likers",
-			"lastmod": "2026-10-29"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_post",
 			"path": "scripts/instagram.com/get_post.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_post",
-			"lastmod": "2026-11-11"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/instagram.com/get_profile",
@@ -6509,79 +6671,79 @@
 			"address": "@reduck/instagram.com/get_saved_posts",
 			"path": "scripts/instagram.com/get_saved_posts.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_saved_posts",
-			"lastmod": "2026-11-15"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_stories",
 			"path": "scripts/instagram.com/get_stories.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_stories",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_story_viewers",
 			"path": "scripts/instagram.com/get_story_viewers.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_story_viewers",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_tagged_posts",
 			"path": "scripts/instagram.com/get_tagged_posts.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_tagged_posts",
-			"lastmod": "2026-10-28"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/get_user_posts",
 			"path": "scripts/instagram.com/get_user_posts.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_user_posts",
-			"lastmod": "2026-11-11"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/instagram.com/get_user_reels",
 			"path": "scripts/instagram.com/get_user_reels.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_user_reels",
-			"lastmod": "2026-11-11"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/instagram.com/like_comment",
 			"path": "scripts/instagram.com/like_comment.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/like_comment",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/like_post",
 			"path": "scripts/instagram.com/like_post.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/like_post",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/mark_dm_read",
 			"path": "scripts/instagram.com/mark_dm_read.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/mark_dm_read",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/mute_dm_thread",
 			"path": "scripts/instagram.com/mute_dm_thread.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/mute_dm_thread",
-			"lastmod": "2026-11-02"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/instagram.com/mute_user",
 			"path": "scripts/instagram.com/mute_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/mute_user",
-			"lastmod": "2026-10-28"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/react_to_message",
 			"path": "scripts/instagram.com/react_to_message.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/react_to_message",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/remove_follower",
 			"path": "scripts/instagram.com/remove_follower.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/remove_follower",
-			"lastmod": "2026-10-06"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/instagram.com/reply_to_comment",

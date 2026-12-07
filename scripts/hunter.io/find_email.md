@@ -1,11 +1,15 @@
 # Find Email (Hunter)
 
-Automatically find Email (Hunter) on hunter.io. Looks up a person's professional email address at a company domain, via Hunter's public Email Finder tool.
+Automatically find Email (Hunter) on hunter.io. Find a person's professional email address at a company domain with Hunter.
 
 - Site: hunter.io
 - Address: `reduck/hunter.io/find_email`
-- Updated: 2026-11-23 (v16)
+- Updated: 2026-11-30 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get the email of a lead before you write to them. It uses Hunter's public Email Finder tool. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/hunter.io/find_email, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/hunter.io/find_email

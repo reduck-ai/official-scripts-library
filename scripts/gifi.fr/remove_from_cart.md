@@ -1,11 +1,15 @@
 # Remove from Gifi cart
 
-Automatically remove from Gifi cart on gifi.fr. Remove a product from the Gifi.fr guest cart of this browser by its product id or link, whatever its quantity, and return removed and the cart after: the unit count, the item subtotal in euros and each line with its product id, name, seller, quantity, unit price and line price. A product that is not in the cart gives removed false and the cart unchanged, not an error.
+Automatically remove from Gifi cart on gifi.fr. Remove a product from your Gifi.fr cart, whatever its quantity, and get the cart as it is after.
 
 - Site: gifi.fr
 - Address: `reduck/gifi.fr/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id or link. You get each line left with its name, seller, quantity and prices in euros, plus the subtotal. If the product is not in the cart, the cart does not change and the result says so. It removes the product from the cart of this browser. No account is needed.
 
 ## Run it
 

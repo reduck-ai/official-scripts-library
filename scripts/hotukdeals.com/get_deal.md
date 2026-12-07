@@ -1,11 +1,15 @@
 # Get hotukdeals deal
 
-Automatically get hotukdeals deal on hotukdeals.com. Read one deal or voucher posted on hotukdeals (the UK's deal community), from its link or id: title, type, temperature (the community vote), price and previous price in pounds sterling, discount, shipping, voucher code, merchant and the domain it links to, category path, the full description as text, every image, who posted it, comment count, dates, and whether it is expired or local. A deal that does not exist fails with an error that says so; an expired deal is returned with is_expired true.
+Automatically get hotukdeals deal on hotukdeals.com. Read one hotukdeals deal or voucher in full, with its price, voucher code, merchant and description.
 
 - Site: hotukdeals.com
 - Address: `reduck/hotukdeals.com/get_deal`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it after the list_hot_deals script to get the full text and all the images of a deal. You also get the community vote, the discount, the shipping, the poster and the dates. An expired deal is still returned and marked as expired. A deal that does not exist fails with an error. No account is needed.
 
 ## Run it
 

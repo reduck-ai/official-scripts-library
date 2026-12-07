@@ -1,11 +1,15 @@
 # Get Glassdoor company overview
 
-Automatically get Glassdoor company overview on glassdoor.com. Company overview by employerId: name, logo, rating, review count, CEO approval, % recommend, industry/size/revenue, awards. Anonymous.
+Automatically get Glassdoor company overview on glassdoor.com. Get a Glassdoor company overview: rating, review count, CEO approval, recommend rate, industry, size and awards.
 
 - Site: glassdoor.com
 - Address: `reduck/glassdoor.com/get_company`
-- Updated: 2026-11-18 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a company before a job application, a sale or a partnership. Give it the company's Glassdoor employer id. No account is needed.
 
 ## Run it
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/glassdoor.com/get_company, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/glassdoor.com/get_company

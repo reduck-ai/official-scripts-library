@@ -1,11 +1,15 @@
 # Get a Harbor Freight product
 
-Automatically get a Harbor Freight product on harborfreight.com. Read one Harbor Freight product by SKU or product page link: price, stock status, rating, images, brand, description and specifications.
+Automatically get a Harbor Freight product on harborfreight.com. Get the price, stock, rating and specifications of one Harbor Freight product.
 
 - Site: harborfreight.com
 - Address: `reduck/harborfreight.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a SKU or a product link. You also get the brand, images and description. Use it to check a price or compare tools. No account is needed.
 
 ## Run it
 

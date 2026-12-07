@@ -1,11 +1,15 @@
 # Remove a product from the HP cart
 
-Automatically remove a product from the HP cart on hp.com. Remove a line from the HP US store (hp.com/us-en/shop) cart of this browser, by its line id or by the product's HP part number (from List the items in the HP cart), and return the whole cart afterwards with removed true. A product that is not in the cart is not an error: nothing changes and removed is false. Works as a guest, with no account. Nothing is paid or ordered.
+Automatically remove a product from the HP cart on hp.com. Remove a product from your HP US store cart and get the cart back.
 
 - Site: hp.com
 - Address: `reduck/hp.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the line id or the HP part number from List the items in the HP cart. If the product is not in the cart, nothing changes and the answer says so. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

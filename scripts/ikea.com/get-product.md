@@ -1,11 +1,15 @@
 # Get IKEA France product
 
-Automatically get IKEA France product on ikea.com. Fetch one product of the IKEA France shop (ikea.com/fr/fr) by article number or product link. Returns its name, type, size, description, price in euros, rating, brand, color, categories, images, whether it can be bought online (or only in store, or is coming soon) and its variants such as other sizes or colors, each with its own article number and link. A link or number that is not an IKEA France product fails with an error that says so.
+Automatically get IKEA France product on ikea.com. Get one product of the IKEA France shop, with its price in euros, variants and whether you can buy it online.
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/get-product`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it an article number or a product link. Use it to check a price, compare sizes or colors, or see if an item is sold online or only in store. You get the name, description, price, rating, images, categories and each variant with its own article number and link. A link or number that is not an IKEA France product fails with a clear error. No account is needed.
 
 ## Run it
 

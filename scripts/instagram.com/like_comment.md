@@ -1,11 +1,15 @@
 # Like Instagram comment
 
-Automatically like Instagram comment on instagram.com. Like a specific comment on a post/reel. Needs the post shortcode and the comment id (from get_post_comments' id field). Locates the comment via its /c/<id>/ permalink, clicks its heart, and confirms the Like→Unlike flip. Fails loudly if already liked or the comment isn't found. Returns shortcode, comment_id, liked.
+Automatically like Instagram comment on instagram.com. Like a specific comment on an Instagram post or reel.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/like_comment`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's short code and the comment's id from get_post_comments. It likes the comment as you and checks that Instagram recorded the like. If the comment is already liked or is not found, the run fails and says so. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns liked, shortcode, comment_id, alreadyLiked.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/like_comment, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/like_comment

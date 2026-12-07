@@ -1,11 +1,15 @@
 # Get IMDb title details by IMDb ID
 
-Automatically get IMDb title details by IMDb ID on imdb.com. Opens an IMDb title page and returns its details: IMDb rating and vote count, Metascore, popularity rank, genres, runtime, certificate, release date and country, plot summary, countries of origin, poster and trailer, plus the top billed directors, writers and stars with their IMDb name IDs.
+Automatically get IMDb title details by IMDb ID on imdb.com. Get the details of an IMDb title: rating, votes, Metascore, genres, runtime and plot.
 
 - Site: imdb.com
 - Address: `reduck/imdb.com/get_title`
-- Updated: 2026-10-21 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the IMDb id of a film or show. You also get the release date, countries, poster, trailer, and the top directors, writers and stars with their IMDb ids. No account is needed.
 
 ## Run it
 
@@ -85,6 +89,6 @@ Ask an AI agent connected to Reduck to run reduck/imdb.com/get_title, or run it 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/imdb.com/get_title

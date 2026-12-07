@@ -1,11 +1,15 @@
 # Get Hepsiburada product
 
-Automatically get Hepsiburada product on hepsiburada.com. Fetch one Hepsiburada (hepsiburada.com) product by its id (the product_id of Search Hepsiburada products) or by its hepsiburada.com product link. Returns title, brand, brand_code, url, price, list_price, currency, rating, review_count, availability, seller (name, id, rating out of 10, rating count), category_path, image_url, images, specifications and variants (each with its product_id, name and options, for example its color). Prices are in Turkish lira from the offer the page shows first; list_price is the struck-through price. Text is in Turkish. Offers from other sellers are not included. An unknown id fails with an error that says so.
+Automatically get Hepsiburada product on hepsiburada.com. Get the details of one Hepsiburada product: price in Turkish lira, rating, seller, specifications and variants.
 
 - Site: hepsiburada.com
 - Address: `reduck/hepsiburada.com/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or link. The price is from the first offer the page shows; other sellers' offers are not included. Texts are in Turkish. An unknown product gives an error. No account is needed.
 
 ## Run it
 
@@ -22,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/hepsiburada.com/get-product
 ## Output
 
 - `url` (string, required)
-- `title` (string, required)
+- `name` (string, required)
 - `product_id` (string, required): The variant id (HBCV…) of the product the page shows.
 - `brand` (string | null, optional)
 - `price` (number | null, optional): Price in Turkish lira.
@@ -60,7 +64,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, brand, price, title, images, rating, seller, currency, variants, image_url, brand_code, list_price, product_id, availability, review_count, category_path, specifications, product_group_id.
+It returns url, name, brand, price, images, rating, seller, currency, variants, image_url, brand_code, list_price, product_id, availability, review_count, category_path, specifications, product_group_id.
 
 ### Do I need to be logged in to hepsiburada.com?
 

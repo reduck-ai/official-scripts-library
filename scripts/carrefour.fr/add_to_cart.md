@@ -4,7 +4,7 @@ Automatically add Carrefour product to cart on carrefour.fr. Add a Carrefour.fr 
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/add_to_cart`
-- Updated: 2026-11-30 (v1)
+- Updated: 2026-12-06 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

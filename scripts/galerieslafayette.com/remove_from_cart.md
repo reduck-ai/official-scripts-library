@@ -1,11 +1,15 @@
 # Remove from Galeries Lafayette cart
 
-Automatically remove from Galeries Lafayette cart on galerieslafayette.com. Remove one line from the galerieslafayette.com basket, after checking it is still the line you reviewed.
+Automatically remove from Galeries Lafayette cart on galerieslafayette.com. Remove one line from your Galeries Lafayette basket, only if it is still the line you reviewed.
 
 - Site: galerieslafayette.com
 - Address: `reduck/galerieslafayette.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a basket before you order. Before it removes the line, it checks that the line did not change since you read it. It removes the line from the basket of this browser. No account is needed.
 
 ## Run it
 

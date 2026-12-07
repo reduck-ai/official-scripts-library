@@ -1,11 +1,15 @@
 # Mute a followed Instagram account
 
-Automatically mute a followed Instagram account on instagram.com. Mute an Instagram account's posts and/or stories from your feed (requires following them). Instagram does not notify the muted account.
+Automatically mute a followed Instagram account on instagram.com. Mute the posts, the stories, or both, of an Instagram account you follow.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/mute_user`
-- Updated: 2026-10-28 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see less of an account in your feed without unfollowing it. Instagram does not tell the account that you muted it. It works only on accounts you follow. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns username, postsMuted, storiesMuted.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/mute_user, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/mute_user

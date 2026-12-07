@@ -1,11 +1,15 @@
 # List GitHub pull requests
 
-Automatically list GitHub pull requests on github.com. List the pull requests of a GitHub repository the signed-in account can see, as its Pull requests tab shows them, 25 per page: number, title, state (open, closed, merged or draft), author, dates, link and head commit, plus the total and how many are open and closed. Filter with GitHub's own search syntax (for example "is:open author:octocat review:required"). Works on private repositories the account can open.
+Automatically list GitHub pull requests on github.com. List the pull requests of a GitHub repository, with state, author, dates and link.
 
 - Site: github.com
 - Address: `reduck/github.com/list_pull_requests`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get 25 pull requests per page, with the total and how many are open and closed. You can filter with GitHub's own search syntax. It works on private repositories the account can open. It needs a browser signed in to GitHub.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns page, repo, query, total, openCount, totalPages, closedCount, pullReq
 
 ### Do I need to be logged in to github.com?
 
-Yes. It acts as you on github.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the github.com cookies saved by the Reduck extension.
+Yes. It acts as you on github.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for github.com.
 
 ### Does it change anything on github.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/github.com/list_pull_requests,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/github.com/list_pull_requests

@@ -1,11 +1,15 @@
 # Gemini whoami (signed-in account)
 
-Report which Google account this browser is signed in to Gemini as: the Google account id and email. When the browser is not signed in to Gemini, the run fails with a signed-out error that says to sign in, so it can be used to check a session before running other Gemini scripts.
+Check which Google account this browser uses for Gemini: account id and email.
 
 - Site: gemini.google.com
 - Address: `reduck/gemini.google.com/whoami`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Gemini scripts. If the browser is signed out, the run fails and asks you to sign in. It reads nothing else from the account.
 
 ## Run it
 
@@ -42,7 +46,7 @@ It returns email, userId, evidence, loggedIn.
 
 ### Do I need to be logged in to gemini.google.com?
 
-Yes. It acts as you on gemini.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the gemini.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on gemini.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for gemini.google.com.
 
 ### Does it change anything on gemini.google.com, or only read data?
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/gemini.google.com/whoami, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/gemini.google.com/whoami

@@ -1,11 +1,15 @@
 # Remove H&M product from cart
 
-Automatically remove H&M product from cart on hm.com. Remove a product from the guest cart of this browser in an H&M shop (France, United States or Germany, chosen with market), whatever its quantity, and return what is left: the item count, the items total after discounts, its currency and each line with its product id, variant id (offerId), name, seller, quantity, unit price and line price, plus removed. Pass a variant id to remove one size, or a product id or link to remove every size of that product. A product that is not in the cart gives removed false and the cart unchanged, not an error.
+Automatically remove H&M product from cart on hm.com. Remove a product from this browser's H&M cart and get what is left.
 
 - Site: hm.com
 - Address: `reduck/hm.com/remove_from_cart`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a guest cart in the French, US or German H&M shop. Give a variant id to remove one size, or a product id or link to remove every size. You get the item count, the total after discounts and each remaining line. A product that is not in the cart is reported as not removed, with no error. No account is needed.
 
 ## Run it
 

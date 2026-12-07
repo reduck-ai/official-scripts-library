@@ -1,11 +1,15 @@
 # Search IKEA France products
 
-Automatically search IKEA France products on ikea.com. Search the IKEA France shop (ikea.com/fr/fr, prices in euros) by free text, with the site's own sort order. Returns one page of 24 results: the total number of products, whether another page exists, and for each product its article number, name, type, size, link, price, rating, colors, number of other variants and whether it can be bought online. Stop paging when has_next_page is false. A search with no match returns an empty list. Pass the article number to Get IKEA France product.
+Automatically search IKEA France products on ikea.com. Search the IKEA France shop and get each product's price, size, rating, colors and online availability.
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/search-products`
-- Updated: 2026-11-28 (v4)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare furniture on ikea.com/fr. You get one page of 24 results, with the total count and whether there is another page. Each product has its article number, name, type, size, link, price in euros, rating, colors and number of variants. Pass the article number to the Get IKEA France product script for details. No account is needed.
 
 ## Run it
 

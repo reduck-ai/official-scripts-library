@@ -1,11 +1,15 @@
 # Search MICHELIN Guide restaurants
 
-Automatically search MICHELIN Guide restaurants on guide.michelin.com. Search the MICHELIN Guide for restaurants in a city, optionally filtered by distinction (1, 2 or 3 Stars, Bib Gourmand, or Plate). Type the city name as you would say it, for example "Lyon". Returns the total count and one page of restaurants with name, award, green star, cuisines, price, address, chef, map coordinates, link and image. Use page and hitsPerPage to see more results. Only reads the Guide.
+Automatically search MICHELIN Guide restaurants on guide.michelin.com. Find MICHELIN Guide restaurants in a city, with their award, cuisine, price and address.
 
 - Site: guide.michelin.com
 - Address: `reduck/guide.michelin.com/search`
-- Updated: 2026-11-02 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to plan a meal out, for example to find starred restaurants or a Bib Gourmand. You can filter by distinction. You get each restaurant's name, award, green star, cuisines, price, address, chef, map position, link and image, with the total count. It only reads the Guide. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/guide.michelin.com/search, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/guide.michelin.com/search

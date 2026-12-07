@@ -1,11 +1,15 @@
 # Remove a product from the Home Depot cart
 
-Automatically remove a product from the Home Depot cart on homedepot.com. Removes every line of one homedepot.com product (itemId or product link) from this browser's cart, whatever its quantity, and returns the cart after. A product that is not in the cart returns removed false and the unchanged cart.
+Automatically remove a product from the Home Depot cart on homedepot.com. Remove a product from your Home Depot cart and get the cart back.
 
 - Site: homedepot.com
 - Address: `reduck/homedepot.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It removes every line of the product, whatever its quantity. If the product is not in the cart, nothing changes and the answer says so. No account is needed.
 
 ## Run it
 

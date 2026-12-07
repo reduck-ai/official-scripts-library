@@ -1,11 +1,15 @@
 # List Galeries Lafayette cart items
 
-Automatically list Galeries Lafayette cart items on galerieslafayette.com. List the products in the galerieslafayette.com basket.
+Automatically list Galeries Lafayette cart items on galerieslafayette.com. Get the products in the galerieslafayette.com basket of your browser.
 
 - Site: galerieslafayette.com
 - Address: `reduck/galerieslafayette.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the basket before you change it or buy. It reads only. No account is needed.
 
 ## Run it
 

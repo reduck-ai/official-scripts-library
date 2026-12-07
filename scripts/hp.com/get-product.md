@@ -1,11 +1,15 @@
 # Get an HP product
 
-Automatically get an HP product on hp.com. Get one product of the HP US store (hp.com/us-en/shop) by its link or its HP part number: name, brand, price after instant savings, list price (MSRP), the savings text, currency, availability, product class (STO for a fixed model, CTO for a model you customize), GTIN, rating, review count, category path and images. An unknown part number or a link that HP answers with another page fails with an error that says so; find the product with Search HP products.
+Automatically get an HP product on hp.com. Get one product of the HP US store: price, list price, savings, availability, rating and images.
 
 - Site: hp.com
 - Address: `reduck/hp.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link or HP part number. You also get the product class, which tells if the model is fixed or customizable, and the category path. An unknown part number fails with an error. Use the search script to find a product first. No account is needed.
 
 ## Run it
 

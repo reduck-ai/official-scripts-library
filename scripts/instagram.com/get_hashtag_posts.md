@@ -1,11 +1,15 @@
 # Get Instagram hashtag posts
 
-Automatically get Instagram hashtag posts on instagram.com. Get the top posts Instagram shows for a hashtag: code, url, user, like and comment counts, caption, thumbnail, media type and posting time for each. This is the first page Instagram shows for the hashtag, not its full feed. Pass the tag without the leading #; capitals are fine. A hashtag nobody has used returns an empty post list. Instagram no longer shows how many posts carry a hashtag or whether it withholds some, so media_count and restricted are always null.
+Automatically get Instagram hashtag posts on instagram.com. Get the top posts Instagram shows for a hashtag, with likes, comments and captions.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_hashtag_posts`
-- Updated: 2026-11-24 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what is popular under a hashtag. You get each post's link, author, likes, comments, caption, image, media type and time. It gives only the first page Instagram shows, not the full feed, and not the number of posts for the hashtag. It needs a browser signed in to Instagram.
 
 ## Run it
 

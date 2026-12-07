@@ -1,11 +1,15 @@
 # Get Google Maps place details
 
-Automatically get Google Maps place details on google.com. Get one Google Maps place by its place id (from search_places or get_directions), its Maps link, or a query that names one place. Returns name, address, phone, website, Instagram link, main category and all categories, star rating, number of reviews, price range, the opening hours of the week as numbers in the place's own time zone, plus code, time zone and coordinates (the input of get_directions). A place id or link that Google Maps does not know fails with a clear error. A query that Maps answers with a list of places fails and asks for search_places, rather than picking one of them. Fields a place does not show (phone, website, Instagram, rating, hours and others) are null.
+Automatically get Google Maps place details on google.com. Get one Google Maps place: address, phone, website, rating, opening hours and coordinates.
 
 - Site: google.com
 - Address: `reduck/google.com/get_place`
-- Updated: 2026-11-28 (v12)
+- Updated: 2026-11-30 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a place id, a Maps link or a search that names one place. Use it to complete a list of businesses with their contact details and hours. Fields a place does not show come back empty. No account is needed.
 
 ## Run it
 

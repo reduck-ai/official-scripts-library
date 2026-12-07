@@ -1,11 +1,15 @@
 # Delete Instagram comment
 
-Automatically delete Instagram comment on instagram.com. Delete one of your own comments on an Instagram post or reel by its shortcode and comment id. Opens the comment's own permalink, drives its options menu then Delete, and reloads that permalink to prove it is really gone before reporting success. Fails clearly when the comment isn't available (already deleted, wrong id/shortcode) and when its options menu has no Delete entry (a comment that isn't yours).
+Automatically delete Instagram comment on instagram.com. Delete one of your own comments on an Instagram post or reel.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/delete_comment`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's shortcode and the comment's id. It deletes the comment as you, then reloads the comment's page to make sure it is really gone. It fails clearly if the comment is not there or is not yours. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns shortcode, comment_id, did_delete, verified_gone.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/delete_comment, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/delete_comment

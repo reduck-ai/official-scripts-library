@@ -1,11 +1,15 @@
 # Search Hot Topic products
 
-Automatically search Hot Topic products on hottopic.com. Search Hot Topic (hottopic.com, US) products by keywords, 20 a page: id, name, link, price shown and price before the discount in US dollars, whether the price is a starting price, promotion labels and image of each, plus the total count and the number of pages. A search with no match gives an empty list and a zero total, and a page past the last one gives an empty list. When Hot Topic sends the keywords to another page instead of results, redirected_to gives that page.
+Automatically search Hot Topic products on hottopic.com. Search Hot Topic products by keywords and get their names, links, prices and promotions, 20 per page.
 
 - Site: hottopic.com
 - Address: `reduck/hottopic.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare prices or follow discounts on hottopic.com, the US store. Each product has its price, the price before discount and its promotion labels. Sometimes Hot Topic sends a search to another page instead of results, and the answer gives that page. No account is needed.
 
 ## Run it
 
@@ -23,10 +27,10 @@ npx @reduck-ai/cli@latest run --script reduck/hottopic.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `pages` (integer | null, required): Number of result pages.
 - `query` (string, required)
 - `total` (integer | null, required): Number of products that match, on all pages.
-- `products` (array, required)
 - `redirected_to` (string | null, required): The page Hot Topic sent these keywords to, when it is not a search results page.
 
 ## FAQ
@@ -49,7 +53,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, pages, query, total, products, redirected_to.
+It returns page, items, pages, query, total, redirected_to.
 
 ### Do I need to be logged in to hottopic.com?
 

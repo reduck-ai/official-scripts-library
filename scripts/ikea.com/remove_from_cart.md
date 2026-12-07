@@ -1,11 +1,15 @@
 # Remove from IKEA France cart
 
-Automatically remove from IKEA France cart on ikea.com. Remove a product from the IKEA France (ikea.com/fr/fr) cart of this browser by its article number, whatever its quantity, and return what is left in the cart: each line with its article number, name, quantity, unit price and line price in euros, plus the item count and total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Other lines are never touched.
+Automatically remove from IKEA France cart on ikea.com. Remove a product from the IKEA France cart and see what is left, with prices in euros.
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the article number. It removes that product from the cart of this browser, whatever its quantity, and never touches other lines. A product that is not in the cart is reported as not removed. No account is needed.
 
 ## Run it
 

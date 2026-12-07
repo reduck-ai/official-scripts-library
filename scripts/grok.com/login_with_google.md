@@ -1,11 +1,15 @@
 # Grok login (Google SSO)
 
-Log into Grok with Continue with Google, handling the Google account chooser and consent screen. Returns straight away if you are already signed in, and reports the Grok account email. Stops with a clear message instead of signing up if the Google account has no Grok account yet. Optionally pass which Google account to use. Needs a browser already signed in to Google.
+Sign in to Grok with your Google account and get the email of the Grok account.
 
 - Site: grok.com
 - Address: `reduck/grok.com/login_with_google`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Grok scripts when the browser is signed out. It goes through the Google account chooser and consent screen, and you can name the Google account to use. If the Google account has no Grok account yet, it stops and does not sign up. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/grok.com/login_with_google, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/grok.com/login_with_google

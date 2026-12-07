@@ -1,11 +1,15 @@
 # List hotukdeals hot deals
 
-Automatically list hotukdeals hot deals on hotukdeals.com. List the deals on the hot tab of hotukdeals (the UK's deal community), one page of 30 at a time, in the order the site shows them. Each deal has its id, link, title, type (deal or voucher), temperature (the community vote), price and previous price in pounds sterling, discount, shipping, voucher code, merchant, category, image, who posted it, comment count, dates, and whether it is expired or local. Pass the id or link to Get hotukdeals deal for the full description. A page past the last one returns an empty list.
+Automatically list hotukdeals hot deals on hotukdeals.com. Get the deals on the hot tab of hotukdeals, 30 at a time, with price, discount, merchant and community vote.
 
 - Site: hotukdeals.com
 - Address: `reduck/hotukdeals.com/list_hot_deals`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the most popular deals in the UK. Each deal has its title, type, price in pounds, voucher code, merchant, category, poster and comment count. To read the full description of a deal, use the get_deal script. A page after the last one gives an empty list. No account is needed.
 
 ## Run it
 

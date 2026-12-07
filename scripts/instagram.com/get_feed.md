@@ -1,11 +1,15 @@
 # Get Instagram home feed
 
-Automatically get Instagram home feed on instagram.com. Fetch the posts from your Instagram home (For You) feed.
+Automatically get Instagram home feed on instagram.com. Get the posts from your Instagram home feed.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_feed`
-- Updated: 2026-10-23 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what Instagram shows you on your home (For You) feed. The posts are the ones Instagram picks for your account. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns posts.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_feed, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_feed

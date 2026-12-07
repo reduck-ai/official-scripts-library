@@ -1,11 +1,15 @@
 # Create a Google Workspace user (Admin console)
 
-Automatically create a Google Workspace user (Admin console) on google.com. Creates a new user in the Google Admin console (Workspace) under the domain of the given admin account: fills first/last name, primary email local-part, optional secondary (personal) email, submits with an auto-generated 16-char password, and optionally sends the native "set your password" login-instructions email to the secondary address. Returns the created email and generated password. The admin account must already be signed in to this browser, with a session recent enough that Google does not ask to confirm the password again — when it does, the script stops before touching anything and tells you to sign in once by hand.
+Automatically create a Google Workspace user (Admin console) on google.com. Create a new Google Workspace user in the Admin console and get the email and password.
 
 - Site: google.com
 - Address: `reduck/google.com/admin_create_user`
-- Updated: 2026-10-23 (v13)
+- Updated: 2026-12-01 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to onboard a new person on your Workspace domain. It fills the name and email, sets a generated password, and can send the sign-in instructions to a personal email. You get the new email and its password. It needs a browser signed in to the Google Admin console with a recent session; if Google asks for the password again, it stops before it changes anything.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns email, password, loginInstructionsSent.
 
 ### Do I need to be logged in to google.com?
 
-Yes. It acts as you on google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the google.com cookies saved by the Reduck extension.
+Yes. It acts as you on google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for google.com.
 
 ### Does it change anything on google.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/google.com/admin_create_user, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/google.com/admin_create_user

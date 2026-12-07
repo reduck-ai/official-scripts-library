@@ -1,11 +1,15 @@
 # Search Instacart store products
 
-Automatically search Instacart store products on instacart.com. Search one store on Instacart.com (by its store slug, such as "wegmans" or "costco") for a free-text query, 40 results a page, at the delivery area Instacart has for this browser. Returns the total result count, the store's shop id and the postal code used, and for each product its item id, product id, link, name, brand, size, price in US dollars, regular price when on sale, unit price text, stock level and image. A query with no match, or a page past the last, returns an empty list.
+Automatically search Instacart store products on instacart.com. Search one store on Instacart and get 40 products a page with price in US dollars, size and stock level.
 
 - Site: instacart.com
 - Address: `reduck/instacart.com/search-products`
-- Updated: 2026-11-26 (v2)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare grocery prices in one store, such as wegmans or costco. Give the store's name as in its Instacart link. Results are for the delivery area Instacart has for this browser, and the answer gives the postal code used. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 

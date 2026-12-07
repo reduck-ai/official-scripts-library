@@ -1,11 +1,15 @@
 # Add a product to the HP cart
 
-Automatically add a product to the HP cart on hp.com. Add a fixed HP model (product class STO) of the HP US store (hp.com/us-en/shop) to the cart of this browser, by its link or HP part number, with a quantity from 1 to 10, and return the whole cart afterwards: each line with its line id, product id (the HP part number), offer id (always null), name, seller (always HP), quantity, unit price and line price in US dollars, plus the item count and the products total before tax and shipping. Works as a guest, with no account: lines already in the cart stay and are listed too. Nothing is paid or ordered. A customizable model (CTO), an out of stock product, an unknown part number and a link that is not an HP product page fail with an error that says so.
+Automatically add a product to the HP cart on hp.com. Add an HP model from the HP US store to this browser's cart, and get the full cart back.
 
 - Site: hp.com
 - Address: `reduck/hp.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link or HP part number and a quantity from 1 to 10. It works only for fixed models, not models you customize. You get each line with its price in US dollars and the total before tax and shipping. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Add a product to the Hot Topic cart
 
-Automatically add a product to the Hot Topic cart on hottopic.com. Add a Hot Topic (hottopic.com, US) product to the shopping bag of this browser, for shipping, and return the bag as the site holds it afterwards. Give the product id or link and, for a product that comes in sizes or colors, the offerId of one of them (both from Get Hot Topic product), with a quantity from 1 to 5. Returns the product id, offer id, name, whether the line is now in the bag, and the bag: the number of units, the estimated subtotal before shipping and tax, and each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars. Works as a guest, with no account: lines already in the bag stay and are listed too. Nothing is paid or ordered. An unknown product, an offer of another product, a missing offerId, an offer that cannot be shipped now, or a quantity above the limit of the product fails with a message that says so, and adds nothing.
+Automatically add a product to the Hot Topic cart on hottopic.com. Add a Hot Topic US product to the bag and get the bag after.
 
 - Site: hottopic.com
 - Address: `reduck/hottopic.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product and, for sizes or colors, the offer id from Get Hot Topic product, with a quantity from 1 to 5. You get each line, the number of units and the subtotal in US dollars. It adds the product to the bag for shipping. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

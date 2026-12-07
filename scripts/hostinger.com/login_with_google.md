@@ -1,11 +1,15 @@
 # Hostinger login (Google SSO)
 
-Log into Hostinger via Google sign-in and land on hPanel, returning the signed-in account read back from Hostinger itself rather than echoed from the request. If the browser already has a Hostinger session it returns straight away. Asking for an account other than the live session is refused by name instead of attempted, because Hostinger will not show its sign-in form while any session is open — sign out of hPanel first to switch accounts. Needs the extension-paired browser, not a managed/cloud one.
+Sign in to Hostinger with Google, open hPanel and get the account that is signed in.
 
 - Site: hostinger.com
 - Address: `reduck/hostinger.com/login_with_google`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Hostinger scripts. The account comes from Hostinger itself, so you know which one is open. If the browser already has a Hostinger session, it returns at once. A request for another account than the open session is refused: sign out of hPanel first to switch. It needs your own browser through the Reduck extension, not a cloud browser.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns url, account, loggedIn.
 
 ### Do I need to be logged in to hostinger.com?
 
-Yes. It acts as you on hostinger.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the hostinger.com cookies saved by the Reduck extension.
+Yes. It acts as you on hostinger.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for hostinger.com.
 
 ### Does it change anything on hostinger.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/hostinger.com/login_with_googl
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/hostinger.com/login_with_google

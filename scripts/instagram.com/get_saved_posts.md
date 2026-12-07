@@ -1,11 +1,15 @@
 # List the signed-in account's saved Instagram posts
 
-Automatically list the signed-in account's saved Instagram posts on instagram.com. List the posts the signed-in Instagram account has saved (bookmarked), from the "All posts" saved collection. Returns each post's short code and link, owner username, caption text, like count, and taken-at timestamp, plus whether more saved posts exist. An account with nothing saved returns an empty list. Only you can see what you've saved: this is your own private list.
+Automatically list the signed-in account's saved Instagram posts on instagram.com. List the Instagram posts you saved, with owner, caption, like count and date.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_saved_posts`
-- Updated: 2026-11-15 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review or export your saved posts. It reads the All posts collection. The answer tells you if more saved posts exist. An account with nothing saved gives an empty list. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, posts, moreAvailable.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_saved_posts,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_saved_posts

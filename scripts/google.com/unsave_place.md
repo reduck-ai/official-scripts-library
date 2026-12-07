@@ -1,11 +1,15 @@
 # Remove a place from a Google Maps list
 
-Automatically remove a place from a Google Maps list on google.com. Remove one Google Maps place from one of your saved lists, such as Favorites, Want to go or a list you made. Give the place by its place id (from search_places or get_place) or by a query that names one place, and the list by its name. When several Google accounts are signed in on the browser, choose one by its index from mail.google.com/list_accounts; the default is the browser's first account. Returns the place's name, the email of the account it was removed for, and whether it was removed now or was not in that list, so running it twice changes nothing. The place stays in the account's other lists. A query that Maps answers with a list of places fails and asks for search_places. A list name the account does not have fails and names the lists it has. This undoes save_place.
+Automatically remove a place from a Google Maps list on google.com. Remove a place from one of your saved Google Maps lists.
 
 - Site: google.com
 - Address: `reduck/google.com/unsave_place`
-- Updated: 2026-10-22 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the place by its id or by a query that names one place, and the list by its name, such as Favorites. The place stays in your other lists, and running it again changes nothing. If the list does not exist, the run names the lists you have. It changes the list as you. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns list, name, status, account.
 
 ### Do I need to be logged in to google.com?
 
-Yes. It acts as you on google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the google.com cookies saved by the Reduck extension.
+Yes. It acts as you on google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for google.com.
 
 ### Does it change anything on google.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/google.com/unsave_place, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/google.com/unsave_place

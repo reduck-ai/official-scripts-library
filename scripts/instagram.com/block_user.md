@@ -1,11 +1,15 @@
 # Block Instagram user
 
-Automatically block Instagram user on instagram.com. Block an Instagram user from their profile. Fails loudly if the profile doesn't render a Block option (e.g. already blocked). Returns username, user_id, and blocking.
+Automatically block Instagram user on instagram.com. Block an Instagram user from their profile.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/block_user`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to stop an account from contacting you or seeing your content. It blocks the user as you and returns the username and user id. It fails if the profile shows no Block option, for example if the user is already blocked. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns user_id, blocking, username.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/block_user, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/block_user

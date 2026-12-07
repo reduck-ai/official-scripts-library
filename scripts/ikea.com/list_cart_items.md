@@ -1,11 +1,15 @@
 # List IKEA France cart items
 
-Automatically list IKEA France cart items on ikea.com. List the items in the IKEA France (ikea.com/fr/fr) cart of this browser, as the site holds it: for each line its article number, name, quantity, unit price and line price in euros, plus the number of items and the cart total. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list IKEA France cart items on ikea.com. List the items in this browser's IKEA France cart, with prices in euros and the cart total.
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a cart before you order. Each line gives the article number, name, quantity, unit price and line price. The cart is the guest cart of the browser, so no account is needed. An empty cart returns an empty list.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Hugging Face — list a user's or org's repos
 
-Automatically list a user's or org's repos on huggingface.co. List the models, datasets and Spaces of a Hugging Face user or organization (e.g. "google", or the username from huggingface.co/whoami): each repo's type, id, URL, likes, downloads, private flag, pipeline tag (models), SDK (Spaces) and last-modified date, most downloaded / liked first. Pick which types to list and how many per type. Public repos need no sign-in; when signed in, the account's own private repos are included. An author with no repos returns an empty list.
+Automatically list a user's or org's repos on huggingface.co. List the models, datasets and Spaces of a Hugging Face user or organization, with likes and downloads.
 
 - Site: huggingface.co
 - Address: `reduck/huggingface.co/list_user_repos`
-- Updated: 2026-11-04 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what an author publishes on Hugging Face. Each repo has its type, link, likes, downloads and last change date, most downloaded or liked first. You choose which types to list and how many. Public repos need no account; when signed in, your own private repos are included.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/huggingface.co/list_user_repos
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/huggingface.co/list_user_repos

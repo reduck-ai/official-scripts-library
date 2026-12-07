@@ -1,11 +1,15 @@
 # Search Glassdoor companies
 
-Automatically search Glassdoor companies on glassdoor.com. Search Glassdoor employers by name. Returns about 10 matches as {employerId, name, shortName, logo, website}, in Glassdoor's own suggestion order; near-name matches are included and an exact match may not be first. logo, website and shortName may be null. Returns [] when nothing matches. No sign-in needed.
+Automatically search Glassdoor companies on glassdoor.com. Search Glassdoor companies by name and get each match's id, name, logo and website.
 
 - Site: glassdoor.com
 - Address: `reduck/glassdoor.com/search_companies`
-- Updated: 2026-11-18 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the Glassdoor id of a company before you read its salaries or reviews. It returns about 10 matches in Glassdoor's own order, so an exact match may not be first. Some logos and websites can be missing. No account is needed.
 
 ## Run it
 
@@ -51,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/glassdoor.com/search_companies
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/glassdoor.com/search_companies

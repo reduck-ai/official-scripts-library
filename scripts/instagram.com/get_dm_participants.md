@@ -1,11 +1,15 @@
 # Get Instagram DM participants
 
-Automatically get Instagram DM participants on instagram.com. List the participants of an Instagram DM thread by thread_id (from get_inbox) — mainly useful for group DMs. Returns each participant's username, full name, profile picture and whether they are the viewer or a group admin.
+Automatically get Instagram DM participants on instagram.com. List the people in an Instagram direct message thread, with username, full name and photo.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_dm_participants`
-- Updated: 2026-10-14 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the thread id from the get_inbox script. It is most useful for group messages: you also see who is a group admin. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns count, isGroup, threadId, threadTitle, participants.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_dm_participa
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_dm_participants

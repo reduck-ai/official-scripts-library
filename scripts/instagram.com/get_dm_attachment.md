@@ -1,11 +1,15 @@
 # Get Instagram DM attachment
 
-Automatically get Instagram DM attachment on instagram.com. Download the media attached to an Instagram DM message (photo, video, GIF, shared post preview) by thread_id plus message id (from get_dm_messages), among the thread's 20 most recent messages. Returns filename, mimeType, size and the bytes as base64, plus the direct media URL. Omit the message id to take the most recent media in the thread. base64 is null when the media exceeds maxBytes, and for GIFs, whose server does not let the page read them: mediaUrl is still returned.
+Automatically get Instagram DM attachment on instagram.com. Download the photo, video or GIF attached to an Instagram direct message.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_dm_attachment`
-- Updated: 2026-10-14 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it after the get_dm_messages script, with the conversation and the message. If you give no message, it takes the most recent media in the conversation. It looks only at the 20 most recent messages. You get the file and its direct link, but for a GIF or a very large file you get only the link. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns size, base64, filename, itemType, mediaUrl, mimeType, threadId, messa
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_dm_attachmen
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_dm_attachment

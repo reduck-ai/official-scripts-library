@@ -1,11 +1,15 @@
 # Get GameStop product
 
-Automatically get GameStop product on gamestop.com. Read a GameStop product by id or link: price, availability, condition, platform, rating, images and the variant ids of its other conditions.
+Automatically get GameStop product on gamestop.com. Read a GameStop product: price, availability, condition, platform, rating and images.
 
 - Site: gamestop.com
 - Address: `reduck/gamestop.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or link. Use it to check a game or console price and stock before you buy. It also gives the ids of the same product in its other conditions. No account is needed.
 
 ## Run it
 

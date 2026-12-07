@@ -1,11 +1,15 @@
 # Get own Instagram profile
 
-Automatically get own Instagram profile on instagram.com. Read the logged-in Instagram account's own profile: handle, display name, bio, follower / following / post counts, profile picture and whether the account is private, verified or a business account.
+Automatically get own Instagram profile on instagram.com. Read your own Instagram profile: handle, name, bio, follower, following and post counts.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_own_profile`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check which account the browser uses, or to track your follower count. It also says if the account is private, verified or a business account. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_own_profile,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_own_profile

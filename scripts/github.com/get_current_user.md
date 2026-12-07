@@ -1,11 +1,15 @@
 # Get current GitHub user
 
-Automatically get current GitHub user on github.com. Report which GitHub account this browser is signed in as: the login, display name and avatar URL. When the browser is signed out of GitHub, the run fails with a signed-out error asking you to sign in to github.com.
+Automatically get current GitHub user on github.com. Check which GitHub account this browser is signed in to: login, display name and avatar.
 
 - Site: github.com
 - Address: `reduck/github.com/get_current_user`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other GitHub scripts. If the browser is signed out, the run fails and asks you to sign in to github.com. It needs a browser signed in to GitHub.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns name, login, loggedIn, avatarUrl.
 
 ### Do I need to be logged in to github.com?
 
-Yes. It acts as you on github.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the github.com cookies saved by the Reduck extension.
+Yes. It acts as you on github.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for github.com.
 
 ### Does it change anything on github.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/github.com/get_current_user, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/github.com/get_current_user

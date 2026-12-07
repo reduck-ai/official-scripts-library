@@ -1,11 +1,15 @@
 # Get Google Hotels prices for a hotel
 
-Automatically get Google Hotels prices for a hotel on google.com. Get one hotel's page on Google Hotels for a stay, by its Google Hotels id (the entityId that google.com/search_hotels returns): a fixed check-in date or a number of days after today (for checks that run on a schedule), the nights, the adults, the children's ages and the price currency. Returns the hotel's name, type and hotel class, address, phone, website, coordinates, guest rating and review count, description, check-in and check-out times, photos and Google place id, and every offer Google lists for the stay, in its order: the booking site, whether it is the hotel's own site, the price per night and for the whole stay, the notes Google shows on the offer, and the link that opens the offer. Google gives prices before taxes and fees, beside the prices with them, to a browser in some countries (such as the US), and only the prices with them in others (such as the EU countries): a price it does not give is null. A stay with no offer returns an empty list. An id that Google Hotels does not know, dates that it does not take (in the past, or more than about 11 months ahead) and a currency it does not show fail with a message that names the problem. Pass placeId to google.com/get_place for opening hours, or to google.com/get_place_reviews for reviews.
+Automatically get Google Hotels prices for a hotel on google.com. Get every booking offer Google Hotels lists for one hotel and stay, with the price per night and for the full stay.
 
 - Site: google.com
 - Address: `reduck/google.com/get_hotel_prices`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare booking sites or to watch a hotel's price on a schedule. Give it the hotel's id from google.com/search_hotels, the dates, the guests and the currency. In some countries Google gives prices before taxes and fees, in others only with them; a price it does not give is empty. Dates in the past or more than about 11 months ahead fail. No account is needed.
 
 ## Run it
 

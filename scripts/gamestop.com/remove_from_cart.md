@@ -1,11 +1,15 @@
 # Remove from GameStop cart
 
-Automatically remove from GameStop cart on gamestop.com. Remove a product from the GameStop cart of the browser, whatever its quantity, and return the cart. A product that is not in the cart leaves it unchanged.
+Automatically remove from GameStop cart on gamestop.com. Remove a product from the GameStop cart and see the cart after.
 
 - Site: gamestop.com
 - Address: `reduck/gamestop.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a cart before you check out. It removes the product whatever its quantity. A product that is not in the cart leaves the cart unchanged. No account is needed.
 
 ## Run it
 

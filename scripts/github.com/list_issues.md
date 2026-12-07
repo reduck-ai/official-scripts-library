@@ -1,11 +1,15 @@
 # List GitHub issues
 
-Automatically list GitHub issues on github.com. List the issues of a GitHub repository the signed-in account can see, as the repository's Issues tab shows them, 25 per page: number, title, state, author, dates and link, plus the total and the number of pages. Filter with GitHub's own search syntax (for example "is:open label:bug assignee:octocat"). Works on private repositories the account can open.
+Automatically list GitHub issues on github.com. Get the issues of a GitHub repository, 25 per page, with number, title, state, author and dates.
 
 - Site: github.com
 - Address: `reduck/github.com/list_issues`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the bugs or tasks of a project. You can filter with GitHub's own search words, for example open issues with one label. It works on private repositories that your account can open. It needs a browser signed in to GitHub.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns page, repo, query, total, issues, totalPages.
 
 ### Do I need to be logged in to github.com?
 
-Yes. It acts as you on github.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the github.com cookies saved by the Reduck extension.
+Yes. It acts as you on github.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for github.com.
 
 ### Does it change anything on github.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/github.com/list_issues, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/github.com/list_issues

@@ -1,11 +1,15 @@
 # Get Galeries Lafayette product
 
-Automatically get Galeries Lafayette product on galerieslafayette.com. Read one galerieslafayette.com product by its link or code, with its sizes and colours.
+Automatically get Galeries Lafayette product on galerieslafayette.com. Get the details of one Galeries Lafayette product, with its sizes and colours.
 
 - Site: galerieslafayette.com
 - Address: `reduck/galerieslafayette.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product before you buy or to compare it with other stores. Give it the product's link or code. It reads one product per run. No account is needed.
 
 ## Run it
 
@@ -29,9 +33,9 @@ npx @reduck-ai/cli@latest run --script reduck/galerieslafayette.com/get-product
 - `variants` (array, required): Buyable sizes of this colour (or the colour itself when it has no sizes)
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
+- `images` (array, optional)
 - `seller` (string | null, optional)
 - `categories` (array, optional)
-- `image_urls` (array, optional)
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
 - `marketplace` (boolean, optional)
@@ -58,7 +62,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, seller, currency, variants, categories, image_urls, list_price, description, marketplace, offers_count, discount_percent.
+It returns id, url, name, brand, color, price, images, seller, currency, variants, categories, list_price, description, marketplace, offers_count, discount_percent.
 
 ### Do I need to be logged in to galerieslafayette.com?
 

@@ -1,11 +1,15 @@
 # Get Indeed company reviews
 
-Automatically get Indeed company reviews on indeed.com. Get one page (20) of Indeed employee reviews for a company by its Indeed company slug (e.g. "Google", as in indeed.com/cmp/<slug>), with the company name, overall rating, total review count and the detailed category ratings (work-life balance, compensation and benefits, job security and advancement, management, culture). Each review has its id, link, title, text, rating, job title, location, current-employee flag and date. Fails when Indeed has no page for the slug, when the page is past the last one, or when Indeed shows its verification page instead of the reviews. Anonymous, read-only.
+Automatically get Indeed company reviews on indeed.com. Get one page of 20 Indeed employee reviews for a company, with its overall and category ratings.
 
 - Site: indeed.com
 - Address: `reduck/indeed.com/get_company_reviews`
-- Updated: 2026-11-19 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to learn what employees say about a company before you apply or partner with it. You get ratings for work-life balance, pay and benefits, job security, management and culture. Each review has its title, text, rating, job title, location and date. It fails when Indeed has no page for the company. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/indeed.com/get_company_reviews
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/indeed.com/get_company_reviews

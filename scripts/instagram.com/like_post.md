@@ -1,11 +1,15 @@
 # Like Instagram post
 
-Automatically like Instagram post on instagram.com. Like an Instagram post or reel by shortcode. Clicks the action-bar heart and confirms the Like→Unlike flip (server-driven). Fails loudly if the post is already liked (no Like button) or unavailable. Returns shortcode and liked.
+Automatically like Instagram post on instagram.com. Like an Instagram post or reel from its shortcode.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/like_post`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+It likes the post as you and checks that the like is saved. It fails if you already liked the post or if the post is not available. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns liked, shortcode, alreadyLiked.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/like_post, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/like_post

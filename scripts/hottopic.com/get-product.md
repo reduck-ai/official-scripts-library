@@ -1,11 +1,15 @@
 # Get Hot Topic product
 
-Automatically get Hot Topic product on hottopic.com. Get one Hot Topic (hottopic.com, US) product from its id or its product page link, also the id or link of one of its sizes: product id, link, name, brand, license (the franchise the page names), rating out of 5, price shown and price before the discount in US dollars, whether the price is a starting price, description, category path and images, and every offer (one size or color, or the product itself when it has none) with its offerId, color, size, price in the product data and availability as the site states it (for example InStock, OnlineOnly, PreOrder, OutOfStock). For a product with sizes, the price of an offer is the price before the promotions the cart applies. Pass offerId and the product id to Add a product to the Hot Topic cart. An id or link that Hot Topic does not know fails with a message that says so.
+Automatically get Hot Topic product on hottopic.com. Get the details of one Hot Topic product: price, discount, license and every size or color with availability.
 
 - Site: hottopic.com
 - Address: `reduck/hottopic.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product on hottopic.com from its id or link. You get the name, brand, the franchise it belongs to, rating, prices in US dollars, description, images and each offer with its size, color, price and availability. Prices of sized offers are before cart promotions. No account is needed.
 
 ## Run it
 
@@ -29,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/hottopic.com/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average customer rating out of 5.
 - `license` (string | null, required): The franchise or brand line the page links to, for example Sanrio.
+- `currency` (string, required): The currency of price, as a code: USD.
 - `variants` (array, required)
 - `list_price` (number | null, required): Price before the discount, in US dollars, when the page shows one.
 - `breadcrumbs` (array, required): Category path of the product.
@@ -55,7 +60,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, license, variants, list_price, breadcrumbs, description, price_is_from.
+It returns id, url, name, brand, price, images, rating, license, currency, variants, list_price, breadcrumbs, description, price_is_from.
 
 ### Do I need to be logged in to hottopic.com?
 

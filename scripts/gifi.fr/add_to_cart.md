@@ -1,11 +1,15 @@
 # Add to Gifi cart
 
-Automatically add to Gifi cart on gifi.fr. Add a Gifi.fr product to the guest cart of this browser, from its product id or product page link, with a quantity from 1 to 10, and return the cart afterwards: the unit count, the item subtotal in euros and each line with its product id, name, seller, quantity, unit price and line price. A product id Gifi does not know fails with an error. Nothing is paid or ordered.
+Automatically add to Gifi cart on gifi.fr. Add a Gifi product to your cart and see the cart after, with prices in euros.
 
 - Site: gifi.fr
 - Address: `reduck/gifi.fr/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or the product link and a quantity from 1 to 10. It adds the product to the guest cart of this browser. An unknown product id fails with an error. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

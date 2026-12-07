@@ -1,11 +1,15 @@
 # Search Google Hotels
 
-Automatically search Google Hotels on google.com. Search hotels and other stays on Google Hotels for a place and a stay: a fixed check-in date or a number of days after today (for searches that run on a schedule), the nights, the adults, the children's ages and the price currency. Returns the place Google searched, its count of matching stays, and one page of about 20 stays in its order, each with its Google Hotels id, name, type and hotel class, coordinates, guest rating and review count, description, photos, Google's deal label, and its lowest price for the stay, per night and for the whole stay (null when Google shows no price). Per night, Google gives the price before taxes and fees to a browser in some countries (such as the US), and the price with them in others (such as the EU countries): the one it does not give is null. For the next page, pass nextPageToken as pageToken with the same search. Google ranks the stays again on each load, so a stay can come back on a later page: dedupe by entityId. A query that names one hotel returns that hotel alone, and a search that Google answers with no result returns an empty list. For a query it does not understand, Google searches a place of its own choosing: compare place with the query. Dates that Google does not take (in the past, or more than about 11 months ahead) and a currency it does not show fail with a message that names the problem. Pass an entityId to google.com/get_hotel_prices for the price at each booking site.
+Automatically search Google Hotels on google.com. Search Google Hotels for a place and dates, and get stays with ratings and prices per night and per stay.
 
 - Site: google.com
 - Address: `reduck/google.com/search_hotels`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare hotels for a trip, or to follow prices on a schedule with a check-in a number of days from today. You get about 20 stays per page, each with its name, type, class, rating, reviews count, photos, deal label and lowest prices. Some countries see prices before taxes and fees, others with them. Google can show the same stay on two pages, so check the ids. No account is needed.
 
 ## Run it
 

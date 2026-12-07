@@ -1,11 +1,15 @@
 # Search Gifi products
 
-Automatically search Gifi products on gifi.fr. Search Gifi.fr (home, decoration, toys) by free text and return one page of results of about 48 items: id, name, link, price in euros, availability label, category path, image and seller, plus the total number of results, the page number and whether another page follows. Stop paging when has_next_page is false. A search with no match returns an empty list. Pass an item's url to Get Gifi product.
+Automatically search Gifi products on gifi.fr. Get the Gifi products that match a search, with prices in euros and availability.
 
 - Site: gifi.fr
 - Address: `reduck/gifi.fr/search-products`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find home, decoration or toy products on gifi.fr. You get one page of about 48 products with name, link, price, availability and image, plus the total count and if there is a next page. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 

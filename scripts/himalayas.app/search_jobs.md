@@ -1,11 +1,15 @@
 # Search Himalayas remote jobs
 
-Automatically search Himalayas remote jobs on himalayas.app. Search Himalayas (himalayas.app) remote job listings by a free-text description of the desired role (e.g. "python developer in france", "senior product designer, remote worldwide") — the same single natural-language box the site's own UI exposes ("Describe your ideal remote job..."). Returns total (from the site's own job counter) and jobs (title, url, company, companyUrl, postedAgo, location, salary, tags). Paginates via the site's own page param (page=1 default, 20 results/page). An unrecognized query falls back to the full unfiltered listing (~100k+ jobs) rather than returning zero results — check the returned filtered flag (false when this fallback happened) rather than trusting total alone.
+Automatically search Himalayas remote jobs on himalayas.app. Search Himalayas remote jobs with a plain description of the role you want.
 
 - Site: himalayas.app
 - Address: `reduck/himalayas.app/search_jobs`
-- Updated: 2026-11-19 (v13)
+- Updated: 2026-11-30 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Write the job as you would in the site's own box, for example a role and a place. Each job has its title, company, location, salary, tags and when it was posted. There are 20 jobs per page. A query the site does not understand gives the full list instead: check the filtered flag. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/himalayas.app/search_jobs, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/himalayas.app/search_jobs

@@ -1,11 +1,15 @@
 # Search Hacker News with HN Search by Algolia
 
-Automatically search Hacker News with HN Search by Algolia on hn.algolia.com. Search Hacker News stories and comments with HN Search (hn.algolia.com) and return one page of hits, 30 by default, with each hit's id, type, title, link, author, points, comment count, creation time, text and its Hacker News item link, plus the total hit count and page count. Filter by type (all, story, comment, Ask HN, Show HN, Launch HN, job, poll), sort by popularity or by date, and limit to a date range: a preset or your own start and end dates. Pages start at 0. A search with no match returns an empty list. For a comment, title and link are those of its story.
+Automatically search Hacker News with HN Search by Algolia on hn.algolia.com. Search Hacker News stories and comments with HN Search, with points, comments, author, date and item link.
 
 - Site: hn.algolia.com
 - Address: `reduck/hn.algolia.com/search`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find discussions about a product or topic on Hacker News. You can filter by type, such as Ask HN or Show HN, sort by popularity or date, and set a date range. It gives one page of 30 hits by default, plus the total count. No account is needed.
 
 ## Run it
 

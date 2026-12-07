@@ -1,11 +1,15 @@
 # Search flights on Google Flights
 
-Automatically search flights on Google Flights on google.com. Search one-way or round-trip flights on Google Flights between two airports or cities, given as IATA codes ("CDG", or "PAR" for all Paris airports): a fixed date, or a number of days after today for searches that run on a schedule. You can set the passengers, the cabin, the maximum number of stops, the tab (best or cheapest) and the price currency. Returns the dates searched and every flight the page lists: local departure and arrival times, duration, stops, airlines, the total price for all passengers (null when Google shows none), whether Google ranks it as a top flight, whether it is a self-transfer on separate tickets, the layovers, and each leg with its flight number and aircraft. A round trip has two steps, as on the site. With a return date, the answer lists the outbound flights, each priced for the round trip with the cheapest return Google pairs with it. Then pass the legs of the outbound flight you choose as outboundLegs, with the same search: the answer lists the return flights, each with the final round-trip price. A search with no flights returns an empty list. An unknown code, a route Google does not sell, a date in the past or more than about 11 months ahead, a return date before the departure date, and an unsupported currency fail with a message that names the problem. On a managed browser, set a country.
+Automatically search flights on Google Flights on google.com. Find flights on Google Flights between two airports or cities, with times, stops, airlines and prices.
 
 - Site: google.com
 - Address: `reduck/google.com/search_flights`
-- Updated: 2026-11-26 (v35)
+- Updated: 2026-11-30 (v35)
 - Author: Reduck AI (reduck)
+
+## About
+
+Search a one-way or round trip for a fixed date, or for a number of days from today, so the same search can run every day to follow prices. You can choose the passengers, the cabin, the maximum number of stops and the currency. For a round trip, pick the outbound flight first, then search again to get the return flights and the final price, as on the site. No account is needed.
 
 ## Run it
 

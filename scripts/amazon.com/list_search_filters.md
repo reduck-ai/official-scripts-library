@@ -4,7 +4,7 @@ Automatically list Amazon search filters on amazon.com. List the filters Amazon 
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/list_search_filters`
-- Updated: 2026-11-30 (v8)
+- Updated: 2026-12-06 (v9)
 - Author: Reduck AI (reduck)
 
 ## About

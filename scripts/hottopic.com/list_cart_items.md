@@ -1,11 +1,15 @@
 # List the items in the Hot Topic cart
 
-Automatically list the items in the Hot Topic cart on hottopic.com. List the items in the Hot Topic (hottopic.com, US) shopping bag of this browser, as the site holds it: for each line its line id, product id, offer id (the size or color), name, seller (always Hot Topic), quantity, unit price and line price in US dollars after the promotions the bag applies, plus the number of units and the estimated subtotal, before shipping and tax. The bag is the guest bag of the browser, so no sign-in is needed. An empty bag returns an empty list, a zero count and a zero total.
+Automatically list the items in the Hot Topic cart on hottopic.com. See the items in your Hot Topic bag, with size or color, quantity and prices in US dollars after promotions.
 
 - Site: hottopic.com
 - Address: `reduck/hottopic.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the bag before you change it or check out. You also get the number of units and the estimated subtotal, before shipping and tax. An empty bag gives an empty list. No account is needed: it reads the guest bag of the browser.
 
 ## Run it
 

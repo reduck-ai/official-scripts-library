@@ -1,11 +1,15 @@
 # Search hotukdeals deals
 
-Automatically search hotukdeals deals on hotukdeals.com. Search the deals and vouchers posted on hotukdeals (the UK's deal community) by keyword, with the site's own filters: sort order, hide expired or local offers, price range, minimum temperature (the community vote) and period. Returns one page of 30 results with the page count. Each deal has its id, link, title, type, temperature, price and previous price in pounds sterling, discount, shipping, voucher code, merchant, category, image, who posted it, comment count, dates, and whether it is expired or local. Without a period, hotukdeals searches the last year. A search with no match returns an empty list.
+Automatically search hotukdeals deals on hotukdeals.com. Search the deals and vouchers posted on hotukdeals by keyword, with prices in pounds, temperature and voucher codes.
 
 - Site: hotukdeals.com
 - Address: `reduck/hotukdeals.com/search_deals`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a UK deal on a product or a shop. You can filter by price, minimum temperature (the community vote), period, and hide expired or local offers. It gives one page of 30 results with the page count. Without a period, the site searches the last year. No account is needed.
 
 ## Run it
 

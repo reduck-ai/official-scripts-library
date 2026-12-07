@@ -1,11 +1,15 @@
 # Save a place to a Google Maps list
 
-Automatically save a place to a Google Maps list on google.com. Save one Google Maps place to one of your saved lists, such as Favorites, Want to go or a list you made. Give the place by its place id (from search_places or get_place) or by a query that names one place, and the list by its name. When several Google accounts are signed in on the browser, choose one by its index from mail.google.com/list_accounts; the default is the browser's first account. Returns the place's name, the email of the account it was saved for, and whether it was saved now or was already in that list, so running it twice changes nothing. A query that Maps answers with a list of places fails and asks for search_places. A list name the account does not have fails and names the lists it has. Undo it with unsave_place.
+Automatically save a place to a Google Maps list on google.com. Save a Google Maps place to one of your saved lists, such as Favorites or Want to go.
 
 - Site: google.com
 - Address: `reduck/google.com/save_place`
-- Updated: 2026-10-22 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the place's id, or a search that names one place, and the name of the list. It saves the place as you and tells you if it was saved now or was already in the list, so a second run changes nothing. If a list name does not exist, it gives the names of your lists. You can undo it with unsave_place. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns list, name, status, account.
 
 ### Do I need to be logged in to google.com?
 
-Yes. It acts as you on google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the google.com cookies saved by the Reduck extension.
+Yes. It acts as you on google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for google.com.
 
 ### Does it change anything on google.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/google.com/save_place, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/google.com/save_place

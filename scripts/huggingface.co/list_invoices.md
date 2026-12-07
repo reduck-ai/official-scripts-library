@@ -1,11 +1,15 @@
 # Hugging Face — list invoices
 
-Automatically list invoices on huggingface.co. List the signed-in Hugging Face account's billing invoices, newest first. Each row has the period, status and amount; hostedInvoiceUrl links to the downloadable invoice, or is null when Hugging Face shows none for that period. Reads the personal billing scope, not an organization's. Fails with a sign-in error when the browser is signed out of Hugging Face.
+Automatically list invoices on huggingface.co. List your Hugging Face billing invoices, newest first, with period, status and amount.
 
 - Site: huggingface.co
 - Address: `reduck/huggingface.co/list_invoices`
-- Updated: 2026-10-29 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Hugging Face invoices for your accounting. Each invoice has its period, status, amount and a link to download it when Hugging Face shows one. It reads your personal billing, not the billing of an organization. It needs a browser signed in to Hugging Face.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns count, invoices.
 
 ### Do I need to be logged in to huggingface.co?
 
-Yes. It acts as you on huggingface.co: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the huggingface.co cookies saved by the Reduck extension.
+Yes. It acts as you on huggingface.co: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for huggingface.co.
 
 ### Does it change anything on huggingface.co, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/huggingface.co/list_invoices, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/huggingface.co/list_invoices

@@ -1,11 +1,15 @@
 # Remove user from GitHub org
 
-Automatically remove user from GitHub org on github.com. Remove a person from a GitHub organization. If they're an accepted member, identify by GitHub username and this removes their org membership. If they're still a pending invitation, identify by the email/username they were invited with and this cancels the invitation instead. Returns which case applied and the confirmation banner text.
+Automatically remove user from GitHub org on github.com. Remove a person from a GitHub organization, or cancel their pending invitation.
 
 - Site: github.com
 - Address: `reduck/github.com/delete_user`
-- Updated: 2026-11-02 (v13)
+- Updated: 2026-12-01 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it during offboarding. For a member, give the GitHub username and it removes their membership. For a pending invitation, give the email or username of the invitation and it cancels it. It acts as you and tells you which case applied. It needs a browser signed in to GitHub.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns org, message, identifier, removedFrom.
 
 ### Do I need to be logged in to github.com?
 
-Yes. It acts as you on github.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the github.com cookies saved by the Reduck extension.
+Yes. It acts as you on github.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for github.com.
 
 ### Does it change anything on github.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/github.com/delete_user, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/github.com/delete_user

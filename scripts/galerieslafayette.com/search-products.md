@@ -1,11 +1,15 @@
 # Search Galeries Lafayette products
 
-Automatically search Galeries Lafayette products on galerieslafayette.com. Search galerieslafayette.com by keyword.
+Automatically search Galeries Lafayette products on galerieslafayette.com. Search the Galeries Lafayette online store by keyword and get the matching products.
 
 - Site: galerieslafayette.com
 - Address: `reduck/galerieslafayette.com/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products on galerieslafayette.com without opening the site. No account is needed.
 
 ## Run it
 

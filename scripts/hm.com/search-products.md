@@ -1,11 +1,15 @@
 # Search H&M products
 
-Automatically search H&M products on hm.com. Search an H&M shop (France, United States or Germany, chosen with market) by free text and return one page of about 36 products: id, name, brand, price and list price, currency, colors, sizes with their variant ids and stock, image and link, plus the total count, the page count and the filters the shop offers. Write the query in the language of the shop. Page through with page; stop when has_next_page is false. A page past the last one returns no items, not an error. Pass a product id to Get H&M product, or a variant id (product id plus size code) to Add H&M product to cart.
+Automatically search H&M products on hm.com. Search an H&M shop in France, the United States or Germany, and get about 36 products a page.
 
 - Site: hm.com
 - Address: `reduck/hm.com/search-products`
-- Updated: 2026-11-28 (v4)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Write the query in the shop's language. Each product has its name, price and list price, colors, sizes with their stock, image and link. You also get the total count and the filters the shop offers. Pass a product id to Get H&M product, or a variant id to Add H&M product to cart. No account is needed.
 
 ## Run it
 

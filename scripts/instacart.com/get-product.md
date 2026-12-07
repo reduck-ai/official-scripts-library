@@ -1,11 +1,15 @@
 # Get Instacart product
 
-Automatically get Instacart product on instacart.com. Read one Instacart.com product by product id or product link, across stores: name, brand, size, category, description and detail sections, the lowest price Instacart states for it, rating out of 5, rating count and images. For each store's price, use Get Instacart product offers.
+Automatically get Instacart product on instacart.com. Get the details of one Instacart product: name, brand, size, description, rating and the lowest price.
 
 - Site: instacart.com
 - Address: `reduck/instacart.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or a product link. The price is the lowest one Instacart states across stores. To see the price in each store, use the Get Instacart product offers script. No account is needed.
 
 ## Run it
 
@@ -23,16 +27,17 @@ npx @reduck-ai/cli@latest run --script reduck/instacart.com/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
+- `currency` (string, required): The currency of price, as a code: USD.
 - `productId` (string, required)
 - `size` (string | null, optional)
 - `brand` (string | null, optional)
+- `price` (number | null, optional)
+- `images` (array, optional)
 - `rating` (number | null, optional)
 - `details` (array, optional)
 - `category` (string | null, optional)
-- `image_urls` (array, optional)
 - `description` (string | null, optional)
 - `rating_count` (integer | null, optional)
-- `starting_price` (number | null, optional)
 
 ## FAQ
 
@@ -54,7 +59,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, size, brand, rating, details, category, productId, image_urls, description, rating_count, starting_price.
+It returns url, name, size, brand, price, images, rating, details, category, currency, productId, description, rating_count.
 
 ### Do I need to be logged in to instacart.com?
 

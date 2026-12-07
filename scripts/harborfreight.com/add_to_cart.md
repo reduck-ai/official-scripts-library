@@ -1,11 +1,15 @@
 # Add a product to the Harbor Freight cart
 
-Automatically add a product to the Harbor Freight cart on harborfreight.com. Add a Harbor Freight product (SKU or product page link) to this browser's guest cart in the given quantity, and return the cart after the add. No store or ZIP code is needed.
+Automatically add a product to the Harbor Freight cart on harborfreight.com. Add a Harbor Freight product to your cart and see the cart after.
 
 - Site: harborfreight.com
 - Address: `reduck/harborfreight.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's SKU or its page link and a quantity. It adds the product to the guest cart of this browser. No store or ZIP code is needed. No account is needed.
 
 ## Run it
 

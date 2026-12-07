@@ -1,11 +1,15 @@
 # Add a product to the Home Depot cart
 
-Automatically add a product to the Home Depot cart on homedepot.com. Adds a homedepot.com product (itemId or product link) to this browser's cart for delivery, in a quantity of 1 to 10, then returns the whole cart. A product that cannot be bought online, a quantity above the product's per-order limit, or a link that is not a product page is refused with a clear message. It never checks out.
+Automatically add a product to the Home Depot cart on homedepot.com. Add a Home Depot product to the cart for delivery and get the whole cart back.
 
 - Site: homedepot.com
 - Address: `reduck/homedepot.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or link and a quantity from 1 to 10. It adds the product to the cart of the browser and never checks out. A product that cannot be bought online, a quantity above the product's limit per order, or a link that is not a product page is refused. No account is needed.
 
 ## Run it
 

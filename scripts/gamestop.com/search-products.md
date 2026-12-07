@@ -1,11 +1,15 @@
 # Search GameStop products
 
-Automatically search GameStop products on gamestop.com. Search GameStop products by keyword and return one page of results with prices, ratings and availability.
+Automatically search GameStop products on gamestop.com. Search GameStop by keyword and get one page of products with prices, ratings and availability.
 
 - Site: gamestop.com
 - Address: `reduck/gamestop.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare games, consoles or accessories before you buy. It returns one page of results at a time. No account is needed.
 
 ## Run it
 
@@ -25,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/gamestop.com/search-products
 - `page` (integer, required)
 - `items` (array, required)
 - `query` (string, required)
+- `currency` (string, required): The currency of every price, as a code: USD (GameStop sells in the US only).
 - `total_pages` (integer | null, required)
 - `has_next_page` (boolean, required)
 - `total_results` (integer | null, required)
@@ -49,7 +54,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, items, query, total_pages, has_next_page, total_results.
+It returns page, items, query, currency, total_pages, has_next_page, total_results.
 
 ### Do I need to be logged in to gamestop.com?
 

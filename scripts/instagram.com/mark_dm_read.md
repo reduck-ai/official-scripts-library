@@ -1,11 +1,15 @@
 # Mark an Instagram DM thread as read
 
-Automatically mark an Instagram DM thread as read on instagram.com. Mark an Instagram DM conversation as read by opening it, by the conversation partner's username. Instagram has no separate "mark as read" button — opening a conversation is what clears its unread state — so this opens it and confirms the unread flag actually cleared. Idempotent — reports if the thread is already read instead of reopening it.
+Automatically mark an Instagram DM thread as read on instagram.com. Mark an Instagram direct message conversation as read.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/mark_dm_read`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the username of the other person. Instagram has no mark-as-read button, so it opens the conversation as you and checks that it is no longer unread. If the conversation is already read, it says so and does not open it again. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns status, threadId, username.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/mark_dm_read, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/mark_dm_read

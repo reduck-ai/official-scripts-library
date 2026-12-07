@@ -1,11 +1,15 @@
 # Remove a product from the Harbor Freight cart
 
-Automatically remove a product from the Harbor Freight cart on harborfreight.com. Remove a product (SKU or product page link) from this browser's Harbor Freight guest cart, whatever its quantity, and return the cart. A product that is not in the cart leaves it unchanged.
+Automatically remove a product from the Harbor Freight cart on harborfreight.com. Take a product out of this browser's Harbor Freight cart and see the cart after the change.
 
 - Site: harborfreight.com
 - Address: `reduck/harborfreight.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product SKU or page link. It removes the product from the guest cart, whatever its quantity, and returns the cart. A product that is not in the cart leaves the cart unchanged. No account is needed.
 
 ## Run it
 

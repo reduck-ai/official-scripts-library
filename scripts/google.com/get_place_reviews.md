@@ -1,11 +1,15 @@
 # Get Google Maps place reviews
 
-Automatically get Google Maps place reviews on google.com. Get the reviews of a Google Maps place, given its place id or its Maps link. Returns how many reviews came back and, for each, the author, their reviewer byline and photo count, the star rating, when it was posted, the full text, the owner's reply, and a stable review id. Reviews come in Google's "most relevant" order, not by date. Places with few reviews return fewer than asked, and a place with none returns an empty list. A browser not signed in to Google (such as a Reduck cloud browser) only gets Google's limited view, which stops after the first 10 to 30 reviews: the answer then says limitedView is true. A place Google cannot find fails with a clear error.
+Automatically get Google Maps place reviews on google.com. Get the reviews of a Google Maps place: author, stars, date, full text and the owner's reply.
 
 - Site: google.com
 - Address: `reduck/google.com/get_place_reviews`
-- Updated: 2026-10-22 (v24)
+- Updated: 2026-11-30 (v24)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a place id or a Maps link. Use it to study what customers say about a business or its competitors. Reviews come in Google's most relevant order, not by date. Without a Google account, Google shows only the first 10 to 30 reviews; sign in to Google to get more.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/google.com/get_place_reviews, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/google.com/get_place_reviews

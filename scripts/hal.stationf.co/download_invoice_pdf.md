@@ -1,11 +1,15 @@
 # Download a Station F (HAL) invoice as PDF
 
-Automatically download a Station F (HAL) invoice as PDF on hal.stationf.co. Download a Station F / HAL invoice (by its id from list_invoices) as a PDF, returned base64-encoded.
+Automatically download a Station F (HAL) invoice as PDF on hal.stationf.co. Download a Station F invoice from HAL as a PDF file.
 
 - Site: hal.stationf.co
 - Address: `reduck/hal.stationf.co/download_invoice_pdf`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Station F invoices for your accounting. Give it the invoice's id from the list_invoices script. You get the PDF as encoded text. It needs a browser signed in to HAL.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns head, bytes, base64, invoiceId.
 
 ### Do I need to be logged in to hal.stationf.co?
 
-Yes. It acts as you on hal.stationf.co: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the hal.stationf.co cookies saved by the Reduck extension.
+Yes. It acts as you on hal.stationf.co: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for hal.stationf.co.
 
 ### Does it change anything on hal.stationf.co, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/hal.stationf.co/download_invoi
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/hal.stationf.co/download_invoice_pdf

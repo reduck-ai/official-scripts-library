@@ -1,11 +1,15 @@
 # List the Harbor Freight cart
 
-Automatically list the Harbor Freight cart on harborfreight.com. List the products in this browser's Harbor Freight guest cart, with quantities, prices and the item subtotal.
+Automatically list the Harbor Freight cart on harborfreight.com. List the products in your Harbor Freight cart, with quantities, prices and the subtotal.
 
 - Site: harborfreight.com
 - Address: `reduck/harborfreight.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. You get each product with its quantity and price, plus the item subtotal. No account is needed: it reads the guest cart of the browser.
 
 ## Run it
 

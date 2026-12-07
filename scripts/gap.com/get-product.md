@@ -1,11 +1,15 @@
 # Get Gap product
 
-Automatically get Gap product on gap.com. Get one product of the Gap US store (gap.com) from its id or its product page link: the product id, name, brand, description and detail lines, rating and rating count, the fits (for example Regular, Tall, Petite) and size labels, every color with its id, name, price, regular price, stock status and image, and every size variant with its offerId (the sku), color, fit, size, price, regular price in US dollars and stock. Pass offerId and productId to Add a product to the Gap cart. A product page can hold several colors that Gap names differently: name is the name of the color the page shows (selectedColorId), and each color has its own title. An id or link that Gap does not know fails with a message that says so.
+Automatically get Gap product on gap.com. Get a Gap US product's colors, fits and sizes, each with its price and stock.
 
 - Site: gap.com
 - Address: `reduck/gap.com/get-product`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or a product page link. You get the name, description, rating, fits, size labels, every color with its price, regular price, stock and image, and every size variant with its price in US dollars and stock. Pass a variant's ids to the Add a product to the Gap cart script. An unknown product fails with a message that says so. No account is needed.
 
 ## Run it
 
@@ -22,9 +26,12 @@ npx @reduck-ai/cli@latest run --script reduck/gap.com/get-product
 
 ## Output
 
-- `url` (string, required)
+- `url` (string, required): The product page of the selected color, in the form that productId or url takes.
 - `name` (string | null, required)
+- `price` (number | null, required): The price in US dollars of the selected color (selectedColorId), the lowest of its sizes, as the page shows it. Each color has its own price in colors. Null when the page shows no price for that color.
 - `colors` (array, required)
+- `images` (array, required): Every picture of the selected color, main picture first, over https.
+- `currency` (string, required): The currency of price, as a code: USD.
 - `variants` (array, required)
 - `productId` (string, required)
 - `selectedColorId` (string | null, required)
@@ -56,7 +63,7 @@ Optional: url, productId.
 
 ### What does it return?
 
-It returns url, fits, name, brand, colors, rating, details, variants, productId, sizeLabels, description, reviewCount, selectedColorId.
+It returns url, fits, name, brand, price, colors, images, rating, details, currency, variants, productId, sizeLabels, description, reviewCount, selectedColorId.
 
 ### Do I need to be logged in to gap.com?
 

@@ -1,11 +1,15 @@
 # Search Google Maps places
 
-Automatically search Google Maps places on google.com. Search Google Maps for places, optionally near a location, and get the list Maps shows, in its order: name, address, phone, website, main category and all categories, star rating, number of reviews, price range, coordinates and the Google place id. Use the place id with get_place for the opening hours and with get_place_reviews for the reviews, and the coordinates with get_directions for the routes to or from a place. Google Maps lists at most 120 places for one search; complete is true when that list ended, false when cap stopped it first. A precise query that Maps opens as one place returns that one place. Category names follow hl, or the browser's language when hl is empty.
+Automatically search Google Maps places on google.com. Search Google Maps places and get the list Maps shows: name, address, phone, website, rating and number of reviews.
 
 - Site: google.com
 - Address: `reduck/google.com/search_places`
-- Updated: 2026-11-25 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build a list of businesses in an area, for example every dentist in a city, or to compare places. You can search near a location, and Google Maps lists up to 120 places per search. For opening hours, reviews or routes, pass a place to the get_place, get_place_reviews or get_directions scripts. No account is needed.
 
 ## Run it
 

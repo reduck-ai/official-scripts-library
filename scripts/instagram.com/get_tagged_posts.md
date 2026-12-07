@@ -1,11 +1,15 @@
 # Get Instagram tagged posts
 
-Automatically get Instagram tagged posts on instagram.com. Fetch posts an Instagram user is tagged in, by their numeric user_id (from get_profile). Returns total_count, next_max_id (pass back as max_id to paginate), and posts (code, url, owner, like_count, comment_count, caption, thumbnail, media_type, taken_at). Only tagged posts the account allows to be shown are returned.
+Automatically get Instagram tagged posts on instagram.com. Get the posts an Instagram user is tagged in, with likes, comments and captions.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_tagged_posts`
-- Updated: 2026-10-28 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the user's numeric id from the get_profile script. You get the total count and, for each post, its link, owner, like and comment counts, caption, image and date, with a value to read the next page. You get only the tagged posts that the account lets others see. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns posts, user_id, next_max_id, total_count.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_tagged_posts
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_tagged_posts

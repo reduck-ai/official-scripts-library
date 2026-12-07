@@ -1,11 +1,15 @@
 # List Gemini chats
 
-Automatically list Gemini chats on gemini.google.com. List your recent Gemini conversations (the sidebar's recent chats), newest first. Pass authuser to choose which Google account of this browser to read; it defaults to the first signed-in account. Signed out, the run fails and asks you to sign in.
+Automatically list Gemini chats on gemini.google.com. List your recent Gemini conversations, newest first.
 
 - Site: gemini.google.com
 - Address: `reduck/gemini.google.com/list_chats`
-- Updated: 2026-11-04 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a past chat with Gemini. You get the recent chats of the sidebar. If the browser has several Google accounts, you can choose which one to read. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -39,7 +43,7 @@ Optional: authuser.
 
 ### Do I need to be logged in to gemini.google.com?
 
-Yes. It acts as you on gemini.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the gemini.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on gemini.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for gemini.google.com.
 
 ### Does it change anything on gemini.google.com, or only read data?
 
@@ -51,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/gemini.google.com/list_chats, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/gemini.google.com/list_chats

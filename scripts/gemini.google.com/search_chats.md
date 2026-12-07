@@ -1,11 +1,15 @@
 # Search Gemini chats
 
-Automatically search Gemini chats on gemini.google.com. Search your Gemini conversations (the "Search chats" box): server-side full-text over titles and message bodies.
+Automatically search Gemini chats on gemini.google.com. Search your Gemini conversations by text, in titles and message bodies.
 
 - Site: gemini.google.com
 - Address: `reduck/gemini.google.com/search_chats`
-- Updated: 2026-11-06 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find an old Gemini chat again. It uses Gemini's own Search chats box, which searches the full text on Gemini's side. It needs a browser signed in to Gemini.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns results.
 
 ### Do I need to be logged in to gemini.google.com?
 
-Yes. It acts as you on gemini.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the gemini.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on gemini.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for gemini.google.com.
 
 ### Does it change anything on gemini.google.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/gemini.google.com/search_chats
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/gemini.google.com/search_chats

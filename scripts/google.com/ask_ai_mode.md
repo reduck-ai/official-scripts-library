@@ -1,11 +1,15 @@
 # Ask Google AI Mode
 
-Automatically ask Google AI Mode on google.com. Ask Google AI Mode one question and wait for its answer (up to 2 min). Returns the answer as Markdown (headings, lists, tables and links kept) and the pages it cites, in the order the answer first cites them, each with url, title, site, byline and snippet; sources is empty when the answer cites nothing. Signed in to Google, the question is kept in the account's AI Mode history. One run is one draw: the same question can be answered or cited differently on the next run, and the answer follows the browser's account and location. A browser where Google offers no AI Mode fails with a message that says so.
+Automatically ask Google AI Mode on google.com. Ask Google AI Mode one question and get its answer as Markdown, with the pages it cites.
 
 - Site: google.com
 - Address: `reduck/google.com/ask_ai_mode`
-- Updated: 2026-11-20 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what Google's AI answers to a question and which sites it cites, in order. Each run is one draw: the same question can get a different answer or different sources next time, and the answer follows the browser's account and location. If the browser is signed in to Google, the question is kept in the account's AI Mode history. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/google.com/ask_ai_mode, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/google.com/ask_ai_mode

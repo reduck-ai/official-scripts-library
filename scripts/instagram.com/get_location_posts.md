@@ -1,11 +1,15 @@
 # List Instagram posts tagged at a location
 
-Automatically list Instagram posts tagged at a location on instagram.com. Search Instagram for a place by name and list posts tagged there (the location page's "Top" grid). Returns the matched location's name, id and city, plus each post's code, owner username, caption and thumbnail image URL.
+Automatically list Instagram posts tagged at a location on instagram.com. Find a place on Instagram by name and list the top posts tagged there.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_location_posts`
-- Updated: 2026-09-18 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what people post about a venue, a city spot or a business. You get the matched place's name, id and city. Each post comes with its code, author's username, caption and thumbnail image. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, posts, location.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_location_pos
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_location_posts

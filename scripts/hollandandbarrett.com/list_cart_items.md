@@ -1,11 +1,15 @@
 # List Holland & Barrett cart items
 
-Automatically list Holland & Barrett cart items on hollandandbarrett.com. List the basket of this browser on Holland & Barrett UK (hollandandbarrett.com, the United Kingdom store): each line with its product id, sku (as line id and offer id), name, seller (Holland & Barrett or a marketplace seller), quantity, unit price and line price in pounds (GBP), plus the item count, the basket total with promotions applied (delivery not included) and the currency. Works as a guest, with no account. A browser that never had a basket gives an empty one.
+Automatically list Holland & Barrett cart items on hollandandbarrett.com. Get the basket of your browser on Holland & Barrett UK, with each line's price in pounds and the basket total.
 
 - Site: hollandandbarrett.com
 - Address: `reduck/hollandandbarrett.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the basket before you change it or buy. Each line gives the product, seller, quantity, unit price and line price. The total includes promotions but not delivery. A browser that never had a basket gives an empty one. No account is needed.
 
 ## Run it
 

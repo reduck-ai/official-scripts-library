@@ -1,11 +1,15 @@
 # Look up a French company on Infogreffe
 
-Returns the registry record for a French company from its SIREN: registered name, trading status, registration and strike-off dates, activity, registered address, headcount, share capital and VAT number. Reads the public company page, so no account is needed.
+Get the registry record of a French company from its SIREN number on Infogreffe.
 
 - Site: infogreffe.fr
 - Address: `reduck/infogreffe.fr/get_company`
-- Updated: 2026-11-03 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a French company before you work with it. You get the registered name, trading status, registration and strike-off dates, activity, address, headcount, share capital and VAT number. It reads the public company page. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/infogreffe.fr/get_company, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/infogreffe.fr/get_company

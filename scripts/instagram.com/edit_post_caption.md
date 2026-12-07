@@ -1,11 +1,15 @@
 # Edit an Instagram post's caption
 
-Automatically edit an Instagram post's caption on instagram.com. Edit the caption of one of the signed-in account's own Instagram posts, given the post's code (from its /p/&lt;code&gt;/ URL or list_scripts' post-listing methods). Opens the post's own Edit info dialog, replaces the caption text, and saves. Only works on posts you own.
+Automatically edit an Instagram post's caption on instagram.com. Change the caption of one of your own Instagram posts.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/edit_post_caption`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's code from its link. It replaces the caption as you and saves it. It works only on posts that you own. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns code, edited, caption.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/edit_post_captio
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/edit_post_caption

@@ -1,11 +1,15 @@
 # Greenhouse: get company jobs
 
-Automatically get company jobs on greenhouse.io. Lists a company's open Greenhouse job postings by its board slug (the name in boards.greenhouse.io/<slug>). Returns each job's id, title, location, departments, link and dates. Fails as a user error if the slug is not a Greenhouse board.
+Automatically get company jobs on greenhouse.io. Get the open jobs that a company posts on Greenhouse, with title, location, departments and link.
 
 - Site: greenhouse.io
 - Address: `reduck/greenhouse.io/get_company_jobs`
-- Updated: 2026-11-03 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the company's board name, as in its boards.greenhouse.io link. Use it to follow the hiring of a company. If the name is not a Greenhouse board, the run fails and says so. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/greenhouse.io/get_company_jobs
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/greenhouse.io/get_company_jobs

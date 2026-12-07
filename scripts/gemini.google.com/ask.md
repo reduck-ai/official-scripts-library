@@ -1,11 +1,15 @@
 # Ask Gemini
 
-Automatically ask Gemini on gemini.google.com. Open a new Gemini chat, send one question, and wait until Gemini has finished its answer (up to 3 min). Returns the answer as Gemini sends it, in Markdown (it can hold Gemini's own tags for images, steps and follow-up suggestions), the new conversation's id, and the citations Gemini attached, each with its sources' URL, title and publisher; citations is empty when the answer cites nothing. Needs a browser signed in to Google: signed out, the run fails with a signed-out error asking you to sign in to gemini.google.com. A Google account that has never opened Gemini fails with a message asking you to open gemini.google.com once and accept its terms. One run is one draw: the same question can be answered, searched or cited differently on the next run.
+Automatically ask Gemini on gemini.google.com. Ask Gemini one question and get its answer and the sources it cites.
 
 - Site: gemini.google.com
 - Address: `reduck/gemini.google.com/ask`
-- Updated: 2026-11-27 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see how Gemini answers a question about your market, and which pages it cites. Each run opens a new chat in your Gemini account, which stays in your history. The same question can get a different answer from one run to the next, so compare several runs. It needs a browser signed in to Google.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Search IMDb titles with advanced filters
 
-Automatically search IMDb titles with advanced filters on imdb.com. Searches IMDb's advanced title search and returns matching movies, series and episodes with their IMDb rating, vote count, Metascore, genres, runtime, certificate, release date and plot. Filters on title name, title type, genre, release date range, IMDb rating range, vote count, runtime, country, language, keyword and popularity rank, sorted by rating, votes, popularity, box office, runtime or year.
+Automatically search IMDb titles with advanced filters on imdb.com. Search IMDb movies, series and episodes with advanced filters, and get their ratings and details.
 
 - Site: imdb.com
 - Address: `reduck/imdb.com/search_titles`
-- Updated: 2026-10-21 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build a watch list or to compare titles. You can filter by name, type, genre, release dates, rating, votes, runtime, country, language and keyword, and sort the results. Each title comes with its IMDb rating, vote count, Metascore, genres, runtime, release date and plot. No account is needed.
 
 ## Run it
 
@@ -82,6 +86,6 @@ Ask an AI agent connected to Reduck to run reduck/imdb.com/search_titles, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/imdb.com/search_titles

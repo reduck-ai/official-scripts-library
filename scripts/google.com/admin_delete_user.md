@@ -1,11 +1,15 @@
 # Delete a Google Workspace user (Admin console)
 
-Automatically delete a Google Workspace user (Admin console) on google.com. Deletes a user from the Google Admin console (Workspace) by their full primary email: locates their row in the directory's user list, opens their account page, and goes through the "delete" (not "suspend") path, confirming data-loss. Google purges unmigrated data ~20 days later. Irreversible-in-intent — use admin_create_user's counterpart carefully.
+Automatically delete a Google Workspace user (Admin console) on google.com. Delete a Google Workspace user from the Admin console by their primary email.
 
 - Site: google.com
 - Address: `reduck/google.com/admin_delete_user`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to offboard a person from your Workspace domain. It deletes the user as you; it does not suspend them. Google removes the data that you did not move about 20 days later, so use it with care. It needs a browser signed in to the Google Admin console.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns email, blocked, deleted.
 
 ### Do I need to be logged in to google.com?
 
-Yes. It acts as you on google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the google.com cookies saved by the Reduck extension.
+Yes. It acts as you on google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for google.com.
 
 ### Does it change anything on google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/google.com/admin_delete_user, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/google.com/admin_delete_user

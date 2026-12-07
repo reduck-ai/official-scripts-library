@@ -1,11 +1,15 @@
 # Get Instagram post likers
 
-Automatically get Instagram post likers on instagram.com. Fetch the accounts that liked an Instagram post or reel by shortcode. Returns like_count, available_count (how many liker entries Instagram exposed in this preview — its own cap, not the full like_count for popular posts), and likers (username, full_name, is_private, is_verified, following, followed_by, profile_pic_url).
+Automatically get Instagram post likers on instagram.com. Get the accounts that liked an Instagram post or reel.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_post_likers`
-- Updated: 2026-10-29 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see who engaged with a post. You get the like count and, for each liker, the username, full name, private and verified status, and if you follow each other. On popular posts, Instagram shows only part of the likers, not all of them. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns url, code, likers, complete, like_count, available_count.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_post_likers,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_post_likers

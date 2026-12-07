@@ -1,11 +1,15 @@
 # Add to IKEA France cart
 
-Automatically add to IKEA France cart on ikea.com. Add an IKEA France (ikea.com/fr/fr) product to the shopping cart from its article number or product link, with a quantity from 1 to 10, and return the cart as the site holds it afterwards: each line with its article number, name, quantity, unit price and line price in euros, plus the item count and total. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product that cannot be bought online (store only, coming soon, withdrawn) fails with an error; a link that is not an IKEA France product page fails with an error. The product page opens the exact article: pass the article number of the size or color you want (see Get IKEA France product, variations).
+Automatically add to IKEA France cart on ikea.com. Add an IKEA France product to the cart, 1 to 10 units, and get the cart after the add.
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the article number or product link. Pass the article number of the size or color you want. It adds the product to the browser's cart and lists all lines with prices in euros. Nothing is paid or ordered. A product that you cannot buy online fails with an error. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Add to Instacart cart
 
-Automatically add to Instacart cart on instacart.com. Add an Instacart.com product to one store's cart, by store slug and product id, in the given quantity (added to any already in that cart). Returns that store's cart after the add, with a review_hash per line. Refuses a product the store does not sell, a store Instacart has not in this delivery area, or a total above the most Instacart allows per order. On a browser that does not keep Instacart's cookies between runs, the cart does not persist.
+Automatically add to Instacart cart on instacart.com. Add an Instacart product to one store's cart and get that cart back.
 
 - Site: instacart.com
 - Address: `reduck/instacart.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the store, the product id and a quantity; the quantity adds to any units already in the cart. It refuses a product the store does not sell, a store not in your delivery area, or a total above the Instacart limit per order. If the browser does not keep Instacart's cookies between runs, the cart does not stay. No account is needed.
 
 ## Run it
 

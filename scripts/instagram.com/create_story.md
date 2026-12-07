@@ -1,11 +1,15 @@
 # Post an Instagram story
 
-Automatically post an Instagram story on instagram.com. Publish a photo to the signed-in Instagram account's story. Pass the image as the attachment file input, a direct image_url, or small image_base64 (JPEG, PNG, WebP or GIF; converted to JPEG). Instagram's desktop site has no story creation, so this drives its mobile site. It works whether or not a story is already live. Practice mode by default: it loads the photo into Instagram's story editor and stops before publishing. Pass dry_run:false to publish for real; it then confirms from Instagram's own response AND by re-reading your active stories, and returns the story id, link and expiry time. Stories are visible to your audience for 24 hours, so show the exact photo to the person and get their confirmation first. Pair with get_story_viewers to see who watched.
+Automatically post an Instagram story on instagram.com. Publish a photo to your Instagram story and get the story's id, link and expiry time.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/create_story`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a photo as a file, a link or a small encoded image. By default it runs in practice mode: it loads the photo into Instagram's story editor and stops before it publishes. Turn practice mode off to post the story as you, for 24 hours. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns url, width, height, posted, dry_run, storyId, username, expiresAt.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/create_story, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/create_story

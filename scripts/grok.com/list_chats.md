@@ -1,11 +1,15 @@
 # List Grok Chats
 
-Automatically list Grok Chats on grok.com. List recent Grok conversations (newest first): id, title, and a human-readable last-activity label as Grok itself displays it. A signed-out browser fails with a signed-out error asking to sign in at grok.com.
+Automatically list Grok Chats on grok.com. List your recent Grok conversations, newest first, with their id, title and last activity.
 
 - Site: grok.com
 - Address: `reduck/grok.com/list_chats`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a past chat. If the browser is signed out, the run fails and asks you to sign in at grok.com. It needs a browser signed in to Grok.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns chats.
 
 ### Do I need to be logged in to grok.com?
 
-Yes. It acts as you on grok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the grok.com cookies saved by the Reduck extension.
+Yes. It acts as you on grok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for grok.com.
 
 ### Does it change anything on grok.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/grok.com/list_chats, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/grok.com/list_chats

@@ -1,11 +1,15 @@
 # Get Gemini chat messages
 
-Automatically get Gemini chat messages on gemini.google.com. Full message transcript of one Gemini conversation by id, oldest to newest.
+Automatically get Gemini chat messages on gemini.google.com. Get the full message history of one Gemini conversation, from the oldest message to the newest.
 
 - Site: gemini.google.com
 - Address: `reduck/gemini.google.com/get_chat_messages`
-- Updated: 2026-11-05 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to save, summarize or reuse a past Gemini chat. Give it the conversation id. It needs a browser signed in to Gemini.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns messages, conversationId.
 
 ### Do I need to be logged in to gemini.google.com?
 
-Yes. It acts as you on gemini.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the gemini.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on gemini.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for gemini.google.com.
 
 ### Does it change anything on gemini.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/gemini.google.com/get_chat_mes
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/gemini.google.com/get_chat_messages

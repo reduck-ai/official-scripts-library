@@ -1,11 +1,15 @@
 # Get Home Depot product
 
-Automatically get Home Depot product on homedepot.com. Reads one homedepot.com product from its itemId (Internet number) or product link: name, brand, model, price, rating, description, images, availability and the per-order quantity limit. An unknown id or a link that is not a product page is refused with a clear message.
+Automatically get Home Depot product on homedepot.com. Get the details of one Home Depot product: name, brand, model, price, rating, images and availability.
 
 - Site: homedepot.com
 - Address: `reduck/homedepot.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's Internet number or link. You also get the description and the limit of items per order. An unknown id, or a link that is not a product page, is refused with a clear message. No account is needed.
 
 ## Run it
 
@@ -22,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.com/get-product
 ## Output
 
 - `itemId` (string, required)
+- `currency` (string | null, required): ISO 4217 code of the currency the page shows the prices in, such as USD.
 - `upc` (string | null, optional)
 - `url` (string | null, optional)
 - `name` (string | null, optional)
@@ -61,7 +66,7 @@ Required: product.
 
 ### What does it return?
 
-It returns upc, url, name, brand, image, price, images, itemId, rating, buyable, returnable, description, modelNumber, reviewCount, discontinued, originalPrice, quantityLimit, storeSkuNumber, availabilityType.
+It returns upc, url, name, brand, image, price, images, itemId, rating, buyable, currency, returnable, description, modelNumber, reviewCount, discontinued, originalPrice, quantityLimit, storeSkuNumber, availabilityType.
 
 ### Do I need to be logged in to homedepot.com?
 

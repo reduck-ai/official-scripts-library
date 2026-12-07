@@ -1,11 +1,15 @@
 # List Instacart cart items
 
-Automatically list Instacart cart items on instacart.com. Read one store's cart on Instacart.com (each store has its own cart), by store slug: the cart id, item count, total of the item prices Instacart shows, and each line with its line id, product id, item id (offerId), name, store, quantity, unit price and line price in US dollars, plus a review_hash per line to pass to Remove from Instacart cart. An empty cart returns no lines.
+Automatically list Instacart cart items on instacart.com. See what is in one store's Instacart cart, with each item's price in US dollars and the total.
 
 - Site: instacart.com
 - Address: `reduck/instacart.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+On Instacart each store has its own cart, so give it the store. For each line you get the product, the quantity, the unit price and the line price, and a check code for the Remove from Instacart cart script. An empty cart returns no lines. No account is needed.
 
 ## Run it
 

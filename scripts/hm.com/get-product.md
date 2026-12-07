@@ -1,11 +1,15 @@
 # Get H&M product
 
-Automatically get H&M product on hm.com. Read one product page of an H&M shop (France, United States or Germany, chosen with market) by product id, variant id or link: name, brand, description, price and list price as the page shows them, currency, rating and review count, breadcrumb, images, the sizes of this color each with the variant id to pass to Add H&M product to cart and whether it is in stock, and the other colors with their own product ids. A campaign price can apply only at checkout or above a cart total, so the cart can show a different price. A product id that does not exist, or a link of another shop than market, fails with an error that says so.
+Automatically get H&M product on hm.com. Get the details of one H&M product: price, sizes in stock, colors, rating and images.
 
 - Site: hm.com
 - Address: `reduck/hm.com/get-product`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+It works on the H&M shops of France, the United States and Germany. Give it a product id, a variant id or a link. Each size comes with the id to pass to the Add H&M product to cart script. A campaign price can apply only at checkout, so the cart can show another price. No account is needed.
 
 ## Run it
 
@@ -26,11 +30,11 @@ npx @reduck-ai/cli@latest run --script reduck/hm.com/get-product
 - `name` (string | null, required)
 - `price` (number | null, required)
 - `sizes` (array, required)
+- `images` (array, required)
 - `market` (string, required)
 - `currency` (string | null, required)
 - `available` (boolean, required)
 - `breadcrumb` (array, required)
-- `image_urls` (array, required)
 - `list_price` (number | null, required)
 - `product_id` (string, required)
 - `other_colors` (array, required)
@@ -60,7 +64,7 @@ Required: product. Optional: market.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, sizes, market, rating, currency, available, breadcrumb, image_urls, list_price, product_id, description, other_colors, review_count.
+It returns url, name, brand, color, price, sizes, images, market, rating, currency, available, breadcrumb, list_price, product_id, description, other_colors, review_count.
 
 ### Do I need to be logged in to hm.com?
 

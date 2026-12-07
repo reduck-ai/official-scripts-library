@@ -1,11 +1,15 @@
 # Hugging Face — get a model, dataset or Space
 
-Automatically get a model, dataset or Space on huggingface.co. Get one Hugging Face model, dataset or Space by id (e.g. "google/gemma-2b"): URL, author, commit sha, private / gated / disabled flags, likes, downloads, pipeline tag, library, license, tags, Space SDK and runtime stage, the full file list, and created / last-modified dates. Public repos need no sign-in; when signed in, the account's own private repos resolve too. An unknown or inaccessible repo is a clear error.
+Automatically get a model, dataset or Space on huggingface.co. Get the details of a Hugging Face model, dataset or Space: downloads, likes, license, tags and files.
 
 - Site: huggingface.co
 - Address: `reduck/huggingface.co/get_repo`
-- Updated: 2026-11-19 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the repo's id. Use it to check a model or dataset before you use it. You get its link, author, flags such as private or gated, likes, downloads, task, library, license, tags, file list and dates. Public repos need no account. With a signed-in browser, your own private repos work too.
 
 ## Run it
 
@@ -78,6 +82,6 @@ Ask an AI agent connected to Reduck to run reduck/huggingface.co/get_repo, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/huggingface.co/get_repo

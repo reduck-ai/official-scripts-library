@@ -1,11 +1,15 @@
 # Get Instagram following
 
-Automatically get Instagram following on instagram.com. List the accounts an Instagram user follows, by their username, one page per run. Returns username, count, has_more, next_cursor and following (pk, username, full_name, is_private, is_verified, profile_pic_url). To read the next page, run it again with cursor set to next_cursor; has_more is false and next_cursor null on the last page. A username that does not exist, or a private account this account does not follow, fails with an error that says so.
+Automatically get Instagram following on instagram.com. List the accounts an Instagram user follows, one page per run.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_following`
-- Updated: 2026-11-11 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a username. Each account has its username, full name, profile picture, and whether it is private or verified. Run it again with the cursor to get the next page. A private account that you do not follow fails. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns count, has_more, username, following, next_cursor.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_following, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_following

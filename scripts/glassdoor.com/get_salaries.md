@@ -1,11 +1,15 @@
 # Get Glassdoor salary estimates
 
-Automatically get Glassdoor salary estimates on glassdoor.com. Get Glassdoor's base-pay distribution (10th, 25th, median, 75th and 90th percentile) for a job title in a chosen country, with no sign-in. A title Glassdoor has no figures for is refused. Glassdoor serves a country's figures only to a browser on a network in that country; otherwise the request is refused.
+Automatically get Glassdoor salary estimates on glassdoor.com. Get Glassdoor's base pay range for a job title in a country: median and percentiles.
 
 - Site: glassdoor.com
 - Address: `reduck/glassdoor.com/get_salaries`
-- Updated: 2026-11-03 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare pay before a job offer or a hire. You get the 10th, 25th, 50th, 75th and 90th percentile of base pay. Glassdoor gives a country's figures only to a browser on a network in that country. A title without figures is refused. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/glassdoor.com/get_salaries, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/glassdoor.com/get_salaries

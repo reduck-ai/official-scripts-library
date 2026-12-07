@@ -1,11 +1,15 @@
 # Remove a product from the Holland & Barrett cart
 
-Automatically remove a product from the Holland & Barrett cart on hollandandbarrett.com. Remove a product from the basket of this browser on Holland & Barrett UK (hollandandbarrett.com, the United Kingdom store), from its Holland & Barrett product id or product page link, whatever its quantity, with the basket page's own quantity button. Returns removed and the basket after it: each line with its product id, sku, name, seller, quantity, unit price and line price in pounds (GBP), the item count, the total and the currency. A product that is not in the basket gives removed false and the basket unchanged, not an error. Works as a guest, with no account.
+Automatically remove a product from the Holland & Barrett cart on hollandandbarrett.com. Remove a product from your Holland & Barrett UK basket and see the basket after the change.
 
 - Site: hollandandbarrett.com
 - Address: `reduck/hollandandbarrett.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or the product page link. It removes the whole line, whatever its quantity, from the basket of the browser, as you. A product that is not in the basket is reported as not removed, and the basket stays the same. Prices are in pounds. No account is needed.
 
 ## Run it
 

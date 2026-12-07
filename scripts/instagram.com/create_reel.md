@@ -1,11 +1,15 @@
 # Create Instagram reel
 
-Automatically create Instagram reel on instagram.com. Publish an Instagram reel from an attached mp4 file or a video URL (fetched in-browser, max 25MB; a local file can be served over localhost). Accepts the default cover and confirms the reel was shared, including the caption that was actually applied. dry_run stops just before Share.
+Automatically create Instagram reel on instagram.com. Publish an Instagram reel from a video file or a video link, with your caption.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/create_reel`
-- Updated: 2026-10-22 (v22)
+- Updated: 2026-12-01 (v22)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to post a reel without the Instagram app. The video must be an mp4 file or a link, 25 MB at most. It keeps the default cover and confirms that the reel was shared, with the caption that Instagram applied. It posts the reel publicly as you; a dry run stops just before Share. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns pk, url, code, shared, caption, dry_run, video_bytes, caption_applied
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/create_reel, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/create_reel

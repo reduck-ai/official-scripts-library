@@ -4,7 +4,7 @@ Automatically search Google on google.com. You get about ten organic results per
 
 - Site: google.com
 - Address: `reduck/google.com/search_site`
-- Updated: 2026-11-22 (v39)
+- Updated: 2026-12-02 (v41)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -58,7 +58,7 @@ Ask an AI agent connected to Reduck to run reduck/google.com/search_site, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 ### How do I get more than 10 Google results for one query?
 

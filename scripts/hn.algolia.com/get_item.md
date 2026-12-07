@@ -1,11 +1,15 @@
 # Get a Hacker News item from HN Search by Algolia
 
-Automatically get a Hacker News item from HN Search by Algolia on hn.algolia.com. Read one Hacker News story, comment, job or poll by its id from HN Search (hn.algolia.com): type, title, link, author, points, creation time, text, parent and story ids, its Hacker News item link, and the ids of its direct child comments with their count. Get ids from hn.algolia.com/search. An id with no item gives an error that says so.
+Automatically get a Hacker News item from HN Search by Algolia on hn.algolia.com. Read one Hacker News story, comment, job or poll by its id, through HN Search by Algolia.
 
 - Site: hn.algolia.com
 - Address: `reduck/hn.algolia.com/get_item`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get the title, link, author, points, time, text and the ids of its direct replies. Use it to follow a thread or check a post. An id with no item gives an error that says so. No account is needed.
 
 ## Run it
 

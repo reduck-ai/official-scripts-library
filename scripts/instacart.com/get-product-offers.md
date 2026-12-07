@@ -1,11 +1,15 @@
 # Get Instacart product offers
 
-Automatically get Instacart product offers on instacart.com. List the stores that sell one Instacart.com product in the delivery area Instacart has for this browser, with each store's price in US dollars, its regular price when discounted and the discount text. Returns the postal code used. Pass a store's slug to Search Instacart store products or Add to Instacart cart.
+Automatically get Instacart product offers on instacart.com. Compare the stores that sell one Instacart product near you, with each store's price in US dollars.
 
 - Site: instacart.com
 - Address: `reduck/instacart.com/get-product-offers`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the cheapest store for a product. For each store you get the price, the regular price when there is a discount, and the discount text. It uses the delivery area Instacart has for this browser and returns the postal code it used. No account is needed.
 
 ## Run it
 

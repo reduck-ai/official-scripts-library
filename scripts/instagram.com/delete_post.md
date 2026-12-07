@@ -1,11 +1,15 @@
 # Delete Instagram post
 
-Automatically delete Instagram post on instagram.com. Delete one of your own Instagram posts or reels by shortcode. Opens the post, drives More options then Delete and the confirmation, and then reloads the post's link to prove it is really gone before reporting success. Returns the shortcode, the media id when Instagram exposes it, and whether the post was verified as removed. Fails clearly when the shortcode is not available to you (already deleted, private, or another account's) and when the post is still live after the confirmation.
+Automatically delete Instagram post on instagram.com. Delete one of your own Instagram posts or reels.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/delete_post`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's short code. It deletes the post as you, then opens its link again to check that it is gone. You cannot delete a post of another account. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns pk, shortcode, did_delete, verified_gone.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/delete_post, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/delete_post

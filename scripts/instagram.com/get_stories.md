@@ -1,11 +1,15 @@
 # Get Instagram user stories
 
-Automatically get Instagram user stories on instagram.com. Get an Instagram account's currently live story items by username (get_profile returns it). Returns the username, the numeric user_id and items (id, taken_at, expiring_at, media_type 1=photo/2=video, image_url, video_url). Reading does not mark the stories as viewed. Empty items means no live story (they expire after 24 hours) or none visible to you. An unknown username is an error.
+Automatically get Instagram user stories on instagram.com. Get the live stories of an Instagram account, with the photo or video link of each one.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_stories`
-- Updated: 2026-11-24 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the username. Reading does not mark the stories as viewed. An empty list means there is no live story, or none you can see. An unknown username gives an error. It needs a browser signed in to Instagram.
 
 ## Run it
 

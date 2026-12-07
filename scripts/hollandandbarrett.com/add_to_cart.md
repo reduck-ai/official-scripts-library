@@ -1,11 +1,15 @@
 # Add a product to the Holland & Barrett cart
 
-Automatically add a product to the Holland & Barrett cart on hollandandbarrett.com. Add a product of Holland & Barrett UK (hollandandbarrett.com, the United Kingdom store) to the basket of this browser, from its Holland & Barrett product id or product page link, with a quantity, as the product page's add to basket button does. Each size of a product has its own product id (see sizes in Get Holland & Barrett product). Returns the product id, its sku (offerId) and name, the units added, and the basket after the add: each line with its product id, sku, name, seller, quantity, unit price and line price in pounds (GBP), the item count, the total and the currency. Works as a guest, with no account: lines already in the basket stay. Nothing is ordered or paid. An unknown product, a product page with no add button, or an add the site refuses fails with an error that says so.
+Automatically add a product to the Holland & Barrett cart on hollandandbarrett.com. Add a Holland & Barrett UK product to the basket of this browser and get the basket afterwards, with prices in pounds.
 
 - Site: hollandandbarrett.com
 - Address: `reduck/hollandandbarrett.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or product page link and a quantity. Each size has its own product id, which you get from the Get Holland & Barrett product script. It adds the product to the basket as you, and lines already in the basket stay. Nothing is ordered or paid. No account is needed.
 
 ## Run it
 

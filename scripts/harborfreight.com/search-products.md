@@ -1,11 +1,15 @@
 # Search Harbor Freight products
 
-Automatically search Harbor Freight products on harborfreight.com. Search the Harbor Freight catalogue by keyword and return one page of results (36 per page) with price, rating and stock status.
+Automatically search Harbor Freight products on harborfreight.com. Search the Harbor Freight catalog and get products with price, rating and stock status.
 
 - Site: harborfreight.com
 - Address: `reduck/harborfreight.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-05 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find tools and compare prices on harborfreight.com. You get one page of 36 results per run. No account is needed.
 
 ## Run it
 

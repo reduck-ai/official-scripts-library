@@ -1,11 +1,15 @@
 # Hugging Face whoami (signed-in account)
 
-Report which Hugging Face account this browser is signed in as: the user id, Hub username, full name, email (and whether it is verified), Pro status, and every organization with the account's role there. When the browser is not signed in to Hugging Face, the run fails with a signed-out error asking you to sign in, so it can be used to check a session before running other Hugging Face scripts.
+Check which Hugging Face account this browser is signed in to, with its organizations and your role in each.
 
 - Site: huggingface.co
 - Address: `reduck/huggingface.co/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Hugging Face scripts. You get the user id, username, full name, email and if it is verified, Pro status and organizations. If the browser is signed out, the run fails and asks you to sign in.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns name, orgs, email, isPro, userId, evidence, fullName, loggedIn, usern
 
 ### Do I need to be logged in to huggingface.co?
 
-Yes. It acts as you on huggingface.co: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the huggingface.co cookies saved by the Reduck extension.
+Yes. It acts as you on huggingface.co: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for huggingface.co.
 
 ### Does it change anything on huggingface.co, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/huggingface.co/whoami, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/huggingface.co/whoami

@@ -1,11 +1,15 @@
 # Get Instagram comment replies
 
-Automatically get Instagram comment replies on instagram.com. Fetch the threaded replies of a specific comment on a post/reel. Needs the post shortcode and the comment id (from get_post_comments' id field). Returns the parent comment id, child_comment_count, and replies (id, text, user, verified, like_count, created_at). Only returns one page of replies — Instagram doesn't expose further pagination through this method.
+Automatically get Instagram comment replies on instagram.com. Get the replies to one comment on an Instagram post or reel, with author and likes.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_comment_replies`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it after the get_post_comments script, with the post and the comment. You get each reply's text, author, verified badge, like count and time, plus the number of replies. It returns only one page of replies. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns replies, comment_id, child_comment_count.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_comment_repl
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_comment_replies

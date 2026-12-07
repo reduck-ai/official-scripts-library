@@ -1,11 +1,15 @@
 # Edit Instagram bio
 
-Automatically edit Instagram bio on instagram.com. Update the signed-in Instagram account's bio ("Presentación"/About text shown on the profile). Running it again with the same text does nothing new — it reports no change instead of resubmitting. Website and username/name fields aren't editable from this page (Instagram restricts them to the mobile app / Meta Accounts Center), so only bio is covered.
+Automatically edit Instagram bio on instagram.com. Change the bio of your Instagram profile.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/edit_own_profile`
-- Updated: 2026-11-23 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+It changes the bio as you. If the bio already has that text, it changes nothing and says so. It cannot change your name, username or website. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns bio, changed.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/edit_own_profile
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/edit_own_profile

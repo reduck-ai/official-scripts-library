@@ -1,11 +1,15 @@
 # Create a GitHub issue
 
-Automatically create a GitHub issue on github.com. Open a new issue in a GitHub repository as the signed-in account, with a title and an optional Markdown body, through the repository's own New issue form. Returns the new issue's number and link, confirmed in the repository's issue list. The account needs permission to open issues there, and the repository must have issues turned on.
+Automatically create a GitHub issue on github.com. Open a new issue in a GitHub repository, with a title and an optional Markdown body.
 
 - Site: github.com
 - Address: `reduck/github.com/create_issue`
-- Updated: 2026-11-04 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to report a bug or log a task from an agent. It opens the issue as you and returns its number and link, confirmed in the issue list. Your account needs permission to open issues there, and the repository must have issues turned on. It needs a browser signed in to GitHub.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns url, repo, title, number, verified.
 
 ### Do I need to be logged in to github.com?
 
-Yes. It acts as you on github.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the github.com cookies saved by the Reduck extension.
+Yes. It acts as you on github.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for github.com.
 
 ### Does it change anything on github.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/github.com/create_issue, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/github.com/create_issue

@@ -1,11 +1,15 @@
 # Add to GameStop cart
 
-Automatically add to GameStop cart on gamestop.com. Add a GameStop product (one condition, such as New or Pre-Owned) to the cart of the browser, with a quantity, and return the cart.
+Automatically add to GameStop cart on gamestop.com. Add a GameStop product to this browser's cart, in one condition such as New or Pre-Owned.
 
 - Site: gamestop.com
 - Address: `reduck/gamestop.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a GameStop cart with a quantity of your choice. You get the cart after the add. No account is needed.
 
 ## Run it
 

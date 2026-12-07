@@ -1,11 +1,15 @@
 # Search Home Depot products
 
-Automatically search Home Depot products on homedepot.com. Search HomeDepot.com (US) products by free-text query, one page at a time.
+Automatically search Home Depot products on homedepot.com. Search Home Depot (US) products, one page at a time.
 
 - Site: homedepot.com
 - Address: `reduck/homedepot.com/search-products`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-05 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products or follow prices on HomeDepot.com. No account is needed.
 
 ## Run it
 
@@ -23,8 +27,8 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
-- `products` (array, required)
 - `url` (string, optional)
 - `total` (integer | null, optional)
 
@@ -48,7 +52,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns url, page, query, total, products.
+It returns url, page, items, query, total.
 
 ### Do I need to be logged in to homedepot.com?
 

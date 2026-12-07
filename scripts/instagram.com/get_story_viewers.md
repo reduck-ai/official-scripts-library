@@ -1,11 +1,15 @@
 # Get Instagram story viewers
 
-Automatically get Instagram story viewers on instagram.com. List who has viewed your currently active Instagram stories. For each live story item, returns its id, posted and expiry times, photo or video, the total viewer count Instagram reports, and the viewers (id, username, full name, verified badge, profile picture). Pass storyId to read a single item, and limit to cap viewers per item (default 100); truncated tells you when there are more. hasActiveStory is false when nothing is live, since stories expire after 24h. Read-only. It only covers the signed-in account's own stories.
+Automatically get Instagram story viewers on instagram.com. See who viewed your live Instagram stories, with the viewer count for each story.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_story_viewers`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to know who watches your stories before they expire after 24 hours. For each viewer you get the username, full name, verified badge and profile picture. It returns up to 100 viewers per story by default and says when there are more. It only covers your own stories and only reads data. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns userId, stories, username, hasActiveStory.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_story_viewer
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_story_viewers

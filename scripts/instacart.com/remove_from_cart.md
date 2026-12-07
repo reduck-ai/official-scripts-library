@@ -1,11 +1,15 @@
 # Remove from Instacart cart
 
-Automatically remove from Instacart cart on instacart.com. Remove a product's whole line from one store's Instacart.com cart, by store slug and product id, after checking the line is still the one reviewed: pass the review_hash that List Instacart cart items gave for it. If the line changed (quantity or price), nothing is removed and the error gives the line as it is now and its new hash. Returns that store's cart after the removal.
+Automatically remove from Instacart cart on instacart.com. Remove a product from one store's Instacart cart, only if the line is still the one you checked.
 
 - Site: instacart.com
 - Address: `reduck/instacart.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean a cart safely. Give the store, the product's id and the check code from the list cart script. If the quantity or price changed, nothing is removed and you get the line as it is now. You get that store's cart after the removal. No account is needed.
 
 ## Run it
 

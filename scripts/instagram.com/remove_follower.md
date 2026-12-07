@@ -1,11 +1,15 @@
 # Remove a follower
 
-Automatically remove a follower on instagram.com. Remove a follower from the signed-in Instagram account. Irreversible from Instagram's own UI — the removed account would have to refollow to reconnect.
+Automatically remove a follower on instagram.com. Remove a follower from your Instagram account.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/remove_follower`
-- Updated: 2026-10-06 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to stop one account from following you. It removes the follower as you. You cannot undo it: the account must follow you again to reconnect. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns removed, username.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/remove_follower,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/remove_follower

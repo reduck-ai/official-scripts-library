@@ -1,11 +1,15 @@
 # Search HP products
 
-Automatically search HP products on hp.com. Search the HP US store (hp.com/us-en/shop) by free-text query and return one page of results (24 per page): query, page, sort, total_count, page_count, has_next_page and items (product_id, which is the HP part number, name, url, price after instant savings, list_price, currency, image_url, rating, review_count, stock_status, product_class, category). Sort by relevance, price_low, price_high, newest or top_rated. A query with no match returns an empty list. A page past page_count returns an empty list. Prices are in US dollars, as HP shows them to a guest.
+Automatically search HP products on hp.com. Search the HP US store and get 24 products per page, with price, list price, rating and stock status.
 
 - Site: hp.com
 - Address: `reduck/hp.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare HP laptops, printers or accessories. You can sort by relevance, price, newest or top rated. Prices are in US dollars, as HP shows them to a guest. A search with no match returns an empty list. No account is needed.
 
 ## Run it
 
@@ -36,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/hp.com/search-products
 
 ### What does "Search HP products" do?
 
-Search the HP US store (hp.com/us-en/shop) by free-text query and return one page of results (24 per page): query, page, sort, total_count, page_count, has_next_page and items (product_id, which is the HP part number, name, url, price after instant savings, list_price, currency, image_url, rating, review_count, stock_status, product_class, category). Sort by relevance, price_low, price_high, newest or top_rated. A query with no match returns an empty list. A page past page_count returns an empty list. Prices are in US dollars, as HP shows them to a guest.
+Search the HP US store (hp.com/us-en/shop) by free-text query and return one page of results (24 per page): query, page, sort, total_count, page_count, has_next_page and items (product_id, which is the HP part number, name, url, price after instant savings, list_price, currency, images, rating, review_count, stock_status, product_class, category). Sort by relevance, price_low, price_high, newest or top_rated. A query with no match returns an empty list. A page past page_count returns an empty list. Prices are in US dollars, as HP shows them to a guest.
 
 ### How do I automatically search HP products on hp.com?
 

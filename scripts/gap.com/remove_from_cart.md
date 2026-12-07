@@ -1,11 +1,15 @@
 # Remove a product from the Gap cart
 
-Automatically remove a product from the Gap cart on gap.com. Remove lines from the Gap US (gap.com) shopping bag of this browser and return the bag as the site holds it afterwards. Give lineId to remove one line, or offerId to remove every line of that size. Both come from List the items in the Gap cart. Returns removed (true when lines were removed, false when no line matched, and then nothing is changed), the number of units, the estimated total before tax and shipping, and each line left with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars. Works as a guest, with no account.
+Automatically remove a product from the Gap cart on gap.com. Remove lines from your Gap shopping bag and see the bag after, with prices in US dollars.
 
 - Site: gap.com
 - Address: `reduck/gap.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to change an order on gap.com before you pay. You can remove one line, or every line of one size. If no line matches, nothing changes. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Mute an Instagram DM thread
 
-Automatically mute an Instagram DM thread on instagram.com. Mute or unmute notifications for an Instagram DM conversation, by the conversation partner's username. Muting supports a duration (1 hour, 8 hours, 24 hours, or until you turn it back on); unmuting applies immediately. Idempotent — reports if the thread is already in the requested state instead of re-toggling.
+Automatically mute an Instagram DM thread on instagram.com. Mute or unmute an Instagram direct message conversation, by the other person's username.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/mute_dm_thread`
-- Updated: 2026-11-02 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to stop notifications from a busy conversation. You can mute for 1 hour, 8 hours, 24 hours or until you turn it back on. If the conversation is already in the state you ask for, it tells you so and changes nothing. It changes the setting as you. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns muted, status, threadId, username.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/mute_dm_thread, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/mute_dm_thread

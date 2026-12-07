@@ -1,11 +1,15 @@
 # Get Google Search autocomplete suggestions
 
-Automatically get Google Search autocomplete suggestions on google.com. Get the autocomplete suggestions Google Search offers for a query, in the order it ranks them: the completions that appear as you type in the search box. Partial input works well, so "best crm for" returns the ways people finish that phrase, useful for SEO and keyword research. Suggestions follow the browser's account and location. A query Google has no completions for returns an empty list. Google sometimes answers an unfamiliar term with completions of a similar one.
+Automatically get Google Search autocomplete suggestions on google.com. Get the suggestions Google shows as you type a search, in Google's order.
 
 - Site: google.com
 - Address: `reduck/google.com/search_suggestions`
-- Updated: 2026-11-10 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Type the start of a phrase, for example "best crm for", and see how people finish it. Use it for SEO and keyword research. Suggestions follow the browser's account and location. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/google.com/search_suggestions,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/google.com/search_suggestions

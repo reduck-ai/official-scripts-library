@@ -1,11 +1,15 @@
 # React to an Instagram DM message
 
-Automatically react to an Instagram DM message on instagram.com. Add an emoji reaction to a message in an Instagram DM thread. Targets the last message by default, or one identified by message id.
+Automatically react to an Instagram DM message on instagram.com. Add an emoji reaction to a message in an Instagram direct message thread.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/react_to_message`
-- Updated: 2026-10-22 (v22)
+- Updated: 2026-12-01 (v22)
 - Author: Reduck AI (reduck)
+
+## About
+
+It reacts to the last message of the thread by default, or to the message whose id you give. It adds the reaction as you. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns status, reaction, threadId, username, messageId, targetText.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/react_to_message
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/react_to_message

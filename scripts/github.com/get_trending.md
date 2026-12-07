@@ -1,11 +1,15 @@
 # Get GitHub trending repositories
 
-Automatically get GitHub trending repositories on github.com. List GitHub's Trending repositories, a page with no official API, optionally filtered by language and period (daily/weekly/monthly). Returns repo, url, description, language, stars, forks, and stars gained over the period.
+Automatically get GitHub trending repositories on github.com. List the trending repositories on GitHub, with stars, forks and the stars gained in the period.
 
 - Site: github.com
 - Address: `reduck/github.com/get_trending`
-- Updated: 2026-10-28 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow popular open-source projects. You can filter by language and by period: daily, weekly or monthly. GitHub has no official API for this page. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/github.com/get_trending, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/github.com/get_trending

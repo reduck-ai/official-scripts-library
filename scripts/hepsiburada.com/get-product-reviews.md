@@ -1,11 +1,15 @@
 # Get Hepsiburada product reviews
 
-Automatically get Hepsiburada product reviews on hepsiburada.com. Fetch the customer reviews of one Hepsiburada (hepsiburada.com) product, 10 at a time, by its id (the product_id of Search Hepsiburada products) or its hepsiburada.com product link. Takes Hepsiburada's sort orders and a star filter. Returns the product's rating summary (average, rating count, count per star), page, total_pages, has_next_page and reviews (id, rating, text, author, date, verified_purchase, likes, dislikes, seller, product_id, images). Hepsiburada pools the reviews of all variants of a product, so product_id says which variant the reviewer bought. Review text is in Turkish, as written; author names are masked by Hepsiburada. When nothing matches the star filter, reviews is empty.
+Automatically get Hepsiburada product reviews on hepsiburada.com. Read the customer reviews of one Hepsiburada product, 10 at a time, with its rating summary.
 
 - Site: hepsiburada.com
 - Address: `reduck/hepsiburada.com/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what buyers say about a product. You can sort the reviews and filter them by stars. Hepsiburada puts the reviews of all variants together, so each review says which variant the buyer got. Review text is in Turkish, as written. No account is needed.
 
 ## Run it
 

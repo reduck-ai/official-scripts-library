@@ -1,11 +1,15 @@
 # Get Instagram user reels
 
-Automatically get Instagram user reels on instagram.com. Fetch an Instagram user's reels from their profile's Reels tab, in the order the tab shows them. Returns count, complete and reels; each reel has pk, code, url, thumbnail, like_count (null when the owner hides likes), play_count, comment_count and product_type. count=0 returns every reel. complete is true only when the end of the tab was reached, false when count stopped it first. An account with no reels returns an empty list; a username that does not exist fails with an error that says so. Posting date, caption, video link and duration are not in the Reels tab; open a reel to get them.
+Automatically get Instagram user reels on instagram.com. Get an Instagram account's reels, with their plays, likes and comments.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_user_reels`
-- Updated: 2026-11-11 (v15)
+- Updated: 2026-11-30 (v15)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a username. Use it to see which reels work best for a creator or a competitor. Likes are empty when the owner hides them. The posting date and caption are not in this list; open a reel to get them. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns count, reels, complete.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_user_reels, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_user_reels

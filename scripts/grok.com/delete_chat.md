@@ -1,11 +1,15 @@
 # Delete Grok Chat
 
-Automatically delete Grok Chat on grok.com. Permanently delete one Grok conversation by id. Deletion happens immediately when clicked — Grok shows a brief in-app "Undo" toast, but this script does not wait for or use it, so treat the deletion as irreversible once this returns.
+Automatically delete Grok Chat on grok.com. Delete one Grok conversation, by its id.
 
 - Site: grok.com
 - Address: `reduck/grok.com/delete_chat`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up your Grok chat history. It deletes the conversation as you, at once, and does not use the undo option. Think of the deletion as permanent. It needs a browser signed in to Grok.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns deleted, conversationId.
 
 ### Do I need to be logged in to grok.com?
 
-Yes. It acts as you on grok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the grok.com cookies saved by the Reduck extension.
+Yes. It acts as you on grok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for grok.com.
 
 ### Does it change anything on grok.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/grok.com/delete_chat, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/grok.com/delete_chat

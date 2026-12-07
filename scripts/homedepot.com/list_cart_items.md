@@ -1,11 +1,15 @@
 # List Home Depot cart items
 
-Automatically list Home Depot cart items on homedepot.com. Returns the homedepot.com cart of this browser (guest or signed in): item count, total and every line with its line id, product id, name, quantity, unit and line price. An empty cart returns count 0 and no lines.
+Automatically list Home Depot cart items on homedepot.com. Get the Home Depot cart of this browser, with each line's product, quantity and prices and the cart total.
 
 - Site: homedepot.com
 - Address: `reduck/homedepot.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a cart before checkout. It works on a guest cart or a signed-in cart. An empty cart returns a count of 0 and no lines. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Station F HAL whoami (signed-in account)
 
-Report which Station F HAL account this browser is signed in as: the account email. When the browser is signed out of HAL, the run fails with a signed-out error asking you to sign in to hal.stationf.co.
+Check which Station F HAL account this browser is signed in to, by its email.
 
 - Site: hal.stationf.co
 - Address: `reduck/hal.stationf.co/whoami`
-- Updated: 2026-11-10 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Station F HAL scripts. If the browser is signed out, the run fails and asks you to sign in to hal.stationf.co. It reads nothing else from the account.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns email, evidence, loggedIn.
 
 ### Do I need to be logged in to hal.stationf.co?
 
-Yes. It acts as you on hal.stationf.co: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the hal.stationf.co cookies saved by the Reduck extension.
+Yes. It acts as you on hal.stationf.co: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for hal.stationf.co.
 
 ### Does it change anything on hal.stationf.co, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/hal.stationf.co/whoami, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/hal.stationf.co/whoami

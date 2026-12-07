@@ -1,11 +1,15 @@
 # Get an Instagram post
 
-Automatically get an Instagram post on instagram.com. Read one Instagram post or reel by its shortcode, the X in instagram.com/p/X/ or instagram.com/reel/X/. Returns its id, type (photo, video or carousel), when it was posted, the caption, the author, coauthors, like, comment and repost counts, location, tagged accounts, paid-partnership flags, size, the image and video links, and each item of a carousel. like_count is null when the author hides likes, which like_count_hidden says. Image and video links are signed and expire after some days, so download what you need to keep. A post that was removed, is private to this account, or a wrong code fails with a message that says so. For the comments use instagram.com/get_post_comments, and for who liked it instagram.com/get_post_likers.
+Automatically get an Instagram post on instagram.com. Read one Instagram post or reel: caption, author, like and comment counts, and its image and video links.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_post`
-- Updated: 2026-11-11 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the code from the post or reel link. You also get the date, location, tagged accounts, paid-partnership flags and each item of a carousel. The like count is empty when the author hides likes, and the media links expire after some days, so download what you want to keep. For comments and likers, use the get_post_comments and get_post_likers scripts. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -72,7 +76,7 @@ It returns id, url, code, width, author, height, caption, carousel, location, ta
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -84,6 +88,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_post, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_post

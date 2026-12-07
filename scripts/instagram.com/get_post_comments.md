@@ -1,11 +1,15 @@
 # Get Instagram post comments
 
-Automatically get Instagram post comments on instagram.com. Fetch the top-level comments of an Instagram post or reel by its shortcode or link, in Instagram's own order, plus its caption and counts. Returns code, url, caption, comments (id, text, user, verified, created_at, like_count, reply_count), like_count, view_count, comment_count (Instagram's count, replies included), comments_disabled and complete. Reads up to count comments (default 12); complete is true only when every top-level comment was read, false when count stopped the list first. Replies are not included. A post with no comments returns an empty list. A post that was removed, is private to this account, or a wrong code fails with an error that says so.
+Automatically get Instagram post comments on instagram.com. Get the comments of an Instagram post or reel, with its caption and counts.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_post_comments`
-- Updated: 2026-11-11 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's code or link. Use it to read what people say under a post. You get each top-level comment's text, author, date, likes and reply count, plus the post's likes, views and comment count. It reads 12 comments by default, and replies are not included. A removed or private post gives a clear error. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns url, code, caption, comments, complete, like_count, view_count, comme
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/get_post_comment
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/get_post_comments

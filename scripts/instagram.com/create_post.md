@@ -1,11 +1,15 @@
 # Create Instagram post
 
-Automatically create Instagram post on instagram.com. Publish an Instagram feed post, a single image or a carousel of up to 10, from an attached file, image URLs, or inline base64 bytes. Drives the web composer (New post, crop, edit, caption, Share) and returns code, pk, url and the caption Instagram recorded. dry_run stops just before Share. Supersedes create_post_from_file.
+Automatically create Instagram post on instagram.com. Publish an Instagram feed post with one image or a carousel of up to 10.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/create_post`
-- Updated: 2026-10-22 (v23)
+- Updated: 2026-12-01 (v23)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the images as a file, links or image data, and a caption. It publishes the post as you and returns the post's code, id, link and caption. A dry run stops just before Share. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -60,7 +64,7 @@ It returns pk, url, code, caption, dry_run, image_bytes, carousel_count, caption
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/create_post, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/create_post

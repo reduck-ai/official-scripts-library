@@ -1,11 +1,15 @@
 # Send Instagram DM
 
-Automatically send Instagram DM on instagram.com. Send a DM to an Instagram user by their username: plain text, an image attachment, or both together. Takes the image as base64 so it runs from any client. Returns ids/timestamps for whichever parts were sent, and the recipient-side restriction banner if one is shown right after sending.
+Automatically send Instagram DM on instagram.com. Send an Instagram direct message with text, an image or both.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/send_message`
-- Updated: 2026-10-22 (v33)
+- Updated: 2026-12-01 (v33)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the username and your message. You get the ids and times of what was sent. If Instagram shows a restriction banner just after, you get it too. It sends the message as you. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -62,7 +66,7 @@ It returns notice, dry_run, message, filename, username, messageId, timestampMs,
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/send_message, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/send_message

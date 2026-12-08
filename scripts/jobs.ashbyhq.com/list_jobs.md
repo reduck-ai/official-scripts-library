@@ -1,11 +1,15 @@
 # List job board postings
 
-Automatically list job board postings on jobs.ashbyhq.com. List every open position on an Ashby-hosted job board (jobs.ashbyhq.com/&lt;board&gt;).
+Automatically list job board postings on jobs.ashbyhq.com. List every open job on a company's Ashby job board.
 
 - Site: jobs.ashbyhq.com
 - Address: `reduck/jobs.ashbyhq.com/list_jobs`
-- Updated: 2026-11-03 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the hiring of a company that uses Ashby. Give it the name of the board in its link. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/jobs.ashbyhq.com/list_jobs, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/jobs.ashbyhq.com/list_jobs

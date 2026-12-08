@@ -4,7 +4,7 @@ Automatically search Apple Store products on apple.com. Search the US Apple Stor
 
 - Site: apple.com
 - Address: `reduck/apple.com/search-products`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-07 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

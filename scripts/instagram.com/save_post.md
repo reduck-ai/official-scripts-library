@@ -1,11 +1,15 @@
 # Save Instagram post
 
-Automatically save Instagram post on instagram.com. Save (bookmark) an Instagram post or reel by shortcode. Clicks the action-bar bookmark and confirms the Save→Remove flip. Fails loudly if already saved (no Save button) or unavailable. Returns shortcode and saved.
+Automatically save Instagram post on instagram.com. Save an Instagram post or reel to your saved items.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/save_post`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+It bookmarks the post as you and checks that it is saved. It fails if the post is already saved or not available. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns saved, shortcode, alreadySaved.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/save_post, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/save_post

@@ -4,7 +4,7 @@ Automatically search Amazon.com.au products on amazon.com.au. Search Amazon.com.
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/search-products`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-07 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/search-products
 - `items` (array, required): The results in page order, sponsored ones included.
 - `query` (string, required)
 - `currency` (string, required): ISO 4217 code of the currency of every price in this result, as the store displays it: the store's own (Australian dollars (AUD)) unless the browser prefers another, which Amazon then shows instead.
-- `has_next_page` (boolean, required): True when Amazon offers a next page. False on the last page and when nothing matches.
+- `has_next_page` (boolean, required): True when Amazon offers a next page of results for this search. False on the last page, on a page past the last one, and when nothing matches the query.
 
 ## FAQ
 

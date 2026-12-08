@@ -1,11 +1,15 @@
 # Add to Intersport cart
 
-Automatically add to Intersport cart on intersport.fr. Add one size of an intersport.fr product to the basket.
+Automatically add to Intersport cart on intersport.fr. Add one size of an Intersport France product to the basket.
 
 - Site: intersport.fr
 - Address: `reduck/intersport.fr/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an order on intersport.fr. It adds the product in the size you choose to the basket of this browser. No account is needed.
 
 ## Run it
 

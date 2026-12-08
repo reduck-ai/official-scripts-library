@@ -1,11 +1,15 @@
 # Download Stripe invoice/receipt PDF
 
-Automatically download Stripe invoice/receipt PDF on invoice.stripe.com. Download a Stripe-hosted invoice or payment receipt PDF from its hosted_invoice_url. Returns the file's real name and the path where the browser saved it (or a url to it on a managed browser), so you can read or move the PDF directly. Vendor-agnostic and login-free: the hosted_invoice_url is a public tokenized link, so it works for any Stripe-billed service (Claude, ChatGPT, X, Notion, Slack, Lovable, ...). An expired or dead URL fails cleanly.
+Automatically download Stripe invoice/receipt PDF on invoice.stripe.com. Download the PDF of a Stripe invoice or receipt from its link.
 
 - Site: invoice.stripe.com
 - Address: `reduck/invoice.stripe.com/download_invoice_pdf`
-- Updated: 2026-10-22 (v15)
+- Updated: 2026-11-30 (v15)
 - Author: Reduck AI (reduck)
+
+## About
+
+It works for any service that bills through Stripe, from the invoice link in your billing emails. You get the file's name and where it was saved, so you can read or move it. Use it to collect your SaaS invoices for your accounting. No account is needed, because the link itself gives access.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/invoice.stripe.com/download_in
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/invoice.stripe.com/download_invoice_pdf

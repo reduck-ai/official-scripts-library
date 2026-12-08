@@ -1,11 +1,15 @@
 # List JD Sports cart items
 
-Automatically list JD Sports cart items on jdsports.co.uk. List the shopping bag of this browser on JD Sports UK (jdsports.co.uk, the United Kingdom store): each line with its line id, product id, size sku (offerId), name, size, quantity, unit price and line price in pounds (GBP), plus the item count, the total with promotions applied, the subtotal before them, and the currency. The site can put units of one product on several lines of one unit when a promotion prices them differently. Works as a guest, with no account. A browser that never had a bag gives an empty one.
+Automatically list JD Sports cart items on jdsports.co.uk. List what is in the JD Sports UK shopping bag of this browser, with sizes, quantities and prices in pounds.
 
 - Site: jdsports.co.uk
 - Address: `reduck/jdsports.co.uk/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the bag before you change it or go to checkout. You get each line with its product, size, quantity and prices, plus the item count, the total with promotions and the subtotal. The site can split one product on several lines when a promotion prices units differently. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get Leroy Merlin product
 
-Automatically get Leroy Merlin product on leroymerlin.fr. Fetch one leroymerlin.fr product page from its link (as Search Leroy Merlin products returns it). Returns reference, offer id, name, brand, barcode, description, image, price in euros, availability, rating, review count, breadcrumb and the technical characteristics. The price and availability are those the site shows for the browser's current store, or the online price when no store is chosen. A link that is not a product page, or a product that no longer exists, fails with an error that says so.
+Automatically get Leroy Merlin product on leroymerlin.fr. Get the details of one Leroy Merlin France product: price in euros, availability and technical characteristics.
 
 - Site: leroymerlin.fr
 - Address: `reduck/leroymerlin.fr/get-product`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-07 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product link, for example from the Search Leroy Merlin products script. You get the reference, name, brand, barcode, description, image, rating and review count. The price and availability are those of the store chosen in the browser, or the online price when no store is chosen. No account is needed.
 
 ## Run it
 
@@ -21,26 +25,29 @@ npx @reduck-ai/cli@latest run --script reduck/leroymerlin.fr/get-product
 
 ## Output
 
+- `url` (string, required): The page of the product read.
 - `gtin` (string | null, required)
 - `name` (string | null, required)
 - `brand` (string | null, required)
 - `price` (number | null, required)
-- `rating` (number | null, required)
+- `images` (array, required)
+- `rating` (number | null, required): The product's average rating out of 5, as the page shows it beside the title. Null when nobody rated it.
 - `offerId` (string | null, required): Offer shown on the page, null when the page has no add button.
 - `currency` (string | null, required)
-- `imageUrl` (string | null, required)
+- `condition` (null, required): Always null: the page shows no condition.
 - `productId` (string | null, required)
 - `breadcrumb` (array, required)
 - `description` (string | null, required)
-- `reviewCount` (integer | null, required)
-- `availability` (string | null, required): Availability value the site declares, for example OnlineOnly.
+- `availability` (string | null, required): The first line of the page's "Comment l'obtenir ?" block, in the site's words: a store's stock line when the browser has chosen a store, else the first delivery line, such as "en 4 jours ouvrés en point relais ou locker dès 1,90 €". Null when the page shows none.
+- `review_count` (integer | null, required): The count the page shows beside the stars ("135 avis" is 135). Null when nobody rated it.
 - `characteristics` (array, required)
+- `offer_availability` (string | null, required): The availability code the page's product data declares, such as OnlineOnly or InStock. The page does not show it.
 
 ## FAQ
 
 ### What does "Get Leroy Merlin product" do?
 
-Fetch one leroymerlin.fr product page from its link (as Search Leroy Merlin products returns it). Returns reference, offer id, name, brand, barcode, description, image, price in euros, availability, rating, review count, breadcrumb and the technical characteristics. The price and availability are those the site shows for the browser's current store, or the online price when no store is chosen. A link that is not a product page, or a product that no longer exists, fails with an error that says so.
+Fetch one leroymerlin.fr product page from its link (as Search Leroy Merlin products returns it). Returns reference, offer id, name, brand, barcode, description, image, price in euros, availability, rating, review count, breadcrumb and the technical characteristics. The price and availability are those the site shows for the browser's current store, or the online price when no store is chosen. A link that is not a product page, or a product that no longer exists, fails with an error that says so. On a managed browser, set the country to FR: Leroy Merlin blocks the product page from a datacenter address.
 
 ### How do I automatically get Leroy Merlin product on leroymerlin.fr?
 
@@ -56,7 +63,7 @@ Required: url.
 
 ### What does it return?
 
-It returns gtin, name, brand, price, rating, offerId, currency, imageUrl, productId, breadcrumb, description, reviewCount, availability, characteristics.
+It returns url, gtin, name, brand, price, images, rating, offerId, currency, condition, productId, breadcrumb, description, availability, review_count, characteristics, offer_availability.
 
 ### Do I need to be logged in to leroymerlin.fr?
 

@@ -1,11 +1,15 @@
 # List La Redoute cart items
 
-Automatically list La Redoute cart items on laredoute.fr. Read this browser's La Redoute basket: each line's id, product, reference, colour, size, quantity, unit and line price in euros, and the review_hash that Remove from La Redoute cart needs, plus the item count and total to pay.
+Automatically list La Redoute cart items on laredoute.fr. See the items in your La Redoute basket, with colour, size, quantity and prices in euros.
 
 - Site: laredoute.fr
 - Address: `reduck/laredoute.fr/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the basket before you remove a line or order. Each line has the value that the Remove from La Redoute cart script needs. You also get the item count and the total to pay. No account is needed: it reads the basket of the browser.
 
 ## Run it
 

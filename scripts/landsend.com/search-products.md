@@ -1,11 +1,15 @@
 # Search Lands' End products
 
-Automatically search Lands' End products on landsend.com. Search Lands' End (landsend.com, US) products by keywords, 96 a page, in the order the site gives: number, name, link, price and regular price in US dollars, image and colors of each, plus the total count and the number of pages. The site's search also returns close matches, so keywords that match nothing exactly can still give products. A page past the last one gives an empty list. When Lands' End sends the keywords to another page instead of results, redirected_to gives that page.
+Automatically search Lands' End products on landsend.com. Search Lands' End products by keywords and get name, link, price and regular price in US dollars, image and colors.
 
 - Site: landsend.com
 - Address: `reduck/landsend.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare clothing on the Lands' End US store. You get 96 products per page, with the total count and the number of pages. The search also gives close matches, so keywords that match nothing exactly can still return products. No account is needed.
 
 ## Run it
 
@@ -23,10 +27,10 @@ npx @reduck-ai/cli@latest run --script reduck/landsend.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `pages` (integer | null, required): Number of result pages.
 - `query` (string, required)
 - `total` (integer | null, required): Number of products that match, on all pages.
-- `products` (array, required)
 - `redirected_to` (string | null, required): The page Lands' End sent these keywords to, when it is not a search results page.
 
 ## FAQ
@@ -49,7 +53,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, pages, query, total, products, redirected_to.
+It returns page, items, pages, query, total, redirected_to.
 
 ### Do I need to be logged in to landsend.com?
 

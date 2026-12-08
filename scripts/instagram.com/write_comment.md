@@ -1,11 +1,15 @@
 # Post Instagram comment
 
-Automatically post Instagram comment on instagram.com. Post a comment on an Instagram post or reel by its shortcode. Returns comment_id, shortcode, comment, username, and created_at.
+Automatically post Instagram comment on instagram.com. Post a comment on an Instagram post or reel.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/write_comment`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's shortcode and your text. It posts the comment as you. You get the comment id, the text, your username and the time it was posted. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns comment, username, shortcode, comment_id, created_at.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/write_comment, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/write_comment

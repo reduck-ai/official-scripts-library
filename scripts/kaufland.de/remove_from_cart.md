@@ -1,11 +1,15 @@
 # Remove from Kaufland cart
 
-Automatically remove from Kaufland cart on kaufland.de. Remove one line from this browser's kaufland.de cart. Takes the line id and its review_hash from List Kaufland cart items, refuses when the line changed since, then returns the cart.
+Automatically remove from Kaufland cart on kaufland.de. Remove one line from your Kaufland.de cart and see the cart after.
 
 - Site: kaufland.de
 - Address: `reduck/kaufland.de/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to change a cart before you order. First list the cart to get the line id and its check value. If the line changed since, nothing is removed. No account is needed.
 
 ## Run it
 

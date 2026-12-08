@@ -1,11 +1,15 @@
 # Add to Kaufland cart
 
-Automatically add to Kaufland cart on kaufland.de. Add one seller's offer for a kaufland.de product to this browser's cart, in a quantity from 1 to 10, then return the cart. Takes the product link and, when several sellers offer it, the offer_id that Get Kaufland product offers returns. Nothing is ordered.
+Automatically add to Kaufland cart on kaufland.de. Add a seller's offer for a Kaufland.de product to the cart and get the cart.
 
 - Site: kaufland.de
 - Address: `reduck/kaufland.de/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product link and a quantity from 1 to 10. When several sellers offer the product, pick one with the offer from the Get Kaufland product offers script. It adds the product to the cart of this browser. Nothing is ordered. No account is needed.
 
 ## Run it
 

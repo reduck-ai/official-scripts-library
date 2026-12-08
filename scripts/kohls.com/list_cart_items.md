@@ -1,11 +1,15 @@
 # List Kohl's cart items
 
-Automatically list Kohl's cart items on kohls.com. Read the Kohls.com cart of this browser: cart id, item count, order total in US dollars as Kohl's states it, and each line with its line id, product id, SKU (offerId), name, color, size, quantity, unit price and line price, plus a review_hash per line to pass to Remove from Kohl's cart. An empty cart returns no lines.
+Automatically list Kohl's cart items on kohls.com. Get the Kohl's cart of your browser, with each line's color, size, quantity and price in US dollars, and the order total.
 
 - Site: kohls.com
 - Address: `reduck/kohls.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or buy. Each line also gives a check code to pass to Remove from Kohl's cart. An empty cart gives no lines. No account is needed.
 
 ## Run it
 

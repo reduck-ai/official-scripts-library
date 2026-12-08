@@ -4,7 +4,7 @@ Automatically get Decathlon product on decathlon.fr. Get a Decathlon.fr product'
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/get-product`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-07 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,15 +29,18 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.fr/get-product
 - `name` (string | null, required): The product name, as the page writes it.
 - `price` (number | null, required): The price the page shows first, in euros: that of the first size of the color the link opens (the price of each size is in variants). Null when no size has a price.
 - `images` (array, required): Every picture of the color the link opens, main one first.
+- `rating` (number | null, required): Average stars out of 5, null when no one rated it.
 - `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
 - `variants` (array, required): The sizes of the color the link opens, in the page's order.
+- `condition` (string | null, required): The condition the page shows, in French: Seconde vie for a used or refurbished product. Null when it shows none, as for a new product.
+- `availability` (string | null, required): What the page shows about stock, in French: its stock sticker (Dernières quantités), else its first delivery line, mode and status as written (Livraison à domicile : Recevez-le à partir du mer. 9 déc.). Null when it draws neither. Never a button's words.
+- `review_count` (integer | null, required): Number of reviews shown beside the rating, null when the page shows none.
 - `brand` (string | null, optional)
 - `color` (string | null, optional): The color the link opens.
-- `rating` (number | null, optional)
+- `delivery` (array, optional): Every delivery line of the buy box, as Decathlon writes it: the mode (Livraison à domicile, Retrait en magasin) and its status (Recevez-le à partir du ..., Indisponible), empty when the page gives no status.
 - `model_id` (string | null, optional)
 - `description` (string | null, optional)
 - `other_colors` (array, optional)
-- `review_count` (integer | null, optional)
 - `item_group_id` (string | null, optional)
 
 ## FAQ
@@ -60,7 +63,7 @@ Required: url.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, images, rating, currency, model_id, variants, description, other_colors, review_count, item_group_id.
+It returns url, name, brand, color, price, images, rating, currency, delivery, model_id, variants, condition, description, availability, other_colors, review_count, item_group_id.
 
 ### Do I need to be logged in to decathlon.fr?
 

@@ -4,7 +4,7 @@ Automatically get G2 product profile on g2.com. Get a G2 product profile: rating
 
 - Site: g2.com
 - Address: `reduck/g2.com/get-product`
-- Updated: 2026-12-05 (v9)
+- Updated: 2026-12-07 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/g2.com/get-product
 
 ### What does "Get G2 product profile" do?
 
-Fetch a G2 product's profile by slug: vendor, star rating, review count, pricing tier names, and pros/cons themes with mention counts drawn from real user reviews. A slug G2 does not know fails with an error that points to g2.com/search_products.
+Fetch a G2 product's profile by slug: vendor, star rating, review count, pricing tier names, and pros/cons themes with mention counts drawn from real user reviews. A slug G2 does not know fails with an error that points to g2.com/search_products. G2's bot check blocks Reduck cloud browsers. Run this script on a paired browser.
 
 ### How do I automatically get G2 product profile on g2.com?
 

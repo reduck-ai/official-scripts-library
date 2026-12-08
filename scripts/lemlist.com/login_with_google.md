@@ -1,11 +1,15 @@
 # lemlist login (Google SSO)
 
-Log into lemlist with Google sign-in, handling the Google account chooser and consent screen. Returns straight away if already signed in, and reports the lemlist account. Optionally pass which Google account to use. Needs a browser already signed in to Google and a Google account that is already a lemlist user.
+Sign in to lemlist with Google, and see which lemlist account is signed in.
 
 - Site: lemlist.com
 - Address: `reduck/lemlist.com/login_with_google`
-- Updated: 2026-10-23 (v7)
+- Updated: 2026-12-07 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other lemlist scripts. It goes through the Google account chooser and consent screen for you, and stops at once if you are already signed in. You can choose which Google account to use. It needs a browser signed in to Google, with a Google account that already has a lemlist account.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/lemlist.com/login_with_google,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lemlist.com/login_with_google

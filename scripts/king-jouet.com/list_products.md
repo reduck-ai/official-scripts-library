@@ -1,11 +1,15 @@
 # List King Jouet products of a category page
 
-Automatically list King Jouet products of a category page on king-jouet.com. List the products of one King Jouet category, brand or franchise page, in the order the site shows them: reference, name, product link, price, original price when on sale, rating, brand, franchise, whether it can be bought on the web site, whether it is under embargo, the labels the card shows (such as pre-order or new product), and the codes of the stores that hold it. Pass the link of the listing page as you see it on the site (for example the Pokemon trading cards page); pass page for the next pages. Returns the number of matching products and pages the site reports, and an empty list when the page shows no product. Use it on a schedule to spot new products and restocks, then add one with King Jouet add to cart.
+Automatically list King Jouet products of a category page on king-jouet.com. List the products of a King Jouet category, brand or franchise page, with price, sale price, rating and store stock.
 
 - Site: king-jouet.com
 - Address: `reduck/king-jouet.com/list_products`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-12-02 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it on a schedule to spot new products and restocks, for example Pokemon trading cards. Give it the link of the listing page. Each product shows if it can be bought online and the labels on its card, such as pre-order. An empty page gives an empty list. No account is needed.
 
 ## Run it
 
@@ -31,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/king-jouet.com/list_products
 
 ### What does "List King Jouet products of a category page" do?
 
-List the products of one King Jouet category, brand or franchise page, in the order the site shows them: reference, name, product link, price, original price when on sale, rating, brand, franchise, whether it can be bought on the web site, whether it is under embargo, the labels the card shows (such as pre-order or new product), and the codes of the stores that hold it. Pass the link of the listing page as you see it on the site (for example the Pokemon trading cards page); pass page for the next pages. Returns the number of matching products and pages the site reports, and an empty list when the page shows no product. Use it on a schedule to spot new products and restocks, then add one with King Jouet add to cart.
+List the products of one King Jouet category, brand or franchise page, in the order the site shows them: reference, name, product link, price, original price when on sale, rating, brand, franchise, whether it can be bought on the web site, whether it is under embargo, the labels the card shows (such as pre-order or new product), and the codes of the stores that hold it. Pass the link of the listing page as you see it on the site (for example the Pokemon trading cards page); pass page for the next pages. Returns the number of matching products and pages the site reports, and an empty list when the page shows no product. Use it on a schedule to spot new products and restocks, then add one with King Jouet add to cart. On a managed browser, DataDome can block this site, at once or after its slider check. Use your own browser (a paired device) for reliable runs.
 
 ### How do I automatically list King Jouet products of a category page on king-jouet.com?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/king-jouet.com/list_products, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/king-jouet.com/list_products

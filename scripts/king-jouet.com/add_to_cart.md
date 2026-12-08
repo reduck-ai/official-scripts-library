@@ -1,11 +1,15 @@
 # Add King Jouet product to cart
 
-Automatically add King Jouet product to cart on king-jouet.com. Add a King Jouet product to the shopping cart from its product page link, with an optional quantity, and return the cart as the site holds it afterwards: each line with its reference, quantity and prices, plus the item count and total. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product page that does not offer the web add button (out of stock, store pickup only) fails with the availability the page declares; a link that is not a King Jouet product page fails with an error.
+Automatically add King Jouet product to cart on king-jouet.com. Add a King Jouet product to the cart from its link and get the cart afterwards.
 
 - Site: king-jouet.com
 - Address: `reduck/king-jouet.com/add_to_cart`
-- Updated: 2026-11-19 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a toy shop cart, with an optional quantity. You get each line with its reference, quantity and prices, and the cart total. A product that cannot be added on the web, such as out of stock or store pickup only, fails with its availability. Nothing is paid or ordered. No account is needed: the cart stays in the browser.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/king-jouet.com/add_to_cart, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/king-jouet.com/add_to_cart

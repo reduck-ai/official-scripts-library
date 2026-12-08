@@ -1,11 +1,15 @@
 # Search JD Sports products
 
-Automatically search JD Sports products on jdsports.co.uk. Search products on JD Sports UK (jdsports.co.uk, the United Kingdom store) by keywords, and get one page of results in the order the site recommends: each product with its JD Sports product id, name, brand, colour, link, image, price and currency (pounds, GBP), whether it is on sale and its discount percent, whether it is in stock, its sizes and its badge. A page has up to 72 results: pass page for the next ones, and use pageCount to know how many there are. A search with no match, or a page after the last one, gives an empty list. When the site opens a brand or category page for the words, redirectUrl gives that page.
+Automatically search JD Sports products on jdsports.co.uk. Search JD Sports UK products and get the price in pounds, sale, stock and sizes of each one.
 
 - Site: jdsports.co.uk
 - Address: `reduck/jdsports.co.uk/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products on jdsports.co.uk and compare prices and discounts. A page has up to 72 results, in the order the site recommends, and you can ask for the next page. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 
@@ -23,10 +27,10 @@ npx @reduck-ai/cli@latest run --script reduck/jdsports.co.uk/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `total` (integer | null, required): The number of results the site gives for the search.
 - `pageSize` (integer | null, required)
-- `products` (array, required)
 - `pageCount` (integer | null, required)
 - `redirectUrl` (string | null, required): The page the site opened instead of a search, when it sent the words to a brand or category page.
 
@@ -50,7 +54,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, query, total, pageSize, products, pageCount, redirectUrl.
+It returns page, items, query, total, pageSize, pageCount, redirectUrl.
 
 ### Do I need to be logged in to jdsports.co.uk?
 

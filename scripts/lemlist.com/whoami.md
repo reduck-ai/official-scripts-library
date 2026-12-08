@@ -1,11 +1,15 @@
 # lemlist whoami (signed-in account)
 
-Report which lemlist account this browser is signed in as: the user id and email. Fails with a sign-in error when the browser is not signed in to lemlist.
+Check which lemlist account this browser is signed in to: user id and email.
 
 - Site: lemlist.com
 - Address: `reduck/lemlist.com/whoami`
-- Updated: 2026-11-28 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other lemlist scripts. If the browser is signed out, the run fails with a sign-in error. It reads nothing else from the account.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Remove Intermarché product from cart
 
-Automatically remove Intermarché product from cart on intermarche.com. Remove a product from this browser's Intermarché.com cart for one store by barcode number, whatever its quantity, and return the cart left. Takes the line's review_hash from List Intermarché cart items: when it is missing or the line changed since, nothing is removed and the error gives the line as it is now and its hash. A product not in the cart returns removed false. The store is its 5-digit code (for example 09571).
+Automatically remove Intermarché product from cart on intermarche.com. Remove a product from your Intermarché cart for one store, and see the cart left.
 
 - Site: intermarche.com
 - Address: `reduck/intermarche.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to change a grocery cart before you order. First list the cart to get the line's check value. If the line changed since, nothing is removed and the error shows the line as it is now. The store is given by its 5-digit code. No account is needed.
 
 ## Run it
 

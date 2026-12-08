@@ -1,11 +1,15 @@
 # Remove from Kohl's cart
 
-Automatically remove from Kohl's cart on kohls.com. Remove a line from the Kohls.com cart of this browser, by line id, after checking the line is still the one reviewed: pass the review_hash that List Kohl's cart items gave for it. If the line changed (quantity or price), nothing is removed and the error gives the line as it is now and its new hash. Returns the cart after the removal.
+Automatically remove from Kohl's cart on kohls.com. Remove a line from your Kohl's cart after a check that it did not change.
 
 - Site: kohls.com
 - Address: `reduck/kohls.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the line id and its check code, as the List Kohl's cart items script gives them. If the quantity or price of the line changed, nothing is removed and you get the line as it is now. You get the cart after the removal. It changes the cart of this browser. No account is needed.
 
 ## Run it
 

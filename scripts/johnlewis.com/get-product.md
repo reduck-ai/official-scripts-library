@@ -1,11 +1,15 @@
 # Get John Lewis product
 
-Automatically get John Lewis product on johnlewis.com. Read one product of the John Lewis UK store (johnlewis.com) by its product number or link. Returns the product number, link, title, brand, lowest and highest price in pounds sterling, rating, review count, description, category path, specifications, offer labels, the delivery and collection options with their prices, and every variant (colour or size) with its sku id, price, earlier price when reduced, availability, link and barcode. Pass a variant's sku id to Add John Lewis product to basket. An unknown product number, and a link that John Lewis answers with its "page not found" page, fail with an error that says so.
+Automatically get John Lewis product on johnlewis.com. Get a John Lewis product: price in pounds, rating, specifications, delivery options and every variant.
 
 - Site: johnlewis.com
 - Address: `reduck/johnlewis.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check prices and availability of one product. Give the product number or the link. Each colour or size gives its price, earlier price when reduced, availability and barcode, and its id for Add John Lewis product to basket. An unknown product fails with an error that says so. No account is needed.
 
 ## Run it
 
@@ -22,9 +26,9 @@ npx @reduck-ai/cli@latest run --script reduck/johnlewis.com/get-product
 ## Output
 
 - `url` (string, required)
+- `name` (string | null, required)
 - `brand` (string | null, required)
 - `price` (number | null, required): Lowest price of the variants, in pounds sterling.
-- `title` (string | null, required)
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string, required)
@@ -42,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/johnlewis.com/get-product
 
 ### What does "Get John Lewis product" do?
 
-Read one product of the John Lewis UK store (johnlewis.com) by its product number or link. Returns the product number, link, title, brand, lowest and highest price in pounds sterling, rating, review count, description, category path, specifications, offer labels, the delivery and collection options with their prices, and every variant (colour or size) with its sku id, price, earlier price when reduced, availability, link and barcode. Pass a variant's sku id to Add John Lewis product to basket. An unknown product number, and a link that John Lewis answers with its "page not found" page, fail with an error that says so.
+Read one product of the John Lewis UK store (johnlewis.com) by its product number or link. Returns the product number, link, name, brand, lowest and highest price in pounds sterling, rating, review count, description, category path, specifications, offer labels, the delivery and collection options with their prices, and every variant (colour or size) with its sku id, price, earlier price when reduced, availability, link and barcode. Pass a variant's sku id to Add John Lewis product to basket. An unknown product number, and a link that John Lewis answers with its "page not found" page, fail with an error that says so.
 
 ### How do I automatically get John Lewis product on johnlewis.com?
 
@@ -58,7 +62,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, brand, price, title, images, rating, currency, messages, variants, price_max, categories, product_id, description, review_count, specifications, delivery_options.
+It returns url, name, brand, price, images, rating, currency, messages, variants, price_max, categories, product_id, description, review_count, specifications, delivery_options.
 
 ### Do I need to be logged in to johnlewis.com?
 

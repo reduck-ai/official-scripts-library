@@ -1,11 +1,15 @@
 # Add a lead to a lemlist campaign
 
-Automatically add a lead to a lemlist campaign on lemlist.com. Add a lead to one of your lemlist campaigns, given the campaign id (cam_... or its URL) and the lead's email. Optional fields: firstName, lastName, companyName, companyDomain, phone and linkedinUrl. Uses lemlist's own manual-add action, with no enrichment and no credits spent. Practice mode by default: it checks the campaign and tells you its name, its state, how many senders are connected, and whether the email is already a lead, without adding anything. Pass dryRun:false to add for real. The lead is confirmed by re-reading the campaign's leads. If the email is already in the campaign, it reports already_present and changes nothing, because lemlist does not modify existing campaign leads. In a launched campaign with a connected sender, a new lead enters the sequence and can be emailed, so check sendersConnected first.
+Automatically add a lead to a lemlist campaign on lemlist.com. Add a lead to one of your lemlist campaigns, with a safe practice mode first.
 
 - Site: lemlist.com
 - Address: `reduck/lemlist.com/add_lead_to_campaign`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-03 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the campaign and the lead's email, and if you want, the name, company, phone or LinkedIn link. By default it only checks: it tells you the campaign's name and state, how many senders are connected and if the email is already a lead, and adds nothing. When you turn practice mode off, it adds the lead as you, and in a launched campaign the lead can then get emails. A lead that is already in the campaign is not changed. It needs a browser signed in to lemlist.
 
 ## Run it
 
@@ -65,7 +69,7 @@ It returns email, state, dryRun, leadId, outcome, verified, campaignId, campaign
 
 ### Do I need to be logged in to lemlist.com?
 
-Yes. It acts as you on lemlist.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the lemlist.com cookies saved by the Reduck extension.
+Yes. It acts as you on lemlist.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for lemlist.com.
 
 ### Does it change anything on lemlist.com, or only read data?
 
@@ -77,6 +81,6 @@ Ask an AI agent connected to Reduck to run reduck/lemlist.com/add_lead_to_campai
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lemlist.com/add_lead_to_campaign

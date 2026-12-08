@@ -1,11 +1,15 @@
 # Get Intersport product
 
-Automatically get Intersport product on intersport.fr. Read one intersport.fr product colour by its link or code, with its sizes and their stock.
+Automatically get Intersport product on intersport.fr. Get one colour of an Intersport France product, with its sizes and the stock of each size.
 
 - Site: intersport.fr
 - Address: `reduck/intersport.fr/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check if your size is in stock before you buy. Give it the product link or code. It reads one colour of the product at a time. No account is needed.
 
 ## Run it
 
@@ -30,10 +34,10 @@ npx @reduck-ai/cli@latest run --script reduck/intersport.fr/get-product
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
 - `gender` (string | null, optional)
+- `images` (array, optional)
 - `category` (string | null, optional)
 - `in_stock` (boolean, optional)
 - `promotion` (string | null, optional)
-- `image_urls` (array, optional)
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
 - `other_colors` (array, optional)
@@ -59,7 +63,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, gender, category, currency, in_stock, promotion, image_urls, list_price, description, other_colors, discount_percent.
+It returns id, url, name, brand, color, price, sizes, gender, images, category, currency, in_stock, promotion, list_price, description, other_colors, discount_percent.
 
 ### Do I need to be logged in to intersport.fr?
 

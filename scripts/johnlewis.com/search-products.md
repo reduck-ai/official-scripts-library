@@ -1,11 +1,15 @@
 # Search John Lewis products
 
-Automatically search John Lewis products on johnlewis.com. Search the John Lewis UK store (johnlewis.com) by free-text query and return one page of products (72 per page) in the site's relevance order. Returns the query, page, total count, page count (stated on page 1 only), has_next_page, the searches John Lewis suggests, and items: product number, link, title, brand, lowest and highest price in pounds sterling, earlier price when reduced, image, rating, review count, availability, default sku id, colours with their sku ids, and offer labels. A query with no match returns an empty list; John Lewis can also answer a query it cannot match with a list of popular products, which the script returns as the site shows it. A page past the last one returns an empty list.
+Automatically search John Lewis products on johnlewis.com. Search the John Lewis UK store and get one page of up to 72 products with prices, ratings and stock.
 
 - Site: johnlewis.com
 - Address: `reduck/johnlewis.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products or check prices on John Lewis. For each product you get the title, brand, link, price range in pounds, earlier price when reduced, rating, reviews, availability, colours and offers. The total count and page count come on page 1. When no product matches, John Lewis can show popular products instead, and the script returns them as shown. No account is needed.
 
 ## Run it
 
@@ -36,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/johnlewis.com/search-products
 
 ### What does "Search John Lewis products" do?
 
-Search the John Lewis UK store (johnlewis.com) by free-text query and return one page of products (72 per page) in the site's relevance order. Returns the query, page, total count, page count (stated on page 1 only), has_next_page, the searches John Lewis suggests, and items: product number, link, title, brand, lowest and highest price in pounds sterling, earlier price when reduced, image, rating, review count, availability, default sku id, colours with their sku ids, and offer labels. A query with no match returns an empty list; John Lewis can also answer a query it cannot match with a list of popular products, which the script returns as the site shows it. A page past the last one returns an empty list.
+Search the John Lewis UK store (johnlewis.com) by free-text query and return one page of products (72 per page) in the site's relevance order. Returns the query, page, total count, page count (stated on page 1 only), has_next_page, the searches John Lewis suggests, and items: product number, link, name, brand, lowest and highest price in pounds sterling, earlier price when reduced, image, rating, review count, availability, default sku id, colours with their sku ids, and offer labels. A query with no match returns an empty list; John Lewis can also answer a query it cannot match with a list of popular products, which the script returns as the site shows it. A page past the last one returns an empty list.
 
 ### How do I automatically search John Lewis products on johnlewis.com?
 

@@ -4,7 +4,7 @@ Automatically get Amazon.fr product on amazon.fr. Get the details of one Amazon.
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get-product`
-- Updated: 2026-12-05 (v7)
+- Updated: 2026-12-07 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,19 +36,22 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.fr/get-product
 - `badges` (array, required): Badges next to the title, other than the deal. Empty when there are none.
 - `byline` (string | null, required): Verbatim byline, e.g. "Visit the Anker Store", "by Author (Author)".
 - `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
-- `rating` (number | null, required): Average stars out of 5.
+- `rating` (number | null, required): Average stars out of 5, as the page shows it. Null when the page shows no rating (nobody rated it).
 - `seller` (object | null, required): Sold-by seller {name, id}, e.g. {name: "Amazon.fr", id: null}; id is null for Amazon Retail / when no seller link is shown. Both null when the page shows no seller.
-- `currency` (string | null, required): ISO 4217 code of price and list_price, EUR unless the browser prefers another.
+- `currency` (string | null, required): ISO 4217 code of price, list_price and shipping_price, EUR unless the browser prefers another.
+- `delivery` (string | null, required): The first delivery line of the featured offer, as the page writes it in its language, with its condition, for example "FREE delivery 15 - 17 December on your first order to France, Belgium and Luxembourg.". Null when the page shows none.
+- `condition` (string | null, required): The condition that the buy box states for the offer of price, copied from the page: its Condition line or the caption of its used or renewed offer ("Refurbished - Excellent", "Used - Very Good"), or a used-only buy box's line. Null when the page states no condition, as for a new offer.
 - `image_url` (string | null, required): Main product image (high-res when available).
 - `attributes` (object, required): Product-overview spec table; empty when not rendered.
 - `breadcrumb` (array, required): Category path; empty when no wayfinding breadcrumb (e.g. Amazon devices).
 - `list_price` (number | null, required): Struck-through list price, in currency, when shown.
 - `description` (string | null, required): Product description block, when present.
-- `availability` (string | null, required): Visible availability message: "In Stock", "Only N left", or the unshippable message.
-- `review_count` (integer | null, required)
+- `availability` (string | null, required): What the page shows about buying the product now, copied from the page in its language: its stock text ("En stock", "Plus que 3 ex. en stock.", "Actuellement indisponible."), else its first delivery line, as in delivery. Never the words of a button ("Ajouter au panier", "Voir toutes les options d'achat"). Null when the page shows neither.
+- `review_count` (integer | null, required): The number of ratings that rating is the average of (Amazon's global ratings). Null when the page shows none.
 - `return_policy` (string | null, required): Return policy summary, e.g. "FREE Returns".
 - `variant_asins` (array, required): Sibling variant ASINs from the variation widget; empty when the product has no variations.
 - `requested_asin` (string, required): ASIN passed in by the caller: the join key.
+- `shipping_price` (number | null, required): What delivery adds to price, in currency, for the featured offer, as its first delivery line shows it. 0 when that line says delivery is free with no condition ("FREE delivery Thursday, 10 December.", "Livraison GRATUITE ..."). Null when the page shows no delivery price, or shows one under a condition ("FREE delivery ... on your first order to France, Belgium and Luxembourg", a minimum order), or in another currency than price.
 - `feature_bullets` (array, required): "About this item" bullets; empty when not rendered (e.g. books).
 - `rating_breakdown` (object | null, required): Percentage of ratings per star bucket, e.g. {"5_star":"73%"}. Null when not rendered.
 - `delivery_estimate` (string | null, required): Delivery date/time message, when shown.
@@ -58,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.fr/get-product
 
 ### What does "Get Amazon.fr product" do?
 
-Fetch a single Amazon.fr product page by ASIN. Returns name, byline, brand, price and its currency, list_price, rating, review_count, rating_breakdown, availability, breadcrumb, image_url, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Offre Pré-Black Friday") and its end time. badges are the other badges next to the title, for example Choix d'Amazon. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. Audible audiobook ASINs open Audible's own product page instead, so they fail at once with an error that gives that page's URL.
+Fetch a single Amazon.fr product page by ASIN. Returns name, byline, brand, price and its currency, list_price, shipping_price, delivery, rating, review_count, rating_breakdown, availability, breadcrumb, image_url, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. delivery is the first delivery line of the featured offer, as the page writes it, with its condition ("FREE delivery 15 - 17 December on your first order to France, Belgium and Luxembourg."). shipping_price is the amount that line adds to price: 0 when delivery is free with no condition, null when the line shows no price or a price under a condition (a first order, an order minimum). availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Offre Pré-Black Friday") and its end time. badges are the other badges next to the title, for example Choix d'Amazon. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. Audible audiobook ASINs open Audible's own product page instead, so they fail at once with an error that gives that page's URL.
 
 ### How do I automatically get Amazon.fr product on amazon.fr?
 
@@ -74,7 +77,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, delivery, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.fr?
 

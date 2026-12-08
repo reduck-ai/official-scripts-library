@@ -4,7 +4,7 @@ Automatically list Amazon deals on amazon.com. List the current deals on Amazon.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/list_deals`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-07 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

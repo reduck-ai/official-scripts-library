@@ -4,7 +4,7 @@ Automatically search IKEA France products on ikea.com. Search the IKEA France sh
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/search-products`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-07 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Search Keepa Amazon price drops
 
-Automatically search Keepa Amazon price drops on keepa.com. Search the Amazon price drops that Keepa's deals page shows to a visitor, on one of 11 Amazon countries (US, UK, Germany, France, Japan, Canada, Italy, Spain, India, Mexico, Brazil). You can set the same filters as the page: which price dropped (Amazon, Buy Box, new, new by third-party sellers, Prime exclusive, Lightning Deals, used by condition, Amazon Warehouse, refurbished, collectible), the period the drop is measured over (day, week, month, 3 months or all), words in the title, root categories to include or exclude, the drop in percent and in amount, the current price range, the lowest rating, lowest-ever and lowest-in-90-days prices, stock, reviews, Prime exclusive, whether Amazon sells the product, and the sort order. Returns one page of 150 deals: for each, the ASIN, title, Amazon link, Keepa link, image, current price, the reference price it dropped from and the average price of the period, the drop amount and percent, when the price changed and when Keepa found the deal. The first page also returns the root categories with their deal counts, whose ids the category filters take. The default filters are those of the page: Amazon price, one week, drop of 20 to 80 percent, price from 5 to 400. A search with no match returns an empty list, and a page past the last one returns an empty list with no total. Filters that need a Keepa subscription (sales rank and product attributes such as brand) are not offered.
+Automatically search Keepa Amazon price drops on keepa.com. Find Amazon price drops from Keepa's deals page, in 11 Amazon countries, with the same filters as the page.
 
 - Site: keepa.com
 - Address: `reduck/keepa.com/search_price_drops`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products whose price fell, for deal hunting or resale. Filter by price type, period, drop size, price range, category, rating, stock and more. Each page has 150 deals with the current price, the old price, the drop and links to Amazon and Keepa. Filters that need a Keepa subscription, such as brand or sales rank, are not available. No account is needed.
 
 ## Run it
 

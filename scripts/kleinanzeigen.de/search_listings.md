@@ -1,11 +1,15 @@
 # Search Kleinanzeigen listings
 
-Automatically search Kleinanzeigen listings on kleinanzeigen.de. Search Kleinanzeigen (Germany's largest classifieds marketplace) by keyword across Germany, one results page at a time. Returns each listing's id, link, title, short description, price as shown and as a number, location, posting date, whether it can be bought directly, and image, plus the total number of matching listings.
+Automatically search Kleinanzeigen listings on kleinanzeigen.de. Search Kleinanzeigen classifieds across Germany, with price, location and posting date.
 
 - Site: kleinanzeigen.de
 - Address: `reduck/kleinanzeigen.de/search_listings`
-- Updated: 2026-10-30 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find second-hand items or offers on Kleinanzeigen. You get one results page per run, with each listing's title, description, image and whether you can buy it directly. You also get the total number of listings. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/kleinanzeigen.de/search_listin
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/kleinanzeigen.de/search_listings

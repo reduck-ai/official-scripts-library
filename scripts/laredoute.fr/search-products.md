@@ -1,11 +1,15 @@
 # Search La Redoute products
 
-Automatically search La Redoute products on laredoute.fr. Search laredoute.fr by keyword, one results page at a time: each product's id, link, brand, name, price and former price in euros, rating, number of colours and image, along with the result count and page count.
+Automatically search La Redoute products on laredoute.fr. Search La Redoute France by keyword and get each product's brand, price, former price and rating.
 
 - Site: laredoute.fr
 - Address: `reduck/laredoute.fr/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-07 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products on laredoute.fr. You get one results page at a time: each product's id, link, brand, name, price and former price in euros, rating, number of colours and image, with the result count and page count. No account is needed.
 
 ## Run it
 

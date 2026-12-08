@@ -1,11 +1,15 @@
 # Reply to Instagram story
 
-Automatically reply to Instagram story on instagram.com. Send a text reply to a user's currently-active Instagram story, delivered as a DM. Takes the story owner's username (trimmed, lower-cased and de-@'d for you) and the reply text; returns the sent message's id. The three failure modes are reported distinctly rather than lumped together: no such account, the account has no active story, and the current slide doesn't accept replies (e.g. a shared reel or a link-sticker slide).
+Automatically reply to Instagram story on instagram.com. Reply to someone's active Instagram story with a text message, sent as a DM.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/reply_to_story`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the story owner's username and your text. It sends the reply as you and returns the id of the sent message. It tells you clearly if the account does not exist, has no active story, or if the current story does not accept replies. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns text, username, message_id, timestamp_ms.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/reply_to_story, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/reply_to_story

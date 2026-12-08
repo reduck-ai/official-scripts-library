@@ -1,11 +1,15 @@
 # Remove from La Redoute cart
 
-Automatically remove from La Redoute cart on laredoute.fr. Remove one line from this browser's La Redoute basket. Takes the line id and its review_hash from List La Redoute cart items, refuses when the line changed since, then returns the basket.
+Automatically remove from La Redoute cart on laredoute.fr. Remove one line from the La Redoute basket and get the basket back.
 
 - Site: laredoute.fr
 - Address: `reduck/laredoute.fr/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it after the List La Redoute cart items script, which gives the line id and its check code. It refuses when the line changed since you read it, so it removes only what you reviewed. It works on the basket of this browser. No account is needed.
 
 ## Run it
 

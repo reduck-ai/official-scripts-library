@@ -1,11 +1,15 @@
 # Search Jooble jobs
 
-Automatically search Jooble jobs on jooble.org. Search job listings on Jooble France by keyword and optional French city or region, with paging (about 20 results per page). Returns the matching count, the site's total count, and each job's title, company, location, salary, tags, posting date, remote flag and description. A page past the last one returns an empty list. Jooble answers only a limited number of searches in a short time; if a search fails, wait before retrying.
+Automatically search Jooble jobs on jooble.org. Search jobs on Jooble France by keyword and place, with salary, date and description.
 
 - Site: jooble.org
 - Address: `reduck/jooble.org/search_jobs`
-- Updated: 2026-11-19 (v17)
+- Updated: 2026-11-30 (v17)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get about 20 jobs per page, each with its company, location and whether it is remote. Use it to follow new openings for a role. Jooble accepts only a few searches in a short time, so wait before you retry a failed search. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/jooble.org/search_jobs, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/jooble.org/search_jobs

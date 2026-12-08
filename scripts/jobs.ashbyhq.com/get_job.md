@@ -1,11 +1,15 @@
 # Get Ashby job posting
 
-Automatically get Ashby job posting on jobs.ashbyhq.com. Read one Ashby job posting by board and job id: title, team, locations, workplace and employment type, pay bands, deadline and the full description HTML. A posting that does not exist fails with a clear error.
+Automatically get Ashby job posting on jobs.ashbyhq.com. Read one job posting on an Ashby job board: title, team, locations, pay and the full description.
 
 - Site: jobs.ashbyhq.com
 - Address: `reduck/jobs.ashbyhq.com/get_job`
-- Updated: 2026-11-05 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the board and the job id. You also get the workplace type, the employment type and the deadline. A posting that does not exist makes the run fail with a clear message. No account is needed.
 
 ## Run it
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/jobs.ashbyhq.com/get_job, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/jobs.ashbyhq.com/get_job

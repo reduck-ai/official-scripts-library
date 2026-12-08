@@ -1,11 +1,15 @@
 # List John Lewis basket items
 
-Automatically list John Lewis basket items on johnlewis.com. List the items in the John Lewis UK store (johnlewis.com) basket of this browser, as the site holds it: for each line its line id, product id (the sku id of the exact colour or size), offer id (always null), name with the brand, seller (always John Lewis), quantity, unit price and line price, plus the number of items, the basket total before delivery and the currency (GBP). The basket is the guest basket of the browser, so no sign-in is needed. An empty basket returns an empty list and a zero count. Saved-for-later items are not included.
+Automatically list John Lewis basket items on johnlewis.com. List the items in the John Lewis UK basket, with quantity and price of each line, and the total in pounds.
 
 - Site: johnlewis.com
 - Address: `reduck/johnlewis.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the basket before checkout. The total is before delivery, and saved for later items are not included. It reads the guest basket of this browser. No account is needed.
 
 ## Run it
 

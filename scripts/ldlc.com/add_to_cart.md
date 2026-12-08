@@ -1,11 +1,15 @@
 # Add LDLC product to cart
 
-Automatically add LDLC product to cart on ldlc.com. Add an LDLC product to the shopping cart from its product page link or its product id, with an optional quantity from 1 to 10, and return the cart as the site holds it afterwards: each line with its product id, offer id, name, quantity, unit price and line price in euros, plus the item count and the total. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product that is out of stock or not sold online fails with an error; a link that is not an LDLC product page fails with an error.
+Automatically add LDLC product to cart on ldlc.com. Add an LDLC product to the cart and get the cart back with its lines and total in euros.
 
 - Site: ldlc.com
 - Address: `reduck/ldlc.com/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare a cart on LDLC from a product link or id, with a quantity from 1 to 10. It adds the product to the cart of the browser, and lines already in it stay. Nothing is paid or ordered. A product that is out of stock or not sold online gives an error. No account is needed.
 
 ## Run it
 

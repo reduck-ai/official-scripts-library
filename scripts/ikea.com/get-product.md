@@ -4,7 +4,7 @@ Automatically get IKEA France product on ikea.com. Get one product of the IKEA F
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-07 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,21 +26,23 @@ npx @reduck-ai/cli@latest run --script reduck/ikea.com/get-product
 ## Output
 
 - `id` (string, required)
+- `url` (string | null, required)
+- `name` (string | null, required)
+- `price` (number | null, required): The price in large type on the product page. When price_offer_type is "family", it is the IKEA Family member price and a guest pays previous_price.
 - `images` (array, required)
+- `rating` (number | null, required): Average stars out of 5. Null when nobody rated the product.
 - `category` (array, required)
+- `currency` (string | null, required)
+- `condition` (null, required): Always null: the page shows no condition.
 - `variations` (array, required)
-- `url` (string | null, optional)
-- `name` (string | null, optional)
+- `availability` (string | null, required): What the page states about stock, in French: for a product IKEA does not sell online, the words it shows in place of the buy button (Uniquement vendu en magasin). Null for a product sold online: the page shows stock and delivery only once a postal code is given. Never a button's words.
+- `review_count` (integer | null, required): The count of reviews that rating averages. Null when nobody rated the product.
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
-- `price` (number | null, optional): The price in large type on the product page. When price_offer_type is "family", it is the IKEA Family member price and a guest pays previous_price.
-- `rating` (number | null, optional)
-- `currency` (string | null, optional)
 - `type_name` (string | null, optional)
 - `coming_soon` (boolean | null, optional)
 - `description` (string | null, optional)
 - `measurement` (string | null, optional)
-- `review_count` (integer | null, optional)
 - `article_number` (string | null, optional)
 - `previous_price` (number | null, optional): The other price the page prints beside the price, e.g. the non-member price, in euros.
 - `online_sellable` (boolean | null, optional)
@@ -68,7 +70,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, images, rating, category, currency, type_name, variations, coming_soon, description, measurement, review_count, article_number, previous_price, online_sellable, price_offer_type, sold_in_store_only, previous_price_label.
+It returns id, url, name, brand, color, price, images, rating, category, currency, condition, type_name, variations, coming_soon, description, measurement, availability, review_count, article_number, previous_price, online_sellable, price_offer_type, sold_in_store_only, previous_price_label.
 
 ### Do I need to be logged in to ikea.com?
 

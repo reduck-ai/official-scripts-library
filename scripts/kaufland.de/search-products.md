@@ -1,11 +1,15 @@
 # Search Kaufland products
 
-Automatically search Kaufland products on kaufland.de. Search kaufland.de by keyword, one results page at a time: each product's id, link, name, price and shipping fee in euros, rating, review count, seller, delivery window and image, along with the result count the site states.
+Automatically search Kaufland products on kaufland.de. Search kaufland.de by keyword and get one page of products with price, shipping fee, rating, seller and delivery time.
 
 - Site: kaufland.de
 - Address: `reduck/kaufland.de/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products on Kaufland Germany. Prices and shipping fees are in euros. It also gives the number of results the site shows. No account is needed.
 
 ## Run it
 

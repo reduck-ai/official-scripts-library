@@ -1,11 +1,15 @@
 # Remove product from Leroy Merlin cart
 
-Automatically remove product from Leroy Merlin cart on leroymerlin.fr. Remove a product from the Leroy Merlin cart of this browser by its product reference, whatever its quantity, and return what is left in the cart: each line with its product reference, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and the items total. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. When the same product is in the cart from several offers, pass the offer id to pick the line.
+Automatically remove product from Leroy Merlin cart on leroymerlin.fr. Remove a product from your Leroy Merlin cart and see what is left, with prices in euros.
 
 - Site: leroymerlin.fr
 - Address: `reduck/leroymerlin.fr/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up the cart before checkout. It removes the product whatever its quantity. A product that is not in the cart is reported as not removed, and the cart stays the same. It acts on the cart of this browser. No account is needed.
 
 ## Run it
 

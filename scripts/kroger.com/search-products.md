@@ -1,11 +1,15 @@
 # Search Kroger products
 
-Automatically search Kroger products on kroger.com. Search Kroger.com by free-text query, one page at a time (24 results a page, plus sponsored ones, marked). Returns the total count, the store whose prices are shown, and for each product its UPC, link, name, brand, size, price in US dollars, regular price when on sale, unit price text, rating, review count and image. A query with no match, or a page past the last, returns an empty list. Pass a UPC to Get Kroger product.
+Automatically search Kroger products on kroger.com. Search Kroger products, with prices in US dollars, sale prices and ratings.
 
 - Site: kroger.com
 - Address: `reduck/kroger.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Each page gives 24 results, with sponsored ones marked. You get the total count, the store whose prices are shown, and each product's name, brand, size, price, unit price and rating. Pass a product's UPC to Get Kroger product. No account is needed.
 
 ## Run it
 

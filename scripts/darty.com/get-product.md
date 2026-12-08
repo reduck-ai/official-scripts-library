@@ -4,7 +4,7 @@ Automatically get Darty product on darty.com. Get one Darty.com product with its
 
 - Site: darty.com
 - Address: `reduck/darty.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-07 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,21 +32,24 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
 - `currency` (string, required): The currency of price, as a code: EUR.
+- `condition` (string | null, required): The state the page shows for the offer of price, in French, for example Neuf or Reconditionné - Parfait. Null when it shows none, as for most offers Darty sells itself. The states of the other sellers' offers are not its condition.
 - `attributes` (array, required): Technical characteristics, in page order. Several values of one characteristic are joined with commas.
 - `breadcrumb` (array, required)
 - `list_price` (number | null, required): Struck-through reference price in euros, null when none is shown.
-- `availability` (string | null, required): schema.org availability the page declares, for example InStock or OutOfStock.
+- `availability` (string | null, required): What the page shows about stock for the offer, in French: the first delivery line of its buy box (Livré dès demain, Livré dès le 13/01, En stock dans plus de 20 magasins). Null when the buy box draws no delivery line. Never a button's words.
 - `requested_id` (string, required)
-- `review_count` (integer | null, required)
+- `review_count` (integer | null, required): Number of reviews shown beside the rating, null when the page shows none.
 - `ean` (string | null, optional)
 - `brand` (string | null, optional)
 - `seller` (string | null, optional): Seller of the offer shown, DARTY for Darty itself.
 - `category` (string | null, optional)
-- `condition` (string | null, optional): Condition as Darty names it, for example neuf.
+- `delivery` (array, optional): Every delivery line of the buy box, as Darty writes it, for example Livré dès demain and En stock dans plus de 20 magasins.
 - `image_url` (string | null, optional)
 - `description` (string | null, optional)
 - `seller_count` (integer | null, optional): Number of sellers that offer this product.
 - `shipping_price` (number | null, optional): Shipping price in euros that Darty states for the offer shown.
+- `product_condition` (string | null, optional): Darty's code for the condition, for example neuf.
+- `schema_availability` (string | null, optional): The schema.org availability the page declares in its structured data, for example InStock or InStoreOnly.
 
 ## FAQ
 
@@ -68,7 +71,7 @@ Required: id.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, rating, seller, category, currency, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, seller_count, shipping_price.
+It returns id, ean, url, name, brand, price, images, rating, seller, category, currency, delivery, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, seller_count, shipping_price, product_condition, schema_availability.
 
 ### Do I need to be logged in to darty.com?
 

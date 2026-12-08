@@ -1,11 +1,15 @@
 # Leboncoin whoami
 
-Report which Leboncoin account this browser is signed in as: the account email (and name when set), from Leboncoin's own account data. Being signed out is reported as a normal answer (loggedIn false), not an error, so it can be used to check a session before running other Leboncoin scripts.
+Check which Leboncoin account this browser is signed in to: email and name.
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/whoami`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Leboncoin scripts. If the browser is signed out, it tells you so as a normal answer, not as an error. It reads nothing else from the account.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns name, email, loggedIn.
 
 ### Do I need to be logged in to leboncoin.fr?
 
-Yes. It acts as you on leboncoin.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the leboncoin.fr cookies saved by the Reduck extension.
+Yes. It acts as you on leboncoin.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for leboncoin.fr.
 
 ### Does it change anything on leboncoin.fr, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/leboncoin.fr/whoami, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/leboncoin.fr/whoami

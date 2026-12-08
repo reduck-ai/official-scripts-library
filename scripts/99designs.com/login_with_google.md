@@ -4,7 +4,7 @@ Sign in to 99designs with your Google account and land on your account page.
 
 - Site: 99designs.com
 - Address: `reduck/99designs.com/login_with_google`
-- Updated: 2026-11-30 (v8)
+- Updated: 2026-12-07 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,9 +25,9 @@ npx @reduck-ai/cli@latest run --script reduck/99designs.com/login_with_google
 
 ## Output
 
-- `url` (string, required)
-- `loggedIn` (boolean, required)
-- `account` (string | null, optional): The signed-in account as 99designs itself reports it (its full name, since the site renders no email), never an echo of the email argument.
+- `url` (string, required): The 99designs page the run ended on.
+- `loggedIn` (boolean, required): True when 99designs is signed in at the end of the run.
+- `account` (string | null, optional): The signed-in account as 99designs itself reports it (its full name, since the site renders no email), never an echo of the email argument. Null when the page shows none.
 
 ## FAQ
 

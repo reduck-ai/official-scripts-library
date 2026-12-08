@@ -1,11 +1,15 @@
 # Search leboncoin jobs
 
-Automatically search leboncoin jobs on leboncoin.fr. Search leboncoin's job listings ("Offres d'emploi") by free-text keyword and optional city. Results include salary, contract type, sector, experience, study level and work time when the poster provided them; those fields are null otherwise, which is common for ads with no company attached. The location is matched against leboncoin's own city list, picking the closest whole-city match; an unrecognized city is refused. Pagination is 1-based, 35 results per page; a page beyond the last is refused rather than returned as an empty result. A keyword with no match returns an empty result, not an error.
+Automatically search leboncoin jobs on leboncoin.fr. Search leboncoin job offers by keyword and city, with salary, contract type and sector when given.
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/search_jobs`
-- Updated: 2026-11-12 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find local jobs in France. Fields such as salary, experience or study level are empty when the poster did not give them. The city must match a city of leboncoin, or the search is refused. There are 35 results per page. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/leboncoin.fr/search_jobs, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/leboncoin.fr/search_jobs

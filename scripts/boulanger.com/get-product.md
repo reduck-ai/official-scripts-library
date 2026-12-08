@@ -4,7 +4,7 @@ Automatically get Boulanger product on boulanger.com. Get the details of one Bou
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/get-product`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-07 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,19 +32,23 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
 - `currency` (string, required): The currency of price, as a code: EUR.
+- `condition` (string | null, required): The condition the page shows for the offer, in French, for example Reconditionné. Null for a new product, which shows none.
 - `attributes` (array, required): Technical characteristics, in page order, with the rows the page adds about its services.
 - `breadcrumb` (array, required)
 - `list_price` (number | null, required): Struck-through reference price in euros, null when none is shown.
-- `availability` (string | null, required): schema.org availability the page declares, for example InStock or OutOfStock.
+- `availability` (string | null, required): What the page shows about stock, in French: the first delivery line it draws, its label and its status as written (Retrait en magasin : Disponible, Retrait en magasin : Indisponible). Null when the page draws no delivery line. Never a button's words.
 - `requested_id` (string, required)
-- `review_count` (integer | null, required)
+- `review_count` (integer | null, required): Number of reviews shown beside the rating, null when the page shows none.
 - `ean` (string | null, optional)
 - `brand` (string | null, optional)
+- `grade` (string | null, optional): The grade of a refurbished offer as the page shows it, for example Bon état or Excellent état. Null for a new product.
 - `seller` (string | null, optional): boulanger, or the marketplace seller. Null only for a product with no offer.
+- `delivery` (array, optional): Every delivery line of the page, as Boulanger writes it: the delivery mode (Retrait en magasin, Livraison à domicile) and its status (Disponible, Indisponible, Dès demain). Empty when the page shows none.
 - `offer_id` (string | null, optional): The offer the page shows, the input of Add to cart. Null only for a product with no offer.
-- `condition` (string | null, optional): Condition as Boulanger names it, for example neuf.
 - `image_url` (string | null, optional)
 - `description` (string | null, optional)
+- `product_condition` (string | null, optional): Boulanger's code for the condition, for example neuf or reconditionne.
+- `schema_availability` (string | null, optional): The schema.org availability the page declares in its structured data, for example InStock or OutOfStock.
 
 ## FAQ
 
@@ -66,7 +70,7 @@ Required: id.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, rating, seller, currency, offer_id, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count.
+It returns id, ean, url, name, brand, grade, price, images, rating, seller, currency, delivery, offer_id, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, product_condition, schema_availability.
 
 ### Do I need to be logged in to boulanger.com?
 

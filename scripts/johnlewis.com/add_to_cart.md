@@ -1,11 +1,15 @@
 # Add John Lewis product to basket
 
-Automatically add John Lewis product to basket on johnlewis.com. Add a product of the John Lewis UK store (johnlewis.com) to the basket of this browser, by its product number or link, with a quantity from 1 to 10, and return the whole basket afterwards: each line with its line id, product id (the sku id), offer id (always null), name with the brand, seller, quantity, unit price and line price, plus the item count, the basket total and the currency (GBP). A product with several colours or sizes needs the sku id of one of them (sku_id of Get John Lewis product). Works as a guest, with no account: lines already in the basket stay and are listed too. Nothing is paid or ordered. A variant that cannot be ordered, an unknown product number or sku id, and a link that is not a John Lewis product page fail with an error that says so. On a cloud browser, John Lewis accepts the add only from a UK address (country GB).
+Automatically add John Lewis product to basket on johnlewis.com. Add a John Lewis product to the basket and get the whole basket back with its total in pounds.
 
 - Site: johnlewis.com
 - Address: `reduck/johnlewis.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare a basket on the John Lewis UK store, with a quantity from 1 to 10. A product with several colours or sizes needs the id of one of them, from the Get John Lewis product script. It adds the product to the basket of the browser, and lines already in it stay. Nothing is paid or ordered. On a cloud browser, it works only from a UK address. No account is needed.
 
 ## Run it
 

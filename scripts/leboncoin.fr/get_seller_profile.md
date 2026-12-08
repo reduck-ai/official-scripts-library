@@ -1,11 +1,15 @@
 # Get Leboncoin seller profile
 
-Automatically get Leboncoin seller profile on leboncoin.fr. Fetch a Leboncoin seller's public profile by its URL (as returned by get_ad's seller_profile_url). Works for both professional stores and private-individual sellers, returning a unified shape: name, member-since date, total ad count, response rate/time, presence, badges, and description. Pro sellers additionally get address, opening hours, website, and an aggregated rating with sample reviews — these are null for private sellers, who have no storefront or public rating on the site.
+Automatically get Leboncoin seller profile on leboncoin.fr. Get a Leboncoin seller's public profile: name, member since, number of ads, response rate and badges.
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/get_seller_profile`
-- Updated: 2026-11-23 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a seller before you buy. It works for private sellers and professional stores. Professional stores also give an address, opening hours, website and rating with sample reviews. No account is needed.
 
 ## Run it
 
@@ -77,6 +81,6 @@ Ask an AI agent connected to Reduck to run reduck/leboncoin.fr/get_seller_profil
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/leboncoin.fr/get_seller_profile

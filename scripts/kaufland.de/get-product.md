@@ -1,11 +1,15 @@
 # Get Kaufland product
 
-Automatically get Kaufland product on kaufland.de. Read one kaufland.de product by its link: name, brand, barcode (gtin), category, description, image, the buy-box price in euros with its seller, shipping fee, return days and stock state, rating, review count, and the product's variants with their ids and attributes. Takes the link Search Kaufland products returns.
+Automatically get Kaufland product on kaufland.de. Get one kaufland.de product from its link: price in euros, seller, shipping, stock, rating and variants.
 
 - Site: kaufland.de
 - Address: `reduck/kaufland.de/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product's details and its best offer. You also get the brand, barcode, category, description and return days. It takes the link that the Search Kaufland products script gives. No account is needed.
 
 ## Run it
 
@@ -28,11 +32,11 @@ npx @reduck-ai/cli@latest run --script reduck/kaufland.de/get-product
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
+- `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string | null, optional)
 - `category` (string | null, optional)
 - `currency` (string, optional)
-- `image_url` (string | null, optional)
 - `description` (string | null, optional)
 - `return_days` (integer | null, optional)
 - `availability` (string | null, optional)
@@ -59,7 +63,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, rating, seller, category, currency, variants, image_url, description, return_days, availability, review_count, shipping_fee.
+It returns id, url, gtin, name, brand, price, images, rating, seller, category, currency, variants, description, return_days, availability, review_count, shipping_fee.
 
 ### Do I need to be logged in to kaufland.de?
 

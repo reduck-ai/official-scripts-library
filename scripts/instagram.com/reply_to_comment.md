@@ -1,11 +1,15 @@
 # Reply to Instagram comment
 
-Automatically reply to Instagram comment on instagram.com. Post a threaded reply to a specific comment on an Instagram post or reel. Needs the post shortcode, the comment id (from get_post_comments' id field), and the reply text. Returns reply_id, shortcode, comment_id, and the posted text.
+Automatically reply to Instagram comment on instagram.com. Post a reply to a comment on an Instagram post or reel.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/reply_to_comment`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's shortcode, the comment's id from the get_post_comments script, and your text. It posts the reply as you, under that comment. You get the id of the new reply. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns text, reply_id, shortcode, comment_id.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/reply_to_comment
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/reply_to_comment

@@ -4,7 +4,7 @@ Automatically search Coolblue products on coolblue.nl. Search the products of Co
 
 - Site: coolblue.nl
 - Address: `reduck/coolblue.nl/search-products`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-07 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

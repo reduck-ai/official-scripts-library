@@ -1,11 +1,15 @@
 # List Klaviyo flows
 
-Automatically list Klaviyo flows on klaviyo.com. List the email and SMS flows in the signed-in Klaviyo account with their flowId, status, trigger, channels and last-30-day stats. Paged; pass archived to list archived flows. An account with no flows returns an empty list.
+Automatically list Klaviyo flows on klaviyo.com. List the email and SMS flows of your Klaviyo account, with their status, trigger and stats for the last 30 days.
 
 - Site: klaviyo.com
 - Address: `reduck/klaviyo.com/list_flows`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review your automations or report on them. Each flow comes with its id, status, trigger and channels. You can also list archived flows. An account with no flows gives an empty list. It needs a browser signed in to Klaviyo.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns page, flows, total, hasMore, pageSize.
 
 ### Do I need to be logged in to klaviyo.com?
 
-Yes. It acts as you on klaviyo.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the klaviyo.com cookies saved by the Reduck extension.
+Yes. It acts as you on klaviyo.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for klaviyo.com.
 
 ### Does it change anything on klaviyo.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/klaviyo.com/list_flows, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/klaviyo.com/list_flows

@@ -4,7 +4,7 @@ Automatically get Foot Locker product on footlocker.com. Get a Foot Locker US pr
 
 - Site: footlocker.com
 - Address: `reduck/footlocker.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-07 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,23 +28,25 @@ npx @reduck-ai/cli@latest run --script reduck/footlocker.com/get-product
 - `id` (string, required): Product id (SKU) of the color shown.
 - `url` (string, required)
 - `name` (string, required)
+- `price` (number | null, required): Price now, in USD.
 - `sizes` (array, required)
+- `images` (array, required)
+- `rating` (number | null, required): Average stars out of 5. Null when nobody reviewed the product.
+- `currency` (string, required)
 - `variants` (array, required): Each color and size of the model.
+- `condition` (null, required): Always null: the page shows no condition.
+- `availability` (null, required): Always null: until a size is chosen, the page draws no stock line and no delivery date. Stock per size is in sizes. Never a button's words.
+- `review_count` (integer | null, required): The count of reviews that rating averages. Null when nobody reviewed the product.
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
-- `price` (number | null, optional): Price now, in USD.
-- `images` (array, optional)
-- `rating` (number | null, optional)
 - `genders` (array, optional)
 - `on_sale` (boolean | null, optional)
-- `currency` (string, optional)
 - `model_id` (string | null, optional)
 - `available` (boolean | null, optional)
 - `categories` (array, optional)
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
 - `launch_date` (string | null, optional)
-- `review_count` (number | null, optional)
 - `available_to_ship` (boolean | null, optional)
 
 ## FAQ
@@ -67,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, images, rating, genders, on_sale, currency, model_id, variants, available, categories, list_price, description, launch_date, review_count, available_to_ship.
+It returns id, url, name, brand, color, price, sizes, images, rating, genders, on_sale, currency, model_id, variants, available, condition, categories, list_price, description, launch_date, availability, review_count, available_to_ship.
 
 ### Do I need to be logged in to footlocker.com?
 

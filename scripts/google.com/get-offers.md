@@ -4,7 +4,7 @@ Automatically get Google Shopping offers on google.com. Get one Google Shopping 
 
 - Site: google.com
 - Address: `reduck/google.com/get-offers`
-- Updated: 2026-12-06 (v9)
+- Updated: 2026-12-07 (v10)
 - Author: Reduck AI (reduck)
 
 ## About

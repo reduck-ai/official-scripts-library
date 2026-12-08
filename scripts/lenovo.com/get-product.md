@@ -1,11 +1,15 @@
 # Get a Lenovo product
 
-Automatically get a Lenovo product on lenovo.com. Get one product of the Lenovo US store (lenovo.com/us/en) by its product link or its product code (for example 83CQ003BUS, as given by Search Lenovo products). Returns the product code, name, link, brand, series code, price, list price and saving in US dollars, availability, condition, badges, images and the technical specifications as name and value pairs. The product code identifies a fixed, pre-built model: it is the code a cart takes. Configurable models are read as their page shows them by default. An unknown code or a link that is not a Lenovo US product page fails with an error that says so. When Lenovo shows its "Access Denied" page, the run fails and says so.
+Automatically get a Lenovo product on lenovo.com. Read a Lenovo US product: price, list price, saving, availability, images and technical specifications.
 
 - Site: lenovo.com
 - Address: `reduck/lenovo.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link or the product code from the Search Lenovo products script. Use it to compare Lenovo laptops and their specifications. Configurable models are read as their page shows them by default. An unknown code fails with an error that says so. No account is needed.
 
 ## Run it
 
@@ -28,11 +32,11 @@ npx @reduck-ai/cli@latest run --script reduck/lenovo.com/get-product
 - `price` (number | null, required): Price now, in the currency field (US dollars).
 - `specs` (array | null, required): Technical specifications. Null when the page loaded none.
 - `badges` (array, required): Labels the page shows on the product, for example DOORBUSTER.
+- `images` (array, required)
 - `saving` (number | null, required)
 - `currency` (string | null, required)
 - `condition` (string | null, required)
 - `was_price` (number | null, required): Lenovo's list price before the saving.
-- `image_urls` (array, required)
 - `series_code` (string | null, required): Lenovo's code of the product series.
 - `availability` (string | null, required): Availability as the page gives it, for example InStock or OutOfStock.
 - `product_code` (string, required)
@@ -57,7 +61,7 @@ Optional: url, product_code.
 
 ### What does it return?
 
-It returns url, name, brand, price, specs, badges, saving, currency, condition, was_price, image_urls, series_code, availability, product_code.
+It returns url, name, brand, price, specs, badges, images, saving, currency, condition, was_price, series_code, availability, product_code.
 
 ### Do I need to be logged in to lenovo.com?
 

@@ -1,11 +1,15 @@
 # Unsave Instagram post
 
-Automatically unsave Instagram post on instagram.com. Remove an Instagram post or reel from your saved items by shortcode. Clicks the filled action-bar bookmark and confirms the Remove→Save flip. Fails loudly if it wasn't saved (no Remove button) or unavailable. Returns shortcode and saved.
+Automatically unsave Instagram post on instagram.com. Remove an Instagram post or reel from your saved items.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/unsave_post`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's short code from its link. It removes the post from your saved items and checks that Instagram recorded the change. If the post was not saved or is not available, the run fails and says so. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns saved, shortcode, alreadyUnsaved.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/unsave_post, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/unsave_post

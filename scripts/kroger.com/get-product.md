@@ -1,11 +1,15 @@
 # Get Kroger product
 
-Automatically get Kroger product on kroger.com. Read one Kroger.com product by UPC or product link, at the store Kroger shows prices for: name, brand, size, category, description, price in US dollars, regular price when on sale, unit price text, rating, review count, image, whether food assistance benefits can pay for it, stock level, aisle, and each way to get it (pickup, delivery, in store) with whether it can be ordered and the most per order.
+Automatically get Kroger product on kroger.com. Get the details of a Kroger product, with its price in US dollars and stock at the store Kroger shows.
 
 - Site: kroger.com
 - Address: `reduck/kroger.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's UPC or link. You get the name, brand, size, price and regular price, unit price, rating, stock level, aisle, and the ways to get it: pickup, delivery or in store. It also tells you if food assistance benefits can pay for it. No account is needed.
 
 ## Run it
 
@@ -24,13 +28,14 @@ npx @reduck-ai/cli@latest run --script reduck/kroger.com/get-product
 - `upc` (string, required)
 - `url` (string, required)
 - `name` (string | null, required)
+- `currency` (string, required): The currency of price, as a code: USD.
 - `size` (string | null, optional)
 - `aisle` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
+- `images` (array, optional)
 - `rating` (number | null, optional)
 - `category` (string | null, optional)
-- `image_url` (string | null, optional)
 - `description` (string | null, optional)
 - `fulfillment` (array, optional)
 - `location_id` (string | null, optional)
@@ -60,7 +65,7 @@ Required: product.
 
 ### What does it return?
 
-It returns upc, url, name, size, aisle, brand, price, rating, category, image_url, description, fulfillment, location_id, stock_level, review_count, regular_price, snap_eligible, unit_price_text.
+It returns upc, url, name, size, aisle, brand, price, images, rating, category, currency, description, fulfillment, location_id, stock_level, review_count, regular_price, snap_eligible, unit_price_text.
 
 ### Do I need to be logged in to kroger.com?
 

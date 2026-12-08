@@ -1,11 +1,15 @@
 # Add to Kohl's cart
 
-Automatically add to Kohl's cart on kohls.com. Add a Kohls.com product to the cart of this browser, by its link and SKU (the page's preselected SKU when none is given), in the given quantity. Refuses a SKU the product does not have or a quantity above what Kohl's can sell. Returns the cart after the add, with a review_hash per line.
+Automatically add to Kohl's cart on kohls.com. Add a Kohl's product to your cart and see the cart after.
 
 - Site: kohls.com
 - Address: `reduck/kohls.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link, the SKU of the size or color, and a quantity. When you give no SKU, it uses the one the page selects. It refuses a SKU the product does not have, or a quantity that Kohl's cannot sell. No account is needed.
 
 ## Run it
 

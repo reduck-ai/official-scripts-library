@@ -1,11 +1,15 @@
 # Delete a leboncoin classified ad
 
-Automatically delete a leboncoin classified ad on leboncoin.fr. Delete one of your own leboncoin classified ads, matched by its exact title. Confirms only against a dialog that names that ad, and reports the ad as deleted only once it has actually left the ads list. Refuses while an ad is still under review, which is when leboncoin offers no delete control.
+Automatically delete a leboncoin classified ad on leboncoin.fr. Delete one of your leboncoin classified ads, found by its exact title.
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/delete_ad`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+It deletes the ad as you, and reports it as deleted only when the ad is no longer in your list. It cannot delete an ad that leboncoin is still reviewing. It needs a browser signed in to leboncoin.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns found, title, deleted, dialogNamed.
 
 ### Do I need to be logged in to leboncoin.fr?
 
-Yes. It acts as you on leboncoin.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the leboncoin.fr cookies saved by the Reduck extension.
+Yes. It acts as you on leboncoin.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for leboncoin.fr.
 
 ### Does it change anything on leboncoin.fr, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/leboncoin.fr/delete_ad, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/leboncoin.fr/delete_ad

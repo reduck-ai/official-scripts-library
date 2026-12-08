@@ -1,11 +1,15 @@
 # List King Jouet cart items
 
-Automatically list King Jouet cart items on king-jouet.com. List the items in the King Jouet cart of this browser, as the site holds it: for each line the product reference, name, quantity, unit price and line price, plus the number of items and the cart total in euros. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero total.
+Automatically list King Jouet cart items on king-jouet.com. List the items in the King Jouet cart of this browser, with quantity, price and the total in euros.
 
 - Site: king-jouet.com
 - Address: `reduck/king-jouet.com/list_cart_items`
-- Updated: 2026-11-04 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy toys. Each line has the product reference, name, quantity, unit price and line price. An empty cart gives an empty list and a zero total. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/king-jouet.com/list_cart_items
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/king-jouet.com/list_cart_items

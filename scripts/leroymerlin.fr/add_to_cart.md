@@ -1,11 +1,15 @@
 # Add Leroy Merlin product to cart
 
-Automatically add Leroy Merlin product to cart on leroymerlin.fr. Add a Leroy Merlin product to the shopping cart from its product page link, with an optional quantity, and return the cart as the site holds it afterwards: each line with its product reference, offer id, name, seller, quantity, unit price and line price in euros, plus the item count and the items total. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product page that does not offer the add button (out of stock, not sold online) fails with an error; a link that is not a Leroy Merlin product page fails with an error.
+Automatically add Leroy Merlin product to cart on leroymerlin.fr. Add a Leroy Merlin product to the cart and get the cart after.
 
 - Site: leroymerlin.fr
 - Address: `reduck/leroymerlin.fr/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product page link and a quantity if you want more than one. You get each line, the item count and the total in euros. A product that is out of stock or not sold online fails with an error. It adds the product to the cart. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically get Coolblue Germany product on coolblue.de. Get the full details 
 
 - Site: coolblue.de
 - Address: `reduck/coolblue.de/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-07 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,29 +27,33 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.de/get-product
 
 - `url` (string | null, required)
 - `name` (string | null, required)
+- `rating` (number | null, required): Average review score out of rating_max (10), as Coolblue gives it; null with no review.
+- `condition` (string | null, required): The condition the page shows for the offer of price. Null: Coolblue's product page shows none for its new offer; the second-chance offer is second_chance_price.
 - `requested` (string, required)
 - `product_id` (string, required)
+- `availability` (string | null, required): The stock or delivery text the page shows beside the price, in German, for example Morgen geliefert or Momentan ausverkauft. Null when the page shows none.
+- `review_count` (integer | null, required)
 - `cons` (array, optional)
 - `pros` (array, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional): Price in euros, VAT included.
 - `images` (array, optional)
-- `rating` (number | null, optional): Average review score out of 10; null with no review.
 - `currency` (string | null, optional)
 - `breadcrumb` (array, optional)
 - `highlights` (array, optional)
 - `list_price` (number | null, optional)
 - `manual_url` (string | null, optional)
+- `rating_max` (integer, optional): The top of Coolblue's review scale: 10.
 - `description` (string | null, optional)
-- `availability` (string | null, optional): Availability as Coolblue codes it, e.g. OnStock.
 - `product_type` (string | null, optional)
-- `review_count` (integer | null, optional)
 - `aspect_ratings` (array, optional)
 - `specifications` (array, optional)
 - `included_in_box` (array, optional)
 - `list_price_type` (string | null, optional)
 - `coolblues_choice` (string | null, optional)
 - `manufacturer_code` (string | null, optional)
+- `pre_order_promise` (string | null, optional): The release text the page shows under a pre-order, in German. Null for a product that is not a pre-order.
+- `availability_state` (string | null, optional): Availability as Coolblue codes it in its data, for example OnStock, TemporaryOutOfStock or PreOrder.
 - `rating_distribution` (array, optional)
 - `second_chance_price` (number | null, optional)
 - `expected_release_date` (string | null, optional)
@@ -74,7 +78,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, cons, name, pros, brand, price, images, rating, currency, requested, breadcrumb, highlights, list_price, manual_url, product_id, description, availability, product_type, review_count, aspect_ratings, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, rating_distribution, second_chance_price, expected_release_date.
+It returns url, cons, name, pros, brand, price, images, rating, currency, condition, requested, breadcrumb, highlights, list_price, manual_url, product_id, rating_max, description, availability, product_type, review_count, aspect_ratings, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, pre_order_promise, availability_state, rating_distribution, second_chance_price, expected_release_date.
 
 ### Do I need to be logged in to coolblue.de?
 

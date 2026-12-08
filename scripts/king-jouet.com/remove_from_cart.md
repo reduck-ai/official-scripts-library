@@ -1,11 +1,15 @@
 # Remove from King Jouet cart
 
-Automatically remove from King Jouet cart on king-jouet.com. Remove a product from the King Jouet cart of this browser, whatever its quantity, by its reference or product page link, and return the cart left: each line with its reference, name, quantity, unit price and line price, plus the item count and total in euros. A product that is not in the cart returns removed false and changes nothing. Works as a guest: the cart lives in the browser.
+Automatically remove from King Jouet cart on king-jouet.com. Remove a product from your King Jouet cart, whatever its quantity, and get the cart that is left.
 
 - Site: king-jouet.com
 - Address: `reduck/king-jouet.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's reference or page link. You get each remaining line with its price, the item count and the total in euros. A product that is not in the cart changes nothing and the answer says so. No account is needed.
 
 ## Run it
 

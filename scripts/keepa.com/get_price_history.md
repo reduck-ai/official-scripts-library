@@ -1,11 +1,15 @@
 # Get Keepa Amazon price history
 
-Automatically get Keepa Amazon price history on keepa.com. Get the Amazon price history Keepa shows for one product, by ASIN or Amazon link, on one of 11 Amazon countries (US, UK, Germany, France, Japan, Canada, Italy, Spain, India, Mexico, Brazil). Returns the product title, images, when Keepa started tracking it and last updated it, and the price series a visitor sees on Keepa's chart for the period you choose: Buy Box, Amazon, new, used, list price, Lightning Deals, Amazon Warehouse, new sold by Amazon (FBA), new shipped by the seller (FBM), refurbished, collectible, and each used condition. Each series is a list of points (time, price in the country's currency, shipping when Keepa records it); a null price means no offer at that time. Series with no point in the period are left out. Sales rank is not included, as Keepa shows it only to subscribers.
+Automatically get Keepa Amazon price history on keepa.com. Get the Amazon price history that Keepa shows for one product, on one of 11 Amazon countries.
 
 - Site: keepa.com
 - Address: `reduck/keepa.com/get_price_history`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or Amazon link and a period. You get the price series of Keepa's chart, such as Buy Box, Amazon, new, used and Lightning Deals, plus the title and images. Use it to see if a price is low before you buy. Sales rank is not included. No account is needed.
 
 ## Run it
 

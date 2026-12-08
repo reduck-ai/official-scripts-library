@@ -1,11 +1,15 @@
 # List Leroy Merlin cart items
 
-Automatically list Leroy Merlin cart items on leroymerlin.fr. List the items in the Leroy Merlin cart of this browser, as the site holds it: for each line its product reference, offer id, name, seller, quantity, unit price and line price in euros, plus the number of items and the items total (delivery fees excluded). The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list, a zero count and a zero total.
+Automatically list Leroy Merlin cart items on leroymerlin.fr. See what is in the Leroy Merlin cart of this browser, with sellers, prices and the total in euros.
 
 - Site: leroymerlin.fr
 - Address: `reduck/leroymerlin.fr/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. Each line has the product reference, name, seller, quantity, unit price and line price, plus the item count and the items total. The total does not include delivery. No account is needed.
 
 ## Run it
 

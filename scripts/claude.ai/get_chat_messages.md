@@ -4,7 +4,7 @@ Automatically get Claude chat messages on claude.ai. Read one Claude conversatio
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/get_chat_messages`
-- Updated: 2026-12-01 (v3)
+- Updated: 2026-12-07 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

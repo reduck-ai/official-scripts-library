@@ -4,7 +4,7 @@ Automatically search Fnac products on fnac.com. Search Fnac products with Fnac's
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/search-products`
-- Updated: 2026-12-05 (v8)
+- Updated: 2026-12-07 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/fnac.com/search-products
 
 ### What does "Search Fnac products" do?
 
-Search Fnac.com by free-text query, with Fnac's own sort order and filters (price band, brand, sold by Fnac and the product's attributes). Returns one page of 20 results: the total result and page counts, has_next_page, the items (id, name, url, price, member_price, list_price, rating, review_count, images, brand, seller, seller_type, condition, availability as Fnac writes it, badges such as Black Friday, and the number of other offers shown under the card), and the filters the page offers for this search, each value with the id to pass back in filters. Prices are in euros. On a card with a Fnac member price, price is the standard price and member_price the member price. Each item has the picture its card shows. Results include marketplace sellers. A search with no match gives an empty items list with total_results 0, and a page past the last one gives an empty list too. Pass an id to Get Fnac product. It works on a managed browser in region eu-central-1 with no proxy. Fnac's bot protection sometimes blocks one browser with no challenge: run it again.
+Search Fnac.com by free-text query, with Fnac's own sort order and filters (price band, brand, sold by Fnac and the product's attributes). Returns one page of 20 results: the total result and page counts, has_next_page, the items (id, name, url, price, member_price, list_price, rating, review_count, images, brand, seller, seller_type, availability as the card writes it, the condition the card shows for a Marketplace offer such as Occasion - État : Bon, Fnac's condition code, badges such as Black Friday, and the number of other offers shown under the card), and the filters the page offers for this search, each value with the id to pass back in filters. Prices are in euros. On a card with a Fnac member price, price is the standard price and member_price the member price. Each item has the picture its card shows. Results include marketplace sellers. A search with no match gives an empty items list with total_results 0, and a page past the last one gives an empty list too. Pass an id to Get Fnac product. It works on a managed browser in region eu-central-1 with no proxy. Fnac's bot protection sometimes blocks one browser with no challenge: run it again.
 
 ### How do I automatically search Fnac products on fnac.com?
 

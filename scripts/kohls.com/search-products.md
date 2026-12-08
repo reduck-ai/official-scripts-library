@@ -1,11 +1,15 @@
 # Search Kohl's products
 
-Automatically search Kohl's products on kohls.com. Search Kohls.com by free-text query, 120 products a page plus the sponsored ones Kohl's mixes in (marked). Returns the total result count and pages, and for each product its id, link, name, current and regular price ranges in US dollars, price label, rating, review count, colors, whether it ships or can be picked up, and image. When nothing matches, Kohl's still shows products from a related department, and they are returned as the page shows them. Pass a product id to Get Kohl's product.
+Automatically search Kohl's products on kohls.com. Search Kohls.com and get up to 120 products a page with prices, ratings and pickup options.
 
 - Site: kohls.com
 - Address: `reduck/kohls.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products and prices at Kohl's. For each product you get its id, link, name, current and regular prices in US dollars, rating, review count, colors, shipping and pickup options, and image. Sponsored products are marked. When nothing matches, Kohl's shows products from a related department, and you get those. No account is needed.
 
 ## Run it
 
@@ -33,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/kohls.com/search-products
 
 ### What does "Search Kohl's products" do?
 
-Search Kohls.com by free-text query, 120 products a page plus the sponsored ones Kohl's mixes in (marked). Returns the total result count and pages, and for each product its id, link, name, current and regular price ranges in US dollars, price label, rating, review count, colors, whether it ships or can be picked up, and image. When nothing matches, Kohl's still shows products from a related department, and they are returned as the page shows them. Pass a product id to Get Kohl's product.
+Search Kohls.com by free-text query, 120 products a page plus the sponsored ones Kohl's mixes in (marked). Returns the total result count and pages, and for each product its id, link, name, current and regular price ranges in US dollars, price label, rating, review count, colors, whether it ships or can be picked up, and image. When nothing matches, Kohl's still shows products from a related department, and they are returned as the page shows them. Pass a product id to Get Kohl's product. On a cloud browser, run it in us-east-1.
 
 ### How do I automatically search Kohl's products on kohls.com?
 

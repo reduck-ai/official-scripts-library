@@ -4,7 +4,7 @@ Automatically search eBay products on ebay.com. Search eBay by keyword and get o
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-07 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.com/search-products
 
 ### What does "Search eBay products" do?
 
-Search eBay (ebay.com) by keyword, one page of 60 listings at a time. Returns eBay's result count, whether a next page exists, and for each listing its item id (the productId other eBay scripts take), name, link, price, currency, shipping cost, picture and the card's attribute lines (buying format, location, returns, seller feedback) verbatim. Listings eBay pads a short result with are returned apart in related. A query with no match returns an empty list with eBay's notice when it gives one. A page past the last one returns an empty list. Sold items need a signed-in browser and are not offered. Run it on a device: eBay answers cloud browsers' searches with a 403 page, also with a US proxy (December 2026).
+Search eBay (ebay.com) by keyword, one page of 60 listings at a time. Returns eBay's result count, whether a next page exists, and for each listing its item id (the productId other eBay scripts take), name, link, price, currency, shipping cost, picture, condition as the card writes it (Pre-Owned, Open Box, Excellent - Refurbished), the product's stars and count of product ratings when the card draws them, and the card's attribute lines (buying format, location, returns, stock, seller feedback) verbatim. Listings eBay pads a short result with are returned apart in related. A query with no match returns an empty list with eBay's notice when it gives one. A page past the last one returns an empty list. Sold items need a signed-in browser and are not offered. Run it on a device: eBay answers cloud browsers' searches with a 403 page, also with a US proxy.
 
 ### How do I automatically search eBay products on ebay.com?
 

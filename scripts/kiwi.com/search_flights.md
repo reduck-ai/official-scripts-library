@@ -1,11 +1,15 @@
 # Search Kiwi flights
 
-Automatically search Kiwi flights on kiwi.com. Search one-way flights on Kiwi.com between two places on a date. Origin and destination are Kiwi place slugs; get them from kiwi.com/suggest_places. Returns up to 10 itineraries in Kiwi's Best order, each with local departure and arrival times, airport codes, duration, stops, airlines and price, plus the currency and Kiwi's total count of itineraries. Fails with a clear error when Kiwi does not recognise a place.
+Automatically search Kiwi flights on kiwi.com. Search one-way flights on Kiwi.com, with times, stops, airlines and price.
 
 - Site: kiwi.com
 - Address: `reduck/kiwi.com/search_flights`
-- Updated: 2026-10-20 (v19)
+- Updated: 2026-11-30 (v19)
 - Author: Reduck AI (reduck)
+
+## About
+
+Get the place names Kiwi expects from the suggest_places script. You get up to 10 trips in Kiwi's best order. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/kiwi.com/search_flights, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/kiwi.com/search_flights

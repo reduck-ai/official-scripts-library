@@ -4,7 +4,7 @@ Automatically search Boulanger products on boulanger.com. Search Boulanger.com a
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/search-products`
-- Updated: 2026-12-05 (v7)
+- Updated: 2026-12-07 (v9)
 - Author: Reduck AI (reduck)
 
 ## About

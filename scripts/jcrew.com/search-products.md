@@ -1,11 +1,15 @@
 # Search J.Crew products
 
-Automatically search J.Crew products on jcrew.com. Search J.Crew (jcrew.com, US) products by keywords, 60 a page: code, name, link, list price, lowest and highest sale price of its colors in US dollars, largest discount in percent, fit, badge, rating, review count and colors of each, plus the total count and the number of pages. A search with no match gives an empty list and a zero total, and a page past the last one gives an empty list. When J.Crew sends the keywords to another page instead of search results, redirected_to gives that page.
+Automatically search J.Crew products on jcrew.com. Get the J.Crew products that match a search, with prices, discounts, ratings and colors.
 
 - Site: jcrew.com
 - Address: `reduck/jcrew.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find clothes on jcrew.com and compare prices. You get 60 products per page, with the total count and the number of pages. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 
@@ -23,17 +27,18 @@ npx @reduck-ai/cli@latest run --script reduck/jcrew.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `pages` (integer | null, required): Number of result pages.
 - `query` (string, required)
 - `total` (integer | null, required): Number of products that match, on all pages.
-- `products` (array, required)
+- `currency` (string, required): The currency of every price, as a code: USD.
 - `redirected_to` (string | null, required): The page J.Crew sent these keywords to, when it is not a search results page.
 
 ## FAQ
 
 ### What does "Search J.Crew products" do?
 
-Search J.Crew (jcrew.com, US) products by keywords, 60 a page: code, name, link, list price, lowest and highest sale price of its colors in US dollars, largest discount in percent, fit, badge, rating, review count and colors of each, plus the total count and the number of pages. A search with no match gives an empty list and a zero total, and a page past the last one gives an empty list. When J.Crew sends the keywords to another page instead of search results, redirected_to gives that page.
+Search J.Crew (jcrew.com, US) products by keywords, 60 a page: code, name, link, the price to pay that its card shows first and the card's picture, list price, lowest and highest sale price of its colors in US dollars, largest discount in percent, fit, badge, rating, review count and colors of each, plus the total count and the number of pages. A search with no match gives an empty list and a zero total, and a page past the last one gives an empty list. When J.Crew sends the keywords to another page instead of search results, redirected_to gives that page. Runs on a cloud browser without a proxy.
 
 ### How do I automatically search J.Crew products on jcrew.com?
 
@@ -49,7 +54,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, pages, query, total, products, redirected_to.
+It returns page, items, pages, query, total, currency, redirected_to.
 
 ### Do I need to be logged in to jcrew.com?
 

@@ -4,7 +4,7 @@ Automatically list Amazon.es deals on amazon.es. Get the deals on Amazon.es, 30 
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/list_deals`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-07 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,12 +32,12 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/list_deals
 
 ## Output
 
-- `url` (string, required)
-- `tabs` (array, required)
+- `url` (string, required): The deals page read.
+- `tabs` (array, required): The tabs of the deals page.
 - `deals` (array, required)
-- `next_cursor` (integer | null, required)
-- `refinements` (array, required)
-- `tab` (string | null, optional)
+- `next_cursor` (integer | null, required): Pass it back as cursor for the next page. Null when the page is empty.
+- `refinements` (array, required): The filters the page offers for this view.
+- `tab` (string | null, optional): The tab read, null for the page's default view.
 
 ## FAQ
 

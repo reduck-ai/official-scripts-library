@@ -1,11 +1,15 @@
 # Suggest Kiwi places
 
-Automatically suggest Kiwi places on kiwi.com. Look up places on Kiwi.com by name, as its From field suggests them: cities, airports, countries and regions, in Kiwi's own relevance order (the first entries are what Kiwi itself suggests first). Returns each place's slug, which kiwi.com/search_flights takes as origin and destination, with its name, type, airport or city code, country and Kiwi's popularity rank. Search by place name; an airport code alone does not always bring up that airport.
+Automatically suggest Kiwi places on kiwi.com. Find Kiwi.com places by name: cities, airports, countries and regions, as its From field suggests them.
 
 - Site: kiwi.com
 - Address: `reduck/kiwi.com/suggest_places`
-- Updated: 2026-10-23 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get the place values that the kiwi.com search_flights script takes as origin and destination. You get each place's name, type, airport or city code, country and popularity, in Kiwi's own order. Search by place name, because an airport code alone does not always find the airport. No account is needed.
 
 ## Run it
 
@@ -51,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/kiwi.com/suggest_places, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/kiwi.com/suggest_places

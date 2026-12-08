@@ -1,11 +1,15 @@
 # Search Intersport products
 
-Automatically search Intersport products on intersport.fr. Search intersport.fr by keyword.
+Automatically search Intersport products on intersport.fr. Get the Intersport France products that match a keyword.
 
 - Site: intersport.fr
 - Address: `reduck/intersport.fr/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find sports products on intersport.fr and compare them. You get the products the site shows for your keyword. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Search LDLC products
 
-Automatically search LDLC products on ldlc.com. Search LDLC.com by free-text query with LDLC's own sort order, one page at a time (about 48 products per page, promoted ones included). Returns the page and page counts, has_next_page and the items: product id (the input of Get LDLC product and Add LDLC product to cart), offer id, title, short description, link, price and struck-through list price in euros, review count, image, stock code, whether the offer comes from a marketplace seller and the badges LDLC shows on the card (promotion, best seller, new). Stop paging when has_next_page is false. A search that matches nothing returns an empty list.
+Automatically search LDLC products on ldlc.com. Search LDLC.com and get one page of products, with price in euros, stock and badges.
 
 - Site: ldlc.com
 - Address: `reduck/ldlc.com/search-products`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare computer and tech products on LDLC. You get about 48 products per page, with the list price, review count, and whether a marketplace seller sells it. Stop when there is no next page. Pass the product id to Get LDLC product or Add LDLC product to cart. No account is needed.
 
 ## Run it
 
@@ -34,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/ldlc.com/search-products
 
 ### What does "Search LDLC products" do?
 
-Search LDLC.com by free-text query with LDLC's own sort order, one page at a time (about 48 products per page, promoted ones included). Returns the page and page counts, has_next_page and the items: product id (the input of Get LDLC product and Add LDLC product to cart), offer id, title, short description, link, price and struck-through list price in euros, review count, image, stock code, whether the offer comes from a marketplace seller and the badges LDLC shows on the card (promotion, best seller, new). Stop paging when has_next_page is false. A search that matches nothing returns an empty list.
+Search LDLC.com by free-text query with LDLC's own sort order, one page at a time (about 48 products per page, promoted ones included). Returns the page and page counts, has_next_page and the items: product id (the input of Get LDLC product and Add LDLC product to cart), offer id, name, short description, link, price and struck-through list price in euros, review count, image, stock code, whether the offer comes from a marketplace seller and the badges LDLC shows on the card (promotion, best seller, new). Stop paging when has_next_page is false. A search that matches nothing returns an empty list.
 
 ### How do I automatically search LDLC products on ldlc.com?
 

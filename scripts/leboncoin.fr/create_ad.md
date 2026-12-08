@@ -1,11 +1,15 @@
 # Create a leboncoin classified ad
 
-Automatically create a leboncoin classified ad on leboncoin.fr. Create a classified ad on leboncoin from a title, description, price and category. Defaults to a dry run that fills the form and reports what would be posted without publishing; pass dryRun false to actually publish.
+Automatically create a leboncoin classified ad on leboncoin.fr. Create a classified ad on leboncoin from a title, a description, a price and a category.
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/create_ad`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+By default it is a dry run: it fills the form and tells you what it would post, but it publishes nothing. When you turn the dry run off, it publishes the ad as you. It needs a browser signed in to leboncoin.
 
 ## Run it
 
@@ -60,7 +64,7 @@ It returns price, title, dryRun, published, categoryChosen, confirmationText, re
 
 ### Do I need to be logged in to leboncoin.fr?
 
-Yes. It acts as you on leboncoin.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the leboncoin.fr cookies saved by the Reduck extension.
+Yes. It acts as you on leboncoin.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for leboncoin.fr.
 
 ### Does it change anything on leboncoin.fr, or only read data?
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/leboncoin.fr/create_ad, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/leboncoin.fr/create_ad

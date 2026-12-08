@@ -1,11 +1,15 @@
 # Remove a product from the JD Sports cart
 
-Automatically remove a product from the JD Sports cart on jdsports.co.uk. Remove a product from the shopping bag of this browser on JD Sports UK (jdsports.co.uk, the United Kingdom store), from its JD Sports product id or product page link, whatever its quantity, as the bag page's delete button does: every line of the product, or only the lines of one size when you pass its sku (offerId). Returns removed and the bag after it: each line with its line id, product id, size sku, name, size, quantity, unit price and line price in pounds (GBP), the item count, the total, the subtotal and the currency. A product that is not in the bag gives removed false and the bag unchanged, not an error. Works as a guest, with no account.
+Automatically remove a product from the JD Sports cart on jdsports.co.uk. Remove a product from the JD Sports UK bag and get the bag after.
 
 - Site: jdsports.co.uk
 - Address: `reduck/jdsports.co.uk/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product id or link. It removes every line of the product, or only one size if you give it. You get each line left, the item count and the totals in pounds. A product that is not in the bag gives removed false, not an error. No account is needed.
 
 ## Run it
 

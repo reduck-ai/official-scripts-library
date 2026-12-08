@@ -4,7 +4,7 @@ Automatically get Amazon.pl product on amazon.pl. Get an Amazon.pl product page:
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/get-product`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-07 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,33 +26,34 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.pl/get-product
 
 ## Output
 
-- `url` (string, required)
-- `zip` (string, required)
-- `asin` (string | null, required)
-- `deal` (object | null, required): The deal the page shows: Amazon deal id, badge text as shown, end time (ISO 8601 UTC). Null when there is no deal.
+- `url` (string, required): The page of the product read: /dp/ followed by its ASIN.
+- `zip` (string, required): Polish postcode the store was pinned to for this fetch.
+- `asin` (string | null, required): ASIN actually displayed (differs from requested when Amazon resolves a variant).
+- `deal` (object | null, required): The deal that the page shows for this product. Null when there is no deal.
 - `name` (string | null, required)
-- `price` (number | null, required): Featured-offer price, in currency. Null when no buy-now price shows (e.g. a Kindle title not available for purchase).
-- `badges` (array, required)
+- `brand` (string | null, required): Brand parsed from the byline. Null for books, whose byline names authors instead.
+- `price` (number | null, required): Featured-offer price, in currency. Null when no buy-now price shows.
+- `badges` (array, required): Badges next to the title, other than the deal. Empty when there are none.
+- `byline` (string | null, required): Verbatim byline, as the page writes it.
 - `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
-- `seller` (object | null, required)
-- `currency` (string | null, required): ISO 4217 code of price and list_price, as the store shows them. Null when the page shows no price.
+- `rating` (number | null, required): Average stars out of 5, as the page shows it. Null when the page shows no rating (nobody rated it).
+- `seller` (object | null, required): Sold-by seller {name, id}; id is null for Amazon Retail / when no seller link is shown. Both null when the page shows no seller.
+- `currency` (string | null, required): ISO 4217 code of price and list_price, PLN unless the browser prefers another. Null when the page shows no price.
+- `condition` (string | null, required): The condition that the buy box states for the offer of price, copied from the page: its Condition line or the caption of its used or renewed offer, or a used-only buy box's line. Null when the page states no condition, as for a new offer.
+- `image_url` (string | null, required): Main product image (high-res when available).
+- `attributes` (object, required): Product-overview spec table; empty when not rendered.
+- `breadcrumb` (array, required): Category path; empty when no wayfinding breadcrumb.
+- `list_price` (number | null, required): Struck-through list price, in currency, when shown.
 - `price_text` (string | null, required): The featured-offer price as the page writes it.
-- `variant_asins` (array, required)
-- `requested_asin` (string, required)
-- `brand` (string | null, optional)
-- `byline` (string | null, optional)
-- `rating` (number | null, optional)
-- `image_url` (string | null, optional)
-- `attributes` (object, optional)
-- `breadcrumb` (array, optional)
-- `list_price` (number | null, optional): Struck-through list price, in currency, when shown.
-- `description` (string | null, optional)
-- `availability` (string | null, optional)
-- `review_count` (integer | null, optional)
-- `return_policy` (string | null, optional)
-- `feature_bullets` (array, optional)
-- `rating_breakdown` (object | null, optional)
-- `delivery_estimate` (string | null, optional)
+- `description` (string | null, required): Product description block, when present.
+- `availability` (string | null, required): What the page shows about buying the product now, copied from the page in its language: its stock text (for example "Dostępne sztuki: 2 – zamów teraz."), else the text of the buy box's first button ("Dodaj do koszyka", or the button to all buying options on a page with no featured offer). Null when the page shows neither.
+- `review_count` (integer | null, required): The number of ratings that rating is the average of (Amazon's global ratings). Null when the page shows none.
+- `return_policy` (string | null, required): Return policy summary, when shown.
+- `variant_asins` (array, required): Sibling variant ASINs; empty when the product has no variations.
+- `requested_asin` (string, required): ASIN passed in by the caller: the join key.
+- `feature_bullets` (array, required): "About this item" bullets; empty when not rendered (e.g. books).
+- `rating_breakdown` (object | null, required): Percentage of ratings per star bucket, e.g. {"5_star":"73%"}. Null when not rendered.
+- `delivery_estimate` (string | null, required): Delivery date/time message, when shown.
 
 ## FAQ
 
@@ -74,7 +75,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.pl?
 

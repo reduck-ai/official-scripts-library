@@ -1,11 +1,15 @@
 # Instagram whoami (signed-in account)
 
-Report which Instagram account this browser is signed in as: the user id, @username and name. When the browser is signed out of Instagram, the run fails with a signed-out error asking you to sign in to instagram.com.
+Check which Instagram account this browser is signed in to: user id, username and name.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/whoami`
-- Updated: 2026-11-26 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Instagram scripts. If the browser is signed out, the run fails and asks you to sign in to instagram.com. It needs a browser signed in to Instagram.
 
 ## Run it
 

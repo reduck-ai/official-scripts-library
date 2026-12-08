@@ -1,11 +1,15 @@
 # Unmute a followed account
 
-Automatically unmute a followed account on instagram.com. Unmute a previously muted Instagram account's posts and/or stories (requires following them).
+Automatically unmute a followed account on instagram.com. Unmute the posts, the stories or both of an Instagram account you muted.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/unmute_user`
-- Updated: 2026-09-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see an account's content in your feed again. It works only on accounts you follow. It changes your settings as you. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -51,11 +55,11 @@ It returns username, postsMuted, storiesMuted.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
-It makes changes on instagram.com, like sending, posting or booking something.
+It makes changes on instagram.com, like sending, posting, booking or buying something.
 
 ### How do I run it?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/unmute_user, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/unmute_user

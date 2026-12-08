@@ -1,11 +1,15 @@
 # List Intermarché cart items
 
-Automatically list Intermarché cart items on intermarche.com. List the items in this browser's Intermarché.com cart for one store (guest or signed in): each line with its line id, barcode number, product id, name, seller, quantity, unit price and line price in euros, link, and its review_hash (pass it to Remove Intermarché product from cart), plus the item count and total. The store is its 5-digit code (for example 09571). An empty cart returns an empty list.
+Automatically list Intermarché cart items on intermarche.com. See what is in your Intermarché cart for one store: each product, its quantity and price, and the total in euros.
 
 - Site: intermarche.com
 - Address: `reduck/intermarche.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before checkout or before you remove a product. Give the store's 5-digit code. It works signed in or as a guest. An empty cart returns an empty list.
 
 ## Run it
 

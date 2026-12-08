@@ -1,11 +1,15 @@
 # Search Instagram users
 
-Automatically search Instagram users on instagram.com. Search Instagram accounts by keyword (a name or a handle), as the search box does. Returns the users in Instagram's own ranking, each with pk, username, full_name, is_verified and profile_pic_url; is_private and is_business are null when Instagram's search answer does not give them. count limits the list to its first entries; Instagram decides how many it returns. A query that matches no account returns an empty list.
+Automatically search Instagram users on instagram.com. Search Instagram accounts by name or handle, in Instagram's own ranking.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/search_users`
-- Updated: 2026-11-11 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+It works like the Instagram search box. For each account you get its id, username, full name, verified mark and profile picture link. Instagram decides how many accounts it returns, and it does not always say if an account is private or a business. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -40,7 +44,7 @@ Required: query. Optional: count.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -52,6 +56,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/search_users, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/search_users

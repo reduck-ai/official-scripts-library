@@ -1,11 +1,15 @@
 # Get Klaviyo flow
 
-Automatically get Klaviyo flow on klaviyo.com. Read one Klaviyo flow by its flowId from list_flows: name, status, trigger, filters and every step in order (emails, SMS, delays) with each message's name, subject and sender. Fails with a clear error when the flow does not exist.
+Automatically get Klaviyo flow on klaviyo.com. Read one Klaviyo flow with its status, trigger, filters and every step in order.
 
 - Site: klaviyo.com
 - Address: `reduck/klaviyo.com/get_flow`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review an automation without opening each step. Give the flow id from the list_flows script. Each email and SMS step has its name, subject and sender, and delays are included. A flow that does not exist fails with a clear error. It needs a browser signed in to Klaviyo.
 
 ## Run it
 
@@ -59,7 +63,7 @@ It returns url, name, steps, flowId, status, created, reentry, trigger, updated,
 
 ### Do I need to be logged in to klaviyo.com?
 
-Yes. It acts as you on klaviyo.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the klaviyo.com cookies saved by the Reduck extension.
+Yes. It acts as you on klaviyo.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for klaviyo.com.
 
 ### Does it change anything on klaviyo.com, or only read data?
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/klaviyo.com/get_flow, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/klaviyo.com/get_flow

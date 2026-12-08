@@ -4,7 +4,7 @@ Automatically search Amazon.co.jp products on amazon.co.jp. Search Amazon.co.jp 
 
 - Site: amazon.co.jp
 - Address: `reduck/amazon.co.jp/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-07 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,10 +35,10 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.jp/search-products
 - `url` (string, required)
 - `zip` (string, required)
 - `page` (integer, required)
-- `items` (array, required)
+- `items` (array, required): The results in page order, sponsored ones included.
 - `query` (string, required)
 - `currency` (string, required): ISO 4217 code of the currency of every price in this result, as the store displays it: the store's own (Japanese yen (JPY)) unless the browser prefers another, which Amazon then shows instead.
-- `has_next_page` (boolean, required)
+- `has_next_page` (boolean, required): True when Amazon offers a next page of results for this search. False on the last page, on a page past the last one, and when nothing matches the query.
 
 ## FAQ
 

@@ -1,11 +1,15 @@
 # Add to Kroger cart
 
-Automatically add to Kroger cart on kroger.com. Add a Kroger.com product to the signed-in cart for pickup, by UPC, in the given quantity (added to any already in the cart). Returns the cart as it is after the add, with a review_hash per line. Refuses a product the store cannot sell for pickup, or a product Kroger does not have.
+Automatically add to Kroger cart on kroger.com. Add a Kroger product to your cart for pickup, by its UPC, and get the cart after the add.
 
 - Site: kroger.com
 - Address: `reduck/kroger.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build a pickup order from a list of products. Give the UPC and a quantity; the quantity adds to what is already in the cart. A product that the store cannot sell for pickup, or that Kroger does not have, is refused. It adds the product to your cart as you. It needs a browser signed in to Kroger.
 
 ## Run it
 

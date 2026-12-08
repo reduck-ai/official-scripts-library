@@ -4,7 +4,7 @@ Automatically get Cdiscount product on cdiscount.com. Get a Cdiscount.com produc
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-07 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,31 +34,34 @@ npx @reduck-ai/cli@latest run --script reduck/cdiscount.com/get-product
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
 - `seller` (object | null, required)
 - `currency` (string, required): The currency of price, as a code: EUR.
+- `delivery` (string | null, required): The first delivery line the page shows for the offer shown, in French as Cdiscount writes it, for example "Livraison la plus rapide : dès après-demain - 129,99 €", "Livraison gratuite : dès lundi 14 décembre" or, for a product with one offer, "Livraison gratuite en point retrait". Null when the page shows none, for example when the product cannot be bought.
 - `variants` (array, required): Every variant of the product, this one included. Empty when the product has no variants.
+- `condition` (string | null, required): Condition of a used or refurbished offer as Cdiscount writes it, for example Reconditionné - Excellent état. Null for a new product.
 - `attributes` (array, required): Technical specifications, in page order.
 - `breadcrumb` (array, required)
 - `highlights` (array, required): Key features shown near the title.
 - `list_price` (number | null, required): Struck-through reference price in euros, null when none is shown.
-- `availability` (string | null, required): schema.org availability the page declares, for example InStock or OutOfStock.
+- `availability` (string | null, required): Whether and when the offer shown can be had, in French as Cdiscount writes it: the stock line the page shows when the product cannot be bought ("Actuellement indisponible"), else the first delivery line of the offer, the same text as delivery. Never a button's words. Null when the page shows neither.
 - `review_count` (integer | null, required)
 - `requested_sku` (string, required): The sku passed in.
+- `shipping_price` (number | null, required): What delivery adds to price, in euros, for the offer shown, as the page shows it: the price of the first delivery option the page shows for this offer. 0 when the page says that delivery is free. Null when the page shows no delivery price for this offer.
 - `ean` (string | null, optional)
 - `mpn` (string | null, optional): Manufacturer reference.
 - `brand` (string | null, optional)
 - `offer_id` (string | null, optional): Id of the seller offer the page shows first.
-- `available` (boolean | null, optional): Whether the offer shown can be bought now.
-- `condition` (string | null, optional): Condition of a used or refurbished offer as Cdiscount writes it. Null for a new product.
+- `available` (boolean | null, optional): Whether the offer shown can be bought now, as Cdiscount's data says it.
 - `image_url` (string | null, optional)
 - `description` (string | null, optional)
 - `other_offers` (object | null, optional): All offers for this product, the one shown included.
 - `free_shipping` (boolean | null, optional)
 - `rating_breakdown` (object | null, optional): Number of ratings per star, for example {"5_star": 54, "4_star": 12}. Stars with no rating are left out.
+- `schema_availability` (string | null, optional): The schema.org availability the page declares in its structured data, for example InStock or OutOfStock.
 
 ## FAQ
 
 ### What does "Get Cdiscount product" do?
 
-Fetch one Cdiscount.com product page by its sku (the id that Search Cdiscount products returns, for example jbl1200130029967). Returns title, brand, barcode number, manufacturer reference, price and struck-through list_price in euros, rating, review_count, rating_breakdown (number of ratings per star), availability, condition, the seller of the offer shown with its rating, the count and lowest price of the other new and used offers, free_shipping, deals such as Black Friday operations with their end time, breadcrumb, images, description, highlights, the technical attributes and the variants (other colors or sizes, each with its own sku, URL and price). The returned sku can differ from the requested one when Cdiscount opens another variant. An unknown sku fails with an error that says so.
+Fetch one Cdiscount.com product page by its sku (the id that Search Cdiscount products returns, for example jbl1200130029967). Returns title, brand, barcode number, manufacturer reference, price and struck-through list_price in euros, rating, review_count, rating_breakdown (number of ratings per star), availability, the delivery line and shipping_price of the offer shown (what delivery adds to price, 0 when free), condition, the seller of the offer shown with its rating, the count and lowest price of the other new and used offers, free_shipping, deals such as Black Friday operations with their end time, breadcrumb, images, description, highlights, the technical attributes and the variants (other colors or sizes, each with its own sku, URL and price). The returned sku can differ from the requested one when Cdiscount opens another variant. An unknown sku fails with an error that says so.
 
 ### How do I automatically get Cdiscount product on cdiscount.com?
 
@@ -74,7 +77,7 @@ Required: sku.
 
 ### What does it return?
 
-It returns ean, mpn, sku, url, name, brand, deals, price, images, rating, seller, currency, offer_id, variants, available, condition, image_url, attributes, breadcrumb, highlights, list_price, description, availability, other_offers, review_count, free_shipping, requested_sku, rating_breakdown.
+It returns ean, mpn, sku, url, name, brand, deals, price, images, rating, seller, currency, delivery, offer_id, variants, available, condition, image_url, attributes, breadcrumb, highlights, list_price, description, availability, other_offers, review_count, free_shipping, requested_sku, shipping_price, rating_breakdown, schema_availability.
 
 ### Do I need to be logged in to cdiscount.com?
 

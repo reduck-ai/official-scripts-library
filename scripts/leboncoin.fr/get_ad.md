@@ -1,11 +1,15 @@
 # Get Leboncoin ad
 
-Automatically get Leboncoin ad on leboncoin.fr. Fetch a single Leboncoin classified ad by its URL. Returns title, full description, price, seller info, location, favorites count, all images, and a generic list of the ad's own category-specific attributes (e.g. mileage/fuel for a car, rooms/surface for a real estate listing, condition/material for furniture) with their labels and values as leboncoin itself displays them. Works across every category since the attribute list is read generically rather than assuming a fixed schema per category.
+Automatically get Leboncoin ad on leboncoin.fr. Get one Leboncoin ad from its link: title, description, price, seller, place, images and its category details.
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/get_ad`
-- Updated: 2026-11-27 (v7)
+- Updated: 2026-12-03 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check an ad or to compare offers. It works for every category: you get the ad's own details as Leboncoin shows them, for example mileage for a car or surface for a flat. You also get the number of people who saved the ad. No account is needed.
 
 ## Run it
 

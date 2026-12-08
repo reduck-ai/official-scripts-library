@@ -1,11 +1,15 @@
 # List Kroger cart items
 
-Automatically list Kroger cart items on kroger.com. Read the signed-in Kroger.com cart: item count, total of the prices Kroger shows at the store the cart uses, and each line with its line id, UPC, name, seller, quantity, unit price and line price in US dollars, plus a review_hash per line to pass to Remove from Kroger cart. An empty cart returns no lines.
+Automatically list Kroger cart items on kroger.com. Read your Kroger cart: each line with its name, quantity and prices in US dollars, plus the total.
 
 - Site: kroger.com
 - Address: `reduck/kroger.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you remove items or order. The prices are those Kroger shows at the store that the cart uses. An empty cart returns no lines. It needs a browser signed in to Kroger.
 
 ## Run it
 

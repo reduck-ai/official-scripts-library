@@ -1,11 +1,15 @@
 # Remove from Kroger cart
 
-Automatically remove from Kroger cart on kroger.com. Remove a product's whole line from the signed-in Kroger.com cart, by UPC, after checking the line is still the one reviewed: pass the review_hash that List Kroger cart items gave for it. If the line changed (quantity or price), nothing is removed and the error gives the line as it is now and its new hash. Returns the cart after the removal.
+Automatically remove from Kroger cart on kroger.com. Remove a product from your Kroger cart and see the cart after.
 
 - Site: kroger.com
 - Address: `reduck/kroger.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to change a grocery order before you check out. First list the cart to get the line's check value. If the quantity or price changed since, nothing is removed and the error shows the line as it is now. It needs a browser signed in to Kroger.
 
 ## Run it
 

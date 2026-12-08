@@ -1,11 +1,15 @@
 # List Klarstein category products
 
-Automatically list Klarstein category products on klarstein.fr. List products in a Klarstein category page (e.g. "Chauffage", "Climatisation"), 20 per page, server-ranked (top-seller order). Returns totalArticles, page, and products with sku, title, url, price_eur, imageUrl, rating (0-5 filled stars), and stock status.
+Automatically list Klarstein category products on klarstein.fr. List the products of a Klarstein France category, 20 per page, with price in euros, rating and stock.
 
 - Site: klarstein.fr
 - Address: `reduck/klarstein.fr/list_category_products`
-- Updated: 2026-11-23 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products in a category such as heating or air conditioning. Products come in top-seller order, and you also get the total number of products. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/klarstein.fr/list_category_pro
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/klarstein.fr/list_category_products

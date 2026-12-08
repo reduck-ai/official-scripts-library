@@ -1,11 +1,15 @@
 # Search La French Tech jobs
 
-Automatically search La French Tech jobs on la-french-tech.welcomekit.co. Search job listings on La French Tech's public careers board (la-french-tech.welcomekit.co, an embeddable careers widget aggregating openings across French Tech ecosystem startups) by free-text keyword and optional filters: department (site's own category, e.g. "Tech", "Sales", "Business" — French labels), city (e.g. "Paris", "Lyon"), and contractType (site's own French label, e.g. "CDI", "Stage", "Alternance", "CDD / Temporaire"). Filter values must match the site's own labels exactly — an unrecognized value throws rather than silently searching unfiltered. Pagination is 1-based via page; requesting a page beyond what's available throws rather than silently returning page 1. Returns total, page, totalPages, and jobs (id, reference, slug, title, url, company {name, slug, employees, logoUrl}, department, profession, contractType + contractTypeLabel, remote, salary, office, offices, publishedAt, promoted). A query/filter combination with no matches returns an empty jobs list, not an error.
+Automatically search La French Tech jobs on la-french-tech.welcomekit.co. Search jobs at French Tech startups on La French Tech's careers board, with company, contract type, city, salary and remote policy.
 
 - Site: la-french-tech.welcomekit.co
 - Address: `reduck/la-french-tech.welcomekit.co/search_jobs`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find openings in French startups by keyword, department, city or contract type. The filter values must match the site's French labels, or the run fails. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/la-french-tech.welcomekit.co/s
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/la-french-tech.welcomekit.co/search_jobs

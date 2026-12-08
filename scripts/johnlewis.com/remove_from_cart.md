@@ -1,11 +1,15 @@
 # Remove John Lewis product from basket
 
-Automatically remove John Lewis product from basket on johnlewis.com. Remove a product from the John Lewis UK store (johnlewis.com) basket of this browser by its product id (the sku id, as returned by List John Lewis basket items), whatever its quantity, and return what is left in the basket: each line with its line id, product id, offer id, name with the brand, seller, quantity, unit price and line price, plus the item count, the basket total and the currency (GBP). A product that is not in the basket is reported with removed false and the basket unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove John Lewis product from basket on johnlewis.com. Take a product out of this browser's John Lewis basket and see what is left in it.
 
 - Site: johnlewis.com
 - Address: `reduck/johnlewis.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id from List John Lewis basket items. It removes the product, whatever its quantity, and returns the basket with its lines and total in pounds. A product that is not in the basket is reported as not removed, and the basket stays the same. No account is needed.
 
 ## Run it
 

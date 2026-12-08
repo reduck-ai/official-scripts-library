@@ -1,11 +1,15 @@
 # Get La Redoute product
 
-Automatically get La Redoute product on laredoute.fr. Read one La Redoute product by its link: name, brand, prices in euros, discount, rating, review count, stock, delivery fee, return days, description, images, and every variant (colour and size) with its id, reference, barcode, price, stock, delivery delay and seller. Takes the link Search La Redoute products returns.
+Automatically get La Redoute product on laredoute.fr. Get one La Redoute product with its prices, stock, delivery details and every colour and size variant.
 
 - Site: laredoute.fr
 - Address: `reduck/laredoute.fr/get-product`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the link that Search La Redoute products returns. Use it to compare variants, check stock or read the return and delivery terms. You get the name, brand, prices in euros, discount, rating, reviews count, description and images, and for each variant its reference, barcode, price, stock, delivery delay and seller. No account is needed.
 
 ## Run it
 

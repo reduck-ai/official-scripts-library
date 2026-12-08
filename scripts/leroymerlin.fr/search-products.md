@@ -1,11 +1,15 @@
 # Search Leroy Merlin products
 
-Automatically search Leroy Merlin products on leroymerlin.fr. Search leroymerlin.fr by free-text query, with the site's sort order, one page at a time of about 48 products. Returns the page number, the page count, has_next_page, the result count the site shows (it stops counting at 10000), and for each product its reference, offer id, name, brand, link, price in euros, rating, review count, seller and image. Prices are those the site shows for the browser's current store, or the online price when no store is chosen. Stop paging when has_next_page is false. Pass the link to Get Leroy Merlin product or Add Leroy Merlin product to cart. On a managed browser, set the country to FR: Leroy Merlin blocks the search from a datacenter address.
+Automatically search Leroy Merlin products on leroymerlin.fr. Search Leroy Merlin products, and get each product's price, brand, rating and seller.
 
 - Site: leroymerlin.fr
 - Address: `reduck/leroymerlin.fr/search-products`
-- Updated: 2026-11-28 (v8)
+- Updated: 2026-12-07 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get about 48 products per page. Prices are those of the store chosen in the browser, or the online price when there is none. Use it to compare products or follow prices. On a cloud browser, choose France as the country. No account is needed.
 
 ## Run it
 

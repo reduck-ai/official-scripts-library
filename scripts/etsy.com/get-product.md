@@ -4,7 +4,7 @@ Automatically get Etsy product on etsy.com. Get one Etsy listing: title, descrip
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-07 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,26 +27,28 @@ npx @reduck-ai/cli@latest run --script reduck/etsy.com/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
+- `price` (number | null, required)
+- `images` (array, required)
+- `rating` (number | null, required): Average stars out of 5. Null when nobody reviewed the listing.
+- `currency` (string | null, required)
+- `condition` (null, required): Always null: the listing page shows no condition.
 - `productId` (string, required)
-- `price` (number | null, optional)
-- `images` (array, optional)
-- `rating` (number | null, optional)
+- `availability` (string | null, required): The listing's first delivery line as the page writes it: its estimated delivery (Order today to get by Dec 17-28) or, when Etsy gives no date, its processing time (Ships out within 1–2 business days). The page draws no stock line. Null when it shows neither. Never a button's words.
+- `review_count` (integer | null, required): The count of reviews that rating averages. Null when nobody reviewed the listing.
 - `seller` (string | null, optional): Shop name.
 - `category` (array, optional)
-- `currency` (string | null, optional)
 - `listPrice` (number | null, optional): Original price when on sale.
 - `sellerUrl` (string | null, optional)
 - `shipsFrom` (string | null, optional): Country code the shop ships from.
 - `variations` (array, optional): Option menus; pass one label per menu, in order, as add_to_cart's options.
 - `description` (string | null, optional)
-- `reviewCount` (integer | null, optional)
-- `availability` (string | null, optional): schema.org availability, e.g. InStock.
+- `offer_availability` (string | null, optional): The availability code of the listing's offer data (schema.org), for example InStock.
 
 ## FAQ
 
 ### What does "Get Etsy product" do?
 
-Fetch one Etsy (etsy.com) listing from its id or link: name, description, images, price and original price when on sale, currency, availability, rating and review count, shop, category, where it ships from, and its option menus (size, color...) with each option's label, id and whether it is sold out, as add_to_cart takes them. Each Etsy listing is sold by one shop. A listing that does not exist or a link that is not a listing fails with an error that says so. On a managed browser, set a country (for example US): Etsy refuses managed browsers without one (datacenter addresses) with a block page.
+Fetch one Etsy (etsy.com) listing from its id or link: name, description, images, price and original price when on sale, currency, availability (the listing's shipping time, such as Ships out within 1–2 business days), the listing's own rating and review count (null when the listing has no review, even when its shop has some), shop, category, where it ships from, and its option menus (size, color...) with each option's label, id and whether it is sold out, as add_to_cart takes them. Each Etsy listing is sold by one shop. A listing that does not exist or a link that is not a listing fails with an error that says so.
 
 ### How do I automatically get Etsy product on etsy.com?
 
@@ -62,7 +64,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, price, images, rating, seller, category, currency, listPrice, productId, sellerUrl, shipsFrom, variations, description, reviewCount, availability.
+It returns url, name, price, images, rating, seller, category, currency, condition, listPrice, productId, sellerUrl, shipsFrom, variations, description, availability, review_count, offer_availability.
 
 ### Do I need to be logged in to etsy.com?
 

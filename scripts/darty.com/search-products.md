@@ -4,7 +4,7 @@ Automatically search Darty products on darty.com. Search Darty and get up to 30 
 
 - Site: darty.com
 - Address: `reduck/darty.com/search-products`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-07 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -42,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/search-products
 
 ### What does "Search Darty products" do?
 
-Search Darty.com by free-text query, with Darty's own sort order and filters (brand, category, seller, condition, customer rating, availability and the product's characteristics). Returns one page of up to 30 results: the total result count, has_next_page, the items (id, name, brand, url, price, list_price, rating, review_count, images, marketplace_seller) and the filters the page offers for this search, each value with the id to pass back in filters. Prices are in euros. A search with no match gives an empty items list with total_results 0. Pass an id to Get Darty product. On a managed browser, DataDome often blocks this site, at once or after its slider check. Use your own browser (a paired device) for reliable runs.
+Search Darty.com by free-text query, with Darty's own sort order and filters (brand, category, seller, condition, customer rating, availability and the product's characteristics). Returns one page of up to 30 results: the total result count, has_next_page, the items (id, name, brand, url, price, list_price, rating, review_count, images, marketplace_seller, availability, delivery, condition) and the filters the page offers for this search, each value with the id to pass back in filters. availability, delivery and condition are the card's own French words, for example Livré dès demain and Reconditionné - Parfait. Prices are in euros. A search with no match gives an empty items list with total_results 0. Pass an id to Get Darty product. Use your own browser (a paired device) for reliable runs: Darty often refuses a managed browser.
 
 ### How do I automatically search Darty products on darty.com?
 

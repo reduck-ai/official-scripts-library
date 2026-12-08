@@ -1,11 +1,15 @@
 # Get LDLC product
 
-Automatically get LDLC product on ldlc.com. Fetch one LDLC.com product page by its product id (for example PB00630480, as Search LDLC products returns it) or its page link. Returns the name, brand, barcode number, manufacturer reference, price and struck-through list price in euros, availability and condition as the page declares them, the seller, rating and review count, the images, the short description, the category breadcrumb and the technical specifications as name and value pairs. An unknown product fails with an error that says so.
+Automatically get LDLC product on ldlc.com. Get the details of one LDLC product: price in euros, availability, rating and technical specifications.
 
 - Site: ldlc.com
 - Address: `reduck/ldlc.com/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check or compare hardware before you buy. You also get the brand, the manufacturer reference, the seller, the images, a short description and the category path. An unknown product fails with an error that says so. No account is needed.
 
 ## Run it
 

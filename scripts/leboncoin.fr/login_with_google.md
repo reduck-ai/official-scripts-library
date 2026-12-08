@@ -1,11 +1,15 @@
 # Leboncoin login (Google SSO)
 
-Log into Leboncoin with Continuer avec Google, handling the Google account chooser and consent screen, and land on your account page. Returns straight away if you are already signed in, and reports the Leboncoin account email. A captcha is named rather than attempted. Optionally pass which Google account to use. Needs a browser already signed in to Google and a Google account that already has a Leboncoin account.
+Sign in to Leboncoin with your Google account and get the Leboncoin account email.
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/login_with_google`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Leboncoin scripts that need a signed-in session. It goes through the Google account chooser and consent screen for you. If you are already signed in, it returns at once. Your Google account must already have a Leboncoin account. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/leboncoin.fr/login_with_google
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/leboncoin.fr/login_with_google

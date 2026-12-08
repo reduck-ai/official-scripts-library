@@ -1,11 +1,15 @@
 # List Kaufland cart items
 
-Automatically list Kaufland cart items on kaufland.de. Read this browser's kaufland.de cart: each line's id, product, offer, seller, attributes, quantity and its limit, unit and line price, shipping fee and delivery window in euros, and the review_hash that Remove from Kaufland cart needs, plus the item count, shipping and total.
+Automatically list Kaufland cart items on kaufland.de. Read this browser's Kaufland.de cart, with each item's seller, price, shipping fee and delivery window in euros.
 
 - Site: kaufland.de
 - Address: `reduck/kaufland.de/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or buy. For each line you get the product, seller, options, quantity and its limit, and prices, plus the item count, shipping and total. The answer also gives the check code that Remove from Kaufland cart needs. No account is needed.
 
 ## Run it
 

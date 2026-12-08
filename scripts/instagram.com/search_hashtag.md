@@ -1,11 +1,15 @@
 # Search Instagram hashtags
 
-Automatically search Instagram hashtags on instagram.com. Search Instagram hashtags by keyword. Returns matching hashtags with name, media_count (posts using the tag), and formatted_media_count. Pass the term without the leading #.
+Automatically search Instagram hashtags on instagram.com. Search Instagram hashtags by keyword and see how many posts use each one.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/search_hashtag`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to choose hashtags for a post or to measure a topic. Give the term without the #. You get each matching hashtag with its post count. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -40,7 +44,7 @@ Required: query. Optional: count.
 
 ### Do I need to be logged in to instagram.com?
 
-No. It only uses pages of instagram.com that are reachable without signing in.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -52,6 +56,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/search_hashtag, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/search_hashtag

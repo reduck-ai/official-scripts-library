@@ -1,11 +1,15 @@
 # Search Lenovo products
 
-Automatically search Lenovo products on lenovo.com. Search the Lenovo US store (lenovo.com/us/en) by free text and get one page of products, 20 per page, in the order of Lenovo's default sort (recommended). For each product: the product code (pass it to Get a Lenovo product), name, model name, link, price, list price and saving in US dollars, rating, review count, sales status, stock flag, shipping message, outlet flag and image. Also gives the total number of products, the number of pages and whether a next page exists. Lenovo can answer a query it does not understand with loosely related products. A page after the last page gives an empty list. When Lenovo shows its "Access Denied" page, the run fails and says so.
+Automatically search Lenovo products on lenovo.com. Search the Lenovo US store and get 20 products per page with price, saving, rating and stock.
 
 - Site: lenovo.com
 - Address: `reduck/lenovo.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare laptops and other Lenovo products in US dollars. Each product has a code to get its full details. Lenovo can answer an unclear query with loosely related products. No account is needed.
 
 ## Run it
 

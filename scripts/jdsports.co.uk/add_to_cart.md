@@ -1,11 +1,15 @@
 # Add a product to the JD Sports cart
 
-Automatically add a product to the JD Sports cart on jdsports.co.uk. Add one size of a product of JD Sports UK (jdsports.co.uk, the United Kingdom store) to the shopping bag of this browser, from its JD Sports product id or product page link and its size (or the size sku from Get JD Sports product), with a quantity, as the product page's size and add to bag buttons do. A product with one size needs no size. Returns the product id, the size sku (offerId), name and size added, the units added, and the bag after the add: each line with its line id, product id, size sku, name, size, quantity, unit price and line price in pounds (GBP), the item count, the total with promotions applied, the subtotal and the currency. Works as a guest, with no account: lines already in the bag stay. Nothing is ordered or paid. An unknown product, a size the product does not have, a size out of stock, or an add the site refuses fails with an error that says so.
+Automatically add a product to the JD Sports cart on jdsports.co.uk. Add a JD Sports UK product to your bag, in the size you choose, and see the bag afterwards in pounds.
 
 - Site: jdsports.co.uk
 - Address: `reduck/jdsports.co.uk/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a JD Sports bag for a later checkout. It works as a guest, and lines already in the bag stay. You get the total with promotions applied. A size that does not exist or is out of stock fails with an error. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

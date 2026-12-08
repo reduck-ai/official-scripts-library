@@ -4,7 +4,7 @@ Automatically get Apple Store product on apple.com. Get one Apple Store (US) pro
 
 - Site: apple.com
 - Address: `reduck/apple.com/get-product`
-- Updated: 2026-12-03 (v5)
+- Updated: 2026-12-07 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,18 +28,22 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/get-product
 
 - `id` (string, required): Apple part number of the product read; on a Mac configuration page, Apple's id of its first model.
 - `url` (string, required)
+- `name` (string | null, required)
+- `price` (number | null, required): Current price in currency. On a configuration page, the price of the configuration asked for, else the lowest price the page shows.
 - `images` (array, required): Every image of the product's gallery, main image first.
+- `rating` (null, required): Always null: the Apple Store shows no customer ratings.
 - `country` (string, required): The store read: us, fr or de.
+- `currency` (string | null, required): ISO 4217 code, for example USD or EUR.
 - `sections` (array, required): The product's detail sections as the page shows them, in their order. Empty on a configuration page.
 - `variants` (array, required): Every choice the page offers (color, size, storage, chip…) with its price. Empty for a product with no options.
+- `condition` (string | null, required): On a refurbished product, the title of the page's section about it, for example Apple Certified Refurbished Products. Null for a new product.
 - `page_type` (string, required): product for a product page; configuration for a page where the buyer picks options (AirPods, iPhone, iPad, Mac), whose choices are in variants.
-- `name` (string | null, optional)
+- `availability` (null, required): Always null: the store's pages draw no stock line and no delivery date until the buyer gives a location. Whether the product can be added to the bag is in available, and the code of its offer data in offer_availability. Never a button's words.
+- `review_count` (null, required): Always null: the Apple Store shows no customer reviews.
 - `brand` (string | null, optional): The maker, for example Apple or Belkin.
 - `color` (string | null, optional)
-- `price` (number | null, optional): Current price in currency. On a configuration page, the price of the configuration asked for, else the lowest price the page shows.
 - `badges` (array, optional): The labels next to the product, for example New.
 - `seller` (string, optional): Always Apple.
-- `currency` (string | null, optional): ISO 4217 code, for example USD or EUR.
 - `available` (boolean | null, optional): True when the product page lets you add the product to the bag; null on a configuration page.
 - `exclusive` (string | null, optional): The label of a product sold only by Apple, as the store writes it; null otherwise.
 - `financing` (object | null, optional): The monthly payment offer the product page shows; null when it shows none.
@@ -49,10 +53,10 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/get-product
 - `description` (string | null, optional): The store's short description of the product.
 - `refurbished` (boolean, optional): True for an Apple Certified Refurbished product.
 - `return_days` (integer | null, optional): Days the buyer has to return the product.
-- `availability` (string | null, optional): schema.org availability, for example InStock.
 - `free_returns` (boolean | null, optional)
 - `compatibility` (array, optional): The devices the store says the accessory works with.
 - `shipping_cost` (number | null, optional): Delivery cost in currency; 0 for free delivery.
+- `offer_availability` (string | null, optional): The availability code of the page's offer data (schema.org), for example InStock.
 
 ## FAQ
 
@@ -74,7 +78,7 @@ Required: product. Optional: country.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, badges, images, seller, country, currency, sections, variants, available, exclusive, financing, image_url, page_type, breadcrumb, list_price, description, refurbished, return_days, availability, free_returns, compatibility, shipping_cost.
+It returns id, url, name, brand, color, price, badges, images, rating, seller, country, currency, sections, variants, available, condition, exclusive, financing, image_url, page_type, breadcrumb, list_price, description, refurbished, return_days, availability, free_returns, review_count, compatibility, shipping_cost, offer_availability.
 
 ### Do I need to be logged in to apple.com?
 

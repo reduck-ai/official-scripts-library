@@ -1,11 +1,15 @@
 # Get Intermarché product
 
-Automatically get Intermarché product on intermarche.com. Read one Intermarché.com product in one store (prices and stock are per store) from its product link, as Search Intermarché products returns it: title, brand, description, price and crossed-out price in euros, unit price, packaging, stock, per-order limit, availability, storage advice, legal information and images. The store is its 5-digit code (for example 09571). A link to no product fails with an error that says so.
+Automatically get Intermarché product on intermarche.com. Get one Intermarché product in one store, with price in euros, unit price, stock, packaging and images.
 
 - Site: intermarche.com
 - Address: `reduck/intermarche.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link from Search Intermarché products and the store's 5-digit code, because prices and stock change from store to store. It also gives the description, per-order limit, storage advice and legal information. A link to no product fails with a clear error. No account is needed.
 
 ## Run it
 
@@ -23,18 +27,19 @@ npx @reduck-ai/cli@latest run --script reduck/intermarche.com/get-product
 ## Output
 
 - `ean` (string, required)
-- `price` (number | null, required)
+- `name` (string | null, required): The product's name, as its page writes it.
+- `price` (number | null, required): The price to pay in the chosen store, in euros. Null when the page shows none.
 - `store` (string, required)
-- `title` (string | null, required)
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `id` (string | null, optional)
-- `url` (string, optional)
+- `url` (string, optional): The product's page, the link given in product without its query string.
 - `brand` (string | null, optional)
 - `stock` (integer | null, optional)
-- `images` (array, optional)
+- `images` (array, optional): Every picture of the product's page, main one first.
 - `storage` (string | null, optional)
 - `available` (boolean | null, optional)
 - `packaging` (string | null, optional)
-- `list_price` (number | null, optional)
+- `list_price` (number | null, optional): The crossed-out price before a discount, in euros, when the page shows one.
 - `description` (string | null, optional)
 - `max_per_order` (integer | null, optional)
 - `unit_price_label` (string | null, optional)
@@ -44,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/intermarche.com/get-product
 
 ### What does "Get Intermarché product" do?
 
-Read one Intermarché.com product in one store (prices and stock are per store) from its product link, as Search Intermarché products returns it: title, brand, description, price and crossed-out price in euros, unit price, packaging, stock, per-order limit, availability, storage advice, legal information and images. The store is its 5-digit code (for example 09571). A link to no product fails with an error that says so.
+Read one Intermarché.com product in one store (prices and stock are per store) from its product link, as Search Intermarché products returns it: name, brand, description, price and crossed-out price in euros, unit price, packaging, stock, per-order limit, availability, storage advice, legal information and images. The store is its 5-digit code (for example 09571). A link to no product fails with an error that says so.
 
 ### How do I automatically get Intermarché product on intermarche.com?
 
@@ -60,7 +65,7 @@ Required: product, store.
 
 ### What does it return?
 
-It returns id, ean, url, brand, price, stock, store, title, images, storage, available, packaging, list_price, description, max_per_order, unit_price_label, legal_information.
+It returns id, ean, url, name, brand, price, stock, store, images, storage, currency, available, packaging, list_price, description, max_per_order, unit_price_label, legal_information.
 
 ### Do I need to be logged in to intermarche.com?
 

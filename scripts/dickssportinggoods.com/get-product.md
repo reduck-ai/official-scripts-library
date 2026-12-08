@@ -4,7 +4,7 @@ Automatically get DICK'S product on dickssportinggoods.com. Get the details of o
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/get-product`
-- Updated: 2026-12-05 (v7)
+- Updated: 2026-12-07 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,19 +28,21 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/get-product
 - `id` (string, required): The site's product id.
 - `url` (string, required)
 - `name` (string, required)
+- `price` (number | null, required): The lowest price the product sells for now, in US dollars (the site's lowest offer price across its variants). It is the first price of the search card. The product page can first show the price range of the colors at their regular price, and a lower sale price beside the swatch of each color on sale.
 - `images` (array, required): The pictures of the page's gallery, main one first, for the color the page shows: the color of the link's color parameter, else the first color swatch.
+- `rating` (number | null, required): Average stars out of 5. Null when nobody rated the product.
 - `currency` (string, required): The currency of price, as a code: USD.
 - `variants` (array, required): Every variant of the product, as the site lists them. Two variants can share a color: the site sells both.
+- `condition` (null, required): Always null: the site shows no condition for a product.
+- `availability` (null, required): Always null. The product page refuses managed browsers, so the script reads the site's product data, which has no stock text. Stock is per variant: variants[].buyable and online_quantity.
+- `review_count` (integer | null, required): The count of ratings that rating averages. Null when nobody rated the product.
 - `brand` (string | null, optional)
-- `price` (number | null, optional): The lowest price the product sells for now, in US dollars (the site's lowest offer price across its variants). It is the first price of the search card. The product page can first show the price range of the colors at their regular price, and a lower sale price beside the swatch of each color on sale.
-- `rating` (number | null, optional): Average stars out of 5.
 - `clearance` (boolean, optional)
 - `price_max` (number | null, optional): Highest price of the variants, in US dollars.
 - `highlights` (array, optional)
 - `list_price` (number | null, optional): Lowest regular price before a discount, in US dollars.
 - `description` (string | null, optional): The product description as text.
 - `product_type` (string | null, optional)
-- `review_count` (integer | null, optional)
 - `list_price_max` (number | null, optional)
 - `specifications` (array, optional)
 
@@ -64,7 +66,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, currency, variants, clearance, price_max, highlights, list_price, description, product_type, review_count, list_price_max, specifications.
+It returns id, url, name, brand, price, images, rating, currency, variants, clearance, condition, price_max, highlights, list_price, description, availability, product_type, review_count, list_price_max, specifications.
 
 ### Do I need to be logged in to dickssportinggoods.com?
 

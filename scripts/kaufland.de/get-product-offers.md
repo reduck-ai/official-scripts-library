@@ -1,11 +1,15 @@
 # Get Kaufland product offers
 
-Automatically get Kaufland product offers on kaufland.de. List every seller's offer for one kaufland.de product, new and used: offer id, price and shipping fee in euros, delivery window, who ships it, and the seller with its return period. Pass an offer id to Add to Kaufland cart to buy from that seller. Takes the link Search Kaufland products returns.
+Automatically get Kaufland product offers on kaufland.de. List every seller's offer for one Kaufland Germany product, new and used, with price, shipping and delivery time.
 
 - Site: kaufland.de
 - Address: `reduck/kaufland.de/get-product-offers`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-06 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the best seller for a product. Each offer has its price and shipping fee in euros, the delivery window, who ships it and the seller's return period. Give the link from the Search Kaufland products script. Pass an offer id to the add to cart script to buy from that seller. No account is needed.
 
 ## Run it
 

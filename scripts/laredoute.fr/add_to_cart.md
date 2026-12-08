@@ -1,11 +1,15 @@
 # Add to La Redoute cart
 
-Automatically add to La Redoute cart on laredoute.fr. Add one variant (colour and size) of a La Redoute product to this browser's basket, in a quantity from 1 to 10, then return the basket. Takes the product link and the variant_id that Get La Redoute product returns. Nothing is ordered.
+Automatically add to La Redoute cart on laredoute.fr. Add a La Redoute product in a color and size to this browser's basket, and get the basket back.
 
 - Site: laredoute.fr
 - Address: `reduck/laredoute.fr/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare a La Redoute order. Give the product link and the variant id from Get La Redoute product, and a quantity from 1 to 10. It adds the product to the basket. Nothing is ordered. No account is needed.
 
 ## Run it
 

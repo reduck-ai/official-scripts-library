@@ -1,11 +1,15 @@
 # Get Kohl's product
 
-Automatically get Kohl's product on kohls.com. Read one Kohls.com product by its link: name, brand, stock status, current, regular and offer prices in US dollars, rating, review count, return policy, description, image, the preselected SKU, and every SKU with its color, size, availability, the most that can be ordered and its prices. Takes the link Search Kohl's products returns.
+Automatically get Kohl's product on kohls.com. Get the details of a Kohl's product: prices in US dollars, stock, rating and every color and size.
 
 - Site: kohls.com
 - Address: `reduck/kohls.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product link, as the Search Kohl's products script gives it. You get the name, brand, current, regular and offer prices, reviews, return policy, description and image. For each color and size you get the availability, the most you can order and the prices. No account is needed.
 
 ## Run it
 
@@ -25,11 +29,12 @@ npx @reduck-ai/cli@latest run --script reduck/kohls.com/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `skus` (array, required)
+- `currency` (string | null, required): ISO 4217 code of the currency of the prices: always USD.
 - `brand` (string | null, optional)
-- `price` (number | null, optional): Lowest current price in US dollars (sale, or regular when not on sale).
+- `price` (number | null, optional): The price the page shows first: the lowest current price over the product's variants (sale, or regular when not on sale).
+- `images` (array, optional): Every picture of the product's gallery, main one first, then the alternate and lifestyle views, at 700 by 700 pixels.
 - `rating` (number | null, optional)
 - `status` (string | null, optional): Product status as Kohl's states it, e.g. In Stock.
-- `image_url` (string | null, optional)
 - `your_price` (number | null, optional): The lower price Kohl's shows after its automatic offer, when it shows one.
 - `review_count` (integer | null, optional)
 - `selected_sku` (string | null, optional)
@@ -41,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/kohls.com/get-product
 
 ### What does "Get Kohl's product" do?
 
-Read one Kohls.com product by its link: name, brand, stock status, current, regular and offer prices in US dollars, rating, review count, return policy, description, image, the preselected SKU, and every SKU with its color, size, availability, the most that can be ordered and its prices. Takes the link Search Kohl's products returns.
+Read one Kohls.com product by its link: name, brand, stock status, current, regular and offer prices in US dollars, rating, review count, return policy, description, every picture, the preselected SKU, and every SKU with its color, size, availability, the most that can be ordered and its prices. Takes the link Search Kohl's products returns. On a cloud browser, run it in us-east-1.
 
 ### How do I automatically get Kohl's product on kohls.com?
 
@@ -57,7 +62,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, skus, brand, price, rating, status, image_url, your_price, review_count, selected_sku, regular_price, return_policy, description_html.
+It returns id, url, name, skus, brand, price, images, rating, status, currency, your_price, review_count, selected_sku, regular_price, return_policy, description_html.
 
 ### Do I need to be logged in to kohls.com?
 

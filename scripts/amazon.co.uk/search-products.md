@@ -4,7 +4,7 @@ Automatically search Amazon.co.uk products on amazon.co.uk. Search Amazon.co.uk 
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/search-products`
-- Updated: 2026-12-05 (v8)
+- Updated: 2026-12-07 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,10 +35,10 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/search-products
 - `url` (string, required)
 - `zip` (string, required)
 - `page` (integer, required)
-- `items` (array, required)
+- `items` (array, required): The results in page order, sponsored ones included.
 - `query` (string, required)
 - `currency` (string, required): ISO 4217 code of the currency of every price in this result, as the store displays it: the store's own (pounds sterling (GBP)) unless the browser prefers another, which Amazon then shows instead.
-- `has_next_page` (boolean, required)
+- `has_next_page` (boolean, required): True when Amazon offers a next page of results for this search. False on the last page, on a page past the last one, and when nothing matches the query.
 
 ## FAQ
 

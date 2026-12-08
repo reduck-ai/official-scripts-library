@@ -1,11 +1,15 @@
 # Unsend an Instagram DM
 
-Automatically unsend an Instagram DM on instagram.com. Remove a message you sent from an Instagram DM conversation, so it disappears for everyone in the thread. Identify the message by its text, or leave the text out to take back the most recent thing you sent. Only your own messages can be taken back. If the text you give matches more than one of your messages the run refuses rather than guessing which to remove, and if it matches none it says so without touching the conversation. The run checks that the message is really gone before reporting success. Removal cannot be undone.
+Automatically unsend an Instagram DM on instagram.com. Take back a message you sent in an Instagram DM, so it disappears for everyone in the chat.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/unsend_message`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the text of the message, or leave it out to take back your last message. If the text matches more than one of your messages, it stops and removes nothing. It works only on your own messages, it checks that the message is gone, and you cannot undo it. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns unsent, threadId, messageId, messageText, account_used, already_absen
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/unsend_message, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/unsend_message

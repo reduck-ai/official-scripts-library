@@ -1,11 +1,15 @@
 # Leboncoin — Reply to an ad
 
-Automatically reply to an ad on leboncoin.fr. Send a message to the seller of a Leboncoin classified ad, using the signed-in account's own contact/reply form on the ad page.
+Automatically reply to an ad on leboncoin.fr. Send a message to the seller of a leboncoin classified ad.
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/reply_to_ad`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to ask a seller a question or make an offer. It sends the message as you, through the reply form on the ad page. It needs a browser signed in to leboncoin.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns adId, sent, conversationUrl.
 
 ### Do I need to be logged in to leboncoin.fr?
 
-Yes. It acts as you on leboncoin.fr: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the leboncoin.fr cookies saved by the Reduck extension.
+Yes. It acts as you on leboncoin.fr: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for leboncoin.fr.
 
 ### Does it change anything on leboncoin.fr, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/leboncoin.fr/reply_to_ad, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/leboncoin.fr/reply_to_ad

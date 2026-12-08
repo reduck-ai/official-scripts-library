@@ -1,11 +1,15 @@
 # List Intersport cart items
 
-Automatically list Intersport cart items on intersport.fr. List the products in the intersport.fr basket.
+Automatically list Intersport cart items on intersport.fr. Get the products in your Intersport France basket.
 
 - Site: intersport.fr
 - Address: `reduck/intersport.fr/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a sports order on intersport.fr before you pay. It reads the basket of this browser. No account is needed.
 
 ## Run it
 

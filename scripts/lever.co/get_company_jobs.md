@@ -1,11 +1,15 @@
 # Lever: get company jobs
 
-Automatically get company jobs on lever.co. Fetch a company's live job postings from its Lever job board (jobs.lever.co/<slug>). No account needed. Returns id, title, team, location, commitment, url and createdAt for each posting. Returns an empty list when the company has no open postings; a slug that is unknown or blank is refused.
+Automatically get company jobs on lever.co. Get the open jobs of a company from its Lever job board, with title, team, location and link.
 
 - Site: lever.co
 - Address: `reduck/lever.co/get_company_jobs`
-- Updated: 2026-11-12 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the hiring of a company. Give it the company name in its Lever link. Each job comes with its type of contract and the date it was posted. A company with no open jobs gives an empty list, and an unknown name is refused. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/lever.co/get_company_jobs, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lever.co/get_company_jobs

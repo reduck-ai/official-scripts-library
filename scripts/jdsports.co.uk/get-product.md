@@ -1,11 +1,15 @@
 # Get JD Sports product
 
-Automatically get JD Sports product on jdsports.co.uk. Get one product of JD Sports UK (jdsports.co.uk, the United Kingdom store) from its JD Sports product id or product page link: name, brand, colour, description, link, category, images, price and earlier price in pounds (GBP), whether it is on sale or out of stock, and every size with its sku (the offer id the cart uses), barcode number, price, earlier price and whether it is available. An id that is not a JD Sports product fails with an error that says so.
+Automatically get JD Sports product on jdsports.co.uk. Get one JD Sports UK product with its price in pounds and every size with its stock.
 
 - Site: jdsports.co.uk
 - Address: `reduck/jdsports.co.uk/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check if your size is available and at what price. Give a product id or link. You get the name, brand, colour, description, images, and whether it is on sale. An unknown id gives an error. No account is needed.
 
 ## Run it
 
@@ -26,12 +30,12 @@ npx @reduck-ai/cli@latest run --script reduck/jdsports.co.uk/get-product
 - `brand` (string | null, required)
 - `price` (number | null, required): The lowest price of the sizes, in the currency given.
 - `colour` (string | null, required)
+- `images` (array, required)
 - `onSale` (boolean | null, required)
 - `category` (string | null, required)
 - `currency` (string | null, required)
 - `variants` (array, required): The sizes of the product.
 - `wasPrice` (number | null, required): The lowest earlier price of the sizes.
-- `imageUrls` (array, required)
 - `productId` (string, required)
 - `outOfStock` (boolean | null, required)
 - `description` (string | null, required)
@@ -56,7 +60,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, brand, price, colour, onSale, category, currency, variants, wasPrice, imageUrls, productId, outOfStock, description.
+It returns url, name, brand, price, colour, images, onSale, category, currency, variants, wasPrice, productId, outOfStock, description.
 
 ### Do I need to be logged in to jdsports.co.uk?
 

@@ -1,11 +1,15 @@
 # Unfollow Instagram user
 
-Automatically unfollow Instagram user on instagram.com. Unfollow an Instagram user from their profile. Fails loudly if you weren't already following them — including when there's only a pending (not-yet-accepted) follow request to a private account, which this script doesn't withdraw. Returns username, user_id, following, followed_by, and outgoing_request.
+Automatically unfollow Instagram user on instagram.com. Unfollow an Instagram user and see your follow status with them after.
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/unfollow_user`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+It unfollows the user as you, from their profile. It fails if you did not follow them, and it does not cancel a pending follow request to a private account. It needs a browser signed in to Instagram.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns user_id, username, following, followed_by, outgoing_request.
 
 ### Do I need to be logged in to instagram.com?
 
-Yes. It acts as you on instagram.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the instagram.com cookies saved by the Reduck extension.
+Yes. It acts as you on instagram.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for instagram.com.
 
 ### Does it change anything on instagram.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/instagram.com/unfollow_user, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/instagram.com/unfollow_user

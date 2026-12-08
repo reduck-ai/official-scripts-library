@@ -1,11 +1,15 @@
 # Remove from Intersport cart
 
-Automatically remove from Intersport cart on intersport.fr. Remove one size line from the intersport.fr basket, after checking it is still the line you reviewed.
+Automatically remove from Intersport cart on intersport.fr. Remove one size line from your Intersport basket.
 
 - Site: intersport.fr
 - Address: `reduck/intersport.fr/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It first checks that the line is still the one you reviewed. No account is needed.
 
 ## Run it
 

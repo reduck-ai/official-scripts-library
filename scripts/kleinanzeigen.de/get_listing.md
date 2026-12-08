@@ -1,11 +1,15 @@
 # Get Kleinanzeigen listing details
 
-Automatically get Kleinanzeigen listing details on kleinanzeigen.de. Get the full details of a Kleinanzeigen listing from its link or id: title, price, location, posting date, full description, attributes such as condition or type, whether the seller is a private person or a business (businesses are named) with a link to the seller's other listings, and all photos.
+Automatically get Kleinanzeigen listing details on kleinanzeigen.de. Get the full details of a Kleinanzeigen listing: title, price, location, description, attributes, seller type and all photos.
 
 - Site: kleinanzeigen.de
 - Address: `reduck/kleinanzeigen.de/get_listing`
-- Updated: 2026-11-01 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the link or the id of a listing. You get the posting date, the full description, attributes such as condition, and whether the seller is a private person or a business, with a link to the seller's other listings. Use it to check an offer before you contact the seller. No account is needed.
 
 ## Run it
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/kleinanzeigen.de/get_listing, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/kleinanzeigen.de/get_listing

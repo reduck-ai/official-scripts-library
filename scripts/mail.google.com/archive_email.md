@@ -1,11 +1,15 @@
 # Archive Gmail thread
 
-Automatically archive Gmail thread on mail.google.com. Archive a Gmail thread by its hex threadId: it leaves the Inbox and stays in All Mail. Returns archived and threadId, plus already_archived:true when the thread was not in the Inbox (nothing was changed). Fails with an error, rather than reporting success, when the thread cannot be found or Gmail does not confirm it left the Inbox.
+Automatically archive Gmail thread on mail.google.com. Archive a Gmail conversation: it leaves the Inbox and stays in All Mail.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/archive_email`
-- Updated: 2026-10-22 (v14)
+- Updated: 2026-11-30 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean your Inbox from an agent. It archives the conversation as you, and tells you if it was already out of the Inbox. It fails, rather than report success, if the conversation is not found or Gmail does not confirm the change. Nothing is deleted. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns page, archived, threadId, already_archived.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/archive_email,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/archive_email

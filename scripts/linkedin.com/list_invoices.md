@@ -1,11 +1,15 @@
 # List LinkedIn invoices
 
-Automatically list LinkedIn invoices on linkedin.com. List every LinkedIn billing transaction (Premium, Sales Navigator and other purchases) of the account the Admin Center opens, newest first. For each, you get the invoice number, the time of issue in UTC, the amount and its ISO currency, the status and type as LinkedIn gives them, the product, the payment methods, and whether a receipt PDF is available. Give an invoice number to linkedin.com/download_invoice to get its receipt. The list is always complete, also when the account has more transactions than the page shows at once. If the signed-in member manages no billing account, the run stops with a message that says so.
+Automatically list LinkedIn invoices on linkedin.com. Get all your LinkedIn billing transactions, like Premium and Sales Navigator, newest first.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/list_invoices`
-- Updated: 2026-10-21 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect LinkedIn invoices for your accounting. Each transaction has its invoice number, date, amount, currency, status, product and payment method, and whether a receipt is available. Give an invoice number to the download_invoice script to get the receipt. It needs a browser signed in to LinkedIn, with access to a billing account.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns total, invoices.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/list_invoices, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/list_invoices

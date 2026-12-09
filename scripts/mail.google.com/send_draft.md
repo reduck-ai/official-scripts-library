@@ -1,11 +1,15 @@
 # Send a Gmail draft
 
-Automatically send a Gmail draft on mail.google.com. Send an existing Gmail draft by its id from mail.google.com/list_drafts: a new message, or a reply saved inside a conversation. Delivers a real message that cannot be undone. Returns the recipients, subject and conversation id. Fails with nothing sent for an unknown id or a draft with no recipient. Sending a reply opens its conversation, which marks it as read. Pass account (an email) when several Google accounts share the browser.
+Automatically send a Gmail draft on mail.google.com. Send an existing Gmail draft, a new message or a reply, and get its recipients and subject.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/send_draft`
-- Updated: 2026-11-10 (v12)
+- Updated: 2026-11-30 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to send a draft that you or an agent prepared and checked. It sends a real email as you, and you cannot undo it. Get the draft's id from the list_drafts script. It sends nothing if the id is unknown or the draft has no recipient. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -61,7 +65,7 @@ It returns sent, sender, isReply, subject, attempts, threadId, leftDrafts, recip
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/send_draft, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/send_draft

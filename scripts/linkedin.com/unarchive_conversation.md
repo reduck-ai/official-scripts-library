@@ -1,11 +1,15 @@
 # unarchive_conversation
 
-Move a LinkedIn classic-messaging conversation (not Sales Navigator) out of Archived and back into the main inbox, by its thread url from list_inbox. Returns whether it was unarchived, and already_active if the conversation was not archived to begin with.
+Move an archived LinkedIn conversation back to your main inbox.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/unarchive_conversation`
-- Updated: 2026-09-03 (v27)
+- Updated: 2026-12-01 (v27)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the conversation link from the list_inbox script. It makes the change as you and tells you if the conversation was not archived. It does not work on Sales Navigator messages. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -41,11 +45,11 @@ It returns threadId, unarchived, already_active.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
-It makes changes on linkedin.com, like sending, posting or booking something.
+It makes changes on linkedin.com, like sending, posting, booking or buying something.
 
 ### How do I run it?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/unarchive_convers
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/unarchive_conversation

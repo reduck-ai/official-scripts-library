@@ -1,11 +1,15 @@
 # Invite user(s) to Linear workspace
 
-Automatically invite user(s) to Linear workspace on linear.app. Invite one or more teammates to a Linear workspace by email. Linear memberships are invitation-based, so this sends invitations rather than creating accounts. Everyone joins with the workspace's default role; per-member roles are a Business-plan feature and are not set here. If Linear warns that an address is outside the workspace's domain, the invitation is confirmed anyway. Defaults to the currently active workspace; pass workspaceUrl to target another. Requires being signed in to Linear.
+Automatically invite user(s) to Linear workspace on linear.app. Invite one or more teammates to a Linear workspace by email.
 
 - Site: linear.app
 - Address: `reduck/linear.app/create_user`
-- Updated: 2026-11-19 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+It sends invitations as you, and each person joins with the workspace's default role. It does not set a role for each member. If an address is outside the workspace's domain, it confirms the invitation anyway. It needs a browser signed in to Linear.
 
 ## Run it
 
@@ -62,7 +66,7 @@ It returns invited, workspaceUrl.
 
 ### Do I need to be logged in to linear.app?
 
-Yes. It acts as you on linear.app: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linear.app cookies saved by the Reduck extension.
+Yes. It acts as you on linear.app: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linear.app.
 
 ### Does it change anything on linear.app, or only read data?
 
@@ -74,7 +78,7 @@ Ask an AI agent connected to Reduck to run reduck/linear.app/create_user, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 ### Is there a Linear API to invite teammates to a Linear workspace?
 

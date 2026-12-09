@@ -1,11 +1,15 @@
 # Get Lowe's product
 
-Automatically get Lowe's product on lowes.com. Read one Lowes.com product page by its link or item id. Returns item_id, item_number, model, url, title, brand, price and struck-through was_price in US dollars, availability by fulfillment method, buyable, marketplace, the seller (Lowe's or the marketplace seller) and seller_id, rating, review_count, images, description, highlights, specifications, category path and variants (each option with its item id and link). An unknown item id, a link Lowe's answers with its "page not found" page, and a link that is not a product page fail with an error that says so. Prices and availability follow the store Lowe's assigns to the browser's location.
+Automatically get Lowe's product on lowes.com. Get the details of one Lowe's product: price in US dollars, availability, specifications and variants.
 
 - Site: lowes.com
 - Address: `reduck/lowes.com/get-product`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-07 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products or to follow a price. You get the title, brand, model, current and previous price, availability by pickup or delivery method, the seller, rating, images, description, specifications and the other variants. Prices and availability follow the store that Lowe's picks for the browser's location. No account is needed.
 
 ## Run it
 
@@ -23,34 +27,36 @@ npx @reduck-ai/cli@latest run --script reduck/lowes.com/get-product
 ## Output
 
 - `url` (string, required)
-- `title` (string | null, required)
+- `name` (string | null, required)
+- `price` (number | null, required)
+- `images` (array, required)
+- `rating` (number | null, required): Average stars out of 5. Null when nobody rated the product.
 - `item_id` (string, required)
+- `currency` (string, required)
+- `condition` (null, required): Always null: the page shows no condition.
+- `availability` (string | null, required): The stock words of the fulfillment option the page selects (for example "17 in stock" for pickup), as the page writes them. Null when the page shows none. Never a button's words.
+- `review_count` (integer | null, required): The count of reviews that rating averages. Null when nobody rated the product.
 - `brand` (string | null, optional)
 - `model` (string | null, optional)
-- `price` (number | null, optional)
 - `store` (string | null, optional)
-- `images` (array, optional)
-- `rating` (number | null, optional)
 - `seller` (string | null, optional): Lowe's, or the marketplace seller that sells and ships the item.
 - `buyable` (boolean | null, optional)
-- `currency` (string, optional)
 - `variants` (array, optional)
 - `seller_id` (string | null, optional): Vendor number of the marketplace seller; null when Lowe's sells the item.
 - `was_price` (number | null, optional)
 - `categories` (array, optional)
 - `highlights` (array, optional)
 - `description` (string | null, optional)
+- `fulfillment` (array, optional): Each fulfillment method of the site's data, with its availability flag for the store the site chose.
 - `item_number` (string | null, optional)
 - `marketplace` (boolean | null, optional)
-- `availability` (array, optional)
-- `review_count` (integer | null, optional)
 - `specifications` (array, optional)
 
 ## FAQ
 
 ### What does "Get Lowe's product" do?
 
-Read one Lowes.com product page by its link or item id. Returns item_id, item_number, model, url, title, brand, price and struck-through was_price in US dollars, availability by fulfillment method, buyable, marketplace, the seller (Lowe's or the marketplace seller) and seller_id, rating, review_count, images, description, highlights, specifications, category path and variants (each option with its item id and link). An unknown item id, a link Lowe's answers with its "page not found" page, and a link that is not a product page fail with an error that says so. Prices and availability follow the store Lowe's assigns to the browser's location.
+Read one Lowes.com product page by its link or item id. Returns item_id, item_number, model, url, name, brand, price and struck-through was_price in US dollars, availability (the stock words of the fulfillment option the page selects, such as "17 in stock"), fulfillment flags by method, buyable, marketplace, the seller (Lowe's or the marketplace seller) and seller_id, rating, review_count, condition, images, description, highlights, specifications, category path and variants (each option with its item id and link). An unknown item id, a link Lowe's answers with its "page not found" page, and a link that is not a product page fail with an error that says so. Prices and availability follow the store Lowe's assigns to the browser's location. Lowe's answers some managed browsers with its "Access Denied" page (HTTP 403): run it on a paired browser when it does.
 
 ### How do I automatically get Lowe's product on lowes.com?
 
@@ -66,7 +72,7 @@ Optional: url, item_id.
 
 ### What does it return?
 
-It returns url, brand, model, price, store, title, images, rating, seller, buyable, item_id, currency, variants, seller_id, was_price, categories, highlights, description, item_number, marketplace, availability, review_count, specifications.
+It returns url, name, brand, model, price, store, images, rating, seller, buyable, item_id, currency, variants, condition, seller_id, was_price, categories, highlights, description, fulfillment, item_number, marketplace, availability, review_count, specifications.
 
 ### Do I need to be logged in to lowes.com?
 

@@ -1,11 +1,15 @@
 # Get LinkedIn feed posts
 
-Automatically get LinkedIn feed posts on linkedin.com. Get posts from the logged-in user's LinkedIn home feed (linkedin.com/feed/), scrolling to load up to count posts. Returns each post's author (name, headline, connection degree, profile URL, profile picture), text, age, engagement counts, sponsored flag, permalink, any quoted post, and the feed's reason line verbatim - why the post is there ("X reposted this", "X commented", "Suggested") - with a profile URL for each actor it names. The reason line is never classified into a flag: its wording is localized and open-ended, so read reason.text to tell a repost from a like. authorPictureUrl is a signed media.licdn.com CDN link, not a stable reference: it carries an expiry a few weeks out and 403s if the query string is altered, so pass it through whole and download the bytes if you need the image to outlive the link - never store the URL. Join on authorProfileUrl instead.
+Automatically get LinkedIn feed posts on linkedin.com. Get posts from your LinkedIn home feed, with author, text, engagement counts and why each post is there.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_feed_posts`
-- Updated: 2026-11-23 (v20)
+- Updated: 2026-11-30 (v20)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow what your network posts or to summarize your feed. It scrolls to load as many posts as you ask for. Each post has its link, author details, age, sponsored flag and LinkedIn's own line that says why it is in your feed, such as a repost or a comment. Profile picture links expire after some weeks. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns posts.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_feed_posts, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_feed_posts

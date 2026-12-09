@@ -1,11 +1,15 @@
 # Get L.L.Bean product
 
-Automatically get L.L.Bean product on llbean.com. Get one L.L.Bean (llbean.com, US) product by its id or link: name, price range in USD, rating, images, its options (color, size and others), its details, and every variant with its color, size, price and stock status. An id that L.L.Bean does not have gives an error that says so.
+Automatically get L.L.Bean product on llbean.com. Get an L.L.Bean product by its id or link: price range in US dollars, rating, details and every variant with its stock status.
 
 - Site: llbean.com
 - Address: `reduck/llbean.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check if a color and size is in stock. An id that L.L.Bean does not have gives an error. No account is needed.
 
 ## Run it
 
@@ -25,13 +29,13 @@ npx @reduck-ai/cli@latest run --script reduck/llbean.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `variants` (array, required)
+- `price` (number | null, optional): Lowest price of the variants, in USD.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `details` (array, optional)
 - `options` (array, optional)
 - `currency` (string, optional)
 - `image_url` (string | null, optional)
-- `price_low` (number | null, optional): Lowest price of the variants, in USD.
 - `price_high` (number | null, optional)
 - `review_count` (integer | null, optional)
 
@@ -55,7 +59,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, images, rating, details, options, currency, variants, image_url, price_low, price_high, review_count.
+It returns id, url, name, price, images, rating, details, options, currency, variants, image_url, price_high, review_count.
 
 ### Do I need to be logged in to llbean.com?
 

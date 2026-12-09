@@ -4,7 +4,7 @@ Automatically list Discord direct messages on discord.com. List your Discord dir
 
 - Site: discord.com
 - Address: `reduck/discord.com/list_dms`
-- Updated: 2026-12-04 (v14)
+- Updated: 2026-12-08 (v15)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Register for a free Luma event
 
-Automatically register for a free Luma event on luma.com. Register the signed-in Luma account for a free public event by its slug. Custom registration questions are answered from what you pass in `answers`, and a phone number from `phone_number`; nothing is invented, so an unanswered required question is refused rather than guessed at. Required terms and agreement boxes are ticked only when you pass accept_terms:true; optional marketing opt-ins are never ticked. Fails on events that are not free or not open for registration. This signs you up as an attendee under your real identity, so confirm the event with the person you're helping before running it; cancelling afterward is a separate action.
+Automatically register for a free Luma event on luma.com. Register for a free public Luma event with your Luma account.
 
 - Site: luma.com
 - Address: `reduck/luma.com/register_to_event`
-- Updated: 2026-10-19 (v26)
+- Updated: 2026-12-01 (v26)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the event's short name. It answers the event's questions only with the answers and phone number you give: it refuses when a required question has no answer. It accepts required terms only when you allow it, and never ticks marketing options. It fails on paid events and on events that are closed. It signs you up as you, with your real name. It needs a browser signed in to Luma.
 
 ## Run it
 
@@ -61,7 +65,7 @@ It returns slug, dry_run, planned, rsvp_id, event_id, ticket_key, would_register
 
 ### Do I need to be logged in to luma.com?
 
-Yes. It acts as you on luma.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the luma.com cookies saved by the Reduck extension.
+Yes. It acts as you on luma.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for luma.com.
 
 ### Does it change anything on luma.com, or only read data?
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/luma.com/register_to_event, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/luma.com/register_to_event

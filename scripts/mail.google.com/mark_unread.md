@@ -1,11 +1,15 @@
 # Mark Gmail thread as unread
 
-Automatically mark Gmail thread as unread on mail.google.com. Mark a Gmail thread as unread by its hex threadId, in the chosen Google account, wherever the thread is filed. Returns unread, threadId and already_unread. Safe to repeat: a thread that is already unread returns already_unread:true without changing anything. Success is reported only once Gmail has saved the change and a fresh read shows the thread unread. An unknown or malformed id is refused without changing anything.
+Automatically mark Gmail thread as unread on mail.google.com. Mark a Gmail thread as unread, in the Google account you choose.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/mark_unread`
-- Updated: 2026-11-03 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to flag a thread again so you do not forget to answer it. Give the thread's id. It changes the thread as you, and reports success only after Gmail has saved the change. A thread that is already unread is not changed, and an unknown id is refused. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns unread, threadId, already_unread.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/mark_unread, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/mark_unread

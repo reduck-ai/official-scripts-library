@@ -1,11 +1,15 @@
 # Download Gmail attachments
 
-Automatically download Gmail attachments on mail.google.com. Download every attachment of a Gmail thread, given its thread id as returned by search_emails, and save the files to your computer under their real names. Returns the thread id, how many files were saved, and each file's name and path. Attachments from every message in the thread are included, and inline images count as attachments.
+Automatically download Gmail attachments on mail.google.com. Download every attachment of a Gmail thread to your computer, under the real file names.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/download_attachment`
-- Updated: 2026-10-22 (v19)
+- Updated: 2026-11-30 (v19)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a thread id from the search_emails script. It saves the attachments of every message in the thread, and inline images count as attachments. You get the number of files saved and the name and path of each one. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns n, files, threadId.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/download_attac
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/download_attachment

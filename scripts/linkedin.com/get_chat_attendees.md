@@ -1,11 +1,15 @@
 # Get LinkedIn conversation attendees
 
-Automatically get LinkedIn conversation attendees on linkedin.com. List the participants of a classic LinkedIn messaging conversation (NOT Sales Navigator) by thread URL from list_inbox — mainly useful for group chats. Returns each attendee's name, profile URL and member urn, plus whether the thread is a group.
+Automatically get LinkedIn conversation attendees on linkedin.com. Get the participants of a LinkedIn messaging conversation, with their profile links.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_chat_attendees`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+It is most useful for group chats. Give it the conversation link from the list_inbox script. You get each person's name and profile link, and whether the conversation is a group. It does not work on Sales Navigator messages. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns count, source, threadId, attendees, groupChat, threadUrl.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_chat_attendee
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_chat_attendees

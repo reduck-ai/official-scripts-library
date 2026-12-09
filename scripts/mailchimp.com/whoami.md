@@ -1,11 +1,15 @@
 # Mailchimp whoami (signed-in account)
 
-Report which Mailchimp account this browser is signed in as: the user id, email, name, account name (as the workspace), role and plan. When the browser is signed out of Mailchimp, the run fails with a signed-out error asking you to sign in.
+Check which Mailchimp account this browser is signed in to: name, email, workspace, role and plan.
 
 - Site: mailchimp.com
 - Address: `reduck/mailchimp.com/whoami`
-- Updated: 2026-11-18 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Mailchimp scripts. If the browser is signed out, the run fails and asks you to sign in. It reads nothing else from the account.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns name, plan, role, email, userId, loginId, evidence, lastName, loggedI
 
 ### Do I need to be logged in to mailchimp.com?
 
-Yes. It acts as you on mailchimp.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mailchimp.com cookies saved by the Reduck extension.
+Yes. It acts as you on mailchimp.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mailchimp.com.
 
 ### Does it change anything on mailchimp.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/mailchimp.com/whoami, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mailchimp.com/whoami

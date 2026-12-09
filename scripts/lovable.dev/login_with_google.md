@@ -1,11 +1,15 @@
 # Lovable login (Google SSO)
 
-Sign in to Lovable with Google and land on the dashboard, ready for the scripts that need a signed-in session. Already signed in, it returns straight away instead of repeating the sign-in. Works whatever language Lovable is displayed in.
+Sign in to Lovable with Google and open the dashboard, ready for the other Lovable scripts.
 
 - Site: lovable.dev
 - Address: `reduck/lovable.dev/login_with_google`
-- Updated: 2026-10-23 (v10)
+- Updated: 2026-12-04 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before scripts that need a signed-in Lovable session. If the browser is already signed in, it returns at once. It works in all the languages Lovable shows. It signs in to Lovable as you, with your Google account.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/lovable.dev/login_with_google,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lovable.dev/login_with_google

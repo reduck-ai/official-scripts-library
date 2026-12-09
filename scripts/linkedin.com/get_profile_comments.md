@@ -1,11 +1,15 @@
 # Get LinkedIn profile comments
 
-Automatically get LinkedIn profile comments on linkedin.com. Get the comments a LinkedIn profile has left on posts, from its Comments activity feed by public ID, scrolling to load up to count comments. Returns each comment's text/urn/age/reactions and the post it was made on (author, text, url).
+Automatically get LinkedIn profile comments on linkedin.com. Get the comments a LinkedIn profile left on posts, with the text, reactions and the post commented on.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_profile_comments`
-- Updated: 2026-11-20 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what a person talks about before you contact them. Give the profile's public id and how many comments you want. Each comment comes with its age, reactions, and the post's author, text and link. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns comments, complete.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_profile_comme
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile_comments

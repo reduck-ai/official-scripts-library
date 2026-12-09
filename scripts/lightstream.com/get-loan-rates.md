@@ -1,11 +1,15 @@
 # Get LightStream loan rates for a purpose, amount and term
 
-Automatically get LightStream loan rates for a purpose, amount and term on lightstream.com. Run LightStream's rates and terms calculator for a loan purpose, amount, term in months and payment method (AutoPay or invoice), without an application or credit check. Returns the APR range and the estimated monthly payment range for that combination, the amount and term bounds LightStream accepts for the purpose, the rate date, and the full published grid of APR ranges by amount band and term band. Car financing is covered by the new_auto, used_auto_dealer, used_auto_private, lease_buyout and auto_refinance purposes. The exact rate inside the range depends on the applicant's credit profile, and invoicing runs half a point above AutoPay. Out-of-range requests fail with the allowed range.
+Automatically get LightStream loan rates for a purpose, amount and term on lightstream.com. Get LightStream's APR range and monthly payment estimate for a loan purpose, amount and term.
 
 - Site: lightstream.com
 - Address: `reduck/lightstream.com/get-loan-rates`
-- Updated: 2026-10-30 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare loan costs with no application and no credit check. You also get the amounts and terms LightStream accepts for the purpose, and the full table of rates. Your exact rate inside the range depends on your credit profile, and paying by invoice costs half a point more than AutoPay. An amount or term out of range gives an error with the allowed range. No account is needed.
 
 ## Run it
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/lightstream.com/get-loan-rates
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lightstream.com/get-loan-rates

@@ -1,11 +1,15 @@
 # Sales Navigator: search people
 
-Automatically search people on linkedin.com. Search LinkedIn Sales Navigator leads with the advanced filters (title, geography, seniority, function, company headcount, tenure, relationship, keywords, and more), paginated 25 per page via a 0-based start offset. At least one filter or keyword is required — start on its own is pagination, not a search. Returns total, count, start, and leads (leadId, fullName, memberUrn, degree, geoRegion, current title/company/industry, tenure, summary, spotlights, salesLeadUrl). Requires a Sales Navigator seat.
+Automatically search people on linkedin.com. Search for leads in LinkedIn Sales Navigator with its advanced filters, 25 results per page.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_search_people`
-- Updated: 2026-11-12 (v12)
+- Updated: 2026-11-30 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build a list of prospects by title, location, seniority, function, company size, tenure, relationship or keywords. For each lead you get the name, title, company, industry, location, connection degree, summary and Sales Navigator link, plus the total count. You must give at least one filter or keyword. It needs a browser signed in to LinkedIn with a Sales Navigator seat.
 
 ## Run it
 
@@ -76,7 +80,7 @@ It returns count, leads, start, total, totalDisplay.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -88,6 +92,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_s
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_search_people

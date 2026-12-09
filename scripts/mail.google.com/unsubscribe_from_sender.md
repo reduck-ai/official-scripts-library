@@ -1,11 +1,15 @@
 # Unsubscribe from a sender in Gmail
 
-Automatically unsubscribe from a sender in Gmail on mail.google.com. Unsubscribe from a mailing list using Gmail's own unsubscribe control, which appears beside the sender on a message carrying a List-Unsubscribe header, in the chosen Google account. Returns the sender it acted on, whether the control was present, and whether Gmail confirmed the request. This leaves the mailing list for real and cannot be undone from Gmail: confirm the exact sender with the user before running, and note that approval for one sender does not carry over to another. The sender is checked against the one expected before anything is clicked. Senders with no unsubscribe control are reported rather than acted on, and the script never falls back to reporting spam. The run fails, doing nothing, if the requested account is not signed in.
+Automatically unsubscribe from a sender in Gmail on mail.google.com. Unsubscribe from a mailing list with Gmail's own unsubscribe button, and get Gmail's confirmation.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/unsubscribe_from_sender`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to stop emails from one newsletter sender. It leaves the mailing list as you, and you cannot undo this from Gmail, so check the exact sender first. It checks the sender before it clicks, and it reports senders with no unsubscribe button instead of reporting them as spam. It needs a browser signed in to the Google account you choose.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns sender, threadId, link_gone, confirmation, unsubscribed, control_pres
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/unsubscribe_fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/unsubscribe_from_sender

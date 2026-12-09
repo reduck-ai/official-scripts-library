@@ -1,11 +1,15 @@
 # Linear login (Google SSO)
 
-Log into Linear via "Continue with Google", using your browser's own signed-in Google account. Drives the account chooser and consent screen, then lands you on your workspace. Requires the local browser extension — not available in cloud/managed runs.
+Sign in to Linear with your Google account and land on your workspace.
 
 - Site: linear.app
 - Address: `reduck/linear.app/login_with_google`
-- Updated: 2026-10-22 (v13)
+- Updated: 2026-12-01 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Linear scripts when the browser is signed out. It goes through the Google account chooser and consent screen with the Google account of your browser. It needs a browser signed in to Google, and it works only in your own browser through the Reduck extension.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/linear.app/login_with_google, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linear.app/login_with_google

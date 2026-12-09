@@ -1,11 +1,15 @@
 # Create a Gmail draft
 
-Automatically create a Gmail draft on mail.google.com. Compose a Gmail message and save it as a draft without sending it. Takes to/cc/bcc, a subject and a plain-text body, and can put one of the account's Gmail signatures under the body by its name, or none; without that choice the draft keeps Gmail's default signature for new emails. Reports success only once Gmail confirms the draft is saved under Drafts with that subject and body, and returns the account used, the draft id that update_draft and send_draft take, and the id of its conversation. Create drafts one after another on a browser: several at once can leave Gmail without saving some of them, which the call reports as an error.
+Automatically create a Gmail draft on mail.google.com. Write a Gmail email and save it as a draft, without sending it.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/create_draft`
-- Updated: 2026-11-09 (v46)
+- Updated: 2026-11-30 (v46)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the recipients, a subject and the text, and choose a signature if you want. It confirms only once Gmail saved the draft, so you can check and send it yourself. Use it to let an agent prepare replies or follow-ups that you review first. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -64,7 +68,7 @@ It returns cc, to, bcc, status, account, draftId, subject, threadId, signature, 
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -76,6 +80,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/create_draft, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/create_draft

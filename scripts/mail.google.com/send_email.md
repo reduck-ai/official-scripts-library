@@ -1,11 +1,15 @@
 # Send Gmail email
 
-Automatically send Gmail email on mail.google.com. Send an email from the signed-in Gmail account, with a plain-text body and up to 10 file attachments in the same email (attachment, attachment2 ... attachment10; name them with attachmentNames). Returns every attachment's name as Gmail showed it before sending. Always starts a new conversation. To answer inside an existing thread, use mail.google.com/reply_to_email.
+Automatically send Gmail email on mail.google.com. Send an email from your Gmail account, with up to 10 attachments.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/send_email`
-- Updated: 2026-11-10 (v40)
+- Updated: 2026-12-07 (v41)
 - Author: Reduck AI (reduck)
+
+## About
+
+It sends the email as you, with a plain-text body. It always starts a new conversation: to answer in a thread, use the reply_to_email script. You get the name of each attachment as Gmail showed it before sending. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -76,7 +80,7 @@ It returns cc, to, bcc, sent, subject, threadId, scheduled, attachment, attachme
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -88,6 +92,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/send_email, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/send_email

@@ -1,11 +1,15 @@
 # Report Gmail thread as spam
 
-Automatically report Gmail thread as spam on mail.google.com. Report a Gmail thread as spam by its hex threadId, as returned by search_emails, so it moves to the Spam folder. Returns reportedSpam and threadId only once the thread is confirmed in Spam. A thread already in Spam or in the Bin, or an id Gmail cannot open, is refused with nothing changed. Reporting also teaches Gmail's spam filter about that sender, which moving the thread back does not fully undo. Pass account when several Google accounts share the browser. For senders with an unsubscribe link Gmail asks whether to report or unsubscribe; the script never answers that question for you: it closes it and fails with nothing reported, so such mail must be reported by hand.
+Automatically report Gmail thread as spam on mail.google.com. Report a Gmail conversation as spam and move it to the Spam folder.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/report_spam`
-- Updated: 2026-10-22 (v13)
+- Updated: 2026-12-01 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a conversation id from the search_emails script. It reports success only when the conversation is in Spam. It refuses a conversation that is already in Spam or in the Bin. Reporting also teaches Gmail about that sender, and moving the mail back does not fully undo it. For mail with an unsubscribe link, it reports nothing and fails, so you must report that mail by hand. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns page, threadId, reportedSpam.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/report_spam, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/report_spam

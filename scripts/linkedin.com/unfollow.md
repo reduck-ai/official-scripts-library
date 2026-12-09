@@ -1,11 +1,15 @@
 # Unfollow LinkedIn profile
 
-Automatically unfollow LinkedIn profile on linkedin.com. Unfollow a LinkedIn member by profile URL. Works on both creator and regular profiles. Safe to repeat: returns not_following if you don't follow them, and no_follow_cta if the profile offers no follow option. Statuses: unfollowed, not_following, no_follow_cta.
+Automatically unfollow LinkedIn profile on linkedin.com. Unfollow a LinkedIn member from their profile link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/unfollow`
-- Updated: 2026-10-23 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean your feed. It works on creator profiles and on regular profiles. It is safe to run again: it tells you if you do not follow the member, or if the profile has no follow option. It changes your account. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns name, status, memberId, publicId, profileUrl, verifiedOnPage.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/unfollow, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/unfollow

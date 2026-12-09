@@ -1,11 +1,15 @@
 # List Gmail drafts
 
-Automatically list Gmail drafts on mail.google.com. List the unsent drafts in the signed-in Gmail account, each with the identifier needed to open, edit or send it, plus its subject, preview text, whether it carries an attachment, and the date Gmail shows. Replies saved inside an existing conversation are listed alongside new messages. Gmail's own draft total is returned alongside the number of drafts read, so a mailbox with more drafts than one screenful is visible as such rather than looking complete. An account with no drafts is a normal empty result, not an error. The drafts list does not show who a draft is addressed to, since Gmail puts the word "Draft" where the recipient would be, so recipients have to come from opening the draft itself.
+Automatically list Gmail drafts on mail.google.com. List the unsent drafts of your Gmail account, with subject, preview, attachment flag and date.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/list_drafts`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a draft to open, edit or send. Each draft comes with the id the other Gmail scripts take. It also gives the total number of drafts that Gmail shows. The list does not show recipients: open the draft to see them. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns drafts, returned, reportedTotal.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/list_drafts, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/list_drafts

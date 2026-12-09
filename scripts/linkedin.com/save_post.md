@@ -1,11 +1,15 @@
 # Save LinkedIn post
 
-Automatically save LinkedIn post on linkedin.com. Save a LinkedIn post to your saved items (My Items > Saved posts) by its permalink. Returns already_saved if the post was already saved, or saved otherwise.
+Automatically save LinkedIn post on linkedin.com. Save a LinkedIn post to your saved posts, to read it later.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/save_post`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post link. It tells you if the post is now saved, or if it was already saved. The post goes to your saved items on your account. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns status, postUrl, verified_on_page.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/save_post, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/save_post

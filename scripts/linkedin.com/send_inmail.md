@@ -1,11 +1,15 @@
 # Send a LinkedIn InMail
 
-Automatically send a LinkedIn InMail on linkedin.com. Send a paid InMail to an out-of-network LinkedIn profile via the profile's InMail CTA (consumes an InMail credit). Distinct from send_message, which only reaches 1st-degree and open profiles. dryRun (default true) opens the composer and reports what it found without sending.
+Automatically send a LinkedIn InMail on linkedin.com. Send a paid InMail to a LinkedIn member outside your network.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/send_inmail`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to reach people that a normal message cannot reach. Each InMail uses one of your InMail credits. By default it runs as a test: it opens the message window and reports what it found, but sends nothing. Turn the test off to send the InMail as you. It needs a browser signed in to LinkedIn, with InMail credits.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns status, subject, recipient, profileUrl, diagnostics, creditsBefore, c
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/send_inmail, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/send_inmail

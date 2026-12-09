@@ -1,11 +1,15 @@
 # LinkedIn login
 
-Log into LinkedIn via Google SSO. Drives LinkedIn's Continue-with-Google flow, picks the account (optional email arg), clears consent, and lands in the LinkedIn feed. Only works on a browser with its own signed-in Google session (not a managed or cloud browser).
+Sign in to LinkedIn with your Google account.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/login_with_google`
-- Updated: 2026-10-22 (v13)
+- Updated: 2026-12-01 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other LinkedIn scripts when the browser is signed out. It uses LinkedIn's Continue with Google button and can pick the Google account you give. It works only on your own browser that is already signed in to Google, not on a hosted browser.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/login_with_google
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/login_with_google

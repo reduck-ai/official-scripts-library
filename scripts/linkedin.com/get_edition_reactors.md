@@ -1,11 +1,15 @@
 # Get LinkedIn newsletter edition reactors
 
-Automatically get LinkedIn newsletter edition reactors on linkedin.com. Get who reacted to a LinkedIn newsletter edition from its permalink: returns the edition's total reaction count and the list of reactors (name, profile URL, headline, connection degree, and person vs company), in the order LinkedIn shows them. Use limit to cap how many reactors come back. The specific reaction type each person gave isn't available, and a reactors list shorter than total means your limit was reached.
+Automatically get LinkedIn newsletter edition reactors on linkedin.com. See who reacted to a LinkedIn newsletter edition, with each person's name, profile link and headline.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_edition_reactors`
-- Updated: 2026-11-06 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to know who engages with your newsletter. Give it the edition link. You get the total reaction count and the people or companies that reacted, in LinkedIn's order, with a limit you can set. The type of reaction of each person is not available. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns total, reactors.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_edition_react
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_edition_reactors

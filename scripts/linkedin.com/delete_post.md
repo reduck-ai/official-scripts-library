@@ -1,11 +1,15 @@
 # LinkedIn — Delete post
 
-Automatically delete post on linkedin.com. Permanently delete one of the logged-in member's own LinkedIn posts by its permalink, via the post's own control menu (••• > Delete post > confirm). If the post is already gone, it returns already_deleted instead of throwing an error. Refuses to guess on a post that isn't the account's own (no Delete option in the control menu).
+Automatically delete post on linkedin.com. Permanently delete one of your own LinkedIn posts from its link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/delete_post`
-- Updated: 2026-11-01 (v19)
+- Updated: 2026-12-01 (v19)
 - Author: Reduck AI (reduck)
+
+## About
+
+It deletes the post as you, through the post's own menu. If the post is already gone, it says so and does not fail. It does not act on a post that is not yours. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns url, deleted, account_used, already_deleted, verified_on_page.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/delete_post, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/delete_post

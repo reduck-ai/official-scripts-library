@@ -1,11 +1,15 @@
 # List Gmail inbox
 
-Automatically list Gmail inbox on mail.google.com. List the messages on the first page of the Gmail inbox. Requires an authenticated mail.google.com session. Returns folder, total (the range line as rendered, e.g. "1–50 of 240") and rows of sender, subject, snippet, date plus the unread / starred / hasAttachment flags. Covers only the first inbox page (up to ~50 rows as Gmail renders it); there is no pagination. An empty inbox returns an empty rows list. Pass account to list another signed-in account's inbox.
+Automatically list Gmail inbox on mail.google.com. Get the messages on the first page of your Gmail inbox, with sender, subject, snippet and date.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/list_inbox`
-- Updated: 2026-11-02 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it for a quick look at new mail. Each row also says if the message is unread, starred or has an attachment. It reads only the first page, about 50 rows, and it cannot go to the next pages. You can choose another signed-in account. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns rows, total, folder.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/list_inbox, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/list_inbox

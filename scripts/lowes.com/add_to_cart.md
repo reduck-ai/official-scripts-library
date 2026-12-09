@@ -1,11 +1,15 @@
 # Add Lowe's product to cart
 
-Automatically add Lowe's product to cart on lowes.com. Add a Lowes.com product to the cart of this browser, by its link or item id, with a quantity from 1 to 10, and return the whole cart afterwards: each line with its line id, product id (the item id), offer id (always null), name, seller (Lowe's or the marketplace seller), quantity, unit price and line price in US dollars, plus the item count and the subtotal. Works as a guest, with no account: lines already in the cart stay and are listed too. Lowe's picks the fulfillment its page preselects (pickup at the assigned store, or shipping); the same product can then sit on two lines. Nothing is paid or ordered. A product Lowe's does not sell online, an unknown item id and a link that is not a Lowe's product page fail with an error that says so.
+Automatically add Lowe's product to cart on lowes.com. Add a Lowe's product to the cart and get the full cart back.
 
 - Site: lowes.com
 - Address: `reduck/lowes.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an order on lowes.com. Give it the product link or item id and a quantity from 1 to 10. It adds the product to the cart of this browser and returns every line with its price, the item count and the subtotal. Lowe's picks pickup or shipping as its page does, so one product can show on two lines. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

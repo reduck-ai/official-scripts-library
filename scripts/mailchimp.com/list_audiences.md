@@ -1,11 +1,15 @@
 # Mailchimp — list audiences
 
-Automatically list audiences on mailchimp.com. List the audiences (lists) in the signed-in Mailchimp account: each audience's internal id, public list id (the one Mailchimp's API and signup forms use), name, creation date and whether SMS / WhatsApp are enabled, plus the account's data center. Read-only; signed out is a clear error.
+Automatically list audiences on mailchimp.com. List the audiences of your Mailchimp account with their ids, names and creation dates.
 
 - Site: mailchimp.com
 - Address: `reduck/mailchimp.com/list_audiences`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the list id that signup forms and the Mailchimp API use. You also see if SMS or WhatsApp is on for each audience. It only reads. It needs a browser signed in to Mailchimp.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, audiences, dataCenter.
 
 ### Do I need to be logged in to mailchimp.com?
 
-Yes. It acts as you on mailchimp.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mailchimp.com cookies saved by the Reduck extension.
+Yes. It acts as you on mailchimp.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mailchimp.com.
 
 ### Does it change anything on mailchimp.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/mailchimp.com/list_audiences, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mailchimp.com/list_audiences

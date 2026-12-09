@@ -1,11 +1,15 @@
 # Sales Navigator – Get inbox
 
-Automatically get inbox on linkedin.com. List the latest LinkedIn Sales Navigator inbox conversations. Args: count (page size), filter (the inbox folder: INBOX default, UNREAD, ARCHIVED), and pageStartsAt for pagination. Paginate newest to oldest by passing the returned nextPageStartsAt as pageStartsAt. Needs a Sales Navigator seat. Returns the viewer identity and threads (threadId, unread/unreadCount, archived, totalMessageCount, the other participants with salesLeadUrl, and the last message with body/subject/type/deliveredAt and direction).
+Automatically get inbox on linkedin.com. Get your latest LinkedIn Sales Navigator inbox conversations, with the participants, the last message and the unread state.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_get_inbox`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow up on your prospect conversations. You can read the inbox, only unread threads or archived threads, newest first, page by page. It needs a Sales Navigator seat and a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns count, total, filter, threads, viewerUrn, viewerName, nextPageStartsA
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_g
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_get_inbox

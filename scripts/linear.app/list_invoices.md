@@ -1,11 +1,15 @@
 # List Linear invoices
 
-Automatically list Linear invoices on linear.app. List the invoices on a Linear workspace's billing page. Requires you to be signed in to Linear in your browser. Returns workspace and invoices (date, description, amount, url), with amount as Linear shows it (e.g. "$12.00") and url a link to the hosted invoice. A workspace with no invoices returns an empty list.
+Automatically list Linear invoices on linear.app. List the invoices of your Linear workspace, with date, description, amount and link.
 
 - Site: linear.app
 - Address: `reduck/linear.app/list_invoices`
-- Updated: 2026-10-22 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Linear invoices for your accounting. Each invoice has its date, description, amount as Linear shows it, and a link to the invoice. A workspace with no invoices gives an empty list. It needs a browser signed in to Linear.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns invoices, workspace.
 
 ### Do I need to be logged in to linear.app?
 
-Yes. It acts as you on linear.app: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linear.app cookies saved by the Reduck extension.
+Yes. It acts as you on linear.app: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linear.app.
 
 ### Does it change anything on linear.app, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/linear.app/list_invoices, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linear.app/list_invoices

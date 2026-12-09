@@ -1,11 +1,15 @@
 # Search LinkedIn companies
 
-Automatically search LinkedIn companies on linkedin.com. Search LinkedIn companies by keywords, with an optional company-size filter and a page number (10 companies per page). Returns page, total, hasNextPage and companies (name, url, slug, companyId, pageType, industry, location, snippet, followers, and pageBy, the parent company page of a showcase page). companyId is the id that linkedin.com/search_people takes as currentCompanyIds. The results also include showcase and school pages.
+Automatically search LinkedIn companies on linkedin.com. Search LinkedIn companies by keyword and size, with their industry, location and followers.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/search_companies`
-- Updated: 2026-11-12 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get 10 companies per page. Use it to build a list of target accounts. The company id it returns is what the search_people script takes to find people who work there. It searches as your LinkedIn account, so a free account can reach LinkedIn's monthly search limit.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns page, total, companies, hasNextPage.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/search_companies,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/search_companies

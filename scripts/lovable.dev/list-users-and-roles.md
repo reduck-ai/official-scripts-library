@@ -1,11 +1,15 @@
 # List Lovable workspace members and roles
 
-Automatically list Lovable workspace members and roles on lovable.dev. List the members of your current Lovable workspace with email, display name, role, invite and join times (joinedAt null while an invitation is pending) and project access. Acts on the workspace open in the browser. Page with offset and limit while hasMore is true.
+Automatically list Lovable workspace members and roles on lovable.dev. List the members of your Lovable workspace with their email, role and project access.
 
 - Site: lovable.dev
 - Address: `reduck/lovable.dev/list-users-and-roles`
-- Updated: 2026-11-10 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check who has access to your workspace. You get each member's name, role, invite and join times, and pending invitations. It reads the workspace open in the browser. It needs a browser signed in to Lovable.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns total, offset, hasMore, members, workspaceId.
 
 ### Do I need to be logged in to lovable.dev?
 
-Yes. It acts as you on lovable.dev: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the lovable.dev cookies saved by the Reduck extension.
+Yes. It acts as you on lovable.dev: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for lovable.dev.
 
 ### Does it change anything on lovable.dev, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/lovable.dev/list-users-and-rol
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lovable.dev/list-users-and-roles

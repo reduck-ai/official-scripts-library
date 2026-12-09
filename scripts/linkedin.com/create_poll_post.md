@@ -1,11 +1,15 @@
 # Create LinkedIn poll post
 
-Automatically create LinkedIn poll post on linkedin.com. Publish a poll to the LinkedIn feed: a question, 2 to 4 answer options, and a voting duration. Returns the poll's permalink, confirmed by reloading the account's own activity and finding the published poll.
+Automatically create LinkedIn poll post on linkedin.com. Publish a poll on LinkedIn with a question, 2 to 4 options and a voting duration.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/create_poll_post`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to ask your network a question. It publishes the poll as you, then finds it on your own activity to confirm it is live. You get the link of the poll. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns url, urn, posted, options, question, account_used, durationDays, alre
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/create_poll_post,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/create_poll_post

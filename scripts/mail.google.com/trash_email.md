@@ -1,11 +1,15 @@
 # Trash Gmail thread
 
-Automatically trash Gmail thread on mail.google.com. Move a Gmail thread to the Bin by its hex threadId. Returns trashed and threadId only once the thread is confirmed in the Bin; otherwise it fails with an error naming what happened, and nothing else is deleted.
+Automatically trash Gmail thread on mail.google.com. Move a Gmail thread to the Bin.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/trash_email`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the thread's id. It moves the thread to the Bin as you, and confirms only when the thread is really there. If something goes wrong, it fails with a clear error and nothing else is deleted. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns page, trashed, threadId.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/trash_email, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/trash_email

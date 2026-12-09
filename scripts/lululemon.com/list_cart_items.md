@@ -1,11 +1,15 @@
 # List lululemon cart items
 
-Automatically list lululemon cart items on lululemon.com. List the products in the shop.lululemon.com bag.
+Automatically list lululemon cart items on lululemon.com. Get the products in the lululemon bag of this browser.
 
 - Site: lululemon.com
 - Address: `reduck/lululemon.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the bag before you change it or check out. It reads the bag on shop.lululemon.com. No account is needed.
 
 ## Run it
 

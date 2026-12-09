@@ -1,11 +1,15 @@
 # Get LinkedIn profile reactions
 
-Automatically get LinkedIn profile reactions on linkedin.com. Get the posts a LinkedIn profile has reacted to (liked, loved, etc.), from its Reactions activity feed by public ID, scrolling to load up to count reactions. Returns each reaction's type as LinkedIn phrases it (in the profile's display language) plus the reacted-to post (author, headline, text, age, permalink). Complements the profile posts and comments activity scripts.
+Automatically get LinkedIn profile reactions on linkedin.com. Get the LinkedIn posts a profile reacted to, with the reaction type and each post's author, text and link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_profile_reactions`
-- Updated: 2026-10-28 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what topics a person engages with before you contact them. Give it the profile's public id and how many reactions to load. The reaction type is in the profile's display language. It complements the scripts that read a profile's posts and comments. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns reactions.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_profile_react
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile_reactions

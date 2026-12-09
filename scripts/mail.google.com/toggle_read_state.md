@@ -1,11 +1,15 @@
 # Toggle Gmail thread read state
 
-Automatically toggle Gmail thread read state on mail.google.com. Mark a Gmail thread as read or unread by its hex threadId, in the chosen Google account. Pass read:true to mark as read (default), read:false to mark as unread. Returns the final read and unread state, threadId, and already_read/already_unread when the thread was already in the requested state and was left alone, so repeating the call is safe. Success is reported only once Gmail has saved the change and a fresh read confirms it. An unknown or malformed id is refused without changing anything.
+Automatically toggle Gmail thread read state on mail.google.com. Mark a Gmail thread as read or unread, and get its final state back.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/toggle_read_state`
-- Updated: 2026-11-06 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to tidy your inbox from an agent. It changes the thread as you, and reports success only once Gmail has saved the change. If the thread is already in the state you ask for, it is left alone, so you can run it again safely. An unknown id is refused. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns read, unread, threadId, already_read, already_unread.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/toggle_read_st
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/toggle_read_state

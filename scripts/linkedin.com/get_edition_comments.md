@@ -1,11 +1,15 @@
 # Get LinkedIn newsletter edition comments
 
-Automatically get LinkedIn newsletter edition comments on linkedin.com. Get the comments of a LinkedIn newsletter edition by permalink, loading up to maxComments top-level threads and each commenter's profile. Returns total and comments (urn, name, headline, profileUrl, postedAgo, text, reactions, nested replies, hasMoreReplies). The default 'relevant' sort hides low-engagement comments - use 'recent' to reach every comment; older replies behind 'See previous replies' stay unloaded (flagged by hasMoreReplies).
+Automatically get LinkedIn newsletter edition comments on linkedin.com. Get the comments on a LinkedIn newsletter edition, with each commenter's name and headline.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_edition_comments`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the edition's link. Each comment gives the name, headline, profile link, time, text, reactions and replies. The default sort hides comments with low engagement, so use the recent sort to get every comment. Older replies stay hidden and are flagged. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns total, comments.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_edition_comme
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_edition_comments

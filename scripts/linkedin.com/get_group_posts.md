@@ -1,11 +1,15 @@
 # Get LinkedIn group posts
 
-Automatically get LinkedIn group posts on linkedin.com. Get posts from a LinkedIn group's feed by group id, newest first, with author, text, age line and reaction count. A private group this account has not joined, or an empty group, returns no posts with restricted true. complete says whether the feed ended before limit.
+Automatically get LinkedIn group posts on linkedin.com. Read the latest posts of a LinkedIn group, with author, text and reaction count.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_group_posts`
-- Updated: 2026-11-10 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow what people discuss in a group. Posts come newest first. A private group you have not joined, or an empty group, returns no posts. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns note, posts, complete, group_id, group_name, restricted.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_group_posts, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_group_posts

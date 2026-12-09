@@ -1,11 +1,15 @@
 # Get LinkedIn company/showcase logo
 
-Automatically get LinkedIn company/showcase logo on linkedin.com. Download the logo of a LinkedIn company or showcase page, by URL or bare slug (bare slug means company). Returns the logo image URL, the saved file's path and its filename; logoUrl is null when the page has no logo.
+Automatically get LinkedIn company/showcase logo on linkedin.com. Download the logo of a LinkedIn company or showcase page.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_logo`
-- Updated: 2026-11-04 (v10)
+- Updated: 2026-12-06 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get a company's logo for a list, a deck or a CRM. Give it the page link or the company's slug. You get the logo link, and the saved file with its path and name. If the page has no logo, the answer says so. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns url, name, path, logoUrl, finalUrl, pageType, logoFilename, requested
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_logo, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_logo

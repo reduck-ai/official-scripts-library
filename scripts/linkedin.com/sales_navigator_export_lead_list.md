@@ -1,11 +1,15 @@
 # Sales Navigator – Export lead list (all pages)
 
-Automatically export lead list (all pages) on linkedin.com. Export every lead in a LinkedIn Sales Navigator lead list, by list id (from list_lead_lists), looping all pages instead of stopping at the first 25 like get_lead_list. Returns total, the full leads array (salesProfileUrn, salesLeadUrl, name, degree, geoRegion, current title/company, listCount, dateAddedToListAt, crmStatus) and a `complete` flag so a truncated export can never be mistaken for a whole one. Needs a Sales Navigator seat.
+Automatically export lead list (all pages) on linkedin.com. Export all the leads of a LinkedIn Sales Navigator lead list, on all pages.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_export_lead_list`
-- Updated: 2026-09-03 (v1)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to move a full lead list to a spreadsheet or a CRM. Give it the list id from list_lead_lists. For each lead you get the name, the connection degree, the region, the current title and company, the date it was added to the list and the CRM status. It reads all pages, not only the first 25 leads, and it tells you if the export is complete. It needs a Sales Navigator seat and a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -27,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/linkedin.com/sales_navigator_expor
 - `leads` (array, required)
 - `total` (integer | null, required): Total leads the list reports.
 - `listId` (string, required)
-- `complete` (boolean, required): True only when count reached total. False means the export was cut short (cap hit or paging stalled) — treat the data as partial.
+- `complete` (boolean, required): True only when count reached total. False means the export stopped early (cap hit or paging stalled). Then the data is partial.
 - `pages` (integer, optional): Number of requests made.
 - `truncatedReason` (string | null, optional): Why the export stopped early, when complete is false.
 
@@ -35,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/linkedin.com/sales_navigator_expor
 
 ### What does "Sales Navigator – Export lead list (all pages)" do?
 
-Export every lead in a LinkedIn Sales Navigator lead list, by list id (from list_lead_lists), looping all pages instead of stopping at the first 25 like get_lead_list. Returns total, the full leads array (salesProfileUrn, salesLeadUrl, name, degree, geoRegion, current title/company, listCount, dateAddedToListAt, crmStatus) and a `complete` flag so a truncated export can never be mistaken for a whole one. Needs a Sales Navigator seat.
+Export every lead in a LinkedIn Sales Navigator lead list, by list id (from list_lead_lists), looping all pages instead of stopping at the first 25 like get_lead_list. Returns total, the full leads array (salesProfileUrn, salesLeadUrl, name, degree, geoRegion, current title/company, listCount, dateAddedToListAt, crmStatus, and crm when the seat is synced to a CRM) and a `complete` flag so a truncated export can never be mistaken for a whole one. Needs a Sales Navigator seat.
 
 ### How do I automatically export lead list (all pages) on linkedin.com?
 
@@ -55,7 +59,7 @@ It returns count, leads, pages, total, listId, complete, truncatedReason.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_e
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_export_lead_list

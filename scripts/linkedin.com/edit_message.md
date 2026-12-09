@@ -1,11 +1,15 @@
 # Edit sent message
 
-Automatically edit sent message on linkedin.com. Edit a message you already sent in a classic LinkedIn messaging thread (NOT Sales Navigator), by thread URL from list_inbox. Edits your most recent message by default, or the one message containing `match`; when several of your messages contain it, nothing is edited and status is ambiguous with the candidates listed. LinkedIn only allows editing for ~60 minutes after sending — past that returns not_editable; the recipient sees an "(Edited)" tag. Only messages loaded in the thread's most recent page are searchable. Returns status (edited/not_found/not_editable/ambiguous), oldText and newText.
+Automatically edit sent message on linkedin.com. Edit a message you already sent in a LinkedIn messaging thread.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/edit_message`
-- Updated: 2026-10-06 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the thread link and the new text. It edits your most recent message, or the one that contains the words you give. LinkedIn allows edits only for about 60 minutes after you send, and the recipient sees an "Edited" tag. It does not work in Sales Navigator. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns status, newText, oldText, threadUrl, candidates.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/edit_message, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/edit_message

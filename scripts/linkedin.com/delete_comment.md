@@ -1,11 +1,15 @@
 # Delete LinkedIn comment
 
-Automatically delete LinkedIn comment on linkedin.com. Permanently delete one of the logged-in member's own comments (or replies) on a LinkedIn post, by the post's permalink plus the comment's urn (from get_post_comments, comment_post, or reply_post_comment). Posts a real, permanent deletion under the logged-in account — this also removes all likes and replies on that comment. If the comment is already gone, it returns already_deleted instead of throwing an error. Refuses to guess on a comment that isn't the account's own (no Delete option in its control menu).
+Automatically delete LinkedIn comment on linkedin.com. Delete one of your own comments or replies on a LinkedIn post.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/delete_comment`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's link and the comment's id from another LinkedIn comment script. It deletes the comment as you, for good, with all its likes and replies. If the comment is already gone, the answer says so. It refuses comments that are not yours. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns deleted, postUrl, commentUrn, already_deleted, post_had_no_comments.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/delete_comment, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/delete_comment

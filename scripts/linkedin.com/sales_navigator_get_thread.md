@@ -1,11 +1,15 @@
 # Sales Navigator – Get conversation thread
 
-Automatically get conversation thread on linkedin.com. Fetch a full LinkedIn Sales Navigator conversation thread by its threadId (from get_inbox), pulling up to messageCount messages. Returns the counterpart participant(s), totalMessageCount, whether it was truncated, and every message in chronological order (oldest first) with body, subject (for InMails), whether it is a regular message or an InMail, deliveredAt, lastEditedAt, attachments, and direction (sent/received). A 1:1 thread has one counterpart, group threads list all; if returnedCount is below totalMessageCount, raise messageCount. Needs a Sales Navigator seat.
+Automatically get conversation thread on linkedin.com. Get a full LinkedIn Sales Navigator conversation, with every message from the oldest to the newest.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_get_thread`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read a prospect conversation before you answer. Give the thread id from the get_inbox script. Each message has its text, subject for an InMail, date, attachments and direction. If you get fewer messages than the total, ask for more. It needs a browser signed in to LinkedIn with a Sales Navigator seat.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns archived, messages, threadId, truncated, viewerUrn, viewerName, unrea
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_g
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_get_thread

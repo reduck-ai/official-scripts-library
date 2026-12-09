@@ -1,11 +1,15 @@
 # Get LinkedIn job
 
-Automatically get LinkedIn job on linkedin.com. Fetch one LinkedIn job posting by numeric id: pass the jobId of linkedin.com/search_jobs or get_company_jobs as jobId (or as id). Returns its title, LinkedIn's state of the posting (whether it still takes applications), creation date, whether it is reposted, its place and geo id, the labels and line under the title, the full description, the apply link or Easy Apply, whether you applied, and the company with its id, name, page, industry and industry id, member count, declared size and description. A posting LinkedIn does not have fails with a clear message, as does a browser that is not signed in.
+Automatically get LinkedIn job on linkedin.com. Get one LinkedIn job posting in full: title, place, description, apply link and the company behind it.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_job`
-- Updated: 2026-10-28 (v17)
+- Updated: 2026-11-30 (v17)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the job id from the search_jobs script. You also see if the job still takes applications, if it is a repost, and if you already applied. Use it to read the details of a job before you apply or reach out. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -63,7 +67,7 @@ It returns id, url, geoId, state, title, applied, company, applyUrl, location, r
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -75,6 +79,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_job, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_job

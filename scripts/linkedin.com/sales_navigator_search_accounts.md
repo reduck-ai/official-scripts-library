@@ -1,11 +1,15 @@
 # Sales Navigator: search accounts
 
-Automatically search accounts on linkedin.com. Search LinkedIn Sales Navigator company accounts by keywords, headquarters location (regionId, a LinkedIn geo id from linkedin.com/suggest_locations — place names are not accepted), and headcount, paginated 25 per page via a 0-based start offset. Returns total, count, start, and accounts (accountId, companyName, industry, employee count and range, description, list/saved status, spotlight badges, salesAccountUrl). Requires a Sales Navigator seat.
+Automatically search accounts on linkedin.com. Search companies in LinkedIn Sales Navigator by keywords, headquarters location and headcount.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_search_accounts`
-- Updated: 2026-10-06 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build a list of target companies. Each result has the company name, industry, employee count, description, saved status and a Sales Navigator link, 25 per page. The location must be a LinkedIn location id from the suggest_locations script, not a place name. It needs a browser signed in to LinkedIn with a Sales Navigator seat.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns count, start, total, accounts, totalDisplay.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_s
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_search_accounts

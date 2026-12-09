@@ -1,11 +1,15 @@
 # Get Gmail thread
 
-Automatically get Gmail thread on mail.google.com. Read a Gmail thread by its hex threadId (as returned by search_emails): subject plus every rendered message's from, fromEmail, to, date, plain-text body and attachment names.
+Automatically get Gmail thread on mail.google.com. Read a Gmail conversation: subject, and each message's sender, recipients, date, text and attachments.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/get_thread`
-- Updated: 2026-11-19 (v16)
+- Updated: 2026-11-30 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the conversation id from the search_emails script. Use it to let an agent read and summarize an email thread. In long threads, Gmail folds older messages, and only the open ones are returned. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns n, subject, messages, threadId.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/get_thread, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/get_thread

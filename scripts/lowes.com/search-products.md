@@ -1,11 +1,15 @@
 # Search Lowe's products
 
-Automatically search Lowe's products on lowes.com. Search Lowes.com by free-text query and return one page of results (24 per page). Returns query, page, sort, total_count, page_count, has_next_page and items (item_id, title, brand, model, url, price, was_price, currency, image_url, rating, review_count, sponsored, marketplace, availability by fulfillment method). Sort by featured, best_sellers, price_low, price_high, highest_rated, brand or newest. A query with no match returns an empty list; Lowe's can also answer a query it does not understand with loosely related items. A page past page_count returns an empty list. Prices and availability follow the store Lowe's assigns to the browser's location. Lowe's serves US visitors and can refuse other networks.
+Automatically search Lowe's products on lowes.com. Search Lowe's products, and get the price, rating, reviews and availability of each result.
 
 - Site: lowes.com
 - Address: `reduck/lowes.com/search-products`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-07 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get 24 products per page, with sponsored and marketplace products marked. Sort by best sellers, price, rating, brand or newest. Prices and availability follow the store Lowe's picks for the browser's location. Lowe's serves US visitors. No account is needed.
 
 ## Run it
 
@@ -37,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/lowes.com/search-products
 
 ### What does "Search Lowe's products" do?
 
-Search Lowes.com by free-text query and return one page of results (24 per page). Returns query, page, sort, total_count, page_count, has_next_page and items (item_id, title, brand, model, url, price, was_price, currency, image_url, rating, review_count, sponsored, marketplace, availability by fulfillment method). Sort by featured, best_sellers, price_low, price_high, highest_rated, brand or newest. A query with no match returns an empty list; Lowe's can also answer a query it does not understand with loosely related items. A page past page_count returns an empty list. Prices and availability follow the store Lowe's assigns to the browser's location. Lowe's serves US visitors and can refuse other networks.
+Search Lowes.com by free-text query and return one page of results (24 per page). Returns query, page, sort, total_count, page_count, has_next_page and items (item_id, name, brand, model, url, price, was_price, currency, images, rating, review_count, sponsored, marketplace, availability as the first stock line of the card in the site's words, fulfillment flags by method, condition). Sort by featured, best_sellers, price_low, price_high, highest_rated, brand or newest. A query with no match returns an empty list; Lowe's can also answer a query it does not understand with loosely related items. A page past page_count returns an empty list. Prices and availability follow the store Lowe's assigns to the browser's location. Lowe's answers some managed browsers with its "Access Denied" page (HTTP 403): run it on a paired browser when it does.
 
 ### How do I automatically search Lowe's products on lowes.com?
 

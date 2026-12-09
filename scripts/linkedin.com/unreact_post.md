@@ -1,11 +1,15 @@
 # Remove reaction from LinkedIn post
 
-Automatically remove reaction from LinkedIn post on linkedin.com. Remove your reaction (undo the Like/Celebrate/etc.) from a LinkedIn post by its permalink. Applies to the main post, not per-comment reactions. Idempotent (returns not_reacted if you hadn't reacted); statuses unreacted/not_reacted.
+Automatically remove reaction from LinkedIn post on linkedin.com. Remove your reaction from a LinkedIn post, from the post's link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/unreact_post`
-- Updated: 2026-11-09 (v17)
+- Updated: 2026-11-30 (v17)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to undo a Like, Celebrate or other reaction you gave to a post. It works on the main post only, not on reactions to comments. If you had not reacted, it tells you so and changes nothing. It removes the reaction as you. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns status, postUrl, account_used, verified_on_page.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/unreact_post, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/unreact_post

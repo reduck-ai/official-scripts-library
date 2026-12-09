@@ -1,11 +1,15 @@
 # LinkedIn — list followers
 
-Automatically list followers on linkedin.com. List the people who follow the signed-in LinkedIn member (My Network → Followers): each follower's profile URL, profile id, name and headline. LinkedIn links followers by member id (ACoAA…) rather than vanity slug on this page — the URL works either way. Scrolls to load more, up to `limit` (default 100, max 500), and says when it was truncated. Read-only; signed out is a clear error.
+Automatically list followers on linkedin.com. List the people who follow your LinkedIn account, with name, headline and profile link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/list_followers`
-- Updated: 2026-11-04 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to know your audience or to find people to connect with. It returns up to 500 followers and says when the list was cut. The profile links use LinkedIn's member id, and they work like normal links. It changes nothing. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, followers, truncated.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/list_followers, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/list_followers

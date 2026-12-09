@@ -1,11 +1,15 @@
 # Get LinkedIn profile skills
 
-Automatically get LinkedIn profile skills on linkedin.com. Get the full list of skills a LinkedIn profile lists, in the order the profile shows them, from the profile's own skills page. Pass the public profile id or a full profile URL. Each skill comes with the supporting lines shown beneath it — the jobs, schools and certifications it is tied to, plus any endorsement or skill-assessment note — and, where the profile offers them, a link to the skill's endorsers list and a link to its detail page. Both links are per-skill rather than per-profile: most skills carry neither, a skill with endorsements usually carries the endorsers one, and only a skill with more detail than fits inline carries the detail one, so expect null on many entries. Profiles that list no skills come back as an empty list rather than an error. Requires being logged in to LinkedIn. Complements the profile experience and education scripts.
+Automatically get LinkedIn profile skills on linkedin.com. Get the full list of skills on a LinkedIn profile, with the jobs and schools tied to each.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_profile_skills`
-- Updated: 2026-11-18 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a profile id or link. Each skill comes with its supporting lines, such as jobs, schools, certifications and endorsement notes, and links to its endorsers when the profile shows them. A profile with no skills gives an empty list. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns count, skills, publicId, profileUrl.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_profile_skill
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile_skills

@@ -1,11 +1,15 @@
 # Lucidchart login (Google SSO)
 
-Log into Lucid (Lucidchart) using your connected Google account. Lands on the Lucid documents home; returns early if already signed in.
+Sign in to Lucid (Lucidchart) with your connected Google account.
 
 - Site: lucid.app
 - Address: `reduck/lucid.app/login_with_google`
-- Updated: 2026-11-23 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Lucid scripts. It ends on the Lucid documents home, and stops at once if you are already signed in. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns url, account, loggedIn.
 
 ### Do I need to be logged in to lucid.app?
 
-Yes. It acts as you on lucid.app: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the lucid.app cookies saved by the Reduck extension.
+Yes. It acts as you on lucid.app: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for lucid.app.
 
 ### Does it change anything on lucid.app, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/lucid.app/login_with_google, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lucid.app/login_with_google

@@ -1,11 +1,15 @@
 # Lucid whoami (signed-in account)
 
-Report which Lucid (Lucidchart / Lucidspark) account this browser is signed in as: the user id, email and name. When the browser is signed out of Lucid, the run fails with a message asking you to sign in to lucid.app, so it can be used to check a session before running other Lucid scripts.
+Check which Lucid account this browser is signed in to: name, email and user id.
 
 - Site: lucid.app
 - Address: `reduck/lucid.app/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Lucid scripts, for Lucidchart and Lucidspark. If the browser is signed out, the run fails and asks you to sign in to lucid.app. It reads nothing else from the account.
 
 ## Run it
 
@@ -44,7 +48,7 @@ It returns id, name, email, userId, evidence, loggedIn.
 
 ### Do I need to be logged in to lucid.app?
 
-Yes. It acts as you on lucid.app: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the lucid.app cookies saved by the Reduck extension.
+Yes. It acts as you on lucid.app: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for lucid.app.
 
 ### Does it change anything on lucid.app, or only read data?
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/lucid.app/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lucid.app/whoami

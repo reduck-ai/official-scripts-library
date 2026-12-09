@@ -1,11 +1,15 @@
 # List Lovable projects
 
-Automatically list Lovable projects on lovable.dev. List all your Lovable projects. Returns name, URL, thumbnail, last edited date, and owner.
+Automatically list Lovable projects on lovable.dev. List all your Lovable projects, with their name, link and last edit date.
 
 - Site: lovable.dev
 - Address: `reduck/lovable.dev/list-projects`
-- Updated: 2026-10-29 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get an overview of your projects or to find one quickly. For each project you also get the thumbnail and the owner. It needs a browser signed in to Lovable.
 
 ## Run it
 
@@ -39,7 +43,7 @@ Nothing. It takes no input.
 
 ### Do I need to be logged in to lovable.dev?
 
-Yes. It acts as you on lovable.dev: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the lovable.dev cookies saved by the Reduck extension.
+Yes. It acts as you on lovable.dev: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for lovable.dev.
 
 ### Does it change anything on lovable.dev, or only read data?
 
@@ -51,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/lovable.dev/list-projects, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lovable.dev/list-projects

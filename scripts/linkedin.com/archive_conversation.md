@@ -1,11 +1,15 @@
 # Archive/restore LinkedIn conversation
 
-Archive or restore one conversation in classic LinkedIn messaging (not Sales Navigator), by its thread URL from linkedin.com/list_inbox. Running it on a conversation in the inbox archives it; running it on an archived conversation brings it back to the inbox. Returns which one happened (archived or restored). It opens the conversation, which marks it as read. To archive several conversations at once, without opening them, use linkedin.com/bulk_conversations instead. A conversation the account cannot open fails with a clear message.
+Archive a LinkedIn conversation, or bring an archived one back to your inbox.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/archive_conversation`
-- Updated: 2026-10-27 (v6)
+- Updated: 2026-12-07 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the conversation link from the list_inbox script. It tells you if the conversation was archived or restored. It opens the conversation, so it marks it as read. To archive many conversations without opening them, use the bulk_conversations script. It changes your inbox as you. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -21,7 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/linkedin.com/archive_conversation
 
 ## Output
 
-- `status` (string, required): archived = the conversation was moved out of the inbox; restored = an already-archived conversation was moved back into the inbox
+- `status` (string, required): What happened: "archived" = the conversation was moved out of the inbox; "restored" = an already-archived conversation was moved back into the inbox
 - `threadUrl` (string, required)
 
 ## FAQ
@@ -40,7 +44,7 @@ It returns status, threadUrl.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -52,6 +56,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/archive_conversat
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/archive_conversation

@@ -1,11 +1,15 @@
 # Get LinkedIn post
 
-Automatically get LinkedIn post on linkedin.com. Fetch a single LinkedIn post by its permalink. Returns url, urn, text, media, author (name, headline, url, type), postedAgo, reactions, comments, and reposts. If the URL has no post behind it — deleted, removed, or a wrong id — it says so straight away instead of stalling. Use get_post_comments for the thread and get_post_reactors for who reacted.
+Automatically get LinkedIn post on linkedin.com. Get one LinkedIn post: text, media, author and its number of reactions, comments and reposts.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_post`
-- Updated: 2026-10-28 (v38)
+- Updated: 2026-12-04 (v39)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's link. If the post was deleted, it says so at once. For the comments and the people who reacted, use the get_post_comments and get_post_reactors scripts.
 
 ## Run it
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_post, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_post

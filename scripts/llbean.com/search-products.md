@@ -1,11 +1,15 @@
 # Search L.L.Bean products
 
-Automatically search L.L.Bean products on llbean.com. Search L.L.Bean (llbean.com, US) products by keywords, 48 a page: id, name, link, price range in USD, rating, colors and stock status of each, plus the total count. For some keywords L.L.Bean opens a category page instead of a search page: the results are then that category's products, and category_url gives its link. A search with no match gives an empty list; a page past the last one gives an empty list too.
+Automatically search L.L.Bean products on llbean.com. Search L.L.Bean products by keywords and get prices, ratings, colors and stock, 48 per page.
 
 - Site: llbean.com
 - Address: `reduck/llbean.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare outdoor clothing and gear on llbean.com, the US store. For some keywords L.L.Bean opens a category page, and the results are then that category's products. No account is needed.
 
 ## Run it
 
@@ -23,9 +27,9 @@ npx @reduck-ai/cli@latest run --script reduck/llbean.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `total` (integer | null, required): Number of products that match, on all pages.
-- `products` (array, required)
 - `category_url` (string | null, optional): The category page L.L.Bean opened for these keywords, or null when it showed a search page.
 
 ## FAQ
@@ -48,7 +52,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, query, total, products, category_url.
+It returns page, items, query, total, category_url.
 
 ### Do I need to be logged in to llbean.com?
 

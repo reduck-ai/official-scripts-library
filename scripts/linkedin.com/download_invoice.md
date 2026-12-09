@@ -1,11 +1,15 @@
 # Download LinkedIn receipt
 
-Automatically download LinkedIn receipt on linkedin.com. Download the receipt PDF of one LinkedIn billing transaction, by its invoice number from linkedin.com/list_invoices. Returns the PDF base64-encoded, with a file name. Some transactions have no receipt (LinkedIn says the receipt is not available): for those, receipt_available is false and no file comes back. An invoice number the account does not have stops the run with a message that says so.
+Automatically download LinkedIn receipt on linkedin.com. Get the PDF receipt of one LinkedIn billing transaction, with its file name.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/download_invoice`
-- Updated: 2026-10-21 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your LinkedIn receipts for your accounting. Give it an invoice number from the list_invoices script. Some transactions have no receipt: then the answer says so and no file comes back. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns filename, contentBase64, invoice_number, receipt_available.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/download_invoice,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/download_invoice

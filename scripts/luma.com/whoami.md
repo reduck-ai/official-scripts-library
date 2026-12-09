@@ -1,11 +1,15 @@
 # Luma whoami (signed-in account)
 
-Report which Luma account this browser is signed in as: the account email, the Luma user id, the username and the display name. If the browser is not signed in to Luma, the run fails with a signed-out error that says to sign in, then retry.
+Check which Luma account this browser is signed in to: email, user id, username and display name.
 
 - Site: luma.com
 - Address: `reduck/luma.com/whoami`
-- Updated: 2026-11-18 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Luma scripts. If the browser is signed out, the run fails and asks you to sign in, then try again. It needs a browser signed in to Luma.
 
 ## Run it
 
@@ -44,7 +48,7 @@ It returns name, userId, account, loggedIn, username, connected.
 
 ### Do I need to be logged in to luma.com?
 
-Yes. It acts as you on luma.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the luma.com cookies saved by the Reduck extension.
+Yes. It acts as you on luma.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for luma.com.
 
 ### Does it change anything on luma.com, or only read data?
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/luma.com/whoami, or run it fro
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/luma.com/whoami

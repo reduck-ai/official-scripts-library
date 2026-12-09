@@ -1,11 +1,15 @@
 # Get Lowe's product offers
 
-Automatically get Lowe's product offers on lowes.com. List the sellers that offer one Lowes.com product, from its link or item id. Lowe's sells each item through one seller: Lowe's itself, or one seller of the Lowe's Marketplace that sells and ships it. For that offer you get the price and struck-through price in US dollars, the seller name and id, who ships it, the shipping price and the delivery estimate of the shipping method, and whether it can be bought. Page 1 holds the offer; a page past the last one returns no offers. Prices, shipping and dates follow the store and ZIP code Lowe's assigns to the browser's location.
+Automatically get Lowe's product offers on lowes.com. See who sells and ships one Lowe's product, with its price, shipping cost and delivery estimate.
 
 - Site: lowes.com
 - Address: `reduck/lowes.com/get-product-offers`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to know if Lowe's or a Marketplace seller sells an item, and if it can be bought. Give it the product link or item id. Prices, shipping and dates follow the store and ZIP code that Lowe's assigns to the browser's location. No account is needed.
 
 ## Run it
 

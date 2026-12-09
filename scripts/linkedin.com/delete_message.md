@@ -1,11 +1,15 @@
 # Delete sent LinkedIn message
 
-Automatically delete sent LinkedIn message on linkedin.com. Permanently delete one of the logged-in member's own sent messages in a classic LinkedIn messaging thread (NOT Sales Navigator), by thread URL from list_inbox. Deletes your most recent message by default, or the one message containing `match`; when several of your messages contain it, nothing is deleted and status is ambiguous with the candidates listed. The message is deleted for all participants and replaced with a "This message has been deleted" placeholder. Returns status (deleted/not_found/not_deletable/ambiguous) and the deleted text.
+Automatically delete sent LinkedIn message on linkedin.com. Permanently delete one of your sent messages in a LinkedIn conversation.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/delete_message`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the conversation link from the list_inbox script. It deletes your last message, or the message that contains the text you give; if several messages match, it deletes nothing and lists them. The message is deleted for all people in the conversation. It does not work in Sales Navigator. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns status, threadUrl, candidates, deletedText.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/delete_message, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/delete_message

@@ -1,11 +1,15 @@
 # Sales Navigator — send message (regular, by recipient name)
 
-Automatically send message (regular, by recipient name) on linkedin.com. Send a regular message (no InMail, subject, or credit) from the LinkedIn Sales Navigator inbox to a 1st-degree connection, found by exact name. Only a typeahead suggestion whose name equals recipientName is used; when none or several match, the run refuses and lists the suggestions, and nothing is sent. recipientResolved echoes the entry picked. The inbox composer only reaches your connections; out-of-network leads need InMail from the lead page instead. Needs a Sales Navigator seat. This is the Sales Navigator inbox, not classic LinkedIn messaging.
+Automatically send message (regular, by recipient name) on linkedin.com. Send a regular message from the LinkedIn Sales Navigator inbox to one of your connections, found by exact name.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_send_message`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+It sends a regular message, not an InMail, so it uses no credit. It sends only when exactly one suggestion has the same name as the one you give: if none or several match, it sends nothing and shows you the suggestions. It can only reach your first-degree connections. It sends the message as you. It needs a Sales Navigator seat and a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns status, message, sendAnchor, recipientName, recipientResolved.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_s
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_send_message

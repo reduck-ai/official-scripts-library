@@ -1,11 +1,15 @@
 # Find LinkedIn newsletters by author
 
-Automatically find LinkedIn newsletters by author on linkedin.com. List the LinkedIn newsletters published by a given profile or company page. For a profile, reads its Featured section (the dedicated Featured details page); for a company page, reads its Newsletter module on the page's Home tab. Returns each newsletter's name, URL, cadence/subscriber line, description, and logo. An author with no newsletter featured or listed there comes back with an empty list rather than an error.
+Automatically find LinkedIn newsletters by author on linkedin.com. Find the LinkedIn newsletters that a person or a company publishes.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/find_newsletters_by_author`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a profile or a company page. Each newsletter gives its name, link, how often it comes out, its subscribers, description and logo. An author with no newsletter shown on the page gives an empty list. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns authorType, newsletters.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/find_newsletters_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/find_newsletters_by_author

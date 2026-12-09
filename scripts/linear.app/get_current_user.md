@@ -1,11 +1,15 @@
 # Get current Linear user
 
-Automatically get current Linear user on linear.app. Report which Linear account this browser is signed in as: name, email and the workspace slug. Optionally pass `workspaceUrl` to read a specific workspace; a workspace this account does not belong to fails with an error that says so. When the browser is signed out of Linear, the run fails with a signed-out error asking you to sign in to linear.app.
+Automatically get current Linear user on linear.app. Check which Linear account this browser is signed in to: name, email and workspace.
 
 - Site: linear.app
 - Address: `reduck/linear.app/get_current_user`
-- Updated: 2026-11-18 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Linear scripts. You can give a workspace link to read that workspace; if the account is not a member, the run fails and says so. If the browser is signed out, the run fails and asks you to sign in to linear.app.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns name, email, userId, loggedIn, workspace, workspaceSlug.
 
 ### Do I need to be logged in to linear.app?
 
-Yes. It acts as you on linear.app: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linear.app cookies saved by the Reduck extension.
+Yes. It acts as you on linear.app: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linear.app.
 
 ### Does it change anything on linear.app, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/linear.app/get_current_user, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linear.app/get_current_user

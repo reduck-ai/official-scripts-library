@@ -4,7 +4,7 @@ Automatically get LinkedIn post reactors on linkedin.com. Total reaction count p
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_post_reactors`
-- Updated: 2026-10-28 (v23)
+- Updated: 2026-12-07 (v24)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -75,7 +75,7 @@ It returns total, complete, reactors.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -87,7 +87,7 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_post_reactors
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 ### Can I get the reactors of someone else's LinkedIn post, or only my own?
 

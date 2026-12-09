@@ -1,11 +1,15 @@
 # Endorse a LinkedIn skill
 
-Automatically endorse a LinkedIn skill on linkedin.com. Endorse one of a LinkedIn profile's listed skills, or take back this account's endorsement with remove, by profile URL and the exact skill name shown on their Skills page. Endorsing needs a 1st-degree connection; a profile without the endorse option is refused with a clear message. Safe to call again: a skill already in the requested state returns already_endorsed or not_endorsed instead of clicking. Returns no_skills when the profile lists none and skill_not_found when the skill isn't among them.
+Automatically endorse a LinkedIn skill on linkedin.com. Endorse a skill on a LinkedIn profile, or take back your endorsement.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/endorse_skill`
-- Updated: 2026-11-03 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the profile link and the exact skill name shown on the Skills page. It endorses the skill as you, and only a 1st degree connection can get an endorsement. If the skill is already in the state you ask for, it changes nothing and says so. It also tells you if the profile has no skills or does not list that skill. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns status, skillName, endorsementCount.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/endorse_skill, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/endorse_skill

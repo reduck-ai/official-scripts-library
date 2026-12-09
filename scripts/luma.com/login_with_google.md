@@ -1,11 +1,15 @@
 # Luma login (Google SSO)
 
-Log into Luma with Sign in with Google, handling the Google account chooser and consent screen (Luma runs it in a new tab) and skipping the passkey prompt, then land on your Luma home. Returns straight away if you are already signed in, and reports the Luma account email and name. Optionally pass which Google account to use. Needs a browser that is already signed in to Google.
+Sign in to Luma with your Google account and get the Luma account email and name.
 
 - Site: luma.com
 - Address: `reduck/luma.com/login_with_google`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Luma scripts that need a signed-in session. It goes through the Google account chooser and consent screen for you. If you are already signed in, it returns at once. You can choose which Google account to use. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/luma.com/login_with_google, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/luma.com/login_with_google

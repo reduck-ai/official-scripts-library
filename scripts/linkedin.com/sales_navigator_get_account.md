@@ -1,11 +1,15 @@
 # Sales Navigator: get account
 
-Automatically get account on linkedin.com. Fetch a LinkedIn Sales Navigator company account by its numeric Sales Navigator id (from search_accounts, or a companyUrn on search_people). Needs a Sales Navigator seat; headcount history and median tenure are null when no insights panel is present. Returns name, description, industry, type, specialties, website, year founded, headquarters and location, revenue range, employee count and growth, headcount history, median tenure, and spotlight employees (name plus leadId to pivot to get_lead).
+Automatically get account on linkedin.com. Get a company account from LinkedIn Sales Navigator: industry, website, headquarters, revenue range, employee count and growth.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_get_account`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to research a target company before you reach out. You also get the headcount history, median tenure and spotlight employees, when Sales Navigator shows them. Give the account id from the search_accounts script. It needs a Sales Navigator seat and a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -67,7 +71,7 @@ It returns name, type, saved, starred, website, industry, location, accountId, e
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -79,6 +83,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_g
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_get_account

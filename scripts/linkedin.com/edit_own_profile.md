@@ -1,11 +1,15 @@
 # Edit own profile
 
-Automatically edit own profile on linkedin.com. Update the logged-in member's own profile headline (top-card intro), via the Edit intro modal. Requires an existing headline (LinkedIn refuses to save the intro form empty).
+Automatically edit own profile on linkedin.com. Change the headline on your own LinkedIn profile.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/edit_own_profile`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to update how you present yourself at the top of your profile. It saves the new headline as you, through the profile's edit form. LinkedIn does not accept an empty headline. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns about, updated, headline.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/edit_own_profile,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/edit_own_profile

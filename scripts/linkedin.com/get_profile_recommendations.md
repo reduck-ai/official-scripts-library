@@ -1,11 +1,15 @@
 # Get LinkedIn profile recommendations
 
-Automatically get LinkedIn profile recommendations on linkedin.com. Get the recommendations a LinkedIn profile has received and given, by public ID. Returns up to count (default 15) per category, each with the other person's name, profile URL, connection degree, headline, the relationship note LinkedIn shows (date and how they worked together), and the full text. receivedComplete and givenComplete are false when more exist past count. A profile with none in a category returns an empty list. An unknown profile ID is an error. Requires being signed in to LinkedIn.
+Automatically get LinkedIn profile recommendations on linkedin.com. Get the recommendations a LinkedIn profile received and gave, with the full text.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_profile_recommendations`
-- Updated: 2026-11-10 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to learn more about a candidate, a partner or a colleague. For each recommendation you get the person's name, headline, how they worked together and the text. It reads 15 per category by default and says when more exist. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns given, publicId, received, profileUrl, givenComplete, receivedComplet
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_profile_recom
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile_recommendations

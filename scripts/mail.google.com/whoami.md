@@ -1,11 +1,15 @@
 # Gmail whoami (signed-in account)
 
-Report which Gmail account this browser is signed in as: display name and email, from Gmail's account switcher. When the browser is signed out, the run fails with a signed-out error that asks to sign in to Gmail, so it can be used to check a session before running other Gmail scripts.
+Check which Gmail account this browser is signed in to: display name and email.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/whoami`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Gmail scripts. It reads Gmail's account switcher. If the browser is signed out, the run fails and asks you to sign in to Gmail. It reads nothing else from the account.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns name, email, loggedIn.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/whoami, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/whoami

@@ -1,11 +1,15 @@
 # List LinkedIn message inbox
 
-Automatically list LinkedIn message inbox on linkedin.com. List or search the conversations of the classic LinkedIn messaging inbox (not Sales Navigator), 20 per page. Either pick the folder (focused, other, archived, spam) and one of the inbox filters (unread, connections, inmail, starred, jobs), newest activity first, or pass keywords to search like the inbox search box: it matches participant names, message text and conversation titles in every folder, most relevant first. Returns per conversation its thread URL and id, the other participants (name, profile URL, connection degree), whether it is read and its unread count, its categories, the last activity time and the last message (text, subject, sender, whether you sent it, attachments). Pass nextCursor as cursor, with the same other args, to read the next page. A null nextCursor or an empty page means there is nothing more. Listing does not mark any conversation as read.
+Automatically list LinkedIn message inbox on linkedin.com. List or search your LinkedIn conversations, with who is in each one, the last message and whether it is read.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/list_inbox`
-- Updated: 2026-11-09 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to sort your LinkedIn messages: the unread ones, InMails, or every conversation that contains a word or a name. You get 20 conversations per page. It reads your inbox as you, and it does not mark any conversation as read. Sales Navigator messages are not included.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns filter, folder, keywords, nextCursor, conversations.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/list_inbox, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/list_inbox

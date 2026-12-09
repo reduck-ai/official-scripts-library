@@ -1,11 +1,15 @@
 # Get LinkedIn saved posts
 
-Automatically get LinkedIn saved posts on linkedin.com. Get the logged-in member's saved LinkedIn posts (My Items > Saved posts), scrolling/loading more to collect up to count. Returns each post's author, headline, degree, text, age, and permalink. Empty list when nothing is saved.
+Automatically get LinkedIn saved posts on linkedin.com. Get the posts you saved on LinkedIn, with author, text, age and link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_saved_posts`
-- Updated: 2026-11-23 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to export or review your saved posts. It loads more posts until it reaches the number you ask for. You also get each author's headline and connection degree. If nothing is saved, the list is empty. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns posts.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_saved_posts, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_saved_posts

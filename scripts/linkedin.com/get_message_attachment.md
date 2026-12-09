@@ -1,11 +1,15 @@
 # Download a LinkedIn message attachment
 
-Automatically download a LinkedIn message attachment on linkedin.com. Download the file attached to a message in a classic LinkedIn messaging thread. Returns filename, mimeType, size and the bytes as base64, plus the direct URL. Omit the message urn to take the most recent message in the thread that carries an attachment.
+Automatically download a LinkedIn message attachment on linkedin.com. Download the file attached to a message in a LinkedIn conversation.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_message_attachment`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep a document that a contact sent you. You get the file name, its type, its size, the file content and a direct link. If you do not name a message, it takes the most recent message in the conversation that has a file. It works on classic LinkedIn messages. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -58,7 +62,7 @@ It returns url, kind, size, base64, filename, mimeType, threadUrl, messageUrn, p
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_message_attac
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_message_attachment

@@ -1,11 +1,15 @@
 # Unsave LinkedIn post
 
-Automatically unsave LinkedIn post on linkedin.com. Remove a LinkedIn post from your saved items (My Items > Saved posts) by its permalink. Returns not_saved if the post was not in your saved items, or unsaved otherwise, and whether the post's menu showed it as not saved afterwards. A post that was deleted or does not exist fails with a clear error. Pairs with get_saved_posts, which returns each saved post's permalink.
+Automatically unsave LinkedIn post on linkedin.com. Remove a post from your LinkedIn saved posts, by its link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/unsave_post`
-- Updated: 2026-11-20 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up your saved posts, for example after you read them with the get_saved_posts script. It removes the post as you and tells you if it was saved before. A post that was deleted or does not exist fails with a clear error. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns status, postUrl, verified_on_page.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/unsave_post, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/unsave_post

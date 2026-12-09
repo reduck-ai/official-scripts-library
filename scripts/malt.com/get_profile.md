@@ -1,11 +1,15 @@
 # Get Malt freelancer profile
 
-Automatically get Malt freelancer profile on malt.com. Fetches a Malt freelancer's full public profile by seoAlias (the slug from search_freelancers' profileUrl, e.g. "samuelguetta"). Returns bio, address, availability, price, languages, category, experiences, educations, certifications and visible client reviews. Languages/categories are sometimes omitted by Malt's own page even for real profiles (page-state variance), so treat empty as a legitimate result, not an error.
+Automatically get Malt freelancer profile on malt.com. Get a Malt freelancer's full public profile: bio, availability, price, experience and client reviews.
 
 - Site: malt.com
 - Address: `reduck/malt.com/get_profile`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a freelancer before you contact them. You also get languages, education and certifications. Malt sometimes leaves out languages or categories, so an empty value is normal. No account is needed.
 
 ## Run it
 
@@ -75,6 +79,6 @@ Ask an AI agent connected to Reduck to run reduck/malt.com/get_profile, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/malt.com/get_profile

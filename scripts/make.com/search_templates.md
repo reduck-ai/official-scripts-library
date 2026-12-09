@@ -1,11 +1,15 @@
 # Search Make.com public templates
 
-Automatically search Make.com public templates on make.com. Search Make's public template catalogue by name and/or by the apps a template uses.
+Automatically search Make.com public templates on make.com. Search Make's public template catalogue by name or by the apps a template uses.
 
 - Site: make.com
 - Address: `reduck/make.com/search_templates`
-- Updated: 2026-10-29 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a ready-made Make scenario for a task before you build one. You can search by words, by apps, or both. It reads the public catalogue only. It needs a browser signed in to Make.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns count, templates, totalCount.
 
 ### Do I need to be logged in to make.com?
 
-Yes. It acts as you on make.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the make.com cookies saved by the Reduck extension.
+Yes. It acts as you on make.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for make.com.
 
 ### Does it change anything on make.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/make.com/search_templates, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/make.com/search_templates

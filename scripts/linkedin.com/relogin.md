@@ -1,11 +1,15 @@
 # LinkedIn re-login
 
-Restore a LinkedIn session on a browser that has signed in before, by letting LinkedIn resume its remembered session, then report which member the session belongs to. Optionally checks it against an expected member and fails by name if the browser holds someone else's session. It never enters a password: if LinkedIn asks for credentials, it stops and says a person needs to sign in.
+Restore a LinkedIn session on a browser that was signed in before, and see which member it belongs to.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/relogin`
-- Updated: 2026-10-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other LinkedIn scripts when the session has expired. It lets LinkedIn resume its saved session. It can also check that the session is for the member you expect, and it fails if the browser holds the session of a different member. It never types a password: if LinkedIn asks for one, it stops and tells you that a person must sign in.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/relogin, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/relogin

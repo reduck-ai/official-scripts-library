@@ -1,11 +1,15 @@
 # Get LinkedIn profile contact info
 
-Automatically get LinkedIn profile contact info on linkedin.com. Get a LinkedIn profile's Contact info overlay (profile link, email, phone, address, birthday, websites, social handles - whichever the profile exposes) by public ID. get_profile stops at the top card and About section; this reaches the separate Contact info panel. Requires being logged in to LinkedIn.
+Automatically get LinkedIn profile contact info on linkedin.com. Get the contact info a LinkedIn profile shares: email, phone, websites and other handles.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_profile_contact_info`
-- Updated: 2026-11-19 (v19)
+- Updated: 2026-11-30 (v19)
 - Author: Reduck AI (reduck)
+
+## About
+
+It reads the profile's separate Contact info panel, which the get_profile script does not reach. You get only what the profile shows, for example an email, phone, address, birthday or websites. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns email, fields, websites, profileUrl, hasContactInfo.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_profile_conta
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile_contact_info

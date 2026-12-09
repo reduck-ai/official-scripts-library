@@ -1,11 +1,15 @@
 # Sales Navigator – Create lead list
 
-Automatically create lead list on linkedin.com. Creates a new manual LinkedIn Sales Navigator lead list. Takes a name and optional description, returns the new listId (the join key that feeds save_lead_to_list and get_lead_list). This changes your account and needs a Sales Navigator seat.
+Automatically create lead list on linkedin.com. Create a new lead list in LinkedIn Sales Navigator.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_create_lead_list`
-- Updated: 2026-08-26 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a name and, if you want, a description. It returns the new list's id, which you then use with the save_lead_to_list and get_lead_list scripts. It changes your account. It needs a Sales Navigator seat and a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -53,11 +57,11 @@ It returns name, listId, listUrl, createdAt, description, nameCollision.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
-It makes changes on linkedin.com, like sending, posting or booking something.
+It makes changes on linkedin.com, like sending, posting, booking or buying something.
 
 ### How do I run it?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_c
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_create_lead_list

@@ -1,11 +1,15 @@
 # Reactivate a suspended Linear workspace member
 
-Automatically reactivate a suspended Linear workspace member on linear.app. Reactivate a suspended member of a Linear workspace, identified by email. Undoes a suspension made with delete_user; a revoked invite cannot be reactivated and needs a new invite instead. Uses the currently active workspace unless workspaceUrl is given. Requires being signed in to Linear as a workspace admin.
+Automatically reactivate a suspended Linear workspace member on linear.app. Reactivate a suspended member of your Linear workspace by email.
 
 - Site: linear.app
 - Address: `reduck/linear.app/activate_user`
-- Updated: 2026-11-02 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+It undoes a suspension made with the delete_user script. A revoked invite cannot be reactivated: send a new invite instead. It uses your active workspace unless you give another one. It needs a browser signed in to Linear as a workspace admin.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns email, action, status, username, workspaceUrl.
 
 ### Do I need to be logged in to linear.app?
 
-Yes. It acts as you on linear.app: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linear.app cookies saved by the Reduck extension.
+Yes. It acts as you on linear.app: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linear.app.
 
 ### Does it change anything on linear.app, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/linear.app/activate_user, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linear.app/activate_user

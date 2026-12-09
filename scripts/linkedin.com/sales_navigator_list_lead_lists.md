@@ -1,11 +1,15 @@
 # Sales Navigator — list lead lists
 
-Automatically list lead lists on linkedin.com. List the viewer's Sales Navigator lead lists (the saved-leads lists). Returns each list's id (the join key for saving leads), name, description, source (manual, system, CRM and so on), role, entityCount, and last-modified/-viewed timestamps, sorted most-recently-modified first. Returns the first page (25) plus the exact total so truncation is visible; needs a Sales Navigator seat.
+Automatically list lead lists on linkedin.com. List your Sales Navigator lead lists, with name, description, source and number of leads.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_list_lead_lists`
-- Updated: 2026-09-03 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the list to save new leads to. Lists come most recently changed first. It returns the first 25 lists and the exact total, so you know if some are missing. It only reads data. It needs a browser signed in to LinkedIn with a Sales Navigator seat.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, lists, total.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_l
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_list_lead_lists

@@ -1,11 +1,15 @@
 # Get Loom video transcript
 
-Automatically get Loom video transcript on loom.com. Fetch the full transcript of a Loom video from its share URL (or bare 32-char id). Returns title, owner, duration, language, timestamped segments, and the joined plain text. Works anonymously on link-shared videos; password-protected or private videos fail loudly, and videos without a transcript return an empty segments list.
+Automatically get Loom video transcript on loom.com. Get the full transcript of a Loom video, with timestamped parts and the joined plain text.
 
 - Site: loom.com
 - Address: `reduck/loom.com/get_transcript`
-- Updated: 2026-11-19 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the share link or the video id. You also get the title, owner, duration and language. It works on videos shared by link. A private or password-protected video fails, and a video without a transcript returns no parts. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/loom.com/get_transcript, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/loom.com/get_transcript

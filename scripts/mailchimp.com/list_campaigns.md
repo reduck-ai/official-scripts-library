@@ -1,11 +1,15 @@
 # Mailchimp — list campaigns
 
-Automatically list campaigns on mailchimp.com. List the email campaigns in the signed-in Mailchimp account (All campaigns): each campaign's internal and public id, name, type, status (draft/save, schedule, sending, sent…), audience and segment, created and updated dates, edit link and public archive link. Returns the list the page loads (its first page). Read-only; signed out is a clear error.
+Automatically list campaigns on mailchimp.com. List the email campaigns of your Mailchimp account, with their status, audience and dates.
 
 - Site: mailchimp.com
 - Address: `reduck/mailchimp.com/list_campaigns`
-- Updated: 2026-10-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review your campaigns. For each one you get its ids, name, type, status, audience and segment, dates, edit link and archive link. It returns only the first page of campaigns. It needs a browser signed in to Mailchimp.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, campaigns, dataCenter.
 
 ### Do I need to be logged in to mailchimp.com?
 
-Yes. It acts as you on mailchimp.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mailchimp.com cookies saved by the Reduck extension.
+Yes. It acts as you on mailchimp.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mailchimp.com.
 
 ### Does it change anything on mailchimp.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/mailchimp.com/list_campaigns, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mailchimp.com/list_campaigns

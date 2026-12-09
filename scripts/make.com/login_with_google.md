@@ -1,11 +1,15 @@
 # Make login (Google SSO)
 
-Log into Make (formerly Integromat) with Continue with Google, handling the Google account chooser and consent screen, and land on your Make organization dashboard. Returns straight away if you are already signed in, and reports the Make account and organization. Optionally pass which Google account to use. Needs a browser that is already signed in to Google.
+Sign in to Make with your Google account and open your Make organization dashboard.
 
 - Site: make.com
 - Address: `reduck/make.com/login_with_google`
-- Updated: 2026-11-27 (v8)
+- Updated: 2026-12-02 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to start a Make session before other Make scripts. It clicks Continue with Google, picks the Google account and accepts the consent screen as you. You can choose which Google account to use. If you are already signed in, it stops at once and tells you the Make account and organization. It needs a browser signed in to Google.
 
 ## Run it
 

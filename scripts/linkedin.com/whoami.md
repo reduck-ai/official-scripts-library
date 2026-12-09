@@ -1,11 +1,15 @@
 # LinkedIn — who am I
 
-Report which LinkedIn member this browser is signed in as: the username (the vanity slug that other linkedin.com scripts take as publicId), the member's name, the member id, the stable member urn, and whether the account has Premium. When the browser is not signed in to LinkedIn, the run fails with a signed-out error that tells you to sign in to linkedin.com, then retry.
+Check which LinkedIn account this browser is signed in to, and if it has Premium.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/whoami`
-- Updated: 2026-11-02 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other LinkedIn scripts. You get the username that other LinkedIn scripts take, the name and the member id. If the browser is signed out, the run fails and asks you to sign in.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns name, userId, evidence, lastName, loggedIn, username, checkedAt, firs
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/whoami, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/whoami

@@ -1,11 +1,15 @@
 # Update a Gmail draft
 
-Automatically update a Gmail draft on mail.google.com. Change the subject and/or body of an existing Gmail draft, identified by the id the drafts listing gives you. Whichever field you leave out keeps its current value; a field you pass replaces what was there rather than appending to it. The draft's current contents are read first, so asking for what it already says makes no change and says so. Gmail issues a draft a new id every time it is saved, so the id you passed in stops existing and the new one is returned — use that for any follow-up. The conversation id stays the same and is returned as the stable handle. Recipients are not touched by this script.
+Automatically update a Gmail draft on mail.google.com. Change the subject or the body of a Gmail draft and get its new id.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/update_draft`
-- Updated: 2026-10-22 (v16)
+- Updated: 2026-12-01 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to correct a draft before you send it. A field you give replaces the old text, and a field you leave out stays the same. Gmail gives the draft a new id each time it is saved, so use the returned id after this. It does not change the recipients and does not send the draft. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -60,7 +64,7 @@ It returns after, before, changed, draftId, isReply, threadId, verifiedBy, accou
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/update_draft, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/update_draft

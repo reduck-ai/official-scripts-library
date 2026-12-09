@@ -1,11 +1,15 @@
 # LinkedIn — Cancel scheduled post
 
-Automatically cancel scheduled post on linkedin.com. Cancel one of the logged-in member's queued LinkedIn scheduled posts by its exact body text, via the Scheduled posts management panel. delete_post can't reach these — a scheduled post has no permalink until it actually publishes.
+Automatically cancel scheduled post on linkedin.com. Cancel one of your scheduled LinkedIn posts before it is published.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/remove_scheduled_post`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the exact text of the scheduled post. It cancels the post from the LinkedIn scheduled posts panel. The delete_post script cannot do this, because a scheduled post has no link until it is published. It changes your account. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns text, found, deleted.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/remove_scheduled_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/remove_scheduled_post

@@ -1,11 +1,15 @@
 # Search LinkedIn jobs
 
-Automatically search LinkedIn jobs on linkedin.com. Search LinkedIn job postings by keywords, with every filter LinkedIn's jobs search offers: place (geoId from linkedin.com/suggest_locations, or free text), date posted, experience level, job type, workplace type, distance, salary, company, industry, job function, title, benefits, commitments, places inside the area, Easy Apply, under 10 applicants, verified, in your network and fair chance employer. Filters that take ids get them from linkedin.com/list_job_filters. Returns 25 jobs per page in LinkedIn's order, the total, and the place LinkedIn searched in (geoId and name), with each job's id, title, company and company id, location, the line under it (salary or benefits), when it was listed, and whether it is reposted, promoted or Easy Apply. Searches worldwide when no place is given, unlike LinkedIn's interface, which narrows to the viewer's country. A search with no match returns total 0 and an empty list. Fails with a clear message when the browser is not signed in or LinkedIn limits the account.
+Automatically search LinkedIn jobs on linkedin.com. Search LinkedIn jobs with every filter LinkedIn offers, and get each job's title, company, location and date.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/search_jobs`
-- Updated: 2026-11-20 (v22)
+- Updated: 2026-11-30 (v22)
 - Author: Reduck AI (reduck)
+
+## About
+
+You can filter by place, date posted, experience level, job type, remote or on-site, salary, company, Easy Apply and more. You get 25 jobs per page. Without a place, it searches worldwide. Use it to follow new openings or to see who is hiring for a role. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -73,7 +77,7 @@ It returns jobs, page, geoId, total, resolvedLocation.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -85,6 +89,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/search_jobs, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/search_jobs

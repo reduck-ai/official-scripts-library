@@ -1,11 +1,15 @@
 # Send LinkedIn connection request without note
 
-Automatically send LinkedIn connection request without note on linkedin.com. Send a LinkedIn connection request without a note to a profile, by its profile URL. Returns one status: sent (the invitation went out), pending (an invitation was already waiting), already_connected (1st-degree or open profile), no_connect_cta (LinkedIn offers no way to connect to this member) or email_required (LinkedIn asks for the member's email, so a request without a note is not possible). Running it again on the same profile returns pending instead of sending twice. A profile that does not exist fails with a clear message.
+Automatically send LinkedIn connection request without note on linkedin.com. Send a LinkedIn connection request without a note, and get its status.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/connect`
-- Updated: 2026-10-26 (v15)
+- Updated: 2026-12-02 (v18)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a profile link. It sends the request as you and tells you if it was sent, already pending, already connected, or not possible. If you run it again on the same profile, it does not send twice. A profile that does not exist fails with a clear message. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -21,7 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/linkedin.com/connect
 
 ## Output
 
-- `status` (string, required): sent = invitation just sent without a note; pending = a request to this person was already outstanding; already_connected = 1st-degree; no_connect_cta = no Connect affordance (top card or three-dot menu) — restricted or not connectable; email_required = LinkedIn gates this member behind email verification and disabled the note-free send (can't connect without a note).
+- `status` (string, required): One of sent, pending, already_connected, no_connect_cta, email_required. sent = invitation just sent without a note; pending = a request to this person was already outstanding; already_connected = 1st-degree; no_connect_cta = no Connect affordance (top card or three-dot menu) — restricted or not connectable; email_required = LinkedIn gates this member behind email verification and disabled the note-free send (can't connect without a note).
 - `publicId` (string, required): vanity id parsed from the URL (decoded)
 - `profileUrl` (string, required)
 - `name` (string | null, optional)
@@ -50,7 +54,7 @@ It returns name, status, publicId, profileUrl.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/connect, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/connect

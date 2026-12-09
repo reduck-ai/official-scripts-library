@@ -1,11 +1,15 @@
 # Get LinkedIn profile
 
-Automatically get LinkedIn profile on linkedin.com. Get one LinkedIn profile by its public id or profile URL: name, headline, location and its geo id, current company, About text, photo, connection degree, follower count, the stable member id, and the full lists of experience, education, languages, certifications and honors, in the order the profile shows them, with LinkedIn's ids for companies and schools and dates as month and year. Reading a profile does not record a profile view; for that reason the connection count, which only the profile page shows, is null. A role's location is the text the member saved, which can be translated or misspelled. Skills are in linkedin.com/get_profile_skills and contact details in linkedin.com/get_profile_contact_info. A field is null and a list is empty when the profile does not show it. Fails with a clear message when the browser is not signed in to LinkedIn, when the profile does not exist, or when LinkedIn limits the account.
+Automatically get LinkedIn profile on linkedin.com. Get a full LinkedIn profile: headline, location, current company, About, and the whole experience and education history.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_profile`
-- Updated: 2026-11-23 (v35)
+- Updated: 2026-11-30 (v35)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a profile link or public id. Use it to research a prospect, a candidate or a contact before you reach out. Reading a profile does not record a profile view. Skills and contact details are in the get_profile_skills and get_profile_contact_info scripts. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -65,7 +69,7 @@ It returns name, about, degree, geoUrn, honors, headline, location, photoUrl, ed
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -77,6 +81,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_profile, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile

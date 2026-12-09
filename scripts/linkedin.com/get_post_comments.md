@@ -1,11 +1,15 @@
 # Get LinkedIn post comments
 
-Automatically get LinkedIn post comments on linkedin.com. Get the comments of a LinkedIn post by permalink, loading up to maxComments top-level threads. Returns total and comments (urn, name, headline, profileUrl, postedAgo, text, reactions, nested replies, hasMoreReplies). The default 'relevant' sort hides low-engagement comments - use 'recent' to reach every comment; older replies behind 'See previous replies' stay unloaded (flagged by hasMoreReplies).
+Automatically get LinkedIn post comments on linkedin.com. Get the comments of a LinkedIn post, with each commenter's name, headline, text and replies.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_post_comments`
-- Updated: 2026-11-25 (v26)
+- Updated: 2026-12-08 (v28)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's link. Use it to find the people who engage with a topic, for example to reach out to them. The default sort hides comments with little engagement; choose recent to get every comment. It needs a browser signed in to LinkedIn.
 
 ## Run it
 

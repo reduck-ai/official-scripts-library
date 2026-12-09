@@ -1,11 +1,15 @@
 # List Lowe's cart items
 
-Automatically list Lowe's cart items on lowes.com. List the items in the Lowes.com cart of this browser: for each line its line id, product id (the item id), offer id (always null), name, seller (Lowe's or the marketplace seller), quantity, unit price and line price in US dollars, plus the number of items and the subtotal of the cart, before tax and delivery. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count. Saved-for-later items are not included.
+Automatically list Lowe's cart items on lowes.com. Get the items in the Lowe's cart of this browser, with quantity, prices and the cart subtotal.
 
 - Site: lowes.com
 - Address: `reduck/lowes.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a Lowe's cart before checkout. Each line has its product id, name, seller, quantity, unit price and line price in US dollars. The subtotal is before tax and delivery, and saved-for-later items are not included. It reads the guest cart of the browser, so no account is needed.
 
 ## Run it
 

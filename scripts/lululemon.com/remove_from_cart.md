@@ -1,11 +1,15 @@
 # Remove from lululemon cart
 
-Automatically remove from lululemon cart on lululemon.com. Remove one line from the shop.lululemon.com bag, after checking it is still the line you reviewed.
+Automatically remove from lululemon cart on lululemon.com. Remove one line from your lululemon bag.
 
 - Site: lululemon.com
 - Address: `reduck/lululemon.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to change your bag before you buy. It first checks that the line is still the one you saw, then removes it as you. No account is needed.
 
 ## Run it
 

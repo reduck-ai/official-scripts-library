@@ -1,11 +1,15 @@
 # Download a Lucid invoice PDF
 
-Automatically download a Lucid invoice PDF on lucid.app. Download one Lucid (Lucidchart/Lucidspark) billing invoice PDF, given the invoice number that lucid.app/list_invoices returns. Returns the filename plus the PDF bytes as base64 (decode and write it yourself). A number that does not match an invoice fails with a clear error. Works whatever language the account is set to. Pass pdfUrl (returned by a previous run) instead of number to download it directly.
+Automatically download a Lucid invoice PDF on lucid.app. Download a Lucid billing invoice as a PDF file.
 
 - Site: lucid.app
 - Address: `reduck/lucid.app/download_invoice`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep your Lucidchart or Lucidspark invoices for your accounts. Give it an invoice number from the list_invoices script, or a PDF link from an earlier run. You get the file name and the PDF content. A number that does not match an invoice gives a clear error. It works in all account languages. It needs a browser signed in to Lucid.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns number, pdfUrl, filename, pdf_base64, size_bytes.
 
 ### Do I need to be logged in to lucid.app?
 
-Yes. It acts as you on lucid.app: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the lucid.app cookies saved by the Reduck extension.
+Yes. It acts as you on lucid.app: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for lucid.app.
 
 ### Does it change anything on lucid.app, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/lucid.app/download_invoice, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/lucid.app/download_invoice

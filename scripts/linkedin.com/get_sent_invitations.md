@@ -1,11 +1,15 @@
 # Get sent LinkedIn connection invitations
 
-Automatically get sent LinkedIn connection invitations on linkedin.com. Lists the logged-in LinkedIn user's pending sent connection invitations (Manage invitations - Sent), and returns an empty list when there are none. Loads every invitation, with an optional limit arg to cap the count. Returns each invitee's name, headline, profile URL, personal note (if one was included), and how long ago the invite was sent.
+Automatically get sent LinkedIn connection invitations on linkedin.com. List your pending sent LinkedIn connection invitations, with the note and how long ago you sent each one.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_sent_invitations`
-- Updated: 2026-10-23 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow up on requests or to clean up old ones. You get each person's name, headline, profile link, your note if you wrote one, and the age of the invitation. You can set a limit on the count. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns total, complete, invitations.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_sent_invitati
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_sent_invitations

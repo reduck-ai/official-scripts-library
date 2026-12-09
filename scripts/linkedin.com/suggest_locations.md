@@ -1,11 +1,15 @@
 # Suggest LinkedIn locations
 
-Automatically suggest LinkedIn locations on linkedin.com. Resolve a free-text location to LinkedIn geo suggestions [{label, geoUrn}], in ranked order ([0] = best match). The geo equivalent of get_company_info: pass a returned geoUrn to search_people's geoUrn. Returns [] when LinkedIn has no geo for the query (e.g. a continent like 'Europe').
+Automatically suggest LinkedIn locations on linkedin.com. Find LinkedIn's location id for a place name, to filter a LinkedIn search by place.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/suggest_locations`
-- Updated: 2026-11-03 (v26)
+- Updated: 2026-11-30 (v26)
 - Author: Reduck AI (reduck)
+
+## About
+
+Type a city, region or country and get LinkedIn's matches, best first. Pass the location id to the search_people script. Some areas, such as continents, have no match. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns query, locations.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/suggest_locations
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/suggest_locations

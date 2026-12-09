@@ -1,11 +1,15 @@
 # Edit LinkedIn post
 
-Automatically edit LinkedIn post on linkedin.com. Edit the text of one of your own LinkedIn posts, given its permalink. Replaces the body with new text and confirms the change actually rendered on the post afterwards. Refuses posts you cannot edit (someone else's, or a type LinkedIn offers no Edit action for) instead of guessing.
+Automatically edit LinkedIn post on linkedin.com. Change the text of one of your own LinkedIn posts.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/edit_post`
-- Updated: 2026-09-03 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's link and the new text. It replaces the text as you and then checks that the change shows on the post. It refuses posts that you cannot edit, such as someone else's post. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -54,11 +58,11 @@ It returns url, text, edited, unchanged, account_used, previous_text, verified_o
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
-It makes changes on linkedin.com, like sending, posting or booking something.
+It makes changes on linkedin.com, like sending, posting, booking or buying something.
 
 ### How do I run it?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/edit_post, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/edit_post

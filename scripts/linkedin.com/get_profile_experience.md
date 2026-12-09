@@ -1,11 +1,15 @@
 # Get LinkedIn profile experience
 
-Automatically get LinkedIn profile experience on linkedin.com. Get the full experience list from a LinkedIn profile's dedicated experience page by publicId, with grouped companies expanded to one entry per role. Returns positions (title, company, companyUrl, employmentType, dateRange, duration, location, description).
+Automatically get LinkedIn profile experience on linkedin.com. Get the full work experience of a LinkedIn profile, one entry per role, with company, dates, location and description.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_profile_experience`
-- Updated: 2026-11-19 (v16)
+- Updated: 2026-11-30 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read a full career history, past the few roles the profile page shows. When one company has several roles, each role is a separate entry. Give it the public id of the profile. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns complete, positions.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_profile_exper
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile_experience

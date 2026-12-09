@@ -1,11 +1,15 @@
 # Get lululemon product
 
-Automatically get lululemon product on lululemon.com. Read one shop.lululemon.com product by its link or id, with colours, sizes and stock.
+Automatically get lululemon product on lululemon.com. Read a lululemon product with its colours, sizes and stock.
 
 - Site: lululemon.com
 - Address: `reduck/lululemon.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link or id. Use it to check if a size or colour is available before you buy. No account is needed.
 
 ## Run it
 
@@ -29,13 +33,13 @@ npx @reduck-ai/cli@latest run --script reduck/lululemon.com/get-product
 - `colors` (array, optional)
 - `fabric` (string | null, optional)
 - `gender` (string | null, optional)
+- `images` (array, optional)
 - `category` (string | null, optional)
 - `currency` (string, optional)
 - `features` (array, optional)
 - `in_stock` (boolean, optional)
 - `variants` (array, optional): Every colour and size, with its sku
 - `max_price` (number | null, optional)
-- `image_urls` (array, optional)
 - `description` (string | null, optional)
 
 ## FAQ
@@ -58,7 +62,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, price, sizes, colors, fabric, gender, category, currency, features, in_stock, variants, max_price, image_urls, description.
+It returns id, url, name, price, sizes, colors, fabric, gender, images, category, currency, features, in_stock, variants, max_price, description.
 
 ### Do I need to be logged in to lululemon.com?
 

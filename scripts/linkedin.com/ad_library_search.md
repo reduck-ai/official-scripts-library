@@ -1,11 +1,15 @@
 # Search the LinkedIn Ad Library
 
-Automatically search the LinkedIn Ad Library on linkedin.com. Search LinkedIn's public Ad Library by advertiser, payer or keyword, in chosen countries and date range. Returns each ad's id and detail link, ad format, the advertiser (company page or the person whose post is promoted, with their headline and the company promoting it), the ad text preview, headline and image links, plus LinkedIn's total match count. Returns about 24 ads per call by default. No LinkedIn account is used.
+Automatically search the LinkedIn Ad Library on linkedin.com. Search the LinkedIn Ad Library for the ads of a company or a keyword, by country and date range.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/ad_library_search`
-- Updated: 2026-11-02 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what ads a competitor runs on LinkedIn. You get each ad's link, format, advertiser, text, headline and images, plus LinkedIn's total count of matches. It returns about 24 ads per call by default. No account is needed.
 
 ## Run it
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/ad_library_search
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/ad_library_search

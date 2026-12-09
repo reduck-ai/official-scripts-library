@@ -1,11 +1,15 @@
 # Search LinkedIn people
 
-Automatically search LinkedIn people on linkedin.com. Search LinkedIn people by keywords with optional title, name, company, school, currentCompanyIds/pastCompanyIds (numeric ids from get_company_info), connectionDegrees, connectionOf, geoUrn, and a page number (10 people per page). Returns page, total, hasNextPage and people (name, url, publicId, memberUrn, degree, headline, location, snippet, followers, the mutual-connections line, and the members in common as data: up to two named mutuals with their profile, and mutualCount).
+Automatically search LinkedIn people on linkedin.com. Find people on LinkedIn by keywords, job title, company, school or location, and get their name, headline and profile link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/search_people`
-- Updated: 2026-11-28 (v36)
+- Updated: 2026-11-30 (v36)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build a list of prospects, candidates or experts, 10 people per page. For people in your 2nd degree, it also shows who you have in common, so you know who can introduce you. It searches as your LinkedIn account, so a free account can reach LinkedIn's monthly search limit. To filter by a place, first get its LinkedIn location id with the suggest_locations script.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically get Fnac product on fnac.com. Get one fnac.com product: price, lis
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/get-product`
-- Updated: 2026-12-07 (v8)
+- Updated: 2026-12-08 (v9)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Mark LinkedIn conversation as unread
 
-Automatically mark LinkedIn conversation as unread on linkedin.com. Mark one classic LinkedIn messaging conversation (not Sales Navigator) as unread, by thread URL from linkedin.com/list_inbox. To mark several conversations unread at once, use linkedin.com/bulk_conversations instead. On group conversations (3+ participants), this occasionally times out on a rare page-loading delay on LinkedIn's side; retry the call if that happens.
+Automatically mark LinkedIn conversation as unread on linkedin.com. Mark one LinkedIn conversation as unread, to keep it as a reminder.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/mark_conversation_unread`
-- Updated: 2026-10-27 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a conversation link from the list_inbox script. To mark many conversations at once, use the bulk_conversations script. On group conversations, it can time out sometimes because LinkedIn loads slowly: run it again if that occurs. It works on classic LinkedIn messages, not on Sales Navigator. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns status, threadUrl.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/mark_conversation
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/mark_conversation_unread

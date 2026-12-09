@@ -1,11 +1,15 @@
 # Withdraw LinkedIn connection invitation
 
-Automatically withdraw LinkedIn connection invitation on linkedin.com. Withdraw a pending sent connection invitation by profile URL. Safe to repeat: it returns not_pending if there is no outstanding invite. After withdrawing, LinkedIn blocks sending a new invitation to that person for about three weeks. Withdrawing does not unfollow them, since connecting auto-follows (use `unfollow` for that). To end an accepted connection, use `remove_connection` instead. Statuses: withdrawn, not_pending.
+Automatically withdraw LinkedIn connection invitation on linkedin.com. Withdraw a pending LinkedIn connection request from the profile link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/withdraw`
-- Updated: 2026-11-02 (v16)
+- Updated: 2026-12-01 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up requests that nobody accepted. It is safe to run again: it tells you if no request is pending. After a withdrawal, LinkedIn does not let you send a new request to that person for about three weeks. It does not unfollow the person: use the unfollow script for that. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns name, status, memberId, publicId, profileUrl.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/withdraw, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/withdraw

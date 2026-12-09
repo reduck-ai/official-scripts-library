@@ -1,11 +1,15 @@
 # Get received LinkedIn connection invitations
 
-Automatically get received LinkedIn connection invitations on linkedin.com. Lists the pending invitations the signed-in LinkedIn user has received (Manage invitations - Received), and separately the "Suggestions for you" people LinkedIn shows below them. Each invitation has the inviter's name, headline, profile URL, mutual-connection note, type (person/event/newsletter/page) and an invitation id that accept_invitation takes. Each suggestion has name, headline, profile URL and mutual note; suggestions are not invitations and cannot be accepted. complete says whether the whole list was read; when limit stops it early, suggestions is null, because LinkedIn shows them only after the last invitation. Returns an empty invitations list when there are none.
+Automatically get received LinkedIn connection invitations on linkedin.com. List the LinkedIn invitations you received, with each person's name, headline and mutual connections.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_received_invitations`
-- Updated: 2026-11-23 (v13)
+- Updated: 2026-12-08 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to sort your pending invitations, and accept the right ones with the accept_invitation script. It also lists the people LinkedIn suggests below them. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns total, complete, invitations, suggestions.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_received_invi
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_received_invitations

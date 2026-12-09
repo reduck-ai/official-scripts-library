@@ -1,11 +1,15 @@
 # Like LinkedIn post
 
-Automatically like LinkedIn post on linkedin.com. Like a LinkedIn post by its permalink. Only the default Like reaction is supported (not celebrate, support, love, insightful, or funny), and it likes the main post itself, not an individual comment. Safe to call again on a post you already liked — it reports that instead of erroring.
+Automatically like LinkedIn post on linkedin.com. Like a LinkedIn post from its link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/react_post`
-- Updated: 2026-11-09 (v25)
+- Updated: 2026-11-30 (v25)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to support posts from your network. It gives only the default Like, not the other reactions, and it likes the post itself, not a comment. If you already liked the post, it tells you so and does not fail. It likes the post as you. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns status, postUrl, reaction, account_used, verified_on_page.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/react_post, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/react_post

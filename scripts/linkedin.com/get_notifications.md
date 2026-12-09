@@ -1,11 +1,15 @@
 # Get LinkedIn notifications
 
-Automatically get LinkedIn notifications on linkedin.com. Reads the LinkedIn notifications tab and returns each item's text, link, relative time, and read/unread state. Supports filtering by the same sub-tabs LinkedIn shows (all, jobs, my posts, mentions) and paginates via "load more" up to a requested count.
+Automatically get LinkedIn notifications on linkedin.com. Read your LinkedIn notifications, with text, link, time and read or unread state.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_notifications`
-- Updated: 2026-11-06 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow new reactions, mentions and job alerts. You can filter by the same tabs LinkedIn shows: all, jobs, my posts and mentions. It loads more items until it reaches the count you ask for. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns filter, notifications.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_notifications
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_notifications

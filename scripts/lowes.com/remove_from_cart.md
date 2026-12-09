@@ -1,11 +1,15 @@
 # Remove Lowe's product from cart
 
-Automatically remove Lowe's product from cart on lowes.com. Remove a product from the Lowes.com cart of this browser by its product id (the item id, as returned by List Lowe's cart items), whatever its quantity and on every line it sits on, and return what is left in the cart: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars, plus the item count and the subtotal. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove Lowe's product from cart on lowes.com. Remove a product from the Lowe's cart, and get what is left with the subtotal in US dollars.
 
 - Site: lowes.com
 - Address: `reduck/lowes.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id from List Lowe's cart items. It removes the product from the cart of this browser, on every line and whatever the quantity. If the product is not in the cart, nothing changes and the answer says so. No account is needed.
 
 ## Run it
 

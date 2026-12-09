@@ -1,11 +1,15 @@
 # Remove/suspend a Linear workspace member
 
-Remove a member's access to a Linear workspace, identified by email. A pending invite is revoked and an active member is suspended, since Linear has no hard delete; a member who is already suspended is reported as such, and activate_user undoes a suspension. Defaults to the currently active workspace; pass workspaceUrl to target another. Requires being signed in to Linear.
+Remove a member's access to a Linear workspace by email.
 
 - Site: linear.app
 - Address: `reduck/linear.app/delete_user`
-- Updated: 2026-11-12 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it when someone leaves your team. It revokes a pending invite or suspends an active member, because Linear cannot delete members. A member who is already suspended is reported as such, and the activate_user script undoes a suspension. It acts on the active workspace unless you give another one. It needs a browser signed in to Linear.
 
 ## Run it
 
@@ -44,7 +48,7 @@ It returns email, action, status, username, workspaceUrl.
 
 ### Do I need to be logged in to linear.app?
 
-Yes. It acts as you on linear.app: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linear.app cookies saved by the Reduck extension.
+Yes. It acts as you on linear.app: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linear.app.
 
 ### Does it change anything on linear.app, or only read data?
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/linear.app/delete_user, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linear.app/delete_user

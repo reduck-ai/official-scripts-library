@@ -1,11 +1,15 @@
 # Get events from a Luma calendar
 
-Automatically get events from a Luma calendar on luma.com. List the past or future events published under a Luma calendar (e.g. "AITinkerers"), one page at a time: pass next_cursor back as cursor while has_more is true. A calendar with no events in that period returns an empty list; a handle that is not a Luma calendar fails with an error.
+Automatically get events from a Luma calendar on luma.com. List the past or future events of a Luma calendar, one page at a time.
 
 - Site: luma.com
 - Address: `reduck/luma.com/get_calendar_events`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the events of an organizer or a community. Give it the calendar's handle and choose past or future events. A calendar with no events in that period returns an empty list. A handle that is not a Luma calendar fails with an error. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/luma.com/get_calendar_events, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/luma.com/get_calendar_events

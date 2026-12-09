@@ -1,11 +1,15 @@
 # LinkedIn — List scheduled posts
 
-Automatically list scheduled posts on linkedin.com. List the logged-in member's queued LinkedIn scheduled posts (text + scheduled date/time) from the Scheduled posts management panel. This is the only place these posts exist before they publish — get_post/get_feed_posts can't see them.
+Automatically list scheduled posts on linkedin.com. Get your scheduled LinkedIn posts, with their text and publication date and time.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_scheduled_posts`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check what you will publish next. Scheduled posts are visible only in this panel until they go live, so other post scripts cannot see them. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns count, posts.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_scheduled_pos
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_scheduled_posts

@@ -1,11 +1,15 @@
 # Forward Gmail thread
 
-Automatically forward Gmail thread on mail.google.com. Forward an entire Gmail thread to one recipient, with an optional note placed above the forwarded content. Takes the hex threadId that search_emails returns and forwards the whole conversation inline rather than a single message. Returns forwarded, threadId and to once Gmail has accepted the send. A thread id Gmail cannot open is refused with nothing sent, and so is a conversation that still has a scheduled reply pending (Gmail hides its Forward control then). Forwarding a conversation that sits in the Bin works, but Gmail then keeps the sent copy out of the Sent folder.
+Automatically forward Gmail thread on mail.google.com. Forward a whole Gmail conversation to one recipient, with an optional note on top.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/forward_email`
-- Updated: 2026-11-19 (v26)
+- Updated: 2026-12-01 (v26)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the thread id from search_emails. It sends the full conversation as you, not only one message. A thread that Gmail cannot open is refused and nothing is sent, and so is a conversation with a scheduled reply still pending. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns to, threadId, forwarded.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/forward_email,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/forward_email

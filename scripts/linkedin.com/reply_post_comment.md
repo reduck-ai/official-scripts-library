@@ -1,11 +1,15 @@
 # Reply to LinkedIn comment
 
-Automatically reply to LinkedIn comment on linkedin.com. Reply to a specific comment on a LinkedIn post, by the post URL plus the comment's urn (from get_post_comments or comment_post). Posts a real public reply under the logged-in account. The whole comment thread is paged through to reach the target, so a comment far down a long list is still found; replies that LinkedIn keeps hidden behind a "see previous replies" link are not expanded. The reply box auto-@mentions the comment author, and your text is added after that mention. Returns replied, plus the new reply's urn.
+Automatically reply to LinkedIn comment on linkedin.com. Reply to a specific comment on a LinkedIn post.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/reply_post_comment`
-- Updated: 2026-10-22 (v15)
+- Updated: 2026-12-01 (v15)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post link and the comment's id, from the get_post_comments or comment_post script. It finds the comment even far down a long list, but it does not open replies that LinkedIn hides behind a "see previous replies" link. The reply starts with a mention of the comment author, then your text. It posts a public reply as you and returns the new reply's id. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns reply, postUrl, replied, replyUrn, commentUrn, account_used, already_
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/reply_post_commen
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/reply_post_comment

@@ -1,11 +1,15 @@
 # Follow LinkedIn profile
 
-Automatically follow LinkedIn profile on linkedin.com. Follow a LinkedIn member by profile URL. Works whether Follow is the profile's main button or sits inside the overflow menu, and whatever language the account's interface is set to. Safe to repeat: it returns already_following if you already follow them, and no_follow_cta when the profile offers no Follow option. Also returns the member id it acted on and confirms the resulting state on the page.
+Automatically follow LinkedIn profile on linkedin.com. Follow a LinkedIn member from their profile link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/follow`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+It follows the member as you, in any interface language. It tells you if you already follow them, or if the profile has no Follow option, so a second run changes nothing. It confirms the result on the page. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns name, status, memberId, publicId, profileUrl, verifiedOnPage.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/follow, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/follow

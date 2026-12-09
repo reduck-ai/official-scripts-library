@@ -1,11 +1,15 @@
 # Repost LinkedIn post
 
-Automatically repost LinkedIn post on linkedin.com. Instantly repost a LinkedIn post to your feed by its permalink (no added thoughts). Posts a real repost under the logged-in account. Adding your own commentary via "Repost with your thoughts" isn't supported — this only does the instant repost. If you'd already reposted the post, no duplicate is created and the result reflects that instead. To undo, delete the repost from your own activity (control menu > Delete repost).
+Automatically repost LinkedIn post on linkedin.com. Repost a LinkedIn post to your feed, with no added text.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/repost`
-- Updated: 2026-10-22 (v16)
+- Updated: 2026-12-01 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post link. It posts a real repost as you. It cannot add your own text to the repost. If you already reposted the post, it does not make a second one and it tells you so. To undo it, delete the repost from your own activity. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns url, urn, postUrl, reposted, account_used, alreadyReposted, verified_
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/repost, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/repost

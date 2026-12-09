@@ -1,11 +1,15 @@
 # Get LinkedIn newsletter edition
 
-Automatically get LinkedIn newsletter edition on linkedin.com. Fetch a single LinkedIn newsletter edition (article) by its permalink. Returns the newsletter it belongs to, the author, publish date, cover image, the full body converted to Markdown, and engagement stats (reactions, comments, reposts). Use get_edition_reactors for who reacted and get_edition_comments for the comment thread.
+Automatically get LinkedIn newsletter edition on linkedin.com. Read one LinkedIn newsletter edition in full, with its author, date and engagement counts.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_newsletter_edition`
-- Updated: 2026-10-20 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the link of a newsletter article. You get the newsletter name, the author, the publish date, the cover image, the full text as Markdown, and the counts of reactions, comments and reposts. To see who reacted or what people commented, use get_edition_reactors and get_edition_comments. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns url, stats, title, author, articleUrn, newsletter, publishedAt, cover
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_newsletter_ed
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_newsletter_edition

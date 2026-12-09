@@ -1,11 +1,15 @@
 # Comment on LinkedIn post
 
-Automatically comment on LinkedIn post on linkedin.com. Post a top-level comment on a LinkedIn post by its permalink. Posts a real public comment under the logged-in account. Only comments on the main post, not a reply thread. Returns the new comment's permalink so you can reply to it afterward.
+Automatically comment on LinkedIn post on linkedin.com. Post a comment on a LinkedIn post from its link.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/comment_post`
-- Updated: 2026-10-22 (v14)
+- Updated: 2026-12-01 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+It posts a real public comment as you on the main post, not as a reply in a thread. You get the link of the new comment, so you can reply to it later. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns posted, comment, postUrl, commentUrn, account_used, already_present, 
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/comment_post, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/comment_post

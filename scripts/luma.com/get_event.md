@@ -1,11 +1,15 @@
 # Get Luma event details
 
-Automatically get Luma event details on luma.com. Get the full public details of a Luma event by its slug: description, categories, hosts (with social handles), venue, guest/ticket counts and the registration questions. An unknown slug, or the slug of a Luma page that is not an event (a city or a calendar), fails with an error that says so.
+Automatically get Luma event details on luma.com. Get the public details of a Luma event: description, hosts, venue, guest counts and registration questions.
 
 - Site: luma.com
 - Address: `reduck/luma.com/get_event`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the event's slug. You also get the categories, the hosts' social handles and the ticket counts. A slug that is not an event, such as a city or a calendar page, gives an error that says so. No account is needed.
 
 ## Run it
 
@@ -82,6 +86,6 @@ Ask an AI agent connected to Reduck to run reduck/luma.com/get_event, or run it 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/luma.com/get_event

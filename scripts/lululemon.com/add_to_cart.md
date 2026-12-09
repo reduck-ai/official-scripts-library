@@ -1,11 +1,15 @@
 # Add to lululemon cart
 
-Automatically add to lululemon cart on lululemon.com. Add one colour and size of a shop.lululemon.com product to the bag.
+Automatically add to lululemon cart on lululemon.com. Add one colour and size of a lululemon product to the bag.
 
 - Site: lululemon.com
 - Address: `reduck/lululemon.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill the bag before you check out yourself. It adds the product to the bag of this browser. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # LinkedIn — ignore a received invitation
 
-Automatically ignore a received invitation on linkedin.com. Ignore (decline) a pending received invitation on LinkedIn, identified by the inviter's display name (person or page). Loads the whole received list (it lazy-loads ~10 at a time) before matching. Guards against homonyms - two or more pending matches throw rather than guess - and returns the status plus the matched name (recipientResolved). Not easily reversible.
+Automatically ignore a received invitation on linkedin.com. Ignore a pending LinkedIn invitation you received, by the name of the person or page who sent it.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/ignore_invitation`
-- Updated: 2026-10-26 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up your received invitations. It declines the invitation as you. If two or more pending invitations match the name, it stops and does not guess. It is not easy to undo. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns name, status, recipientResolved.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/ignore_invitation
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/ignore_invitation

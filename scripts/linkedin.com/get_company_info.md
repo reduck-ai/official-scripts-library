@@ -1,11 +1,15 @@
 # Get LinkedIn company info
 
-Automatically get LinkedIn company info on linkedin.com. Get a LinkedIn company's full profile from its URL or bare slug. employeeCount is LinkedIn members associated with the page, not declared size, and can wildly exceed employeeCountRange; use employeeCountRange for self-declared size. websiteUrl is verbatim and can be a linkedin.com self-link. Returns companyId, universalName, name, tagline, description, websiteUrl, industries, specialities, employeeCount, employeeCountRange, followerCount, foundedYear, phone, headquarters, locations, and logoUrl.
+Automatically get LinkedIn company info on linkedin.com. Get a LinkedIn company page: description, website, industry, size, followers, headquarters and locations.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_company_info`
-- Updated: 2026-10-29 (v22)
+- Updated: 2026-11-30 (v22)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the company's link or name in its URL. The company id it returns is what the search_people script takes to find its employees. For the real size, use the declared size range: the member count includes everyone who lists the company. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -68,7 +72,7 @@ It returns name, phone, logoUrl, tagline, companyId, locations, industries, webs
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -80,6 +84,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_company_info,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_company_info

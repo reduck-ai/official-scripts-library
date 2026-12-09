@@ -1,11 +1,15 @@
 # List my Luma events (upcoming or past)
 
-Automatically list my Luma events (upcoming or past) on luma.com. List the events on the signed-in Luma account's own Events page: the upcoming ones, or the past ones, one page at a time. Each event says whether you are a guest, a host or a manager, your registration status (e.g. approved, pending), when and where it is, who hosts it, its guest count, and whether its guest list is visible. When has_more is true, pass next_cursor as cursor to get the next page.
+Automatically list my Luma events (upcoming or past) on luma.com. Get the upcoming or past events on your own Luma Events page, one page at a time.
 
 - Site: luma.com
 - Address: `reduck/luma.com/list_my_events`
-- Updated: 2026-10-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review the events you go to, host or manage. For each event you get your role, your registration status, when and where it is, who hosts it, its guest count and whether its guest list is visible. Long lists come in pages: pass the cursor of one page to get the next. It needs a browser signed in to Luma.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns events, period, account, has_more, next_cursor.
 
 ### Do I need to be logged in to luma.com?
 
-Yes. It acts as you on luma.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the luma.com cookies saved by the Reduck extension.
+Yes. It acts as you on luma.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for luma.com.
 
 ### Does it change anything on luma.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/luma.com/list_my_events, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/luma.com/list_my_events

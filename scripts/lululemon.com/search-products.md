@@ -1,11 +1,15 @@
 # Search lululemon products
 
-Automatically search lululemon products on lululemon.com. Search shop.lululemon.com by keyword.
+Automatically search lululemon products on lululemon.com. Search the lululemon online shop by keyword and get the matching products.
 
 - Site: lululemon.com
 - Address: `reduck/lululemon.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find lululemon products without opening the site. It searches shop.lululemon.com. No account is needed.
 
 ## Run it
 

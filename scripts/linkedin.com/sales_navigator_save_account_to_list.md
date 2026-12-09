@@ -1,11 +1,15 @@
 # Sales Navigator – Save account(s) to list
 
-Automatically save account(s) to list on linkedin.com. Saves one or more LinkedIn Sales Navigator company accounts into a manual account list. Takes account ids (from sales_navigator_search_accounts / sales_navigator_get_account) and a list id (from sales_navigator_list_account_lists), and reports per-account whether it was saved or already present. Mirrors sales_navigator_save_lead_to_list; this changes your account and needs a Sales Navigator seat.
+Automatically save account(s) to list on linkedin.com. Save one or more company accounts to a LinkedIn Sales Navigator list.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_save_account_to_list`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build target account lists. Give it the account ids from the Sales Navigator search scripts and a list id. It saves them as you and tells you, for each account, if it was saved or was already in the list. It needs a browser signed in to LinkedIn with a Sales Navigator seat.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns listId, results, listName, requested, httpStatus, entityCountAfter, e
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_s
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_save_account_to_list

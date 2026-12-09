@@ -1,11 +1,15 @@
 # List Gmail labels / folders
 
-Automatically list Gmail labels / folders on mail.google.com. List the Gmail labels and system folders visible to the account, with their unread counts where Gmail shows one. Distinguishes system folders (Inbox, Sent, Drafts, Spam, Bin...) from user-created labels.
+Automatically list Gmail labels / folders on mail.google.com. List your Gmail labels and folders, with their unread counts.
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/list_folders`
-- Updated: 2026-10-28 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see how a mailbox is organized before you search or sort mail. It shows which are Gmail's own folders, such as Inbox, Sent or Spam, and which are labels that you made. It needs a browser signed in to Gmail.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns count, folders.
 
 ### Do I need to be logged in to mail.google.com?
 
-Yes. It acts as you on mail.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the mail.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on mail.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for mail.google.com.
 
 ### Does it change anything on mail.google.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/mail.google.com/list_folders, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/mail.google.com/list_folders

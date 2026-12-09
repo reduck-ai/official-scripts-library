@@ -1,11 +1,15 @@
 # Sales Navigator: get lead
 
-Automatically get lead on linkedin.com. Fetch a full LinkedIn Sales Navigator lead profile by its lead id (from search_people). Requires a Sales Navigator seat; contactInfo is empty unless the lead is unlocked for the seat. Returns fullName, headline, summary, degree, location, classic LinkedIn profile URL, full position history (title, company, companyUrn, description, dates), saved-list status, and contact info when unlocked.
+Automatically get lead on linkedin.com. Get a full LinkedIn Sales Navigator lead profile: headline, summary, location, position history and saved-list status.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_get_lead`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to research a prospect before you reach out. Give the lead id from the search_people script. Contact info shows only when the lead is unlocked for your seat. It needs a Sales Navigator seat and a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -62,7 +66,7 @@ It returns degree, leadId, summary, fullName, headline, lastName, location, unlo
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_g
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_get_lead

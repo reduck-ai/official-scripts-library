@@ -1,11 +1,15 @@
 # Sales Navigator – Save lead(s) to list
 
-Automatically save lead(s) to list on linkedin.com. Saves one or more LinkedIn Sales Navigator leads into one or more manual lead lists. Takes salesProfile urns (from search_people / get_lead_list / sales_navigator_get_lead) and list ids (from list_lead_lists), and returns a per-(lead, list) result that reports when the lead was already in that list rather than saving it again. Leads can only be saved to manual lists you own (not system or auto lists); this changes your account and needs a Sales Navigator seat.
+Automatically save lead(s) to list on linkedin.com. Save one or more leads to one or more LinkedIn Sales Navigator lead lists.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/sales_navigator_save_lead_to_list`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the lead ids, from scripts such as search_people or get_lead_list, and the list ids from list_lead_lists. It returns a result for each lead and list, and tells you when a lead was already in a list. It can only save to manual lists that you own. It changes your account. It needs a Sales Navigator seat and a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns results, requested.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/sales_navigator_s
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/sales_navigator_save_lead_to_list

@@ -1,11 +1,15 @@
 # Get LinkedIn profile photo
 
-Automatically get LinkedIn profile photo on linkedin.com. Get a LinkedIn profile's avatar (profile photo) image link by publicId. Returns profileUrl, name, photoUrl (a signed image link: keep its query string, which is required to fetch the image), photoAlt, and hasPhoto (false when the profile shows only the default ghost avatar). Accepts a vanity slug, the obfuscated member token, or a full profile URL. Complements get_profile, which returns everything except the photo. Until 19 Oct 2026 a publicIds list was accepted; a call still sending it fails with a message saying to send one publicId per call.
+Automatically get LinkedIn profile photo on linkedin.com. Get the link to a LinkedIn member's profile photo.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_profile_photo`
-- Updated: 2026-11-12 (v16)
+- Updated: 2026-11-30 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a profile link or public id. It also says if the profile has no photo and shows only LinkedIn's default avatar. Use it with the get_profile script, which returns everything except the photo. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns name, hasPhoto, photoAlt, photoUrl, profileUrl.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_profile_photo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile_photo

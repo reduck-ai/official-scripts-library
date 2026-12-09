@@ -1,11 +1,15 @@
 # Get LinkedIn InMail credit balance
 
-Automatically get LinkedIn InMail credit balance on linkedin.com. Read the account's remaining InMail credits from the LinkedIn Premium / Sales Navigator subscription page. Returns creditsRemaining plus creditsTotal and a reset date where LinkedIn shows them, and says which surface the figure came from.
+Automatically get LinkedIn InMail credit balance on linkedin.com. See how many LinkedIn InMail credits you have left.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_inmail_balance`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before you send InMails. It reads your Premium or Sales Navigator subscription page. You also get the total credits and the reset date when LinkedIn shows them. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns note, canInmail, profileUrl, creditsRemaining.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_inmail_balanc
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_inmail_balance

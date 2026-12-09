@@ -1,11 +1,15 @@
 # LinkedIn — accept a received invitation
 
-Automatically accept a received invitation on linkedin.com. Accept a pending received LinkedIn invitation, by its invitation id from get_received_invitations (preferred) or by the inviter's display name. A name that matches two invitations throws rather than guess, and a name that is only in "Suggestions for you" gets a clear error (there is nothing to accept). dryRun finds and checks the invitation without accepting it. Returns the status and the matched card text so you can confirm the right one was accepted.
+Automatically accept a received invitation on linkedin.com. Accept a LinkedIn invitation you received.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/accept_invitation`
-- Updated: 2026-11-02 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the invitation id from the get_received_invitations script, or the person's name. If a name matches two invitations, it stops instead of guessing. You can first do a test run that finds the invitation without accepting it. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns name, status, invitationUrn, recipientResolved.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/accept_invitation
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/accept_invitation

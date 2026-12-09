@@ -1,11 +1,15 @@
 # Remove LinkedIn connection
 
-Automatically remove LinkedIn connection on linkedin.com. Permanently remove an existing 1st-degree LinkedIn connection by profile URL. This ends a real connection, not a pending invite (use `withdraw` to cancel one of those instead). The other person is not notified, but reconnecting afterward means sending a brand-new invitation and having them accept it again. Safe to repeat: it returns not_connected if the profile isn't currently a 1st-degree connection, instead of guessing.
+Automatically remove LinkedIn connection on linkedin.com. Remove a 1st-degree LinkedIn connection.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/remove_connection`
-- Updated: 2026-11-03 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the person's profile link. It removes the connection as you, and the person is not told. To connect again, you must send a new invitation and they must accept it. To cancel a pending invitation, use the withdraw script. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns name, status, publicId, profileUrl.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/remove_connection
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/remove_connection

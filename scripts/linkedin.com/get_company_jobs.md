@@ -1,11 +1,15 @@
 # Get LinkedIn company jobs
 
-Automatically get LinkedIn company jobs on linkedin.com. Get a LinkedIn company's open job postings by numeric company id (from linkedin.com/get_company_info or search_companies), worldwide unless a geoId is given, with an optional keyword filter, 25 per page. Returns the total, the company name LinkedIn filtered on, and the jobs in the same shape as linkedin.com/search_jobs (id, title, location, the line under it, when it was listed, reposted, promoted, Easy Apply). companyName is null when LinkedIn does not list the company in its filter, which is what an id it does not know gives; a known company with no openings returns total 0. For other filters, use search_jobs with companyIds. Fails with a clear message when the browser is not signed in or LinkedIn limits the account.
+Automatically get LinkedIn company jobs on linkedin.com. Get the open job postings of a LinkedIn company, 25 per page, with an optional keyword and location.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_company_jobs`
-- Updated: 2026-10-29 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the hiring of a company, for sales or job research. Give the company's numeric id, from the get_company_info or search_companies scripts. You get the total and each job's title, location, date listed and Easy Apply status. For more filters, use the search_jobs script. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns jobs, page, total, companyId, companyName.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_company_jobs,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_company_jobs

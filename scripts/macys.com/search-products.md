@@ -1,11 +1,15 @@
 # Search Macy's products
 
-Automatically search Macy's products on macys.com. Search Macys.com by free-text query, one page at a time: total results and pages, has_next_page, and for each product its id, name, brand, link, price and regular price in US dollars, the price text and deal label Macy's shows, rating, review count and image. A page past the last returns an empty list. Pass a product id or link to Get Macy's product.
+Automatically search Macy's products on macys.com. Search Macy's products by text and get names, brands, prices in US dollars, deals and ratings.
 
 - Site: macys.com
 - Address: `reduck/macys.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products or compare prices on Macys.com. You get one page of results at a time, with the total number of results and pages. Each product has its price, regular price, the deal label Macy's shows, rating and review count. For the details of one product, use the Get Macy's product script. No account is needed.
 
 ## Run it
 
@@ -33,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/macys.com/search-products
 
 ### What does "Search Macy's products" do?
 
-Search Macys.com by free-text query, one page at a time: total results and pages, has_next_page, and for each product its id, name, brand, link, price and regular price in US dollars, the price text and deal label Macy's shows, rating, review count and image. A page past the last returns an empty list. Pass a product id or link to Get Macy's product.
+Search Macys.com by free-text query, one page at a time: total results and pages, has_next_page, and for each product its id, name, brand, link, price and regular price in US dollars, the price text and deal label Macy's shows, rating, review count and every picture of its card. A page past the last returns an empty list. Pass a product id or link to Get Macy's product. On a cloud browser, run it in us-east-1: Macy's refuses the other regions.
 
 ### How do I automatically search Macy's products on macys.com?
 

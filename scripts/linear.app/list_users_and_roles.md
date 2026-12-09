@@ -1,11 +1,15 @@
 # List Linear workspace members and roles
 
-Automatically list Linear workspace members and roles on linear.app. List the workspace's members (name, username, email, role/status, teams, joined, last seen) from the Members settings page, including pending invites, suspended accounts, and app installs. Defaults to the currently active workspace; pass workspaceUrl to target another. Requires login.
+Automatically list Linear workspace members and roles on linear.app. Get the members of your Linear workspace with their role, teams, email and when they were last seen.
 
 - Site: linear.app
 - Address: `reduck/linear.app/list_users_and_roles`
-- Updated: 2026-11-12 (v25)
+- Updated: 2026-11-30 (v25)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to audit who has access to the workspace. It includes pending invites, suspended accounts and app installs. It reads the active workspace unless you give another workspace link. It needs a browser signed in to Linear.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns members, workspaceUrl.
 
 ### Do I need to be logged in to linear.app?
 
-Yes. It acts as you on linear.app: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linear.app cookies saved by the Reduck extension.
+Yes. It acts as you on linear.app: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linear.app.
 
 ### Does it change anything on linear.app, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/linear.app/list_users_and_role
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linear.app/list_users_and_roles

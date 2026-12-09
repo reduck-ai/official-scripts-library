@@ -1,11 +1,15 @@
 # Get LinkedIn profile viewers
 
-Automatically get LinkedIn profile viewers on linkedin.com. List who viewed your LinkedIn profile: the total for the period LinkedIn shows, and each viewer it shows in detail (name, headline, profile link and when they viewed, or a teaser for a hidden viewer). A free account sees only a few viewers in detail; complete is false when LinkedIn holds more than returned.
+Automatically get LinkedIn profile viewers on linkedin.com. See who viewed your LinkedIn profile, with the total for the period and the details LinkedIn shows for each viewer.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_profile_viewers`
-- Updated: 2026-11-10 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow up with people who looked at your profile. For each viewer you get the name, headline, profile link and when they viewed, or a short teaser for a hidden viewer. A free account sees only a few viewers in detail, and the answer tells you when LinkedIn holds more. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns total, viewers, complete, shownCount, privateModeCount.
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_profile_viewe
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile_viewers

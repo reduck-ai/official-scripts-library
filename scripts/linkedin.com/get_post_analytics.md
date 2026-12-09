@@ -1,11 +1,15 @@
 # Get LinkedIn post analytics
 
-Automatically get LinkedIn post analytics on linkedin.com. Read a LinkedIn post's own analytics from the post-summary page: impressions, members reached, profile viewers, followers gained, the engagement breakdown (reactions, comments, reposts, saves, sends, and link visits), and the default top-demographics bucket per category. Analytics exist only for posts the signed-in member authored, so the post must be your own — it throws otherwise. Pairs with get_profile_posts: pass the urn it returns. Older or low-reach posts legitimately lack some metrics (membersReached null) and demographics (topDemographics []). Use get_post for public counts on any post.
+Automatically get LinkedIn post analytics on linkedin.com. Get the analytics of one of your LinkedIn posts: impressions, members reached, engagement and top demographics.
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_post_analytics`
-- Updated: 2026-11-11 (v17)
+- Updated: 2026-11-30 (v17)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to measure how your posts perform. It works only on posts you wrote, and fails on other posts. Pass the post id that the get_profile_posts script returns. Older or small posts can lack some numbers. It needs a browser signed in to LinkedIn.
 
 ## Run it
 
@@ -61,7 +65,7 @@ It returns urn, saves, sends, reposts, comments, reactions, linkVisits, impressi
 
 ### Do I need to be logged in to linkedin.com?
 
-Yes. It acts as you on linkedin.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the linkedin.com cookies saved by the Reduck extension.
+Yes. It acts as you on linkedin.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for linkedin.com.
 
 ### Does it change anything on linkedin.com, or only read data?
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/linkedin.com/get_post_analytic
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/linkedin.com/get_post_analytics

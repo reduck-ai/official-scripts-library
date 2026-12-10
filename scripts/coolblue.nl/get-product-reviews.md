@@ -4,7 +4,7 @@ Automatically get Coolblue product reviews on coolblue.nl. Get the customer revi
 
 - Site: coolblue.nl
 - Address: `reduck/coolblue.nl/get-product-reviews`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-09 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

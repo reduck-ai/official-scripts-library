@@ -4,7 +4,7 @@ Automatically get Apple Store product on apple.com. Get one Apple Store (US) pro
 
 - Site: apple.com
 - Address: `reduck/apple.com/get-product`
-- Updated: 2026-12-07 (v7)
+- Updated: 2026-12-09 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `price` (number | null, required): Current price in currency. On a configuration page, the price of the configuration asked for, else the lowest price the page shows.
-- `images` (array, required): Every image of the product's gallery, main image first.
+- `images` (array, required): The product's pictures as the page shows them, main image first. On a configuration page whose link or part number chooses a color, only the pictures of that color: the picture of the configuration, then the page's gallery for that color. On a configuration page with no color chosen, the page's gallery, which shows every color.
 - `rating` (null, required): Always null: the Apple Store shows no customer ratings.
 - `country` (string, required): The store read: us, fr or de.
 - `currency` (string | null, required): ISO 4217 code, for example USD or EUR.
@@ -44,10 +44,11 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/get-product
 - `color` (string | null, optional)
 - `badges` (array, optional): The labels next to the product, for example New.
 - `seller` (string, optional): Always Apple.
+- `delivery` (string | null, optional): The page's first delivery line, in its words, for example Free shipping. Null when the page shows none, as on a product page before the buyer gives a location.
 - `available` (boolean | null, optional): True when the product page lets you add the product to the bag; null on a configuration page.
 - `exclusive` (string | null, optional): The label of a product sold only by Apple, as the store writes it; null otherwise.
 - `financing` (object | null, optional): The monthly payment offer the product page shows; null when it shows none.
-- `image_url` (string | null, optional): The product's main image.
+- `image_url` (string | null, optional): The product's main image: the first of images.
 - `breadcrumb` (array, optional): The store's categories above the product, from the top.
 - `list_price` (number | null, optional): Price before a discount, when the page shows one.
 - `description` (string | null, optional): The store's short description of the product.
@@ -55,7 +56,8 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/get-product
 - `return_days` (integer | null, optional): Days the buyer has to return the product.
 - `free_returns` (boolean | null, optional)
 - `compatibility` (array, optional): The devices the store says the accessory works with.
-- `shipping_cost` (number | null, optional): Delivery cost in currency; 0 for free delivery.
+- `shipping_cost` (number | null, optional): The same value as shipping_price, under the name earlier versions used.
+- `shipping_price` (number | null, optional): What delivery adds to price, in currency, as the page's offer gives it: 0 when delivery is free. Null when the page gives no delivery price.
 - `offer_availability` (string | null, optional): The availability code of the page's offer data (schema.org), for example InStock.
 
 ## FAQ
@@ -78,7 +80,7 @@ Required: product. Optional: country.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, badges, images, rating, seller, country, currency, sections, variants, available, condition, exclusive, financing, image_url, page_type, breadcrumb, list_price, description, refurbished, return_days, availability, free_returns, review_count, compatibility, shipping_cost, offer_availability.
+It returns id, url, name, brand, color, price, badges, images, rating, seller, country, currency, delivery, sections, variants, available, condition, exclusive, financing, image_url, page_type, breadcrumb, list_price, description, refurbished, return_days, availability, free_returns, review_count, compatibility, shipping_cost, shipping_price, offer_availability.
 
 ### Do I need to be logged in to apple.com?
 

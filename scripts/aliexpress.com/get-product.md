@@ -4,7 +4,7 @@ Automatically get AliExpress product on aliexpress.com. Get the details of one A
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/get-product`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-09 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,30 +22,41 @@ npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product
 ## Input
 
 - `product` (string, required): AliExpress product id (the id of Search AliExpress products, e.g. 1005006609803679) or the link of a product page (https://www.aliexpress.com/item/<id>.html, any country site).
+- `sku_id` (string, optional): The variant to open, by the sku_id of one of the product's variants (from a run without it). The price, availability, shipping and delivery are then those of this variant. A sold-out variant comes back with available false and its stock line ("Ausverkauft"), and no shipping or delivery, as the page shows none for it. Omit it to get the variant the page selects.
 
 ## Output
 
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required): Price of the variant the page selects.
+- `price` (number | null, required): Price of the selected variant: the one the page selects (often its cheapest, which can be another option than the one you want), or sku_id. variants gives the price of each one.
 - `currency` (string | null, required)
 - `variants` (array, required)
-- `available` (boolean, required): True when the product has stock and can be bought.
+- `available` (boolean, required): True when the product has stock and can be bought. With sku_id: when that variant can be bought.
 - `productId` (string, required): The product id AliExpress opened. It can differ from the requested one: the US-site ids (3256...) open the same product under its global id (1005...).
+- `badges` (array, optional): The badges under the rating, such as the brand badge "Marke+". The page draws most of them as an image only: then text is null.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (object, optional)
-- `sku_id` (string | null, optional): The variant the page selects; Add AliExpress product to cart adds it when no sku_id is given.
+- `sku_id` (string | null, optional): The selected variant; Add AliExpress product to cart adds it when no sku_id is given.
+- `coupons` (array, optional): The coupons and conditional discounts the page shows under the price, each in its words, e.g. "15,00€ Rabatt auf 139,00€". They are not taken off price.
+- `returns` (string | null, optional): The returns line, e.g. "Rückgabe bis 90 Tage kostenlos". Null when the page shows none.
+- `delivery` (string | null, optional): The delivery date line of that option, in the page's words, e.g. "Zustellung: Um Dez 18 - 26".
+- `tax_note` (string | null, optional): The line under the price about VAT and import duties, e.g. "Preis inkl. MwSt. | Zölle werden an der Kasse berechnet". Null when the page shows none.
+- `condition` (string | null, optional): Null: AliExpress product pages show no condition.
 - `sold_text` (string | null, optional)
 - `price_text` (string | null, optional)
 - `category_id` (string | null, optional)
+- `availability` (string | null, optional): The stock line of the selected variant ("Nur 2 übrig", "999 verfügbar", "Ausverkauft"), else the delivery line.
 - `review_count` (integer | null, optional)
+- `payment_offer` (string | null, optional): The payment offer line under the price, e.g. "Genießen Sie bis zu 33 € Rabatt beim Checkout mit Klarna".
+- `shipping_text` (string | null, optional): The shipping line of the selected delivery option, in the page's words, e.g. "Standard: Kostenloser Versand" or "Standard: 5,47€".
+- `shipping_price` (number | null, optional): What delivery of the selected variant adds to price, in currency: 0 when the page says shipping is free. Null when the page shows no amount in that currency, or no delivery (a sold-out sku_id).
 
 ## FAQ
 
 ### What does "Get AliExpress product" do?
 
-Fetch one AliExpress product from its id or its product page link (as returned by Search AliExpress products). Returns the title, the price and currency of the variant the page selects, availability, rating, review count, sold-count text, images, category, the seller (store name, store id, seller id, positive feedback rate, country) and every variant with its sku id (the id that Add AliExpress product to cart takes), options, price, stock and whether it can be bought. Prices and texts follow the AliExpress site and currency of the browser. An unknown product, or a product AliExpress does not sell in the browser's region, fails with an error that says so; a link that is not a product page fails too.
+Fetch one AliExpress product from its id or its product page link (as returned by Search AliExpress products), optionally on one variant (sku_id). Returns the title; the price and currency of the selected variant (the one the page selects, often its cheapest, or the sku_id asked; variants gives each variant's price); its shipping cost and shipping line, its delivery line, the returns line and the tax line under the price, store coupons and payment offers in the page's words (never taken off the price); availability, rating, review count, sold-count text, images, category, badges; the seller (store name, store id, seller id, positive feedback rate, followers, country); and every variant with its sku id, options, price, stock line and whether it can be bought. A sold-out variant asked by sku_id comes back with available false, and no shipping or delivery. Prices and texts follow the AliExpress site and currency of the browser. An unknown product, a sku_id the product does not have, a product AliExpress does not sell in the browser's region, or a link that is not a product page fails with an error that says so.
 
 ### How do I automatically get AliExpress product on aliexpress.com?
 
@@ -57,11 +68,11 @@ You do not need one. "Get AliExpress product" drives the real aliexpress.com pag
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: sku_id.
 
 ### What does it return?
 
-It returns url, name, price, images, rating, seller, sku_id, currency, variants, available, productId, sold_text, price_text, category_id, review_count.
+It returns url, name, price, badges, images, rating, seller, sku_id, coupons, returns, currency, delivery, tax_note, variants, available, condition, productId, sold_text, price_text, category_id, availability, review_count, payment_offer, shipping_text, shipping_price.
 
 ### Do I need to be logged in to aliexpress.com?
 

@@ -4,7 +4,7 @@ Automatically search Amazon.co.uk products on amazon.co.uk. Search Amazon.co.uk 
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/search-products`
-- Updated: 2026-12-07 (v9)
+- Updated: 2026-12-10 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -37,14 +37,14 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/search-products
 - `page` (integer, required)
 - `items` (array, required): The results in page order, sponsored ones included.
 - `query` (string, required)
-- `currency` (string, required): ISO 4217 code of the currency of every price in this result, as the store displays it: the store's own (pounds sterling (GBP)) unless the browser prefers another, which Amazon then shows instead.
+- `currency` (string, required): ISO 4217 code of the currency of every price in this result, as the page shows it: GBP, the store's own currency, which the script sets whatever the browser's country.
 - `has_next_page` (boolean, required): True when Amazon offers a next page of results for this search. False on the last page, on a page past the last one, and when nothing matches the query.
 
 ## FAQ
 
 ### What does "Search Amazon.co.uk products" do?
 
-Search Amazon.co.uk by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it (for example "Early Black Friday"), and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in the currency the store displays, returned as currency: pounds sterling unless the browser prefers another. Pinned to a UK postcode.
+Search Amazon.co.uk by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it (for example "Early Black Friday"), and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in pounds (GBP), as a UK shopper sees them, whatever the country of the browser: the script sets the store's currency and a UK postcode.
 
 ### How do I automatically search Amazon.co.uk products on amazon.co.uk?
 

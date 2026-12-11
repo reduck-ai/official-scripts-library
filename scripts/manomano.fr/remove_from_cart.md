@@ -1,11 +1,15 @@
 # Remove ManoMano product from cart
 
-Automatically remove ManoMano product from cart on manomano.fr. Remove a product from the ManoMano.fr cart of this browser by its product id, whatever its quantity, and return what is left in the cart: each line with its product id, name, the seller that ships it, quantity, unit price and line price in euros, plus the item count and the total of the products. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove ManoMano product from cart on manomano.fr. Remove a product from your ManoMano.fr cart, whatever its quantity, and get what is left.
 
 - Site: manomano.fr
 - Address: `reduck/manomano.fr/remove_from_cart`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id. For each line left you get the name, the seller, the quantity and the prices in euros, with the total. If the product is not in the cart, the cart does not change and the result says so. It removes the product from the cart of this browser. No account is needed.
 
 ## Run it
 

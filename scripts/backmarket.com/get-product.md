@@ -4,7 +4,7 @@ Automatically get a Back Market US product on backmarket.com. Reads one refurbis
 
 - Site: backmarket.com
 - Address: `reduck/backmarket.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-10 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

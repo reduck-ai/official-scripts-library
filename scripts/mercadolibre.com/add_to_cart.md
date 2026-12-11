@@ -1,11 +1,15 @@
 # Add to Mercado Livre cart
 
-Automatically add to Mercado Livre cart on mercadolibre.com. Add 1 to 10 units of a Mercado Livre Brazil (mercadolivre.com.br) listing to your cart, from its listing id or link, and return the cart after the add. Never buys: it uses only the add-to-cart button. A link that is not a product page, or a listing without that stock, is refused with a clear message.
+Automatically add to Mercado Livre cart on mercadolibre.com. Add 1 to 10 units of a Mercado Livre Brazil listing to your cart and get the cart after the add.
 
 - Site: mercadolibre.com
 - Address: `reduck/mercadolibre.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a listing id or link and a quantity. It adds the units to your cart as you and returns the cart. It never buys: it uses only the add-to-cart button. A link that is not a product page, or a listing without enough stock, is refused with a clear message. It needs a browser signed in to Mercado Livre.
 
 ## Run it
 

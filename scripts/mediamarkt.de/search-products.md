@@ -1,11 +1,15 @@
 # Search MediaMarkt products
 
-Automatically search MediaMarkt products on mediamarkt.de. Search MediaMarkt Germany (mediamarkt.de) by free-text query, with the site's sort orders, a price range and the filters of its filter column (brand, category, rating, color and the product's own attributes). Returns one page of 12 products: product id, title, link, brand, barcode number, price and struck-through price in euros, discount, rating, review count, image, delivery status and dates, shipping cost and seller (MediaMarkt or a Marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. MediaMarkt sends some queries (a category word or a brand) to a category, brand or theme page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a theme page without a list. A query with no exact match can still return products the site finds close to it. Paging stops at page 30.
+Automatically search MediaMarkt products on mediamarkt.de. Search MediaMarkt Germany products with the site's filters, and get the price, discount, rating and delivery of each result.
 
 - Site: mediamarkt.de
 - Address: `reduck/mediamarkt.de/search-products`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-07 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get 12 products per page, with the seller of each: MediaMarkt or a marketplace seller. Use it to compare products or follow prices. Prices are in euros. No account is needed.
 
 ## Run it
 
@@ -40,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/mediamarkt.de/search-products
 
 ### What does "Search MediaMarkt products" do?
 
-Search MediaMarkt Germany (mediamarkt.de) by free-text query, with the site's sort orders, a price range and the filters of its filter column (brand, category, rating, color and the product's own attributes). Returns one page of 12 products: product id, title, link, brand, barcode number, price and struck-through price in euros, discount, rating, review count, image, delivery status and dates, shipping cost and seller (MediaMarkt or a Marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. MediaMarkt sends some queries (a category word or a brand) to a category, brand or theme page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a theme page without a list. A query with no exact match can still return products the site finds close to it. Paging stops at page 30.
+Search MediaMarkt Germany (mediamarkt.de) by free-text query, with the site's sort orders, a price range and the filters of its filter column (brand, category, rating, color and the product's own attributes). Returns one page of 12 products: product id, name, link, brand, barcode number, price and struck-through price in euros, discount, rating, review count, image, delivery status and dates, shipping cost and seller (MediaMarkt or a Marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. MediaMarkt sends some queries (a category word or a brand) to a category, brand or theme page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a theme page without a list. A query with no exact match can still return products the site finds close to it. Paging stops at page 30.
 
 ### How do I automatically search MediaMarkt products on mediamarkt.de?
 

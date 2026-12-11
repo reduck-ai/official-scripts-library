@@ -4,7 +4,7 @@ Automatically get Instagram DM messages on instagram.com. Read the messages of o
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_dm_messages`
-- Updated: 2026-12-01 (v18)
+- Updated: 2026-12-10 (v19)
 - Author: Reduck AI (reduck)
 
 ## About

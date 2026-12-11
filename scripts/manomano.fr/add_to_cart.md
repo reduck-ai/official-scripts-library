@@ -1,11 +1,15 @@
 # Add ManoMano product to cart
 
-Automatically add ManoMano product to cart on manomano.fr. Add a ManoMano.fr product to the shopping cart from its product page link, with an optional quantity, and return the cart as the site holds it afterwards: each line with its product id, name, the seller that ships it, quantity, unit price and line price in euros, plus the item count and the total of the products. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product page that does not offer the add button (unavailable) fails with an error; a link that is not a ManoMano product page fails with an error.
+Automatically add ManoMano product to cart on manomano.fr. Add a ManoMano.fr product to your cart and see the cart afterwards, with each seller and price in euros.
 
 - Site: manomano.fr
 - Address: `reduck/manomano.fr/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a ManoMano cart for a later checkout. Give the product page link and a quantity if you need more than one. It works as a guest, and lines already in the cart stay. An unavailable product fails with an error. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

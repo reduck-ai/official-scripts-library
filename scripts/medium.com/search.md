@@ -1,11 +1,15 @@
 # Search Medium articles
 
-Automatically search Medium articles on medium.com. Search Medium for articles by keyword: title, URL, author, publication, tags, claps, read time, and whether the article is locked (member-only). No login required.
+Automatically search Medium articles on medium.com. Search Medium articles by keyword, with author, tags, claps, read time and member-only status.
 
 - Site: medium.com
 - Address: `reduck/medium.com/search`
-- Updated: 2026-11-05 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find articles on a topic. You get each article's title, link, author, publication, tags, claps, read time, and whether it is for members only. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/medium.com/search, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/medium.com/search

@@ -1,11 +1,15 @@
 # Malt login (Google SSO)
 
-Log into Malt with Google sign-in, handling Google's account chooser and consent screen, and land on your Malt dashboard. Returns straight away if this browser is already signed in, and reports the Malt account email. Optionally pass which Google account to use. Stops instead of creating a new Malt account.
+Sign in to Malt with your Google account and get the email of the Malt account.
 
 - Site: malt.com
 - Address: `reduck/malt.com/login_with_google`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Malt scripts. It goes through the Google account chooser and consent screen, and it stops at once if the browser is already signed in. You can say which Google account to use. It does not create a new Malt account. It needs a browser signed in to the Google account that you use for Malt.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/malt.com/login_with_google, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/malt.com/login_with_google

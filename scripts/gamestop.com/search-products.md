@@ -4,7 +4,7 @@ Automatically search GameStop products on gamestop.com. Search GameStop by keywo
 
 - Site: gamestop.com
 - Address: `reduck/gamestop.com/search-products`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-10 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/gamestop.com/search-products
 
 ### What does "Search GameStop products" do?
 
-Search GameStop products by keyword and return one page of results with prices, ratings and availability.
+Search GameStop products by keyword and return one page of 20 results, as the tiles of the search page show them: variant id, product id, name, link, picture, price and the price before a sale in USD, rating and review count, and the release date line a pre-order shows (availability). GameStop's search tiles show no buy button and no stock line, so available is always null: call get-product with an id to learn whether a shopper can buy it and how it is delivered. store_available is the store's own flag from the tile data, which the page does not show. A page past the last one, or a search with no match, returns no items.
 
 ### How do I automatically search GameStop products on gamestop.com?
 

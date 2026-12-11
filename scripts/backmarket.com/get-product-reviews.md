@@ -4,7 +4,7 @@ Automatically get Back Market US product reviews on backmarket.com. Lists the cu
 
 - Site: backmarket.com
 - Address: `reduck/backmarket.com/get-product-reviews`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-10 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

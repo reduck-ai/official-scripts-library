@@ -1,11 +1,15 @@
 # Get Medium article details
 
-Automatically get Medium article details on medium.com. Fetch a Medium article's metadata: title, description, author, publication, published date, tags, read time, and whether it's free to read. No login required.
+Automatically get Medium article details on medium.com. Get a Medium article's title, author, tags, read time and whether it is free to read.
 
 - Site: medium.com
 - Address: `reduck/medium.com/get_article`
-- Updated: 2026-11-05 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check an article before you share or cite it. You also get the description, publication and published date. No account is needed.
 
 ## Run it
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/medium.com/get_article, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/medium.com/get_article

@@ -1,10 +1,10 @@
 # Search PlayStation Direct products
 
-Automatically search PlayStation Direct products on direct.playstation.com. Searches PlayStation Direct (direct.playstation.com, Sony's US store for consoles, accessories, games and merchandise) by free text, with the sort orders of its search page, one page of 20 results at a time. Returns the total number of results and pages, has_next_page, and for each product its code, name, link, picture, price and the regular price before a deal in USD, the deal's badge and dates, stock status, whether it is a pre-order, and its release date. The store has no filters on its search page. A search with no match returns no items.
+Automatically search PlayStation Direct products on direct.playstation.com. Searches PlayStation Direct (direct.playstation.com, Sony's US store for consoles, accessories, games and merchandise) by free text, with the sort orders of its search page, one page of 20 results at a time. Returns the total number of results and pages, has_next_page, and for each product its code, name, link, picture, price and the regular price before a deal in USD, the deal's badge and dates, what the page shows for it (availability: Currently Unavailable, Coming Soon, or the label of its button such as Add to Cart), whether a shopper who is not signed in can add it to the cart (purchasable), whether it is a pre-order, and its release date. stock_status is the store's own code and can disagree with the page. Some searches do not show a result grid: when the search finds one product, the store opens its page, and the script returns that product with what its buy box shows; for some keywords (for example refurbished) the store opens a landing page of its own, and the script returns the products of its tiles with the availability each tile shows. redirect_type and redirect_url then say which page the store opened, and sort is null. The store has no filters on its search page. A search with no match returns no items.
 
 - Site: direct.playstation.com
 - Address: `reduck/direct.playstation.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-10 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,18 +25,20 @@ npx @reduck-ai/cli@latest run --script reduck/direct.playstation.com/search-prod
 
 - `url` (string, required): The search page.
 - `page` (integer, required)
-- `sort` (string, required): The sort the store applied.
-- `items` (array, required): The results in page order.
+- `sort` (string | null, required): The sort the store applied. Null when the store opened another page instead of its results (see redirect_type): that page has its own order.
+- `items` (array, required): The results in page order. When the store opened a product page, that product only. When it opened a landing page, each product of its tiles once, in page order.
 - `query` (string, required)
 - `total_pages` (integer, required)
+- `redirect_url` (string | null, required): The page the store opened instead of its result grid. Null when the search page showed its results.
 - `has_next_page` (boolean, required): True when the store offers a page after this one.
-- `total_results` (integer, required)
+- `redirect_type` (string | null, required): What the store opened instead of its result grid: product (the page of the one product the search found, for example vertical stand) or landing_page (a page the store keeps for the query, for example Certified Refurbished for refurbished). Null when the search page showed its results.
+- `total_results` (integer, required): The number of results the store states. When it opened another page: 1 for a product page, the number of products of a landing page.
 
 ## FAQ
 
 ### What does "Search PlayStation Direct products" do?
 
-Searches PlayStation Direct (direct.playstation.com, Sony's US store for consoles, accessories, games and merchandise) by free text, with the sort orders of its search page, one page of 20 results at a time. Returns the total number of results and pages, has_next_page, and for each product its code, name, link, picture, price and the regular price before a deal in USD, the deal's badge and dates, stock status, whether it is a pre-order, and its release date. The store has no filters on its search page. A search with no match returns no items.
+Searches PlayStation Direct (direct.playstation.com, Sony's US store for consoles, accessories, games and merchandise) by free text, with the sort orders of its search page, one page of 20 results at a time. Returns the total number of results and pages, has_next_page, and for each product its code, name, link, picture, price and the regular price before a deal in USD, the deal's badge and dates, what the page shows for it (availability: Currently Unavailable, Coming Soon, or the label of its button such as Add to Cart), whether a shopper who is not signed in can add it to the cart (purchasable), whether it is a pre-order, and its release date. stock_status is the store's own code and can disagree with the page. Some searches do not show a result grid: when the search finds one product, the store opens its page, and the script returns that product with what its buy box shows; for some keywords (for example refurbished) the store opens a landing page of its own, and the script returns the products of its tiles with the availability each tile shows. redirect_type and redirect_url then say which page the store opened, and sort is null. The store has no filters on its search page. A search with no match returns no items.
 
 ### How do I automatically search PlayStation Direct products on direct.playstation.com?
 
@@ -52,7 +54,7 @@ Required: query. Optional: page, sort.
 
 ### What does it return?
 
-It returns url, page, sort, items, query, total_pages, has_next_page, total_results.
+It returns url, page, sort, items, query, total_pages, redirect_url, has_next_page, redirect_type, total_results.
 
 ### Do I need to be logged in to direct.playstation.com?
 

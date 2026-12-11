@@ -1,11 +1,15 @@
 # Search Malt freelancers
 
-Automatically search Malt freelancers on malt.com. Search Malt freelancers by keyword and city, using a Malt freelancer account (not a client/recruiter account) that is logged in. Returns the first page (up to 24) of matching profiles with rate, location, availability, rating, badges and skills. Malt may rate-limit repeated automated searches within one session, even while logged in — the script raises a clear error naming this when it happens.
+Automatically search Malt freelancers on malt.com. Search Malt freelancers by keyword and city, with rate, location, availability, rating and skills.
 
 - Site: malt.com
 - Address: `reduck/malt.com/search_freelancers`
-- Updated: 2026-10-22 (v13)
+- Updated: 2026-12-01 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find freelancers for a project. You get the first page of results, up to 24 profiles. Malt can limit repeated searches, and the run then fails with a clear error. It needs a browser signed in to Malt with a freelancer account, not a client account.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns profiles, totalElements, resolvedLocation.
 
 ### Do I need to be logged in to malt.com?
 
-Yes. It acts as you on malt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the malt.com cookies saved by the Reduck extension.
+Yes. It acts as you on malt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for malt.com.
 
 ### Does it change anything on malt.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/malt.com/search_freelancers, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/malt.com/search_freelancers

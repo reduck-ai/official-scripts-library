@@ -1,11 +1,15 @@
 # Remove from Mercado Livre cart
 
-Automatically remove from Mercado Livre cart on mercadolibre.com. Remove a listing from your Mercado Livre Brazil (mercadolivre.com.br) cart, whatever its quantity, and return the cart after. A listing not in the cart returns removed false and changes nothing.
+Automatically remove from Mercado Livre cart on mercadolibre.com. Remove a listing from your Mercado Livre Brazil cart and get the cart back.
 
 - Site: mercadolibre.com
 - Address: `reduck/mercadolibre.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up your cart on mercadolivre.com.br. It removes the listing as you, whatever its quantity. A listing that is not in the cart is reported as not removed, and nothing changes. It needs a browser signed in to Mercado Livre.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically search Cold Storage products on coldstorage.com.sg. Searches the p
 
 - Site: coldstorage.com.sg
 - Address: `reduck/coldstorage.com.sg/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-10 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

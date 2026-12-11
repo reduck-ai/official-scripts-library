@@ -1,11 +1,15 @@
 # List Mercado Livre cart items
 
-Automatically list Mercado Livre cart items on mercadolibre.com. List the items in your Mercado Livre Brazil (mercadolivre.com.br) cart: for each line its listing id, catalog product id, name, quantity, unit price and line price, plus the item count and total in BRL. An empty cart returns count 0 and an empty list.
+Automatically list Mercado Livre cart items on mercadolibre.com. List your Mercado Livre Brazil cart: each line with its name, quantity and prices in BRL, plus the total.
 
 - Site: mercadolibre.com
 - Address: `reduck/mercadolibre.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you order. An empty cart gives zero lines. It needs a browser signed in to Mercado Livre.
 
 ## Run it
 

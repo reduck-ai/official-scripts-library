@@ -1,11 +1,15 @@
 # Get Medium author's posts
 
-Automatically get Medium author's posts on medium.com. List an author's published posts on Medium (from their profile Home tab): title, URL, tags, claps, read time, published date, and whether locked (member-only). No login required.
+Automatically get Medium author's posts on medium.com. List the posts an author published on Medium, with claps, read time and date.
 
 - Site: medium.com
 - Address: `reduck/medium.com/get_author_posts`
-- Updated: 2026-11-06 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow a writer or study what they publish. For each post you get the title, link, tags, claps, read time, date and if it is for members only. It reads the author's profile Home tab. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/medium.com/get_author_posts, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/medium.com/get_author_posts

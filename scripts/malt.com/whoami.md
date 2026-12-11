@@ -1,11 +1,15 @@
 # Malt whoami (signed-in account)
 
-Report which Malt account this browser is signed in as, if any: the account email. The browser does not need to be signed in: when it is signed out, the result is loggedIn false with no email, not an error. Use it to check the session before you run other Malt scripts.
+Check which Malt account this browser is signed in to, if any, by its email.
 
 - Site: malt.com
 - Address: `reduck/malt.com/whoami`
-- Updated: 2026-11-23 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Malt scripts. If the browser is signed out, you get a normal answer that says so, not an error. No account is needed to run it.
 
 ## Run it
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/malt.com/whoami, or run it fro
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/malt.com/whoami

@@ -4,7 +4,7 @@ Automatically get Foot Locker product on footlocker.com. Get a Foot Locker US pr
 
 - Site: footlocker.com
 - Address: `reduck/footlocker.com/get-product`
-- Updated: 2026-12-07 (v6)
+- Updated: 2026-12-09 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -21,7 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/footlocker.com/get-product
 
 ## Input
 
-- `product` (string, required): Product id (the code at the end of a product link, for example CW2288111) or a footlocker.com product link, of one color or of a model.
+- `product` (string, required): Product id (the code at the end of a product link, for example D1391100) or a footlocker.com product link, of one color or of a model.
 
 ## Output
 

@@ -1,11 +1,15 @@
 # List MediaMarkt Spain cart items
 
-Automatically list MediaMarkt Spain cart items on mediamarkt.es. Read the guest shopping cart of this browser on MediaMarkt Spain (mediamarkt.es): number of articles, total in euros and every line with its product id, name, seller, quantity, unit price and line price. An empty cart returns count 0 and no lines. No sign-in needed.
+Automatically list MediaMarkt Spain cart items on mediamarkt.es. See what is in your MediaMarkt Spain cart: each product, its seller, quantity and price, and the total in euros.
 
 - Site: mediamarkt.es
 - Address: `reduck/mediamarkt.es/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before checkout or before you remove a product. An empty cart returns a count of 0 and no lines. It reads the guest cart of this browser. No account is needed.
 
 ## Run it
 

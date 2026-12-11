@@ -4,7 +4,7 @@ Automatically get Instagram DM attachment on instagram.com. Download the photo, 
 
 - Site: instagram.com
 - Address: `reduck/instagram.com/get_dm_attachment`
-- Updated: 2026-12-01 (v7)
+- Updated: 2026-12-10 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -42,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/instagram.com/get_dm_attachment
 
 ### What does "Get Instagram DM attachment" do?
 
-Download the media attached to an Instagram DM message (photo, video, GIF, shared post preview) by thread_id plus message id (from get_dm_messages), among the thread's 20 most recent messages. Returns filename, mimeType, size and the bytes as base64, plus the direct media URL. Omit the message id to take the most recent media in the thread. base64 is null when the media exceeds maxBytes, and for GIFs, whose server does not let the page read them: mediaUrl is still returned.
+Download the photo, video, GIF or shared post attached to a message in one of your Instagram DM conversations, among its 20 most recent messages. Give the conversation and, optionally, the message; without a message it takes the most recent attachment. Returns the file name, type, size, the file itself and its direct link. Files above the size limit, and GIFs, come back as the link only.
 
 ### How do I automatically get Instagram DM attachment on instagram.com?
 

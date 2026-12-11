@@ -4,7 +4,7 @@ Automatically search Himalayas remote jobs on himalayas.app. Search Himalayas re
 
 - Site: himalayas.app
 - Address: `reduck/himalayas.app/search_jobs`
-- Updated: 2026-11-30 (v13)
+- Updated: 2026-12-10 (v14)
 - Author: Reduck AI (reduck)
 
 ## About

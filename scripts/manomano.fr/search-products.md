@@ -1,11 +1,15 @@
 # Search ManoMano products
 
-Automatically search ManoMano products on manomano.fr. Search ManoMano.fr (DIY, home and garden marketplace) by free-text query and return one page of results as the site shows them: for each product its product id, article id, title, link, brand, price and struck-through price in euros, discount, rating, review count, image, the seller that sells the offer, and whether it is sponsored. Also returns the total number of results, the page count and has_next_page. Some queries make ManoMano open a category page instead of a result list, and the category is then named in the answer. A page past the last one fails with an error that says so. Pass the link to Get ManoMano product or Add ManoMano product to cart.
+Automatically search ManoMano products on manomano.fr. Search ManoMano France for DIY, home and garden products and get prices in euros, ratings and sellers.
 
 - Site: manomano.fr
 - Address: `reduck/manomano.fr/search-products`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products or find a good offer. You get one page of results with title, brand, price, discount, rating, seller and whether it is sponsored, plus the total number of results. Some searches open a category page, and the answer names the category. No account is needed.
 
 ## Run it
 
@@ -35,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/manomano.fr/search-products
 
 ### What does "Search ManoMano products" do?
 
-Search ManoMano.fr (DIY, home and garden marketplace) by free-text query and return one page of results as the site shows them: for each product its product id, article id, title, link, brand, price and struck-through price in euros, discount, rating, review count, image, the seller that sells the offer, and whether it is sponsored. Also returns the total number of results, the page count and has_next_page. Some queries make ManoMano open a category page instead of a result list, and the category is then named in the answer. A page past the last one fails with an error that says so. Pass the link to Get ManoMano product or Add ManoMano product to cart.
+Search ManoMano.fr (DIY, home and garden marketplace) by free-text query and return one page of results as the site shows them: for each product its product id, article id, name, link, brand, price and struck-through price in euros, discount, rating, review count, image, the seller that sells the offer, and whether it is sponsored. Also returns the total number of results, the page count and has_next_page. Some queries make ManoMano open a category page instead of a result list, and the category is then named in the answer. A page past the last one fails with an error that says so. Pass the link to Get ManoMano product or Add ManoMano product to cart.
 
 ### How do I automatically search ManoMano products on manomano.fr?
 

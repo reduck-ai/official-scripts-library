@@ -4,7 +4,7 @@ Automatically get GameStop product on gamestop.com. Read a GameStop product: pri
 
 - Site: gamestop.com
 - Address: `reduck/gamestop.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-10 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,33 +25,38 @@ npx @reduck-ai/cli@latest run --script reduck/gamestop.com/get-product
 
 ## Output
 
-- `id` (string, required): Variant id read (one condition). A product id input reads the variant the site shows first.
-- `url` (string | null, required)
-- `name` (string | null, required)
+- `id` (string, required): The variant (one condition and edition) the product page shows, whose name, price and buy box are returned. A product id input shows the variant the site selects first.
+- `url` (string | null, required): The product page read, with the requested variant selected.
+- `name` (string | null, required): The name the page shows for the variant shown.
 - `brand` (string | null, required)
 - `price` (number | null, required)
 - `images` (array, required)
-- `rating` (number | null, required)
+- `rating` (number | null, required): The average rating out of 5 that the page shows beside the name, with one decimal as the page writes it (4.5). Null when no one rated the product.
 - `seller` (string | null, required)
 - `edition` (string | null, required)
 - `currency` (string | null, required)
+- `delivery` (string | null, required): The delivery option the page selects, with its status ("Ship to Home: 2-3 business days"). Null when it selects none.
 - `platform` (string | null, required)
 - `preorder` (boolean | null, required)
-- `variants` (array, required)
-- `available` (boolean | null, required)
+- `variants` (array, required): The other variants of the product (conditions, editions), with the store's own flags. These flags are not what a shopper sees: they can say available for a variant whose page shows Not Available. Call get-product with a variant id to read its page.
+- `available` (boolean | null, required): True only when the page shows the requested variant and its buy button can be pressed (Add to Cart, Pre-Order). False when the button shows Not Available or the page shows another variant.
 - `condition` (string | null, required)
 - `publisher` (string | null, required)
+- `buy_button` (string | null, required): The words of the buy button of the page ("Add to Cart", "Not Available", "Pre-Order").
 - `list_price` (number | null, required)
 - `product_id` (string | null, required)
-- `availability` (string | null, required)
+- `availability` (string | null, required): The delivery line the page shows for the variant shown, in its words: the selected delivery option, else the first one, with its status ("Ship to Home: 2-3 business days", "Ship to Home: Not Available"). Null when the page shows no delivery options.
 - `max_quantity` (integer | null, required)
-- `review_count` (integer | null, required)
+- `requested_id` (string | null, required): The variant asked for: the variant id given, or the variant the site selects first for a product id.
+- `review_count` (integer | null, required): The number of reviews the page shows beside the rating ("(6044)" is 6044), counted over all conditions and editions of the product. Null when no one rated it.
+- `delivery_options` (array, required): Each delivery option of the page (Ship to Home, Pick up in-store, Same Day Delivery), with its status in the page's words, whether the page offers it, and whether it is selected.
+- `requested_variant_shown` (boolean, required): False when the page, opened on the requested variant, shows another one: a shopper cannot select the requested variant, so available is false.
 
 ## FAQ
 
 ### What does "Get GameStop product" do?
 
-Read a GameStop product by id or link: price, availability, condition, platform, rating, images and the variant ids of its other conditions.
+Read a GameStop product by id or link as its page shows it, with the requested variant (condition, edition) selected: name, price, the buy button's words (Add to Cart, Not Available), whether it can be bought (available), the delivery options with their status (Ship to Home, Pick up in-store, Same Day Delivery), condition, edition, platform, rating, images and the variant ids of its other conditions and editions. A product id reads the variant the site shows first. When the page shows another variant than the one asked for, requested_variant_shown is false and available is false. The variants list carries the store's own flags, which can say available for a variant whose page shows Not Available: read a variant with its own id to know.
 
 ### How do I automatically get GameStop product on gamestop.com?
 
@@ -67,7 +72,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, seller, edition, currency, platform, preorder, variants, available, condition, publisher, list_price, product_id, availability, max_quantity, review_count.
+It returns id, url, name, brand, price, images, rating, seller, edition, currency, delivery, platform, preorder, variants, available, condition, publisher, buy_button, list_price, product_id, availability, max_quantity, requested_id, review_count, delivery_options, requested_variant_shown.
 
 ### Do I need to be logged in to gamestop.com?
 

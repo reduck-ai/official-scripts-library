@@ -1,11 +1,15 @@
 # Search MediaMarkt Spain products
 
-Automatically search MediaMarkt Spain products on mediamarkt.es. Search MediaMarkt Spain (mediamarkt.es) by free-text query, with the site's sort orders, a price range and the filters of its filter column (brand, category, rating, color and the product's own attributes). Returns one page of 12 products: product id, title, link, brand, barcode number, price and struck-through price in euros, discount, rating, review count, image, delivery status and dates, shipping cost and seller (MediaMarkt or a Marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. MediaMarkt sends some queries (a category word or a brand) to a category, brand or theme page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a theme page without a list. A query with no exact match can still return products the site finds close to it. Paging stops at page 30. Texts are in Spanish.
+Automatically search MediaMarkt Spain products on mediamarkt.es. Search MediaMarkt Spain by keyword and get 12 products a page with price in euros, rating, delivery and seller.
 
 - Site: mediamarkt.es
 - Address: `reduck/mediamarkt.es/search-products`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-07 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare electronics on mediamarkt.es. You can sort, set a price range and use the site's filters. Some queries open a category or brand page, and the answer then gives that page's link and its products. Paging stops at page 30, and texts are in Spanish. No account is needed.
 
 ## Run it
 
@@ -40,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/mediamarkt.es/search-products
 
 ### What does "Search MediaMarkt Spain products" do?
 
-Search MediaMarkt Spain (mediamarkt.es) by free-text query, with the site's sort orders, a price range and the filters of its filter column (brand, category, rating, color and the product's own attributes). Returns one page of 12 products: product id, title, link, brand, barcode number, price and struck-through price in euros, discount, rating, review count, image, delivery status and dates, shipping cost and seller (MediaMarkt or a Marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. MediaMarkt sends some queries (a category word or a brand) to a category, brand or theme page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a theme page without a list. A query with no exact match can still return products the site finds close to it. Paging stops at page 30. Texts are in Spanish.
+Search MediaMarkt Spain (mediamarkt.es) by free-text query, with the site's sort orders, a price range and the filters of its filter column (brand, category, rating, color and the product's own attributes). Returns one page of 12 products: product id, name, link, brand, barcode number, price and struck-through price in euros, discount, rating, review count, image, delivery status and dates, shipping cost and seller (MediaMarkt or a Marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. MediaMarkt sends some queries (a category word or a brand) to a category, brand or theme page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a theme page without a list. A query with no exact match can still return products the site finds close to it. Paging stops at page 30. Texts are in Spanish.
 
 ### How do I automatically search MediaMarkt Spain products on mediamarkt.es?
 

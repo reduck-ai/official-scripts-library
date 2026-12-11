@@ -1,11 +1,15 @@
 # Search remaining MAX JEUNE seats per train on SNCF Max Planner
 
-Automatically search remaining MAX JEUNE seats per train on SNCF Max Planner on maxjeune-tgvinoui.sncf. Searches the SNCF MAX JEUNE / MAX ACTIF Max Planner between two stations and returns, for each of the next 30 days starting today (the site's full booking window), every train with MAX seats still available and how many seats remain. A day the site has no data for yet, or failed to answer, is returned with that reason and no trains. A station name that matches several stations fails and lists them.
+Automatically search remaining MAX JEUNE seats per train on SNCF Max Planner on maxjeune-tgvinoui.sncf. See which SNCF trains still have MAX JEUNE or MAX ACTIF seats between two stations, for the next 30 days.
 
 - Site: maxjeune-tgvinoui.sncf
 - Address: `reduck/maxjeune-tgvinoui.sncf/search_max_seats`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to plan trips with an SNCF MAX subscription. For each day, you get every train with MAX seats left and how many remain. A day with no data says why. A station name that matches several stations fails and lists them. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/maxjeune-tgvinoui.sncf/search_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/maxjeune-tgvinoui.sncf/search_max_seats

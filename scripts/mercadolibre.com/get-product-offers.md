@@ -1,11 +1,15 @@
 # Get Mercado Livre product offers
 
-Automatically get Mercado Livre product offers on mercadolibre.com. List every seller's offer for one Mercado Livre Brazil (mercadolivre.com.br) catalog product, from a listing id or product link: listing id, seller, price, list price and the offer's text lines (condition, delivery, stock) as shown. A listing outside the catalog has one offer, itself.
+Automatically get Mercado Livre product offers on mercadolibre.com. List every seller's offer for one Mercado Livre Brazil catalog product.
 
 - Site: mercadolibre.com
 - Address: `reduck/mercadolibre.com/get-product-offers`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a listing id or product link. For each offer you get the listing id, seller, price, list price, and the lines about condition, delivery and stock as the site shows them. A listing outside the catalog has only one offer, itself. It needs a browser signed in to Mercado Livre.
 
 ## Run it
 

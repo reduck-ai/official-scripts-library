@@ -1,11 +1,15 @@
 # Get ManoMano product
 
-Automatically get ManoMano product on manomano.fr. Fetch one ManoMano.fr product page from its link (as returned by Search ManoMano products). Returns the product id, article id, title, brand, price and struck-through price in euros, discount, whether it can be bought, the seller of this offer with its country and the number of other sellers, minimum quantity, EAN, manufacturer reference, description, the technical attributes, images and the category breadcrumb. A link that is not a ManoMano product page fails with an error that says so.
+Automatically get ManoMano product on manomano.fr. Get the full detail of one ManoMano product: price, seller, specifications and images.
 
 - Site: manomano.fr
 - Address: `reduck/manomano.fr/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product link from Search ManoMano products. You get the title, brand, price and struck-through price in euros, the seller and its country, how many other sellers there are, the EAN, the description and the technical attributes. A link that is not a product page fails with a clear error. No account is needed.
 
 ## Run it
 
@@ -22,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/manomano.fr/get-product
 ## Output
 
 - `url` (string, required)
-- `title` (string | null, required)
+- `name` (string | null, required)
 - `articleId` (string | null, required)
 - `productId` (string, required): The offer's product id, the one the cart uses.
 - `ean` (string | null, optional)
@@ -48,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/manomano.fr/get-product
 
 ### What does "Get ManoMano product" do?
 
-Fetch one ManoMano.fr product page from its link (as returned by Search ManoMano products). Returns the product id, article id, title, brand, price and struck-through price in euros, discount, whether it can be bought, the seller of this offer with its country and the number of other sellers, minimum quantity, EAN, manufacturer reference, description, the technical attributes, images and the category breadcrumb. A link that is not a ManoMano product page fails with an error that says so.
+Fetch one ManoMano.fr product page from its link (as returned by Search ManoMano products). Returns the product id, article id, name, brand, price and struck-through price in euros, discount, whether it can be bought, the seller of this offer with its country and the number of other sellers, minimum quantity, EAN, manufacturer reference, description, the technical attributes, images and the category breadcrumb. A link that is not a ManoMano product page fails with an error that says so.
 
 ### How do I automatically get ManoMano product on manomano.fr?
 
@@ -64,7 +68,7 @@ Required: url.
 
 ### What does it return?
 
-It returns ean, url, brand, price, title, images, seller, offerId, currency, articleId, available, productId, attributes, breadcrumb, list_price, description, second_hand, discount_percent, manufacturer_sku, minimum_quantity, price_without_vat, other_sellers_count.
+It returns ean, url, name, brand, price, images, seller, offerId, currency, articleId, available, productId, attributes, breadcrumb, list_price, description, second_hand, discount_percent, manufacturer_sku, minimum_quantity, price_without_vat, other_sellers_count.
 
 ### Do I need to be logged in to manomano.fr?
 

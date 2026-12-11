@@ -1,11 +1,15 @@
 # Search Mercado Livre products
 
-Automatically search Mercado Livre products on mercadolibre.com. Search Mercado Livre Brazil (mercadolivre.com.br) products by keyword, one results page (about 50) at a time. Returns each result's listing id, catalog id, name, clean product link, price, list price, seller, official-store and sponsored flags, plus the total count; a search with no match or a page past the last returns an empty list.
+Automatically search Mercado Livre products on mercadolibre.com. Search Mercado Livre Brazil by keyword and get one page of about 50 products with prices and sellers.
 
 - Site: mercadolibre.com
 - Address: `reduck/mercadolibre.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-05 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare offers for a product. For each result you get the listing id, catalog id, name, link, price, list price, seller and if it is from an official store or sponsored, plus the total count. A search with no match, or a page past the last one, returns an empty list. It needs a browser signed in to Mercado Livre.
 
 ## Run it
 
@@ -23,9 +27,9 @@ npx @reduck-ai/cli@latest run --script reduck/mercadolibre.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `total` (integer | null, required): Result count as Mercado Livre states it.
-- `products` (array, required)
 
 ## FAQ
 
@@ -47,7 +51,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, query, total, products.
+It returns page, items, query, total.
 
 ### Do I need to be logged in to mercadolibre.com?
 

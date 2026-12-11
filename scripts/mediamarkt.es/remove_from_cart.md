@@ -1,11 +1,15 @@
 # Remove from MediaMarkt Spain cart
 
-Automatically remove from MediaMarkt Spain cart on mediamarkt.es. Remove a product from the guest shopping cart of this browser on MediaMarkt Spain (mediamarkt.es), by product id or product link, whatever its quantity. Returns the cart after the removal and removed true; a product that is not in the cart leaves the cart as it is and returns removed false. Other lines are never touched. No sign-in needed.
+Automatically remove from MediaMarkt Spain cart on mediamarkt.es. Remove a product from the MediaMarkt Spain cart and get the cart after.
 
 - Site: mediamarkt.es
 - Address: `reduck/mediamarkt.es/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product id or link. It removes the product whatever its quantity and does not touch other lines. A product that is not in the cart gives removed false. No account is needed.
 
 ## Run it
 

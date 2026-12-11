@@ -4,7 +4,7 @@ Automatically search Lowe's products on lowes.com. Search Lowe's products, and g
 
 - Site: lowes.com
 - Address: `reduck/lowes.com/search-products`
-- Updated: 2026-12-07 (v7)
+- Updated: 2026-12-09 (v8)
 - Author: Reduck AI (reduck)
 
 ## About

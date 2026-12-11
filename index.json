@@ -1,5 +1,5 @@
 {
-	"count": 2465,
+	"count": 2608,
 	"scripts": [
 		{
 			"address": "@reduck/99designs.com/login_with_google",
@@ -545,7 +545,7 @@
 			"address": "@reduck/aliexpress.com/get-product",
 			"path": "scripts/aliexpress.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/aliexpress.com/get-product",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/aliexpress.com/list_cart_items",
@@ -557,7 +557,7 @@
 			"address": "@reduck/aliexpress.com/list_deals",
 			"path": "scripts/aliexpress.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/aliexpress.com/list_deals",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/aliexpress.com/remove_from_cart",
@@ -575,7 +575,7 @@
 			"address": "@reduck/aliexpress.com/search-products",
 			"path": "scripts/aliexpress.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/aliexpress.com/search-products",
-			"lastmod": "2026-12-05"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/allbirds.com/add_to_cart",
@@ -845,7 +845,7 @@
 			"address": "@reduck/amazon.co.uk/get-product",
 			"path": "scripts/amazon.co.uk/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.co.uk/get-product",
-			"lastmod": "2026-12-07"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/amazon.co.uk/get-seller",
@@ -899,7 +899,7 @@
 			"address": "@reduck/amazon.co.uk/search-products",
 			"path": "scripts/amazon.co.uk/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.co.uk/search-products",
-			"lastmod": "2026-12-07"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/amazon.co.uk/whoami",
@@ -2279,19 +2279,19 @@
 			"address": "@reduck/asus.com/get-product",
 			"path": "scripts/asus.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/asus.com/get-product",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/asus.com/list_deals",
 			"path": "scripts/asus.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/asus.com/list_deals",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/asus.com/search-products",
 			"path": "scripts/asus.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/asus.com/search-products",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/athleta.gap.com/add_to_cart",
@@ -2543,13 +2543,13 @@
 			"address": "@reduck/backmarket.com/get-product-reviews",
 			"path": "scripts/backmarket.com/get-product-reviews.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/backmarket.com/get-product-reviews",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/backmarket.com/get-product",
 			"path": "scripts/backmarket.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/backmarket.com/get-product",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/backmarket.com/list_cart_items",
@@ -2999,7 +2999,7 @@
 			"address": "@reduck/bestbuy.com/search-products",
 			"path": "scripts/bestbuy.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bestbuy.com/search-products",
-			"lastmod": "2026-12-07"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/beyerdynamic.com/list_deals",
@@ -3071,7 +3071,7 @@
 			"address": "@reduck/bing.com/search",
 			"path": "scripts/bing.com/search.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bing.com/search",
-			"lastmod": "2026-12-05"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/bing.com/set_country",
@@ -3275,7 +3275,7 @@
 			"address": "@reduck/boulanger.com/search-products",
 			"path": "scripts/boulanger.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boulanger.com/search-products",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/boursobank.com/simulate-personal-loan",
@@ -3611,7 +3611,7 @@
 			"address": "@reduck/carrefour.fr/search-products",
 			"path": "scripts/carrefour.fr/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/carrefour.fr/search-products",
-			"lastmod": "2026-12-07"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/castorama.fr/add_to_cart",
@@ -4079,7 +4079,7 @@
 			"address": "@reduck/coldstorage.com.sg/search-products",
 			"path": "scripts/coldstorage.com.sg/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/coldstorage.com.sg/search-products",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/comeup.com/get_profile",
@@ -5333,7 +5333,7 @@
 			"address": "@reduck/direct.playstation.com/get-product",
 			"path": "scripts/direct.playstation.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/direct.playstation.com/get-product",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/direct.playstation.com/list_cart_items",
@@ -5345,7 +5345,7 @@
 			"address": "@reduck/direct.playstation.com/list_deals",
 			"path": "scripts/direct.playstation.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/direct.playstation.com/list_deals",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/direct.playstation.com/remove_from_cart",
@@ -5357,7 +5357,7 @@
 			"address": "@reduck/direct.playstation.com/search-products",
 			"path": "scripts/direct.playstation.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/direct.playstation.com/search-products",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/discord.com/add_reaction",
@@ -6338,6 +6338,48 @@
 			"lastmod": "2026-12-09"
 		},
 		{
+			"address": "@reduck/electronics.sony.com/list_cart_items",
+			"path": "scripts/electronics.sony.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/electronics.sony.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/electronics.sony.com/list_deals",
+			"path": "scripts/electronics.sony.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/electronics.sony.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/electronics.sony.com/remove_from_cart",
+			"path": "scripts/electronics.sony.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/electronics.sony.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/electronics.sony.com/search-products",
+			"path": "scripts/electronics.sony.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/electronics.sony.com/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/elementelectronics.com/get-product-reviews",
+			"path": "scripts/elementelectronics.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/elementelectronics.com/get-product-reviews",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/elementelectronics.com/get-product",
+			"path": "scripts/elementelectronics.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/elementelectronics.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/elementelectronics.com/search-products",
+			"path": "scripts/elementelectronics.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/elementelectronics.com/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/emag.ro/add_to_cart",
 			"path": "scripts/emag.ro/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/emag.ro/add_to_cart",
@@ -6384,6 +6426,72 @@
 			"path": "scripts/energy-charts.info/get_spot_prices.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/energy-charts.info/get_spot_prices",
 			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/epson.com/add_to_cart",
+			"path": "scripts/epson.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/epson.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/epson.com/get-product-reviews",
+			"path": "scripts/epson.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/epson.com/get-product-reviews",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/epson.com/get-product",
+			"path": "scripts/epson.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/epson.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/epson.com/list_cart_items",
+			"path": "scripts/epson.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/epson.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/epson.com/list_deals",
+			"path": "scripts/epson.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/epson.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/epson.com/remove_from_cart",
+			"path": "scripts/epson.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/epson.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/epson.com/search-products",
+			"path": "scripts/epson.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/epson.com/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/eshop.asus.com/get-product",
+			"path": "scripts/eshop.asus.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/eshop.asus.com/get-product",
+			"lastmod": "2026-12-10"
+		},
+		{
+			"address": "@reduck/eshop.asus.com/search-products",
+			"path": "scripts/eshop.asus.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/eshop.asus.com/search-products",
+			"lastmod": "2026-12-10"
+		},
+		{
+			"address": "@reduck/estore.asus.com/get-product",
+			"path": "scripts/estore.asus.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/estore.asus.com/get-product",
+			"lastmod": "2026-12-10"
+		},
+		{
+			"address": "@reduck/estore.asus.com/search-products",
+			"path": "scripts/estore.asus.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/estore.asus.com/search-products",
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/etsy.com/add_to_cart",
@@ -6444,6 +6552,48 @@
 			"path": "scripts/eventbrite.com/search_events.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/eventbrite.com/search_events",
 			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/expert.de/add_to_cart",
+			"path": "scripts/expert.de/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/expert.de/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/expert.de/get-product-reviews",
+			"path": "scripts/expert.de/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/expert.de/get-product-reviews",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/expert.de/get-product",
+			"path": "scripts/expert.de/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/expert.de/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/expert.de/list_cart_items",
+			"path": "scripts/expert.de/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/expert.de/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/expert.de/list_deals",
+			"path": "scripts/expert.de/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/expert.de/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/expert.de/remove_from_cart",
+			"path": "scripts/expert.de/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/expert.de/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/expert.de/search-products",
+			"path": "scripts/expert.de/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/expert.de/search-products",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/facebook.com/add_friend",
@@ -6626,6 +6776,30 @@
 			"lastmod": "2026-11-30"
 		},
 		{
+			"address": "@reduck/fairprice.com.sg/add_to_cart",
+			"path": "scripts/fairprice.com.sg/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/fairprice.com.sg/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/fairprice.com.sg/get-product",
+			"path": "scripts/fairprice.com.sg/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/fairprice.com.sg/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/fairprice.com.sg/list_deals",
+			"path": "scripts/fairprice.com.sg/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/fairprice.com.sg/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/fairprice.com.sg/search-products",
+			"path": "scripts/fairprice.com.sg/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/fairprice.com.sg/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/figma.com/login_with_google",
 			"path": "scripts/figma.com/login_with_google.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/figma.com/login_with_google",
@@ -6677,7 +6851,7 @@
 			"address": "@reduck/flipkart.com/search-products",
 			"path": "scripts/flipkart.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/flipkart.com/search-products",
-			"lastmod": "2026-12-05"
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/flyingtiger.com/add_to_cart",
@@ -6743,13 +6917,73 @@
 			"address": "@reduck/fnac.com/search-products",
 			"path": "scripts/fnac.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/fnac.com/search-products",
-			"lastmod": "2026-12-07"
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/focuscamera.com/add_to_cart",
+			"path": "scripts/focuscamera.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/focuscamera.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/focuscamera.com/get-product-reviews",
+			"path": "scripts/focuscamera.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/focuscamera.com/get-product-reviews",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/focuscamera.com/get-product",
+			"path": "scripts/focuscamera.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/focuscamera.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/focuscamera.com/list_cart_items",
+			"path": "scripts/focuscamera.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/focuscamera.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/focuscamera.com/list_deals",
+			"path": "scripts/focuscamera.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/focuscamera.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/focuscamera.com/remove_from_cart",
+			"path": "scripts/focuscamera.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/focuscamera.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/focuscamera.com/search-products",
+			"path": "scripts/focuscamera.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/focuscamera.com/search-products",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/footlocker.com/get-product",
 			"path": "scripts/footlocker.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/footlocker.com/get-product",
-			"lastmod": "2026-12-07"
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/footlocker.fr/get-product",
+			"path": "scripts/footlocker.fr/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/footlocker.fr/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/footlocker.fr/list_deals",
+			"path": "scripts/footlocker.fr/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/footlocker.fr/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/footlocker.fr/search-products",
+			"path": "scripts/footlocker.fr/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/footlocker.fr/search-products",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/fr.yeti.com/get-product-reviews",
@@ -6770,10 +7004,64 @@
 			"lastmod": "2026-12-05"
 		},
 		{
+			"address": "@reduck/frame.work/add_to_cart",
+			"path": "scripts/frame.work/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/frame.work/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/frame.work/get-product",
+			"path": "scripts/frame.work/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/frame.work/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/frame.work/list_cart_items",
+			"path": "scripts/frame.work/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/frame.work/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/frame.work/list_deals",
+			"path": "scripts/frame.work/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/frame.work/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/frame.work/remove_from_cart",
+			"path": "scripts/frame.work/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/frame.work/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/frame.work/search-products",
+			"path": "scripts/frame.work/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/frame.work/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/francetravail.fr/search_jobs",
 			"path": "scripts/francetravail.fr/search_jobs.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/francetravail.fr/search_jobs",
 			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/franprix.fr/get-product",
+			"path": "scripts/franprix.fr/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/franprix.fr/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/franprix.fr/list_deals",
+			"path": "scripts/franprix.fr/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/franprix.fr/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/franprix.fr/search-products",
+			"path": "scripts/franprix.fr/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/franprix.fr/search-products",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/free-work.com/search_jobs",
@@ -6824,16 +7112,88 @@
 			"lastmod": "2026-12-08"
 		},
 		{
+			"address": "@reduck/galaxus.de/add_to_cart",
+			"path": "scripts/galaxus.de/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.de/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/galaxus.de/get-product-reviews",
+			"path": "scripts/galaxus.de/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.de/get-product-reviews",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/galaxus.de/get-product",
 			"path": "scripts/galaxus.de/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.de/get-product",
 			"lastmod": "2026-12-06"
 		},
 		{
+			"address": "@reduck/galaxus.de/list_cart_items",
+			"path": "scripts/galaxus.de/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.de/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/galaxus.de/list_deals",
+			"path": "scripts/galaxus.de/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.de/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/galaxus.de/remove_from_cart",
+			"path": "scripts/galaxus.de/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.de/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/galaxus.de/search-products",
 			"path": "scripts/galaxus.de/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.de/search-products",
 			"lastmod": "2026-12-06"
+		},
+		{
+			"address": "@reduck/galaxus.fr/add_to_cart",
+			"path": "scripts/galaxus.fr/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.fr/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/galaxus.fr/get-product-reviews",
+			"path": "scripts/galaxus.fr/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.fr/get-product-reviews",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/galaxus.fr/get-product",
+			"path": "scripts/galaxus.fr/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.fr/get-product",
+			"lastmod": "2026-12-10"
+		},
+		{
+			"address": "@reduck/galaxus.fr/list_cart_items",
+			"path": "scripts/galaxus.fr/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.fr/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/galaxus.fr/list_deals",
+			"path": "scripts/galaxus.fr/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.fr/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/galaxus.fr/remove_from_cart",
+			"path": "scripts/galaxus.fr/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.fr/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/galaxus.fr/search-products",
+			"path": "scripts/galaxus.fr/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/galaxus.fr/search-products",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/galerieslafayette.com/add_to_cart",
@@ -6869,7 +7229,7 @@
 			"address": "@reduck/galerieslafayette.com/search-products",
 			"path": "scripts/galerieslafayette.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/galerieslafayette.com/search-products",
-			"lastmod": "2026-12-05"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/gamestop.com/add_to_cart",
@@ -6881,7 +7241,7 @@
 			"address": "@reduck/gamestop.com/get-product",
 			"path": "scripts/gamestop.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gamestop.com/get-product",
-			"lastmod": "2026-12-02"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/gamestop.com/list_cart_items",
@@ -6899,7 +7259,7 @@
 			"address": "@reduck/gamestop.com/search-products",
 			"path": "scripts/gamestop.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gamestop.com/search-products",
-			"lastmod": "2026-12-05"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/gap.com/add_to_cart",
@@ -7002,6 +7362,12 @@
 			"path": "scripts/gemini.google.com/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/gemini.google.com/whoami",
 			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/gemo.fr/list_deals",
+			"path": "scripts/gemo.fr/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/gemo.fr/list_deals",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/gifi.fr/add_to_cart",
@@ -7136,6 +7502,24 @@
 			"lastmod": "2026-10-23"
 		},
 		{
+			"address": "@reduck/goat.com/get-product",
+			"path": "scripts/goat.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/goat.com/get-product",
+			"lastmod": "2026-12-10"
+		},
+		{
+			"address": "@reduck/goat.com/list_deals",
+			"path": "scripts/goat.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/goat.com/list_deals",
+			"lastmod": "2026-12-10"
+		},
+		{
+			"address": "@reduck/goat.com/search-products",
+			"path": "scripts/goat.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/goat.com/search-products",
+			"lastmod": "2026-12-10"
+		},
+		{
 			"address": "@reduck/google.com/admin_create_user",
 			"path": "scripts/google.com/admin_create_user.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/admin_create_user",
@@ -7235,7 +7619,7 @@
 			"address": "@reduck/google.com/search-offers",
 			"path": "scripts/google.com/search-offers.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/google.com/search-offers",
-			"lastmod": "2026-12-07"
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/google.com/unsave_place",
@@ -7370,6 +7754,42 @@
 			"lastmod": "2026-12-05"
 		},
 		{
+			"address": "@reduck/harmankardon.com/add_to_cart",
+			"path": "scripts/harmankardon.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/harmankardon.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/harmankardon.com/get-product",
+			"path": "scripts/harmankardon.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/harmankardon.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/harmankardon.com/list_cart_items",
+			"path": "scripts/harmankardon.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/harmankardon.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/harmankardon.com/list_deals",
+			"path": "scripts/harmankardon.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/harmankardon.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/harmankardon.com/remove_from_cart",
+			"path": "scripts/harmankardon.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/harmankardon.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/harmankardon.com/search-products",
+			"path": "scripts/harmankardon.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/harmankardon.com/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/hellowork.com/search_jobs",
 			"path": "scripts/hellowork.com/search_jobs.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hellowork.com/search_jobs",
@@ -7391,7 +7811,7 @@
 			"address": "@reduck/himalayas.app/search_jobs",
 			"path": "scripts/himalayas.app/search_jobs.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/himalayas.app/search_jobs",
-			"lastmod": "2026-11-30"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/hm.com/add_to_cart",
@@ -7410,6 +7830,12 @@
 			"path": "scripts/hm.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hm.com/list_cart_items",
 			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/hm.com/list_deals",
+			"path": "scripts/hm.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hm.com/list_deals",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/hm.com/remove_from_cart",
@@ -7434,6 +7860,18 @@
 			"path": "scripts/hn.algolia.com/search.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/hn.algolia.com/search",
 			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/hobbydrone.cz/get-product",
+			"path": "scripts/hobbydrone.cz/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hobbydrone.cz/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/hobbydrone.cz/search-products",
+			"path": "scripts/hobbydrone.cz/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hobbydrone.cz/search-products",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/hollandandbarrett.com/add_to_cart",
@@ -7604,6 +8042,48 @@
 			"lastmod": "2026-12-05"
 		},
 		{
+			"address": "@reduck/hsn.com/add_to_cart",
+			"path": "scripts/hsn.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hsn.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/hsn.com/get-product-reviews",
+			"path": "scripts/hsn.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hsn.com/get-product-reviews",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/hsn.com/get-product",
+			"path": "scripts/hsn.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hsn.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/hsn.com/list_cart_items",
+			"path": "scripts/hsn.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hsn.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/hsn.com/list_deals",
+			"path": "scripts/hsn.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hsn.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/hsn.com/remove_from_cart",
+			"path": "scripts/hsn.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hsn.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/hsn.com/search-products",
+			"path": "scripts/hsn.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/hsn.com/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/huggingface.co/get_repo",
 			"path": "scripts/huggingface.co/get_repo.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/huggingface.co/get_repo",
@@ -7766,6 +8246,36 @@
 			"lastmod": "2026-11-30"
 		},
 		{
+			"address": "@reduck/insight.com/add_to_cart",
+			"path": "scripts/insight.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/insight.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/insight.com/get-product",
+			"path": "scripts/insight.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/insight.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/insight.com/list_cart_items",
+			"path": "scripts/insight.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/insight.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/insight.com/remove_from_cart",
+			"path": "scripts/insight.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/insight.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/insight.com/search-products",
+			"path": "scripts/insight.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/insight.com/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/instacart.com/add_to_cart",
 			"path": "scripts/instacart.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instacart.com/add_to_cart",
@@ -7865,13 +8375,13 @@
 			"address": "@reduck/instagram.com/get_dm_attachment",
 			"path": "scripts/instagram.com/get_dm_attachment.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_dm_attachment",
-			"lastmod": "2026-12-01"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/instagram.com/get_dm_messages",
 			"path": "scripts/instagram.com/get_dm_messages.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/instagram.com/get_dm_messages",
-			"lastmod": "2026-12-01"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/instagram.com/get_dm_participants",
@@ -8186,6 +8696,84 @@
 			"lastmod": "2026-11-30"
 		},
 		{
+			"address": "@reduck/jabra.com/add_to_cart",
+			"path": "scripts/jabra.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jabra.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jabra.com/get-product",
+			"path": "scripts/jabra.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jabra.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jabra.com/list_cart_items",
+			"path": "scripts/jabra.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jabra.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jabra.com/list_deals",
+			"path": "scripts/jabra.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jabra.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jabra.com/remove_from_cart",
+			"path": "scripts/jabra.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jabra.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jabra.com/search-products",
+			"path": "scripts/jabra.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jabra.com/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jbl.com/add_to_cart",
+			"path": "scripts/jbl.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jbl.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jbl.com/get-product-reviews",
+			"path": "scripts/jbl.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jbl.com/get-product-reviews",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jbl.com/get-product",
+			"path": "scripts/jbl.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jbl.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jbl.com/list_cart_items",
+			"path": "scripts/jbl.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jbl.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jbl.com/list_deals",
+			"path": "scripts/jbl.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jbl.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jbl.com/remove_from_cart",
+			"path": "scripts/jbl.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jbl.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/jbl.com/search-products",
+			"path": "scripts/jbl.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/jbl.com/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/jcrew.com/get-product",
 			"path": "scripts/jcrew.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/jcrew.com/get-product",
@@ -8282,6 +8870,30 @@
 			"lastmod": "2026-11-30"
 		},
 		{
+			"address": "@reduck/joueclub.fr/add_to_cart",
+			"path": "scripts/joueclub.fr/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/joueclub.fr/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/joueclub.fr/get-product",
+			"path": "scripts/joueclub.fr/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/joueclub.fr/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/joueclub.fr/list_deals",
+			"path": "scripts/joueclub.fr/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/joueclub.fr/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/joueclub.fr/search-products",
+			"path": "scripts/joueclub.fr/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/joueclub.fr/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/joybuy.co.uk/get-product",
 			"path": "scripts/joybuy.co.uk/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/joybuy.co.uk/get-product",
@@ -8298,6 +8910,42 @@
 			"path": "scripts/joybuy.co.uk/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/joybuy.co.uk/search-products",
 			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/joybuy.com/add_to_cart",
+			"path": "scripts/joybuy.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/joybuy.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/joybuy.com/get-product",
+			"path": "scripts/joybuy.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/joybuy.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/joybuy.com/list_cart_items",
+			"path": "scripts/joybuy.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/joybuy.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/joybuy.com/list_deals",
+			"path": "scripts/joybuy.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/joybuy.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/joybuy.com/remove_from_cart",
+			"path": "scripts/joybuy.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/joybuy.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/joybuy.com/search-products",
+			"path": "scripts/joybuy.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/joybuy.com/search-products",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/joybuy.de/get-product",
@@ -8369,7 +9017,7 @@
 			"address": "@reduck/kaufland.de/search-products",
 			"path": "scripts/kaufland.de/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/kaufland.de/search-products",
-			"lastmod": "2026-12-05"
+			"lastmod": "2026-12-10"
 		},
 		{
 			"address": "@reduck/kayak.fr/search_flights_roundtrip",
@@ -8630,6 +9278,48 @@
 			"lastmod": "2026-12-07"
 		},
 		{
+			"address": "@reduck/lazada.sg/add_to_cart",
+			"path": "scripts/lazada.sg/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lazada.sg/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lazada.sg/get-product-reviews",
+			"path": "scripts/lazada.sg/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lazada.sg/get-product-reviews",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lazada.sg/get-product",
+			"path": "scripts/lazada.sg/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lazada.sg/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lazada.sg/list_cart_items",
+			"path": "scripts/lazada.sg/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lazada.sg/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lazada.sg/list_deals",
+			"path": "scripts/lazada.sg/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lazada.sg/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lazada.sg/remove_from_cart",
+			"path": "scripts/lazada.sg/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lazada.sg/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lazada.sg/search-products",
+			"path": "scripts/lazada.sg/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lazada.sg/search-products",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/ldlc.com/add_to_cart",
 			"path": "scripts/ldlc.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ldlc.com/add_to_cart",
@@ -8657,7 +9347,7 @@
 			"address": "@reduck/ldlc.com/search-products",
 			"path": "scripts/ldlc.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ldlc.com/search-products",
-			"lastmod": "2026-12-05"
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/leboncoin.fr/create_ad",
@@ -8690,6 +9380,18 @@
 			"lastmod": "2026-12-01"
 		},
 		{
+			"address": "@reduck/leboncoin.fr/get-product",
+			"path": "scripts/leboncoin.fr/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/leboncoin.fr/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/leboncoin.fr/list_deals",
+			"path": "scripts/leboncoin.fr/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/leboncoin.fr/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
 			"address": "@reduck/leboncoin.fr/list_my_ads",
 			"path": "scripts/leboncoin.fr/list_my_ads.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/leboncoin.fr/list_my_ads",
@@ -8712,6 +9414,12 @@
 			"path": "scripts/leboncoin.fr/search_jobs.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/leboncoin.fr/search_jobs",
 			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/leboncoin.fr/search-products",
+			"path": "scripts/leboncoin.fr/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/leboncoin.fr/search-products",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/leboncoin.fr/search",
@@ -8790,6 +9498,48 @@
 			"path": "scripts/lever.co/get_company_jobs.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/lever.co/get_company_jobs",
 			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/lg.com/add_to_cart",
+			"path": "scripts/lg.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lg.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lg.com/get-product-reviews",
+			"path": "scripts/lg.com/get-product-reviews.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lg.com/get-product-reviews",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lg.com/get-product",
+			"path": "scripts/lg.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lg.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lg.com/list_cart_items",
+			"path": "scripts/lg.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lg.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lg.com/list_deals",
+			"path": "scripts/lg.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lg.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lg.com/remove_from_cart",
+			"path": "scripts/lg.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lg.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/lg.com/search-products",
+			"path": "scripts/lg.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/lg.com/search-products",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/lightstream.com/get-loan-rates",
@@ -9083,7 +9833,7 @@
 			"address": "@reduck/linkedin.com/get_post",
 			"path": "scripts/linkedin.com/get_post.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/linkedin.com/get_post",
-			"lastmod": "2026-12-04"
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/linkedin.com/get_profile_comments",
@@ -9563,7 +10313,7 @@
 			"address": "@reduck/lowes.com/search-products",
 			"path": "scripts/lowes.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/lowes.com/search-products",
-			"lastmod": "2026-12-07"
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/lucid.app/download_invoice",
@@ -9875,151 +10625,259 @@
 			"address": "@reduck/malt.com/login_with_google",
 			"path": "scripts/malt.com/login_with_google.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/malt.com/login_with_google",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/malt.com/search_freelancers",
 			"path": "scripts/malt.com/search_freelancers.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/malt.com/search_freelancers",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/malt.com/whoami",
 			"path": "scripts/malt.com/whoami.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/malt.com/whoami",
-			"lastmod": "2026-11-23"
+			"lastmod": "2026-11-30"
+		},
+		{
+			"address": "@reduck/mango.com/add_to_cart",
+			"path": "scripts/mango.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mango.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/mango.com/get-product",
+			"path": "scripts/mango.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mango.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/mango.com/list_cart_items",
+			"path": "scripts/mango.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mango.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/mango.com/list_deals",
+			"path": "scripts/mango.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mango.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/mango.com/remove_from_cart",
+			"path": "scripts/mango.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mango.com/remove_from_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/mango.com/search-products",
+			"path": "scripts/mango.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mango.com/search-products",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/manomano.fr/add_to_cart",
 			"path": "scripts/manomano.fr/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/manomano.fr/add_to_cart",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/manomano.fr/get-product",
 			"path": "scripts/manomano.fr/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/manomano.fr/get-product",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/manomano.fr/list_cart_items",
 			"path": "scripts/manomano.fr/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/manomano.fr/list_cart_items",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/manomano.fr/remove_from_cart",
 			"path": "scripts/manomano.fr/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/manomano.fr/remove_from_cart",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/manomano.fr/search-products",
 			"path": "scripts/manomano.fr/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/manomano.fr/search-products",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/maxicoffee.com/add_to_cart",
+			"path": "scripts/maxicoffee.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/maxicoffee.com/add_to_cart",
+			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/maxicoffee.com/get-product",
+			"path": "scripts/maxicoffee.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/maxicoffee.com/get-product",
+			"lastmod": "2026-12-02"
+		},
+		{
+			"address": "@reduck/maxicoffee.com/list_cart_items",
+			"path": "scripts/maxicoffee.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/maxicoffee.com/list_cart_items",
+			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/maxicoffee.com/remove_from_cart",
+			"path": "scripts/maxicoffee.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/maxicoffee.com/remove_from_cart",
+			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/maxicoffee.com/search-products",
+			"path": "scripts/maxicoffee.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/maxicoffee.com/search-products",
+			"lastmod": "2026-12-05"
 		},
 		{
 			"address": "@reduck/maxjeune-tgvinoui.sncf/search_max_seats",
 			"path": "scripts/maxjeune-tgvinoui.sncf/search_max_seats.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/maxjeune-tgvinoui.sncf/search_max_seats",
-			"lastmod": "2026-10-22"
+			"lastmod": "2026-12-01"
+		},
+		{
+			"address": "@reduck/mediamarkt.ch/get-product",
+			"path": "scripts/mediamarkt.ch/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mediamarkt.ch/get-product",
+			"lastmod": "2026-12-08"
+		},
+		{
+			"address": "@reduck/mediamarkt.ch/search-products",
+			"path": "scripts/mediamarkt.ch/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mediamarkt.ch/search-products",
+			"lastmod": "2026-12-08"
 		},
 		{
 			"address": "@reduck/mediamarkt.de/get-product",
 			"path": "scripts/mediamarkt.de/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mediamarkt.de/get-product",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-12-07"
 		},
 		{
 			"address": "@reduck/mediamarkt.de/search-products",
 			"path": "scripts/mediamarkt.de/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mediamarkt.de/search-products",
-			"lastmod": "2026-11-28"
+			"lastmod": "2026-12-07"
 		},
 		{
 			"address": "@reduck/mediamarkt.es/add_to_cart",
 			"path": "scripts/mediamarkt.es/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mediamarkt.es/add_to_cart",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/mediamarkt.es/get-product",
 			"path": "scripts/mediamarkt.es/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mediamarkt.es/get-product",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-07"
 		},
 		{
 			"address": "@reduck/mediamarkt.es/list_cart_items",
 			"path": "scripts/mediamarkt.es/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mediamarkt.es/list_cart_items",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/mediamarkt.es/remove_from_cart",
 			"path": "scripts/mediamarkt.es/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mediamarkt.es/remove_from_cart",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/mediamarkt.es/search-products",
 			"path": "scripts/mediamarkt.es/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mediamarkt.es/search-products",
-			"lastmod": "2026-11-24"
+			"lastmod": "2026-12-07"
 		},
 		{
 			"address": "@reduck/medium.com/get_article",
 			"path": "scripts/medium.com/get_article.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/medium.com/get_article",
-			"lastmod": "2026-11-05"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/medium.com/get_author_posts",
 			"path": "scripts/medium.com/get_author_posts.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/medium.com/get_author_posts",
-			"lastmod": "2026-11-06"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/medium.com/search",
 			"path": "scripts/medium.com/search.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/medium.com/search",
-			"lastmod": "2026-11-05"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/mercadolibre.com/add_to_cart",
 			"path": "scripts/mercadolibre.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mercadolibre.com/add_to_cart",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/mercadolibre.com/get-product-offers",
 			"path": "scripts/mercadolibre.com/get-product-offers.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mercadolibre.com/get-product-offers",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/mercadolibre.com/get-product",
 			"path": "scripts/mercadolibre.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mercadolibre.com/get-product",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-02"
 		},
 		{
 			"address": "@reduck/mercadolibre.com/list_cart_items",
 			"path": "scripts/mercadolibre.com/list_cart_items.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mercadolibre.com/list_cart_items",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-01"
 		},
 		{
 			"address": "@reduck/mercadolibre.com/remove_from_cart",
 			"path": "scripts/mercadolibre.com/remove_from_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mercadolibre.com/remove_from_cart",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-11-30"
 		},
 		{
 			"address": "@reduck/mercadolibre.com/search-products",
 			"path": "scripts/mercadolibre.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/mercadolibre.com/search-products",
-			"lastmod": "2026-11-25"
+			"lastmod": "2026-12-05"
+		},
+		{
+			"address": "@reduck/mercari.com/add_to_cart",
+			"path": "scripts/mercari.com/add_to_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mercari.com/add_to_cart",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/mercari.com/get-product",
+			"path": "scripts/mercari.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mercari.com/get-product",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/mercari.com/list_cart_items",
+			"path": "scripts/mercari.com/list_cart_items.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mercari.com/list_cart_items",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/mercari.com/list_deals",
+			"path": "scripts/mercari.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mercari.com/list_deals",
+			"lastmod": "2026-12-09"
+		},
+		{
+			"address": "@reduck/mercari.com/remove_from_cart",
+			"path": "scripts/mercari.com/remove_from_cart.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/mercari.com/remove_from_cart",
+			"lastmod": "2026-12-09"
 		},
 		{
 			"address": "@reduck/meteoblue.com/get_14day_forecast",

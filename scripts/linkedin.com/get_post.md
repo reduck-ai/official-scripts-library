@@ -4,7 +4,7 @@ Automatically get LinkedIn post on linkedin.com. Get one LinkedIn post: text, me
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_post`
-- Updated: 2026-12-04 (v39)
+- Updated: 2026-12-09 (v40)
 - Author: Reduck AI (reduck)
 
 ## About

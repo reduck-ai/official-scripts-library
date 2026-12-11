@@ -1,10 +1,10 @@
-# Get ASUS US product
+# Get ASUS store product
 
-Automatically get ASUS US product on asus.com. Read one product page of the ASUS US site (www.asus.com/us) from its URL, as returned by search-products or list_deals: product id, name, model name, brand, description, breadcrumbs, ASUS Store price and regular price with the text the page shows, the saving, the buy status and store link, availability, every picture by colour, the page's tabs (overview, tech specs, support…), and the awards and video reviews the page shows. A product with no store price has price null. ROG product pages (rog.asus.com) are another site and are refused.
+Automatically get ASUS store product on asus.com. Read one product page of an ASUS country store (www.asus.com) from its URL, as returned by search-products or list_deals. It serves the stores of us, uk, de, fr, nl, it, es, be-nl, be-fr, pt, fi, pl, se, dk, cz, hu and ro: the URL names the store, and country reads the same product in another country's store (the shopper's country). Returns product id, name, model name, brand, description, breadcrumbs, store price and regular price with the text the page shows, currency, the saving, in EU stores the lowest price of the 30 days before a promotion, the price label, the store's button and link, the stock status the page declares, every picture by colour, the page's tabs (overview, tech specs, support…), and the awards and video reviews the page shows. The page shows no stock line, delivery, condition or rating: those fields are null (customer reviews are in get-product-reviews). A product with no store price in that country has price null. ROG product pages (rog.asus.com) are another site and are refused.
 
 - Site: asus.com
 - Address: `reduck/asus.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-10 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,7 +17,8 @@ npx @reduck-ai/cli@latest run --script reduck/asus.com/get-product
 
 ## Input
 
-- `url` (string, required): The product page URL on www.asus.com/us, for example the url of a search-products item. A tab of the page (techspec, gallery…) is read as its product.
+- `url` (string, required): The product page URL on www.asus.com, in any of the country stores below, for example the url of a search-products item. A tab of the page (techspec, gallery…) is read as its product.
+- `country` (string, optional): The ASUS store to read the product in, by the code of its country site: us (United States), uk (United Kingdom), de (Germany), fr (France), nl (Netherlands), it (Italy), es (Spain), be-nl and be-fr (Belgium, in Dutch or in French), pt (Portugal), fi (Finland), pl (Poland), se (Sweden), dk (Denmark), cz (Czech Republic), hu (Hungary), ro (Romania). Omit it to read the store of the URL. Give it to see the same product in the shopper's country store.
 
 ## Output
 
@@ -25,45 +26,54 @@ npx @reduck-ai/cli@latest run --script reduck/asus.com/get-product
 - `tabs` (array, required)
 - `colors` (array, required)
 - `images` (array, required)
+- `country` (string, required)
 - `product_id` (string, required)
 - `awards_and_reviews` (array, required)
 - `name` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional): ASUS Store price (starting at), null when the store shows none.
+- `rating` (number | null, optional)
 - `buy_url` (string | null, optional)
 - `currency` (string | null, optional)
-- `buy_status` (string | null, optional): The store's button, for example Buy or Notify me.
+- `delivery` (string | null, optional)
+- `condition` (string | null, optional)
+- `buy_status` (string | null, optional): The store's button, for example Buy, Notify me or See options.
 - `list_price` (number | null, optional): The struck price, when the store shows one above the price.
 - `model_name` (string | null, optional)
 - `price_text` (string | null, optional)
 - `breadcrumbs` (array, optional)
 - `description` (string | null, optional)
-- `availability` (string | null, optional): As the page declares it, for example InStock.
-- `price_wording` (string | null, optional)
+- `availability` (string | null, optional): A stock or delivery line. The product page shows none, so it is null.
+- `lowest_price` (number | null, optional): The lowest price of the 30 days before the promotion, which EU stores show beside a reduced price.
+- `review_count` (integer | null, optional)
+- `stock_status` (string | null, optional): As the page's product data declares it, for example InStock.
+- `price_wording` (string | null, optional): The label beside the price, for example ASUS Store price starting at.
 - `discount_label` (string | null, optional)
+- `shipping_price` (number | null, optional)
 - `list_price_text` (string | null, optional)
+- `lowest_price_label` (string | null, optional)
 
 ## FAQ
 
-### What does "Get ASUS US product" do?
+### What does "Get ASUS store product" do?
 
-Read one product page of the ASUS US site (www.asus.com/us) from its URL, as returned by search-products or list_deals: product id, name, model name, brand, description, breadcrumbs, ASUS Store price and regular price with the text the page shows, the saving, the buy status and store link, availability, every picture by colour, the page's tabs (overview, tech specs, support…), and the awards and video reviews the page shows. A product with no store price has price null. ROG product pages (rog.asus.com) are another site and are refused.
+Read one product page of an ASUS country store (www.asus.com) from its URL, as returned by search-products or list_deals. It serves the stores of us, uk, de, fr, nl, it, es, be-nl, be-fr, pt, fi, pl, se, dk, cz, hu and ro: the URL names the store, and country reads the same product in another country's store (the shopper's country). Returns product id, name, model name, brand, description, breadcrumbs, store price and regular price with the text the page shows, currency, the saving, in EU stores the lowest price of the 30 days before a promotion, the price label, the store's button and link, the stock status the page declares, every picture by colour, the page's tabs (overview, tech specs, support…), and the awards and video reviews the page shows. The page shows no stock line, delivery, condition or rating: those fields are null (customer reviews are in get-product-reviews). A product with no store price in that country has price null. ROG product pages (rog.asus.com) are another site and are refused.
 
-### How do I automatically get ASUS US product on asus.com?
+### How do I automatically get ASUS store product on asus.com?
 
 Ask an AI agent connected to Reduck to run reduck/asus.com/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/asus.com/get-product
 
-### Is there a asus.com API to get ASUS US product?
+### Is there a asus.com API to get ASUS store product?
 
-You do not need one. "Get ASUS US product" drives the real asus.com pages in a browser, so it works whether or not asus.com offers an API for this.
+You do not need one. "Get ASUS store product" drives the real asus.com pages in a browser, so it works whether or not asus.com offers an API for this.
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: country.
 
 ### What does it return?
 
-It returns url, name, tabs, brand, price, colors, images, buy_url, currency, buy_status, list_price, model_name, price_text, product_id, breadcrumbs, description, availability, price_wording, discount_label, list_price_text, awards_and_reviews.
+It returns url, name, tabs, brand, price, colors, images, rating, buy_url, country, currency, delivery, condition, buy_status, list_price, model_name, price_text, product_id, breadcrumbs, description, availability, lowest_price, review_count, stock_status, price_wording, discount_label, shipping_price, list_price_text, awards_and_reviews, lowest_price_label.
 
 ### Do I need to be logged in to asus.com?
 

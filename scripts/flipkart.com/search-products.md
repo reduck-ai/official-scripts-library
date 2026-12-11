@@ -4,7 +4,7 @@ Automatically search Flipkart products on flipkart.com. Search Flipkart India an
 
 - Site: flipkart.com
 - Address: `reduck/flipkart.com/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-09 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

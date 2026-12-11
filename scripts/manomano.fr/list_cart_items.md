@@ -1,11 +1,15 @@
 # List ManoMano cart items
 
-Automatically list ManoMano cart items on manomano.fr. List the items in the ManoMano.fr cart of this browser, as the site holds it: for each line its product id, name, the seller that ships it, quantity, unit price and line price in euros, plus the number of items and the total of the products, delivery not included. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list ManoMano cart items on manomano.fr. See what is in the ManoMano cart of this browser, with sellers, prices and the total in euros.
 
 - Site: manomano.fr
 - Address: `reduck/manomano.fr/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. Each line has the product id, name, seller, quantity, unit price and line price, plus the item count and the products total. The total does not include delivery. No account is needed.
 
 ## Run it
 

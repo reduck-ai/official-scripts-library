@@ -1,10 +1,10 @@
 # List PlayStation Direct deals
 
-Automatically list PlayStation Direct deals on direct.playstation.com. Lists the products of a deals page of PlayStation Direct (direct.playstation.com, the US store of Sony for consoles, accessories and games), section by section as the page shows them: product code, name, link, picture, price and the regular price before the deal in USD, the badge (for example DEAL), the start and end of the deal, stock status, and whether it can be bought. Returns the deals pages of the current sale in tabs (for example the whole sale, accessories, games); pass a tab id to read that page. Without a tab, it reads the first deals page of the store's menu. A product of the page without a reduction has a null list_price. Out of a sale, tabs can be empty and deals with them.
+Automatically list PlayStation Direct deals on direct.playstation.com. Lists the products of a deals page of PlayStation Direct (direct.playstation.com, the US store of Sony for consoles, accessories and games), section by section as the page shows them: product code, name, link, picture, price and the regular price before the deal in USD, the badge (for example DEAL), the start and end of the deal, what the product's tile shows (availability in the page's words: Currently Unavailable, Sign In to Buy, Add to Cart), and whether a shopper who is not signed in can add it to the cart (purchasable). stock_status is the store's own code and can disagree with the tile. Returns the deals pages of the current sale in tabs (for example the whole sale, accessories, games); pass a tab id to read that page. Without a tab, it reads the first deals page of the store's menu. A product of the page without a reduction has a null list_price. Out of a sale, tabs can be empty and deals with them.
 
 - Site: direct.playstation.com
 - Address: `reduck/direct.playstation.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-10 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/direct.playstation.com/list_deals
 
 ### What does "List PlayStation Direct deals" do?
 
-Lists the products of a deals page of PlayStation Direct (direct.playstation.com, the US store of Sony for consoles, accessories and games), section by section as the page shows them: product code, name, link, picture, price and the regular price before the deal in USD, the badge (for example DEAL), the start and end of the deal, stock status, and whether it can be bought. Returns the deals pages of the current sale in tabs (for example the whole sale, accessories, games); pass a tab id to read that page. Without a tab, it reads the first deals page of the store's menu. A product of the page without a reduction has a null list_price. Out of a sale, tabs can be empty and deals with them.
+Lists the products of a deals page of PlayStation Direct (direct.playstation.com, the US store of Sony for consoles, accessories and games), section by section as the page shows them: product code, name, link, picture, price and the regular price before the deal in USD, the badge (for example DEAL), the start and end of the deal, what the product's tile shows (availability in the page's words: Currently Unavailable, Sign In to Buy, Add to Cart), and whether a shopper who is not signed in can add it to the cart (purchasable). stock_status is the store's own code and can disagree with the tile. Returns the deals pages of the current sale in tabs (for example the whole sale, accessories, games); pass a tab id to read that page. Without a tab, it reads the first deals page of the store's menu. A product of the page without a reduction has a null list_price. Out of a sale, tabs can be empty and deals with them.
 
 ### How do I automatically list PlayStation Direct deals on direct.playstation.com?
 

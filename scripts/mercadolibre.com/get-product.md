@@ -1,11 +1,15 @@
 # Get Mercado Livre product
 
-Automatically get Mercado Livre product on mercadolibre.com. Get a Mercado Livre Brazil (mercadolivre.com.br) product from its listing id or link: name, listing and catalog ids, price, list price, condition, seller, stock, images, rating, the number of other offers, and its specifications.
+Automatically get Mercado Livre product on mercadolibre.com. Get a Mercado Livre Brazil product: price, list price, condition, seller, stock, rating and specifications.
 
 - Site: mercadolibre.com
 - Address: `reduck/mercadolibre.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product or compare offers on mercadolivre.com.br. Give it the listing id or the link. You also get the number of other offers for the same product. It needs a browser signed in to Mercado Livre.
 
 ## Run it
 

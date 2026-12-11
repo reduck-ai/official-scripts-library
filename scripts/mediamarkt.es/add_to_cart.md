@@ -1,11 +1,15 @@
 # Add to MediaMarkt Spain cart
 
-Automatically add to MediaMarkt Spain cart on mediamarkt.es. Add a product to the guest shopping cart of this browser on MediaMarkt Spain (mediamarkt.es), by product id or product link, with a quantity from 1 to 10. Returns the cart after the add (number of articles, total in euros, every line) and the product that was added. A product the shop does not sell online, or a link that is not a product page, fails with an error that says so. No sign-in needed; nothing is ordered or paid.
+Automatically add to MediaMarkt Spain cart on mediamarkt.es. Add a product to the MediaMarkt Spain cart of this browser and get the cart as it is after.
 
 - Site: mediamarkt.es
 - Address: `reduck/mediamarkt.es/add_to_cart`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a cart before you buy. Give the product's id or link and a quantity from 1 to 10. You get the number of articles, the total in euros and every line. A product not sold online fails with an error. Nothing is ordered or paid. No account is needed.
 
 ## Run it
 

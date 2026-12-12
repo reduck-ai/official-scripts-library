@@ -1,11 +1,15 @@
 # Remove MUJI Europe product from cart
 
-Automatically remove MUJI Europe product from cart on muji.eu. Remove a product from the guest cart of this browser in a MUJI Europe shop (France, Germany or United Kingdom, chosen with market), whatever its quantity, and return what is left: the item count, the cart total, its currency and each line with its line id, product id, variant id (offerId), name, seller, quantity, unit price and line price, plus removed. Pass a variant id (variant:number) to remove one variant, or a product id or link to remove every variant of that product. A product that is not in the cart gives removed false and the cart unchanged, not an error.
+Automatically remove MUJI Europe product from cart on muji.eu. Remove a product from the MUJI Europe cart of this browser, in France, Germany or the United Kingdom, and see what is left.
 
 - Site: muji.eu
 - Address: `reduck/muji.eu/remove_from_cart`
-- Updated: 2026-11-28 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a variant id to remove one variant, or a product id or link to remove every variant of that product. It removes the line whatever its quantity, and returns the cart total and the lines left. A product that is not in the cart changes nothing and does not cause an error. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Remove a product from the Nocibé cart
 
-Automatically remove a product from the Nocibé cart on nocibe.fr. Remove one line from the Nocibé (nocibe.fr) cart of this browser, whatever its quantity, as the cart page does. Pass the line's item_id and review_hash from List Nocibé cart items: the removal is refused when the line changed since it was read (another quantity or price), and an item that is not in the cart is refused too, so nothing else is ever removed. Returns the item removed, its name, the units removed, and the cart's count and subtotal in euros afterwards. Works as a guest, with no account. Works in your own browser (the extension); Nocibé refuses cloud browsers.
+Automatically remove a product from the Nocibé cart on nocibe.fr. Remove one line from your Nocibé cart, whatever its quantity, and get the cart count and subtotal in euros.
 
 - Site: nocibe.fr
 - Address: `reduck/nocibe.fr/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the item id and the check code from the List Nocibé cart items script. If the line changed since you read it, or is not in the cart, the removal is refused, so nothing else is removed. No account is needed. It works in your own browser through the Reduck extension, because Nocibé refuses cloud browsers.
 
 ## Run it
 

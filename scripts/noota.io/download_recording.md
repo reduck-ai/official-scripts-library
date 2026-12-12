@@ -1,11 +1,15 @@
 # Noota – Download meeting recording
 
-Automatically download meeting recording on noota.io. Opens one of your Noota meetings by its exact title and returns a direct link to download the video recording, along with when that link expires.
+Automatically download meeting recording on noota.io. Get a download link for the video recording of a Noota meeting.
 
 - Site: noota.io
 - Address: `reduck/noota.io/download_recording`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the exact title of the meeting. You get a direct link to download the video, and the time when the link stops working. It needs a browser signed in to Noota.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns title, filename, expiresAt, downloadUrl.
 
 ### Do I need to be logged in to noota.io?
 
-Yes. It acts as you on noota.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the noota.io cookies saved by the Reduck extension.
+Yes. It acts as you on noota.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for noota.io.
 
 ### Does it change anything on noota.io, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/noota.io/download_recording, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/noota.io/download_recording

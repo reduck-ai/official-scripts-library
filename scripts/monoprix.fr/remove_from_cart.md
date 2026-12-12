@@ -1,11 +1,15 @@
 # Remove from Monoprix cart
 
-Automatically remove from Monoprix cart on monoprix.fr. Remove a product line from the courses.monoprix.fr basket, after checking it is still the line you reviewed.
+Automatically remove from Monoprix cart on monoprix.fr. Take a product line out of your Monoprix online grocery basket.
 
 - Site: monoprix.fr
 - Address: `reduck/monoprix.fr/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It removes the line from the basket on courses.monoprix.fr. Before it removes the line, it checks that it is still the line you reviewed. No account is needed.
 
 ## Run it
 

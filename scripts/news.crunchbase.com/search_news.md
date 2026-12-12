@@ -4,7 +4,7 @@ Automatically search Crunchbase News on news.crunchbase.com. Get the newest fund
 
 - Site: news.crunchbase.com
 - Address: `reduck/news.crunchbase.com/search_news`
-- Updated: 2026-11-19 (v6)
+- Updated: 2026-12-04 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -57,7 +57,7 @@ Ask an AI agent connected to Reduck to run reduck/news.crunchbase.com/search_new
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 ### How do I page back through older articles?
 

@@ -1,11 +1,15 @@
 # List Office Depot cart items
 
-Automatically list Office Depot cart items on officedepot.com. List the items in the OfficeDepot.com cart of this browser, as the site holds it: for each line its line id, product id (the item number), offer id (the marketplace offer, null when Office Depot sells it), name, seller (Office Depot or the marketplace seller), quantity, unit price and line price in US dollars, plus the number of items and the subtotal of the cart, before tax and delivery. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count. Saved-for-later items are not included.
+Automatically list Office Depot cart items on officedepot.com. See the items in your OfficeDepot.com cart, with seller, quantity and prices in US dollars.
 
 - Site: officedepot.com
 - Address: `reduck/officedepot.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or check out. Each line shows if Office Depot or a marketplace seller sells it. You also get the item count and the subtotal, before tax and delivery. Saved for later items are not included. No account is needed: it reads the guest cart of the browser.
 
 ## Run it
 

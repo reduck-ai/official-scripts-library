@@ -1,11 +1,15 @@
 # List MUJI Europe cart items
 
-Automatically list MUJI Europe cart items on muji.eu. List the items in the guest cart of this browser in a MUJI Europe shop (France, Germany or United Kingdom, chosen with market; each shop has its own cart), as the shop holds it: the item count, the cart total after discounts and before delivery, its currency, and each line with its line id, product id, variant id (offerId), name, seller, quantity, unit price and line price. No sign-in is needed. An empty cart returns no lines and a count of 0.
+Automatically list MUJI Europe cart items on muji.eu. Get the items in your MUJI Europe cart, with prices and the cart total.
 
 - Site: muji.eu
 - Address: `reduck/muji.eu/list_cart_items`
-- Updated: 2026-11-28 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Choose the shop: France, Germany or United Kingdom. Each shop has its own cart. You get the item count, the total after discounts and before delivery, and each line with its product, quantity and prices. An empty cart gives no lines. No account is needed.
 
 ## Run it
 

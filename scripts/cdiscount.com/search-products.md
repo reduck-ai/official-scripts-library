@@ -4,7 +4,7 @@ Automatically search Cdiscount products on cdiscount.com. Search Cdiscount produ
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/search-products`
-- Updated: 2026-12-07 (v13)
+- Updated: 2026-12-11 (v14)
 - Author: Reduck AI (reduck)
 
 ## About

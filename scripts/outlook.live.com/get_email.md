@@ -1,11 +1,15 @@
 # Read an Outlook.com email
 
-Automatically read an Outlook.com email on outlook.live.com. Read one Outlook.com (outlook.live.com) message's details by its id (as returned by list_emails): subject, sender, recipient, date shown on the message, and body text. Opens the message in the given folder's reading pane, so an unread message becomes read. An unknown folder or an id that is not in the folder fails with an error saying so. A signed-out browser fails with a signed-out error asking to sign in to outlook.live.com.
+Automatically read an Outlook.com email on outlook.live.com. Read one Outlook.com email: subject, sender, recipient, date and body text.
 
 - Site: outlook.live.com
 - Address: `reduck/outlook.live.com/get_email`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it after list_emails to read a message in full. It opens the message, so an unread email becomes read. An unknown folder or id gives an error. It needs a browser signed in to Outlook.com.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns id, to, body, date, sender, subject.
 
 ### Do I need to be logged in to outlook.live.com?
 
-Yes. It acts as you on outlook.live.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the outlook.live.com cookies saved by the Reduck extension.
+Yes. It acts as you on outlook.live.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for outlook.live.com.
 
 ### Does it change anything on outlook.live.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/outlook.live.com/get_email, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/outlook.live.com/get_email

@@ -1,11 +1,15 @@
 # Get a Micro Center product
 
-Automatically get a Micro Center product on microcenter.com. Get one Micro Center (microcenter.com) product by its link or product id, at one store: name, brand, SKU, manufacturer part number, price, currency, availability and the stock or shipping text the store shows, rating and review count when the page gives them, category path and images, plus the store the prices are for. Prices and stock depend on the store: pass store_id (three digits from the site's store picker, for example 081 for Fairfax, VA) or omit it for the web store 029 (shippable items) that Micro Center sets for a new guest. An unknown product id or a link that Micro Center answers with another page fails with an error that says so.
+Automatically get a Micro Center product on microcenter.com. Get the details of one Micro Center product at one store: price, stock, rating and category.
 
 - Site: microcenter.com
 - Address: `reduck/microcenter.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and stock of a product before you go to a store. Prices and stock change from store to store: give a store number, or it uses the web store that ships items. You get the name, brand, SKU, part number, price, stock text and images. No account is needed.
 
 ## Run it
 

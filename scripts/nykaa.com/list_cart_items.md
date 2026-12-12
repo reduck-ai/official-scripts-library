@@ -1,11 +1,15 @@
 # List Nykaa bag items
 
-Automatically list Nykaa bag items on nykaa.com. List the bag (cart) of this browser in the Nykaa India store (nykaa.com): each line with its line id, product id, name, seller, quantity, unit price and line price, plus the number of units and the grand total, in Indian rupees. It reads the guest bag when nobody is signed in; Nykaa needs no delivery pincode for it. An empty bag returns no lines and a null total.
+Automatically list Nykaa bag items on nykaa.com. Get the items in your Nykaa bag, with quantity, prices and the total in Indian rupees.
 
 - Site: nykaa.com
 - Address: `reduck/nykaa.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a beauty order on nykaa.com before you pay. It reads the bag of this browser, also as a guest. An empty bag gives no lines. No account is needed.
 
 ## Run it
 

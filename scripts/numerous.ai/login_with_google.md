@@ -1,11 +1,15 @@
 # Numerous login (Google SSO)
 
-Log into Numerous.ai using your connected Google account. Signs in via Google's account chooser and lands on your Numerous.ai account portal.
+Sign in to Numerous.ai with your Google account and open your account portal.
 
 - Site: numerous.ai
 - Address: `reduck/numerous.ai/login_with_google`
-- Updated: 2026-11-23 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to start a Numerous.ai session before other scripts. It goes through Google's account chooser and signs in as you. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns url, account, loggedIn.
 
 ### Do I need to be logged in to numerous.ai?
 
-Yes. It acts as you on numerous.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the numerous.ai cookies saved by the Reduck extension.
+Yes. It acts as you on numerous.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for numerous.ai.
 
 ### Does it change anything on numerous.ai, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/numerous.ai/login_with_google,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/numerous.ai/login_with_google

@@ -4,7 +4,7 @@ Automatically get LinkedIn post comments on linkedin.com. Get the comments of a 
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_post_comments`
-- Updated: 2026-12-08 (v28)
+- Updated: 2026-12-11 (v29)
 - Author: Reduck AI (reduck)
 
 ## About

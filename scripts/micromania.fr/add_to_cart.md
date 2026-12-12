@@ -1,11 +1,15 @@
 # Add a product to the Micromania cart
 
-Automatically add a product to the Micromania cart on micromania.fr. Add a Micromania product to the shopping cart from its product page link, with an optional quantity, and return the cart as the site holds it afterwards: each line with its product id, name, quantity, unit price and line price in euros, plus the item count and the total of the items. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product page without the add button (out of stock, in store only) fails with an error, and so does a quantity above what the site allows per cart; a link that is not a Micromania product page fails with an error.
+Automatically add a product to the Micromania cart on micromania.fr. Add a Micromania product to the cart and get the cart back, with prices in euros.
 
 - Site: micromania.fr
 - Address: `reduck/micromania.fr/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link and an optional quantity. It adds the product to the cart of the browser, and lines already in the cart stay. Nothing is paid or ordered. A product that is out of stock or sold in store only gives an error, and so does a quantity above the cart limit. No account is needed.
 
 ## Run it
 

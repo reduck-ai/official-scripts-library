@@ -1,11 +1,15 @@
 # Search noon products
 
-Automatically search noon products on noon.com. Search noon (noon.com) by free-text query in the UAE, Saudi Arabia or Egypt store, with noon's sort order, a price range and a brand filter. Returns one page of results: query, country, currency, page, total_results, total_pages, has_next_page and items (product_id, title, brand, brand_code, url, price, list_price, currency, rating, review_count, image_url, availability, seller, express, bestseller, sponsored). A page has 50 results plus the sponsored products noon places among them, marked as sponsored. Prices are in the currency of the store: UAE dirham for the UAE, Saudi riyal for Saudi Arabia, Egyptian pound for Egypt. price is the price the card asks, list_price the struck-through price. Titles are in English, except for products noon lists only in Arabic. noon answers a query that matches nothing with loosely related products. Other noon filters (category, delivery speed, deals, category-specific attributes) are not offered.
+Automatically search noon products on noon.com. Search noon in the UAE, Saudi Arabia or Egypt and get one page of products with price, rating and seller.
 
 - Site: noon.com
 - Address: `reduck/noon.com/search-products`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products on noon. You can sort, set a price range and filter by brand. You get 50 results per page, with title, brand, price and old price in the local currency, rating, seller and sponsored flag. When nothing matches, noon gives loosely related products. Other noon filters, such as category, are not available. No account is needed.
 
 ## Run it
 
@@ -41,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/noon.com/search-products
 
 ### What does "Search noon products" do?
 
-Search noon (noon.com) by free-text query in the UAE, Saudi Arabia or Egypt store, with noon's sort order, a price range and a brand filter. Returns one page of results: query, country, currency, page, total_results, total_pages, has_next_page and items (product_id, title, brand, brand_code, url, price, list_price, currency, rating, review_count, image_url, availability, seller, express, bestseller, sponsored). A page has 50 results plus the sponsored products noon places among them, marked as sponsored. Prices are in the currency of the store: UAE dirham for the UAE, Saudi riyal for Saudi Arabia, Egyptian pound for Egypt. price is the price the card asks, list_price the struck-through price. Titles are in English, except for products noon lists only in Arabic. noon answers a query that matches nothing with loosely related products. Other noon filters (category, delivery speed, deals, category-specific attributes) are not offered.
+Search noon (noon.com) by free-text query in the UAE, Saudi Arabia or Egypt store, with noon's sort order, a price range and a brand filter. Returns one page of results: query, country, currency, page, total_results, total_pages, has_next_page and items (product_id, name, brand, brand_code, url, price, list_price, currency, rating, review_count, images, availability, seller, express, bestseller, sponsored). A page has 50 results plus the sponsored products noon places among them, marked as sponsored. Prices are in the currency of the store: UAE dirham for the UAE, Saudi riyal for Saudi Arabia, Egyptian pound for Egypt. price is the price the card asks, list_price the struck-through price. Titles are in English, except for products noon lists only in Arabic. noon answers a query that matches nothing with loosely related products. Other noon filters (category, delivery speed, deals, category-specific attributes) are not offered.
 
 ### How do I automatically search noon products on noon.com?
 

@@ -1,11 +1,15 @@
 # List Myntra bag items
 
-Automatically list Myntra bag items on myntra.com. Read this browser's myntra.com bag: each line's id, product, sku, brand, size, seller, quantity, unit and line price and MRP in rupees, and the review_hash that Remove from Myntra bag needs, plus the item count and total.
+Automatically list Myntra bag items on myntra.com. List the items in your Myntra bag, with brand, size, seller and prices in rupees.
 
 - Site: myntra.com
 - Address: `reduck/myntra.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the bag before you buy, or before you remove an item. You get each line with its product, size, quantity, price and MRP, plus the item count and the total. Each line also has the value that the Remove from Myntra bag script needs. No account is needed.
 
 ## Run it
 

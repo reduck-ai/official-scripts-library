@@ -1,11 +1,15 @@
 # Noota login (Google SSO)
 
-Log into Noota with Continue with Google, handling the Google account chooser and consent screen, and land on your Noota dashboard. Returns straight away if you are already signed in, and reports the Noota account email. Stops instead of signing up if the Google account has no Noota account. Optionally pass which Google account to use. Needs a browser already signed in to Google.
+Sign in to Noota with your Google account and land on your Noota dashboard.
 
 - Site: noota.io
 - Address: `reduck/noota.io/login_with_google`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Noota scripts. It returns at once if you are already signed in, and tells you the Noota account email. It does not create a Noota account if your Google account has none. You can choose which Google account to use. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/noota.io/login_with_google, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/noota.io/login_with_google

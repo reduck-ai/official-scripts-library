@@ -1,11 +1,15 @@
 # Search Micro Center products
 
-Automatically search Micro Center products on microcenter.com. Search Micro Center (microcenter.com) by free-text query and return one page of results (24 per page) at one store: query, page, sort, the store the prices are for, total_count, page_count, has_next_page and items (product_id, sku, name, brand, url, price, original_price when a saving is shown, currency, category, availability text, image_url). Sort by relevance, price_low, price_high, top_rated, most_reviewed or newest. Prices and stock depend on the store: pass store_id (three digits from the site's store picker, for example 081 for Fairfax, VA) or omit it for the web store 029 (shippable items) that Micro Center sets for a new guest; a store lists the items in stock there. Micro Center answers a query it does not match with a list of other products, not with an empty list. A page past page_count returns an empty list.
+Automatically search Micro Center products on microcenter.com. Search Micro Center at one store, with price, availability and category for each product.
 
 - Site: microcenter.com
 - Address: `reduck/microcenter.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-07 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check prices and stock at a Micro Center store. It returns 24 results per page, with six sort orders. Without a store id, you get the web store of items that can ship. When nothing matches, Micro Center returns other products instead of an empty list. No account is needed.
 
 ## Run it
 
@@ -39,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/microcenter.com/search-products
 
 ### What does "Search Micro Center products" do?
 
-Search Micro Center (microcenter.com) by free-text query and return one page of results (24 per page) at one store: query, page, sort, the store the prices are for, total_count, page_count, has_next_page and items (product_id, sku, name, brand, url, price, original_price when a saving is shown, currency, category, availability text, image_url). Sort by relevance, price_low, price_high, top_rated, most_reviewed or newest. Prices and stock depend on the store: pass store_id (three digits from the site's store picker, for example 081 for Fairfax, VA) or omit it for the web store 029 (shippable items) that Micro Center sets for a new guest; a store lists the items in stock there. Micro Center answers a query it does not match with a list of other products, not with an empty list. A page past page_count returns an empty list.
+Search Micro Center (microcenter.com) by free-text query and return one page of results (24 per page) at one store: query, page, sort, the store the prices are for, total_count, page_count, has_next_page and items (product_id, sku, name, brand, url, price, original_price when a saving is shown, currency, category, availability text, images). Sort by relevance, price_low, price_high, top_rated, most_reviewed or newest. Prices and stock depend on the store: pass store_id (three digits from the site's store picker, for example 081 for Fairfax, VA) or omit it for the web store 029 (shippable items) that Micro Center sets for a new guest; a store lists the items in stock there. Micro Center answers a query it does not match with a list of other products, not with an empty list. A page past page_count returns an empty list.
 
 ### How do I automatically search Micro Center products on microcenter.com?
 

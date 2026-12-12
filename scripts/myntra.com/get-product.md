@@ -1,11 +1,15 @@
 # Get Myntra product
 
-Automatically get Myntra product on myntra.com. Read one myntra.com product by its link: name, brand, price and MRP in rupees, colour, category, gender, country of origin, rating, rating count, details, images, sellers, and every size with its sku, price and availability. Takes the link Search Myntra products returns.
+Automatically get Myntra product on myntra.com. Get one Myntra product with its price in rupees, rating, sellers and the stock of each size.
 
 - Site: myntra.com
 - Address: `reduck/myntra.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product link that Search Myntra products returns. You also get the brand, colour, category, details and images. Use it to check a price or whether your size is available. No account is needed.
 
 ## Run it
 

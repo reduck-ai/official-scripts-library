@@ -1,11 +1,15 @@
 # Search Monster jobs
 
-Automatically search Monster jobs on monster.com. Search Monster's US job listings by free-text keyword and optional free-text location (city/state, e.g. "Austin, TX"; omit for a nationwide/remote search). Returns total (jobs on this page, max 18), estimatedTotal (Monster's own broader estimate across the full index) and jobs (jobId, title, company, location, remote, salary, currency, datePosted, url, applyUrl). Monster always searches scoped to the US regardless of the location text typed — this mirrors monster.com's own site behavior (it is a US-market board); a non-US location (e.g. "Paris, France") is not rejected — Monster's own geocoding can silently match a same-named US place instead (e.g. resolving to Paris, Maine) and return results for that place. Paginates via page (1, 2, ...; 18 results/page); results may repeat sponsored/promoted listings across pages, matching the site's own behavior. A keyword with no matches returns total:0, jobs:[] — not an error.
+Automatically search Monster jobs on monster.com. Search Monster US jobs by keyword and location, with title, company, salary, date posted and apply link.
 
 - Site: monster.com
 - Address: `reduck/monster.com/search_jobs`
-- Updated: 2026-10-20 (v12)
+- Updated: 2026-11-30 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find jobs in the US, or remote jobs when you give no location. Each page has up to 18 jobs. Monster searches only in the US, so a non-US place can match a US town with the same name. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/monster.com/search_jobs, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/monster.com/search_jobs

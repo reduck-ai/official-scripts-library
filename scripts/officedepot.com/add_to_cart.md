@@ -1,11 +1,15 @@
 # Add Office Depot product to cart
 
-Automatically add Office Depot product to cart on officedepot.com. Add an OfficeDepot.com product to the cart of this browser, by its link or item number, with a quantity from 1 to 99, and return the whole cart afterwards: each line with its line id, product id (the item number), offer id, name, seller (Office Depot or the marketplace seller), quantity, unit price and line price in US dollars, plus the item count and the subtotal. Works as a guest, with no account: lines already in the cart stay and are listed too. Office Depot adds the item for delivery to the ZIP code it assigns to a new guest browser. Nothing is paid or ordered. A product that cannot be added to the cart, an unknown item number and a link that is not an Office Depot product page fail with an error that says so.
+Automatically add Office Depot product to cart on officedepot.com. Add an Office Depot product to the cart of this browser and get the cart afterwards, with prices in US dollars.
 
 - Site: officedepot.com
 - Address: `reduck/officedepot.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link or item number and a quantity from 1 to 99. It adds the item to the cart as you, and lines already in the cart stay. Office Depot adds the item for delivery to the ZIP code it gives a new guest browser. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

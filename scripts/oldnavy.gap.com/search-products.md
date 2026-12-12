@@ -1,11 +1,15 @@
 # Search Old Navy products
 
-Automatically search Old Navy products on oldnavy.gap.com. Search the Old Navy US store (oldnavy.gap.com) by free text, with the sort orders and filters of the site. Returns one page of up to 200 products as the site lists them: the product id, the id and link of the first color, the name, the sale and regular price range in US dollars, the rating, the review count, the number of colors, the image, the badges and offers shown on the card, and up to 5 colors with their own id, price and image. Also returns the total number of results, the page count, whether a next page exists, and the filters the site offers for this search (department, size, color, fit and more), each value with its result count. A search with no match, or a page past the last one, returns an empty list. When Old Navy sends a search term to another page (for example a help page), the list is empty and redirectUrl gives that page. Pass a productId or url to Get Old Navy product to see the sizes.
+Automatically search Old Navy products on oldnavy.gap.com. Search the Old Navy US store by text and get up to 200 products per page with price, rating and colors.
 
 - Site: oldnavy.gap.com
 - Address: `reduck/oldnavy.gap.com/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare clothes on Old Navy. You can sort and filter by department, size, color, fit and more. Pass a product id to the Get Old Navy product script to see the sizes. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 

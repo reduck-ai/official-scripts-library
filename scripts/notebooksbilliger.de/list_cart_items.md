@@ -1,11 +1,15 @@
 # List notebooksbilliger.de cart items
 
-Automatically list notebooksbilliger.de cart items on notebooksbilliger.de. Read the notebooksbilliger.de cart of this browser: item count, total of the item prices, and each line with its product id, article number, name, quantity, unit price and line price in euros, plus a review_hash per line to pass to Remove from notebooksbilliger.de cart. Free add-ons the site puts in the cart with a product are lines too. An empty cart returns no lines. On a browser that does not keep the site's cookies between runs, the cart is empty each time.
+Automatically list notebooksbilliger.de cart items on notebooksbilliger.de. Read the notebooksbilliger.de cart of this browser: each line with its name, quantity and prices in euros.
 
 - Site: notebooksbilliger.de
 - Address: `reduck/notebooksbilliger.de/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you remove items or order. Free add-ons that the site adds with a product are lines too. An empty cart returns no lines. On a browser that does not keep cookies between runs, the cart is empty each time. No account is needed.
 
 ## Run it
 

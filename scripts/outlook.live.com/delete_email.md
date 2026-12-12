@@ -1,11 +1,15 @@
 # Delete an Outlook.com email
 
-Automatically delete an Outlook.com email on outlook.live.com. Delete one received Outlook.com (outlook.live.com) message by its id (from list_emails). Confirms the message is actually gone and that exactly one message was removed, rather than assuming the action worked, and then reports whether it is still recoverable: deleting from an ordinary folder files the message in Deleted Items, while deleting from Junk Email destroys it outright. When it is recoverable the id it now has in Deleted Items is returned. Drafts are not supported, because selecting a draft opens it in the composer. Deleting from Deleted Items is also refused, since that is permanent and Outlook gates it behind a confirmation dialog.
+Automatically delete an Outlook.com email on outlook.live.com. Delete one received Outlook.com email and learn if you can still recover it.
 
 - Site: outlook.live.com
 - Address: `reduck/outlook.live.com/delete_email`
-- Updated: 2026-11-20 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the email's id from the list_emails script. It checks that exactly one email is gone. An email from a normal folder goes to Deleted Items, and you get its new id there. An email from Junk Email is deleted for good. It does not delete drafts or emails already in Deleted Items. It deletes the email as you. It needs a browser signed in to Outlook.com.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns id, folder, deleted, permanent, remaining, recoverableAs, recoverabil
 
 ### Do I need to be logged in to outlook.live.com?
 
-Yes. It acts as you on outlook.live.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the outlook.live.com cookies saved by the Reduck extension.
+Yes. It acts as you on outlook.live.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for outlook.live.com.
 
 ### Does it change anything on outlook.live.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/outlook.live.com/delete_email,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/outlook.live.com/delete_email

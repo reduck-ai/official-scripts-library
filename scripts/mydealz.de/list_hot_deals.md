@@ -1,11 +1,15 @@
 # List mydealz hot deals
 
-Automatically list mydealz hot deals on mydealz.de. List the deals on the hot tab of mydealz (Germany's deal community), one page of 30 at a time, in the order the site shows them. Each deal has its id, link, title, type (deal or voucher), temperature (the community vote), price and previous price in euros, discount, shipping, voucher code, merchant, category, image, who posted it, comment count, dates, and whether it is expired or local. Pass the id or link to Get mydealz deal for the full description. A page past the last one returns an empty list.
+Automatically list mydealz hot deals on mydealz.de. Get the hot deals on mydealz, 30 at a time, with price, discount, temperature and merchant.
 
 - Site: mydealz.de
 - Address: `reduck/mydealz.de/list_hot_deals`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the best deals of Germany's deal community. Each deal has its price in euros, voucher code, shipping and comment count. Pass a deal to the Get mydealz deal script for its full description. A page past the last one gives an empty list. No account is needed.
 
 ## Run it
 

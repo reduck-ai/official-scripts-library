@@ -1,11 +1,15 @@
 # Search notebooksbilliger.de products
 
-Automatically search notebooksbilliger.de products on notebooksbilliger.de. Search notebooksbilliger.de by free-text query, 48 products a page. Returns the total result count, whether there is a next page, and for each product its id, article number, link, name, brand, category, price and recommended price (UVP) in euros, the campaign label and discount it shows, availability text, rating, review count, highlights and image. A query with no match, or a page past the last, returns an empty list. Pass a product id to Get notebooksbilliger.de product.
+Automatically search notebooksbilliger.de products on notebooksbilliger.de. Search notebooksbilliger.de products and get 48 results a page, with prices, discounts and availability.
 
 - Site: notebooksbilliger.de
 - Address: `reduck/notebooksbilliger.de/search-products`
-- Updated: 2026-11-28 (v4)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products on notebooksbilliger.de. Each product gives its name, brand, category, price and recommended price in euros, discount, availability, rating and highlights. A query with no match gives an empty list. For one product's details, use the Get notebooksbilliger.de product script. No account is needed.
 
 ## Run it
 

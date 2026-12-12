@@ -1,11 +1,15 @@
 # Reset Muse (muse.ai)
 
-Automatically reset Muse (muse.ai) on muse.ai. Reset the signed-in Muse account (Meta's personal agent at muse.ai) to a new account's state: the same reset as Muse's own Settings > Data controls > Reset Muse. Muse permanently deletes all its data: every chat and its history, its memory (MEMORY.md, the daily notes, the nightly profile of the user), files, spaces and active tasks, and starts again with an empty memory, its default scheduled tasks and a welcome message in the main chat. Only the user's name, which Muse takes from the Meta account, stays. Use it for a clean slate, for example before an eval: deleting memory files is not enough, as Muse also recalls from its past chats. After a reset, Muse's memory files are its empty templates (MEMORY.md with its headings only, near-empty banks under memory/bank/), and Muse can add empty indexes such as memory/people/INDEX.md: they hold nothing about the user. Their modifiedAt can be older than the reset, so check a reset by the chats (only the main chat left) or by reading the files, not by their dates. This cannot be undone: pass confirm: true to run it. The run returns once the new account is ready to answer, with how many chats there were before and after. A run that fails after it started can still have reset the account: check with muse.ai/list_chats (only the main chat left) before you run it again. Run Muse scripts one at a time: Muse lets only a few browser tabs hold an account's connection. Requires a signed-in session: a signed-out browser fails at once with an error that says so.
+Automatically reset Muse (muse.ai) on muse.ai. Reset your Muse account at muse.ai to the state of a new account.
 
 - Site: muse.ai
 - Address: `reduck/muse.ai/reset_muse`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-04 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it for a clean slate, for example before a test. It does the same reset as Muse's own Settings, and it permanently deletes all chats, memory, files, spaces and active tasks. Only your name stays. This cannot be undone, so you must confirm it in the input. You get the number of chats before and after. Run Muse scripts one at a time. It needs a browser signed in to Muse.
 
 ## Run it
 

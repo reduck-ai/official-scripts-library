@@ -1,11 +1,15 @@
 # Remove from Myntra bag
 
-Automatically remove from Myntra bag on myntra.com. Remove one line from this browser's myntra.com bag. Takes the line id and its review_hash from List Myntra bag items, refuses when the line changed since, then returns the bag.
+Automatically remove from Myntra bag on myntra.com. Remove one line from your Myntra bag and get the bag as it is after.
 
 - Site: myntra.com
 - Address: `reduck/myntra.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the line id and its check code from List Myntra bag items. If the line changed since you read it, it refuses to remove it. It removes the line from the bag of this browser. No account is needed.
 
 ## Run it
 

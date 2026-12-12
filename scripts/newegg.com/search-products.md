@@ -1,11 +1,15 @@
 # Search Newegg products
 
-Automatically search Newegg products on newegg.com. Search Newegg (newegg.com) products by keyword, one results page at a time, with sort. Returns item numbers, titles, prices, sellers and the total count; a search with no match or a page past the last returns an empty list.
+Automatically search Newegg products on newegg.com. Search Newegg products by keyword and get item numbers, titles, prices and sellers, one page at a time.
 
 - Site: newegg.com
 - Address: `reduck/newegg.com/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-10 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare prices or find a product on Newegg. You can sort the results, and you get the total count. A search with no match or a page after the last one gives an empty list. No account is needed.
 
 ## Run it
 

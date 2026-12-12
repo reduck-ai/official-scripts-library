@@ -1,11 +1,15 @@
 # List calendar events (Outlook)
 
-Automatically list calendar events (Outlook) on outlook.live.com. List events from the signed-in Outlook consumer calendar for a given week.
+Automatically list calendar events (Outlook) on outlook.live.com. Get the events of one week from your personal Outlook calendar.
 
 - Site: outlook.live.com
 - Address: `reduck/outlook.live.com/list_events`
-- Updated: 2026-11-20 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see your plans for a week or to find a free slot. It works on the personal Outlook calendar. It only reads data. It needs a browser signed in to Outlook.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns days, count, events, weekEnd, weekStart.
 
 ### Do I need to be logged in to outlook.live.com?
 
-Yes. It acts as you on outlook.live.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the outlook.live.com cookies saved by the Reduck extension.
+Yes. It acts as you on outlook.live.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for outlook.live.com.
 
 ### Does it change anything on outlook.live.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/outlook.live.com/list_events, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/outlook.live.com/list_events

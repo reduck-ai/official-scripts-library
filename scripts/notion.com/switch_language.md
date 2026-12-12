@@ -1,11 +1,15 @@
 # Notion display language switcher
 
-Switch the display language for the current Notion account, via Settings > Preferences > Language. Supports fr, de, en, it, es.
+Change the display language of your Notion account.
 
 - Site: notion.com
 - Address: `reduck/notion.com/switch_language`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+It changes the language in Settings, Preferences, Language. It supports French, German, English, Italian and Spanish. It changes the setting as you. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns docLang, language, alreadySet.
 
 ### Do I need to be logged in to notion.com?
 
-Yes. It acts as you on notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for notion.com.
 
 ### Does it change anything on notion.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/notion.com/switch_language, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/notion.com/switch_language

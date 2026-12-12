@@ -1,11 +1,15 @@
 # Search mydealz deals
 
-Automatically search mydealz deals on mydealz.de. Search the deals and vouchers posted on mydealz (Germany's deal community) by keyword, with the site's own filters: sort order, hide expired or local offers, price range, minimum temperature (the community vote) and period. Returns one page of 30 results with the page count. Each deal has its id, link, title, type, temperature, price and previous price in euros, discount, shipping, voucher code, merchant, category, image, who posted it, comment count, dates, and whether it is expired or local. Without a period, mydealz searches the last year. A search with no match returns an empty list.
+Automatically search mydealz deals on mydealz.de. Search the deals and vouchers posted on mydealz, with prices in euros, voucher codes and the community vote.
 
 - Site: mydealz.de
 - Address: `reduck/mydealz.de/search_deals`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find good offers in Germany on a product or a shop. You can sort, hide expired or local offers, and filter by price, vote or period. Each deal has its price, previous price, merchant, voucher code and comment count. Without a period, it searches the last year. No account is needed.
 
 ## Run it
 

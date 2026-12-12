@@ -1,11 +1,15 @@
 # Search Overstock products
 
-Automatically search Overstock products on overstock.com. Search Overstock products by keyword, one results page at a time. Gives each product's id, name, link, price, comparison price, rating, review count and image, with the number of pages. Overstock does not state the number of results. A search with no match, or a page after the last one, gives an empty items list.
+Automatically search Overstock products on overstock.com. Search Overstock and get each product's price, comparison price, rating, review count and image.
 
 - Site: overstock.com
 - Address: `reduck/overstock.com/search-products`
-- Updated: 2026-11-26 (v2)
+- Updated: 2026-12-08 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products on Overstock. You get one page at a time and the number of pages. Overstock does not give the number of results. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 

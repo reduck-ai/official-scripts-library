@@ -1,11 +1,15 @@
 # Search meteoblue locations
 
-Automatically search meteoblue locations on meteoblue.com. Search meteoblue's location index by place name, as its search box does, and get one page of matching places in meteoblue's order: name, region, country, coordinates, timezone, id and the location url that meteoblue.com/get_14day_forecast takes. Pass page to read further pages; an unknown name returns an empty list.
+Automatically search meteoblue locations on meteoblue.com. Find places on meteoblue by name, with their coordinates, timezone and forecast link.
 
 - Site: meteoblue.com
 - Address: `reduck/meteoblue.com/search_locations`
-- Updated: 2026-10-29 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get the right place before you ask for a forecast. You get each place's name, region, country, coordinates, timezone, id and the link that the meteoblue 14-day forecast script takes. Results come one page at a time, in meteoblue's order. An unknown name gives an empty list. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/meteoblue.com/search_locations
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/meteoblue.com/search_locations

@@ -1,11 +1,15 @@
 # List Newegg cart items
 
-Automatically list Newegg cart items on newegg.com. List the items in your Newegg (newegg.com) cart: for each line its item number, name, seller, quantity, unit price and line price, plus the item count and total in USD. An empty cart returns count 0 and an empty list. Saved-for-later items are not included.
+Automatically list Newegg cart items on newegg.com. List the items in your Newegg cart, with seller, quantity and price, plus the total in US dollars.
 
 - Site: newegg.com
 - Address: `reduck/newegg.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. Each line has the item number, name, seller, quantity, unit price and line price. Items saved for later are not included. An empty cart gives a count of 0. No account is needed.
 
 ## Run it
 

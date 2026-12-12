@@ -1,11 +1,15 @@
 # Search Nocibé products
 
-Automatically search Nocibé products on nocibe.fr. Search the Nocibé French beauty store (nocibe.fr, prices in euros) by free text, with the site's sort orders. Returns one page of 48 products: the total number of results, the page count and has_next_page, then for each product its product id, the code of the size shown (offer_id), brand, line, name, size, category, link, price, list price and discount, rating and review count, whether it is in stock, the seller (Nocibé or a partner seller, marketplace true) and image. Stop paging when has_next_page is false; a page past the last one returns an empty list. A search with no match returns an empty list. Pass product_id to Get Nocibé product for every size. Works in your own browser (the extension); Nocibé refuses cloud browsers.
+Automatically search Nocibé products on nocibe.fr. Search the Nocibé beauty store by text and get 48 products per page with price, discount, rating and stock.
 
 - Site: nocibe.fr
 - Address: `reduck/nocibe.fr/search-products`
-- Updated: 2026-11-27 (v2)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare beauty products on nocibe.fr, with prices in euros. Each product comes with its brand, size, seller and link, and you can sort the results. Pass the product id to the Get Nocibé product script to see every size. It works on your own browser, through the Reduck extension, because Nocibé refuses cloud browsers. No account is needed.
 
 ## Run it
 

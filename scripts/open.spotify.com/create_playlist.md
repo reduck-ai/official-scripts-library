@@ -1,11 +1,15 @@
 # Create a Spotify playlist
 
-Automatically create a Spotify playlist on open.spotify.com. Create a playlist on the signed-in Spotify account, with a name, an optional description, and private (the default) or public. Returns the new playlist's id, uri and link, with the name, description and visibility read back from Spotify after saving. Spotify allows several playlists with one name, so calling it twice creates two. Use delete_playlist to undo it.
+Automatically create a Spotify playlist on open.spotify.com. Create a new Spotify playlist with a name and an optional description.
 
 - Site: open.spotify.com
 - Address: `reduck/open.spotify.com/create_playlist`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+The playlist is private by default, or public if you ask. You get its id and link, and the name, description and visibility as Spotify saved them. Spotify allows many playlists with the same name, so two runs make two playlists. To undo it, use the delete_playlist script. It needs a browser signed in to Spotify.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns id, uri, url, name, public, verified, description.
 
 ### Do I need to be logged in to open.spotify.com?
 
-Yes. It acts as you on open.spotify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the open.spotify.com cookies saved by the Reduck extension.
+Yes. It acts as you on open.spotify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for open.spotify.com.
 
 ### Does it change anything on open.spotify.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/open.spotify.com/create_playli
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/open.spotify.com/create_playlist

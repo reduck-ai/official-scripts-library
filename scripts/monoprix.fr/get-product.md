@@ -1,11 +1,15 @@
 # Get Monoprix product
 
-Automatically get Monoprix product on monoprix.fr. Read one monoprix.fr product by its link.
+Automatically get Monoprix product on monoprix.fr. Get the details of one Monoprix product from its link.
 
 - Site: monoprix.fr
 - Address: `reduck/monoprix.fr/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it on a product link from the search-products script or from monoprix.fr. It reads one product at a time. No account is needed.
 
 ## Run it
 
@@ -29,9 +33,9 @@ npx @reduck-ai/cli@latest run --script reduck/monoprix.fr/get-product
 - `available` (boolean, required)
 - `unit` (string | null, optional)
 - `brand` (string | null, optional)
+- `images` (array, optional)
 - `details` (object, optional): Labelled facts from the product sheet, e.g. ingredients, allergens, manufacturer
 - `pack_size` (string | null, optional)
-- `image_urls` (array, optional)
 - `unit_price` (number | null, optional)
 - `description` (string | null, optional): Product description as plain text
 - `product_uuid` (string, optional)
@@ -56,7 +60,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, unit, brand, price, details, currency, available, pack_size, image_urls, unit_price, description, product_uuid.
+It returns id, url, name, unit, brand, price, images, details, currency, available, pack_size, unit_price, description, product_uuid.
 
 ### Do I need to be logged in to monoprix.fr?
 

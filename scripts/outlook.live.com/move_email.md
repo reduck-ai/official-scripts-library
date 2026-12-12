@@ -1,11 +1,15 @@
 # Move an Outlook.com email to a folder
 
-Automatically move an Outlook.com email to a folder on outlook.live.com. Move one Outlook.com (outlook.live.com) message to another folder by its id (from list_emails). Any folder in your folder list can be the destination, named exactly as it appears there. The move is confirmed on both sides — the message must have left the source and arrived in the destination — and because Outlook gives a message a new id in its new folder, that new id is returned for any follow-up call. Taking a message out of Junk Email is confirmed automatically without accepting Outlook's offer to stop future mail from that sender being treated as junk. Drafts are not supported.
+Automatically move an Outlook.com email to a folder on outlook.live.com. Move an Outlook.com email to another folder.
 
 - Site: outlook.live.com
 - Address: `reduck/outlook.live.com/move_email`
-- Updated: 2026-11-20 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to sort your mail, for example to take a message out of Junk Email. Give it the email id from list_emails and the folder name. It checks that the email arrived in the new folder and gives you its new id. Drafts are not supported. It needs a browser signed in to Outlook.com.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns id, moved, newId, folder, toFolder, leftSource, conversationId, confi
 
 ### Do I need to be logged in to outlook.live.com?
 
-Yes. It acts as you on outlook.live.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the outlook.live.com cookies saved by the Reduck extension.
+Yes. It acts as you on outlook.live.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for outlook.live.com.
 
 ### Does it change anything on outlook.live.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/outlook.live.com/move_email, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/outlook.live.com/move_email

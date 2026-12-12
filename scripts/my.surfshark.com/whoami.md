@@ -1,11 +1,15 @@
 # Surfshark whoami (signed-in account)
 
-Report which Surfshark account this browser is signed in as: the account email. When the browser is not signed in to Surfshark, the run fails with a signed-out error asking you to sign in, so it can be used to check a session before running other Surfshark scripts.
+Check which Surfshark account this browser is signed in to: the account email.
 
 - Site: my.surfshark.com
 - Address: `reduck/my.surfshark.com/whoami`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Surfshark scripts. If the browser is signed out, the run fails and asks you to sign in. It needs a browser signed in to Surfshark.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns email, evidence, loggedIn.
 
 ### Do I need to be logged in to my.surfshark.com?
 
-Yes. It acts as you on my.surfshark.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the my.surfshark.com cookies saved by the Reduck extension.
+Yes. It acts as you on my.surfshark.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for my.surfshark.com.
 
 ### Does it change anything on my.surfshark.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/my.surfshark.com/whoami, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/my.surfshark.com/whoami

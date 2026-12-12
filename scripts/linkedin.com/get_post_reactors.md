@@ -4,7 +4,7 @@ Automatically get LinkedIn post reactors on linkedin.com. Total reaction count p
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_post_reactors`
-- Updated: 2026-12-07 (v24)
+- Updated: 2026-12-11 (v25)
 - Author: Reduck AI (reduck)
 
 ## About

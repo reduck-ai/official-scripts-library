@@ -1,11 +1,15 @@
 # Read what Muse did in a chat (muse.ai)
 
-Automatically read what Muse did in a chat (muse.ai) on muse.ai. Read what Muse (Meta's personal agent at muse.ai) did to answer in one chat of the signed-in account, as its activity panel records it: each task Muse worked on, with every step in order (the main agent's tool calls and those of the browser agent it launched), each step's title, status, time and report, and the screenshots Muse's browser took during that step. Also the web searches Muse ran for the chat's replies, with their queries.
+Automatically read what Muse did in a chat (muse.ai) on muse.ai. See what Muse, Meta's personal agent, did to answer in a chat: each step, its result and its screenshots.
 
 - Site: muse.ai
 - Address: `reduck/muse.ai/get_activity`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+You also get the web searches Muse ran. Each step's report is written by Muse itself, so check it against the screenshots. Use it to understand how Muse reached an answer. It needs a browser signed in to muse.ai.
 
 ## Run it
 

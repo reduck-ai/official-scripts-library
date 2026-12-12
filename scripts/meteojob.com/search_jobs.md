@@ -1,11 +1,15 @@
 # Search Meteojob jobs
 
-Automatically search Meteojob jobs on meteojob.com. Search Meteojob's French job listings by free-text keyword and optional free-text location. Location text is validated before being used in the search — an unrecognized location raises an error rather than silently falling back to a nationwide search. Returns total and jobs (id, title, url, company, location, contractType, jobType, telework, salary, skills, publishedAt, highlight). Pagination is 1-based (20 results per page, matching the site's own page size). An unmatched keyword returns total:0, jobs:[] — not an error. Salary is the site's own free-text display string (e.g. "50 000 € - 60 000 € par an") since offers price ranges inconsistently (annual/hourly/monthly, disclosed or not).
+Automatically search Meteojob jobs on meteojob.com. Search French job listings on Meteojob by keyword and location, with the company, contract, telework and salary of each job.
 
 - Site: meteojob.com
 - Address: `reduck/meteojob.com/search_jobs`
-- Updated: 2026-11-04 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find jobs in France. It returns 20 jobs per page, with the total. A location that the site does not know gives an error, so the search does not become nationwide by mistake. The salary is the text the site shows, because offers give it in different ways. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/meteojob.com/search_jobs, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/meteojob.com/search_jobs

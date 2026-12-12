@@ -1,11 +1,15 @@
 # List Monoprix cart items
 
-Automatically list Monoprix cart items on monoprix.fr. List the products in the courses.monoprix.fr basket.
+Automatically list Monoprix cart items on monoprix.fr. See the products in your Monoprix basket on courses.monoprix.fr.
 
 - Site: monoprix.fr
 - Address: `reduck/monoprix.fr/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the basket before you change it or order. It reads the basket of the browser. No account is needed.
 
 ## Run it
 

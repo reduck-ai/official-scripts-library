@@ -1,11 +1,15 @@
 # Add to Overstock cart
 
-Automatically add to Overstock cart on overstock.com. Add an Overstock product to the cart of this browser, from its id or page link, with a quantity from 1 to 10. A product sold in several options (color, size) needs optionId, from get-product. Gives the cart after the add. An unknown product, an unknown option, a missing option, an option that cannot be bought, or a quantity above the stock gives an error that says so, and nothing is added.
+Automatically add to Overstock cart on overstock.com. Add an Overstock product to the cart of this browser and get the cart after the add.
 
 - Site: overstock.com
 - Address: `reduck/overstock.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare a cart on Overstock from a product id or link, with a quantity from 1 to 10. A product with colors or sizes needs an option id from the get-product script. If the product or option is unknown, or the quantity is above the stock, nothing is added and the error says why. No account is needed.
 
 ## Run it
 

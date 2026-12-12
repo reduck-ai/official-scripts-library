@@ -1,11 +1,15 @@
 # Add a product to the Nocibé cart
 
-Automatically add a product to the Nocibé cart on nocibe.fr. Add one size of a Nocibé (nocibe.fr) product, from Nocibé or a partner seller, to the cart of this browser, with a quantity from 1 to 10, as the product page's add to cart button does. Give the product id or link and, for a product with several sizes, the offer_id of one size (from Get Nocibé product); a link with ?variant= names the size itself. Returns the product id, offer id, name, size, seller, the units added and now in the cart, the line's item_id and review_hash (for Remove a product from the Nocibé cart), and the cart's count and subtotal in euros. Works as a guest, with no account: lines already in the cart stay. An unknown product, a size the product does not have, a missing offer_id for a product with several sizes, and a size that is out of stock are refused with an error, and nothing is added. Nothing is paid or ordered. Works in your own browser (the extension); Nocibé refuses cloud browsers.
+Automatically add a product to the Nocibé cart on nocibe.fr. Add one size of a Nocibé product to your cart and get the cart count and subtotal in euros.
 
 - Site: nocibe.fr
 - Address: `reduck/nocibe.fr/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product id or link, the size id for a product with several sizes, and a quantity from 1 to 10. It works for products sold by Nocibé or by a partner seller. An unknown product or a size out of stock is refused, and nothing is added. It adds the product to the cart of this browser, as a guest. Nothing is paid or ordered. It works only on your own browser, through the Reduck extension, because Nocibé refuses cloud browsers. No account is needed.
 
 ## Run it
 

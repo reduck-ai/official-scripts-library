@@ -1,11 +1,15 @@
 # Notion login (Google SSO)
 
-Log into Notion via Google SSO, signing out first so the flow always runs fresh. Pass `email` to pick which Google account to use.
+Sign in to Notion with a Google account.
 
 - Site: notion.com
 - Address: `reduck/notion.com/login_with_google`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Notion scripts. It signs out first, so the sign-in always starts clean. You can give an email to choose which Google account to use. It needs a browser signed in to a Google account.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns url, account, loggedIn.
 
 ### Do I need to be logged in to notion.com?
 
-Yes. It acts as you on notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for notion.com.
 
 ### Does it change anything on notion.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/notion.com/login_with_google, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/notion.com/login_with_google

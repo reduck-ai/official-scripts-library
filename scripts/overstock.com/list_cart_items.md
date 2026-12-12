@@ -1,11 +1,15 @@
 # List Overstock cart items
 
-Automatically list Overstock cart items on overstock.com. List what is in the Overstock cart of this browser: each line with its id, product id, option id, name, quantity, unit price and line price, plus the number of items and the estimated cart total in US dollars. An empty cart gives count 0 and no lines.
+Automatically list Overstock cart items on overstock.com. List the Overstock cart of this browser, with quantities, prices and the estimated total in US dollars.
 
 - Site: overstock.com
 - Address: `reduck/overstock.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you go on. Each line has its product id, option id, name, quantity, unit price and line price. An empty cart gives zero items. No account is needed.
 
 ## Run it
 

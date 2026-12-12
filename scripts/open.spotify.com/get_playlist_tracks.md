@@ -1,11 +1,15 @@
 # Get tracks of a Spotify playlist
 
-Automatically get tracks of a Spotify playlist on open.spotify.com. Read one page of 25 tracks of a Spotify playlist, or of your Liked Songs, as the signed-in user: the playlist uri and name, its total track count, and for each track its position, uri, name, artists, album, duration, play count and when and by whom it was added. Pass offset to read the next pages; next_offset is null after the last page. An empty playlist returns no tracks.
+Automatically get tracks of a Spotify playlist on open.spotify.com. List the tracks of a Spotify playlist or of your Liked Songs, with artist, album and play count.
 
 - Site: open.spotify.com
 - Address: `reduck/open.spotify.com/get_playlist_tracks`
-- Updated: 2026-10-21 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get 25 tracks per page, with who added each track and when. Use it to export a playlist or analyze what you listen to. It needs a browser signed in to Spotify.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns uri, name, offset, tracks, next_offset, total_count.
 
 ### Do I need to be logged in to open.spotify.com?
 
-Yes. It acts as you on open.spotify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the open.spotify.com cookies saved by the Reduck extension.
+Yes. It acts as you on open.spotify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for open.spotify.com.
 
 ### Does it change anything on open.spotify.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/open.spotify.com/get_playlist_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/open.spotify.com/get_playlist_tracks

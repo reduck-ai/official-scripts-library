@@ -1,11 +1,15 @@
 # List Outlook.com emails in a folder
 
-Automatically list Outlook.com emails in a folder on outlook.live.com. List messages in an Outlook.com (outlook.live.com) mail folder (default Inbox). Returns each message's id (the join key for get_email), sender display name, subject, date label as shown in the list, and preview snippet, in the order the list shows them.
+Automatically list Outlook.com emails in a folder on outlook.live.com. Get the emails in an Outlook.com folder: sender, subject, date and preview.
 
 - Site: outlook.live.com
 - Address: `reduck/outlook.live.com/list_emails`
-- Updated: 2026-11-20 (v12)
+- Updated: 2026-11-30 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check your inbox or another folder, then read one email with the get_email script. It reads the Inbox if you give no folder, in the order Outlook shows. It needs a browser signed in to Outlook.com.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, emails, folder.
 
 ### Do I need to be logged in to outlook.live.com?
 
-Yes. It acts as you on outlook.live.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the outlook.live.com cookies saved by the Reduck extension.
+Yes. It acts as you on outlook.live.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for outlook.live.com.
 
 ### Does it change anything on outlook.live.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/outlook.live.com/list_emails, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/outlook.live.com/list_emails

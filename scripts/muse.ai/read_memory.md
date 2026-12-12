@@ -1,11 +1,15 @@
 # Read a Muse memory file (muse.ai)
 
-Automatically read a Muse memory file (muse.ai) on muse.ai. Read one file of the memory of the signed-in Muse account (Meta's personal agent at muse.ai), whole: its long-term memory MEMORY.md, a daily note (memory/2026-11-25.md), or a memory bank or index under memory/ (memory/bank/world.md). Returns the file's markdown as Muse holds it, with its size and when Muse last changed it. A memory bank line ends with (src: <file>:<line>), the note it was taken from. Get a path from muse.ai/list_memory or from a hit of muse.ai/search_memory; the lines of a hit are lines of this text, counted from 1. Any other file of Muse's home folder can be read the same way (USER.md, SOUL.md). A path that names no file, or names a folder, fails with an error that says so. Requires a signed-in session: a signed-out browser fails at once with an error that says so.
+Automatically read a Muse memory file (muse.ai) on muse.ai. Read one memory file of your Muse account, Meta's personal agent, as markdown.
 
 - Site: muse.ai
 - Address: `reduck/muse.ai/read_memory`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what Muse remembers: its long-term memory, a daily note or a memory bank. Get the file path from muse.ai/list_memory or muse.ai/search_memory. You get the full text, its size and when Muse last changed it. It needs a browser signed in to muse.ai.
 
 ## Run it
 

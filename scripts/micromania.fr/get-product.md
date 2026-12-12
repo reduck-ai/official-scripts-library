@@ -1,11 +1,15 @@
 # Get Micromania product
 
-Automatically get Micromania product on micromania.fr. Fetch one Micromania.fr product page from its link (the url that Search Micromania products returns). Returns sku, title, brand, ean, price and struck-through list_price in euros, rating, review_count, availability, condition, seller, release date, description, breadcrumb, images and whether the product can be added to the cart. A link that is not a product page, or a product that no longer exists, fails with an error that says so.
+Automatically get Micromania product on micromania.fr. Get the details of one Micromania product: price, availability, condition, release date and description.
 
 - Site: micromania.fr
 - Address: `reduck/micromania.fr/get-product`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product on micromania.fr from the link that Search Micromania products gives. You get the title, brand, barcode number, price and struck-through price in euros, rating, seller, images and whether you can add it to the cart. A link that is not a product page fails with an error. No account is needed.
 
 ## Run it
 
@@ -24,9 +28,9 @@ npx @reduck-ai/cli@latest run --script reduck/micromania.fr/get-product
 - `ean` (string | null, required)
 - `sku` (string, required): Micromania product id.
 - `url` (string | null, required)
+- `name` (string | null, required)
 - `brand` (string | null, required)
 - `price` (number | null, required): Price in euros.
-- `title` (string | null, required)
 - `images` (array, required)
 - `rating` (number | null, required)
 - `seller` (string | null, required)
@@ -44,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/micromania.fr/get-product
 
 ### What does "Get Micromania product" do?
 
-Fetch one Micromania.fr product page from its link (the url that Search Micromania products returns). Returns sku, title, brand, ean, price and struck-through list_price in euros, rating, review_count, availability, condition, seller, release date, description, breadcrumb, images and whether the product can be added to the cart. A link that is not a product page, or a product that no longer exists, fails with an error that says so.
+Fetch one Micromania.fr product page from its link (the url that Search Micromania products returns). Returns sku, name, brand, ean, price and struck-through list_price in euros, rating, review_count, availability, condition, seller, release date, description, breadcrumb, images and whether the product can be added to the cart. A link that is not a product page, or a product that no longer exists, fails with an error that says so.
 
 ### How do I automatically get Micromania product on micromania.fr?
 
@@ -60,7 +64,7 @@ Required: url.
 
 ### What does it return?
 
-It returns ean, sku, url, brand, price, title, images, rating, seller, currency, condition, breadcrumb, list_price, description, availability, release_date, review_count, can_add_to_cart.
+It returns ean, sku, url, name, brand, price, images, rating, seller, currency, condition, breadcrumb, list_price, description, availability, release_date, review_count, can_add_to_cart.
 
 ### Do I need to be logged in to micromania.fr?
 

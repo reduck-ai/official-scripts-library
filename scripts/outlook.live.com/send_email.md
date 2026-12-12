@@ -1,11 +1,15 @@
 # Send an Outlook.com email
 
-Automatically send an Outlook.com email on outlook.live.com. Send an email from Outlook.com (outlook.live.com) to a recipient, with a subject and body and an optional single file attachment. Confirms the message actually left by finding it in Sent Items, rather than assuming the Send click worked. With a file, Send is pressed only once Outlook has accepted the attachment; a file Outlook refuses stops the run with nothing sent.
+Automatically send an Outlook.com email on outlook.live.com. Send an email from Outlook.com, with an optional file attachment.
 
 - Site: outlook.live.com
 - Address: `reduck/outlook.live.com/send_email`
-- Updated: 2026-10-29 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a recipient, a subject, a text and, if you want, one file. It sends the email as you and confirms that the email is in Sent Items. With a file, it sends only after Outlook accepts the file: if Outlook refuses it, nothing is sent. It needs a browser signed in to Outlook.com.
 
 ## Run it
 
@@ -60,7 +64,7 @@ It returns to, body, sent, sentId, subject, composed, attachment, unsentReason, 
 
 ### Do I need to be logged in to outlook.live.com?
 
-Yes. It acts as you on outlook.live.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the outlook.live.com cookies saved by the Reduck extension.
+Yes. It acts as you on outlook.live.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for outlook.live.com.
 
 ### Does it change anything on outlook.live.com, or only read data?
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/outlook.live.com/send_email, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/outlook.live.com/send_email

@@ -1,11 +1,15 @@
 # Remove Newegg product from cart
 
-Automatically remove Newegg product from cart on newegg.com. Remove a product from your Newegg (newegg.com) cart, whatever its quantity, and return the cart after. A product not in the cart returns removed false and changes nothing.
+Automatically remove Newegg product from cart on newegg.com. Remove a product from your Newegg cart and get the cart back.
 
 - Site: newegg.com
 - Address: `reduck/newegg.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean your newegg.com cart before checkout. It removes the whole product, whatever its quantity. If the product is not in the cart, it says so and changes nothing. No account is needed.
 
 ## Run it
 

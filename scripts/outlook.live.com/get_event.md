@@ -1,11 +1,15 @@
 # Get calendar event (Outlook)
 
-Automatically get calendar event (Outlook) on outlook.live.com. Read the full detail of one event in the signed-in Outlook consumer calendar, by its event id.
+Automatically get calendar event (Outlook) on outlook.live.com. Read the full detail of one event in your Outlook calendar.
 
 - Site: outlook.live.com
 - Address: `reduck/outlook.live.com/get_event`
-- Updated: 2026-10-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the event's id to get all its details. It works on the personal Outlook calendar (outlook.live.com). It only reads the event. It needs a browser signed in to Outlook.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns id, url, body, when, endTime, subject, location, attendees, startTime
 
 ### Do I need to be logged in to outlook.live.com?
 
-Yes. It acts as you on outlook.live.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the outlook.live.com cookies saved by the Reduck extension.
+Yes. It acts as you on outlook.live.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for outlook.live.com.
 
 ### Does it change anything on outlook.live.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/outlook.live.com/get_event, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/outlook.live.com/get_event

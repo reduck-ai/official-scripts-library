@@ -1,11 +1,15 @@
 # Remove a product from the Old Navy cart
 
-Automatically remove a product from the Old Navy cart on oldnavy.gap.com. Remove lines from the Old Navy US (oldnavy.gap.com) shopping bag of this browser and return the bag as the site holds it afterwards. Give lineId to remove one line, or offerId to remove every line of that size. Both come from List the items in the Old Navy cart. Returns removed (true when lines were removed, false when no line matched, and then nothing is changed), the number of units, the estimated total before tax and shipping, and each line left with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars. Works as a guest, with no account.
+Automatically remove a product from the Old Navy cart on oldnavy.gap.com. Remove lines from the Old Navy US cart of this browser and get the cart as it is after.
 
 - Site: oldnavy.gap.com
 - Address: `reduck/oldnavy.gap.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean the cart before you buy. Remove one line, or every line of one size, with the ids from the list cart script. If no line matches, nothing changes. You get the units left and the estimated total in US dollars, before tax and shipping. No account is needed.
 
 ## Run it
 

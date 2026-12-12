@@ -1,11 +1,15 @@
 # Get Newegg product
 
-Automatically get Newegg product on newegg.com. Read one newegg.com product from its item number or product link: name, price, list price, stock, rating, review count, brand, images, and the seller (Newegg or a marketplace store).
+Automatically get Newegg product on newegg.com. Get the details of one Newegg product: name, price, list price, stock, rating, brand and seller.
 
 - Site: newegg.com
 - Address: `reduck/newegg.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the item number or the product link. You also get the review count, the images, and whether Newegg or a marketplace store sells it. No account is needed.
 
 ## Run it
 
@@ -23,7 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/newegg.com/get-product
 
 - `url` (string, required)
 - `item` (string, required): Newegg item number of the product shown; pass it to add_to_cart.
-- `title` (string | null, required)
+- `name` (string | null, required)
 - `requested_item` (string, required)
 - `brand` (string | null, optional)
 - `model` (string | null, optional)
@@ -64,7 +68,7 @@ Required: item.
 
 ### What does it return?
 
-It returns url, item, brand, model, price, title, images, rating, seller, bullets, category, currency, in_stock, variants, was_price, description, item_number, review_count, limit_quantity, requested_item, sold_by_newegg, specifications.
+It returns url, item, name, brand, model, price, images, rating, seller, bullets, category, currency, in_stock, variants, was_price, description, item_number, review_count, limit_quantity, requested_item, sold_by_newegg, specifications.
 
 ### Do I need to be logged in to newegg.com?
 

@@ -1,11 +1,15 @@
 # Get meteoblue 14-day weather forecast
 
-Automatically get meteoblue 14-day weather forecast on meteoblue.com. 14-day weather forecast from meteoblue for one place, given its meteoblue location url (from meteoblue.com/search_locations): per day, the date, weekday, sky condition, min/max temperature in °C and meteoblue's predictability. A url meteoblue does not serve fails with that.
+Automatically get meteoblue 14-day weather forecast on meteoblue.com. Get the 14-day meteoblue weather forecast for one place: sky, minimum and maximum temperature, and predictability.
 
 - Site: meteoblue.com
 - Address: `reduck/meteoblue.com/get_14day_forecast`
-- Updated: 2026-10-29 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to plan a trip or an outdoor event. Give the place's meteoblue link, from the search_locations script. Temperatures are in °C. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/meteoblue.com/get_14day_foreca
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/meteoblue.com/get_14day_forecast

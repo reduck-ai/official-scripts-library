@@ -1,11 +1,15 @@
 # Add to Monoprix cart
 
-Automatically add to Monoprix cart on monoprix.fr. Add a product to the courses.monoprix.fr basket.
+Automatically add to Monoprix cart on monoprix.fr. Add a product to the Monoprix online grocery basket.
 
 - Site: monoprix.fr
 - Address: `reduck/monoprix.fr/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill your courses.monoprix.fr basket before you order. It adds the product to the basket of this browser. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get Crunchbase News Article
 
-Automatically get Crunchbase News Article on news.crunchbase.com. Fetch the full text and metadata of a single Crunchbase News article by its URL.
+Automatically get Crunchbase News Article on news.crunchbase.com. Get the full text and details of a Crunchbase News article from its link.
 
 - Site: news.crunchbase.com
 - Address: `reduck/news.crunchbase.com/get_article`
-- Updated: 2026-11-06 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read or summarize news about startups and funding rounds. It reads one article at a time. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/news.crunchbase.com/get_articl
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/news.crunchbase.com/get_article

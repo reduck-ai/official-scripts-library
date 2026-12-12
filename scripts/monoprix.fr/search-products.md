@@ -1,11 +1,15 @@
 # Search Monoprix products
 
-Automatically search Monoprix products on monoprix.fr. Search monoprix.fr by keyword.
+Automatically search Monoprix products on monoprix.fr. Search the Monoprix online store by keyword and get the matching products.
 
 - Site: monoprix.fr
 - Address: `reduck/monoprix.fr/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a product on monoprix.fr before you read its details with the get-product script. No account is needed.
 
 ## Run it
 

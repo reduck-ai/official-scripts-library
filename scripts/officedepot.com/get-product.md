@@ -1,11 +1,15 @@
 # Get Office Depot product
 
-Automatically get Office Depot product on officedepot.com. Read one OfficeDepot.com product page by its link or item number. Returns the item number, link, title, brand, manufacturer part number, selling, regular and list price in US dollars, unit, stock quantity, delivery days, whether it ships only, is pickup only or can be added to the cart, the seller (Office Depot or the marketplace seller) and its offer id, rating, review count, images, description, highlights, specifications and category path. An item number Office Depot does not know and a link that is not a product page fail with an error that says so. Stock and delivery estimates follow the store Office Depot assigns to a new guest browser (store_id).
+Automatically get Office Depot product on officedepot.com. Get an Office Depot product by its link or item number: prices in US dollars, stock, delivery days, seller and specifications.
 
 - Site: officedepot.com
 - Address: `reduck/officedepot.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and stock of office supplies before you order. Stock and delivery estimates follow the store that Office Depot gives to a new guest browser. An unknown item number or a link that is not a product page gives an error. No account is needed.
 
 ## Run it
 
@@ -23,7 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/officedepot.com/get-product
 ## Output
 
 - `url` (string, required)
-- `title` (string | null, required)
+- `name` (string | null, required)
 - `product_id` (string, required)
 - `unit` (string | null, optional)
 - `brand` (string | null, optional)
@@ -54,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/officedepot.com/get-product
 
 ### What does "Get Office Depot product" do?
 
-Read one OfficeDepot.com product page by its link or item number. Returns the item number, link, title, brand, manufacturer part number, selling, regular and list price in US dollars, unit, stock quantity, delivery days, whether it ships only, is pickup only or can be added to the cart, the seller (Office Depot or the marketplace seller) and its offer id, rating, review count, images, description, highlights, specifications and category path. An item number Office Depot does not know and a link that is not a product page fail with an error that says so. Stock and delivery estimates follow the store Office Depot assigns to a new guest browser (store_id).
+Read one OfficeDepot.com product page by its link or item number. Returns the item number, link, name, brand, manufacturer part number, selling, regular and list price in US dollars, unit, stock quantity, delivery days, whether it ships only, is pickup only or can be added to the cart, the seller (Office Depot or the marketplace seller) and its offer id, rating, review count, images, description, highlights, specifications and category path. An item number Office Depot does not know and a link that is not a product page fail with an error that says so. Stock and delivery estimates follow the store Office Depot assigns to a new guest browser (store_id).
 
 ### How do I automatically get Office Depot product on officedepot.com?
 
@@ -70,7 +74,7 @@ Optional: url, product_id.
 
 ### What does it return?
 
-It returns url, unit, brand, model, price, title, images, rating, seller, currency, offer_id, store_id, warnings, categories, highlights, list_price, product_id, description, pickup_only, availability, review_count, delivery_days, delivery_only, regular_price, specifications, stock_quantity, can_add_to_cart.
+It returns url, name, unit, brand, model, price, images, rating, seller, currency, offer_id, store_id, warnings, categories, highlights, list_price, product_id, description, pickup_only, availability, review_count, delivery_days, delivery_only, regular_price, specifications, stock_quantity, can_add_to_cart.
 
 ### Do I need to be logged in to officedepot.com?
 

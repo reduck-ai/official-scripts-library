@@ -1,11 +1,15 @@
 # Add to Myntra bag
 
-Automatically add to Myntra bag on myntra.com. Add one size of a myntra.com product to this browser's bag, in a quantity from 1 to 5, then return the bag. Takes the product link, the sku of the size from Get Myntra product, and optionally a seller_id from Get Myntra product offers. Nothing is ordered.
+Automatically add to Myntra bag on myntra.com. Add one size of a Myntra product to the bag and get the bag after.
 
 - Site: myntra.com
 - Address: `reduck/myntra.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product link and the size from Get Myntra product, with a quantity from 1 to 5. You can also choose a seller from Get Myntra product offers. It adds the product to the bag. Nothing is ordered. No account is needed.
 
 ## Run it
 

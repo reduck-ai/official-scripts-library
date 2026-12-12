@@ -1,11 +1,15 @@
 # List Miro invoices
 
-Automatically list Miro invoices on miro.com. List Miro company billing invoices. Returns total plus invoices (id, date, description, amount, status, pdfUrl) — metadata only, with dates as ISO YYYY-MM-DD and amounts with their ISO currency, e.g. "10.00 EUR". Feed a row's pdfUrl to miro.com/download_invoice to fetch that invoice's PDF. Only a company or team billing admin can see billing; a personal account with no organization is reported as such rather than timing out.
+Automatically list Miro invoices on miro.com. List your Miro billing invoices with date, description, amount, status and PDF link.
 
 - Site: miro.com
 - Address: `reduck/miro.com/list_invoices`
-- Updated: 2026-11-03 (v12)
+- Updated: 2026-12-01 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect invoices for your accounting. Pass an invoice's PDF link to the Miro download_invoice script to get the file. Only a company or team billing admin can see billing, and a personal account with no organization is reported as such. It needs a browser signed in to Miro.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns total, invoices.
 
 ### Do I need to be logged in to miro.com?
 
-Yes. It acts as you on miro.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the miro.com cookies saved by the Reduck extension.
+Yes. It acts as you on miro.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for miro.com.
 
 ### Does it change anything on miro.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/miro.com/list_invoices, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/miro.com/list_invoices

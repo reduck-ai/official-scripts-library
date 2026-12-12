@@ -1,11 +1,15 @@
 # Remove a product from the Micro Center cart
 
-Automatically remove a product from the Micro Center cart on microcenter.com. Remove a line from the Micro Center (microcenter.com) cart of this browser, by its line id or by the product id (from List the items in the Micro Center cart), and return the whole cart afterwards with removed true. A product that is not in the cart is not an error: nothing changes and removed is false. Works as a guest, with no account. Nothing is paid or ordered.
+Automatically remove a product from the Micro Center cart on microcenter.com. Remove a product from your Micro Center cart and see the whole cart afterwards.
 
 - Site: microcenter.com
 - Address: `reduck/microcenter.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up the cart before checkout. Give the line id or the product id. A product that is not in the cart is not an error: nothing changes. It works as a guest. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

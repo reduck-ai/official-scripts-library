@@ -1,11 +1,15 @@
 # Remove a product from the Micromania cart
 
-Automatically remove a product from the Micromania cart on micromania.fr. Remove a product from the Micromania cart of this browser by its product id, whatever its quantity, and return what is left in the cart: each line with its product id, name, quantity, unit price and line price in euros, plus the item count and the total of the items. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove a product from the Micromania cart on micromania.fr. Remove a product from your Micromania cart and get the cart back.
 
 - Site: micromania.fr
 - Address: `reduck/micromania.fr/remove_from_cart`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+It removes the product whatever its quantity. If the product is not in the cart, nothing changes and the answer says so. You get the lines left and the total in euros. No account is needed.
 
 ## Run it
 

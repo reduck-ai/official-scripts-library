@@ -1,11 +1,15 @@
 # Get a Nykaa product
 
-Automatically get a Nykaa product on nykaa.com. Get one product of the Nykaa India store (nykaa.com) by its product id or its link: name, brand, price and maximum retail price in Indian rupees, discount, stock, rating, seller, pack size, expiry date, country of origin, categories, pictures, description, how to use, ingredients, offers, and each shade or size with its own id, price and stock. Give variantId to read one shade or size. An unknown id gives an error that says Nykaa has no such product.
+Automatically get a Nykaa product on nykaa.com. Get one Nykaa India product with its price, discount, shades, ingredients and offers.
 
 - Site: nykaa.com
 - Address: `reduck/nykaa.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a beauty product before you buy. You get the price and the maximum retail price in Indian rupees, stock, rating, seller, ingredients, how to use and offers. Each shade or size comes with its own price and stock. No account is needed.
 
 ## Run it
 
@@ -31,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/nykaa.com/get-product
 - `brand` (string | null, optional)
 - `price` (number | null, optional): Selling price in Indian rupees.
 - `expiry` (string | null, optional): Expiry date as the page shows it.
+- `images` (array, optional)
 - `offers` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string | null, optional): Seller that the product page names.
@@ -38,7 +43,6 @@ npx @reduck-ai/cli@latest run --script reduck/nykaa.com/get-product
 - `currency` (string, optional): INR
 - `howToUse` (string | null, optional)
 - `packSize` (string | null, optional)
-- `imageUrls` (array, optional)
 - `categories` (array, optional)
 - `description` (string | null, optional)
 - `ingredients` (string | null, optional)
@@ -71,7 +75,7 @@ Optional: url, productId, variantId.
 
 ### What does it return?
 
-It returns mrp, url, name, brand, price, expiry, offers, rating, seller, inStock, currency, howToUse, packSize, variants, imageUrls, productId, categories, description, ingredients, productType, ratingCount, reviewCount, variantType, countryOfOrigin, discountPercent, selectedVariantId, selectedVariantName.
+It returns mrp, url, name, brand, price, expiry, images, offers, rating, seller, inStock, currency, howToUse, packSize, variants, productId, categories, description, ingredients, productType, ratingCount, reviewCount, variantType, countryOfOrigin, discountPercent, selectedVariantId, selectedVariantName.
 
 ### Do I need to be logged in to nykaa.com?
 

@@ -1,11 +1,15 @@
 # Remove from notebooksbilliger.de cart
 
-Automatically remove from notebooksbilliger.de cart on notebooksbilliger.de. Remove a product's line from the notebooksbilliger.de cart of this browser, by product id, after checking the line is still the one reviewed: pass the review_hash that List notebooksbilliger.de cart items gave for it. If the line changed (quantity or price), nothing is removed and the error gives the line as it is now and its new hash. Returns the cart after the removal; a free add-on that came with the product can stay, at its own price.
+Automatically remove from notebooksbilliger.de cart on notebooksbilliger.de. Remove a product's line from the notebooksbilliger.de cart, only if it is still the line you reviewed.
 
 - Site: notebooksbilliger.de
 - Address: `reduck/notebooksbilliger.de/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a cart safely. Pass the check code from the List notebooksbilliger.de cart items script. If the quantity or price changed, nothing is removed and you get the line as it is now. A free add-on that came with the product can stay in the cart. It works on the cart of this browser. No account is needed.
 
 ## Run it
 

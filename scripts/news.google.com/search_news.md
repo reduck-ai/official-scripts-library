@@ -1,11 +1,15 @@
 # Search Google News
 
-Automatically search Google News on news.google.com. Search Google News for articles by keyword and return each result's title, source, publish time, byline and Google News article link, up to count articles. complete says whether these are all the results Google News has for the query. An empty list means the search matched nothing. Supports a recency filter (when, for example 7d) and the country and language edition. Google often refuses these searches from managed browsers, so run it on your own browser.
+Automatically search Google News on news.google.com. Search Google News by keyword and get each article's title, source, date, author and link.
 
 - Site: news.google.com
 - Address: `reduck/news.google.com/search_news`
-- Updated: 2026-11-23 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow news on a topic or a company. You can limit the results to a recent period and choose the country and language edition. The answer says if these are all the results. Google often refuses these searches from cloud browsers, so run it on your own browser. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/news.google.com/search_news, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/news.google.com/search_news

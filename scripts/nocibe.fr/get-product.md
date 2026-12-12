@@ -1,11 +1,15 @@
 # Get Nocibé product
 
-Automatically get Nocibé product on nocibe.fr. Get one product of the Nocibé French beauty store (nocibe.fr) from its product id (for example 5012090029, or M002796015 for a partner seller's product), the code of one size, or its product link: name, brand, line, category and categories, description, bullet points, gender, rating and review count, the seller (Nocibé or a partner seller), the maximum quantity per order, images, and every size with its offer_id (the code to pass to Add a product to the Nocibé cart), size label, price, list price, discount, price per 100 ml or per kg, stock and availability text. selected_offer_id is the size the link names (?variant=). An id or link Nocibé does not know is refused with an error. Each size has one seller, so there is no offers script. Works in your own browser (the extension); Nocibé refuses cloud browsers.
+Automatically get Nocibé product on nocibe.fr. Get one Nocibé beauty product: brand, description, rating, and every size with its price and stock.
 
 - Site: nocibe.fr
 - Address: `reduck/nocibe.fr/get-product`
-- Updated: 2026-11-27 (v2)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product on nocibe.fr before you buy. Each size has the code that the Add a product to the Nocibé cart script takes. You also see the seller, Nocibé or a partner. It works in your own browser through the Reduck extension, not on cloud browsers. No account is needed.
 
 ## Run it
 
@@ -23,17 +27,19 @@ npx @reduck-ai/cli@latest run --script reduck/nocibe.fr/get-product
 
 - `id` (string, required)
 - `url` (string, required)
+- `price` (number | null, required): Null: the page shows no price for the product as a whole.
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `line` (string | null, optional)
 - `name` (string | null, optional)
 - `brand` (string | null, optional)
 - `gender` (string | null, optional)
+- `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string | null, optional)
 - `bullets` (array, optional)
 - `category` (string | null, optional)
 - `variants` (array, optional)
 - `categories` (array, optional)
-- `image_urls` (array, optional)
 - `description` (string | null, optional)
 - `marketplace` (boolean, optional)
 - `max_quantity` (integer | null, optional)
@@ -60,7 +66,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, line, name, brand, gender, rating, seller, bullets, category, variants, categories, image_urls, description, marketplace, max_quantity, review_count, selected_offer_id.
+It returns id, url, line, name, brand, price, gender, images, rating, seller, bullets, category, currency, variants, categories, description, marketplace, max_quantity, review_count, selected_offer_id.
 
 ### Do I need to be logged in to nocibe.fr?
 

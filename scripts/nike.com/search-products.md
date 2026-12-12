@@ -1,11 +1,15 @@
 # Search Nike products
 
-Automatically search Nike products on nike.com. Search Nike.com (US, prices in USD) by free-text query, 24 products per page: style-color id, title, subtitle, link, price, list price, color, type, badge and image, plus the total result and page counts. A page past the last returns an empty list.
+Automatically search Nike products on nike.com. Search Nike.com (US) and get 24 products per page with prices in US dollars.
 
 - Site: nike.com
 - Address: `reduck/nike.com/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-07 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find Nike products or compare prices. For each product you get the title, subtitle, link, price, list price, color, type, badge and image, plus the total result and page counts. A page past the last one gives an empty list. No account is needed.
 
 ## Run it
 
@@ -33,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/nike.com/search-products
 
 ### What does "Search Nike products" do?
 
-Search Nike.com (US, prices in USD) by free-text query, 24 products per page: style-color id, title, subtitle, link, price, list price, color, type, badge and image, plus the total result and page counts. A page past the last returns an empty list.
+Search Nike.com (US, prices in USD) by free-text query, 24 products per page: style-color id, name, subtitle, link, price, list price, color, type, badge and image, plus the total result and page counts. A page past the last returns an empty list.
 
 ### How do I automatically search Nike products on nike.com?
 

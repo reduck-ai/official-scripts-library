@@ -1,11 +1,15 @@
 # Read a Muse chat (muse.ai)
 
-Automatically read a Muse chat (muse.ai) on muse.ai. Read one chat of the signed-in Muse account (Meta's personal agent at muse.ai) from its first message to its last: every message of the user and of Muse, and every card Muse showed in it (a browser task, shopping results, choices), oldest first, each with its text as markdown, its time, its status and the web pages Muse attached as sources. Long chats are read page by page to their start, so the chat comes back whole. Get a chat's id from muse.ai/list_chats, or the threadId that muse.ai/ask returns; it also reads the result Muse posts later in a chat that ask left pending. An id the account has no chat for fails with an error that says so. Requires a signed-in session: a signed-out browser fails at once with an error that says so.
+Automatically read a Muse chat (muse.ai) on muse.ai. Read a whole chat with Muse, Meta's personal agent, with every message, card and source.
 
 - Site: muse.ai
 - Address: `reduck/muse.ai/get_chat`
-- Updated: 2026-11-27 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get the chat from its first message to its last, with the web pages Muse used as sources. It also reads the result Muse posts later in a chat when it worked on a task after its first reply. Get a chat's id from the list_chats script or from the ask script. It needs a browser signed in to muse.ai.
 
 ## Run it
 

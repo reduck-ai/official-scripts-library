@@ -1,11 +1,15 @@
 # List the items in the Micro Center cart
 
-Automatically list the items in the Micro Center cart on microcenter.com. List the items in the Micro Center (microcenter.com) cart of this browser, as the site holds it: for each line its line id, product id, offer id (always null), name, seller (always Micro Center), quantity, unit price and line price in US dollars, plus the number of items and the cart total Micro Center shows (before tax, with the shipping price of shippable items). The cart is the guest cart of the browser, so no sign-in is needed. Saved list items are not included. An empty cart returns an empty list and a zero count.
+Automatically list the items in the Micro Center cart on microcenter.com. Get the items in your Micro Center cart, with prices in US dollars and the total.
 
 - Site: microcenter.com
 - Address: `reduck/microcenter.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before an order. For each line you get the product, quantity, unit price and line price, plus the item count and the total before tax. Saved list items are not included. It reads the guest cart of this browser, so no account is needed.
 
 ## Run it
 

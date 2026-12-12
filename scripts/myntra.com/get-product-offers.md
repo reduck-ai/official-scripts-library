@@ -1,11 +1,15 @@
 # Get Myntra product offers
 
-Automatically get Myntra product offers on myntra.com. List the sellers' offers for one myntra.com product, size by size: sku, size, seller id and name, price and MRP in rupees, and how many are available. Takes the link Search Myntra products returns.
+Automatically get Myntra product offers on myntra.com. See every seller's offer for one Myntra product, size by size, with prices in rupees and stock.
 
 - Site: myntra.com
 - Address: `reduck/myntra.com/get-product-offers`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare sellers and find which sizes are available. For each size you get the seller, the price, the MRP and how many units are available. Give it the product link that the Search Myntra products script returns. No account is needed.
 
 ## Run it
 

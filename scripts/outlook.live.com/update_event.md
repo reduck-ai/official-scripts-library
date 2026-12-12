@@ -1,11 +1,15 @@
 # Update calendar event (Outlook)
 
-Automatically update calendar event (Outlook) on outlook.live.com. Edit an existing event in the signed-in Outlook consumer calendar, by its event id. Changes subject, body, and location (the last only on an event that has none). Requires the expected subject as a safety interlock, and confirms every change by reloading the event, because this calendar sometimes reverts a write. Start and end times cannot be changed.
+Automatically update calendar event (Outlook) on outlook.live.com. Change the subject, body or location of an event in your personal Outlook calendar.
 
 - Site: outlook.live.com
 - Address: `reduck/outlook.live.com/update_event`
-- Updated: 2026-11-20 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the event id and the current subject, as a safety check. It changes the event as you and reloads it to confirm each change. The location can only be set on an event that has none. Start and end times cannot be changed. It needs a browser signed in to Outlook.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns after, before, changed, eventId, updated.
 
 ### Do I need to be logged in to outlook.live.com?
 
-Yes. It acts as you on outlook.live.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the outlook.live.com cookies saved by the Reduck extension.
+Yes. It acts as you on outlook.live.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for outlook.live.com.
 
 ### Does it change anything on outlook.live.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/outlook.live.com/update_event,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/outlook.live.com/update_event

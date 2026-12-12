@@ -1,11 +1,15 @@
 # Get notebooksbilliger.de product
 
-Automatically get notebooksbilliger.de product on notebooksbilliger.de. Read one notebooksbilliger.de product by its link: name, brand, article number, barcode (gtin), manufacturer part number, price and list price in euros, availability, rating, review count, description and image. Takes the link Search notebooksbilliger.de products returns.
+Automatically get notebooksbilliger.de product on notebooksbilliger.de. Get a notebooksbilliger.de product's price, availability, rating and part numbers from its link.
 
 - Site: notebooksbilliger.de
 - Address: `reduck/notebooksbilliger.de/get-product`
-- Updated: 2026-11-27 (v3)
+- Updated: 2026-12-05 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a price or compare products. You get the name, brand, article number, barcode, manufacturer part number, price and list price in euros, availability, rating, review count, description and image. It takes the link that the Search notebooksbilliger.de products script returns. No account is needed.
 
 ## Run it
 
@@ -28,9 +32,9 @@ npx @reduck-ai/cli@latest run --script reduck/notebooksbilliger.de/get-product
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional): Price in euros.
+- `images` (array, optional)
 - `rating` (number | null, optional)
 - `currency` (string | null, optional)
-- `image_url` (string | null, optional)
 - `list_price` (number | null, optional): List price the page states in euros, when higher than the price.
 - `description` (string | null, optional)
 - `availability` (string | null, optional): schema.org availability, e.g. InStock.
@@ -57,7 +61,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, mpn, url, gtin, name, brand, price, rating, currency, image_url, list_price, description, availability, review_count, article_number.
+It returns id, mpn, url, gtin, name, brand, price, images, rating, currency, list_price, description, availability, review_count, article_number.
 
 ### Do I need to be logged in to notebooksbilliger.de?
 

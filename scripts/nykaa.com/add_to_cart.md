@@ -1,11 +1,15 @@
 # Add a product to the Nykaa bag
 
-Automatically add a product to the Nykaa bag on nykaa.com. Add a product of the Nykaa India store (nykaa.com) to the bag of this browser, in the quantity you give. A product with shades or sizes needs variantId, from get-product. It returns the product id added and the bag after the change (lines, units, grand total in Indian rupees). It refuses an unknown product, a missing or wrong shade or size, a product out of stock, and a quantity below 1 or above the limit Nykaa sets for the product. It adds to the guest bag when nobody is signed in; Nykaa needs no delivery pincode for it. It never goes to checkout.
+Automatically add a product to the Nykaa bag on nykaa.com. Add a Nykaa India product to your bag and get the bag back.
 
 - Site: nykaa.com
 - Address: `reduck/nykaa.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product and a quantity. A product with shades or sizes needs the variant from get-product. It refuses a product out of stock or a wrong shade or size. It never goes to checkout. No account is needed.
 
 ## Run it
 

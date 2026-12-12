@@ -1,11 +1,15 @@
 # Search Nykaa products
 
-Automatically search Nykaa products on nykaa.com. Search products in the Nykaa India store (nykaa.com) by text. It returns up to 20 products per page with their id, brand, link, price and maximum retail price in Indian rupees, discount, rating and stock, plus the total number found. Nykaa sends some searches, for example "lipstick", to a category page: then the script returns that category's products and the category link in redirectUrl. Use page for the next pages and sort for the order Nykaa offers. A page past the last one returns an empty list. Nykaa can show a few near matches for a search with no exact match.
+Automatically search Nykaa products on nykaa.com. Search the Nykaa India store and get up to 20 products a page, with prices in rupees, discount and rating.
 
 - Site: nykaa.com
 - Address: `reduck/nykaa.com/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare beauty products or to find deals. Each product has its id, brand, link, price, maximum retail price, discount, rating and stock. Nykaa sends some searches to a category page: then you get that category's products and its link. You can choose the sort order and page through the results. No account is needed.
 
 ## Run it
 
@@ -24,8 +28,8 @@ npx @reduck-ai/cli@latest run --script reduck/nykaa.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
-- `products` (array, required)
 - `sort` (string | null, optional): Sort that Nykaa applied.
 - `banners` (array, optional): Banner tiles that the category page shows between its products.
 - `hasMore` (boolean, optional): True when a next page has more products.
@@ -54,7 +58,7 @@ Required: query. Optional: page, sort.
 
 ### What does it return?
 
-It returns page, sort, query, banners, hasMore, currency, products, totalFound, redirectUrl, categoryName.
+It returns page, sort, items, query, banners, hasMore, currency, totalFound, redirectUrl, categoryName.
 
 ### Do I need to be logged in to nykaa.com?
 

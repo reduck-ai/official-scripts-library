@@ -1,11 +1,15 @@
 # Add tracks to a Spotify playlist
 
-Automatically add tracks to a Spotify playlist on open.spotify.com. Add one or more tracks to the end of a playlist the signed-in Spotify account can edit, in the order given. Spotify accepts duplicates, so a track already in the playlist is added again. Returns the playlist's track count before and after, so the addition can be checked. Use remove_tracks_from_playlist to undo it.
+Automatically add tracks to a Spotify playlist on open.spotify.com. Add one or more tracks to the end of a Spotify playlist, in the order you give.
 
 - Site: open.spotify.com
 - Address: `reduck/open.spotify.com/add_tracks_to_playlist`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+It works on playlists that your account can edit. Spotify accepts duplicates, so a track already in the playlist is added again. It returns the number of tracks before and after, so you can check the change. To undo it, use the remove_tracks_from_playlist script. It needs a browser signed in to Spotify.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns added, requested, track_uris, playlist_id, playlist_url, playlist_nam
 
 ### Do I need to be logged in to open.spotify.com?
 
-Yes. It acts as you on open.spotify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the open.spotify.com cookies saved by the Reduck extension.
+Yes. It acts as you on open.spotify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for open.spotify.com.
 
 ### Does it change anything on open.spotify.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/open.spotify.com/add_tracks_to
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/open.spotify.com/add_tracks_to_playlist

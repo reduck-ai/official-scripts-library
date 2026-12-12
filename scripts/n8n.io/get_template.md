@@ -1,11 +1,15 @@
 # Get an n8n workflow template
 
-Automatically get an n8n workflow template on n8n.io. Read one template of the n8n workflow gallery (n8n.io/workflows) by its id: name, url, full description (Markdown), creation and update dates, views, price and purchase link (price 0 or null for a free template), creator, categories, the community nodes it needs (a template with any runs on self-hosted n8n only), its complexity as the node count and the count of each node type (sticky notes included), the apps it uses, and the workflow itself (nodes and connections) as n8n imports it. A paid template's nodes come without their settings. Its view count comes from the template's own page and can be higher than the one n8n.io/search_templates sorts by. An id with no template fails with a clear message: get ids from n8n.io/search_templates.
+Automatically get an n8n workflow template on n8n.io. Read an n8n workflow template: description, creator, apps used, views, price and the workflow itself.
 
 - Site: n8n.io
 - Address: `reduck/n8n.io/get_template`
-- Updated: 2026-11-19 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the template's id. You get the workflow ready to import into n8n, and the apps and community nodes it needs. Paid templates come without their node settings. No account is needed.
 
 ## Run it
 
@@ -75,6 +79,6 @@ Ask an AI agent connected to Reduck to run reduck/n8n.io/get_template, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/n8n.io/get_template

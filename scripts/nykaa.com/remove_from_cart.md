@@ -1,11 +1,15 @@
 # Remove a line from the Nykaa bag
 
-Automatically remove a line from the Nykaa bag on nykaa.com. Remove one line from the bag of this browser in the Nykaa India store (nykaa.com), by its lineId or productId from list_cart_items. It returns removed and the bag after the change (lines, units, grand total in Indian rupees). When the bag has no such line, it changes nothing and returns removed false. It works on the guest bag when nobody is signed in.
+Automatically remove a line from the Nykaa bag on nykaa.com. Remove one line from the Nykaa bag and get the bag after the change, with the total in Indian rupees.
 
 - Site: nykaa.com
 - Address: `reduck/nykaa.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a Nykaa bag before checkout. Give the line or product from the list_cart_items script. If the bag has no such line, nothing changes and the answer says so. It removes the line from the bag of this browser. No account is needed: it works on the guest bag.
 
 ## Run it
 

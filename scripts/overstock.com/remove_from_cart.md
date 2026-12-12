@@ -1,11 +1,15 @@
 # Remove from Overstock cart
 
-Automatically remove from Overstock cart on overstock.com. Remove an Overstock product from the cart of this browser, from its id or page link: every option of it, whatever the quantity. Gives the cart after the removal and removed: true, or removed: false when the product was not in the cart.
+Automatically remove from Overstock cart on overstock.com. Remove an Overstock product from the cart of your browser, every option and quantity of it, and get the cart back.
 
 - Site: overstock.com
 - Address: `reduck/overstock.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's id or page link. It removes the product from your cart and gives the cart afterwards. If the product was not in the cart, the answer says so. No account is needed.
 
 ## Run it
 

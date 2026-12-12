@@ -1,11 +1,15 @@
 # Search n8n workflow templates
 
-Automatically search n8n workflow templates on n8n.io. Search the n8n workflow template gallery (n8n.io/workflows) by text and category, sorted by relevance, popularity (views) or date, one page at a time. Without a query it lists every template, so sort popular gives the most viewed templates of the gallery. Returns the total number of matches, whether a next page exists, and per template its id, name, url, views, price and purchase link (price 0 or null for a free template), creation date, creator, the apps it uses and its description, plus the 10 categories with the most matches and their counts. A search with no match, or a page past the end, returns an empty list. Pass a template's id to n8n.io/get_template for its nodes, complexity and workflow JSON.
+Automatically search n8n workflow templates on n8n.io. Search the n8n workflow template gallery by text and category, sorted by relevance, popularity or date.
 
 - Site: n8n.io
 - Address: `reduck/n8n.io/search_templates`
-- Updated: 2026-11-02 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a ready-made n8n workflow, or to see the most viewed templates. Each template gives its name, link, views, price, creator, the apps it uses and its description. For the nodes and workflow JSON of one template, use the get_template script. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/n8n.io/search_templates, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/n8n.io/search_templates

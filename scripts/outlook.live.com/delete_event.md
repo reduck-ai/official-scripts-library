@@ -1,11 +1,15 @@
 # Delete calendar event (Outlook)
 
-Automatically delete calendar event (Outlook) on outlook.live.com. Delete a single event from the signed-in Outlook consumer calendar, identified by its event id. Requires the expected subject as a safety interlock, and verifies the deletion committed by reloading — the site sometimes reverts a delete.
+Automatically delete calendar event (Outlook) on outlook.live.com. Delete one event from your Outlook calendar, by its id.
 
 - Site: outlook.live.com
 - Address: `reduck/outlook.live.com/delete_event`
-- Updated: 2026-11-02 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the event's id and its subject. The subject is a safety check: the run deletes the event only when the subject matches. It then reloads the calendar to make sure the delete stayed. It deletes the event as you. It needs a browser signed in to Outlook with a personal Microsoft account.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns date, deleted, eventId, subject, countAfter, countBefore.
 
 ### Do I need to be logged in to outlook.live.com?
 
-Yes. It acts as you on outlook.live.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the outlook.live.com cookies saved by the Reduck extension.
+Yes. It acts as you on outlook.live.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for outlook.live.com.
 
 ### Does it change anything on outlook.live.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/outlook.live.com/delete_event,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/outlook.live.com/delete_event

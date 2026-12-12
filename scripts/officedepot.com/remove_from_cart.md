@@ -1,11 +1,15 @@
 # Remove Office Depot product from cart
 
-Automatically remove Office Depot product from cart on officedepot.com. Remove a product from the OfficeDepot.com cart of this browser by its product id (the item number, as returned by List Office Depot cart items), whatever its quantity and on every line it sits on, and return what is left in the cart: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars, plus the item count and the subtotal. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove Office Depot product from cart on officedepot.com. Remove a product from your Office Depot cart and get what is left in it.
 
 - Site: officedepot.com
 - Address: `reduck/officedepot.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's item number, as the List Office Depot cart items script gives it. It removes the product from every line, whatever the quantity. You get the cart afterwards, with each line, the item count and the subtotal in US dollars. A product that is not in the cart is reported, not treated as a failure. It changes the cart of this browser. No account is needed.
 
 ## Run it
 

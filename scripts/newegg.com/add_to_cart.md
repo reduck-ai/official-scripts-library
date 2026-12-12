@@ -1,11 +1,15 @@
 # Add Newegg product to cart
 
-Automatically add Newegg product to cart on newegg.com. Add 1 to 10 units of a Newegg (newegg.com) product to your cart, from its item number or link, and return the cart after the add. An unknown or unavailable item, or a link that is not a product page, is refused with a clear message.
+Automatically add Newegg product to cart on newegg.com. Add a Newegg product to your cart and get the cart back.
 
 - Site: newegg.com
 - Address: `reduck/newegg.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an order on newegg.com. Give it the item number or link and a quantity from 1 to 10. An unknown or unavailable item is refused with a clear message. No account is needed.
 
 ## Run it
 

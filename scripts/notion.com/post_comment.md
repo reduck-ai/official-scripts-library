@@ -1,11 +1,15 @@
 # Post a comment on a Notion page
 
-Automatically post a comment on a Notion page on notion.com. Posts a comment on a Notion page under the signed-in account, given the page's URL and the comment text. Returns the text that was posted and confirmation that it now appears on the page.
+Automatically post a comment on a Notion page on notion.com. Post a comment on a Notion page.
 
 - Site: notion.com
 - Address: `reduck/notion.com/post_comment`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the page link and the comment text. It posts the comment as you. It returns the posted text and confirms that the comment shows on the page. It needs a browser signed in to Notion.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns text, posted, account.
 
 ### Do I need to be logged in to notion.com?
 
-Yes. It acts as you on notion.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the notion.com cookies saved by the Reduck extension.
+Yes. It acts as you on notion.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for notion.com.
 
 ### Does it change anything on notion.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/notion.com/post_comment, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/notion.com/post_comment

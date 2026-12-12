@@ -1,11 +1,15 @@
 # List Noota meetings
 
-Automatically list Noota meetings on noota.io. List the meetings recorded in the signed-in Noota account, newest first: id, title, recording date, duration in seconds, processing status (e.g. Transcrit = transcribed), how it was captured (import, meeting bot…), owner, whether it is private, teamspace or shared with you, and a link to open it. Optionally filter by title text and cap the count. Only real meetings are returned; the sample meetings Noota shows new accounts are left out. The meeting id works with the other Noota scripts. Read-only.
+Automatically list Noota meetings on noota.io. List the meetings recorded in your Noota account, newest first, with title, date, duration, status and a link.
 
 - Site: noota.io
 - Address: `reduck/noota.io/list_meetings`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a meeting before you read or share it with the other Noota scripts. You can filter by title text and set how many meetings to get. The sample meetings that Noota shows to new accounts are not included. It only reads. It needs a browser signed in to Noota.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns count, meetings.
 
 ### Do I need to be logged in to noota.io?
 
-Yes. It acts as you on noota.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the noota.io cookies saved by the Reduck extension.
+Yes. It acts as you on noota.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for noota.io.
 
 ### Does it change anything on noota.io, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/noota.io/list_meetings, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/noota.io/list_meetings

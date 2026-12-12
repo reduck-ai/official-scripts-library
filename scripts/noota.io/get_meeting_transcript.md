@@ -1,11 +1,15 @@
 # Noota – Get meeting transcript
 
-Automatically get meeting transcript on noota.io. Opens one of your Noota meetings by its exact title and returns the full transcript, in order, with each line's speaker and text.
+Automatically get meeting transcript on noota.io. Get the full transcript of a Noota meeting, with the speaker of each line.
 
 - Site: noota.io
 - Address: `reduck/noota.io/get_meeting_transcript`
-- Updated: 2026-10-23 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the exact title of one of your meetings. You get the transcript in order, which you can summarize, quote or search. A title that is not exact will not find the meeting. It needs a browser signed in to Noota.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns title, shareUrl, transcript.
 
 ### Do I need to be logged in to noota.io?
 
-Yes. It acts as you on noota.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the noota.io cookies saved by the Reduck extension.
+Yes. It acts as you on noota.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for noota.io.
 
 ### Does it change anything on noota.io, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/noota.io/get_meeting_transcrip
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/noota.io/get_meeting_transcript

@@ -4,7 +4,7 @@ Automatically get LinkedIn company/showcase logo on linkedin.com. Download the l
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/get_logo`
-- Updated: 2026-12-06 (v11)
+- Updated: 2026-12-11 (v12)
 - Author: Reduck AI (reduck)
 
 ## About

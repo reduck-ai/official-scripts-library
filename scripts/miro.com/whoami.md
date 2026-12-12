@@ -1,11 +1,15 @@
 # Miro whoami (signed-in account)
 
-Report which Miro account this browser is signed in as: the user id, email, name, the team in use, and every team it belongs to. When the browser is signed out or the session expired, the run fails with a signed-out error asking you to sign in to Miro.
+Check which Miro account this browser is signed in to, with its teams.
 
 - Site: miro.com
 - Address: `reduck/miro.com/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Miro scripts. You get the user id, email, name, the team in use and each team the account belongs to. If the browser is signed out or the session expired, the run fails and asks you to sign in to Miro.
 
 ## Run it
 
@@ -45,7 +49,7 @@ It returns name, email, teams, userId, evidence, loggedIn, workspace.
 
 ### Do I need to be logged in to miro.com?
 
-Yes. It acts as you on miro.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the miro.com cookies saved by the Reduck extension.
+Yes. It acts as you on miro.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for miro.com.
 
 ### Does it change anything on miro.com, or only read data?
 
@@ -57,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/miro.com/whoami, or run it fro
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/miro.com/whoami

@@ -1,11 +1,15 @@
 # Get mydealz deal
 
-Automatically get mydealz deal on mydealz.de. Read one deal or voucher posted on mydealz (Germany's deal community), from its link or id: title, type, temperature (the community vote), price and previous price in euros, discount, shipping, voucher code, merchant and the domain it links to, category path, the full description as text, every image, who posted it, comment count, dates, and whether it is expired or local. A deal that does not exist fails with an error that says so; an expired deal is returned with is_expired true.
+Automatically get mydealz deal on mydealz.de. Read one mydealz deal or voucher with its price, discount, voucher code, merchant and community vote.
 
 - Site: mydealz.de
 - Address: `reduck/mydealz.de/get_deal`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the deal's link or id. You also get the full description, images, who posted it, the comment count and the dates. An expired deal is still returned and marked as expired. A deal that does not exist fails with an error. No account is needed.
 
 ## Run it
 

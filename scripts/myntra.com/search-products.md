@@ -1,11 +1,15 @@
 # Search Myntra products
 
-Automatically search Myntra products on myntra.com. Search myntra.com by keyword, one results page at a time: each product's id, link, name, brand, price and MRP in rupees, discount, rating, rating count, sizes, gender, category, colour and image, with the result count and whether more pages follow.
+Automatically search Myntra products on myntra.com. Search Myntra products by keyword and get brand, price, discount, rating and sizes, one page at a time.
 
 - Site: myntra.com
 - Address: `reduck/myntra.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare fashion prices and discounts on myntra.com. Prices are in Indian rupees, with the MRP and the discount. The answer says if more pages follow. No account is needed.
 
 ## Run it
 

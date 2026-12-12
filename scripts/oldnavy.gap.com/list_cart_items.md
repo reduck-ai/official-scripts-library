@@ -1,11 +1,15 @@
 # List the items in the Old Navy cart
 
-Automatically list the items in the Old Navy cart on oldnavy.gap.com. List the items in the Old Navy US (oldnavy.gap.com) shopping bag of this browser, as the site holds it. For each line: its line id (to pass to Remove a product from the Old Navy cart), product id, offer id (the sku), name, seller, quantity, unit price and line price in US dollars after the offers Old Navy applies in the bag. Old Navy can show units of one size on several lines, for example when an offer prices them differently. Also returns the number of units and the estimated total, before tax and shipping. The bag is the guest bag of the browser, so no sign-in is needed. An empty bag returns an empty list and a zero count.
+Automatically list the items in the Old Navy cart on oldnavy.gap.com. See the items in your Old Navy US bag, with quantity and prices in US dollars after offers.
 
 - Site: oldnavy.gap.com
 - Address: `reduck/oldnavy.gap.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the bag before you remove a line or check out. Each line has its line id, which the Remove a product from the Old Navy cart script needs. You also get the number of units and the estimated total, before tax and shipping. No account is needed: it reads the guest bag of the browser.
 
 ## Run it
 

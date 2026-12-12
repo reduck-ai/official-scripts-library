@@ -1,11 +1,15 @@
 # List Muse memory files (muse.ai)
 
-Automatically list Muse memory files (muse.ai) on muse.ai. List every file of the memory of the signed-in Muse account (Meta's personal agent at muse.ai): its long-term memory MEMORY.md, each file under memory/ in every subfolder (the daily notes such as memory/2026-11-25.md, the memory banks memory/bank/world.md, opinions.md, experience.md, reflections.md, and the indexes of people, groups and shopping), and each file under dreams/, where Muse's nightly pass writes what it learned about the user (dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md) and a diary per day. Each file comes with its path, its size and when Muse last changed it, in the order Muse lists them. Pass a path to muse.ai/read_memory to read the file, or search MEMORY.md and the daily notes with muse.ai/search_memory. Run Muse scripts one at a time: Muse lets only a few browser tabs hold an account's connection. Requires a signed-in session: a signed-out browser fails at once with an error that says so.
+Automatically list Muse memory files (muse.ai) on muse.ai. List every file of the memory of your Muse account, with path, size and last change date.
 
 - Site: muse.ai
 - Address: `reduck/muse.ai/list_memory`
-- Updated: 2026-11-27 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what Muse, Meta's personal agent, keeps about you, including daily notes and its nightly diaries. Pass a path to the read_memory script to read a file. Run Muse scripts one at a time. It needs a browser signed in to Muse.
 
 ## Run it
 

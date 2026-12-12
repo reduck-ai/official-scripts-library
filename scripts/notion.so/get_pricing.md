@@ -1,11 +1,15 @@
 # Get Notion pricing plans
 
-Automatically get Notion pricing plans on notion.so. Read Notion's public pricing page (notion.com/pricing): all plans (Free, Plus, Business, Enterprise) with price, billing unit, description, CTA, and feature list, for either monthly or yearly billing. Currency follows the site's own geo/session detection (not independently selectable) and is returned as `currency` so callers know what the prices are denominated in. No "monitor changes" affordance exists here or on the site itself — diff repeated get_pricing calls yourself if you need change tracking.
+Automatically get Notion pricing plans on notion.so. Get the Notion plans with their price, billing unit, description and feature list, for monthly or yearly billing.
 
 - Site: notion.so
 - Address: `reduck/notion.so/get_pricing`
-- Updated: 2026-10-26 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare Notion plans or to track price changes. It reads the public pricing page. The currency follows what the site picks for your browser, and the answer says which currency it is. To track changes, compare the results of several runs. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/notion.so/get_pricing, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/notion.so/get_pricing

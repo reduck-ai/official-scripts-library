@@ -1,11 +1,15 @@
 # Search Muse memory (muse.ai)
 
-Automatically search Muse memory (muse.ai) on muse.ai. Search the memory of the signed-in Muse account (Meta's personal agent at muse.ai) with Muse's own memory search, the one Muse uses to recall facts about you: its long-term memory file MEMORY.md and its daily notes (memory/YYYY-MM-DD.md). Returns the passages that match, best first: each with its text, the file and lines it is in, the kind of memory it is (memory_md for MEMORY.md, daily for a daily note), its relevance scores, and Muse's status and confidence for it. The search matches by meaning and by words, and returns only the passages it finds relevant: up to top_k (10 by default), and fewer, or none, when fewer are relevant. Muse updates its search index on its own schedule, and nothing tells when it has caught up: a fact Muse just saved was found after 2 minutes once, and still not after 20 minutes other times. To check a fact Muse just saved, read MEMORY.md with muse.ai/read_memory instead. Pass a hit's path to muse.ai/read_memory to read the whole file. Run Muse scripts one at a time: Muse lets only a few browser tabs hold an account's connection. Requires a signed-in session: a signed-out browser fails at once with an error that says so.
+Automatically search Muse memory (muse.ai) on muse.ai. Search what Muse, Meta's personal agent, remembers about you, and get the passages that match.
 
 - Site: muse.ai
 - Address: `reduck/muse.ai/search_memory`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check what Muse knows about a topic. You get the matching passages, best first, with the file they come from and their relevance. Muse updates its search index on its own schedule, so a fact it just saved can be missing: read the memory file with muse.ai/read_memory to check it. Run Muse scripts one at a time. It needs a browser signed in to muse.ai.
 
 ## Run it
 

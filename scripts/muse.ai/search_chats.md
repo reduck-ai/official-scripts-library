@@ -1,11 +1,15 @@
 # Search Muse chats (muse.ai)
 
-Automatically search Muse chats (muse.ai) on muse.ai. Search the messages of the signed-in Muse account (Meta's personal agent at muse.ai) with Muse's own search, and return one page of the messages that match, newest first: each message (from the user or from Muse) with its text as markdown, its time and its sources, the chat it is in, and the extract Muse shows for the match. All chats are searched, archived chats included, or only the main chat with main_chat_only: true. A page holds up to 100 messages. When has_more is true, run the same search again with before set to next_before to get the next page. A search that matches nothing returns an empty list. Pass a hit's chat id to muse.ai/get_chat to read the whole chat, or to muse.ai/send_message to continue it. Requires a signed-in session: a signed-out browser fails at once with an error that says so.
+Automatically search Muse chats (muse.ai) on muse.ai. Search your Muse chats and get the matching messages, newest first.
 
 - Site: muse.ai
 - Address: `reduck/muse.ai/search_chats`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find something you or Muse said earlier. Each message gives its text, time, sources and chat. It searches all chats, archived ones too, or only the main chat. Read a full chat with the get_chat script. It needs a browser signed in to muse.ai.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Numerous.ai whoami (signed-in account)
 
-Report which Numerous.ai account this browser is signed in as: the user id, email and name. Being signed out is reported as a normal answer (loggedIn false), not an error, so it can be used to check a session before running other Numerous.ai scripts.
+Check which Numerous.ai account this browser is signed in to: user id, email and name.
 
 - Site: numerous.ai
 - Address: `reduck/numerous.ai/whoami`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Numerous.ai scripts. If the browser is signed out, it says so as a normal answer, not an error. It needs a browser signed in to Numerous.ai to return an account.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns email, evidence, loggedIn.
 
 ### Do I need to be logged in to numerous.ai?
 
-Yes. It acts as you on numerous.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the numerous.ai cookies saved by the Reduck extension.
+Yes. It acts as you on numerous.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for numerous.ai.
 
 ### Does it change anything on numerous.ai, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/numerous.ai/whoami, or run it 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/numerous.ai/whoami

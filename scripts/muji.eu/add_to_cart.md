@@ -1,11 +1,15 @@
 # Add MUJI Europe product to cart
 
-Automatically add MUJI Europe product to cart on muji.eu. Add a product of a MUJI Europe shop (France, Germany or United Kingdom, chosen with market; each shop has its own cart) to the guest cart of this browser, with a quantity from 1 to 10, and return the cart as the shop holds it afterwards: the item count, the cart total, its currency and each line with its line id, product id, variant id (offerId), name, seller, quantity, unit price and line price. Pass a variant id (variant:number), or a product id or link with option values (for example color and size, as Get MUJI Europe product lists them). A product with one variant needs no options. A variant that is out of stock, options the product does not have, or a link that is not a product fails with an error. Nothing is paid or ordered.
+Automatically add MUJI Europe product to cart on muji.eu. Add a MUJI Europe product to your cart in the France, Germany or United Kingdom shop, and see the cart afterwards.
 
 - Site: muji.eu
 - Address: `reduck/muji.eu/add_to_cart`
-- Updated: 2026-11-28 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a MUJI cart for a later checkout. Choose the shop, and the color or size when the product has several. It adds 1 to 10 units, as a guest. An out-of-stock variant fails with an error. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # List Nocibé cart items
 
-Automatically list Nocibé cart items on nocibe.fr. List the items in the Nocibé (nocibe.fr) cart of this browser, as the site holds it: the number of units, the subtotal of the items in euros (delivery not included), and each line with its item_id (the size code) and review_hash to pass to Remove a product from the Nocibé cart, product id, name, brand, seller (Nocibé or a partner seller), quantity, unit price, list price and line price. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count. Works in your own browser (the extension); Nocibé refuses cloud browsers.
+Automatically list Nocibé cart items on nocibe.fr. List the items in your Nocibé cart, with prices in euros and the subtotal.
 
 - Site: nocibe.fr
 - Address: `reduck/nocibe.fr/list_cart_items`
-- Updated: 2026-11-27 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart, or to get the data the remove script needs. Each line gives the product, brand, seller, quantity, unit price, list price and line price. The subtotal does not include delivery. No account is needed. It works in your own browser through the Reduck extension, because Nocibé refuses cloud browsers.
 
 ## Run it
 

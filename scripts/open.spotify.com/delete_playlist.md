@@ -1,11 +1,15 @@
 # Delete a Spotify playlist
 
-Automatically delete a Spotify playlist on open.spotify.com. Delete a playlist the signed-in Spotify account owns, as the player's Delete action does: it leaves the account's library and its followers can no longer find it. Returns the deleted playlist's id and name. The inverse of create_playlist.
+Automatically delete a Spotify playlist on open.spotify.com. Delete a Spotify playlist that you own.
 
 - Site: open.spotify.com
 - Address: `reduck/open.spotify.com/delete_playlist`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+It does the same as the player's Delete action: the playlist leaves your library, and its followers cannot find it anymore. It returns the id and name of the deleted playlist. It needs a browser signed in to Spotify.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns name, deleted, playlist_id.
 
 ### Do I need to be logged in to open.spotify.com?
 
-Yes. It acts as you on open.spotify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the open.spotify.com cookies saved by the Reduck extension.
+Yes. It acts as you on open.spotify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for open.spotify.com.
 
 ### Does it change anything on open.spotify.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/open.spotify.com/delete_playli
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/open.spotify.com/delete_playlist

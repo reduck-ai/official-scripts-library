@@ -1,11 +1,15 @@
 # Add to notebooksbilliger.de cart
 
-Automatically add to notebooksbilliger.de cart on notebooksbilliger.de. Add one notebooksbilliger.de product to the cart of this browser, by its link. Returns the cart after the add, with a review_hash per line. The site can add a free add-on with some products (for example an antivirus subscription free for the first year); it appears as its own line. On a browser that does not keep the site's cookies between runs, the cart does not persist.
+Automatically add to notebooksbilliger.de cart on notebooksbilliger.de. Add a notebooksbilliger.de product to the cart and get the cart back.
 
 - Site: notebooksbilliger.de
 - Address: `reduck/notebooksbilliger.de/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link. It adds the product to the cart of the browser. The site can add a free add-on with some products, and it shows as its own line. If the browser does not keep the site's cookies between runs, the cart does not stay. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Download a Miro invoice PDF
 
-Automatically download a Miro invoice PDF on miro.com. Download one Miro billing invoice PDF, given the pdfUrl that miro.com/list_invoices returns (listing invoices needs a Miro sign-in; the download itself does not). Returns the saved filename plus where to get the file: a path in the Downloads folder on your own Chrome, or a url on a managed browser. The filename can end in " (2)" when the same invoice was saved before. Invoice links expire: an expired one fails with a message to fetch a fresh pdfUrl from list_invoices.
+Automatically download a Miro invoice PDF on miro.com. Download a Miro billing invoice as a PDF file.
 
 - Site: miro.com
 - Address: `reduck/miro.com/download_invoice`
-- Updated: 2026-11-04 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Miro invoices for your accounts. Give the invoice link from the miro.com/list_invoices script, which needs a Miro sign-in. The download itself needs no sign-in. You get the file in your Downloads folder on your own Chrome, or a link on a managed browser. Invoice links expire, so get a fresh one if the run fails.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/miro.com/download_invoice, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/miro.com/download_invoice

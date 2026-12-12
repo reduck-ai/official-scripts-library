@@ -1,11 +1,15 @@
 # Send a message in a Muse chat (muse.ai)
 
-Automatically send a message in a Muse chat (muse.ai) on muse.ai. Continue a chat of the signed-in Muse account (Meta's personal agent at muse.ai): send one message in the chat you name, the main chat or a side chat, wait until Muse ends its reply (up to about 3 minutes), and return what Muse posted. Muse answers with the whole chat as its context. The output has the same fields as muse.ai/ask: `answer` joins the text of every reply message of the turn, `messages` lists the turn in order (`reply` items are Muse's text messages, `widget` items are the cards it shows, such as a browser task or shopping results), and `sources` are the pages Muse's searches gave it, deduplicated by url.
+Automatically send a message in a Muse chat (muse.ai) on muse.ai. Send a message in a Muse chat on muse.ai and get Muse's reply.
 
 - Site: muse.ai
 - Address: `reduck/muse.ai/send_message`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Muse is Meta's personal agent. Give it the chat's id and your message. It sends the message as you, waits up to about 3 minutes for the reply, and returns the answer, the cards Muse shows and its sources. If Muse starts a browser task, it posts the result later, and the get_chat script can read it. Run Muse scripts one at a time. It needs a browser signed in to muse.ai.
 
 ## Run it
 

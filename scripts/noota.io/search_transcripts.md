@@ -1,11 +1,15 @@
 # Search Noota transcripts
 
-Automatically search Noota transcripts on noota.io. Find who said what across your Noota meeting transcripts. A transcript line matches when it contains every word of the query, ignoring case and accents. For each match it returns the meeting, its date, the speaker, the start and end time in seconds, the line's text and a link to the meeting. Searches your 50 most recent meetings by default (up to 200), optionally only meetings whose title contains given text. It reports how many meetings were searched and how many have no transcript yet. Transcripts are Noota's speech-to-text, so names can be misheard (e.g. "Konto" for Qonto): search on the words as spoken. Read-only.
+Automatically search Noota transcripts on noota.io. Find who said what across your Noota meeting transcripts, with the speaker, time and meeting link.
 
 - Site: noota.io
 - Address: `reduck/noota.io/search_transcripts`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+A line matches when it contains every word of your query. You get the meeting, its date, the speaker, the start and end time, the text and a link. It searches your 50 most recent meetings by default, up to 200, and you can filter on the meeting title. Transcripts come from speech to text, so names can be misheard: search on the words as spoken. It needs a browser signed in to Noota.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns count, query, errors, results, meetingsSearched, meetingsWithoutTrans
 
 ### Do I need to be logged in to noota.io?
 
-Yes. It acts as you on noota.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the noota.io cookies saved by the Reduck extension.
+Yes. It acts as you on noota.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for noota.io.
 
 ### Does it change anything on noota.io, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/noota.io/search_transcripts, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/noota.io/search_transcripts

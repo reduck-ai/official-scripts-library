@@ -1,11 +1,15 @@
 # Search Office Depot products
 
-Automatically search Office Depot products on officedepot.com. Search OfficeDepot.com by free-text query and return one page of results (24 per page), sorted by relevance, newest, rating or price. Returns the total count, the page count, has_next_page and, for each product, its item number, link, title, brand, selling, regular and list price in US dollars, unit, image, rating, review count, whether it is sponsored, availability as Office Depot states it, delivery days and category. A query that is an item number returns that one product. Office Depot answers a query it does not understand with loosely related products, not with an empty list. A page past the last one returns an empty list. Stock and delivery estimates follow the store and ZIP code Office Depot assigns to a new guest browser (store_id and delivery_zip).
+Automatically search Office Depot products on officedepot.com. Search OfficeDepot.com and get 24 products per page with prices, stock and delivery days.
 
 - Site: officedepot.com
 - Address: `reduck/officedepot.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare office supplies. You get each product's item number, link, title, brand, prices in US dollars, rating, reviews count, availability and delivery days. You can sort by relevance, newest, rating or price. Office Depot can answer a query it does not understand with loosely related products, and stock follows the store it gives to a new guest browser. No account is needed.
 
 ## Run it
 
@@ -37,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/officedepot.com/search-products
 
 ### What does "Search Office Depot products" do?
 
-Search OfficeDepot.com by free-text query and return one page of results (24 per page), sorted by relevance, newest, rating or price. Returns the total count, the page count, has_next_page and, for each product, its item number, link, title, brand, selling, regular and list price in US dollars, unit, image, rating, review count, whether it is sponsored, availability as Office Depot states it, delivery days and category. A query that is an item number returns that one product. Office Depot answers a query it does not understand with loosely related products, not with an empty list. A page past the last one returns an empty list. Stock and delivery estimates follow the store and ZIP code Office Depot assigns to a new guest browser (store_id and delivery_zip).
+Search OfficeDepot.com by free-text query and return one page of results (24 per page), sorted by relevance, newest, rating or price. Returns the total count, the page count, has_next_page and, for each product, its item number, link, name, brand, selling, regular and list price in US dollars, unit, image, rating, review count, whether it is sponsored, availability as Office Depot states it, delivery days and category. A query that is an item number returns that one product. Office Depot answers a query it does not understand with loosely related products, not with an empty list. A page past the last one returns an empty list. Stock and delivery estimates follow the store and ZIP code Office Depot assigns to a new guest browser (store_id and delivery_zip).
 
 ### How do I automatically search Office Depot products on officedepot.com?
 

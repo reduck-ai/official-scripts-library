@@ -1,11 +1,15 @@
 # List Micromania cart items
 
-Automatically list Micromania cart items on micromania.fr. List the items in the Micromania cart of this browser, as the site holds it: for each line its product id, name, quantity, unit price and line price in euros, plus the number of items and the cart total of the items (delivery not included). The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list Micromania cart items on micromania.fr. List the items in the Micromania cart of this browser, with prices in euros.
 
 - Site: micromania.fr
 - Address: `reduck/micromania.fr/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+For each line you get the product id, name, quantity, unit price and line price, plus the item count and the total. The total does not include delivery. An empty cart gives an empty list. No account is needed.
 
 ## Run it
 

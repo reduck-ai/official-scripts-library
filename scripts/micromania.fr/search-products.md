@@ -1,11 +1,15 @@
 # Search Micromania products
 
-Automatically search Micromania products on micromania.fr. Search Micromania.fr (video games, trading cards and gaming goods, in euros) by free-text query, with the site's own sort orders, one page of about 20 results at a time. Returns the page number, has_next_page, the total number of results when the site states it, and the items: sku, title, url, price, struck-through list_price, rating, review_count, image_url, brand, ean, availability, condition and whether the product can be added to the cart. Stop paging when has_next_page is false. Pass the url of an item to Get Micromania product and Add a product to the Micromania cart.
+Automatically search Micromania products on micromania.fr. Search Micromania for video games, trading cards and gaming goods, with price in euros, rating and availability.
 
 - Site: micromania.fr
 - Address: `reduck/micromania.fr/search-products`
-- Updated: 2026-11-24 (v3)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get about 20 results per page, with the site's own sort orders. Each item says if it is new or used and if you can add it to the cart. No account is needed.
 
 ## Run it
 
@@ -33,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/micromania.fr/search-products
 
 ### What does "Search Micromania products" do?
 
-Search Micromania.fr (video games, trading cards and gaming goods, in euros) by free-text query, with the site's own sort orders, one page of about 20 results at a time. Returns the page number, has_next_page, the total number of results when the site states it, and the items: sku, title, url, price, struck-through list_price, rating, review_count, image_url, brand, ean, availability, condition and whether the product can be added to the cart. Stop paging when has_next_page is false. Pass the url of an item to Get Micromania product and Add a product to the Micromania cart.
+Search Micromania.fr (video games, trading cards and gaming goods, in euros) by free-text query, with the site's own sort orders, one page of about 20 results at a time. Returns the page number, has_next_page, the total number of results when the site states it, and the items: sku, name, url, price, struck-through list_price, rating, review_count, images, brand, ean, availability, condition and whether the product can be added to the cart. Stop paging when has_next_page is false. Pass the url of an item to Get Micromania product and Add a product to the Micromania cart.
 
 ### How do I automatically search Micromania products on micromania.fr?
 

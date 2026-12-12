@@ -1,11 +1,15 @@
 # Add a product to the Micro Center cart
 
-Automatically add a product to the Micro Center cart on microcenter.com. Add a Micro Center (microcenter.com) product to the cart of this browser, by its link or product id, with a quantity from 1 to 10, and return the whole cart afterwards: each line with its line id, product id, offer id (always null), name, seller (always Micro Center), quantity, unit price and line price in US dollars, plus the item count and the cart total Micro Center shows (before tax, with the shipping price of shippable items). Works as a guest, with no account: lines already in the cart stay and are listed too. The product is bought from the web store 029 (shippable items) unless store_id names a store for pickup. Nothing is paid or ordered. A product the store does not sell online, an unknown product id, a link that is not a Micro Center product page and a quantity above Micro Center's limit fail with an error that says so.
+Automatically add a product to the Micro Center cart on microcenter.com. Add a Micro Center product to the cart and get the full cart back.
 
 - Site: microcenter.com
 - Address: `reduck/microcenter.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare an order on microcenter.com. Give it the product's link or id and a quantity from 1 to 10. It ships from the web store unless you choose a store for pickup. It returns every line and the total. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

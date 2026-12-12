@@ -1,11 +1,15 @@
 # Ask Muse (muse.ai)
 
-Automatically ask Muse (muse.ai) on muse.ai. Open a new side chat with Muse, Meta's personal agent at muse.ai, send one question, wait until Muse ends its reply (up to about 3 minutes), and return what Muse posted: the answer as markdown, each message and widget of the turn, and the web pages it used as sources.
+Automatically ask Muse (muse.ai) on muse.ai. Ask Muse, Meta's personal agent, one question, and get its answer and the sources it used.
 
 - Site: muse.ai
 - Address: `reduck/muse.ai/ask`
-- Updated: 2026-11-27 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Each run opens a new chat in your muse.ai account and waits for Muse to answer, up to about 3 minutes. When Muse keeps working on a task after its first reply, the answer says so, and the get_chat script can read the result later. Your memory and earlier chats can change the answer. Run Muse scripts one at a time. It needs a browser signed in to muse.ai.
 
 ## Run it
 

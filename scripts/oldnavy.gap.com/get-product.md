@@ -1,11 +1,15 @@
 # Get Old Navy product
 
-Automatically get Old Navy product on oldnavy.gap.com. Get one product of the Old Navy US store (oldnavy.gap.com) from its id or its product page link: the product id, name, brand, description and detail lines, rating and rating count, the fits (for example Regular, Tall, Petite) and size labels, every color with its id, name, price, regular price, stock status and image, and every size variant with its offerId (the sku), color, fit, size, price, regular price in US dollars and stock. Pass offerId and productId to Add a product to the Old Navy cart. A product page can hold several colors that Old Navy names differently: name is the name of the color the page shows (selectedColorId), and each color has its own title. An id or link that Old Navy does not know fails with a message that says so.
+Automatically get Old Navy product on oldnavy.gap.com. Get one Old Navy US product with every color, fit and size, and its price and stock.
 
 - Site: oldnavy.gap.com
 - Address: `reduck/oldnavy.gap.com/get-product`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product before you add it to the cart. You get the name, description, rating, the fits and sizes, and each color and size with its price, regular price and stock. The answer gives the ids that Add a product to the Old Navy cart takes. No account is needed.
 
 ## Run it
 
@@ -22,9 +26,12 @@ npx @reduck-ai/cli@latest run --script reduck/oldnavy.gap.com/get-product
 
 ## Output
 
-- `url` (string, required)
+- `url` (string, required): The product page of the selected color, in the form that productId or url takes.
 - `name` (string | null, required)
+- `price` (number | null, required): The price in US dollars of the selected color (selectedColorId), the lowest of its sizes, as the page shows it. Each color has its own price in colors. Null when the page shows no price for that color.
 - `colors` (array, required)
+- `images` (array, required): Every picture of the selected color, main picture first, over https.
+- `currency` (string, required): The currency of price, as a code: USD.
 - `variants` (array, required)
 - `productId` (string, required)
 - `selectedColorId` (string | null, required)
@@ -56,7 +63,7 @@ Optional: url, productId.
 
 ### What does it return?
 
-It returns url, fits, name, brand, colors, rating, details, variants, productId, sizeLabels, description, reviewCount, selectedColorId.
+It returns url, fits, name, brand, price, colors, images, rating, details, currency, variants, productId, sizeLabels, description, reviewCount, selectedColorId.
 
 ### Do I need to be logged in to oldnavy.gap.com?
 

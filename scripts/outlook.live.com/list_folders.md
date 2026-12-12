@@ -1,11 +1,15 @@
 # List Outlook.com mail folders
 
-Automatically list Outlook.com mail folders on outlook.live.com. List the signed-in Outlook.com (outlook.live.com) account's mail folders — Inbox, Junk Email, Drafts, Sent Items, Deleted Items, Archive, Conversation History, Notes and any custom folders — from the navigation pane's folder tree. Returns each folder's name and whether it's currently selected.
+Automatically list Outlook.com mail folders on outlook.live.com. List the mail folders of your Outlook.com account, including custom folders.
 
 - Site: outlook.live.com
 - Address: `reduck/outlook.live.com/list_folders`
-- Updated: 2026-11-03 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see your folder names before you read or move mail. It gives each folder's name and tells which one is open. It needs a browser signed in to Outlook.com.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns count, folders.
 
 ### Do I need to be logged in to outlook.live.com?
 
-Yes. It acts as you on outlook.live.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the outlook.live.com cookies saved by the Reduck extension.
+Yes. It acts as you on outlook.live.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for outlook.live.com.
 
 ### Does it change anything on outlook.live.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/outlook.live.com/list_folders,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/outlook.live.com/list_folders

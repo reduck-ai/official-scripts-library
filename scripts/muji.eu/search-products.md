@@ -1,11 +1,15 @@
 # Search MUJI Europe products
 
-Automatically search MUJI Europe products on muji.eu. Search a MUJI Europe shop (France, Germany or United Kingdom, chosen with market) by free text, through the shop's catalogue search, and return one page of 24 products: product id, name, SKU, brand, link, price and list price, currency, availability and image, plus the total count. Write the query in the language of the shop. Pass next_cursor back as cursor for the next page; it is null on the last page. The search box of the site uses another engine, so its results can differ in number and order. Ids belong to one shop: pass them to Get MUJI Europe product with the same market.
+Automatically search MUJI Europe products on muji.eu. Search a MUJI Europe shop and get one page of 24 products with price, availability and image.
 
 - Site: muji.eu
 - Address: `reduck/muji.eu/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-07 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+It works for the shops of France, Germany and the United Kingdom. Write the query in the language of the shop. Results can differ from the search box of the site, which uses another engine. Product ids belong to one shop. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # List Muse chats (muse.ai)
 
-Automatically list Muse chats (muse.ai) on muse.ai. List every chat of the signed-in Muse account (Meta's personal agent at muse.ai), as its chat list shows them: the main chat and each side chat, with its id, title, the text of its last message, when it was created and last updated, and whether it is pinned, archived or has unread messages. Muse gives the whole list at once, so the list is complete. Pass archived: true to list the archived chats instead. Pass a chat's id to muse.ai/get_chat to read it. Requires a signed-in session: a signed-out browser fails at once with an error that says so.
+Automatically list Muse chats (muse.ai) on muse.ai. List every chat of your Muse account (Meta's personal agent), with title, last message and dates.
 
 - Site: muse.ai
 - Address: `reduck/muse.ai/list_chats`
-- Updated: 2026-11-25 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a chat before you read it with the get_chat script. You get the main chat and each side chat, and whether it is pinned, archived or unread. The list is always complete. You can list the archived chats instead. It needs a browser signed in to Muse.
 
 ## Run it
 

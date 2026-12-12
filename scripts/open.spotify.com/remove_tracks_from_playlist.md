@@ -1,11 +1,15 @@
 # Remove tracks from a Spotify playlist
 
-Automatically remove tracks from a Spotify playlist on open.spotify.com. Remove tracks from a playlist the signed-in Spotify account can edit. Every occurrence of each given track is removed. A track that is not in the playlist is reported in not_found and left alone; if none of them is in it, nothing is changed. Returns the playlist's track count before and after. The inverse of add_tracks_to_playlist.
+Automatically remove tracks from a Spotify playlist on open.spotify.com. Remove tracks from a Spotify playlist that your account can edit.
 
 - Site: open.spotify.com
 - Address: `reduck/open.spotify.com/remove_tracks_from_playlist`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+It removes every copy of each track you give. Tracks that are not in the playlist are listed and left alone: if none is in it, nothing changes. It returns the number of tracks before and after. To undo it, use the add_tracks_to_playlist script. It needs a browser signed in to Spotify.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns removed, not_found, playlist_id, playlist_name, track_count_after, tr
 
 ### Do I need to be logged in to open.spotify.com?
 
-Yes. It acts as you on open.spotify.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the open.spotify.com cookies saved by the Reduck extension.
+Yes. It acts as you on open.spotify.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for open.spotify.com.
 
 ### Does it change anything on open.spotify.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/open.spotify.com/remove_tracks
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/open.spotify.com/remove_tracks_from_playlist

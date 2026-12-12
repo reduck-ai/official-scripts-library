@@ -1,11 +1,15 @@
 # Surfshark login (Google SSO)
 
-Log into Surfshark (my.surfshark.com) via Google SSO: dismisses the cookie banner, drives the OAuth redirect (account chooser + consent confirm) and lands on the account dashboard.
+Sign in to your Surfshark account with Google and open your account dashboard.
 
 - Site: my.surfshark.com
 - Address: `reduck/my.surfshark.com/login_with_google`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Surfshark scripts. It closes the cookie banner and goes through the Google sign-in steps for you. It needs a browser signed in to a Google account.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns url, account, loggedIn.
 
 ### Do I need to be logged in to my.surfshark.com?
 
-Yes. It acts as you on my.surfshark.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the my.surfshark.com cookies saved by the Reduck extension.
+Yes. It acts as you on my.surfshark.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for my.surfshark.com.
 
 ### Does it change anything on my.surfshark.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/my.surfshark.com/login_with_go
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/my.surfshark.com/login_with_google

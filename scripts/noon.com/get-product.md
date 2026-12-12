@@ -1,11 +1,15 @@
 # Get noon product
 
-Automatically get noon product on noon.com. Fetch one noon (noon.com) product by its id (the product_id of Search noon products) or its noon.com product link, in the UAE, Saudi Arabia or Egypt store. Returns title, brand, url, price, list_price, currency, rating, review_count, availability, stock, seller (name, code, rating), express, category_path, image_url, images, feature_bullets, description, specifications and variant options (for example the other colors, each with its product_id and price). Prices are in the currency of the store: UAE dirham, Saudi riyal or Egyptian pound; price is what the offer on the page asks, list_price the struck-through price. Text is in English. An unknown id fails with an error that says so.
+Automatically get noon product on noon.com. Get the full details of one noon product in the UAE, Saudi Arabia or Egypt store, with its price, seller and specifications.
 
 - Site: noon.com
 - Address: `reduck/noon.com/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or a noon.com product link. You get the title, brand, price and struck-through price in the store's currency, rating, stock, seller, description, specifications and the other variants, such as colors. Text is in English. An unknown id makes the run fail with a clear message. No account is needed.
 
 ## Run it
 
@@ -23,7 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/noon.com/get-product
 ## Output
 
 - `url` (string, required)
-- `title` (string, required)
+- `name` (string, required)
 - `product_id` (string, required)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
@@ -65,7 +69,7 @@ Required: product. Optional: country.
 
 ### What does it return?
 
-It returns url, brand, price, stock, title, images, rating, seller, country, express, currency, variants, image_url, brand_code, list_price, product_id, description, availability, review_count, category_path, specifications, feature_bullets.
+It returns url, name, brand, price, stock, images, rating, seller, country, express, currency, variants, image_url, brand_code, list_price, product_id, description, availability, review_count, category_path, specifications, feature_bullets.
 
 ### Do I need to be logged in to noon.com?
 

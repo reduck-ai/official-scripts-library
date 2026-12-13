@@ -1,11 +1,15 @@
 # Get RATP Paris metro traffic status per line
 
-Automatically get RATP Paris metro traffic status per line on ratp.fr. Current traffic status of every line on the RATP metro traffic page (metro 1 to 14, 3B and 7B, plus Orlyval and the Montmartre funicular): normal, disrupted, or planned works. Returns one row per line, in the page's order, with the link to its details. No login needed. Read-only.
+Automatically get RATP Paris metro traffic status per line on ratp.fr. Get the traffic status of every Paris metro line from the RATP site: normal, disrupted or planned works.
 
 - Site: ratp.fr
 - Address: `reduck/ratp.fr/get_metro_traffic_status`
-- Updated: 2026-11-17 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the metro before a trip in Paris. You get one row for each line, metro 1 to 14, 3B and 7B, Orlyval and the Montmartre funicular, with a link to its details. It only reads the page. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/ratp.fr/get_metro_traffic_stat
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ratp.fr/get_metro_traffic_status

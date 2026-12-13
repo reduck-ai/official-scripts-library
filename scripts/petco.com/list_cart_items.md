@@ -1,11 +1,15 @@
 # List the items in the Petco cart
 
-Automatically list the items in the Petco cart on petco.com. List the items in the Petco (petco.com, US) cart of this browser, as the site holds it: for each line its line id, product id, offer id (the item number of the size), name, seller (always Petco), quantity, unit price and line price in US dollars, plus the number of units and the subtotal before shipping and tax. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list, a zero count and a zero total. Use a managed browser with country US.
+Automatically list the items in the Petco cart on petco.com. Get the lines of this browser's Petco cart, with prices in US dollars and the subtotal.
 
 - Site: petco.com
 - Address: `reduck/petco.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or check out. For each line you get the line id, product id, item number of the size, name, quantity, unit price and line price, plus the unit count and subtotal before shipping and tax. An empty cart returns an empty list. Use a managed browser in the US. No account is needed.
 
 ## Run it
 

@@ -1,10 +1,10 @@
 # List eBay.de deals
 
-Automatically list eBay.de deals on ebay.de. List the deals of ebay.de ("WOW! des Tages"), 24 at a time: the trending deals (the default), the deals of one category (for example elektronik/gaming), a top category such as elektronik (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge (for example Refurbished) and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know returns an empty list with the reason. Texts are in German.
+Automatically list eBay.de deals on ebay.de. List the deals of ebay.de ("WOW! des Tages"), 24 at a time: the trending deals (the default), the deals of one category (for example elektronik/gaming), a top category such as elektronik (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge (for example Refurbished) and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know fails with an error that lists the tabs online. Texts are in German.
 
 - Site: ebay.de
 - Address: `reduck/ebay.de/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-12 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.de/list_deals
 
 ### What does "List eBay.de deals" do?
 
-List the deals of ebay.de ("WOW! des Tages"), 24 at a time: the trending deals (the default), the deals of one category (for example elektronik/gaming), a top category such as elektronik (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge (for example Refurbished) and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know returns an empty list with the reason. Texts are in German.
+List the deals of ebay.de ("WOW! des Tages"), 24 at a time: the trending deals (the default), the deals of one category (for example elektronik/gaming), a top category such as elektronik (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge (for example Refurbished) and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know fails with an error that lists the tabs online. Texts are in German.
 
 ### How do I automatically list eBay.de deals on ebay.de?
 

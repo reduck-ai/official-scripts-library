@@ -1,11 +1,15 @@
 # Get Partech portfolio companies
 
-Automatically get Partech portfolio companies on partechpartners.com. Lists all companies in Partech's VC portfolio: name, status, sectors, HQ countries, funds, founders, short description and website. Reads the full portfolio in one pass rather than page by page, so the list is complete.
+Automatically get Partech portfolio companies on partechpartners.com. Get every company in the Partech venture portfolio: sectors, countries, funds, founders and website.
 
 - Site: partechpartners.com
 - Address: `reduck/partechpartners.com/get_portfolio_companies`
-- Updated: 2026-11-06 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it for market research or to find startups by sector or country. It reads the full portfolio in one pass, so the list is complete. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/partechpartners.com/get_portfo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/partechpartners.com/get_portfolio_companies

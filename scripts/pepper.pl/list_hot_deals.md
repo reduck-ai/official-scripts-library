@@ -1,11 +1,15 @@
 # List Pepper.pl hot deals
 
-Automatically list Pepper.pl hot deals on pepper.pl. List the deals on the hottest tab of Pepper.pl (Poland's deal community), one page of 30 at a time, in the order the site shows them. Each deal has its id, link, title, type (deal or voucher), temperature (the community vote), price and previous price in złoty, discount, shipping, voucher code, merchant, category, image, who posted it, comment count, dates, and whether it is expired or local. Pass the id or link to Get Pepper.pl deal for the full description. A page past the last one returns an empty list.
+Automatically list Pepper.pl hot deals on pepper.pl. Get the hottest deals on Pepper.pl, 30 a page, with prices in złoty, temperature, merchant and voucher codes.
 
 - Site: pepper.pl
 - Address: `reduck/pepper.pl/list_hot_deals`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the most popular deals in Poland. Deals come in the order the site shows them. Pass a deal's id or link to Get Pepper.pl deal for the full description. A page after the last one gives an empty list. No account is needed.
 
 ## Run it
 

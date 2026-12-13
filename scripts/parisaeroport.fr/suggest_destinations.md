@@ -1,11 +1,15 @@
 # Suggest Paris flight destinations
 
-Automatically suggest Paris flight destinations on parisaeroport.fr. Resolve a free-text destination to Paris Aéroport's ranked airport suggestions [{iataCode, name, city, ...}] ([0] = best), as the site's own typeahead answers it on its English board. Disambiguates multi-airport cities; pass a returned name to search_departures. Pass the destination in English (e.g. "London"); names come back in English (LONDON GATWICK). An empty list means the site has no destination for that text.
+Automatically suggest Paris flight destinations on parisaeroport.fr. Turn a destination name into the airports Paris Aéroport suggests, best match first.
 
 - Site: parisaeroport.fr
 - Address: `reduck/parisaeroport.fr/suggest_destinations`
-- Updated: 2026-11-19 (v13)
+- Updated: 2026-11-30 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before the search_departures script, to pick the right airport in a city with several airports. Write the destination in English, for example London. An empty list means the site knows no destination for that text. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/parisaeroport.fr/suggest_desti
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/parisaeroport.fr/suggest_destinations

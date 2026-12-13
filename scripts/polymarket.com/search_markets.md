@@ -1,11 +1,15 @@
 # Search Polymarket markets
 
-Automatically search Polymarket markets on polymarket.com. Search Polymarket events by keyword. Returns matching markets with title, URL, volume, end date, and current top outcome.
+Automatically search Polymarket markets on polymarket.com. Search Polymarket events by keyword and see their volume, end date and leading outcome.
 
 - Site: polymarket.com
 - Address: `reduck/polymarket.com/search_markets`
-- Updated: 2026-11-18 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the prediction markets on a topic. You get each matching market's title, link, volume, end date and current top outcome. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/polymarket.com/search_markets,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/polymarket.com/search_markets

@@ -1,11 +1,15 @@
 # Get Product Hunt launch comments
 
-Automatically get Product Hunt launch comments on producthunt.com. Read the comment thread on a Product Hunt launch. Returns each comment with its author (name, handle, profile id and the product they are credited to), the text, its upvote count, when it was posted, whether it is pinned, and how deeply it is nested so replies stay attached to what they answer. Accepts a full launch URL or a "product/launch" slug pair. Product Hunt's headline comment tally on a launch counts more items than the thread actually renders, so both numbers are returned side by side rather than presenting the visible ones as the complete set. An unknown launch is reported as such.
+Automatically get Product Hunt launch comments on producthunt.com. Read the comments of a Product Hunt launch, with authors, upvotes and replies.
 
 - Site: producthunt.com
 - Address: `reduck/producthunt.com/get_launch_comments`
-- Updated: 2026-11-19 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the launch link. Replies stay attached to the comment they answer. Use it to see what people say about a launch, yours or a competitor's. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/producthunt.com/get_launch_com
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/producthunt.com/get_launch_comments

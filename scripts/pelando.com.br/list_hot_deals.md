@@ -1,11 +1,15 @@
 # List Pelando hot deals
 
-Automatically list Pelando hot deals on pelando.com.br. List the deals on the hottest tab of Pelando (Brazil's deal community), 20 at a time, hottest first, with the site's filters: period (today, this week or this month), hide expired deals, and stores. Each deal has its id, slug (the input of Get Pelando deal), link, title, type (promotion or coupon), temperature (the community vote score in degrees), price in reais, discount, free shipping, merchant and its id, the merchant link, image, who posted it, comment count, publication date, and whether it is expired. The fields have the same names as the Dealabs, mydealz and hotukdeals scripts; fields Pelando does not show in its lists (previous price, voucher code, category, description, start and end dates) are null. Pass next_cursor as cursor to get the next page. A period with no deal returns an empty list.
+Automatically list Pelando hot deals on pelando.com.br. Get the hottest deals on Pelando, Brazil's deal community, with price in reais, vote score, store and link.
 
 - Site: pelando.com.br
 - Address: `reduck/pelando.com.br/list_hot_deals`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the best deals in Brazil for today, this week or this month, by store, with or without expired deals. You get 20 deals per page, hottest first, and a cursor for the next page. The fields have the same names as the Dealabs, mydealz and hotukdeals scripts. No account is needed.
 
 ## Run it
 

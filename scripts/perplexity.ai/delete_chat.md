@@ -1,11 +1,15 @@
 # Delete Perplexity chat
 
-Automatically delete Perplexity chat on perplexity.ai. Permanently delete one Perplexity thread from your recent history, by the chatId returned from list_chats.
+Automatically delete Perplexity chat on perplexity.ai. Permanently delete one Perplexity conversation from your history.
 
 - Site: perplexity.ai
 - Address: `reduck/perplexity.ai/delete_chat`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the conversation id from the list_chats script. The deletion is permanent. It needs a browser signed in to Perplexity.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns chatId, deleted.
 
 ### Do I need to be logged in to perplexity.ai?
 
-Yes. It acts as you on perplexity.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the perplexity.ai cookies saved by the Reduck extension.
+Yes. It acts as you on perplexity.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for perplexity.ai.
 
 ### Does it change anything on perplexity.ai, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/perplexity.ai/delete_chat, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/perplexity.ai/delete_chat

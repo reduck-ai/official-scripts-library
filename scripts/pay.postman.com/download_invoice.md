@@ -1,11 +1,15 @@
 # Postman: download invoice PDF
 
-Automatically download invoice PDF on pay.postman.com. Downloads a Postman invoice PDF given its public viewUrl (from postman.co/list_invoices). The download itself is reliable; occasionally the confirmation step doesn't complete, in which case status is reported as unconfirmed even though the file was saved successfully.
+Automatically download invoice PDF on pay.postman.com. Download a Postman invoice as a PDF from its public view link.
 
 - Site: pay.postman.com
 - Address: `reduck/pay.postman.com/download_invoice`
-- Updated: 2026-11-06 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Get the link from the postman.co list_invoices script. Sometimes the last check does not finish, and the status says unconfirmed, but the file is saved. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/pay.postman.com/download_invoi
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pay.postman.com/download_invoice

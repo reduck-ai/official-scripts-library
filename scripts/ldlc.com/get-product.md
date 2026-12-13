@@ -4,7 +4,7 @@ Automatically get LDLC product on ldlc.com. Get the details of one LDLC product:
 
 - Site: ldlc.com
 - Address: `reduck/ldlc.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-12 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -37,6 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/ldlc.com/get-product
 - `seller` (string | null, required)
 - `offerId` (string | null, required): Id of the offer the page shows, the one the cart holds.
 - `currency` (string | null, required)
+- `delivery` (string | null, required): The home delivery line, in French, with its date when the page gives one, for example Livraison à domicile ou en relais - Livré mardi 15/12. Null when the page shows none.
 - `condition` (string | null, required): For example NewCondition.
 - `productId` (string, required)
 - `breadcrumb` (array, required)
@@ -44,6 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/ldlc.com/get-product
 - `description` (string | null, required)
 - `availability` (string | null, required): As the page declares it, for example InStock or OutOfStock.
 - `review_count` (integer | null, required)
+- `shipping_price` (number | null, required): Null: LDLC's product page shows no delivery price.
 - `price_valid_until` (string | null, required)
 
 ## FAQ
@@ -66,7 +68,7 @@ Required: product.
 
 ### What does it return?
 
-It returns mpn, url, gtin, name, brand, price, specs, images, rating, seller, offerId, currency, condition, productId, breadcrumb, list_price, description, availability, review_count, price_valid_until.
+It returns mpn, url, gtin, name, brand, price, specs, images, rating, seller, offerId, currency, delivery, condition, productId, breadcrumb, list_price, description, availability, review_count, shipping_price, price_valid_until.
 
 ### Do I need to be logged in to ldlc.com?
 

@@ -1,11 +1,15 @@
 # Get Pinterest pin details
 
-Automatically get Pinterest pin details on pinterest.com. Fetches a single Pinterest pin's public details by id: title, description, image, creator, save/reaction counts, publish date, and (for link pins) the linked destination site. Read-only, no login required.
+Automatically get Pinterest pin details on pinterest.com. Get the public details of a Pinterest pin: title, image, creator, saves and linked site.
 
 - Site: pinterest.com
 - Address: `reduck/pinterest.com/get_pin`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to study a pin or to trace it back to its source. You get the title, description, image, creator, save and reaction counts and publish date. For a link pin, you also get the linked site. It only reads. No account is needed.
 
 ## Run it
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/pinterest.com/get_pin, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pinterest.com/get_pin

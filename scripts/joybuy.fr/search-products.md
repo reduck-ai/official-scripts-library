@@ -4,7 +4,7 @@ Automatically search Joybuy France products on joybuy.fr. Search products on Joy
 
 - Site: joybuy.fr
 - Address: `reduck/joybuy.fr/search-products`
-- Updated: 2026-12-05 (v3)
+- Updated: 2026-12-12 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -48,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/joybuy.fr/search-products
 
 ### What does "Search Joybuy France products" do?
 
-Search Joybuy France (joybuy.fr) by free-text query, with the store's own sort orders and filters: price range, category, brands, product attributes and services (in stock, JoyExpress, bestsellers, 4 stars and up), whose values List Joybuy France search filters gives. Returns one page of 20 results with total_results, page_count, has_next_page, currency and items: sku_id, url, name, brand, image, price, reference price and its label, discount, member price, rating, sales count, in_stock, has_options, deal labels, badges, delivery and seller labels, and sponsored. Texts are in French and prices in euros (EUR), as the store shows them. Sold-out products are included, with in_stock false. A search with no match, or a page past the last one, returns no items and has_next_page false. Product ids belong to this store: an id from joybuy.fr does not open on joybuy.co.uk or joybuy.de.
+Search Joybuy France (joybuy.fr) by free-text query, with the store's own sort orders and filters: price range, category, brands, product attributes and services (in stock, JoyExpress, bestsellers, 4 stars and up), whose values List Joybuy France search filters gives. Returns one page of 20 results with total_results, page_count, has_next_page, currency and items: sku_id, url, name, brand, image, price, reference price and its label, discount, member price, rating, sales count, in_stock, has_options, deal labels, badges, delivery and seller labels, and sponsored. The price of a welcome offer (Offre de bienvenue), for new customers in the store's app, is in welcome_price, and price is then null. Texts are in French and prices in euros (EUR), as the store shows them. Sold-out products are included, with in_stock false. A search with no match, or a page past the last one, returns no items and has_next_page false. Product ids belong to this store: an id from joybuy.fr does not open on joybuy.co.uk or joybuy.de.
 
 ### How do I automatically search Joybuy France products on joybuy.fr?
 

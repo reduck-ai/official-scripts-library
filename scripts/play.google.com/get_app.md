@@ -1,11 +1,15 @@
 # Get Google Play app details
 
-Automatically get Google Play app details on play.google.com. Fetch an Android app's store listing details: name, description, developer, category, rating, review count, price, and icon. No login required.
+Automatically get Google Play app details on play.google.com. Get an Android app's Google Play listing: rating, reviews, price and developer.
 
 - Site: play.google.com
 - Address: `reduck/play.google.com/get_app`
-- Updated: 2026-11-04 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check an app or to study a competitor. You also get the name, description, category and icon. No account is needed.
 
 ## Run it
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/play.google.com/get_app, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/play.google.com/get_app

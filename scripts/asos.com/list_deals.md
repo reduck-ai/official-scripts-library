@@ -1,10 +1,10 @@
 # List ASOS sale deals
 
-Automatically list ASOS sale deals on asos.com. List the deals of the ASOS UK store (asos.com): the women's or men's sale page, or another sale category page (such as Sale > Dresses), one page of up to 72 products at a time, in the site's order. For each product: product id, name, brand, colour, link, price now and price before the reduction in pounds, sale, outlet, selling fast and more colours flags, the site's badge, and image. Also gives the number of products of the page, the page count, and the sub-categories of the sale page with their links, to list the deals of one category. Use page to read the next products.
+Automatically list ASOS sale deals on asos.com. List the deals of the ASOS UK store (asos.com): the women's or men's sale, or one sale page by its id from tabs (such as Dresses or Sale under £10), up to 72 products at a time, in the site's order. For each deal: product id, title, brand, colour, link, image, price and struck-through price before the reduction in pounds, discount badge, promo code price and stock line. Also gives the number of products and the sale pages online now. Pass next_cursor back as cursor for the next page; it is null on the last page. An unknown tab is refused with the list of the ones online.
 
 - Site: asos.com
 - Address: `reduck/asos.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-12 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,28 +17,33 @@ npx @reduck-ai/cli@latest run --script reduck/asos.com/list_deals
 
 ## Input
 
-- `url` (string, optional): Link of an ASOS category page to read instead, with its cid, such as a sub-category of the sale page from categories (https://www.asos.com/women/sale/dresses/cat/?cid=5235).
-- `page` (integer, optional): Page of products, from 1. Each page holds up to 72 products.
-- `section` (string, optional): Which sale page to read when url is left out: the women's or the men's sale.
+- `tab` (string, optional): A sale page, by its id from tabs (for example 5235, the women's sale dresses). Omit for the whole sale of section.
+- `url` (string, optional): Link of an ASOS category page to read instead, with its cid, such as a sub-category of the sale page from categories (https://www.asos.com/women/sale/dresses/cat/?cid=5235). Ignored when tab is given.
+- `page` (integer, optional): Page of products, from 1. Each page holds up to 72 products. Used when cursor is 0.
+- `cursor` (integer, optional): next_cursor of the previous page; 0 for the first.
+- `section` (string, optional): Which sale page to read when tab and url are left out: the women's or the men's sale.
 
 ## Output
 
 - `url` (string, required): Link of the page that was read.
 - `page` (integer, required)
-- `items` (array, required): Products of the page, in the site's order.
+- `tabs` (array, required): The sale pages online now, women's and men's, from the site's menu, then the sub-categories of the page read.
+- `deals` (array, required): The products of the page, in the site's order.
+- `items` (array, required): The same products as deals, under the earlier field names.
 - `title` (string | null, required): Name of the category, as the site gives it.
 - `currency` (string | null, required): Currency of the prices, as an ISO code (GBP).
 - `pageCount` (integer | null, required)
 - `categories` (array, required): Sub-categories the page links to, to read the deals of one category with url.
 - `categoryId` (integer | null, required): ASOS category id (cid) of the page.
 - `hasNextPage` (boolean, required)
+- `next_cursor` (integer | null, required): Pass it as cursor for the next page. Null on the last page.
 - `totalResults` (integer | null, required): Number of products the category holds.
 
 ## FAQ
 
 ### What does "List ASOS sale deals" do?
 
-List the deals of the ASOS UK store (asos.com): the women's or men's sale page, or another sale category page (such as Sale > Dresses), one page of up to 72 products at a time, in the site's order. For each product: product id, name, brand, colour, link, price now and price before the reduction in pounds, sale, outlet, selling fast and more colours flags, the site's badge, and image. Also gives the number of products of the page, the page count, and the sub-categories of the sale page with their links, to list the deals of one category. Use page to read the next products.
+List the deals of the ASOS UK store (asos.com): the women's or men's sale, or one sale page by its id from tabs (such as Dresses or Sale under £10), up to 72 products at a time, in the site's order. For each deal: product id, title, brand, colour, link, image, price and struck-through price before the reduction in pounds, discount badge, promo code price and stock line. Also gives the number of products and the sale pages online now. Pass next_cursor back as cursor for the next page; it is null on the last page. An unknown tab is refused with the list of the ones online.
 
 ### How do I automatically list ASOS sale deals on asos.com?
 
@@ -50,11 +55,11 @@ You do not need one. "List ASOS sale deals" drives the real asos.com pages in a 
 
 ### What information do I need to provide?
 
-Optional: url, page, section.
+Optional: tab, url, page, cursor, section.
 
 ### What does it return?
 
-It returns url, page, items, title, currency, pageCount, categories, categoryId, hasNextPage, totalResults.
+It returns url, page, tabs, deals, items, title, currency, pageCount, categories, categoryId, hasNextPage, next_cursor, totalResults.
 
 ### Do I need to be logged in to asos.com?
 

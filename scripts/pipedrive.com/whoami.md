@@ -1,11 +1,15 @@
 # Pipedrive whoami (signed-in account)
 
-Report which Pipedrive account this browser is signed in as: the user id, email, name and company. If the browser is not signed in to Pipedrive, the run fails with a signed-out error that asks you to sign in to app.pipedrive.com; loggedIn is true on every answer.
+Check which Pipedrive account this browser is signed in to: user id, email, name and company.
 
 - Site: pipedrive.com
 - Address: `reduck/pipedrive.com/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Pipedrive scripts. If the browser is signed out, the run fails and asks you to sign in to app.pipedrive.com. It needs a browser signed in to Pipedrive.
 
 ## Run it
 
@@ -46,7 +50,7 @@ It returns id, name, email, userId, company, evidence, loggedIn, workspace.
 
 ### Do I need to be logged in to pipedrive.com?
 
-Yes. It acts as you on pipedrive.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the pipedrive.com cookies saved by the Reduck extension.
+Yes. It acts as you on pipedrive.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for pipedrive.com.
 
 ### Does it change anything on pipedrive.com, or only read data?
 
@@ -58,6 +62,6 @@ Ask an AI agent connected to Reduck to run reduck/pipedrive.com/whoami, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pipedrive.com/whoami

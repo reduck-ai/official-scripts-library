@@ -1,11 +1,15 @@
 # Delete your comment on a Product Hunt launch
 
-Automatically delete your comment on a Product Hunt launch on producthunt.com. Delete one of the signed-in account's own comments on a Product Hunt launch, by its id. Accepts a full launch URL or a "product/launch" slug pair. If the comment is no longer shown, nothing changes and already_absent is true. A comment written by another account is refused. A signed-out browser fails with a signed-out error. Inverse of post_launch_comment.
+Automatically delete your comment on a Product Hunt launch on producthunt.com. Delete one of your own comments on a Product Hunt launch, by its id.
 
 - Site: producthunt.com
 - Address: `reduck/producthunt.com/delete_launch_comment`
-- Updated: 2026-11-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to remove a comment you posted, for example with the post_launch_comment script. It deletes the comment as you. If the comment is already gone, nothing changes and the answer says so. A comment by another account is refused. It needs a browser signed in to Product Hunt.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns deleted, launchUrl, comment_id, account_used, already_absent, verifie
 
 ### Do I need to be logged in to producthunt.com?
 
-Yes. It acts as you on producthunt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the producthunt.com cookies saved by the Reduck extension.
+Yes. It acts as you on producthunt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for producthunt.com.
 
 ### Does it change anything on producthunt.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/producthunt.com/delete_launch_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/producthunt.com/delete_launch_comment

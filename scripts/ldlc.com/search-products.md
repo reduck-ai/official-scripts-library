@@ -4,7 +4,7 @@ Automatically search LDLC products on ldlc.com. Search LDLC.com and get one page
 
 - Site: ldlc.com
 - Address: `reduck/ldlc.com/search-products`
-- Updated: 2026-12-09 (v6)
+- Updated: 2026-12-12 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Search PetSmart products
 
-Automatically search PetSmart products on petsmart.com. Search PetSmart products by keyword and return one page of results.
+Automatically search PetSmart products on petsmart.com. Search PetSmart products by keyword and get one page of results.
 
 - Site: petsmart.com
 - Address: `reduck/petsmart.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products on petsmart.com before you compare them or add one to the cart. You get one page of results for each search. No account is needed.
 
 ## Run it
 

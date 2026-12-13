@@ -1,10 +1,10 @@
 # Get Joybuy product
 
-Automatically get Joybuy product on joybuy.com. Read one product page of a Joybuy store (Joybuy UK joybuy.co.uk, Joybuy Germany joybuy.de or Joybuy France joybuy.fr; joybuy.com sends each visitor to the store of its country) by its product link or by store and product id: name, brand, category path, the price the web page shows first with its reference price, discount, unit price, promotions with their end date, and whether the page marks the price as for the store's app only, availability, purchase limit, rating, sales count, bestseller rank, images, description, specifications, variants (each option with the product ids it applies to), the related products of its series, delivery options and fees, seller (Joybuy or a marketplace seller), guarantees, return policy, energy label, and the reviews the page shows: rating breakdown, AI summary, frequent topics and up to 10 reviews. The page does not always show the same price: on some loads it shows a promotion price with the regular price struck through; on other loads it shows the regular price, and the promotion is only in promotions. Texts are in the store's language and prices in its currency (GBP or EUR). Product ids belong to one store: an id of another store fails with an error that says the store has no such product.
+Automatically get Joybuy product on joybuy.com. Read one product page of a Joybuy store (Joybuy UK joybuy.co.uk, Joybuy Germany joybuy.de or Joybuy France joybuy.fr; joybuy.com sends each visitor to the store of its country) by its product link or by store and product id: name, brand, category path, the price the web page shows first with its reference price, discount, unit price, promotions with their end date, and whether the page marks the price as for the store's app only, availability, purchase limit, rating, sales count, bestseller rank, images, description, specifications, variants (each option with the product ids it applies to), the related products of its series, delivery options and fees, seller (Joybuy or a marketplace seller), guarantees, return policy, energy label, and the reviews the page shows: rating breakdown, AI summary, frequent topics and up to 10 reviews. The page does not always show the same price: on some loads it shows a promotion price with the regular price struck through; on other loads it shows the regular price, and the promotion is only in promotions. When the page marks its price as for the store's app only, that price is in welcome_price and price is null. Texts are in the store's language and prices in its currency (GBP or EUR). Product ids belong to one store: an id of another store fails with an error that says the store has no such product.
 
 - Site: joybuy.com
 - Address: `reduck/joybuy.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-12 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/joybuy.com/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `brand` (string | null, required)
-- `price` (number | null, required): The price the web product page shows first, in currency. When app_only_label is not null, the page marks it as for the store's app only.
+- `price` (number | null, required): The price to pay, in currency: the one the web product page shows first. Null when the page shows none, or when it marks that price as for the store's app only: the price is then in welcome_price.
 - `specs` (array, required)
 - `store` (string, required)
 - `images` (array, required)
@@ -40,14 +40,16 @@ npx @reduck-ai/cli@latest run --script reduck/joybuy.com/get-product
 - `variants` (array, required)
 - `breadcrumb` (array, required): Category path, from the top.
 - `list_price` (number | null, required): Struck-through reference price, when shown.
-- `availability` (string | null, required): Stock state as the page declares it, for example InStock or OutOfStock.
+- `availability` (string | null, required): When the product can be had, in the page's words: the delivery time of the option the page selects, or the line it shows when it cannot deliver the product to the postcode.
 - `review_count` (integer | null, required)
+- `welcome_price` (number | null, required): The price, in currency, that the page marks as for the store's app only, such as a welcome offer for new customers. Null when the page marks none.
 - `sold` (string | null, optional)
 - `model` (string | null, optional)
 - `pickup` (string | null, optional)
 - `discount` (string | null, optional)
 - `postcode` (string | null, optional): Postcode the delivery estimate is for: the store's default one.
 - `vat_note` (string | null, optional)
+- `condition` (string | null, optional): Null: the product page shows no condition.
 - `bestseller` (object | null, optional)
 - `guarantees` (array, optional)
 - `promotions` (array, optional)
@@ -57,14 +59,16 @@ npx @reduck-ai/cli@latest run --script reduck/joybuy.com/get-product
 - `return_policy` (object | null, optional)
 - `app_only_label` (string | null, optional): The text the page shows beside the price when it marks the price as for the store's app only.
 - `purchase_limit` (string | null, optional)
+- `shipping_price` (number | null, optional): What home delivery to the store's default postcode adds to price, in currency, for one unit. 0 when the page says it is free. Null when the page shows no amount, for example for a product it cannot deliver now.
 - `list_price_label` (string | null, optional)
+- `availability_code` (string | null, optional): Stock state as the page declares it in its data, for example InStock or OutOfStock.
 - `bought_separately_price` (number | null, optional): For a bundle, the price of its items bought one by one, as the page shows it.
 
 ## FAQ
 
 ### What does "Get Joybuy product" do?
 
-Read one product page of a Joybuy store (Joybuy UK joybuy.co.uk, Joybuy Germany joybuy.de or Joybuy France joybuy.fr; joybuy.com sends each visitor to the store of its country) by its product link or by store and product id: name, brand, category path, the price the web page shows first with its reference price, discount, unit price, promotions with their end date, and whether the page marks the price as for the store's app only, availability, purchase limit, rating, sales count, bestseller rank, images, description, specifications, variants (each option with the product ids it applies to), the related products of its series, delivery options and fees, seller (Joybuy or a marketplace seller), guarantees, return policy, energy label, and the reviews the page shows: rating breakdown, AI summary, frequent topics and up to 10 reviews. The page does not always show the same price: on some loads it shows a promotion price with the regular price struck through; on other loads it shows the regular price, and the promotion is only in promotions. Texts are in the store's language and prices in its currency (GBP or EUR). Product ids belong to one store: an id of another store fails with an error that says the store has no such product.
+Read one product page of a Joybuy store (Joybuy UK joybuy.co.uk, Joybuy Germany joybuy.de or Joybuy France joybuy.fr; joybuy.com sends each visitor to the store of its country) by its product link or by store and product id: name, brand, category path, the price the web page shows first with its reference price, discount, unit price, promotions with their end date, and whether the page marks the price as for the store's app only, availability, purchase limit, rating, sales count, bestseller rank, images, description, specifications, variants (each option with the product ids it applies to), the related products of its series, delivery options and fees, seller (Joybuy or a marketplace seller), guarantees, return policy, energy label, and the reviews the page shows: rating breakdown, AI summary, frequent topics and up to 10 reviews. The page does not always show the same price: on some loads it shows a promotion price with the regular price struck through; on other loads it shows the regular price, and the promotion is only in promotions. When the page marks its price as for the store's app only, that price is in welcome_price and price is null. Texts are in the store's language and prices in its currency (GBP or EUR). Product ids belong to one store: an id of another store fails with an error that says the store has no such product.
 
 ### How do I automatically get Joybuy product on joybuy.com?
 
@@ -80,7 +84,7 @@ Optional: url, store, sku_id.
 
 ### What does it return?
 
-It returns url, name, sold, brand, model, price, specs, store, images, pickup, rating, seller, series, sku_id, reviews, currency, delivery, discount, postcode, variants, vat_note, bestseller, breadcrumb, guarantees, list_price, promotions, unit_price, description, availability, energy_label, review_count, return_policy, app_only_label, purchase_limit, list_price_label, bought_separately_price.
+It returns url, name, sold, brand, model, price, specs, store, images, pickup, rating, seller, series, sku_id, reviews, currency, delivery, discount, postcode, variants, vat_note, condition, bestseller, breadcrumb, guarantees, list_price, promotions, unit_price, description, availability, energy_label, review_count, return_policy, welcome_price, app_only_label, purchase_limit, shipping_price, list_price_label, availability_code, bought_separately_price.
 
 ### Do I need to be logged in to joybuy.com?
 

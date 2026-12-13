@@ -1,11 +1,15 @@
 # List Perplexity chats
 
-Automatically list Perplexity chats on perplexity.ai. List your recent Perplexity threads (most recent first), as shown in the account's sidebar.
+Automatically list Perplexity chats on perplexity.ai. List your recent Perplexity conversations, the most recent first.
 
 - Site: perplexity.ai
 - Address: `reduck/perplexity.ai/list_chats`
-- Updated: 2026-10-23 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a past conversation, or to get the id that the delete_chat script needs. You get the conversations as they show in your account's sidebar. It needs a browser signed in to Perplexity.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns chats.
 
 ### Do I need to be logged in to perplexity.ai?
 
-Yes. It acts as you on perplexity.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the perplexity.ai cookies saved by the Reduck extension.
+Yes. It acts as you on perplexity.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for perplexity.ai.
 
 ### Does it change anything on perplexity.ai, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/perplexity.ai/list_chats, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/perplexity.ai/list_chats

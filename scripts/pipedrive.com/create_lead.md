@@ -1,11 +1,15 @@
 # Create Pipedrive lead
 
-Automatically create Pipedrive lead on pipedrive.com. Create a new lead in Pipedrive's Leads Inbox via the "+ Lead" quick-add form, setting the contact person's name as a new contact. Returns the new lead's id and detail-page URL.
+Automatically create Pipedrive lead on pipedrive.com. Create a new lead in your Pipedrive Leads Inbox and get its id and link.
 
 - Site: pipedrive.com
 - Address: `reduck/pipedrive.com/create_lead`
-- Updated: 2026-10-22 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to add a lead without opening Pipedrive. It creates the lead as you, with the contact person's name as a new contact. It needs a browser signed in to Pipedrive.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns id, url, title.
 
 ### Do I need to be logged in to pipedrive.com?
 
-Yes. It acts as you on pipedrive.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the pipedrive.com cookies saved by the Reduck extension.
+Yes. It acts as you on pipedrive.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for pipedrive.com.
 
 ### Does it change anything on pipedrive.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/pipedrive.com/create_lead, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pipedrive.com/create_lead

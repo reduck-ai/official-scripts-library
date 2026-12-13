@@ -4,7 +4,7 @@ Automatically search Joybuy Germany products on joybuy.de. Search Joybuy Germany
 
 - Site: joybuy.de
 - Address: `reduck/joybuy.de/search-products`
-- Updated: 2026-12-05 (v3)
+- Updated: 2026-12-12 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

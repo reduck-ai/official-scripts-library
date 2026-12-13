@@ -1,11 +1,15 @@
 # Update Product Hunt profile (headline, about, links)
 
-Automatically update Product Hunt profile (headline, about, links) on producthunt.com. Fill in the signed-in account's Product Hunt profile: the headline (short tagline under your name), the About text, and the additional links shown on the profile (LinkedIn, GitHub, X, a personal site...). Only the fields you pass are changed. Links are added next to the ones already on the profile; a link whose URL is already there is left as it is and listed in links_already_present. Returns the profile as Product Hunt holds it after saving, read back from the site. A signed-out browser fails with a signed-out error.
+Automatically update Product Hunt profile (headline, about, links) on producthunt.com. Update your Product Hunt headline, About text and links, and get the saved profile back.
 
 - Site: producthunt.com
 - Address: `reduck/producthunt.com/update_profile`
-- Updated: 2026-11-06 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Only the fields you give change. New links go next to the ones already on the profile, and a link that is already there is left as it is. It changes the profile as you. It needs a browser signed in to Product Hunt.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns name, about, links, saved, headline, username, links_added, profile_u
 
 ### Do I need to be logged in to producthunt.com?
 
-Yes. It acts as you on producthunt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the producthunt.com cookies saved by the Reduck extension.
+Yes. It acts as you on producthunt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for producthunt.com.
 
 ### Does it change anything on producthunt.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/producthunt.com/update_profile
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/producthunt.com/update_profile

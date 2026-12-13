@@ -1,11 +1,15 @@
 # Remove a product from the Picard cart
 
-Automatically remove a product from the Picard cart on picard.fr. Remove a product from the Picard France (picard.fr) cart of this browser by its product id, whatever its quantity, and return what is left in the cart: each line with its line id, product id, name, seller (always Picard), quantity, unit price and line price in euros, plus the item count and the total of the products. Give the line id from List Picard cart items to pick one line when the product is on several lines. Works as a guest, with no account. A product that is not in the cart gives removed false, and nothing is changed.
+Automatically remove a product from the Picard cart on picard.fr. Remove a product from the Picard cart, and get what is left with the total in euros.
 
 - Site: picard.fr
 - Address: `reduck/picard.fr/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id. It removes the product from the cart of this browser, whatever the quantity. Give a line id from List Picard cart items to remove only one line. If the product is not in the cart, nothing changes. No account is needed.
 
 ## Run it
 

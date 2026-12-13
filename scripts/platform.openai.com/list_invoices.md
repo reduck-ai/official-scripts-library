@@ -1,11 +1,15 @@
 # List OpenAI platform invoices
 
-Automatically list OpenAI platform invoices on platform.openai.com. List the invoices of an OpenAI API platform billing account (API usage and credits; for the ChatGPT subscription use chatgpt.com/list_invoices). Returns id, number, total (in cents), amount paid, currency, status, creation time, hosted invoice link and PDF link. Covers the past 12 months, as the billing page does. An account in several organizations picks the first one offered, or the one named exactly by organization; an unknown name fails and lists the organizations offered.
+Automatically list OpenAI platform invoices on platform.openai.com. Get the invoices of an OpenAI API billing account, with links to each invoice and its PDF.
 
 - Site: platform.openai.com
 - Address: `reduck/platform.openai.com/list_invoices`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect API usage and credit invoices for your accounting. Each invoice has its number, total, amount paid, currency, status, date and links. It covers the past 12 months, like the billing page. For the ChatGPT subscription, use the chatgpt.com list_invoices script. It needs a browser signed in to the OpenAI platform.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns invoices.
 
 ### Do I need to be logged in to platform.openai.com?
 
-Yes. It acts as you on platform.openai.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the platform.openai.com cookies saved by the Reduck extension.
+Yes. It acts as you on platform.openai.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for platform.openai.com.
 
 ### Does it change anything on platform.openai.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/platform.openai.com/list_invoi
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/platform.openai.com/list_invoices

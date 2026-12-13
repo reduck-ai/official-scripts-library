@@ -1,11 +1,15 @@
 # List Picard cart items
 
-Automatically list Picard cart items on picard.fr. List the items in the Picard France (picard.fr) cart of this browser, as the site holds it: for each line its line id, product id, name, seller (always Picard), quantity, unit price and line price in euros, plus the number of items and the total of the products, delivery and loyalty discounts not included. The offer id is always null: Picard sells only its own products. The cart is the guest cart of the browser, so no sign-in is needed. The prices are the national prices of the French web store when no delivery postcode or store is chosen. An empty cart returns an empty list and a zero count.
+Automatically list Picard cart items on picard.fr. List the items in the Picard cart of this browser, with quantities and prices in euros.
 
 - Site: picard.fr
 - Address: `reduck/picard.fr/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a Picard France order before you go on. Each line has its product id, name, quantity, unit price and line price, with the item count and the product total. The total does not include delivery or loyalty discounts. It reads the guest cart, so no account is needed.
 
 ## Run it
 

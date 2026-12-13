@@ -4,7 +4,7 @@ Automatically get Amazon.in product on amazon.in. Get one Amazon.in product: tit
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/get-product`
-- Updated: 2026-12-07 (v6)
+- Updated: 2026-12-12 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -38,7 +38,8 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.in/get-product
 - `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
 - `rating` (number | null, required): Average stars out of 5, as the page shows it. Null when the page shows no rating (nobody rated it).
 - `seller` (object | null, required): Sold-by seller {name, id}; id is null when no seller link is shown. Both null when the page shows no seller.
-- `currency` (string | null, required): ISO 4217 code of price and list_price, INR unless the browser prefers another. Null when the page shows no price.
+- `currency` (string | null, required): ISO 4217 code of price, list_price and shipping_price, INR unless the browser prefers another. Null when the page shows no price.
+- `delivery` (string | null, required): The first delivery line of the featured offer, as the page writes it, with its condition and without its countdown, for example "FREE delivery Monday, 14 December.". Null when the page shows none.
 - `condition` (string | null, required): The condition that the buy box states for the offer of price, copied from the page: its Condition line or the caption of its used or renewed offer ("Refurbished - Excellent", "Used - Very Good"), or a used-only buy box's line. Null when the page states no condition, as for a new offer.
 - `image_url` (string | null, required): Main product image (high-res when available).
 - `attributes` (object, required): Product-overview spec table; empty when not rendered.
@@ -46,11 +47,12 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.in/get-product
 - `list_price` (number | null, required): Struck-through list price, in currency, when shown.
 - `price_text` (string | null, required): The featured-offer price as the page writes it.
 - `description` (string | null, required): Product description block, when present.
-- `availability` (string | null, required): What the page shows about buying the product now, copied from the page in its language: its stock text ("In stock", "Only 2 left in stock.", "Currently unavailable."), else the text of the buy box's first button ("Add to Cart", or the button to all buying options on a page with no featured offer). Null when the page shows neither.
+- `availability` (string | null, required): What the page shows about buying the product now, copied from the page in its language: its stock text ("In stock", "Only 2 left in stock.", "Currently unavailable."), else its first delivery line. Never the words of a button. Null when the page shows neither.
 - `review_count` (integer | null, required): The number of ratings that rating is the average of (Amazon's global ratings). Null when the page shows none.
 - `return_policy` (string | null, required): Return policy summary, when shown.
 - `variant_asins` (array, required): Sibling variant ASINs; empty when the product has no variations.
 - `requested_asin` (string, required): ASIN passed in by the caller: the join key.
+- `shipping_price` (number | null, required): What delivery adds to price, in currency, for the featured offer, as its first delivery line shows it. 0 when that line says delivery is free with no condition ("FREE delivery Monday, 14 December."). Null when the page shows no delivery price, or shows one under a condition (a first order, a minimum order), or in another currency than price.
 - `feature_bullets` (array, required): "About this item" bullets; empty when not rendered (e.g. books).
 - `rating_breakdown` (object | null, required): Percentage of ratings per star bucket, e.g. {"5_star":"73%"}. Null when not rendered.
 - `delivery_estimate` (string | null, required): Delivery date/time message, when shown.
@@ -75,7 +77,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, delivery, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.in?
 

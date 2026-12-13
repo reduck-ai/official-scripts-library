@@ -4,7 +4,7 @@ Automatically get Nike product on nike.com. Get one Nike.com (US) product: price
 
 - Site: nike.com
 - Address: `reduck/nike.com/get-product`
-- Updated: 2026-12-07 (v8)
+- Updated: 2026-12-12 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,21 +28,23 @@ npx @reduck-ai/cli@latest run --script reduck/nike.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
-- `sizes` (array, required)
-- `rating` (number | null, required): The average rating the page's stars show, out of 5 (Average Rating 4.8 of 5). Null when nobody rated the product.
-- `currency` (string, required)
-- `condition` (null, required): Always null: Nike sells new products, and its page shows no condition.
-- `availability` (null, required): Always null: with no size chosen, the page draws no stock line and no delivery date (it says only that shipping options show at checkout). Each size's stock is in sizes (available, stock_level). Never a button's words.
-- `review_count` (integer | null, required): The number of reviews the page shows beside the stars (Reviews (5641)). Null when nobody rated the product.
 - `color` (string | null, optional)
+- `price` (number | null, optional)
+- `sizes` (array, optional)
 - `images` (array, optional)
+- `rating` (number | null, optional): The average rating the page's stars show, out of 5 (Average Rating 4.8 of 5). Null when nobody rated the product.
 - `status` (string | null, optional)
+- `currency` (string | null, optional): The currency of price, as a code: USD. Null when price is null.
+- `delivery` (string | null, optional): The shipping line of the page, as Nike writes it, with its conditions, for example "Free standard shipping on orders $50+ and free 60-day returns for Nike Members." Null when the page shows none.
 - `subtitle` (string | null, optional)
 - `colorways` (array, optional): Every colorway of the product, this one included. Each has its own price: a colorway can be on sale while another is not. Its sizes' stock is in get-product of that colorway.
+- `condition` (null, optional): Always null: Nike sells new products, and its page shows no condition.
 - `group_key` (string | null, optional)
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
+- `availability` (null, optional): Always null: with no size chosen, the page draws no stock line and no delivery date (it says only that shipping options show at checkout). Each size's stock is in sizes (available, stock_level). Never a button's words.
+- `review_count` (integer | null, optional): The number of reviews the page shows beside the stars (Reviews (5641)). Null when nobody rated the product.
+- `shipping_price` (number | null, optional): 0 when the page gives free shipping with no condition. Null when free shipping has a condition (a minimum order, a Nike membership) or when the page gives no amount, which Nike shows at checkout only.
 
 ## FAQ
 
@@ -64,7 +66,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, color, price, sizes, images, rating, status, currency, subtitle, colorways, condition, group_key, list_price, description, availability, review_count.
+It returns id, url, name, color, price, sizes, images, rating, status, currency, delivery, subtitle, colorways, condition, group_key, list_price, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to nike.com?
 

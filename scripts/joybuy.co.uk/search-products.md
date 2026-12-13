@@ -4,7 +4,7 @@ Automatically search Joybuy UK products on joybuy.co.uk. Search Joybuy UK with t
 
 - Site: joybuy.co.uk
 - Address: `reduck/joybuy.co.uk/search-products`
-- Updated: 2026-12-05 (v3)
+- Updated: 2026-12-12 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

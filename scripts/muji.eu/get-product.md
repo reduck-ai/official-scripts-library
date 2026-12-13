@@ -4,7 +4,7 @@ Automatically get MUJI Europe product on muji.eu. Get one MUJI Europe product wi
 
 - Site: muji.eu
 - Address: `reduck/muji.eu/get-product`
-- Updated: 2026-12-07 (v6)
+- Updated: 2026-12-12 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,21 +28,23 @@ npx @reduck-ai/cli@latest run --script reduck/muji.eu/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required)
-- `images` (array, required)
 - `market` (string, required)
-- `rating` (null, required): Always null: MUJI's pages show no rating.
-- `currency` (string | null, required)
-- `variants` (array, required)
-- `available` (boolean, required)
-- `condition` (null, required): Always null: MUJI's pages show no condition.
-- `list_price` (number | null, required)
 - `product_id` (string, required)
-- `availability` (string | null, required): Whether and when the product can be had, in the page's words: the stock line the product page draws for it (for example Rupture de stock), copied as written. Null when the page draws none, as for a product in stock: the page draws no delivery line for the item. Never a button's words (Ajouter au panier).
-- `review_count` (null, required): Always null: MUJI's pages show no rating.
 - `sku` (string | null, optional)
 - `brand` (string | null, optional)
+- `price` (number | null, optional)
+- `images` (array, optional)
+- `rating` (null, optional): Always null: MUJI's pages show no rating.
+- `currency` (string | null, optional)
+- `delivery` (string | null, optional): The delivery line of the product page, in the language of the shop, with the price delivery starts from, for example Standard UK Delivery from £3.95. Furniture has its own line. Null when the page shows none.
+- `variants` (array, optional)
+- `available` (boolean, optional)
+- `condition` (null, optional): Always null: MUJI's pages show no condition.
+- `list_price` (number | null, optional)
 - `description` (string | null, optional)
+- `availability` (string | null, optional): The stock line the product page draws, copied as written (for example Rupture de stock). Null when the page draws none, as for a product in stock. Never a button's words (Ajouter au panier).
+- `review_count` (null, optional): Always null: MUJI's pages show no rating.
+- `shipping_price` (number | null, optional): Null: MUJI gives only the price delivery starts from, in delivery. The price to pay depends on the order.
 - `availability_status` (string | null, optional): The catalogue's availability status of the product, for example Available.
 
 ## FAQ
@@ -65,7 +67,7 @@ Required: product. Optional: market.
 
 ### What does it return?
 
-It returns sku, url, name, brand, price, images, market, rating, currency, variants, available, condition, list_price, product_id, description, availability, review_count, availability_status.
+It returns sku, url, name, brand, price, images, market, rating, currency, delivery, variants, available, condition, list_price, product_id, description, availability, review_count, shipping_price, availability_status.
 
 ### Do I need to be logged in to muji.eu?
 

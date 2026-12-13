@@ -1,11 +1,15 @@
 # Get a QVC product
 
-Automatically get a QVC product on qvc.com. Read a QVC product by its item number or page link: price, availability, rating, images, brand and its color and size variants with their ids.
+Automatically get a QVC product on qvc.com. Get one QVC product with its price, availability, rating and color and size variants.
 
 - Site: qvc.com
 - Address: `reduck/qvc.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it an item number or a page link. Use it to check a price or see which variants exist. You get the price, availability, rating, images, brand and each variant with its id. No account is needed.
 
 ## Run it
 

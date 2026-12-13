@@ -1,11 +1,15 @@
 # Get Google Play app reviews
 
-Automatically get Google Play app reviews on play.google.com. Fetch reviews for an Android app from its Google Play Store listing: reviewer name, star rating, date, and review text. No login required.
+Automatically get Google Play app reviews on play.google.com. Get the reviews of an Android app from its Google Play Store page: name, stars, date and text.
 
 - Site: play.google.com
 - Address: `reduck/play.google.com/get_app_reviews`
-- Updated: 2026-10-23 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read user feedback on your app or on a competitor's app. Each review gives the reviewer name, the star rating, the date and the review text. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/play.google.com/get_app_review
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/play.google.com/get_app_reviews

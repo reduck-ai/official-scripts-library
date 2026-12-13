@@ -4,7 +4,7 @@ Automatically search Coolblue Germany products on coolblue.de. Search Coolblue G
 
 - Site: coolblue.de
 - Address: `reduck/coolblue.de/search-products`
-- Updated: 2026-12-07 (v5)
+- Updated: 2026-12-12 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

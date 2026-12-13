@@ -4,7 +4,7 @@ Automatically search Joybuy products on joybuy.com. Search a Joybuy store (Joybu
 
 - Site: joybuy.com
 - Address: `reduck/joybuy.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-12 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

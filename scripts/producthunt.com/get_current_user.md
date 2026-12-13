@@ -1,11 +1,15 @@
 # Get current Product Hunt user
 
-Automatically get current Product Hunt user on producthunt.com. Report which Product Hunt account this browser is signed in as: the @username, display name, numeric user id and profile URL. When the browser is signed out of Product Hunt, the run fails with a signed-out error asking you to sign in to producthunt.com.
+Automatically get current Product Hunt user on producthunt.com. Check which Product Hunt account this browser is signed in to: username, name, user id and profile link.
 
 - Site: producthunt.com
 - Address: `reduck/producthunt.com/get_current_user`
-- Updated: 2026-11-08 (v6)
+- Updated: 2026-12-04 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Product Hunt scripts. If the browser is signed out, the run fails and asks you to sign in to producthunt.com. It reads nothing else from the account.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns name, userId, loggedIn, username, profileUrl.
 
 ### Do I need to be logged in to producthunt.com?
 
-Yes. It acts as you on producthunt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the producthunt.com cookies saved by the Reduck extension.
+Yes. It acts as you on producthunt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for producthunt.com.
 
 ### Does it change anything on producthunt.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/producthunt.com/get_current_us
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/producthunt.com/get_current_user

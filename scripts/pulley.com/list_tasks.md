@@ -1,11 +1,15 @@
 # Pulley — list my tasks
 
-Automatically list my tasks on pulley.com. List the signed-in Pulley user's pending tasks across all companies (e.g. sign a document, accept a grant, exercise options): each task's type, object id, name, company, date, document type, shares, security class and equity plan. Read-only; signed out is a clear error. A user with nothing pending returns an empty list — only that case has been observed so far.
+Automatically list my tasks on pulley.com. List your pending Pulley tasks across all your companies, such as documents to sign or grants to accept.
 
 - Site: pulley.com
 - Address: `reduck/pulley.com/list_tasks`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what equity actions wait for you. For each task you get the type, name, company, date, document type, shares, security class and equity plan. It reads only and changes nothing. It needs a browser signed in to Pulley.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns count, tasks.
 
 ### Do I need to be logged in to pulley.com?
 
-Yes. It acts as you on pulley.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the pulley.com cookies saved by the Reduck extension.
+Yes. It acts as you on pulley.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for pulley.com.
 
 ### Does it change anything on pulley.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/pulley.com/list_tasks, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pulley.com/list_tasks

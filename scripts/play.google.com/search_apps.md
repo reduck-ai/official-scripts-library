@@ -1,11 +1,15 @@
 # Search Google Play apps
 
-Automatically search Google Play apps on play.google.com. Search the Google Play Store for apps by keyword: package id, name, developer, rating, and icon for each result. No login required.
+Automatically search Google Play apps on play.google.com. Search the Google Play Store for apps by keyword and get the name, developer, rating and icon of each result.
 
 - Site: play.google.com
 - Address: `reduck/play.google.com/search_apps`
-- Updated: 2026-10-23 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find apps on a topic or to check the competition for an app. Each result also has its package id. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/play.google.com/search_apps, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/play.google.com/search_apps

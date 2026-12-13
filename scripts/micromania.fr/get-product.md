@@ -4,7 +4,7 @@ Automatically get Micromania product on micromania.fr. Get the details of one Mi
 
 - Site: micromania.fr
 - Address: `reduck/micromania.fr/get-product`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-12 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,24 +25,26 @@ npx @reduck-ai/cli@latest run --script reduck/micromania.fr/get-product
 
 ## Output
 
-- `ean` (string | null, required)
 - `sku` (string, required): Micromania product id.
 - `url` (string | null, required)
 - `name` (string | null, required)
-- `brand` (string | null, required)
-- `price` (number | null, required): Price in euros.
-- `images` (array, required)
-- `rating` (number | null, required)
-- `seller` (string | null, required)
-- `currency` (string | null, required)
-- `condition` (string | null, required): Condition the site declares, such as NewCondition.
-- `breadcrumb` (array, required)
-- `list_price` (number | null, required): Struck-through price in euros, when the site shows one.
-- `description` (string | null, required)
-- `availability` (string | null, required): Availability the site declares, such as InStock.
-- `release_date` (string | null, required): Release date as the page states it.
-- `review_count` (integer | null, required)
-- `can_add_to_cart` (boolean, required)
+- `ean` (string | null, optional)
+- `brand` (string | null, optional)
+- `price` (number | null, optional): Price in euros of the state (new or second-hand) that the page is open on. Never a trade-in, member or monthly price.
+- `images` (array, optional)
+- `rating` (number | null, optional)
+- `seller` (string | null, optional)
+- `currency` (string | null, optional)
+- `delivery` (string | null, optional): The first delivery option of the page, in French, with its date, condition and cost, for example Livraison Point Relais Chronopost estimée le : mercredi 16 déc. Offerte dés 59,99€ d’achat (hors console et livre) - 3,99 €. It ends with the site's words when delivery is free for this product, for example Offert !. Null when the page shows none, as for a product sold in stores only.
+- `condition` (string | null, optional): The state the page shows, in French, for example Occasion (second-hand). Null when the page's data says the product is new. A pack of new products can have Neuf (new): its data does not say it is new.
+- `breadcrumb` (array, optional)
+- `list_price` (number | null, optional): Struck-through price in euros, when the site shows one.
+- `description` (string | null, optional)
+- `availability` (string | null, optional): The stock line of the page, in French, for example De retour en stock le : lundi 28 déc. or Bannière victime de son succès (sold out); else its first delivery line, else its store line.
+- `release_date` (string | null, optional): Release date as the page states it.
+- `review_count` (integer | null, optional)
+- `shipping_price` (number | null, optional): Price in euros of the option in delivery, for this product alone. Null when the page gives no amount, also when it says in words that delivery is free: read the end of delivery then.
+- `can_add_to_cart` (boolean, optional)
 
 ## FAQ
 
@@ -64,7 +66,7 @@ Required: url.
 
 ### What does it return?
 
-It returns ean, sku, url, name, brand, price, images, rating, seller, currency, condition, breadcrumb, list_price, description, availability, release_date, review_count, can_add_to_cart.
+It returns ean, sku, url, name, brand, price, images, rating, seller, currency, delivery, condition, breadcrumb, list_price, description, availability, release_date, review_count, shipping_price, can_add_to_cart.
 
 ### Do I need to be logged in to micromania.fr?
 

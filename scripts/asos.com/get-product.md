@@ -4,7 +4,7 @@ Automatically get ASOS product on asos.com. Get the details of one ASOS UK produ
 
 - Site: asos.com
 - Address: `reduck/asos.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-12 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,38 +25,43 @@ npx @reduck-ai/cli@latest run --script reduck/asos.com/get-product
 
 ## Output
 
-- `fit` (string | null, required)
 - `url` (string, required)
 - `name` (string | null, required)
-- `brand` (string | null, required)
-- `price` (number | null, required): Price now, in the currency of the store (GBP on the UK store).
-- `colour` (string | null, required)
-- `gender` (string | null, required)
-- `images` (array, required)
-- `rating` (number | null, required): Average rating out of 5.
-- `aboutMe` (string | null, required): Material text of the page.
-- `inStock` (boolean, required): True when at least one size is in stock.
-- `oneSize` (boolean, required)
-- `careInfo` (string | null, required)
-- `currency` (string, required)
-- `variants` (array, required): Every size of the product.
 - `productId` (string, required)
-- `categories` (array, required): Category path of the page, from the top.
-- `sizeAndFit` (string | null, required)
-- `description` (string | null, required)
-- `productCode` (string | null, required): ASOS product code, as shown on the page.
-- `productType` (string | null, required)
-- `reviewCount` (integer | null, required)
-- `sellingFast` (boolean, required)
-- `discontinued` (boolean, required)
-- `otherColours` (array, required): The same product in other colours.
-- `previousPrice` (number | null, required): Price before the reduction, when the product is reduced.
-- `brandDescription` (string | null, required)
-- `discountPercentage` (number | null, required)
-- `countryOfManufacture` (string | null, required): Country code.
-- `percentageRecommended` (number | null, required)
-- `recommendedRetailPrice` (number | null, required)
-- `lowestPriceInLast30Days` (number | null, required)
+- `fit` (string | null, optional)
+- `brand` (string | null, optional)
+- `price` (number | null, optional): Price now, in the currency of the store (GBP on the UK store). When sizes have different prices, the lowest, which the page shows first; variants gives the price of each size. Never a price with a promo code.
+- `colour` (string | null, optional)
+- `gender` (string | null, optional)
+- `images` (array, optional)
+- `rating` (number | null, optional): Average rating out of 5.
+- `aboutMe` (string | null, optional): Material text of the page.
+- `inStock` (boolean, optional): True when at least one size is in stock.
+- `oneSize` (boolean, optional)
+- `careInfo` (string | null, optional)
+- `currency` (string | null, optional): Null when price is null.
+- `delivery` (string | null, optional): The delivery line of the page, as ASOS writes it, with its cost and conditions. Null for a product out of stock, and when a partner brand sells some sizes: the page then gives the line only for a selected size.
+- `variants` (array, optional): Every size of the product.
+- `condition` (string | null, optional): Null: the page states no condition.
+- `categories` (array, optional): Category path of the page, from the top.
+- `sizeAndFit` (string | null, optional)
+- `description` (string | null, optional)
+- `productCode` (string | null, optional): ASOS product code, as shown on the page.
+- `productType` (string | null, optional)
+- `reviewCount` (integer | null, optional)
+- `sellingFast` (boolean, optional)
+- `availability` (string | null, optional): The stock line of the page, as ASOS writes it, for example Out of stock; else its delivery line. Null when the page shows neither. variants gives the stock of each size.
+- `discontinued` (boolean, optional)
+- `otherColours` (array, optional): The same product in other colours.
+- `review_count` (integer | null, optional): The number of reviews that rating is the average of. Null when there are none.
+- `previousPrice` (number | null, optional): Price before the reduction, when the product is reduced.
+- `shipping_price` (number | null, optional): The standard delivery fee for this product alone, when it costs no more than the minimum order for free delivery. Null when the product passes that minimum by itself (delivery gives the condition), and when the page shows no fee.
+- `brandDescription` (string | null, optional)
+- `discountPercentage` (number | null, optional)
+- `countryOfManufacture` (string | null, optional): Country code.
+- `percentageRecommended` (number | null, optional)
+- `recommendedRetailPrice` (number | null, optional)
+- `lowestPriceInLast30Days` (number | null, optional)
 
 ## FAQ
 
@@ -78,7 +83,7 @@ Required: product.
 
 ### What does it return?
 
-It returns fit, url, name, brand, price, colour, gender, images, rating, aboutMe, inStock, oneSize, careInfo, currency, variants, productId, categories, sizeAndFit, description, productCode, productType, reviewCount, sellingFast, discontinued, otherColours, previousPrice, brandDescription, discountPercentage, countryOfManufacture, percentageRecommended, recommendedRetailPrice, lowestPriceInLast30Days.
+It returns fit, url, name, brand, price, colour, gender, images, rating, aboutMe, inStock, oneSize, careInfo, currency, delivery, variants, condition, productId, categories, sizeAndFit, description, productCode, productType, reviewCount, sellingFast, availability, discontinued, otherColours, review_count, previousPrice, shipping_price, brandDescription, discountPercentage, countryOfManufacture, percentageRecommended, recommendedRetailPrice, lowestPriceInLast30Days.
 
 ### Do I need to be logged in to asos.com?
 

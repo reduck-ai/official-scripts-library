@@ -1,11 +1,15 @@
 # List today's Product Hunt launches
 
-Automatically list today's Product Hunt launches on producthunt.com. List every product launching today on the Product Hunt homepage, in the order the page ranks them: rank, name, tagline, product slug, launch slug, launch URL (usable with get_launch_comments and post_launch_comment), launch-day score and comment count.
+Automatically list today's Product Hunt launches on producthunt.com. List all the products that launch today on Product Hunt, in their rank order.
 
 - Site: producthunt.com
 - Address: `reduck/producthunt.com/list_today_launches`
-- Updated: 2026-11-17 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the day's launches or to find one to comment on. Each launch gives its rank, name, tagline, link, score and number of comments. The link works with the get_launch_comments and post_launch_comment scripts. No account is needed.
 
 ## Run it
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/producthunt.com/list_today_lau
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/producthunt.com/list_today_launches

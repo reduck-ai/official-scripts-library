@@ -4,7 +4,7 @@ Automatically search Amazon.in products on amazon.in. Search Amazon.in with its 
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/search-products`
-- Updated: 2026-12-07 (v5)
+- Updated: 2026-12-12 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

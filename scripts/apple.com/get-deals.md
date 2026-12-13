@@ -4,7 +4,7 @@ Automatically get Apple Store deals on apple.com. Get the Apple Certified Refurb
 
 - Site: apple.com
 - Address: `reduck/apple.com/get-deals`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-12 (v1)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/get-deals
 
 ### What does "Get Apple Store deals" do?
 
-List the deals of the Apple Store of the US, France or Germany for one category (Mac, iPad, iPhone, Watch, Apple TV, HomePod or accessories). The Apple Store's deals are its Apple Certified Refurbished products: its own special deals link opens them. Returns every product of the category at once, in the store's order (lowest price first), each with its part number, name, link, price and currency, image, delivery estimate and attributes (model, color, size, storage, chip, year…) as the store names them. The store shows no original price or saving for these products. A category with no product today returns an empty list; a category the store of that country does not have fails with an error that says so.
+List the deals of the Apple Store of the US, France or Germany for one category (Mac, iPad, iPhone, Watch, Apple TV, HomePod or accessories). The Apple Store's deals are its Apple Certified Refurbished products: its own special deals link opens them. Returns every product of the category at once, in the store's order (lowest price first), each with its part number, name, link, price and currency, image, delivery estimate and attributes (model, color, size, storage, chip, year…) as the store names them. Some products show a struck-through original price, which this script does not return: List Apple Store deals gives it. A category with no product today returns an empty list; a category the store of that country does not have fails with an error that says so.
 
 ### How do I automatically get Apple Store deals on apple.com?
 

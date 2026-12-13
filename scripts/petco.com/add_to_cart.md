@@ -1,11 +1,15 @@
 # Add a product to the Petco cart
 
-Automatically add a product to the Petco cart on petco.com. Add a Petco (petco.com, US) product to the cart of this browser for shipping, and return the cart as the site holds it afterwards. Give the product id or link and, for a product with several sizes, the offerId (item number) of one size (both from Get Petco product), with a quantity from 1 to 10. Without offerId, the size that the link or item number names, or the one the page selects, is added. Returns the product id, offer id, name, whether the cart now holds the offer, and the cart: the number of units, the subtotal before shipping and tax, and each line with its line id, offer id, name, seller, quantity, unit price and line price in US dollars. Works as a guest, with no account: lines already in the cart stay and are listed too. Nothing is paid or ordered. An unknown product, an offerId of another product, an item that cannot be ordered, or a quantity above the units in stock fails with a message that says so, and adds nothing. Use a managed browser with country US.
+Automatically add a product to the Petco cart on petco.com. Add a Petco product to the cart, with a size and quantity, and get the cart back in US dollars.
 
 - Site: petco.com
 - Address: `reduck/petco.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a Petco cart before you check out yourself. Give the product id or link and, for a product with several sizes, the size's item number from the Get Petco product script. It works as a guest and keeps the lines already in the cart. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

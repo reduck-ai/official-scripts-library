@@ -1,11 +1,15 @@
 # Search Petco products
 
-Automatically search Petco products on petco.com. Search Petco (petco.com, US) products by keywords, 48 a page, in the order of the site. For each product: id, name, link, brand, rating, review count, lowest and highest price and the price before the sale in US dollars, image, and each size or flavor with its item number, name, link and price. Also gives the total count and the number of pages. A page past the last one gives an empty list. For keywords that match no product, Petco shows the products it finds closest. Use a managed browser in the US.
+Automatically search Petco products on petco.com. Search Petco products and get price in US dollars, rating, reviews and each size or flavor.
 
 - Site: petco.com
 - Address: `reduck/petco.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare pet products on petco.com. You get 48 products per page, with the total count and number of pages. For a search with no match, Petco shows the closest products. It needs a managed browser in the US. No account is needed.
 
 ## Run it
 
@@ -23,10 +27,10 @@ npx @reduck-ai/cli@latest run --script reduck/petco.com/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `pages` (integer, required): Number of result pages.
 - `query` (string, required)
 - `total` (integer, required): Number of products that match, on all pages.
-- `products` (array, required)
 
 ## FAQ
 
@@ -48,7 +52,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, pages, query, total, products.
+It returns page, items, pages, query, total.
 
 ### Do I need to be logged in to petco.com?
 

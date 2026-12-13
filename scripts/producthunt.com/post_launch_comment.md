@@ -1,11 +1,15 @@
 # Post a comment on a Product Hunt launch
 
-Automatically post a comment on a Product Hunt launch on producthunt.com. Post a comment on a Product Hunt launch as the signed-in account, or reply to an existing comment by passing its id. Accepts a full launch URL or a "product/launch" slug pair. Returns the new comment in the same shape as get_launch_comments (id, author, text as posted, depth) plus its link and the account used. If this account already left the same text in the same place, nothing is posted and that comment comes back with already_present true. Product Hunt offers to follow the launch's makers when you comment; that is off unless follow_makers is true. A signed-out browser fails with a signed-out error. Undo with delete_launch_comment.
+Automatically post a comment on a Product Hunt launch on producthunt.com. Post a comment on a Product Hunt launch, or reply to a comment.
 
 - Site: producthunt.com
 - Address: `reduck/producthunt.com/post_launch_comment`
-- Updated: 2026-11-23 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+It posts as you. Give it the launch link and your text. You get the new comment, its link and the account used. If you already posted the same text in the same place, nothing is posted again. It does not follow the launch's makers unless you ask. To undo, use the delete_launch_comment script. It needs a browser signed in to Product Hunt.
 
 ## Run it
 
@@ -65,7 +69,7 @@ It returns id, url, body, depth, pinned, upvotes, postedAt, launchUrl, authorNam
 
 ### Do I need to be logged in to producthunt.com?
 
-Yes. It acts as you on producthunt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the producthunt.com cookies saved by the Reduck extension.
+Yes. It acts as you on producthunt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for producthunt.com.
 
 ### Does it change anything on producthunt.com, or only read data?
 
@@ -77,6 +81,6 @@ Ask an AI agent connected to Reduck to run reduck/producthunt.com/post_launch_co
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/producthunt.com/post_launch_comment

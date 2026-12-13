@@ -4,7 +4,7 @@ Automatically get MediaMarkt product on mediamarkt.de. Get one MediaMarkt German
 
 - Site: mediamarkt.de
 - Address: `reduck/mediamarkt.de/get-product`
-- Updated: 2026-12-07 (v8)
+- Updated: 2026-12-12 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,11 +32,13 @@ npx @reduck-ai/cli@latest run --script reduck/mediamarkt.de/get-product
 - `rating` (number | null, required): Average rating of the product out of 5. Null when nobody rated the product.
 - `seller` (string | null, required): Seller of the featured offer: MediaMarkt, or the name of the Marketplace seller.
 - `currency` (string, required): The currency of price, as a code: EUR.
+- `delivery` (string | null, required): The home delivery line the page shows for the featured offer, in German, with its dates and its cost, for example Lieferung nach Hause 15.12.2026 - 16.12.2026 + 0,– €. Null when the page shows none, or says that the product cannot be delivered.
 - `condition` (string | null, required): The condition the page shows under the price of the featured offer, in German, for example Refurbished: Exzellent. Null when the page shows none, as for a new offer.
 - `requested` (string, required): The product argument as given.
 - `product_id` (string, required): MediaMarkt product id of the page read. It differs from the id asked when MediaMarkt sends that id to the Marketplace listing of the same product.
 - `availability` (string | null, required): The first line of the delivery block the page shows, in German, for example Lieferung nach Hause or Leider keine Lieferung möglich. The dates it shows under it are delivery_earliest and delivery_latest. Null when the page shows no delivery block.
 - `review_count` (integer | null, required)
+- `shipping_price` (number | null, required): What home delivery of the featured offer adds to price, in euros, as the page shows it. 0 when the page says versandkostenfrei. Null when the page shows no delivery price.
 - `ean` (string | null, optional): EAN (GTIN-13) barcode.
 - `brand` (string | null, optional)
 - `images` (array, optional)
@@ -79,7 +81,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, images, offers, rating, seller, currency, offer_id, variants, condition, image_url, requested, seller_id, breadcrumb, list_price, product_id, description, marketplace, availability, review_count, seller_rating, shipping_cost, specifications, delivery_latest, delivery_status, list_price_type, offer_condition, delivery_earliest, discount_percentage, seller_review_count.
+It returns ean, url, name, brand, price, images, offers, rating, seller, currency, delivery, offer_id, variants, condition, image_url, requested, seller_id, breadcrumb, list_price, product_id, description, marketplace, availability, review_count, seller_rating, shipping_cost, shipping_price, specifications, delivery_latest, delivery_status, list_price_type, offer_condition, delivery_earliest, discount_percentage, seller_review_count.
 
 ### Do I need to be logged in to mediamarkt.de?
 

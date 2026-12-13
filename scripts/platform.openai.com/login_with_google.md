@@ -1,11 +1,15 @@
 # OpenAI Platform login (Google SSO)
 
-Log into the OpenAI API Platform (platform.openai.com) with Continue with Google, handling the Google account chooser and consent screen, and wait for OpenAI to finish the sign-in. Returns straight away if you are already signed in, and reports the account email and default organization. If the site asks you to verify you are human, the run stops and says so. Optionally pass which Google account to use. Needs a browser already signed in to Google and a Google account that already has an OpenAI account.
+Sign in to the OpenAI API Platform with Google, and see the account email and default organization.
 
 - Site: platform.openai.com
 - Address: `reduck/platform.openai.com/login_with_google`
-- Updated: 2026-10-23 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other OpenAI Platform scripts. It goes through the Google account chooser and consent screen, and stops at once if you are already signed in. If the site asks you to prove you are human, the run stops and says so. It needs a browser signed in to Google, with a Google account that already has an OpenAI account.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/platform.openai.com/login_with
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/platform.openai.com/login_with_google

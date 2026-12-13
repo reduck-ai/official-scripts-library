@@ -4,7 +4,7 @@ Automatically search Nike products on nike.com. Search Nike.com (US) and get 24 
 
 - Site: nike.com
 - Address: `reduck/nike.com/search-products`
-- Updated: 2026-12-07 (v5)
+- Updated: 2026-12-12 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

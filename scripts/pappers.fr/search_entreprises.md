@@ -1,11 +1,15 @@
 # Search Pappers companies
 
-Automatically search Pappers companies on pappers.fr. Search French companies on Pappers by name, or look one up directly by its SIREN or SIRET. Returns each company with its legal form, main activity, head-office address, workforce bracket, share capital, creation date and status. A name search pages through up to 400 results. An identifier lookup returns the single matching company and includes its head-office SIRET, but Pappers does not provide share capital or workforce figures on that route.
+Automatically search Pappers companies on pappers.fr. Search French companies on Pappers by name, SIREN or SIRET, with their legal form, activity and address.
 
 - Site: pappers.fr
 - Address: `reduck/pappers.fr/search_entreprises`
-- Updated: 2026-10-28 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+For each company you get the legal form, main activity, head office address, workforce bracket, share capital, creation date and status. A name search pages through up to 400 results. A lookup by SIREN or SIRET gives one company with its head office SIRET, but no share capital or workforce. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/pappers.fr/search_entreprises,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pappers.fr/search_entreprises

@@ -1,11 +1,15 @@
 # Perplexity login (Google SSO)
 
-Log into Perplexity with Continue with Google, handling the Google account chooser and consent screen. Returns straight away if you are already signed in, and reports the Perplexity account email. Optionally pass which Google account to use. Needs a browser that is already signed in to Google.
+Sign in to Perplexity with your Google account and get the account email.
 
 - Site: perplexity.ai
 - Address: `reduck/perplexity.ai/login_with_google`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Perplexity scripts, so that the browser is signed in. It picks the Google account and accepts the consent screen. If the browser is already signed in, it stops at once. You can choose which Google account to use. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/perplexity.ai/login_with_googl
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/perplexity.ai/login_with_google

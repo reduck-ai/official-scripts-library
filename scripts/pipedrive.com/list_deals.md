@@ -1,11 +1,15 @@
 # List Pipedrive deals
 
-Automatically list Pipedrive deals on pipedrive.com. List deals from Pipedrive's Deals list view, reading whatever columns the current view shows (title, value, organization, contact person, expected close date, next activity date, owner). Returns each deal's id and its visible column values.
+Automatically list Pipedrive deals on pipedrive.com. List your Pipedrive deals with the columns of your current list view.
 
 - Site: pipedrive.com
 - Address: `reduck/pipedrive.com/list_deals`
-- Updated: 2026-09-04 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review your pipeline. Each deal has its id and the values of the columns the view shows, such as value, organization, contact, close date and owner. It needs a browser signed in to Pipedrive.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns deals.
 
 ### Do I need to be logged in to pipedrive.com?
 
-Yes. It acts as you on pipedrive.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the pipedrive.com cookies saved by the Reduck extension.
+Yes. It acts as you on pipedrive.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for pipedrive.com.
 
 ### Does it change anything on pipedrive.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/pipedrive.com/list_deals, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pipedrive.com/list_deals

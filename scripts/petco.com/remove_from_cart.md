@@ -1,11 +1,15 @@
 # Remove a product from the Petco cart
 
-Automatically remove a product from the Petco cart on petco.com. Remove one line from the Petco (petco.com, US) cart of this browser and return the cart as the site holds it afterwards. Give the lineId of the line, from List the items in the Petco cart. Removes the line whatever its quantity. Returns removed (true when the line was removed, false when the cart has no such line, and then nothing is changed), the number of units, the subtotal before shipping and tax, and each line left with its line id, offer id, name, seller, quantity, unit price and line price in US dollars. Works as a guest, with no account. Use a managed browser with country US.
+Automatically remove a product from the Petco cart on petco.com. Remove one line from the Petco cart, and get what is left with the subtotal in US dollars.
 
 - Site: petco.com
 - Address: `reduck/petco.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the line's id from List the items in the Petco cart. It removes the line from the cart of this browser, whatever the quantity. If the cart has no such line, nothing changes and the answer says so. Use a managed browser set to the US. No account is needed.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically get Galeries Lafayette product on galerieslafayette.com. Get the d
 
 - Site: galerieslafayette.com
 - Address: `reduck/galerieslafayette.com/get-product`
-- Updated: 2026-12-05 (v9)
+- Updated: 2026-12-12 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,18 +28,24 @@ npx @reduck-ai/cli@latest run --script reduck/galerieslafayette.com/get-product
 - `id` (string, required): Code of this colour
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required)
-- `currency` (string, required)
 - `variants` (array, required): Buyable sizes of this colour (or the colour itself when it has no sizes)
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
+- `price` (number | null, optional): The price everyone pays, without the loyalty programme or a code. When sizes have different prices, the lowest one, as the page shows first, or the price of the size asked for.
 - `images` (array, optional)
+- `rating` (number | null, optional): Null: the site shows no rating.
 - `seller` (string | null, optional)
+- `currency` (string | null, optional): The currency of price. Null when price is null.
+- `delivery` (string | null, optional): The home delivery line for the offer of price, in French, for example "Livraison à domicile : Offert à partir de 150,00 € ou 4,90 € - entre 1 et 3 jours". Null when the product is out of stock or has no home delivery.
+- `condition` (string | null, optional): Null: the site shows no condition.
 - `categories` (array, optional)
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
 - `marketplace` (boolean, optional)
+- `availability` (string | null, optional): The home delivery line, or the site's out of stock line, in French. variants gives the stock of each size.
 - `offers_count` (integer, optional)
+- `review_count` (integer | null, optional): Null: the site shows no review.
+- `shipping_price` (number | null, optional): What home delivery adds to price. 0 when it is free with no condition. Null when price reaches the minimum order for free delivery that delivery states, or when the page shows no amount.
 - `discount_percent` (number | null, optional)
 
 ## FAQ
@@ -62,7 +68,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, images, seller, currency, variants, categories, list_price, description, marketplace, offers_count, discount_percent.
+It returns id, url, name, brand, color, price, images, rating, seller, currency, delivery, variants, condition, categories, list_price, description, marketplace, availability, offers_count, review_count, shipping_price, discount_percent.
 
 ### Do I need to be logged in to galerieslafayette.com?
 

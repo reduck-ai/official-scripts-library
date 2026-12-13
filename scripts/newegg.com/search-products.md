@@ -4,7 +4,7 @@ Automatically search Newegg products on newegg.com. Search Newegg products by ke
 
 - Site: newegg.com
 - Address: `reduck/newegg.com/search-products`
-- Updated: 2026-12-10 (v5)
+- Updated: 2026-12-12 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

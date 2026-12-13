@@ -4,8 +4,12 @@ Automatically add a product to the PetSmart cart on petsmart.com. Add a PetSmart
 
 - Site: petsmart.com
 - Address: `reduck/petsmart.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a PetSmart cart before you check out yourself. It adds the product to the cart of this browser. It does not set up a repeat delivery. No account is needed.
 
 ## Run it
 

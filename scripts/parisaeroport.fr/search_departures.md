@@ -1,11 +1,15 @@
 # Search Paris departures by destination
 
-Automatically search Paris departures by destination on parisaeroport.fr. List today's upcoming departures from Paris (CDG/ORY) to a destination, with times, terminal, status, and codeshares — from the official Paris Aéroport flight search.
+Automatically search Paris departures by destination on parisaeroport.fr. List today's next departures from Paris CDG and Orly to a destination, with times, terminal, status and codeshares.
 
 - Site: parisaeroport.fr
 - Address: `reduck/parisaeroport.fr/search_departures`
-- Updated: 2026-11-13 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check flights to a city before you leave. It uses the official Paris Aéroport flight search. It shows only today's departures. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/parisaeroport.fr/search_depart
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/parisaeroport.fr/search_departures

@@ -1,11 +1,15 @@
 # Get Rakuten product
 
-Automatically get Rakuten product on rakuten.co.jp. Fetch one Rakuten Ichiba (rakuten.co.jp) product by its id (shop-code/item-code, as Search Rakuten products returns it) or by its item.rakuten.co.jp link. Returns title, tagline, price and price_max, list_price, currency, rating, review_count, availability, condition, shop, genre_id, breadcrumb, image_url and images, description, attributes, and variants (each with its options, price, stock and availability). Prices are in Japanese yen (JPY), tax included; price is the lowest variant price. Text is in Japanese, as the shop writes it. An unknown id fails with an error that says so.
+Automatically get Rakuten product on rakuten.co.jp. Get the full details of one Rakuten Ichiba product, with prices in yen, rating, shop and variants.
 
 - Site: rakuten.co.jp
 - Address: `reduck/rakuten.co.jp/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id from the Search Rakuten products script or an item.rakuten.co.jp link. You get the title, prices with tax, reviews, availability, shop, description, attributes and each variant with its price and stock. Text is in Japanese. An unknown id makes the run fail with a clear message. No account is needed.
 
 ## Run it
 
@@ -22,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/rakuten.co.jp/get-product
 ## Output
 
 - `url` (string, required)
-- `title` (string, required)
+- `name` (string, required)
 - `product_id` (string, required): shop-code/item-code.
 - `shop` (object, optional)
 - `price` (number | null, optional): Lowest variant price in yen, tax included.
@@ -62,7 +66,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, shop, price, title, images, rating, tagline, currency, genre_id, variants, condition, image_url, price_max, attributes, breadcrumb, list_price, product_id, description, availability, review_count.
+It returns url, name, shop, price, images, rating, tagline, currency, genre_id, variants, condition, image_url, price_max, attributes, breadcrumb, list_price, product_id, description, availability, review_count.
 
 ### Do I need to be logged in to rakuten.co.jp?
 

@@ -1,11 +1,15 @@
 # Search Pinterest boards
 
-Automatically search Pinterest boards on pinterest.com. Searches Pinterest boards by keyword and returns the first page of results (name, url, pin count, cover images, owner). Read-only, no login required; Pinterest serves a reduced anonymous result set.
+Automatically search Pinterest boards on pinterest.com. Find Pinterest boards for a keyword, with each board's name, link, pin count, cover images and owner.
 
 - Site: pinterest.com
 - Address: `reduck/pinterest.com/search_boards`
-- Updated: 2026-11-03 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find boards on a topic for ideas or research. It returns the first page of results only. Pinterest shows fewer results to visitors who are not signed in. It only reads data. No account is needed.
 
 ## Run it
 
@@ -51,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/pinterest.com/search_boards, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pinterest.com/search_boards

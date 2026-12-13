@@ -1,11 +1,15 @@
 # Pappers company profile
 
-Fetches a company's Pappers profile from its SIREN. Returns name, siren, address, postal_code, city, head_office_siret, naf_code, naf_label, legal_form, share_capital, creation_date, workforce, status, business_sector and officers (display_name, role, since, to, former, age, is_legal_entity, siren, first_name, last_name) — both current and past officers, people and legal entities alike; a legal-entity officer carries its own 9-digit siren and no age. An unknown SIREN throws rather than returning data: Pappers answers it with a placeholder page whose officer block lists unrelated companies. Phone, website and email are not included since they are reserved for Pappers accounts; use google.com/search_places instead.
+Get the Pappers profile of a French company from its SIREN: address, legal form, capital, activity code, headcount and officers.
 
 - Site: pappers.fr
 - Address: `reduck/pappers.fr/get_company`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a French company or to find who runs it. You get the current and past officers, people and companies alike. Phone, website and email are not included, because Pappers keeps them for its accounts. An unknown SIREN gives an error. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/pappers.fr/get_company, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pappers.fr/get_company

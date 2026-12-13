@@ -4,7 +4,7 @@ Automatically get Decathlon product on decathlon.fr. Get a Decathlon.fr product'
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/get-product`
-- Updated: 2026-12-07 (v8)
+- Updated: 2026-12-12 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -42,12 +42,13 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.fr/get-product
 - `description` (string | null, optional)
 - `other_colors` (array, optional)
 - `item_group_id` (string | null, optional)
+- `shipping_price` (number | null, optional): 0 when the page says that home delivery is free (Livr. à domicile offerte). Null otherwise: the page then only says that delivery fees can be added, with no amount.
 
 ## FAQ
 
 ### What does "Get Decathlon product" do?
 
-Fetch one Decathlon.fr product page from its link (as returned by Search Decathlon products). Returns the name, brand, description, rating and review count, the color the link opens, the price the page shows first (that of the first size) in euros, every picture of that color, and the sizes of that color: each with its sku id (the id that Add Decathlon product to cart takes), offer id, price and struck-through list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a Decathlon product page fails with an error that says so. Works on a cloud browser (region eu-central-1, no proxy) and in your own browser.
+Fetch one Decathlon.fr product page from its link (as returned by Search Decathlon products). Returns the name, brand, description, rating and review count, the color the link opens, the price the page shows first (that of the first size) in euros, every picture of that color, and the sizes of that color: each with its sku id (the id that Add Decathlon product to cart takes), offer id, price and struck-through list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a Decathlon product page fails with an error that says so.
 
 ### How do I automatically get Decathlon product on decathlon.fr?
 
@@ -63,7 +64,7 @@ Required: url.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, images, rating, currency, delivery, model_id, variants, condition, description, availability, other_colors, review_count, item_group_id.
+It returns url, name, brand, color, price, images, rating, currency, delivery, model_id, variants, condition, description, availability, other_colors, review_count, item_group_id, shipping_price.
 
 ### Do I need to be logged in to decathlon.fr?
 

@@ -1,11 +1,15 @@
 # Add a product to the QVC cart
 
-Automatically add a product to the QVC cart on qvc.com. Add a QVC product to the cart and return the cart.
+Automatically add a product to the QVC cart on qvc.com. Add a QVC product to the cart and see the cart.
 
 - Site: qvc.com
 - Address: `reduck/qvc.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to put an item in the QVC cart, for example before you check out yourself. It adds the product to the cart of this browser and returns the cart. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get Pappers company officer history
 
-Automatically get Pappers company officer history on pappers.fr. Fetches a French company's full officer history from Pappers by SIREN: both current and former officers/auditors, with role, tenure dates, and status. Complements pappers.fr/get_company, which only returns current officers — this is the affordance for "who held what role, and when" including people who've left. An unknown SIREN throws (Pappers' unknown-SIREN placeholder page lists unrelated companies' officers).
+Automatically get Pappers company officer history on pappers.fr. Get the full history of a French company's officers and auditors from Pappers, past and present.
 
 - Site: pappers.fr
 - Address: `reduck/pappers.fr/get_company_officers`
-- Updated: 2026-11-03 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the company's SIREN number. Use it to see who held which role and when, including people who have left. You get each officer's role, start and end dates and status. The pappers.fr get_company script gives only the current officers. An unknown SIREN fails with an error. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/pappers.fr/get_company_officer
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pappers.fr/get_company_officers

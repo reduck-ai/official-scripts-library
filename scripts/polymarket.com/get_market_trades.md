@@ -1,11 +1,15 @@
 # Get Polymarket market trades
 
-Automatically get Polymarket market trades on polymarket.com. Latest trades for one (sub-)market of a Polymarket event, by event URL or slug. For multi-outcome events (e.g. "World Cup Winner"), `outcome` picks the sub-market ("Switzerland"); each trade's own outcome is then Yes/No on that binary market — so a bet backing the outcome is either a buy of Yes or a sell of No. Returns event, market, conditionId, n, and trades (time, side, outcome, price, shares, amountUsd, user, wallet, tx), newest first.
+Automatically get Polymarket market trades on polymarket.com. Get the latest trades of one Polymarket market, newest first, with price, shares, amount and wallet.
 
 - Site: polymarket.com
 - Address: `reduck/polymarket.com/get_market_trades`
-- Updated: 2026-11-23 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it an event link or slug. For an event with many outcomes, pick the outcome you want. Each trade is a buy or sell of Yes or No on that market, so a bet that backs the outcome is a buy of Yes or a sell of No. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/polymarket.com/get_market_trad
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/polymarket.com/get_market_trades

@@ -1,11 +1,15 @@
 # List QVC cart items
 
-Automatically list QVC cart items on qvc.com. List the lines of the QVC cart of this browser, with quantities, prices and the merchandise subtotal.
+Automatically list QVC cart items on qvc.com. List the items in the QVC cart, with quantities, prices and the merchandise subtotal.
 
 - Site: qvc.com
 - Address: `reduck/qvc.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before checkout. It reads the cart of this browser. No account is needed.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically search MUJI Europe products on muji.eu. Search a MUJI Europe shop 
 
 - Site: muji.eu
 - Address: `reduck/muji.eu/search-products`
-- Updated: 2026-12-07 (v5)
+- Updated: 2026-12-12 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

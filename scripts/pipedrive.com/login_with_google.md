@@ -1,11 +1,15 @@
 # Pipedrive login (Google SSO)
 
-Log into Pipedrive with the Google button, handling the Google account chooser and consent screen, and land in your Pipedrive company. Returns straight away if you are already signed in, and reports the Pipedrive account and company it signed into. Optionally pass which Google account to use. Needs a browser that is already signed in to Google.
+Sign in to Pipedrive with your Google account and land in your Pipedrive company.
 
 - Site: pipedrive.com
 - Address: `reduck/pipedrive.com/login_with_google`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Pipedrive scripts so the browser is signed in. It clicks the Google button, picks the Google account and accepts the consent screen for you. If you are already signed in, it returns at once. It tells you which Pipedrive account and company it signed in to. You can choose which Google account to use. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/pipedrive.com/login_with_googl
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pipedrive.com/login_with_google

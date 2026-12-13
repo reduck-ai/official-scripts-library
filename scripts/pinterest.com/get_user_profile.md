@@ -1,11 +1,15 @@
 # Get Pinterest user profile
 
-Automatically get Pinterest user profile on pinterest.com. Fetches a Pinterest user/brand profile's public details by username: display name, bio, avatar, follower count, external links, join date. Read-only, no login required. Board count/pin count/following count are not exposed on this page for anonymous viewers, so they are omitted rather than guessed.
+Automatically get Pinterest user profile on pinterest.com. Get the public profile of a Pinterest user or brand: name, bio, followers and links.
 
 - Site: pinterest.com
 - Address: `reduck/pinterest.com/get_user_profile`
-- Updated: 2026-11-02 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to look up a creator or a brand on Pinterest. You also get the avatar and the join date. Board, pin and following counts are not shown to visitors, so they are not included. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/pinterest.com/get_user_profile
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pinterest.com/get_user_profile

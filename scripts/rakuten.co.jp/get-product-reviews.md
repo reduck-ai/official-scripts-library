@@ -1,11 +1,15 @@
 # Get Rakuten product reviews
 
-Automatically get Rakuten product reviews on rakuten.co.jp. Fetch the customer reviews of one Rakuten Ichiba (rakuten.co.jp) product, 30 at a time, by its id (shop-code/item-code, as Search Rakuten products returns it) or its item.rakuten.co.jp link. Takes Rakuten's own sort order and filters: star rating, reviews with images or video only, reviewer age range and gender. Returns the product's rating summary (average, count, count per star), page, total_pages, has_next_page and reviews (id, rating, title, text, author, date, order_date, variation, helpful_count, age_range, gender, images). Review text is in Japanese, as written. When nothing matches the filters, reviews is empty. Shop reviews are not included.
+Automatically get Rakuten product reviews on rakuten.co.jp. Get the customer reviews of a Rakuten Ichiba product, 30 at a time, with the rating summary.
 
 - Site: rakuten.co.jp
 - Address: `reduck/rakuten.co.jp/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read what buyers say about a product on rakuten.co.jp. You can sort and filter by star rating, reviews with images or video, and reviewer age range and gender. Review text stays in Japanese, as written. Shop reviews are not included. No account is needed.
 
 ## Run it
 

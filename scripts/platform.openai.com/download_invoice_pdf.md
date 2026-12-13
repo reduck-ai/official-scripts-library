@@ -1,11 +1,15 @@
 # OpenAI unofficial API: download an OpenAI platform invoice PDF
 
-Automatically download an OpenAI platform invoice PDF on platform.openai.com. An unofficial OpenAI API to download platform billing invoice PDFs. Download a billing invoice PDF from the signed-in OpenAI API platform organization (platform.openai.com; API usage and credits, not the ChatGPT subscription). Pass the invoice id (in_...) or number (e.g. PFWBT7SS-0003) as shown by list_invoices, or omit it for the most recent invoice. If OpenAI asks which API organization to use, it picks the one named in organization, or else the first offered. Returns the invoice number, status, total (cents), created date, and where the PDF was saved, plus every invoice number on the organization. It fails with the list of available invoices if the requested one does not exist. Read-only.
+Automatically download an OpenAI platform invoice PDF on platform.openai.com. Download an invoice PDF from your OpenAI API platform billing.
 
 - Site: platform.openai.com
 - Address: `reduck/platform.openai.com/download_invoice_pdf`
-- Updated: 2026-11-04 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect API invoices for your accounting. Give an invoice id or number, or get the most recent one. This is for API usage and credits, not the ChatGPT subscription. It only reads data. It needs a browser signed in to platform.openai.com.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns id, url, path, total, number, status, created, currency, filename, av
 
 ### Do I need to be logged in to platform.openai.com?
 
-Yes. It acts as you on platform.openai.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the platform.openai.com cookies saved by the Reduck extension.
+Yes. It acts as you on platform.openai.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for platform.openai.com.
 
 ### Does it change anything on platform.openai.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/platform.openai.com/download_i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/platform.openai.com/download_invoice_pdf

@@ -1,11 +1,15 @@
 # Add a product to the Picard cart
 
-Automatically add a product to the Picard cart on picard.fr. Add a product of the Picard France store (picard.fr, frozen food) to the cart of this browser, from its product id or link, with a quantity from 1 to 99, and return the cart afterwards: each line with its line id, product id, name, seller (always Picard), quantity, unit price and line price in euros, plus the item count and the total of the products. Works as a guest, with no account: when the site asks for a delivery postcode or a store, the script chooses to set it later, so the cart keeps the national prices of the French web store. Lines already in the cart stay and are listed too. Nothing is paid or ordered. An unknown product, a link that is not a Picard product page, a quantity out of range, and a product that the site does not sell online now fail with a message that says so.
+Automatically add a product to the Picard cart on picard.fr. Add a Picard frozen food product to the cart and get the full cart, with prices in euros.
 
 - Site: picard.fr
 - Address: `reduck/picard.fr/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a product id or link and a quantity from 1 to 99. It adds the product to the cart of this browser and lists every line, with the item count and the total. If the site asks for a delivery postcode or a store, the script sets it later, so the cart shows the national web prices. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

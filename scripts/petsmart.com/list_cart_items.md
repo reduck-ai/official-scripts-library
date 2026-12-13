@@ -1,11 +1,15 @@
 # List the PetSmart cart items
 
-Automatically list the PetSmart cart items on petsmart.com. List the products in the PetSmart cart with quantities, prices and the item subtotal.
+Automatically list the PetSmart cart items on petsmart.com. See what is in your PetSmart cart: each product with its quantity and price, and the subtotal.
 
 - Site: petsmart.com
 - Address: `reduck/petsmart.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before checkout or before you change it. It reads the cart of this browser. No account is needed.
 
 ## Run it
 

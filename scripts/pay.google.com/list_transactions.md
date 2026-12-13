@@ -1,11 +1,15 @@
 # List Google Payments activity (Google One, YouTube, Google Play charges)
 
-Automatically list Google Payments activity (Google One, YouTube, Google Play charges) on pay.google.com. List the signed-in Google account's payments activity (pay.google.com > Activity): every Google charge, such as Google One storage and Google AI plans, YouTube Premium, and Google Play purchases and subscriptions. One row per transaction with merchant, transaction label (e.g. "12 Mar · 100 GB (Google One)") and amount, newest first. The transaction label is the join key for pay.google.com/download_tax_invoice, which downloads that charge's invoice. Scrolls until max rows or the list runs out.
+Automatically list Google Payments activity (Google One, YouTube, Google Play charges) on pay.google.com. List every charge on your Google account: Google One, YouTube Premium, Google Play and more.
 
 - Site: pay.google.com
 - Address: `reduck/pay.google.com/list_transactions`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to track your Google spending or to find a charge for its invoice. Each row gives the merchant, the transaction label and the amount, newest first. Pass the label to the download_tax_invoice script to get that charge's invoice. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns total, complete, transactions.
 
 ### Do I need to be logged in to pay.google.com?
 
-Yes. It acts as you on pay.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the pay.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on pay.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for pay.google.com.
 
 ### Does it change anything on pay.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/pay.google.com/list_transactio
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pay.google.com/list_transactions

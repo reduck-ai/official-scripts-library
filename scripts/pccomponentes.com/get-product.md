@@ -1,11 +1,15 @@
 # Get PcComponentes product
 
-Automatically get PcComponentes product on pccomponentes.com. Fetch one PcComponentes Spain (pccomponentes.com) product page by its link (the url of Search PcComponentes products, or the slug of that link). Returns article number, title, brand, barcode number, manufacturer reference, family, condition, price and struck-through price in euros with what that price is, rating out of 5 and review count, whether it can be bought, the delivery window, main image and all images, description as plain text, category path, the product's attributes, and every offer of the product (PcComponentes and marketplace sellers, each with price, condition, shipping cost and stock). Texts are in Spanish. A link that opens no product fails with an error that says so.
+Automatically get PcComponentes product on pccomponentes.com. Get the details of one PcComponentes Spain product: price in euros, rating, delivery window and every seller's offer.
 
 - Site: pccomponentes.com
 - Address: `reduck/pccomponentes.com/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check or compare hardware before you buy. You also get the brand, the condition, the images, the description, the category path and the product's attributes. Texts are in Spanish. A link that opens no product fails with an error. No account is needed.
 
 ## Run it
 
@@ -22,9 +26,10 @@ npx @reduck-ai/cli@latest run --script reduck/pccomponentes.com/get-product
 ## Output
 
 - `url` (string, required)
+- `name` (string | null, required)
 - `price` (number | null, required): Price in euros, VAT included.
-- `title` (string | null, required)
 - `offers` (array, required): Every offer of the product, the main one first. Empty when the page lists none.
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `requested` (string, required)
 - `product_id` (string, required): PcComponentes article number.
 - `ean` (string | null, optional)
@@ -49,7 +54,7 @@ npx @reduck-ai/cli@latest run --script reduck/pccomponentes.com/get-product
 
 ### What does "Get PcComponentes product" do?
 
-Fetch one PcComponentes Spain (pccomponentes.com) product page by its link (the url of Search PcComponentes products, or the slug of that link). Returns article number, title, brand, barcode number, manufacturer reference, family, condition, price and struck-through price in euros with what that price is, rating out of 5 and review count, whether it can be bought, the delivery window, main image and all images, description as plain text, category path, the product's attributes, and every offer of the product (PcComponentes and marketplace sellers, each with price, condition, shipping cost and stock). Texts are in Spanish. A link that opens no product fails with an error that says so.
+Fetch one PcComponentes Spain (pccomponentes.com) product page by its link (the url of Search PcComponentes products, or the slug of that link). Returns article number, name, brand, barcode number, manufacturer reference, family, condition, price and struck-through price in euros with what that price is, rating out of 5 and review count, whether it can be bought, the delivery window, main image and all images, description as plain text, category path, the product's attributes, and every offer of the product (PcComponentes and marketplace sellers, each with price, condition, shipping cost and stock). Texts are in Spanish. A link that opens no product fails with an error that says so.
 
 ### How do I automatically get PcComponentes product on pccomponentes.com?
 
@@ -65,7 +70,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, mpn, url, brand, price, title, images, offers, rating, category, condition, image_url, requested, breadcrumb, list_price, product_id, description, purchasable, delivery_max, delivery_min, review_count, specifications, list_price_type.
+It returns ean, mpn, url, name, brand, price, images, offers, rating, category, currency, condition, image_url, requested, breadcrumb, list_price, product_id, description, purchasable, delivery_max, delivery_min, review_count, specifications, list_price_type.
 
 ### Do I need to be logged in to pccomponentes.com?
 

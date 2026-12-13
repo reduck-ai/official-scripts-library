@@ -4,7 +4,7 @@ Automatically search Amazon.co.uk products on amazon.co.uk. Search Amazon.co.uk 
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/search-products`
-- Updated: 2026-12-10 (v10)
+- Updated: 2026-12-12 (v11)
 - Author: Reduck AI (reduck)
 
 ## About

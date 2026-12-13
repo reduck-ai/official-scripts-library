@@ -4,7 +4,7 @@ Automatically get Cdiscount product on cdiscount.com. Get a Cdiscount.com produc
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/get-product`
-- Updated: 2026-12-07 (v6)
+- Updated: 2026-12-12 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

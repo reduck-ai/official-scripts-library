@@ -1,11 +1,15 @@
 # Get Polymarket price history
 
-Automatically get Polymarket price history on polymarket.com. Price series of one outcome of a Polymarket event, as the event page's chart shows it, over 1 day, 1 week, 1 month or the whole market life. Takes the event URL or slug, the outcome name for multi-outcome events, and Yes or No. Returns the outcome, side, interval and points (time, price from 0 to 1), oldest first, plus the first and last price. Throws if the event or outcome is not found.
+Automatically get Polymarket price history on polymarket.com. Get the price history of one outcome of a Polymarket event, over 1 day, 1 week, 1 month or the whole market.
 
 - Site: polymarket.com
 - Address: `reduck/polymarket.com/get_price_history`
-- Updated: 2026-11-18 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see how the odds of an outcome moved, as the event page's chart shows them. Give the event link or slug, the outcome name for events with several outcomes, and Yes or No. You get the price points from 0 to 1, oldest first, plus the first and last price. If the event or outcome is not found, the run fails. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/polymarket.com/get_price_histo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/polymarket.com/get_price_history

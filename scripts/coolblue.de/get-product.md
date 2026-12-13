@@ -4,7 +4,7 @@ Automatically get Coolblue Germany product on coolblue.de. Get the full details 
 
 - Site: coolblue.de
 - Address: `reduck/coolblue.de/get-product`
-- Updated: 2026-12-07 (v5)
+- Updated: 2026-12-12 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -39,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.de/get-product
 - `price` (number | null, optional): Price in euros, VAT included.
 - `images` (array, optional)
 - `currency` (string | null, optional)
+- `delivery` (string | null, optional): The delivery line the page shows above the order button, in German, for example Geliefert am Montag. Null when the product cannot be ordered.
 - `breadcrumb` (array, optional)
 - `highlights` (array, optional)
 - `list_price` (number | null, optional)
@@ -47,6 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.de/get-product
 - `description` (string | null, optional)
 - `product_type` (string | null, optional)
 - `aspect_ratings` (array, optional)
+- `shipping_price` (number | null, optional): Delivery cost in euros: 0 when the page says that delivery is free, else the price of a delivery at any time of the day; a chosen part of the day costs more. Null when the product cannot be ordered, or when the page gave no cost.
 - `specifications` (array, optional)
 - `included_in_box` (array, optional)
 - `list_price_type` (string | null, optional)
@@ -78,7 +80,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, cons, name, pros, brand, price, images, rating, currency, condition, requested, breadcrumb, highlights, list_price, manual_url, product_id, rating_max, description, availability, product_type, review_count, aspect_ratings, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, pre_order_promise, availability_state, rating_distribution, second_chance_price, expected_release_date.
+It returns url, cons, name, pros, brand, price, images, rating, currency, delivery, condition, requested, breadcrumb, highlights, list_price, manual_url, product_id, rating_max, description, availability, product_type, review_count, aspect_ratings, shipping_price, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, pre_order_promise, availability_state, rating_distribution, second_chance_price, expected_release_date.
 
 ### Do I need to be logged in to coolblue.de?
 

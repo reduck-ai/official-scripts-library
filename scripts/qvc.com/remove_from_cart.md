@@ -1,11 +1,15 @@
 # Remove a product from the QVC cart
 
-Automatically remove a product from the QVC cart on qvc.com. Remove a product from the QVC cart of this browser, all its lines and units, and return the cart. A product that is not in the cart leaves the cart as it is.
+Automatically remove a product from the QVC cart on qvc.com. Remove a product from the QVC cart, all its lines and units, and get the cart back.
 
 - Site: qvc.com
 - Address: `reduck/qvc.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a QVC cart before checkout. A product that is not in the cart leaves the cart as it is. It works on the cart of this browser. No account is needed.
 
 ## Run it
 

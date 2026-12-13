@@ -4,7 +4,7 @@ Automatically search Micro Center products on microcenter.com. Search Micro Cent
 
 - Site: microcenter.com
 - Address: `reduck/microcenter.com/search-products`
-- Updated: 2026-12-07 (v5)
+- Updated: 2026-12-12 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/microcenter.com/search-products
 
 ### What does "Search Micro Center products" do?
 
-Search Micro Center (microcenter.com) by free-text query and return one page of results (24 per page) at one store: query, page, sort, the store the prices are for, total_count, page_count, has_next_page and items (product_id, sku, name, brand, url, price, original_price when a saving is shown, currency, category, availability text, images). Sort by relevance, price_low, price_high, top_rated, most_reviewed or newest. Prices and stock depend on the store: pass store_id (three digits from the site's store picker, for example 081 for Fairfax, VA) or omit it for the web store 029 (shippable items) that Micro Center sets for a new guest; a store lists the items in stock there. Micro Center answers a query it does not match with a list of other products, not with an empty list. A page past page_count returns an empty list.
+Search Micro Center (microcenter.com) by free-text query and return one page of results (24 per page) at one store: query, page, sort, the store the prices are for, total_count, page_count, has_next_page and items (product_id, sku, name, brand, url, price, original_price when a saving is shown, currency, category, condition, rating, review_count, the stock line (availability), the delivery line, images). Sort by relevance, price_low, price_high, top_rated, most_reviewed or newest. Prices and stock depend on the store: pass store_id (three digits from the site's store picker, for example 081 for Fairfax, VA, or 029 for the web store, shippable items) or omit it for the store Micro Center sets for a new guest; a store lists the items in stock there. Micro Center answers a query it does not match with a list of other products, not with an empty list. A page past page_count returns an empty list.
 
 ### How do I automatically search Micro Center products on microcenter.com?
 

@@ -1,11 +1,15 @@
 # Download a Qonto bank statement
 
-Automatically download a Qonto bank statement on qonto.com. Download a monthly account statement PDF from the signed-in Qonto business account. Pass month as YYYY-MM, or omit it for the latest statement. The PDF is saved as qonto-statement-YYYY-MM.pdf. Returns where it was saved, its size, and the list of every statement month available. It checks the file really is a PDF before reporting success, and if the month does not exist it fails with the list of available months instead of downloading something else. Read-only on Qonto.
+Automatically download a Qonto bank statement on qonto.com. Download a monthly bank statement PDF from your Qonto business account.
 
 - Site: qonto.com
 - Address: `reduck/qonto.com/download_statement`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a month, or nothing for the latest statement. You get where the file was saved, its size and the list of all available months. If the month does not exist, it fails and shows the available months. It changes nothing on Qonto. It needs a browser signed in to Qonto.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns url, path, bytes, filename, available, statement, statementId.
 
 ### Do I need to be logged in to qonto.com?
 
-Yes. It acts as you on qonto.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the qonto.com cookies saved by the Reduck extension.
+Yes. It acts as you on qonto.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for qonto.com.
 
 ### Does it change anything on qonto.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/qonto.com/download_statement, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/qonto.com/download_statement

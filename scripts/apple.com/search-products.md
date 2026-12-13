@@ -4,7 +4,7 @@ Automatically search Apple Store products on apple.com. Search the US Apple Stor
 
 - Site: apple.com
 - Address: `reduck/apple.com/search-products`
-- Updated: 2026-12-07 (v5)
+- Updated: 2026-12-12 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,19 +29,19 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/search-products
 ## Output
 
 - `page` (integer, required)
-- `items` (array, required): The products of this page, in the store's order. Empty when nothing matches.
+- `items` (array, required): On page 1, the devices the store features for the search, then the accessories of the page, each in the store's order. A device the store lists in both places comes twice. Empty when nothing matches.
 - `query` (string, required)
 - `country` (string, required): The store searched: us, fr or de.
 - `has_next_page` (boolean, required): False on the last page and when nothing matches.
-- `sort` (string, optional): The order the store applied.
+- `sort` (string, optional): The order the store applied to the accessories.
 - `total_pages` (integer | null, optional)
-- `total_results` (integer | null, optional): Number of products found, across all pages.
+- `total_results` (integer | null, optional): Number of accessories found, across all pages. The featured devices at the top of page 1 are not counted.
 
 ## FAQ
 
 ### What does "Search Apple Store products" do?
 
-Search the Apple Store of the US, France or Germany for products and accessories with a keyword, in any of the store's sort orders, one page of up to 30 results at a time. Returns the total number of results, the page count, whether a next page exists and, for each product, its part number, name, link, price and currency, every image, colors and labels (New, Only at Apple). Devices such as AirPods, iPhone and iPad link to their configuration page, which Get Apple Store product reads. A search with no match, and a page past the last one, return an empty list. The Apple Store shows no customer ratings.
+Search the Apple Store of the US, France or Germany with a keyword. Page 1 starts with the devices the store features for the search (iPhone, iPad, Mac, Apple Watch, AirPods), then come the accessories and other products, up to 30 a page, in any of the store's sort orders. Each result has its name, link, price and currency, and images; accessories also have their part number, colors and labels (New, Only at Apple). For a device sold at several prices, price is the lowest one, and starting_price is set. A device the store lists in both places comes twice. Returns the number of accessories found, the page count and whether a next page exists. A search with no match, and a page past the last one, return an empty list. The Apple Store shows no customer ratings.
 
 ### How do I automatically search Apple Store products on apple.com?
 

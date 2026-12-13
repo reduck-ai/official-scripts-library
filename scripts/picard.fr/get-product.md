@@ -1,11 +1,15 @@
 # Get a Picard product
 
-Automatically get a Picard product on picard.fr. Read one product of the Picard France store (picard.fr, frozen food) from its product id or its link: name, reference, packaging, price in euros, price per kilo or per unit, description, images, rating and review count, Nutri-Score and Planet-Score, origin, the breadcrumb of categories, and whether the product can be added to the cart online. The price is the national price of the French web store, as shown to a guest who has not chosen a delivery postcode or a store. An id or link that the store does not have fails with a message that says so.
+Automatically get a Picard product on picard.fr. Get the details of one Picard France frozen food product: price, nutrition scores, origin and description.
 
 - Site: picard.fr
 - Address: `reduck/picard.fr/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product on picard.fr from its id or link. You get the name, packaging, price in euros, price per kilo or per unit, rating, Nutri-Score and Planet-Score, origin and whether you can add it to the cart online. The price is the national web price, with no postcode or store chosen. No account is needed.
 
 ## Run it
 

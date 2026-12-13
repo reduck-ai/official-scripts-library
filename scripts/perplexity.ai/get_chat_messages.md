@@ -1,11 +1,15 @@
 # Get Perplexity chat messages
 
-Automatically get Perplexity chat messages on perplexity.ai. Full message transcript of one Perplexity thread, by the chatId returned from list_chats.
+Automatically get Perplexity chat messages on perplexity.ai. Get the full message history of one of your Perplexity threads.
 
 - Site: perplexity.ai
 - Address: `reduck/perplexity.ai/get_chat_messages`
-- Updated: 2026-11-03 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to save or reuse an earlier answer. Take the thread id from the list_chats script. It needs a browser signed in to Perplexity.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns title, chatId, messages.
 
 ### Do I need to be logged in to perplexity.ai?
 
-Yes. It acts as you on perplexity.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the perplexity.ai cookies saved by the Reduck extension.
+Yes. It acts as you on perplexity.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for perplexity.ai.
 
 ### Does it change anything on perplexity.ai, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/perplexity.ai/get_chat_message
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/perplexity.ai/get_chat_messages

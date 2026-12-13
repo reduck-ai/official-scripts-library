@@ -1,11 +1,15 @@
 # Remove a Product Hunt launch upvote
 
-Automatically remove a Product Hunt launch upvote on producthunt.com. Withdraw the signed-in account's upvote from a Product Hunt launch. If the account has not upvoted the launch, nothing changes and already_absent is true. Returns the account used, the score afterwards, and whether Product Hunt confirmed the change. Accepts a full launch URL or a "product/launch" slug pair. Inverse of upvote_launch.
+Automatically remove a Product Hunt launch upvote on producthunt.com. Take back your upvote from a Product Hunt launch.
 
 - Site: producthunt.com
 - Address: `reduck/producthunt.com/remove_launch_upvote`
-- Updated: 2026-10-23 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a launch link, or the product and launch names. It removes the upvote as you and returns the account used, the score after the change and whether Product Hunt confirmed it. If you did not upvote the launch, nothing changes and the answer says so. It needs a browser signed in to Product Hunt.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns postId, hasVoted, launchUrl, scoreAfter, scoreBefore, account_used, a
 
 ### Do I need to be logged in to producthunt.com?
 
-Yes. It acts as you on producthunt.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the producthunt.com cookies saved by the Reduck extension.
+Yes. It acts as you on producthunt.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for producthunt.com.
 
 ### Does it change anything on producthunt.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/producthunt.com/remove_launch_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/producthunt.com/remove_launch_upvote

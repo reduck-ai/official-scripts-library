@@ -1,11 +1,15 @@
 # Download a Google Payments invoice (Google One, YouTube, Google Play)
 
-Automatically download a Google Payments invoice (Google One, YouTube, Google Play) on pay.google.com. Download the invoice PDF of one Google charge, such as a Google One or Google AI plan, YouTube Premium, or a Google Play purchase (pay.google.com > Activity > Transaction details > Download tax invoice). Pass the row's transaction label as returned by pay.google.com/list_transactions (e.g. "12 Mar · 100 GB (Google One)"); the first (newest) matching row wins. Returns Google's filename and the path where the browser saved the PDF (or a url to it on a managed browser), so you can read or move it directly.
+Automatically download a Google Payments invoice (Google One, YouTube, Google Play) on pay.google.com. Download the invoice PDF of one Google charge, such as Google One, YouTube Premium or a Google Play purchase.
 
 - Site: pay.google.com
 - Address: `reduck/pay.google.com/download_tax_invoice`
-- Updated: 2026-10-22 (v20)
+- Updated: 2026-12-01 (v20)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect invoices for your expenses. Give it the transaction label from the list_transactions script. If several rows match, it takes the newest. It saves the PDF and gives you its file name and where it is. It needs a browser signed in to your Google account.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns url, path, filename.
 
 ### Do I need to be logged in to pay.google.com?
 
-Yes. It acts as you on pay.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the pay.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on pay.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for pay.google.com.
 
 ### Does it change anything on pay.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/pay.google.com/download_tax_in
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pay.google.com/download_tax_invoice

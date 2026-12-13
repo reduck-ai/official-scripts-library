@@ -4,7 +4,7 @@ Automatically get Kaufland product on kaufland.de. Get one kaufland.de product f
 
 - Site: kaufland.de
 - Address: `reduck/kaufland.de/get-product`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-12 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -21,7 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/kaufland.de/get-product
 
 ## Input
 
-- `url` (string, required): The product's link as Search Kaufland products returns it (https://www.kaufland.de/product/<id>/).
+- `url` (string, required): The product's link as Search Kaufland products or List Kaufland deals returns it (https://www.kaufland.de/product/<id>/). With ?id_unit=<offer id>, it reads that offer.
 
 ## Output
 
@@ -31,17 +31,23 @@ npx @reduck-ai/cli@latest run --script reduck/kaufland.de/get-product
 - `variants` (array, required)
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
-- `price` (number | null, optional)
+- `price` (number | null, optional): The price to pay, as the page shows it. When the page has a voucher active, it is the price with the voucher: see voucher.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string | null, optional)
+- `voucher` (string | null, optional): What the page says when price includes a voucher it activates itself, for example Preis ohne Gutschein: 109,99 €. Null when there is none.
 - `category` (string | null, optional)
-- `currency` (string, optional)
+- `currency` (string | null, optional): The currency of price, as a code: EUR. Null when price is null.
+- `delivery` (string | null, optional): The delivery cost and the delivery window, in German, for example zzgl. 4,99 € Versand, Mi. 16. – Mo. 21. Dezember. Null when none is shown.
+- `condition` (string | null, optional): The condition shown, in German, for example Gebraucht – Wie neu. Null when none is shown, as for a new product.
+- `list_price` (number | null, optional): The struck-through price, or the recommended retail price (UVP). Null when none is shown.
 - `description` (string | null, optional)
 - `return_days` (integer | null, optional)
-- `availability` (string | null, optional)
+- `stock_state` (string | null, optional): The stock state in the page's data, for example InStock.
+- `availability` (string | null, optional): The stock line, in German (Nur noch 1 zu diesem Preis), else the delivery window (Di. 15. – Mi. 16. Dezember). Null when the page shows neither.
 - `review_count` (integer | null, optional)
-- `shipping_fee` (number | null, optional)
+- `shipping_fee` (number | null, optional): The same value as shipping_price.
+- `shipping_price` (number | null, optional): The delivery cost of this seller's offer, in euros. 0 when delivery is free. Null when none is shown.
 
 ## FAQ
 
@@ -63,7 +69,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, images, rating, seller, category, currency, variants, description, return_days, availability, review_count, shipping_fee.
+It returns id, url, gtin, name, brand, price, images, rating, seller, voucher, category, currency, delivery, variants, condition, list_price, description, return_days, stock_state, availability, review_count, shipping_fee, shipping_price.
 
 ### Do I need to be logged in to kaufland.de?
 

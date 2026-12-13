@@ -1,11 +1,15 @@
 # Remove a product from the PetSmart cart
 
-Automatically remove a product from the PetSmart cart on petsmart.com. Remove a product from the PetSmart cart, whatever its quantity, and return the cart.
+Automatically remove a product from the PetSmart cart on petsmart.com. Remove a product from your PetSmart cart, whatever its quantity, and see the cart after.
 
 - Site: petsmart.com
 - Address: `reduck/petsmart.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to change a pet supplies cart before you order. It removes the product from the cart of this browser. No account is needed.
 
 ## Run it
 

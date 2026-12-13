@@ -1,11 +1,15 @@
 # Product Hunt login (Google SSO)
 
-Log into Product Hunt with its Google sign-in option, handling the Google account chooser and consent screen. Returns straight away if you are already signed in, and reports the Product Hunt handle, display name and user id. Optionally pass which Google account to use. Needs a browser already signed in to Google and a Google account that already has a Product Hunt account.
+Sign in to Product Hunt with your Google account and get your Product Hunt handle.
 
 - Site: producthunt.com
 - Address: `reduck/producthunt.com/login_with_google`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Product Hunt scripts that need a signed-in session. If you are already signed in, it returns at once. You can choose which Google account to use. It needs a browser signed in to Google, and a Google account that already has a Product Hunt account.
 
 ## Run it
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/producthunt.com/login_with_goo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/producthunt.com/login_with_google

@@ -4,7 +4,7 @@ Automatically get a Micro Center product on microcenter.com. Get the details of 
 
 - Site: microcenter.com
 - Address: `reduck/microcenter.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-12 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,22 +33,26 @@ npx @reduck-ai/cli@latest run --script reduck/microcenter.com/get-product
 - `mpn` (string | null, optional): Manufacturer part number.
 - `sku` (string | null, optional): Micro Center SKU number.
 - `brand` (string | null, optional)
-- `price` (number | null, optional): Price in US dollars at the store.
+- `price` (number | null, optional): Price to pay in US dollars at the store, without a membership.
 - `images` (array, optional)
 - `rating` (number | null, optional)
-- `currency` (string, optional)
+- `currency` (string | null, optional): The currency of price, as a code: USD. Null when price is null.
+- `delivery` (string | null, optional): The delivery date the page shows for shipping, as Micro Center writes it, for example "Fastest Delivery Dec, 18". Null when the store does not ship the item.
 - `store_id` (string | null, optional): The store whose price and stock are shown.
+- `condition` (string | null, optional): The state of the product, for example Refurbished. Null for a new product.
 - `categories` (array, optional)
 - `store_name` (string | null, optional)
-- `availability` (string | null, optional): Availability as the page data gives it, for example InStock or OutOfStock.
+- `availability` (string | null, optional): Stock or shipping text the store shows, for example "25+ NEW IN STOCK at Fairfax Store".
 - `review_count` (integer | null, optional)
-- `availability_text` (string | null, optional): Stock or shipping text the store shows, for example "25+ NEW IN STOCK at Fairfax Store".
+- `stock_status` (string | null, optional): Availability as the page data gives it, for example InStock or OutOfStock.
+- `shipping_price` (number | null, optional): Null: Micro Center shows no delivery price before the cart.
+- `availability_text` (string | null, optional): The same text as availability.
 
 ## FAQ
 
 ### What does "Get a Micro Center product" do?
 
-Get one Micro Center (microcenter.com) product by its link or product id, at one store: name, brand, SKU, manufacturer part number, price, currency, availability and the stock or shipping text the store shows, rating and review count when the page gives them, category path and images, plus the store the prices are for. Prices and stock depend on the store: pass store_id (three digits from the site's store picker, for example 081 for Fairfax, VA) or omit it for the web store 029 (shippable items) that Micro Center sets for a new guest. An unknown product id or a link that Micro Center answers with another page fails with an error that says so.
+Get one Micro Center (microcenter.com) product by its link or product id, at one store: name, brand, SKU, manufacturer part number, price, currency, condition, the stock line (availability) and the delivery line the store shows, rating and review count when the page gives them, category path and images, plus the store the prices are for. Prices and stock depend on the store: pass store_id (three digits from the site's store picker, for example 081 for Fairfax, VA, or 029 for the web store, shippable items) or omit it for the store Micro Center sets for a new guest. An unknown product id or a link that Micro Center answers with another page fails with an error that says so.
 
 ### How do I automatically get a Micro Center product on microcenter.com?
 
@@ -64,7 +68,7 @@ Optional: url, store_id, product_id.
 
 ### What does it return?
 
-It returns mpn, sku, url, name, brand, price, images, rating, currency, store_id, categories, product_id, store_name, availability, review_count, availability_text.
+It returns mpn, sku, url, name, brand, price, images, rating, currency, delivery, store_id, condition, categories, product_id, store_name, availability, review_count, stock_status, shipping_price, availability_text.
 
 ### Do I need to be logged in to microcenter.com?
 

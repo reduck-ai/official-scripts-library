@@ -1,11 +1,15 @@
 # Postman: list invoices
 
-Automatically list invoices on postman.co. List Postman billing invoices. Returns per invoice: invoiceId, date, plan, amount, status, viewUrl (public tokenized page) and pdfUrl (direct PDF endpoint). The PDF is rendered inline by Chrome rather than saved as a file, so open pdfUrl or viewUrl in a browser to keep a copy.
+Automatically list invoices on postman.co. List your Postman billing invoices, with date, plan, amount and status.
 
 - Site: postman.co
 - Address: `reduck/postman.co/list_invoices`
-- Updated: 2026-10-29 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your invoices for your accounts. For each invoice you also get a link to a page that shows it and a link to its PDF. The PDF opens in the browser and is not saved as a file, so open the link to keep a copy. It needs a browser signed in to Postman.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns total, invoices.
 
 ### Do I need to be logged in to postman.co?
 
-Yes. It acts as you on postman.co: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the postman.co cookies saved by the Reduck extension.
+Yes. It acts as you on postman.co: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for postman.co.
 
 ### Does it change anything on postman.co, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/postman.co/list_invoices, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/postman.co/list_invoices

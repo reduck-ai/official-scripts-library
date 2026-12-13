@@ -1,11 +1,15 @@
 # Search Pepper.pl deals
 
-Automatically search Pepper.pl deals on pepper.pl. Search the deals and vouchers posted on Pepper.pl (Poland's deal community) by keyword, with the site's own filters: sort order, hide expired or local offers, price range, minimum temperature (the community vote) and period. Returns one page of 30 results with the page count. Each deal has its id, link, title, type, temperature, price and previous price in złoty, discount, shipping, voucher code, merchant, category, image, who posted it, comment count, dates, and whether it is expired or local. Without a period, Pepper.pl searches the last year. A search with no match returns an empty list.
+Automatically search Pepper.pl deals on pepper.pl. Search the deals and vouchers on Pepper.pl by keyword, 30 a page, with prices in złoty and the community vote.
 
 - Site: pepper.pl
 - Address: `reduck/pepper.pl/search_deals`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find deals in Poland on a product or a shop. You can sort, hide expired or local offers, set a price range, a minimum vote and a period. Without a period, the search covers the last year. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 

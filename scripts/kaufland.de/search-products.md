@@ -4,7 +4,7 @@ Automatically search Kaufland products on kaufland.de. Search kaufland.de by key
 
 - Site: kaufland.de
 - Address: `reduck/kaufland.de/search-products`
-- Updated: 2026-12-10 (v5)
+- Updated: 2026-12-12 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

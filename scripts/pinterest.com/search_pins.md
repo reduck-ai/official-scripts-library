@@ -1,11 +1,15 @@
 # Search Pinterest pins
 
-Automatically search Pinterest pins on pinterest.com. Searches Pinterest pins by keyword and returns the first page of results (id, pin URL, thumbnail/full image, dominant color). Read-only, no login required; Pinterest serves a reduced anonymous result set with no title/description per card. Be aware that a query with no real matches still returns Pinterest's recommended pins rather than an empty list.
+Automatically search Pinterest pins on pinterest.com. Search Pinterest pins by keyword and get the first page of results, with their images.
 
 - Site: pinterest.com
 - Address: `reduck/pinterest.com/search_pins`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find visual ideas on a topic. Each pin gives its link, its image and its main colour, but no title or description. A search with no real match still returns pins that Pinterest recommends. No account is needed.
 
 ## Run it
 
@@ -51,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/pinterest.com/search_pins, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/pinterest.com/search_pins

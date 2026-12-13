@@ -1,11 +1,15 @@
 # Postman login (Google SSO)
 
-Log into Postman with Sign In with Google, handling the Google account chooser and consent screen (and Postman's own account chooser when several Postman sessions are known), and land on your account settings. Returns straight away if you are already signed in, and reports the Postman account email. Stops instead of signing up if the Google account has no Postman account. Optionally pass which account to use. Needs a browser already signed in to Google.
+Sign in to Postman with your Google account and get the email of the Postman account.
 
 - Site: postman.co
 - Address: `reduck/postman.co/login_with_google`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Postman scripts. It goes through the Google screens for you and stops on your account settings. If you are already signed in, it returns at once. It does not create an account: it stops if the Google account has no Postman account. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/postman.co/login_with_google, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/postman.co/login_with_google

@@ -1,11 +1,15 @@
 # Get Polymarket event odds
 
-Automatically get Polymarket event odds on polymarket.com. Current odds of every outcome of a Polymarket event, by event URL or slug. For each outcome: its Yes and No price (0 to 1, the market's quoted price, not the last trade), best bid and ask, last trade price, volume and liquidity in USD, end date, and whether it is closed. Also returns the event's title, end date, total volume and liquidity. A single-question event returns one outcome. Throws if the slug matches no event.
+Automatically get Polymarket event odds on polymarket.com. Get the current odds of every outcome of a Polymarket event.
 
 - Site: polymarket.com
 - Address: `reduck/polymarket.com/get_event_odds`
-- Updated: 2026-11-18 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow a prediction market. For each outcome you get the Yes and No prices, best bid and ask, last trade price, volume, liquidity and whether it is closed. You also get the event's title, end date and total volume. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/polymarket.com/get_event_odds,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/polymarket.com/get_event_odds

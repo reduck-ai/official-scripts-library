@@ -1,11 +1,15 @@
 # Search Picard products
 
-Automatically search Picard products on picard.fr. Search the products of the Picard France store (picard.fr, frozen food) by keyword, 48 products per page, in the order the site gives. For each product: its id (to pass to Get a Picard product or Add a product to the Picard cart), name, link, image, packaging, price in euros, price per kilo or per unit, rating, review count, promotion and categories, plus the total number of results. The prices are the national prices of the French web store, as shown to a guest who has not chosen a delivery postcode or a store. A search with no match, or a page past the end, returns an empty list.
+Automatically search Picard products on picard.fr. Search Picard France frozen food products by keyword, with prices, ratings and promotions.
 
 - Site: picard.fr
 - Address: `reduck/picard.fr/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products on picard.fr and compare them. You get 48 products per page with name, link, packaging, price in euros, price per kilo or per unit, rating and promotion, plus the total number of results. Prices are the national web prices, with no postcode or store chosen. No account is needed.
 
 ## Run it
 
@@ -24,10 +28,10 @@ npx @reduck-ai/cli@latest run --script reduck/picard.fr/search-products
 
 - `url` (string, required): The page the site showed.
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `total` (integer | null, required): Number of results the site states for the search, or null when the page states none (no match, or a page past the end).
 - `hasMore` (boolean, required): True when a next page has products.
-- `products` (array, required)
 
 ## FAQ
 
@@ -49,7 +53,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns url, page, query, total, hasMore, products.
+It returns url, page, items, query, total, hasMore.
 
 ### Do I need to be logged in to picard.fr?
 

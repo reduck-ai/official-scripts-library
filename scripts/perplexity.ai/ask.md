@@ -4,7 +4,7 @@ Automatically ask Perplexity on perplexity.ai. Ask a question, get the answer pl
 
 - Site: perplexity.ai
 - Address: `reduck/perplexity.ai/ask`
-- Updated: 2026-10-22 (v16)
+- Updated: 2026-12-07 (v19)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -88,7 +88,7 @@ It returns answer, sources, question, citations, threadUrl, answerChars, researc
 
 ### Do I need to be logged in to perplexity.ai?
 
-Yes. It acts as you on perplexity.ai: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the perplexity.ai cookies saved by the Reduck extension.
+Yes. It acts as you on perplexity.ai: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for perplexity.ai.
 
 ### Does it change anything on perplexity.ai, or only read data?
 
@@ -100,7 +100,7 @@ Ask an AI agent connected to Reduck to run reduck/perplexity.ai/ask, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 ### Can I see the actual search queries Perplexity ran?
 

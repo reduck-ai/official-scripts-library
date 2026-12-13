@@ -4,7 +4,7 @@ Automatically search Micromania products on micromania.fr. Search Micromania for
 
 - Site: micromania.fr
 - Address: `reduck/micromania.fr/search-products`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-12 (v8)
 - Author: Reduck AI (reduck)
 
 ## About

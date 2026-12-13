@@ -1,11 +1,15 @@
 # Search PcComponentes products
 
-Automatically search PcComponentes products on pccomponentes.com. Search PcComponentes Spain (pccomponentes.com) by free-text query, with the site's sort orders, a price range and the filters it offers for the search (family, brand, condition, seller type and the product's own attributes). Returns one page of up to 40 products: product id, title, link, brand, family, price and struck-through price in euros, discount, rating out of 5, review count, image, seller and whether PcComponentes sells it, shipping cost and the delivery window, plus the total count, has_next_page, the price range of the results and the filter values the site offers, each with the filter string to pass back. Texts are in Spanish. When nothing matches, items is empty.
+Automatically search PcComponentes products on pccomponentes.com. Search PcComponentes Spain and get up to 40 products a page, with prices in euros, ratings, sellers and delivery.
 
 - Site: pccomponentes.com
 - Address: `reduck/pccomponentes.com/search-products`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare computer and electronics products on the Spanish store. You can sort, set a price range and use the filters the site offers, such as brand, condition and seller type. The results also give the filter values to use in the next search. Texts are in Spanish. No account is needed.
 
 ## Run it
 
@@ -31,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/pccomponentes.com/search-products
 - `items` (array, required): Products of this page in the site's order. Empty when nothing matches.
 - `query` (string, required)
 - `facets` (array, required): The filter values the site offers for this search, with the filter string to pass back in filters. Price is the price_min and price_max arguments.
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `page_count` (integer | null, required)
 - `price_range` (object | null, required): Lowest and highest price in euros among the results.
 - `has_next_page` (boolean, required)
@@ -40,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/pccomponentes.com/search-products
 
 ### What does "Search PcComponentes products" do?
 
-Search PcComponentes Spain (pccomponentes.com) by free-text query, with the site's sort orders, a price range and the filters it offers for the search (family, brand, condition, seller type and the product's own attributes). Returns one page of up to 40 products: product id, title, link, brand, family, price and struck-through price in euros, discount, rating out of 5, review count, image, seller and whether PcComponentes sells it, shipping cost and the delivery window, plus the total count, has_next_page, the price range of the results and the filter values the site offers, each with the filter string to pass back. Texts are in Spanish. When nothing matches, items is empty.
+Search PcComponentes Spain (pccomponentes.com) by free-text query, with the site's sort orders, a price range and the filters it offers for the search (family, brand, condition, seller type and the product's own attributes). Returns one page of up to 40 products: product id, name, link, brand, family, price and struck-through price in euros, discount, rating out of 5, review count, image, seller and whether PcComponentes sells it, shipping cost and the delivery window, plus the total count, has_next_page, the price range of the results and the filter values the site offers, each with the filter string to pass back. Texts are in Spanish. When nothing matches, items is empty.
 
 ### How do I automatically search PcComponentes products on pccomponentes.com?
 
@@ -56,7 +61,7 @@ Required: query. Optional: page, sort, filters, price_max, price_min.
 
 ### What does it return?
 
-It returns url, page, items, query, facets, page_count, price_range, has_next_page, total_results.
+It returns url, page, items, query, facets, currency, page_count, price_range, has_next_page, total_results.
 
 ### Do I need to be logged in to pccomponentes.com?
 

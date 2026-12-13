@@ -1,11 +1,15 @@
 # Get a PetSmart product
 
-Automatically get a PetSmart product on petsmart.com. Read a PetSmart product by SKU or product link: price, availability, rating, images and its size and flavor variants.
+Automatically get a PetSmart product on petsmart.com. Get a PetSmart product by its SKU or link: price, availability, rating, images and its size and flavor variants.
 
 - Site: petsmart.com
 - Address: `reduck/petsmart.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and stock of a pet product. No account is needed.
 
 ## Run it
 

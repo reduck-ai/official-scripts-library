@@ -1,11 +1,15 @@
 # Raycast — get Store extension
 
-Automatically get Store extension on raycast.com. Get one Raycast Store extension from its Store URL parts (raycast.com/<author>/<name>): title, description, canonical Store URL, author, owning organization, downloads, status, platforms, categories, contributors, every command (name, title, description), and created / updated dates. Public data, no sign-in needed. Use the handle that is in the Store URL: for an extension owned by an organization, that is the organization (e.g. raycast/github), not the person who wrote it. An unknown author/name pair is a clear error.
+Automatically get Store extension on raycast.com. Get the details of a Raycast Store extension: author, downloads, commands and dates.
 
 - Site: raycast.com
 - Address: `reduck/raycast.com/get_extension`
-- Updated: 2026-11-04 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to study an extension before you install it or to track a competitor. You get the title, description, author, owner organization, downloads, status, platforms, categories, contributors and every command. Use the author and name that are in the Store link. An unknown pair fails with a clear error. No account is needed.
 
 ## Run it
 
@@ -75,6 +79,6 @@ Ask an AI agent connected to Reduck to run reduck/raycast.com/get_extension, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/raycast.com/get_extension

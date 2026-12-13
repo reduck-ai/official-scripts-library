@@ -4,7 +4,7 @@ Automatically search Amazon products on amazon.com. Search Amazon products with 
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/search-products`
-- Updated: 2026-12-07 (v26)
+- Updated: 2026-12-12 (v27)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Search Rakuten products
 
-Automatically search Rakuten products on rakuten.co.jp. Search Rakuten Ichiba (rakuten.co.jp) by free-text query, with Rakuten's own filters: sort order, price range in yen, genre, minimum review score, shipping speed or free shipping, Super Deal items only, sold-out items included, words to exclude, any-word matching and title-only matching. Returns one page of 45 results plus the shop ads Rakuten adds at the end: query, page, total_results, has_next_page and items (product_id, title, url, price, price_max, currency, rating, review_count, image_url, shop, condition, availability, free_shipping, points, genre_ids, sponsored). Prices are in Japanese yen, tax included. product_id is the id Get Rakuten product and Get Rakuten product reviews take. Rakuten shows at most 150 pages; has_next_page is false on the last page and when nothing matches, and then items is empty. Gift-wrapping and subscription filters are not offered.
+Automatically search Rakuten products on rakuten.co.jp. Search Rakuten Ichiba in Japan and get 45 products a page, with prices in yen, rating, shop and shipping.
 
 - Site: rakuten.co.jp
 - Address: `reduck/rakuten.co.jp/search-products`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products on Rakuten with its own filters: sort order, price range, genre, review score, shipping speed and Super Deal items. Each product has an id for the other Rakuten scripts. Sponsored shop ads are marked. Rakuten shows at most 150 pages. No account is needed.
 
 ## Run it
 
@@ -44,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/rakuten.co.jp/search-products
 
 ### What does "Search Rakuten products" do?
 
-Search Rakuten Ichiba (rakuten.co.jp) by free-text query, with Rakuten's own filters: sort order, price range in yen, genre, minimum review score, shipping speed or free shipping, Super Deal items only, sold-out items included, words to exclude, any-word matching and title-only matching. Returns one page of 45 results plus the shop ads Rakuten adds at the end: query, page, total_results, has_next_page and items (product_id, title, url, price, price_max, currency, rating, review_count, image_url, shop, condition, availability, free_shipping, points, genre_ids, sponsored). Prices are in Japanese yen, tax included. product_id is the id Get Rakuten product and Get Rakuten product reviews take. Rakuten shows at most 150 pages; has_next_page is false on the last page and when nothing matches, and then items is empty. Gift-wrapping and subscription filters are not offered.
+Search Rakuten Ichiba (rakuten.co.jp) by free-text query, with Rakuten's own filters: sort order, price range in yen, genre, minimum review score, shipping speed or free shipping, Super Deal items only, sold-out items included, words to exclude, any-word matching and title-only matching. Returns one page of 45 results plus the shop ads Rakuten adds at the end: query, page, total_results, has_next_page and items (product_id, name, url, price, price_max, currency, rating, review_count, images, shop, condition, availability, free_shipping, points, genre_ids, sponsored). Prices are in Japanese yen, tax included. product_id is the id Get Rakuten product and Get Rakuten product reviews take. Rakuten shows at most 150 pages; has_next_page is false on the last page and when nothing matches, and then items is empty. Gift-wrapping and subscription filters are not offered.
 
 ### How do I automatically search Rakuten products on rakuten.co.jp?
 

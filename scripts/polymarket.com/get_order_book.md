@@ -1,11 +1,15 @@
 # Get Polymarket order book
 
-Automatically get Polymarket order book on polymarket.com. Order book of one outcome of a Polymarket event: best bid and ask, spread, midpoint, and the resting bids and asks (price from 0 to 1, size in shares) nearest the spread, with total shares and USD on each side. Takes the event URL or slug, the outcome name for multi-outcome events, Yes or No, and how many price levels to return. A market with no orders returns empty sides and null best prices. Throws if the event or outcome is not found.
+Automatically get Polymarket order book on polymarket.com. Get the order book of one Polymarket outcome: best bid and ask, spread, midpoint and the orders near the spread.
 
 - Site: polymarket.com
 - Address: `reduck/polymarket.com/get_order_book`
-- Updated: 2026-11-18 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and depth of a market before you trade. Give the event link or slug, the outcome and how many price levels you want. Prices go from 0 to 1, with sizes in shares and totals in USD. A market with no orders gives empty sides. No account is needed.
 
 ## Run it
 
@@ -78,6 +82,6 @@ Ask an AI agent connected to Reduck to run reduck/polymarket.com/get_order_book,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/polymarket.com/get_order_book

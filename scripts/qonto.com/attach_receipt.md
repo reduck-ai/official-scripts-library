@@ -1,11 +1,15 @@
 # Qonto: attach a receipt to a transaction
 
-Automatically attach a receipt to a transaction on qonto.com. Attach a receipt file to a Qonto transaction by its id. Dry run checks the transaction and the upload control without attaching anything.
+Automatically attach a receipt to a transaction on qonto.com. Attach a receipt file to a Qonto bank transaction.
 
 - Site: qonto.com
 - Address: `reduck/qonto.com/attach_receipt`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep your receipts with your business expenses. Give it the transaction's id and the file. It adds the receipt as you. A dry run checks the transaction and the upload without attaching anything. It needs a browser signed in to Qonto.
 
 ## Run it
 
@@ -61,7 +65,7 @@ It returns amount, dryRun, attached, fileName, counterparty, organization, trans
 
 ### Do I need to be logged in to qonto.com?
 
-Yes. It acts as you on qonto.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the qonto.com cookies saved by the Reduck extension.
+Yes. It acts as you on qonto.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for qonto.com.
 
 ### Does it change anything on qonto.com, or only read data?
 
@@ -73,6 +77,6 @@ Ask an AI agent connected to Reduck to run reduck/qonto.com/attach_receipt, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/qonto.com/attach_receipt

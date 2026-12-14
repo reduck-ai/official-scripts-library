@@ -1,11 +1,15 @@
 # Get Similarweb competitors and similar sites
 
-Automatically get Similarweb competitors and similar sites on similarweb.com. Read a website's competitors / similar sites from its public Similarweb overview page: competitor domain, affinity percent, category and category rank. No login required. Returns the ~10 competitors the anonymous page renders; the section's "See all competitors" expander leads to gated Similarweb product pages, so that is the anonymous ceiling. available:false means Similarweb has no report for that domain.
+Automatically get Similarweb competitors and similar sites on similarweb.com. Get the competitors and similar sites of a website from Similarweb, with affinity, category and rank.
 
 - Site: similarweb.com
 - Address: `reduck/similarweb.com/get_competitors`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find who competes with a site. It reads the public Similarweb page, which shows about 10 competitors. If Similarweb has no report for the site, the answer says so. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/similarweb.com/get_competitors
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/similarweb.com/get_competitors

@@ -1,11 +1,15 @@
 # Get current Semrush user
 
-Automatically get current Semrush user on semrush.com. Returns the Semrush account currently signed in: user id, email, name and sign-up date.
+Automatically get current Semrush user on semrush.com. Check which Semrush account this browser is signed in to: name, email, user id and sign-up date.
 
 - Site: semrush.com
 - Address: `reduck/semrush.com/get_current_user`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Semrush scripts. It reads only these account details. It needs a browser signed in to Semrush.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns id, name, email, loggedIn, registrationDate.
 
 ### Do I need to be logged in to semrush.com?
 
-Yes. It acts as you on semrush.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the semrush.com cookies saved by the Reduck extension.
+Yes. It acts as you on semrush.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for semrush.com.
 
 ### Does it change anything on semrush.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/semrush.com/get_current_user, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/semrush.com/get_current_user

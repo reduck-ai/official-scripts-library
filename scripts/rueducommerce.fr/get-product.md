@@ -1,11 +1,15 @@
 # Get Rue du Commerce product
 
-Automatically get Rue du Commerce product on rueducommerce.fr. Reads a rueducommerce.fr product page from its link or product id and returns its name, brand, price in euros, seller, availability, condition, images, categories and the offer id used to add it to the cart. A link that is not a product page is refused.
+Automatically get Rue du Commerce product on rueducommerce.fr. Read a Rue du Commerce product: name, brand, price in euros, seller, availability and condition.
 
 - Site: rueducommerce.fr
 - Address: `reduck/rueducommerce.fr/get-product`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product link or id. Use it to check a price or a seller before you buy. It also gives the images, categories and the offer id that puts the product in the cart. A link that is not a product page is refused. No account is needed.
 
 ## Run it
 
@@ -30,10 +34,10 @@ npx @reduck-ai/cli@latest run --script reduck/rueducommerce.fr/get-product
 - `sku` (string | null, optional)
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
+- `images` (array, optional)
 - `seller` (string | null, optional)
 - `currency` (string | null, optional)
 - `condition` (string | null, optional)
-- `imageUrls` (array, optional)
 - `categories` (array, optional)
 - `description` (string | null, optional)
 - `availability` (string | null, optional): Schema.org availability, for example InStock or OutOfStock.
@@ -59,7 +63,7 @@ Required: product.
 
 ### What does it return?
 
-It returns mpn, sku, url, gtin, name, brand, price, seller, offerId, currency, condition, imageUrls, productId, categories, description, availability, isMarketplace.
+It returns mpn, sku, url, gtin, name, brand, price, images, seller, offerId, currency, condition, productId, categories, description, availability, isMarketplace.
 
 ### Do I need to be logged in to rueducommerce.fr?
 

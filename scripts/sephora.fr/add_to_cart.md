@@ -1,11 +1,15 @@
 # Add to Sephora France cart
 
-Automatically add to Sephora France cart on sephora.fr. Add one shade or size of a sephora.fr product to this browser's basket, in a quantity from 1 to 10, then return the basket. Takes the product link and, when it has several shades or sizes, the sku that Get Sephora France product returns. Nothing is ordered.
+Automatically add to Sephora France cart on sephora.fr. Add a Sephora France product, in one shade or size, to the basket and get the basket back.
 
 - Site: sephora.fr
 - Address: `reduck/sephora.fr/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link, a quantity from 1 to 10 and, for a product with several shades or sizes, the id of one from the Get Sephora France product script. It adds the product to the basket of the browser. Nothing is ordered. No account is needed.
 
 ## Run it
 

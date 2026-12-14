@@ -1,11 +1,15 @@
 # Semrush login (Google SSO)
 
-Log into Semrush with Sign in with Google, handling the Google account chooser and consent screen. Returns straight away if you are already signed in, and reports the Semrush account email. Optionally pass which Google account to use. Needs a browser that is already signed in to Google.
+Sign in to Semrush with your Google account and get the signed-in email.
 
 - Site: semrush.com
 - Address: `reduck/semrush.com/login_with_google`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Semrush scripts. It handles the Google account chooser and consent screen, and you can say which Google account to use. If the browser is already signed in, it returns at once. It needs a browser already signed in to Google.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/semrush.com/login_with_google,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/semrush.com/login_with_google

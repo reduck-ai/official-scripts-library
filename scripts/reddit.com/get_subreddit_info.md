@@ -1,11 +1,15 @@
 # Get Reddit subreddit info
 
-Automatically get Reddit subreddit info on reddit.com. Fetch a subreddit's metadata: title, description, created date, weekly visitors and contributions, its type (public, restricted…), every rule (title and body), and its full moderator list with each moderator's permissions and join date. A banned or private subreddit returns its status and nothing else; an unknown name throws. The moderator list is null when Reddit does not show it to the browser's session.
+Automatically get Reddit subreddit info on reddit.com. Get a subreddit's details: description, creation date, weekly visitors, rules and moderators.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/get_subreddit_info`
-- Updated: 2026-11-12 (v17)
+- Updated: 2026-12-11 (v19)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a subreddit before you post there: its rules, how active it is and who moderates it. A banned or private subreddit returns only its status. The moderator list is empty when Reddit does not show it to your account. It needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns id, rules, title, detail, status, created, subreddit, moderators, des
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/get_subreddit_info,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/get_subreddit_info

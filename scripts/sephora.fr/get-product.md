@@ -1,11 +1,15 @@
 # Get Sephora France product
 
-Automatically get Sephora France product on sephora.fr. Read one sephora.fr product by its link: name, brand, price, former price and discount in euros, rating, review count, stock level, whether it can be ordered, images, category path, and every shade or size with its sku, price and availability. Takes the link Search Sephora France products returns.
+Automatically get Sephora France product on sephora.fr. Get the details of one Sephora France product, with its price in euros, rating, stock and every shade or size.
 
 - Site: sephora.fr
 - Address: `reduck/sephora.fr/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product link that the Search Sephora France products script returns. You get the name, brand, price, former price and discount, reviews, images and category. Each shade or size comes with its own price and availability. No account is needed.
 
 ## Run it
 

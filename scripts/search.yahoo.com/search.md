@@ -1,11 +1,15 @@
 # Yahoo web search
 
-Search the web with Yahoo Search and get one page of organic results: each result's position, title, link, displayed site and snippet. Sponsored results are left out. Page through results with the page number.
+Search the web with Yahoo and get the organic results: position, title, link, site and snippet.
 
 - Site: search.yahoo.com
 - Address: `reduck/search.yahoo.com/search`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what Yahoo shows for a query. Sponsored results are left out. Give a page number to read further pages. No account is needed.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/search.yahoo.com/search, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/search.yahoo.com/search

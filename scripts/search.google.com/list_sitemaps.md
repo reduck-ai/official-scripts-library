@@ -1,11 +1,15 @@
 # List Google Search Console sitemaps
 
-Automatically list Google Search Console sitemaps on search.google.com. Lists the sitemaps submitted for a Google Search Console property, with when each was submitted and last read, its fetch status, and how many pages and videos Google discovered in it. Takes the property as listed by search.google.com/list_properties.
+Automatically list Google Search Console sitemaps on search.google.com. List the sitemaps submitted for a Google Search Console property, with their status and the pages Google found in each.
 
 - Site: search.google.com
 - Address: `reduck/search.google.com/list_sitemaps`
-- Updated: 2026-10-29 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check that Google reads your sitemaps. For each sitemap you get when it was submitted and last read, its fetch status, and how many pages and videos Google discovered in it. Get the property from the list_properties script first. It needs a browser signed in to Google Search Console.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns siteUrl, sitemaps.
 
 ### Do I need to be logged in to search.google.com?
 
-Yes. It acts as you on search.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the search.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on search.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for search.google.com.
 
 ### Does it change anything on search.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/search.google.com/list_sitemap
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/search.google.com/list_sitemaps

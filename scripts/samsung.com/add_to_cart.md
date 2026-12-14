@@ -1,11 +1,15 @@
 # Add a product to the Samsung cart
 
-Automatically add a product to the Samsung cart on samsung.com. Add a product of the Samsung US store (samsung.com/us) to the cart of this browser, by its model code (SKU) or its product link, with a quantity from 1 to 10, and return the whole cart afterwards: each line with its line id, product id (the model code), offer id, name, seller (always Samsung), quantity, unit price and line price in US dollars, plus the item count and the subtotal, and the product added with the number of units Samsung added. Pick the configuration (color, storage, size, carrier) with Get Samsung product: each one has its own model code. Works as a guest, with no account; lines already in the cart stay. Nothing is paid or ordered. A family page link with no model code, an unknown model code, and a product or quantity Samsung does not sell online fail with an error that gives Samsung's reason.
+Automatically add a product to the Samsung cart on samsung.com. Add a product of the Samsung US store to your cart and see the whole cart, with prices in US dollars.
 
 - Site: samsung.com
 - Address: `reduck/samsung.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a model code or a product link and a quantity from 1 to 10. Each color, storage or size has its own model code, which you get from Get Samsung product. It adds the product to the cart of this browser, and lines already in the cart stay. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

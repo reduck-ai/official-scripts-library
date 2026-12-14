@@ -1,11 +1,15 @@
 # List Rue du Commerce cart items
 
-Automatically list Rue du Commerce cart items on rueducommerce.fr. Lists the guest cart of rueducommerce.fr in the browser: each line with product, seller, quantity, unit price and line price in euros, the number of articles and the total. An empty cart returns zero articles and no lines.
+Automatically list Rue du Commerce cart items on rueducommerce.fr. List the items in your Rue du Commerce cart, with prices in euros and the total.
 
 - Site: rueducommerce.fr
 - Address: `reduck/rueducommerce.fr/list_cart_items`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check what is in the cart before you buy. Each line gives the product, seller, quantity, unit price and line price. An empty cart gives zero articles. No account is needed.
 
 ## Run it
 

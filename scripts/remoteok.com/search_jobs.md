@@ -1,11 +1,15 @@
 # Search RemoteOK jobs
 
-Automatically search RemoteOK jobs on remoteok.com. Search all live RemoteOK job postings with the same fuzzy full-text match as the site's search box, or omit the query for the most recent postings. Returns up to 50 jobs per page with title, company, tags, location, date and salary; page with offset. Salary is null when the employer gave none.
+Automatically search RemoteOK jobs on remoteok.com. Search the live RemoteOK job posts and get title, company, tags, location, date and salary.
 
 - Site: remoteok.com
 - Address: `reduck/remoteok.com/search_jobs`
-- Updated: 2026-10-28 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find remote jobs that match a keyword, or to see the most recent posts. You get up to 50 jobs per page and can go to the next pages. The salary is empty when the employer did not give one. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/remoteok.com/search_jobs, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/remoteok.com/search_jobs

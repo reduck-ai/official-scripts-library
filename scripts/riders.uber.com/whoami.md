@@ -1,11 +1,15 @@
 # Uber whoami (signed-in rider account)
 
-Report which Uber rider account this browser is signed in as: the rider id, first and last name, email and phone number. If the browser is not signed in to Uber, the run fails with a signed-out error that asks you to sign in to riders.uber.com; loggedIn is true on every answer.
+Check which Uber rider account this browser is signed in to: rider id, name, email and phone number.
 
 - Site: riders.uber.com
 - Address: `reduck/riders.uber.com/whoami`
-- Updated: 2026-11-18 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Uber scripts. If the browser is signed out, the run fails and asks you to sign in to riders.uber.com. It reads nothing else from the account.
 
 ## Run it
 
@@ -46,7 +50,7 @@ It returns name, email, phone, userId, evidence, lastName, loggedIn, firstName.
 
 ### Do I need to be logged in to riders.uber.com?
 
-Yes. It acts as you on riders.uber.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the riders.uber.com cookies saved by the Reduck extension.
+Yes. It acts as you on riders.uber.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for riders.uber.com.
 
 ### Does it change anything on riders.uber.com, or only read data?
 
@@ -58,6 +62,6 @@ Ask an AI agent connected to Reduck to run reduck/riders.uber.com/whoami, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/riders.uber.com/whoami

@@ -1,11 +1,15 @@
 # Get Reddit thread
 
-Automatically get Reddit thread on reddit.com. Fetch a Reddit thread by its id or URL: the post (title, text, author, score, upvote ratio, comment count, type, link) and its comments in thread order, each with author, text, score, date, permalink and nesting depth. Needs a browser signed in to Reddit. By default it returns the first page of comments Reddit shows when the thread opens; set all_comments to expand every "more replies" and get the whole tree. num_comments counts deleted and removed comments too, so the list can be shorter than that number even when it is complete. sort picks Reddit's own comment order (best, top, new, controversial, old, Q&A).
+Automatically get Reddit thread on reddit.com. Read a full Reddit thread: the post and its comments in order, with authors and scores.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/get_thread`
-- Updated: 2026-11-27 (v29)
+- Updated: 2026-12-02 (v30)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a thread link and you get the post and its comments as Reddit shows them, with the replies nested. By default you get the first page of comments; ask for all comments to open every "more replies" and get the whole discussion. Use it to summarize a long discussion or to collect what people say about a product. It needs a browser signed in to Reddit.
 
 ## Run it
 

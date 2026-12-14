@@ -1,11 +1,15 @@
 # List Samsung cart items
 
-Automatically list Samsung cart items on samsung.com. List the items in the Samsung US store (samsung.com/us) cart of this browser, as the site holds it: for each line its line id, product id (the model code), offer id (the same model code), name, seller (always Samsung), quantity, unit price and line price in US dollars, plus the number of items and the subtotal of the cart, before tax and delivery. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list Samsung cart items on samsung.com. List the items in the Samsung US cart, with quantity and price in US dollars of each line, and the subtotal.
 
 - Site: samsung.com
 - Address: `reduck/samsung.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before checkout. The subtotal is before tax and delivery. It reads the guest cart of this browser. An empty cart gives an empty list. No account is needed.
 
 ## Run it
 

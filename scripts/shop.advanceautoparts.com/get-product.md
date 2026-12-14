@@ -1,11 +1,15 @@
 # Get Advance Auto Parts product
 
-Automatically get Advance Auto Parts product on shop.advanceautoparts.com. Get one Advance Auto Parts product (shop.advanceautoparts.com) by its product id or product link: name, brand, part number, category path, description, warranty, specifications, images, rating, review count, recommendation percent, price, regular price, list price and sale state in US dollars, the stock status and quantity at the store the site picks for a new visitor, and whether it ships to home or can be picked up in store. The price and stock fields are null when the page did not load them. An unknown product id is refused with an error.
+Automatically get Advance Auto Parts product on shop.advanceautoparts.com. Get the details, price and stock of one Advance Auto Parts product.
 
 - Site: shop.advanceautoparts.com
 - Address: `reduck/shop.advanceautoparts.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a car part before you buy it. Give it the product id or link. You get the part number, specifications, warranty, rating, price in US dollars, the stock at the store the site picks for a new visitor, and the delivery and pickup options. The price and stock are empty when the page did not load them. No account is needed.
 
 ## Run it
 

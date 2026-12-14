@@ -1,11 +1,15 @@
 # Get Reddit subreddit threads
 
-Automatically get Reddit subreddit threads on reddit.com. List a subreddit's threads by Reddit's native sort (best/hot/new/top/rising). "new" is chronological (filter with `since`); "top" takes a `time` window (hour…all); others paginate by `limit`. Returns url, title, author, score, num_comments, created, post_type, and body — the post's full text (never truncated; null for link/image posts). `limit` is a maximum, not a guarantee: fewer matching threads returns what exists.
+Automatically get Reddit subreddit threads on reddit.com. List the posts of a subreddit, sorted as on Reddit (hot, new, top and more), with the full text of each post.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/get_subreddit_threads`
-- Updated: 2026-11-19 (v36)
+- Updated: 2026-12-04 (v39)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow a subreddit: get the newest posts since a date, or the top posts of the week or the month. Each post comes with its score, its number of comments and its full text. No Reddit account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/get_subreddit_threa
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/get_subreddit_threads

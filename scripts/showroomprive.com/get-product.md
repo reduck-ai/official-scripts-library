@@ -1,11 +1,15 @@
 # Get Showroomprivé product
 
-Automatically get Showroomprivé product on showroomprive.com. Read one showroomprive.com product of an open sale by its link or id, with every size, its price and stock.
+Automatically get Showroomprivé product on showroomprive.com. Get one Showroomprivé product of an open sale, with every size, its price and its stock.
 
 - Site: showroomprive.com
 - Address: `reduck/showroomprive.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and the stock left for a product of a flash sale on showroomprive.com. Give it the product link or id. It works only for products of a sale that is open.
 
 ## Run it
 
@@ -29,11 +33,11 @@ npx @reduck-ai/cli@latest run --script reduck/showroomprive.com/get-product
 - `price` (number | null, optional)
 - `sizes` (array, optional)
 - `colors` (array, optional)
+- `images` (array, optional)
 - `seller` (string | null, optional)
 - `category` (string | null, optional)
 - `currency` (string, optional)
 - `in_stock` (boolean, optional)
-- `image_urls` (array, optional)
 - `list_price` (number | null, optional)
 - `discount_percent` (number | null, optional)
 
@@ -57,7 +61,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, sale, brand, price, sizes, colors, seller, category, currency, in_stock, image_urls, list_price, discount_percent.
+It returns id, url, name, sale, brand, price, sizes, colors, images, seller, category, currency, in_stock, list_price, discount_percent.
 
 ### Do I need to be logged in to showroomprive.com?
 

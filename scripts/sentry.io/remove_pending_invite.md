@@ -1,11 +1,15 @@
 # Cancel a pending Sentry invitation
 
-Automatically cancel a pending Sentry invitation on sentry.io. Cancels the pending invitation of one email in a Sentry organization. Only invitations that have not been accepted yet can be cancelled: an active member is never removed. Fails with a clear message when no pending invitation exists for that email.
+Automatically cancel a pending Sentry invitation on sentry.io. Cancel the pending invitation of one email in a Sentry organization.
 
 - Site: sentry.io
 - Address: `reduck/sentry.io/remove_pending_invite`
-- Updated: 2026-11-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up invitations that were never accepted. It cancels the invitation as you. It never removes an active member, and it fails with a clear message when no pending invitation exists for that email. It needs a browser signed in to Sentry.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns email, cancelled.
 
 ### Do I need to be logged in to sentry.io?
 
-Yes. It acts as you on sentry.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the sentry.io cookies saved by the Reduck extension.
+Yes. It acts as you on sentry.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for sentry.io.
 
 ### Does it change anything on sentry.io, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/sentry.io/remove_pending_invit
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/sentry.io/remove_pending_invite

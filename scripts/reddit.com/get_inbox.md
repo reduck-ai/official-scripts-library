@@ -1,11 +1,15 @@
 # Get Reddit chat inbox
 
-Automatically get Reddit chat inbox on reddit.com. List the conversations in your Reddit chat inbox (DMs), newest activity first: room id + url, name, chat type, your membership (invite = a chat request you have not accepted), unread count, the other members, and the last message with its direction and real timestamp. Returns the whole inbox, not only what's currently visible on screen. Threads are a separate surface and are not listed. Runs only via the browser extension, not the hosted cloud browser.
+Automatically get Reddit chat inbox on reddit.com. List the conversations of your Reddit chat inbox, newest activity first, with the last message of each.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/get_inbox`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see who wrote to you and what is unread. For each chat you get its link, name, type, unread count, other members and the last message with its time. Chat requests you have not accepted are marked as invites. It works only on your own browser through the Reduck extension. It needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns me, count, conversations.
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/get_inbox, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/get_inbox

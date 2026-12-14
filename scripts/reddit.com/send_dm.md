@@ -1,11 +1,15 @@
 # Send Reddit DM
 
-Automatically send Reddit DM on reddit.com. Send a Reddit direct message to a user. Returns sent and recipient. A subject is required by Reddit but won't appear in the conversation. Fails for recipients who don't accept DMs. Runs only via the browser extension, not the hosted cloud browser.
+Automatically send Reddit DM on reddit.com. Send a Reddit direct message to a user.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/send_dm`
-- Updated: 2026-11-27 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the user, a subject and your message. Reddit asks for a subject, but it does not show in the conversation. You get back whether the message was sent. It fails if the user does not accept direct messages. It sends the message as you. It runs only on your own browser, through the Reduck extension. It needs a browser signed in to Reddit.
 
 ## Run it
 

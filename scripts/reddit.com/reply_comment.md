@@ -1,11 +1,15 @@
 # Reply to Reddit comment
 
-Automatically reply to Reddit comment on reddit.com. Reply to a Reddit comment at any nesting depth, by its permalink. Returns the new reply's id, permalink, author and depth. Posts a real, public reply under the logged-in account. Runs only via the browser extension, not the hosted cloud browser.
+Automatically reply to Reddit comment on reddit.com. Reply to a Reddit comment from its link, and get the link of your new reply.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/reply_comment`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to answer a comment at any depth in a thread. You get the new reply's id, link, author and depth. It posts a real, public reply as you. It runs only on your own browser, through the Reduck extension, and it needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns depth, author, parentId, commentId, permalink, account_used, already_
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/reply_comment, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/reply_comment

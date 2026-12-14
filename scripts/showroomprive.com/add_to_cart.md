@@ -1,11 +1,15 @@
 # Add to Showroomprivé cart
 
-Automatically add to Showroomprivé cart on showroomprive.com. Add one size of a showroomprive.com product to the signed-in member's basket.
+Automatically add to Showroomprivé cart on showroomprive.com. Add one size of a Showroomprivé product to your basket.
 
 - Site: showroomprive.com
 - Address: `reduck/showroomprive.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to put the size you want in your basket before you buy. It adds the product as you, to the basket of your member account. It needs a browser signed in to Showroomprivé.
 
 ## Run it
 

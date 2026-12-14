@@ -1,11 +1,15 @@
 # Get Reddit user comments
 
-Automatically get Reddit user comments on reddit.com. Fetch a Reddit user's recent comments from their profile Comments tab (with or without u/ prefix), one page at a time, newest first. Returns subreddit, post title/url, comment body/permalink, score, timestamp, and stickied flag. A profile with no comments returns an empty list; an unknown user fails. Pass the returned nextCursor as cursor to read the next page; it is null on the last page.
+Automatically get Reddit user comments on reddit.com. Get a Reddit user's latest comments, with the subreddit, the post, the score and the date.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/get_user_comments`
-- Updated: 2026-11-17 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a username. Use it to see what a person talks about on Reddit before you reach out, or to follow an expert. Comments come newest first, one page at a time. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/get_user_comments, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/get_user_comments

@@ -1,11 +1,15 @@
 # Save Reddit post
 
-Automatically save Reddit post on reddit.com. Save a Reddit post to your saved list by its URL. If it's already saved, nothing changes and changed is returned as false. Saving is private (visible only in your own saved list). Runs only via the browser extension, not the hosted cloud browser.
+Automatically save Reddit post on reddit.com. Save a Reddit post to your saved list from its link.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/save_post`
-- Updated: 2026-11-19 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+It saves the post as you. Your saved list is private. If the post is already saved, nothing changes and the result says so. It works only in your own browser, through the Reduck extension, and needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns saved, postId, changed.
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/save_post, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/save_post

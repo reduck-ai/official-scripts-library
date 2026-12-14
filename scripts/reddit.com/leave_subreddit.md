@@ -1,11 +1,15 @@
 # Leave subreddit
 
-Automatically leave subreddit on reddit.com. Leave (unsubscribe from) a subreddit by name. If you're not a member, nothing changes and changed is returned as false. Runs only via the browser extension, not the hosted cloud browser.
+Automatically leave subreddit on reddit.com. Leave a subreddit by its name and see if anything changed.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/leave_subreddit`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up the list of subreddits you follow. It unsubscribes you as your account. If you are not a member, nothing changes and the answer says so. It runs only on your own browser, through the Reduck extension, and it needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns joined, changed, subreddit.
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/leave_subreddit, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/leave_subreddit

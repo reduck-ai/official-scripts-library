@@ -1,11 +1,15 @@
 # List Google Search Console properties
 
-Automatically list Google Search Console properties on search.google.com. Lists every Google Search Console property the signed-in Google account can open, both website (URL prefix) and Domain properties, with the account they were read from. Returns an empty list for an account with no properties. Pass a property's siteUrl to the other Search Console scripts. A signed-out browser fails with a signed-out error asking to sign in to Google.
+Automatically list Google Search Console properties on search.google.com. List every Google Search Console property your Google account can open.
 
 - Site: search.google.com
 - Address: `reduck/search.google.com/list_properties`
-- Updated: 2026-10-29 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it first, to get the site address that the other Search Console scripts take. You get both website and domain properties, with the account they come from. An account with no properties gives an empty list. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns account, properties.
 
 ### Do I need to be logged in to search.google.com?
 
-Yes. It acts as you on search.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the search.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on search.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for search.google.com.
 
 ### Does it change anything on search.google.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/search.google.com/list_propert
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/search.google.com/list_properties

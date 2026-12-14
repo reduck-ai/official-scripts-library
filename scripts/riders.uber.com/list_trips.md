@@ -1,11 +1,15 @@
 # List Uber trips
 
-Automatically list Uber trips on riders.uber.com. List the signed-in rider's past Uber trips (riders.uber.com/trips), newest first, one page at a time as Uber pages them. Returns per trip: tripId (uuid), title (destination address), when (e.g. "Mar 3 • 8:15 PM"), amount (e.g. "€14.50"), url. Pass the returned nextCursor as cursor to get the next, older page; nextCursor is null and complete is true on the last page. A rider with no trips gets an empty list. tripId is the join key for riders.uber.com/download_invoice.
+Automatically list Uber trips on riders.uber.com. Get your past Uber trips, newest first, with destination, date and amount.
 
 - Site: riders.uber.com
 - Address: `reduck/riders.uber.com/list_trips`
-- Updated: 2026-11-19 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your rides, for example for expenses. You get one page at a time, with each trip's id, destination, date, amount and link. Give a trip id to the download_invoice script to get its invoice. A rider with no trips gets an empty list. It needs a browser signed in to Uber.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns total, trips, complete, nextCursor.
 
 ### Do I need to be logged in to riders.uber.com?
 
-Yes. It acts as you on riders.uber.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the riders.uber.com cookies saved by the Reduck extension.
+Yes. It acts as you on riders.uber.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for riders.uber.com.
 
 ### Does it change anything on riders.uber.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/riders.uber.com/list_trips, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/riders.uber.com/list_trips

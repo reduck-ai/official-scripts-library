@@ -1,11 +1,15 @@
 # Get Rossmann product
 
-Automatically get Rossmann product on rossmann.de. Read one product of the Rossmann Germany online shop (rossmann.de) from its barcode number or product page link: Rossmann article number, name, brand, pack size, price, struck-through earlier price and base price in euros, promotion label, badges, online stock status and quantity, delivery window, sales channel, order quantity limits, rating, review count, categories, images, the text sections of the page (description, use, ingredients and more) and the variants of the product. A barcode number or link that Rossmann does not know fails with a message that says so.
+Automatically get Rossmann product on rossmann.de. Get a Rossmann Germany product's price, stock and details from its barcode or link.
 
 - Site: rossmann.de
 - Address: `reduck/rossmann.de/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a drugstore product on rossmann.de. You get the name, brand, pack size, price and earlier price in euros, promotion, online stock, delivery window, rating, images, the text sections of the page such as ingredients, and the variants. A barcode or link that Rossmann does not know fails with a message. No account is needed.
 
 ## Run it
 
@@ -21,7 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/rossmann.de/get-product
 
 ## Output
 
-- `link` (string, required)
+- `url` (string, required)
 - `name` (string | null, required)
 - `size` (string | null, required): Pack size as the site shows it, for example 400 ml.
 - `brand` (string | null, required)
@@ -71,7 +75,7 @@ Required: product.
 
 ### What does it return?
 
-It returns link, name, size, brand, price, images, labels, rating, details, currency, variants, listPrice, productId, unitPrice, categories, deliveryTo, reviewCount, availability, deliveryFrom, salesChannel, articleNumber, stockQuantity, storeDelivery, unitPriceBase, promotionLabel, maxOrderQuantity, minOrderQuantity, outOfStockMessage, listPriceIsRecommendedRetailPrice.
+It returns url, name, size, brand, price, images, labels, rating, details, currency, variants, listPrice, productId, unitPrice, categories, deliveryTo, reviewCount, availability, deliveryFrom, salesChannel, articleNumber, stockQuantity, storeDelivery, unitPriceBase, promotionLabel, maxOrderQuantity, minOrderQuantity, outOfStockMessage, listPriceIsRecommendedRetailPrice.
 
 ### Do I need to be logged in to rossmann.de?
 

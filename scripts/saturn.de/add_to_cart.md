@@ -1,11 +1,15 @@
 # Add a product to the SATURN cart
 
-Automatically add a product to the SATURN cart on saturn.de. Add a product to the guest shopping cart of this browser on SATURN Germany (saturn.de, the German store), by product id or product link, with a quantity from 1 to 10. Without offer_id it adds the offer the product page features (SATURN's own, or the featured Marketplace seller). With offer_id it adds that Marketplace seller's offer, picked in the product page's list of other offers: take product_id and offer_id from Get SATURN product offers. Returns the cart after the add (number of articles, total and currency, every line with its seller) and the product, offer and quantity that were added. A product the shop does not sell online, an offer that the product does not list, or a link that is not a product page fails with an error that says so. No sign-in needed; nothing is ordered or paid.
+Automatically add a product to the SATURN cart on saturn.de. Add a product to your SATURN Germany cart, from SATURN or from a Marketplace seller, and get the cart back.
 
 - Site: saturn.de
 - Address: `reduck/saturn.de/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or link and a quantity from 1 to 10. You can also choose a Marketplace seller's offer. It adds the product to the guest cart of the browser and returns the cart with its total and every line. Nothing is ordered or paid. No account is needed.
 
 ## Run it
 

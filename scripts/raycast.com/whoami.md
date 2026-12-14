@@ -1,11 +1,15 @@
 # Raycast whoami (signed-in account)
 
-Report which Raycast account this browser is signed in as: the user id, username, name, email and whether it has Pro features. When the browser is signed out, the run fails with a signed-out error asking you to sign in to raycast.com.
+Check which Raycast account this browser is signed in to, and whether it has Pro features.
 
 - Site: raycast.com
 - Address: `reduck/raycast.com/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Raycast scripts. You get the user id, username, name and email. If the browser is signed out, the run fails and asks you to sign in to raycast.com.
 
 ## Run it
 
@@ -46,7 +50,7 @@ It returns name, email, handle, hasPro, userId, evidence, loggedIn, username.
 
 ### Do I need to be logged in to raycast.com?
 
-Yes. It acts as you on raycast.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the raycast.com cookies saved by the Reduck extension.
+Yes. It acts as you on raycast.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for raycast.com.
 
 ### Does it change anything on raycast.com, or only read data?
 
@@ -58,6 +62,6 @@ Ask an AI agent connected to Reduck to run reduck/raycast.com/whoami, or run it 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/raycast.com/whoami

@@ -1,11 +1,15 @@
 # Request indexing of a URL in Google Search Console
 
-Automatically request indexing of a URL in Google Search Console on search.google.com. Ask Google to crawl and index one page of a Search Console property, as URL Inspection's Request indexing does, and return Google's answer. Google first tests the page live: when the test finds an issue (for example the page answers 404), the request is rejected and `liveCoverageState` says why; otherwise Google adds the URL to its priority crawl queue. Accepted means queued, not indexed: check later with search.google.com/inspect_url. Takes 20 seconds to about 3 minutes. Google takes a limited number of requests a day per property; past it, the script fails with a message that says so. Takes the property as search.google.com/list_properties returns it, and the Google account to act as, by its number from mail.google.com/list_accounts. A URL outside the property, or an account that cannot open it, fails with a message that says so.
+Automatically request indexing of a URL in Google Search Console on search.google.com. Ask Google to crawl and index one page of your Search Console property, and get Google's answer.
 
 - Site: search.google.com
 - Address: `reduck/search.google.com/submit_url`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It does the same as Request indexing in URL Inspection. Google first tests the page live and rejects the request if it finds an issue, such as a 404. An accepted request means the page is in the crawl queue, not that it is indexed. Google allows a limited number of requests a day for each property. It sends the request as you. It needs a browser signed in to a Google account that can open the property.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns url, siteUrl, accepted, requestedUrl, liveCoverageState.
 
 ### Do I need to be logged in to search.google.com?
 
-Yes. It acts as you on search.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the search.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on search.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for search.google.com.
 
 ### Does it change anything on search.google.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/search.google.com/submit_url, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/search.google.com/submit_url

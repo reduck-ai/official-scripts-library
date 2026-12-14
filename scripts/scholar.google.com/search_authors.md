@@ -1,11 +1,15 @@
 # Google Scholar unofficial API: search authors
 
-Automatically search authors on scholar.google.com. Search Google Scholar's author (Profiles) directory by name/keywords. Returns each matching author's id, name, affiliation, verified-email domain, interest tags, and total cited-by count, plus a cursor for the next page.
+Automatically search authors on scholar.google.com. Search Google Scholar author profiles by name or keywords, with each author's affiliation, interests and citation count.
 
 - Site: scholar.google.com
 - Address: `reduck/scholar.google.com/search_authors`
-- Updated: 2026-11-03 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find researchers in a field. For each author you get the name, affiliation, verified email domain, interest tags and total citations. A cursor lets you get the next page. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns authors, nextCursor.
 
 ### Do I need to be logged in to scholar.google.com?
 
-Yes. It acts as you on scholar.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the scholar.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on scholar.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for scholar.google.com.
 
 ### Does it change anything on scholar.google.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/scholar.google.com/search_auth
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/scholar.google.com/search_authors

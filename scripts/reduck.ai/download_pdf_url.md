@@ -1,11 +1,15 @@
 # Download PDF from a direct URL
 
-Automatically download PDF from a direct URL on reduck.ai. Download a PDF from a direct, public link (for example an invoice PDF link that a list_invoices script returns) and return the saved file name with its path on your computer, or a download link when it runs on a managed browser. Links that only work in a signed-in vendor session need that vendor's own download script. A link that opens in the browser instead of downloading, on a site with no page of its own to fetch it from, fails with an error that says so.
+Automatically download PDF from a direct URL on reduck.ai. Download a PDF from a direct public link and get the saved file.
 
 - Site: reduck.ai
 - Address: `reduck/reduck.ai/download_pdf_url`
-- Updated: 2026-11-20 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to save an invoice or another PDF that a list script returns as a link. You get the file name and its path on your computer, or a download link on a managed browser. Links that work only in a signed-in session need the download script of that site. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/reduck.ai/download_pdf_url, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reduck.ai/download_pdf_url

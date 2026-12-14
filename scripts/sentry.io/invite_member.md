@@ -1,11 +1,15 @@
 # Invite a member to a Sentry organization
 
-Automatically invite a member to a Sentry organization on sentry.io. Invites one person by email to a Sentry organization with a given role, optionally adding them to teams. Returns the pending member that Sentry created. Fails with a clear message when the signed-in account may not invite members or the email is already a member.
+Automatically invite a member to a Sentry organization on sentry.io. Invite a person by email to a Sentry organization, with a role and teams.
 
 - Site: sentry.io
 - Address: `reduck/sentry.io/invite_member`
-- Updated: 2026-11-23 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to add a new teammate to Sentry. It sends the invitation as you and returns the pending member. If your account cannot invite members, or the email is already a member, the run fails with a clear message. It needs a browser signed in to Sentry.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns id, role, email, expired, pending.
 
 ### Do I need to be logged in to sentry.io?
 
-Yes. It acts as you on sentry.io: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the sentry.io cookies saved by the Reduck extension.
+Yes. It acts as you on sentry.io: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for sentry.io.
 
 ### Does it change anything on sentry.io, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/sentry.io/invite_member, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/sentry.io/invite_member

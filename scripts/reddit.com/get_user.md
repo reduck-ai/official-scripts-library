@@ -1,11 +1,15 @@
 # Get Reddit user profile
 
-Automatically get Reddit user profile on reddit.com. Fetch a Reddit user's profile by their username (with or without the u/ prefix). Returns username, display_name, description, karma, contributions, reddit_age, and one page of recent posts and comments (type, title, text, subreddit, score, created, url). Recent activity is empty when the account hides it or has none. Pass the returned nextCursor as cursor to read the next page of recent activity; it is null on the last page.
+Automatically get Reddit user profile on reddit.com. Get a Reddit user's profile: description, karma, account age and recent posts and comments.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/get_user`
-- Updated: 2026-11-19 (v16)
+- Updated: 2026-12-10 (v18)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a username. Use it to see who a person is on Reddit before you reach out. Recent activity is empty when the account hides it. No account is needed.
 
 ## Run it
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/get_user, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/get_user

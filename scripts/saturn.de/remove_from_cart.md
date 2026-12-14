@@ -1,11 +1,15 @@
 # Remove a product from the SATURN cart
 
-Automatically remove a product from the SATURN cart on saturn.de. Remove one line from the guest shopping cart of this browser on SATURN Germany (saturn.de, the German store), by product id or product link, whatever its quantity. When the cart holds the product from more than one seller, pass offer_id (the offerId of List SATURN cart items) to say which line; offer_id "saturn" picks the line SATURN sells. Returns the cart after the removal (number of articles, total and currency, every line) and removed true; a product that is not in the cart leaves the cart as it is and returns removed false. Other lines are never touched. No sign-in needed.
+Automatically remove a product from the SATURN cart on saturn.de. Remove one product line from the SATURN Germany cart and get the cart back.
 
 - Site: saturn.de
 - Address: `reduck/saturn.de/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a saturn.de cart before checkout. Give the product id or link, and an offer id when several sellers sell the product. Other lines are never touched. A product that is not in the cart changes nothing. It works on the guest cart of the browser. No account is needed.
 
 ## Run it
 

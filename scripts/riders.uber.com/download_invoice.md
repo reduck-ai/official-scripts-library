@@ -1,11 +1,15 @@
 # Download Uber trip invoice PDF
 
-Automatically download Uber trip invoice PDF on riders.uber.com. Download one Uber trip's invoice PDF (trip page > Download Invoice) by tripId (uuid from riders.uber.com/list_trips). Returns the file's filename and the path where the browser saved it (or a url to it on a managed browser), so you can read or move the PDF directly. Trips without an invoice (e.g. canceled €0.00 rides) have no Download Invoice affordance and fail loudly.
+Automatically download Uber trip invoice PDF on riders.uber.com. Download the invoice PDF of one Uber trip.
 
 - Site: riders.uber.com
 - Address: `reduck/riders.uber.com/download_invoice`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the trip id from the list_trips script. It saves the PDF and gives you its file name and where it is, so you can read or move it. Some trips, such as canceled rides with no charge, have no invoice, and the run fails. It needs a browser signed in to Uber.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns url, path, filename.
 
 ### Do I need to be logged in to riders.uber.com?
 
-Yes. It acts as you on riders.uber.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the riders.uber.com cookies saved by the Reduck extension.
+Yes. It acts as you on riders.uber.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for riders.uber.com.
 
 ### Does it change anything on riders.uber.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/riders.uber.com/download_invoi
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/riders.uber.com/download_invoice

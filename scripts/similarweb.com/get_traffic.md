@@ -1,11 +1,15 @@
 # Get Similarweb website traffic overview
 
-Automatically get Similarweb website traffic overview on similarweb.com. Fetch a website's traffic overview from Similarweb: global/country/category rank, bounce rate, pages per visit, avg visit duration, and company profile fields. No login required.
+Automatically get Similarweb website traffic overview on similarweb.com. Get a website's traffic overview from Similarweb: ranks, bounce rate, pages per visit and visit duration.
 
 - Site: similarweb.com
 - Address: `reduck/similarweb.com/get_traffic`
-- Updated: 2026-10-23 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to size up a competitor or a partner site. You get its global, country and category rank, bounce rate, pages per visit, average visit duration and company profile details. No account is needed.
 
 ## Run it
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/similarweb.com/get_traffic, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/similarweb.com/get_traffic

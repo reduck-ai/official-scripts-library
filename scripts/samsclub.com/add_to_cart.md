@@ -1,11 +1,15 @@
 # Add a product to the Sam's Club cart
 
-Automatically add a product to the Sam's Club cart on samsclub.com. Add a Sam's Club (samsclub.com, US) product to the cart of this browser, by its item id or product link, with a quantity, and return the whole cart afterwards: each line with its line id, product id (the item id), offer id, name, seller, quantity, unit price and line price in US dollars, plus the item count and the subtotal. A product that comes in options (size, color) is added by the item id of one combination, from the variants of Get a Sam's Club product. Works as a guest, with no account: lines already in the cart stay, and units of a product already in the cart are added to its line. Nothing is paid or ordered. An unknown item id, a link that is not a product page, a product Sam's Club does not sell online now, and a quantity above the limit of one order fail with an error that says so.
+Automatically add a product to the Sam's Club cart on samsclub.com. Add a Sam's Club product to the cart and get the whole cart back, with prices in US dollars.
 
 - Site: samsclub.com
 - Address: `reduck/samsclub.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the item id or link and a quantity. For a product with options, such as size or color, use the item id of one option from the Get a Sam's Club product script. Lines already in the cart stay. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

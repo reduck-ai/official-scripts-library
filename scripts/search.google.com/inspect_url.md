@@ -1,11 +1,15 @@
 # Inspect a URL in Google Search Console
 
-Run Google Search Console's URL Inspection for one page of a property and return what Google's index holds for it: whether the URL is on Google, its coverage state as Search Console names it (for example submitted_and_indexed, crawled_currently_not_indexed, url_unknown), when Google last crawled it, the sitemaps that list it, the pages that link to it, and the canonical the page declares. Lists are empty and the last crawl is null when Google has none. Takes the property as search.google.com/list_properties returns it, and the Google account to act as, by its number from mail.google.com/list_accounts. A URL outside the property, or an account that cannot open it, fails with a message that says so.
+Check if Google has indexed a page, when it last crawled it and which pages link to it, from Search Console.
 
 - Site: search.google.com
 - Address: `reduck/search.google.com/inspect_url`
-- Updated: 2026-10-29 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It runs Search Console's URL Inspection for one page of your site. Use it to find out why a page is not on Google, or to check a new page. It needs a browser signed in to a Google account that can open the Search Console property.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns url, siteUrl, verdict, sitemaps, lastCrawlAt, coverageState, userCano
 
 ### Do I need to be logged in to search.google.com?
 
-Yes. It acts as you on search.google.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the search.google.com cookies saved by the Reduck extension.
+Yes. It acts as you on search.google.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for search.google.com.
 
 ### Does it change anything on search.google.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/search.google.com/inspect_url,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/search.google.com/inspect_url

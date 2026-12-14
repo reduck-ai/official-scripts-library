@@ -1,11 +1,15 @@
 # Get Samsung product
 
-Automatically get Samsung product on samsung.com. Get a product of the Samsung US store (samsung.com/us) by its model code (SKU) or its product link. Returns the model asked for (name, family, category, link, sale and regular price in US dollars, stock status, rating, review count, images) and every configuration of its product family (color, storage, size, carrier...), each with its own model code to pass to Add a product to the Samsung cart, its options, price, stock status and link. A link to a product family page with no model code in it, a link that is not a Samsung US product link, and a model code Samsung US does not sell fail with an error that says so.
+Automatically get Samsung product on samsung.com. Get a Samsung store product of the US, France or Germany: price, stock, features and every configuration.
 
 - Site: samsung.com
 - Address: `reduck/samsung.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and stock of one model. Give the model code or the product link. Each configuration (color, storage, size) has its own model code, price and stock. The European stores also give the energy label and the repairability and durability indexes. No account is needed.
 
 ## Run it
 
@@ -17,37 +21,44 @@ npx @reduck-ai/cli@latest run --script reduck/samsung.com/get-product
 
 ## Input
 
-- `url` (string, optional): Samsung US product link that ends with the model code, for example https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/galaxy-s26-ultra-256gb-unlocked-sku-sm-s948uzvaxaa. Used when no product_id is given.
+- `url` (string, optional): Samsung product link that ends with the model code, for example https://www.samsung.com/fr/audio-sound/galaxy-buds/galaxy-buds4-pro-black-sm-r640nzkaxef/. Used when no product_id is given; it is read in the store it belongs to.
+- `country` (string, optional): The Samsung store to read a product_id in: us (US dollars), fr or de (euros). A url is read in its own store.
 - `product_id` (string, optional): Samsung model code (SKU), for example SM-S948UZVAXAA, as productId of Search Samsung products.
 
 ## Output
 
 - `url` (string | null, required)
 - `name` (string, required)
+- `country` (string, required): The store read: us, fr or de.
 - `variants` (array, required)
 - `productId` (string, required): Model code (SKU) of the product.
 - `badge` (string | null, optional)
-- `price` (number | null, optional): Sale price in US dollars.
+- `price` (number | null, optional): Sale price in currency.
 - `images` (array, optional)
 - `rating` (number | null, optional)
+- `saving` (number | null, optional): Amount saved on the regular price, as the store shows it, in currency; null when there is no saving.
 - `offerId` (string | null, optional): Shop SKU that the cart takes for this model.
 - `options` (array, optional): Option types of the family and their values.
 - `category` (string | null, optional)
-- `currency` (string | null, optional)
+- `currency` (string | null, optional): ISO 4217 code, for example USD or EUR.
 - `familyId` (string | null, optional)
 - `selected` (array, optional)
 - `buyButton` (string | null, optional): The action the product page offers, as the site names it (for example inStock or learnMore).
 - `modelName` (string | null, optional)
 - `familyName` (string | null, optional)
-- `reviewCount` (integer | null, optional)
+- `energyLabel` (object | null, optional): The EU energy label the store shows; null when it shows none.
+- `keyFeatures` (array, optional): The product's key features as the store lists them.
+- `reviewCount` (integer | null, optional): Number of customer reviews; Get Samsung product reviews reads them.
 - `stockStatus` (string | null, optional)
-- `regularPrice` (number | null, optional): Price before discount in US dollars.
+- `regularPrice` (number | null, optional): Price before discount in currency.
+- `durabilityIndex` (number | null, optional): The French durability index out of 10; null when the store shows none.
+- `repairabilityIndex` (object | null, optional): The French repairability index; null when the store shows none.
 
 ## FAQ
 
 ### What does "Get Samsung product" do?
 
-Get a product of the Samsung US store (samsung.com/us) by its model code (SKU) or its product link. Returns the model asked for (name, family, category, link, sale and regular price in US dollars, stock status, rating, review count, images) and every configuration of its product family (color, storage, size, carrier...), each with its own model code to pass to Add a product to the Samsung cart, its options, price, stock status and link. A link to a product family page with no model code in it, a link that is not a Samsung US product link, and a model code Samsung US does not sell fail with an error that says so.
+Get a product of the Samsung store of the US, France or Germany by its model code (SKU) or its product link (read in the store it belongs to). Returns the model asked for (name, family, category, link, sale and regular price, saving and currency, stock status, badge, rating, review count, key features, images) with the energy label and its product fiche, and the repairability and durability indexes the European stores show, and every configuration of its product family (color, storage, size, carrier...), each with its own model code to pass to Add a product to the Samsung cart, its options, price, stock status and link. A link to a product family page with no model code in it, a link to another store, and a model code the store does not sell fail with an error that says so.
 
 ### How do I automatically get Samsung product on samsung.com?
 
@@ -59,11 +70,11 @@ You do not need one. "Get Samsung product" drives the real samsung.com pages in 
 
 ### What information do I need to provide?
 
-Optional: url, product_id.
+Optional: url, country, product_id.
 
 ### What does it return?
 
-It returns url, name, badge, price, images, rating, offerId, options, category, currency, familyId, selected, variants, buyButton, modelName, productId, familyName, reviewCount, stockStatus, regularPrice.
+It returns url, name, badge, price, images, rating, saving, country, offerId, options, category, currency, familyId, selected, variants, buyButton, modelName, productId, familyName, energyLabel, keyFeatures, reviewCount, stockStatus, regularPrice, durabilityIndex, repairabilityIndex.
 
 ### Do I need to be logged in to samsung.com?
 

@@ -1,11 +1,15 @@
 # List Sam's Club cart items
 
-Automatically list Sam's Club cart items on samsclub.com. List the items in the Sam's Club (samsclub.com, US) cart of this browser, as the site holds it: for each line its line id, product id (the item id), offer id, name, seller (Sam's Club or the marketplace seller), quantity, unit price and line price in US dollars, plus the number of items and the subtotal of the cart, before shipping and tax. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list, a zero count and a zero total. Saved-for-later items are not included.
+Automatically list Sam's Club cart items on samsclub.com. List the items in the Sam's Club cart of this browser, with prices in US dollars and the subtotal.
 
 - Site: samsclub.com
 - Address: `reduck/samsclub.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a cart before you change it or check out. Each line has its name, seller, quantity, unit price and line price. The subtotal is before shipping and tax. Saved-for-later items are not included. No account is needed.
 
 ## Run it
 

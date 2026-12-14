@@ -1,11 +1,15 @@
 # Search Sephora France products
 
-Automatically search Sephora France products on sephora.fr. Search sephora.fr by keyword, one results page at a time: each product's sku, link, name, brand, price in euros, stock state, rating, review count and image, and whether more pages follow.
+Automatically search Sephora France products on sephora.fr. Search Sephora France and get products with their price in euros, stock, rating and image.
 
 - Site: sephora.fr
 - Address: `reduck/sephora.fr/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find beauty products on sephora.fr and compare prices. You get each product's reference, link, name, brand, price, stock state, rating, reviews count and image, one results page at a time, and whether more pages follow. No account is needed.
 
 ## Run it
 

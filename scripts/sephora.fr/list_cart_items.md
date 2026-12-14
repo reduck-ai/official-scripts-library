@@ -1,11 +1,15 @@
 # List Sephora France cart items
 
-Automatically list Sephora France cart items on sephora.fr. Read this browser's sephora.fr basket: each line's id, product, sku, brand, shade or size, quantity, unit and line price in euros, and the review_hash that Remove from Sephora France cart needs, plus the item count and total.
+Automatically list Sephora France cart items on sephora.fr. List the items in your Sephora France basket, with brand, shade or size and prices in euros.
 
 - Site: sephora.fr
 - Address: `reduck/sephora.fr/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the basket before you buy, or before you remove an item. You get each line with its product, brand, shade or size, quantity and prices, plus the item count and the total. Each line also has the value that the Remove from Sephora France cart script needs. No account is needed.
 
 ## Run it
 

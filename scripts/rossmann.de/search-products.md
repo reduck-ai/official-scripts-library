@@ -1,11 +1,15 @@
 # Search Rossmann products
 
-Automatically search Rossmann products on rossmann.de. Search the Rossmann Germany online shop (rossmann.de) by free text, one page of up to 24 products at a time, in the site's sort order (relevance, price up or down, newest, rating), with the site's filters (brand, category and more, from facets of an earlier search). For each product: barcode number (the product id), Rossmann article number, name, brand, link, pack size, price and struck-through earlier price in euros, base price text, badges, sponsored flag, online stock status, sales channel, rating, review count and image. Also gives the total number of results, the page count and the filters the site offers. A query that names a category opens that category, and the result says which. A query with no exact match returns the site's nearest matches.
+Automatically search Rossmann products on rossmann.de. Search the Rossmann Germany online shop and get up to 24 products per page with prices, ratings and stock.
 
 - Site: rossmann.de
 - Address: `reduck/rossmann.de/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare drugstore products or find a brand. For each product you get its barcode, name, brand, pack size, price in euros, earlier price, rating and online stock. You can sort and use the site's filters. A query with no exact match returns the nearest matches. No account is needed.
 
 ## Run it
 
@@ -26,10 +30,10 @@ npx @reduck-ai/cli@latest run --script reduck/rossmann.de/search-products
 
 - `url` (string, required)
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `facets` (array, required)
 - `category` (string | null, required): The category page the site opened in place of a search, when the query names a category.
-- `products` (array, required)
 - `pageCount` (integer | null, required)
 - `hasNextPage` (boolean, required)
 - `totalResults` (integer | null, required)
@@ -54,7 +58,7 @@ Required: query. Optional: page, sort, filters.
 
 ### What does it return?
 
-It returns url, page, query, facets, category, products, pageCount, hasNextPage, totalResults.
+It returns url, page, items, query, facets, category, pageCount, hasNextPage, totalResults.
 
 ### Do I need to be logged in to rossmann.de?
 

@@ -1,11 +1,15 @@
 # Remove a product from the Samsung cart
 
-Automatically remove a product from the Samsung cart on samsung.com. Remove a product from the Samsung US store (samsung.com/us) cart of this browser by its product id (the model code, as returned by List Samsung cart items), whatever its quantity and on every line it sits on, and return what is left in the cart: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars, plus the item count and the subtotal. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove a product from the Samsung cart on samsung.com. Remove a product from your Samsung US cart, on every line, and get what is left in US dollars.
 
 - Site: samsung.com
 - Address: `reduck/samsung.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's model code from List Samsung cart items. It removes the product whatever its quantity. If the product is not in the cart, the cart does not change and the result says so. It removes the product from the cart of this browser. No account is needed.
 
 ## Run it
 

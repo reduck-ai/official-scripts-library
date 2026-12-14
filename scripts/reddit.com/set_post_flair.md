@@ -1,11 +1,15 @@
 # Set Reddit post flair
 
-Automatically set Reddit post flair on reddit.com. Set or remove the flair on your own Reddit post, by its URL. Picks a matching flair template from the subreddit's own list (filtered by name) and, if the template allows custom text, sets that text; passing an empty flairText removes any existing flair. Returns the flair actually applied, read back from the post. Fails loudly if the subreddit has flair disabled for posts, or if no template matches the requested name.
+Automatically set Reddit post flair on reddit.com. Set or remove the flair on one of your own Reddit posts, by the post's link.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/set_post_flair`
-- Updated: 2026-10-06 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post link and the flair name. It picks a matching flair from the subreddit's own list, sets custom text when the flair allows it, and returns the flair read back from the post. An empty flair text removes the flair. It fails if the subreddit has no post flair or no flair matches the name. It changes the post as you, and it needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns applied, postUrl, flairText, verifiedFlair.
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/set_post_flair, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/set_post_flair

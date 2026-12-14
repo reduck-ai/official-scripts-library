@@ -1,11 +1,15 @@
 # Capture a page as a PNG
 
-Automatically capture a page as a PNG on reddit.com. Screenshot any URL (not limited to Reddit) at a pinned viewport width and pixel density, and save it to the machine's Downloads folder as a real browser download. Runs signed in when the target host has a session, so Reddit captures have no cookie banner and no logged-out login panel. fullPage:true captures the whole scrollable page for assets that need scrolling; pass clipHeight to bound a very long page. Returns the filename, size in bytes, image width and height, and the page title. On reddit.com the browser must be signed in to Reddit: a signed-out capture fails with a sign-in error.
+Automatically capture a page as a PNG on reddit.com. Take a PNG screenshot of any web page and save it to your Downloads folder.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/capture_page_png`
-- Updated: 2026-11-29 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to capture a Reddit thread or any other page for a post, a report or an archive. You choose the viewport width and pixel density, and you can capture the full scrollable page. You get the file name, its size, the image width and height, and the page title. It is not limited to Reddit, but a Reddit capture needs a browser signed in to Reddit.
 
 ## Run it
 

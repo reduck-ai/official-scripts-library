@@ -1,11 +1,15 @@
 # Uber login (Google SSO)
 
-Log into Uber (riders.uber.com) with Continue with Google, handling the Google account chooser and consent screen, and land on your trips page. Returns straight away if you are already signed in, and reports the Uber account email and first name. Stops with a clear message if Uber asks for a phone number or SMS code instead of filling anything in. Optionally pass which Google account to use. Needs a browser already signed in to Google and a Google account that already has an Uber account.
+Sign in to Uber with your Google account and land on your trips page.
 
 - Site: riders.uber.com
 - Address: `reduck/riders.uber.com/login_with_google`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Uber scripts. It goes through the Google account chooser and consent screen, and reports the Uber account email and first name. If you are already signed in, it returns at once. If Uber asks for a phone number or SMS code, it stops and tells you. It needs a browser signed in to Google, with a Google account that already has an Uber account.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/riders.uber.com/login_with_goo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/riders.uber.com/login_with_google

@@ -1,11 +1,15 @@
 # Reddit login (emailed one-time link via Gmail)
 
-Sign in to Reddit without a password: requests Reddit's emailed one-time login link for the given address, opens it from that address's Gmail inbox in the same browser, and lands signed in. Returns straight away if already signed in, and reports the Reddit username. The Gmail account for that address must be signed in on this browser.
+Sign in to Reddit without a password, with the one-time link Reddit sends to your Gmail.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/login`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Reddit scripts. It asks Reddit for a login link for your email address, opens it from your Gmail inbox in the same browser, and reports your Reddit username. If you are already signed in, it returns at once. It needs a browser signed in to the Gmail account of that address.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns already, loggedIn, username.
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/login, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/login

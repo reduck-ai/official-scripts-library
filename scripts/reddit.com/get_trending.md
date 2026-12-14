@@ -1,11 +1,15 @@
 # Get trending Reddit posts
 
-Automatically get trending Reddit posts on reddit.com. List Reddit's trending threads from r/popular, one page at a time, with optional sort. Returns id, url, title, subreddit, author, score, comment count, date, post type and the post's text per thread. Each call returns one page as Reddit serves it (the first page can be short, a few threads) and a nextCursor: pass it as cursor, with the same sort, for the next page; it is null when the feed has no more.
+Automatically get trending Reddit posts on reddit.com. Get the trending threads of r/popular on Reddit, one page at a time.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/get_trending`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what is popular on Reddit now. For each thread you get the title, link, subreddit, author, score, comment count, date, post type and text. Use the cursor it returns to get the next page; the first page can be short. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/get_trending, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/get_trending

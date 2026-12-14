@@ -1,11 +1,15 @@
 # Get Sifted Article
 
-Automatically get Sifted Article on sifted.eu. Fetch the text and metadata of a single Sifted article by its URL. Pro-only articles return just the teaser paragraph, with isPaywalled set to true.
+Automatically get Sifted Article on sifted.eu. Get the text and details of one Sifted article from its link.
 
 - Site: sifted.eu
 - Address: `reduck/sifted.eu/get_article`
-- Updated: 2026-11-19 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read or summarize a Sifted article. For articles that only Pro members can read, you get only the first paragraph, and the answer says that the article is behind a paywall. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/sifted.eu/get_article, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/sifted.eu/get_article

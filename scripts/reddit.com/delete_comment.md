@@ -1,11 +1,15 @@
 # Delete Reddit comment
 
-Automatically delete Reddit comment on reddit.com. Delete your own Reddit comment (at any depth) by its permalink. Returns deleted and commentId. This is irreversible, only works on your own comments, and replies to it remain visible under [deleted]. Runs only via the browser extension, not the hosted cloud browser.
+Automatically delete Reddit comment on reddit.com. Delete one of your own Reddit comments by its link.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/delete_comment`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up your Reddit history. It deletes the comment as you, and this cannot be undone. It works only on your own comments, and replies to it stay visible. It runs only on your own browser, through the Reduck extension. It needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns deleted, commentId, account_used, already_present, verified_on_page.
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/delete_comment, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/delete_comment

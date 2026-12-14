@@ -4,7 +4,7 @@ Automatically get B&H product on bhphotovideo.com. Get one B&H Photo Video produ
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/get-product`
-- Updated: 2026-12-11 (v5)
+- Updated: 2026-12-13 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,29 +27,31 @@ npx @reduck-ai/cli@latest run --script reduck/bhphotovideo.com/get-product
 
 - `id` (string, required): B&H item id, for example 1948568-REG.
 - `url` (string, required)
-- `images` (array, required)
-- `seller` (string, required)
-- `variants` (array, required)
+- `name` (string | null, required)
 - `gtin` (string | null, optional)
-- `name` (string | null, optional)
 - `brand` (string | null, optional)
-- `price` (number | null, optional)
+- `price` (number | null, optional): The price to pay. Null when the page shows none, as for a price B&H gives only in the cart.
+- `images` (array, optional)
 - `rating` (number | null, optional)
-- `currency` (string | null, optional)
+- `seller` (string, optional)
+- `currency` (string | null, optional): The currency of price, as a code: USD. Null when price is null.
+- `delivery` (string | null, optional): The delivery line of the page, as B&H writes it, with its date, place and condition. Null when it shows none.
+- `variants` (array, optional)
 - `available` (boolean | null, optional)
 - `bh_number` (string | null, optional)
-- `condition` (string | null, optional)
+- `condition` (string | null, optional): The condition B&H gives a used, open box or refurbished item, for example 10 Good as new. Null for a new one.
 - `list_price` (number | null, optional): Price before discount, when the page shows one.
 - `mfr_number` (string | null, optional)
-- `availability` (string | null, optional): schema.org availability, for example InStock.
+- `availability` (string | null, optional): The stock line of the page, for example In Stock or Special Order, else its delivery line. Null when it shows neither.
 - `review_count` (integer | null, optional)
 - `stock_status` (string | null, optional)
+- `shipping_price` (number | null, optional): 0 when B&H delivers the item free with no condition. Null when the page gives no delivery price, or free delivery only from a minimum order.
 
 ## FAQ
 
 ### What does "Get B&H product" do?
 
-Read one B&H Photo Video product page from its B&H item id or link: name, price, availability, rating, brand, images and the options (capacity, color, kit) with their item ids. On a managed browser, set the country to US: B&H blocks the page from a datacenter address.
+Read one B&H Photo Video product page from its B&H item id or link: name, price, availability, condition, delivery, rating, brand, images and the options (capacity, color, kit) with their item ids. The price is null when B&H does not show it on the page.
 
 ### How do I automatically get B&H product on bhphotovideo.com?
 
@@ -65,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, images, rating, seller, currency, variants, available, bh_number, condition, list_price, mfr_number, availability, review_count, stock_status.
+It returns id, url, gtin, name, brand, price, images, rating, seller, currency, delivery, variants, available, bh_number, condition, list_price, mfr_number, availability, review_count, stock_status, shipping_price.
 
 ### Do I need to be logged in to bhphotovideo.com?
 

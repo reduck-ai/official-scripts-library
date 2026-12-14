@@ -1,11 +1,15 @@
 # Get Semrush Site Audit errors and warnings
 
-Automatically get Semrush Site Audit errors and warnings on semrush.com. List every error, warning and notice from the latest Semrush Site Audit of a project, with how many times each issue occurs. Pass a project id, or omit it to use your first Site Audit project.
+Automatically get Semrush Site Audit errors and warnings on semrush.com. List every error, warning and notice from your latest Semrush Site Audit, with how often each occurs.
 
 - Site: semrush.com
 - Address: `reduck/semrush.com/get_site_audit_issues`
-- Updated: 2026-10-29 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to plan SEO fixes from your audit results. Give it a project id, or leave it out to use your first Site Audit project. It reads the latest audit only. It needs a browser signed in to Semrush.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns domain, issues, status, totals, projectId, pagesLimit, lastAuditAt, p
 
 ### Do I need to be logged in to semrush.com?
 
-Yes. It acts as you on semrush.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the semrush.com cookies saved by the Reduck extension.
+Yes. It acts as you on semrush.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for semrush.com.
 
 ### Does it change anything on semrush.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/semrush.com/get_site_audit_iss
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/semrush.com/get_site_audit_issues

@@ -1,11 +1,15 @@
 # Add a product to the Rue du Commerce cart
 
-Automatically add a product to the Rue du Commerce cart on rueducommerce.fr. Adds a product to the guest cart of rueducommerce.fr from its product link, product id or offer id, with a quantity from 1 to 10, and returns the cart after the addition. No order is placed. A link that is not a product page, or a product the site cannot add, is refused with a clear message.
+Automatically add a product to the Rue du Commerce cart on rueducommerce.fr. Add a Rue du Commerce product to the cart and get the cart after the addition.
 
 - Site: rueducommerce.fr
 - Address: `reduck/rueducommerce.fr/add_to_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare a cart on rueducommerce.fr from a product link, product id or offer id, with a quantity from 1 to 10. It adds the product to the guest cart of the browser. No order is placed. A product the site cannot add is refused with a clear message. No account is needed.
 
 ## Run it
 

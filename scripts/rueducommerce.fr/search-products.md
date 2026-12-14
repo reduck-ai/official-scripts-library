@@ -1,11 +1,15 @@
 # Search Rue du Commerce products
 
-Automatically search Rue du Commerce products on rueducommerce.fr. Searches rueducommerce.fr for a free-text query and returns one page of results (up to 48 products) with price in euros, seller type, availability and the ids needed to read a product or add it to the cart. Returns an empty list when nothing matches. Use page to go further.
+Automatically search Rue du Commerce products on rueducommerce.fr. Search Rue du Commerce and get up to 48 products a page with price in euros, seller type and availability.
 
 - Site: rueducommerce.fr
 - Address: `reduck/rueducommerce.fr/search-products`
-- Updated: 2026-11-24 (v2)
+- Updated: 2026-12-05 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products on rueducommerce.fr. Each result gives the ids you need to read the product or add it to the cart. A search with no match gives an empty list. No account is needed.
 
 ## Run it
 
@@ -23,8 +27,9 @@ npx @reduck-ai/cli@latest run --script reduck/rueducommerce.fr/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
-- `products` (array, required)
+- `currency` (string, required): The currency of price, as a code: EUR.
 - `hasNextPage` (boolean, required)
 - `totalResults` (integer | null, optional)
 
@@ -48,7 +53,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, query, products, hasNextPage, totalResults.
+It returns page, items, query, currency, hasNextPage, totalResults.
 
 ### Do I need to be logged in to rueducommerce.fr?
 

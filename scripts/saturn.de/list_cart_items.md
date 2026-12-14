@@ -1,11 +1,15 @@
 # List SATURN cart items
 
-Automatically list SATURN cart items on saturn.de. Read the guest shopping cart of this browser on SATURN Germany (saturn.de, the German store): number of articles, total and currency, and every line with its line id, product id, Marketplace offer id, name, seller (SATURN or the Marketplace seller), quantity, unit price and line price in euros. An empty cart returns count 0 and no lines. No sign-in needed.
+Automatically list SATURN cart items on saturn.de. Read the guest shopping cart of this browser on SATURN Germany, with prices and the total.
 
 - Site: saturn.de
 - Address: `reduck/saturn.de/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before checkout. You get the number of articles, the total, and each line with its name, seller, quantity, unit price and line price in euros. The seller is SATURN or a Marketplace seller. An empty cart gives a count of 0. No account is needed.
 
 ## Run it
 

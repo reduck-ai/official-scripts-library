@@ -1,11 +1,15 @@
 # Search SeLoger listings
 
-Automatically search SeLoger listings on seloger.com. Search SeLoger listings by location and deal type (buy or rent), one results page at a time. Returns page, count, total, and listings, each with id, url, title, propertyType, price, pricePerSqm, surface, rooms, bedrooms, floor, location, postalCode, and agency. location is a 'city-dept' slug (e.g. paris-75, lyon-69). Some listings link to SeLoger's sister sites (new builds, offices, luxury homes). Pass a listing url to seloger get_listing for its details.
+Automatically search SeLoger listings on seloger.com. Search SeLoger property listings to buy or rent in a city, with price, surface, rooms and agency.
 
 - Site: seloger.com
 - Address: `reduck/seloger.com/search_listings`
-- Updated: 2026-10-28 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the property market in a city or to find a home. It returns one results page at a time, with the total count. Some listings link to SeLoger's sister sites, for example for new builds or offices. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/seloger.com/search_listings, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/seloger.com/search_listings

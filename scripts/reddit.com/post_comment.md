@@ -1,11 +1,15 @@
 # Post Reddit comment
 
-Automatically post Reddit comment on reddit.com. Post a top-level comment on a Reddit post by its URL. Returns the created comment's id, permalink, author, created timestamp and score. Posts a real comment under the logged-in account; this is a top-level comment on the post, not a reply to another comment. Runs only via the browser extension, not the hosted cloud browser.
+Automatically post Reddit comment on reddit.com. Post a comment on a Reddit post, from your account.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/post_comment`
-- Updated: 2026-11-17 (v19)
+- Updated: 2026-11-30 (v19)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's link and your text. It posts a top-level comment, not a reply to another comment, and returns its link. It runs only on your own browser, through the Reduck extension, signed in to Reddit.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns score, author, created, commentId, permalink, account_used, already_p
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/post_comment, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/post_comment

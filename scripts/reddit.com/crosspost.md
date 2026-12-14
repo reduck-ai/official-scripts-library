@@ -1,11 +1,15 @@
 # Crosspost a Reddit post
 
-Automatically crosspost a Reddit post on reddit.com. Crosspost (Reddit's "Repost") an existing post into another subreddit, keeping the link back to the original. Takes the source post URL and a target subreddit; optionally overrides the title (defaults to the source title). Returns the new crosspost's fullname (t3_), target subreddit and URL. This creates a real, public crosspost: many communities disable reposting, and the script fails loudly if the target does; some also require a flair that blocks the post. It needs a Reddit account already signed in in the browser, and runs only via the browser extension, not the hosted cloud browser.
+Automatically crosspost a Reddit post on reddit.com. Crosspost a Reddit post to another subreddit, with a link back to the original.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/crosspost`
-- Updated: 2026-10-22 (v12)
+- Updated: 2026-12-01 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post link and the target subreddit, and if you want, a new title. It makes a real public post as you and returns its link. Many communities do not allow crossposts, and some need a flair: then the run fails. It works only on your own browser through the Reduck extension. It needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns url, postId, posted, sourceId, subreddit, account_used, already_prese
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/crosspost, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/crosspost

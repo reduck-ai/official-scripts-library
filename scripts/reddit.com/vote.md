@@ -1,11 +1,15 @@
 # Vote on Reddit post or comment
 
-Automatically vote on Reddit post or comment on reddit.com. Up, down, or clear your vote on a Reddit post or comment by its URL/permalink. Safe to repeat: it only changes the vote if it isn't already in the requested state. You cannot downvote or clear the vote on your own post, since Reddit forces the author's upvote and the change reverts on reload. Runs only via the browser extension, not the hosted cloud browser.
+Automatically vote on Reddit post or comment on reddit.com. Upvote, downvote or remove your vote on a Reddit post or comment.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/vote`
-- Updated: 2026-11-03 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the link of the post or comment. It votes as you, and only changes the vote if it is not already as you ask. You cannot downvote or remove the vote on your own post. It runs only on your own browser through the Reduck extension. It needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns ok, target, changed, requested, voteState.
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/vote, or run it fro
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/vote

@@ -1,11 +1,15 @@
 # List Showroomprivé cart items
 
-Automatically list Showroomprivé cart items on showroomprive.com. List the products in the showroomprive.com basket of the signed-in member.
+Automatically list Showroomprivé cart items on showroomprive.com. Get the products in your Showroomprivé basket.
 
 - Site: showroomprive.com
 - Address: `reduck/showroomprive.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check your basket on showroomprive.com before you order. It only reads the basket and changes nothing. It needs a browser signed in to Showroomprivé.
 
 ## Run it
 

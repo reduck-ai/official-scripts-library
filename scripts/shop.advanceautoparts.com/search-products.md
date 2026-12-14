@@ -1,11 +1,15 @@
 # Search Advance Auto Parts products
 
-Automatically search Advance Auto Parts products on shop.advanceautoparts.com. Search Advance Auto Parts (shop.advanceautoparts.com) by keyword or part number. Returns one page of 18 results in the order the site shows them: total_results, total_pages, has_next_page, the store whose prices and stock apply, the filters the site shows with their counts, and items (product_id, name, brand, part_number, category, url, image_url, rating, review_count, price, regular_price, list_price, on_sale, sale_percent, store_status, store_quantity, core_charge). Prices are in US dollars, for the store the site picks for a new visitor. When the query is a general term, the site shows a category instead, and category says which. When the query is a part number, the site lists interchangeable parts, marked interchangeable. Filters and sort orders are not offered. A page past the last one is refused with an error.
+Automatically search Advance Auto Parts products on shop.advanceautoparts.com. Search Advance Auto Parts by keyword or part number and get the price, part number, rating and store stock of each result.
 
 - Site: shop.advanceautoparts.com
 - Address: `reduck/shop.advanceautoparts.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find parts and compare prices. A page has 18 results, with the prices in US dollars and the stock of the store that the site picks for a new visitor. A part number search also lists interchangeable parts. Filters and sort orders are not available. No account is needed.
 
 ## Run it
 
@@ -38,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/shop.advanceautoparts.com/search-p
 
 ### What does "Search Advance Auto Parts products" do?
 
-Search Advance Auto Parts (shop.advanceautoparts.com) by keyword or part number. Returns one page of 18 results in the order the site shows them: total_results, total_pages, has_next_page, the store whose prices and stock apply, the filters the site shows with their counts, and items (product_id, name, brand, part_number, category, url, image_url, rating, review_count, price, regular_price, list_price, on_sale, sale_percent, store_status, store_quantity, core_charge). Prices are in US dollars, for the store the site picks for a new visitor. When the query is a general term, the site shows a category instead, and category says which. When the query is a part number, the site lists interchangeable parts, marked interchangeable. Filters and sort orders are not offered. A page past the last one is refused with an error.
+Search Advance Auto Parts (shop.advanceautoparts.com) by keyword or part number. Returns one page of 18 results in the order the site shows them: total_results, total_pages, has_next_page, the store whose prices and stock apply, the filters the site shows with their counts, and items (product_id, name, brand, part_number, category, url, images, rating, review_count, price, regular_price, list_price, on_sale, sale_percent, store_status, store_quantity, core_charge). Prices are in US dollars, for the store the site picks for a new visitor. When the query is a general term, the site shows a category instead, and category says which. When the query is a part number, the site lists interchangeable parts, marked interchangeable. Filters and sort orders are not offered. A page past the last one is refused with an error.
 
 ### How do I automatically search Advance Auto Parts products on shop.advanceautoparts.com?
 

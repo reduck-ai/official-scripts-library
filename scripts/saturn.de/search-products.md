@@ -1,11 +1,15 @@
 # Search SATURN products
 
-Automatically search SATURN products on saturn.de. Search SATURN Germany (saturn.de, the German store) by free-text query, with the site's sort orders, a price range and the filters of its filter column (brand, category, rating, color and the product's own attributes). Returns one page of 12 products: product id, title, link, brand, barcode number, price and struck-through price in euros, discount, rating, review count, image, delivery status and dates, shipping cost and seller (SATURN or a Marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. SATURN sends some queries (a category word or a brand) to a category, brand or theme page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a theme page without a list. A query with no exact match can still return products the site finds close to it. Paging stops at page 30; a page past the last one returns no items. Texts are in German.
+Automatically search SATURN products on saturn.de. Search SATURN Germany by text and get 12 products per page with price, discount, rating, delivery and seller.
 
 - Site: saturn.de
 - Address: `reduck/saturn.de/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-12 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare electronics on saturn.de, with prices in euros and texts in German. You can sort and filter by brand, category, rating, color, price and more. Some queries go to a category or brand page, and the result gives its link. Paging stops at page 30. No account is needed.
 
 ## Run it
 
@@ -40,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/saturn.de/search-products
 
 ### What does "Search SATURN products" do?
 
-Search SATURN Germany (saturn.de, the German store) by free-text query, with the site's sort orders, a price range and the filters of its filter column (brand, category, rating, color and the product's own attributes). Returns one page of 12 products: product id, title, link, brand, barcode number, price and struck-through price in euros, discount, rating, review count, image, delivery status and dates, shipping cost and seller (SATURN or a Marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. SATURN sends some queries (a category word or a brand) to a category, brand or theme page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a theme page without a list. A query with no exact match can still return products the site finds close to it. Paging stops at page 30; a page past the last one returns no items. Texts are in German.
+Search SATURN Germany (saturn.de, the German store) by free-text query, with the site's sort orders, a price range and the filters of its filter column (brand, category, rating, color and the product's own attributes). Returns one page of 12 products: product id, name, link, brand, barcode number, price and struck-through price in euros, discount, rating, review count, image, delivery status and dates, shipping cost and seller (SATURN or a Marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. SATURN sends some queries (a category word or a brand) to a category, brand or theme page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a theme page without a list. A query with no exact match can still return products the site finds close to it. Paging stops at page 30; a page past the last one returns no items. Texts are in German.
 
 ### How do I automatically search SATURN products on saturn.de?
 

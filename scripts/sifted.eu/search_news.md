@@ -1,11 +1,15 @@
 # Search Sifted News
 
-Automatically search Sifted News on sifted.eu. Search Sifted's European tech news articles by keyword, with optional sector, category, and country filters.
+Automatically search Sifted News on sifted.eu. Search Sifted's European tech news by keyword.
 
 - Site: sifted.eu
 - Address: `reduck/sifted.eu/search_news`
-- Updated: 2026-11-03 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow startups and funding news in Europe. You can filter by sector, category and country. No account is needed.
 
 ## Run it
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/sifted.eu/search_news, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/sifted.eu/search_news

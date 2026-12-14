@@ -1,11 +1,15 @@
 # Download Uber trip receipt PDF
 
-Automatically download Uber trip receipt PDF on riders.uber.com. Download one Uber trip's receipt as a PDF, by tripId (from riders.uber.com/list_trips). Returns the filename and the path where the browser saved it (or a url to it on a managed browser), so you can read or move the PDF directly. Every completed trip has a receipt, including trips in regions that issue no separate VAT invoice; use riders.uber.com/download_invoice when you specifically need the VAT invoice document.
+Automatically download Uber trip receipt PDF on riders.uber.com. Download the PDF receipt of an Uber trip.
 
 - Site: riders.uber.com
 - Address: `reduck/riders.uber.com/download_receipt`
-- Updated: 2026-09-27 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect receipts for expenses. Get the trip id from the list_trips script first. Every completed trip has a receipt. For the VAT invoice, use the download_invoice script. It needs a browser signed in to Uber.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns url, path, filename.
 
 ### Do I need to be logged in to riders.uber.com?
 
-Yes. It acts as you on riders.uber.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the riders.uber.com cookies saved by the Reduck extension.
+Yes. It acts as you on riders.uber.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for riders.uber.com.
 
 ### Does it change anything on riders.uber.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/riders.uber.com/download_recei
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/riders.uber.com/download_receipt

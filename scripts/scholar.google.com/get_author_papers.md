@@ -1,11 +1,15 @@
 # Get Google Scholar author's papers
 
-Automatically get Google Scholar author's papers on scholar.google.com. Fetch a Google Scholar author's profile (name, affiliation, verified-email domain, interest tags, citation metrics) plus their publication list, sorted by citation count as the profile itself shows. Google Scholar loads 20 papers at a time behind a "Show more" click; pass count to load further pages (capped at what the profile actually has).
+Automatically get Google Scholar author's papers on scholar.google.com. Get a Google Scholar author's profile and publication list, sorted by citation count.
 
 - Site: scholar.google.com
 - Address: `reduck/scholar.google.com/get_author_papers`
-- Updated: 2026-11-02 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review the work of a researcher. You get the name, affiliation, verified email domain, interest tags and citation metrics, plus the papers. The profile shows 20 papers at a time: ask for a higher count to load more, up to what the profile has. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/scholar.google.com/get_author_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/scholar.google.com/get_author_papers

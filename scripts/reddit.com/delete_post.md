@@ -1,11 +1,15 @@
 # Delete Reddit post
 
-Automatically delete Reddit post on reddit.com. Delete your own Reddit post by its URL. Returns deleted and postId. This is irreversible and only works on your own posts. Runs only via the browser extension, not the hosted cloud browser.
+Automatically delete Reddit post on reddit.com. Delete one of your own Reddit posts from its link.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/delete_post`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to remove a post you no longer want online. It deletes the post as you, and you cannot undo it. It works only on your own posts. It runs only on your own browser through the Reduck extension. It needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns postId, deleted, account_used, already_present, verified_on_page.
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/delete_post, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/delete_post

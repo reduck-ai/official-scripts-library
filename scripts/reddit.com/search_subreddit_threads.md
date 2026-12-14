@@ -1,11 +1,15 @@
 # Search Reddit threads in a subreddit, with post text
 
-Automatically search Reddit threads in a subreddit, with post text on reddit.com. Search one subreddit for a query and get one page of matching threads in Reddit's order, each with title, subreddit, permalink, upvotes, comment count, creation time, flair and the post's full text. Sort and time window are configurable; pass the returned after value to read the next page (null on the last one). Requires being signed in to Reddit. A subreddit that refuses the search (private, banned) fails with its HTTP status. To search several subreddits or queries, run the script once per pair.
+Automatically search Reddit threads in a subreddit, with post text on reddit.com. Search one subreddit and get the matching posts with their full text, upvotes and comment count.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/search_subreddit_threads`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-07 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read what a community says about a topic without opening each post. Sort and time window work as on Reddit. To search several subreddits, run it once per subreddit. It needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -21,7 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/reddit.com/search_subreddit_thread
 - `subreddit` (string, required): Subreddit name, with or without the r/ prefix.
 - `sort` (string, optional)
 - `time` (string, optional)
-- `after` (string, optional): Pass the after value of the previous answer to read the next page.
+- `after` (string, optional): Pass the after value of the previous answer, unchanged, with the same subreddit, query, sort and time.
 - `limit` (integer, optional): Threads per page.
 
 ## Output
@@ -56,7 +60,7 @@ It returns after, count, query, threads, subreddit.
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/search_subreddit_th
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/search_subreddit_threads

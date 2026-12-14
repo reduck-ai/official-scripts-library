@@ -1,11 +1,15 @@
 # Google Scholar whoami (signed-in account)
 
-Report which Google account Google Scholar is signed in as in this browser: display name and email. When the browser is not signed in, the run fails with a signed-out error that says to sign in, so it can be used to check a session before running other Google Scholar scripts.
+Check which Google account Google Scholar is signed in to: display name and email.
 
 - Site: scholar.google.com
 - Address: `reduck/scholar.google.com/whoami`
-- Updated: 2026-11-24 (v5)
+- Updated: 2026-12-09 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Google Scholar scripts. If the browser is signed out, the run fails and asks you to sign in. It reads nothing else from the account.
 
 ## Run it
 

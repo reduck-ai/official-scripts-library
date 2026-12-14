@@ -1,11 +1,15 @@
 # Search SimplyHired jobs
 
-Automatically search SimplyHired jobs on simplyhired.com. Search SimplyHired (Indeed-owned aggregator) job listings, returning richer detail than the page cards show: title, company, location, salary, benefits, requirements, snippet, remote flag, sponsored flag, datePosted. Pagination is cursor-based (not page numbers): pass a cursor from a previous call's pageCursors to get later pages. Invalid or unresolvable locations return 0 results (the site's own behavior), not an error.
+Automatically search SimplyHired jobs on simplyhired.com. Search SimplyHired job listings: title, company, location, salary, benefits and date posted.
 
 - Site: simplyhired.com
 - Address: `reduck/simplyhired.com/search_jobs`
-- Updated: 2026-11-19 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find jobs and compare offers. Each listing also shows its requirements, a snippet, and whether it is remote or sponsored. To get later pages, pass a cursor from an earlier search. A location the site does not know gives no results. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/simplyhired.com/search_jobs, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/simplyhired.com/search_jobs

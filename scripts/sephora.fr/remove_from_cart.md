@@ -1,11 +1,15 @@
 # Remove from Sephora France cart
 
-Automatically remove from Sephora France cart on sephora.fr. Remove one line from this browser's sephora.fr basket. Takes the line id and its review_hash from List Sephora France cart items, refuses when the line changed since, then returns the basket.
+Automatically remove from Sephora France cart on sephora.fr. Remove one line from this browser's Sephora France basket and get the basket after.
 
 - Site: sephora.fr
 - Address: `reduck/sephora.fr/remove_from_cart`
-- Updated: 2026-11-27 (v2)
+- Updated: 2026-11-30 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the line id and its check value from the list_cart_items script. It refuses if the line changed since you listed the basket. No account is needed.
 
 ## Run it
 

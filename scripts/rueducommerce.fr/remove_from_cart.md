@@ -1,11 +1,15 @@
 # Remove a product from the Rue du Commerce cart
 
-Automatically remove a product from the Rue du Commerce cart on rueducommerce.fr. Removes a product line (whatever its quantity) from the guest cart of rueducommerce.fr, by product id or offer id, and returns the cart after removal. A product that is not in the cart returns removed false and the cart unchanged.
+Automatically remove a product from the Rue du Commerce cart on rueducommerce.fr. Remove a product from your Rue du Commerce cart and see the cart after the change.
 
 - Site: rueducommerce.fr
 - Address: `reduck/rueducommerce.fr/remove_from_cart`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or the offer id. It removes the whole line, whatever its quantity, from the guest cart of the browser, as you. A product that is not in the cart is reported as not removed, and the cart stays the same. No account is needed.
 
 ## Run it
 

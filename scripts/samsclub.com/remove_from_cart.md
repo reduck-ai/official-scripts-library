@@ -1,11 +1,15 @@
 # Remove a product from the Sam's Club cart
 
-Automatically remove a product from the Sam's Club cart on samsclub.com. Remove a product from the Sam's Club (samsclub.com, US) cart of this browser, by its item id (productId of List Sam's Club cart items), whatever its quantity, and return what is left in the cart: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars, plus the item count and the subtotal. A product that is not in the cart is reported with removed false, and nothing is changed. Works as a guest, with no account.
+Automatically remove a product from the Sam's Club cart on samsclub.com. Remove a product from the Sam's Club cart and get what is left in the cart.
 
 - Site: samsclub.com
 - Address: `reduck/samsclub.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the item id from the List Sam's Club cart items script. It removes the product, whatever its quantity. If the product is not in the cart, nothing changes and the answer says so. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Search a Reddit subreddit
 
-Automatically search a Reddit subreddit on reddit.com. Search posts within a single subreddit, with optional sort and time window, one page at a time. Returns subreddit, count, threads (each with id, url, title, author, score, num_comments, created, subreddit, nsfw, preview_text) and nextCursor: pass it as cursor, with the same subreddit, topic, sort and time, for the next page; it is null on the last page. A search with no matches returns count 0. Reddit ignores `time` when sort=new. When a query has no genuine matches, Reddit's own search sometimes returns a few loosely related posts from the subreddit instead of an empty result, with no way to tell them apart from real hits. Reddit's subreddit-scoped search cards show titles only, so preview_text is null here; for body excerpts use reddit.com/search_reddit with a `subreddit:name` term in the query.
+Automatically search a Reddit subreddit on reddit.com. Search the posts of one subreddit, with Reddit's own sort and time window.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/search_subreddit`
-- Updated: 2026-11-19 (v14)
+- Updated: 2026-11-30 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find what a community says about a product, a problem or a topic. Each post comes with its score and number of comments. When nothing really matches, Reddit can return a few loosely related posts instead. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/search_subreddit, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/search_subreddit

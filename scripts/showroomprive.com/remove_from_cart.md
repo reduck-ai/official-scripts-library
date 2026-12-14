@@ -1,11 +1,15 @@
 # Remove from Showroomprivé cart
 
-Automatically remove from Showroomprivé cart on showroomprive.com. Remove one size line from the signed-in member's showroomprive.com basket, after checking it is still the line you reviewed.
+Automatically remove from Showroomprivé cart on showroomprive.com. Remove one size line from your Showroomprivé basket.
 
 - Site: showroomprive.com
 - Address: `reduck/showroomprive.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+It first checks that the line is still the one you reviewed, then removes it. It removes the line as you. It needs a browser signed in to Showroomprivé.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get a Sam's Club product
 
-Automatically get a Sam's Club product on samsclub.com. Get one Sam's Club (samsclub.com, US) product by its item id or its product link: item id, offer id, name, brand, link, price, previous price, unit price, availability, seller, rating, review count, images, description, category path, the quantity limits of one order, whether it can be added to the cart, and its options (size, color) with every combination and its own item id, to pass to Add a product to the Sam's Club cart. Prices and availability are for the club and address Sam's Club gives to the browser. An item id that Sam's Club does not know, or a link that is not a Sam's Club product page, fails with an error that says so. No account is needed.
+Automatically get a Sam's Club product on samsclub.com. Get the full details of a Sam's Club product: price, availability, seller, rating, options and order limits.
 
 - Site: samsclub.com
 - Address: `reduck/samsclub.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the item id or the product link. You get the price, previous price and unit price, the description, the images and every size or color option with its own item id, to add to the cart. Prices and availability are for the club and address Sam's Club gives to the browser. No account is needed.
 
 ## Run it
 
@@ -27,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/samsclub.com/get-product
 - `price` (number | null, required): Price in US dollars.
 - `offerId` (string | null, required)
 - `options` (array, required): Option names (for example Actual Color, Clothing Size) and their values; empty for a product with no options.
+- `currency` (string | null, required): ISO 4217 code of the currency the page shows the prices in, such as USD.
 - `variants` (array, required): Every option combination, each with its own item id; empty for a product with no options.
 - `productId` (string, required): Item id of the product the page shows; pass it to Add a product to the Sam's Club cart.
 - `availability` (string | null, required): Availability as Sam's Club gives it, for example IN_STOCK or OUT_OF_STOCK.
@@ -63,7 +68,7 @@ Optional: url, item_id.
 
 ### What does it return?
 
-It returns url, name, brand, price, images, rating, seller, offerId, options, category, variants, wasPrice, productId, unitPrice, description, maxQuantity, minQuantity, reviewCount, availability, canAddToCart.
+It returns url, name, brand, price, images, rating, seller, offerId, options, category, currency, variants, wasPrice, productId, unitPrice, description, maxQuantity, minQuantity, reviewCount, availability, canAddToCart.
 
 ### Do I need to be logged in to samsclub.com?
 

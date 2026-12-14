@@ -1,11 +1,15 @@
 # Get SeLoger listing
 
-Automatically get SeLoger listing on seloger.com. Fetch a SeLoger property detail page by URL. Returns propertyType, deal, price, pricePerSqm, surface, rooms, bedrooms, floor, location, postalCode, dpe, ges, agency, co-ownership details, and images. Most fields are nullable since not every listing publishes them; energy rating, floor, and co-ownership lots/fees are often missing.
+Automatically get SeLoger listing on seloger.com. Get the details of a SeLoger property listing: price, surface, rooms, location, energy rating, agency and images.
 
 - Site: seloger.com
 - Address: `reduck/seloger.com/get_listing`
-- Updated: 2026-11-16 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read or compare property listings. Give it the link of the listing. Many fields can be empty, because not every listing gives them; energy rating, floor and co-ownership data are often missing. No account is needed.
 
 ## Run it
 
@@ -83,6 +87,6 @@ Ask an AI agent connected to Reduck to run reduck/seloger.com/get_listing, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/seloger.com/get_listing

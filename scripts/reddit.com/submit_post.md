@@ -1,11 +1,15 @@
 # Submit Reddit post
 
-Automatically submit Reddit post on reddit.com. Create a text post (thread) in a subreddit. Returns the new post's ID, subreddit and URL. Posts a real thread under the logged-in account; text posts only (no link/image); some subreddits require a flair and will block the post. Runs only via the browser extension, not the hosted cloud browser.
+Automatically submit Reddit post on reddit.com. Post a new text thread in a subreddit and get the post's id and link.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/submit_post`
-- Updated: 2026-11-16 (v17)
+- Updated: 2026-11-30 (v17)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to publish a text post as you. It supports text posts only, not links or images. Some subreddits need a flair and will block the post. It runs only on your own browser, through the Reduck extension. It needs a browser signed in to Reddit.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns url, postId, posted, subreddit, account_used, already_present, verifi
 
 ### Do I need to be logged in to reddit.com?
 
-Yes. It acts as you on reddit.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the reddit.com cookies saved by the Reduck extension.
+Yes. It acts as you on reddit.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for reddit.com.
 
 ### Does it change anything on reddit.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/submit_post, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/submit_post

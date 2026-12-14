@@ -1,11 +1,15 @@
 # Get Reddit notifications
 
-Automatically get Reddit notifications on reddit.com. List the notifications of the signed-in Reddit account, newest first, 20 per page: replies to your posts, replies to your comments, mentions and the other kinds Reddit sends. Each one gives its type, whether it is still unread, who sent it, the subreddit, the link to the reply, its full text and its date. Reading does not mark anything as read or seen. Chat messages are a separate surface (reddit.com/get_inbox). Pass the returned nextCursor as cursor to read the next page; it is null on the last page.
+Automatically get Reddit notifications on reddit.com. Get the notifications of your Reddit account: replies, mentions and more, with the sender, subreddit, full text and date.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/get_notifications`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow the replies to your posts and comments. You get 20 notifications per page, newest first. Reading does not mark anything as read. Chat messages are in the get_inbox script. It needs a browser signed in to Reddit.
 
 ## Run it
 

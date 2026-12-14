@@ -1,11 +1,15 @@
 # Search SHEIN products
 
-Automatically search SHEIN products on shein.com. Search SHEIN US (us.shein.com) products by keyword.
+Automatically search SHEIN products on shein.com. Search SHEIN US by keyword and get the matching products.
 
 - Site: shein.com
 - Address: `reduck/shein.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find clothes or other products on us.shein.com. No account is needed.
 
 ## Run it
 

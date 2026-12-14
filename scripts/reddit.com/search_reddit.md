@@ -1,11 +1,15 @@
 # Search Reddit
 
-Automatically search Reddit on reddit.com. Search posts across all of Reddit, with Reddit's own sort and time window. Returns count and threads (id, url, title, author, subreddit, score, num_comments, created, nsfw, preview_text) in the order Reddit lists them. `limit` is a maximum: fewer matching posts return what exists, and no match returns count 0. Reddit matches loosely, so under the `top` sort a heavily upvoted post only loosely related to the query can come before closer matches; use the default `relevance` sort when on-topic results matter.
+Automatically search Reddit on reddit.com. Search posts across all of Reddit, with Reddit's own sort and time window.
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/search_reddit`
-- Updated: 2026-11-19 (v25)
+- Updated: 2026-12-09 (v29)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find what people say on Reddit about a product, a problem or a competitor. Each post comes with its subreddit, score, number of comments and a preview of its text. Keep the default relevance sort when you want posts on your topic: with the top sort, a popular post that is only loosely related can come first. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/reddit.com/search_reddit, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/reddit.com/search_reddit

@@ -1,11 +1,15 @@
 # Search Sam's Club products
 
-Automatically search Sam's Club products on samsclub.com. Search Sam's Club (samsclub.com, US) by free text and return one page of results, as the search page lists them: for each product its item id, offer id, name, link, image, price, previous price, unit price, rating, review count, availability, whether it has options (size, color) and whether it is sponsored, plus the result count Sam's Club gives, the last page and the corrected query. Carousels of suggestions under the results are not included. Sam's Club answers most queries with its nearest products, also a query that matches nothing exactly. Pages past the last page hold only sponsored products: stop at maxPage. Prices and availability are for the club and address Sam's Club gives to the browser. No account is needed.
+Automatically search Sam's Club products on samsclub.com. Search Sam's Club by keyword and get one page of products with price, unit price, rating and availability.
 
 - Site: samsclub.com
 - Address: `reduck/samsclub.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare prices or find a product on samsclub.com. Each result gives the item id, name, link, price, previous price, rating, review count and a sponsored flag. Prices and stock are for the club and address Sam's Club gives to the browser. Pages after the last page hold only sponsored products. No account is needed.
 
 ## Run it
 

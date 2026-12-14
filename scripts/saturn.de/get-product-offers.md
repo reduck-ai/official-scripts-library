@@ -1,11 +1,15 @@
 # Get SATURN product offers from all sellers
 
-Automatically get SATURN product offers from all sellers on saturn.de. Lists every offer for a SATURN Germany (saturn.de, the German store) product: the offer of SATURN itself and the offers of Marketplace sellers, new and refurbished, as the product page's list of other offers shows them. Each offer has its offer id, price and struck-through price in euros, condition (new or refurbished grade), seller name, id, rating and review count, shipping cost and earliest and latest delivery dates. Pass the product id or link. The featured offer of the product page is marked. Use offer_id with Add a product to the SATURN cart to add one seller's offer. A product that has no offer on sale, or an unknown product id, is refused with a clear message.
+Automatically get SATURN product offers from all sellers on saturn.de. Get every offer for a SATURN Germany product, from SATURN and Marketplace sellers, with price, condition, seller rating and delivery dates.
 
 - Site: saturn.de
 - Address: `reduck/saturn.de/get-product-offers`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-06 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the best offer for one product on saturn.de, new or refurbished. Prices and shipping costs are in euros, and the featured offer is marked. Pass an offer's id to the Add a product to the SATURN cart script to add that seller's offer. A product with no offer on sale gives an error. No account is needed.
 
 ## Run it
 
@@ -24,14 +28,14 @@ npx @reduck-ai/cli@latest run --script reduck/saturn.de/get-product-offers
 - `url` (string, required)
 - `title` (string | null, required)
 - `offers` (array, required): The SATURN offer first when SATURN sells the product, then the Marketplace offers in the site's order.
-- `product_id` (string, required)
+- `product_id` (string, required): SATURN product id of the page read. It differs from the id asked when SATURN sends that id to the Marketplace listing of the same product.
 - `total_offers` (integer, required): Number of offers in the list.
 
 ## FAQ
 
 ### What does "Get SATURN product offers from all sellers" do?
 
-Lists every offer for a SATURN Germany (saturn.de, the German store) product: the offer of SATURN itself and the offers of Marketplace sellers, new and refurbished, as the product page's list of other offers shows them. Each offer has its offer id, price and struck-through price in euros, condition (new or refurbished grade), seller name, id, rating and review count, shipping cost and earliest and latest delivery dates. Pass the product id or link. The featured offer of the product page is marked. Use offer_id with Add a product to the SATURN cart to add one seller's offer. A product that has no offer on sale, or an unknown product id, is refused with a clear message.
+Lists every offer for a SATURN Germany (saturn.de, the German store) product: the offer of SATURN itself and the offers of Marketplace sellers, new and refurbished, as the product page's list of other offers shows them. Each offer has its offer id, price and struck-through price in euros, condition (new or refurbished grade), seller name, id, rating and review count, shipping cost and earliest and latest delivery dates. Pass the product id or link. The featured offer of the product page is marked. Use offer_id with Add a product to the SATURN cart to add one seller's offer. SATURN sends some product ids to the Marketplace listing of the same product: then the offers are those of that listing, and product_id is the id of that listing. A product that has no offer on sale, an unknown product id, or an id that SATURN sends to a different product is refused with a clear message.
 
 ### How do I automatically get SATURN product offers from all sellers on saturn.de?
 

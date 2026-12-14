@@ -1,11 +1,15 @@
 # Search Showroomprivé products
 
-Automatically search Showroomprivé products on showroomprive.com. Search showroomprive.com by keyword.
+Automatically search Showroomprivé products on showroomprive.com. Search the products of Showroomprivé by keyword.
 
 - Site: showroomprive.com
 - Address: `reduck/showroomprive.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find products on showroomprive.com. You give a keyword and get the matching products. No account is needed.
 
 ## Run it
 

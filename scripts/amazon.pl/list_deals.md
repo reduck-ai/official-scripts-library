@@ -4,7 +4,7 @@ Automatically list Amazon.pl deals on amazon.pl. Get the deals on Amazon.pl, 30 
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/list_deals`
-- Updated: 2026-12-07 (v4)
+- Updated: 2026-12-14 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -42,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.pl/list_deals
 
 ### What does "List Amazon.pl deals" do?
 
-List the deals on Amazon.pl's deals page (okazje, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
+List the deals on Amazon.pl's deals page (okazje, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically list Amazon.pl deals on amazon.pl?
 

@@ -4,7 +4,7 @@ Automatically get Amazon product offers from all sellers on amazon.com. See ever
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get-product-offers`
-- Updated: 2026-12-11 (v15)
+- Updated: 2026-12-14 (v17)
 - Author: Reduck AI (reduck)
 
 ## About

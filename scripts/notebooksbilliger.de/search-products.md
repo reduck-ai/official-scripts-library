@@ -4,7 +4,7 @@ Automatically search notebooksbilliger.de products on notebooksbilliger.de. Sear
 
 - Site: notebooksbilliger.de
 - Address: `reduck/notebooksbilliger.de/search-products`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-14 (v9)
 - Author: Reduck AI (reduck)
 
 ## About

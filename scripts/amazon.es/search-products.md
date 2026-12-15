@@ -4,7 +4,7 @@ Automatically search Amazon.es products on amazon.es. Search Amazon.es and get o
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/search-products`
-- Updated: 2026-12-07 (v9)
+- Updated: 2026-12-14 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/search-products
 
 ### What does "Search Amazon.es products" do?
 
-Search Amazon.es by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pinned to a Spanish postcode.
+Search Amazon.es by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats, availability, condition, delivery, shipping_price) with currency and has_next_page. delivery is the card's first delivery line as Amazon writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pinned to a Spanish postcode. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically search Amazon.es products on amazon.es?
 

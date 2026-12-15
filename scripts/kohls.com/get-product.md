@@ -4,7 +4,7 @@ Automatically get Kohl's product on kohls.com. Get the details of a Kohl's produ
 
 - Site: kohls.com
 - Address: `reduck/kohls.com/get-product`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-14 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,18 +35,22 @@ npx @reduck-ai/cli@latest run --script reduck/kohls.com/get-product
 - `images` (array, optional): Every picture of the product's gallery, main one first, then the alternate and lifestyle views, at 700 by 700 pixels.
 - `rating` (number | null, optional)
 - `status` (string | null, optional): Product status as Kohl's states it, e.g. In Stock.
+- `delivery` (string | null, optional): The Shipping box's line, e.g. Arrives Thu, Dec 17 - Mon, Dec 21, Free With a $49 Total Purchase. Null when the item is not in stock.
+- `condition` (string | null, optional): Always null: Kohl's shows no condition (it sells new items).
 - `your_price` (number | null, optional): The lower price Kohl's shows after its automatic offer, when it shows one.
+- `availability` (string | null, optional): The stock of the preselected variant when it is not in stock (e.g. Out of Stock), else the delivery estimate of the page's Shipping box (e.g. Arrives Thu, Dec 17 - Mon, Dec 21).
 - `review_count` (integer | null, optional)
 - `selected_sku` (string | null, optional)
 - `regular_price` (number | null, optional)
 - `return_policy` (string | null, optional)
+- `shipping_price` (number | null, optional): Always null: Kohl's states free shipping only above a basket total, a condition.
 - `description_html` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get Kohl's product" do?
 
-Read one Kohls.com product by its link: name, brand, stock status, current, regular and offer prices in US dollars, rating, review count, return policy, description, every picture, the preselected SKU, and every SKU with its color, size, availability, the most that can be ordered and its prices. Takes the link Search Kohl's products returns. On a cloud browser, run it in us-east-1.
+Read one Kohls.com product by its link: name, brand, stock status, current, regular and offer prices in US dollars, rating, review count, return policy, description, every picture, the preselected SKU, every SKU with its color, size, availability, the most that can be ordered and its prices, and the page's shipping line (delivery dates and the free-shipping minimum). Takes the link Search Kohl's products returns.
 
 ### How do I automatically get Kohl's product on kohls.com?
 
@@ -62,7 +66,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, skus, brand, price, images, rating, status, currency, your_price, review_count, selected_sku, regular_price, return_policy, description_html.
+It returns id, url, name, skus, brand, price, images, rating, status, currency, delivery, condition, your_price, availability, review_count, selected_sku, regular_price, return_policy, shipping_price, description_html.
 
 ### Do I need to be logged in to kohls.com?
 

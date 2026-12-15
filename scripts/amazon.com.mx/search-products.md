@@ -4,7 +4,7 @@ Automatically search Amazon.com.mx products on amazon.com.mx. Search Amazon.com.
 
 - Site: amazon.com.mx
 - Address: `reduck/amazon.com.mx/search-products`
-- Updated: 2026-12-07 (v6)
+- Updated: 2026-12-14 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.mx/search-products
 
 ### What does "Search Amazon.com.mx products" do?
 
-Search Amazon.com.mx by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card. Prices are in the currency the store displays, returned as currency: Mexican pesos unless the browser prefers another. Pinned to a Mexican postcode.
+Search Amazon.com.mx by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats, availability, condition, delivery, shipping_price) with currency and has_next_page. delivery is the card's first delivery line as Amazon writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card. Prices are in the currency the store displays, returned as currency: Mexican pesos unless the browser prefers another. Pinned to a Mexican postcode. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically search Amazon.com.mx products on amazon.com.mx?
 

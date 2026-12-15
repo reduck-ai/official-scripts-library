@@ -4,7 +4,7 @@ Automatically search Kohl's products on kohls.com. Search Kohls.com and get up t
 
 - Site: kohls.com
 - Address: `reduck/kohls.com/search-products`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-14 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/kohls.com/search-products
 
 ### What does "Search Kohl's products" do?
 
-Search Kohls.com by free-text query, 120 products a page plus the sponsored ones Kohl's mixes in (marked). Returns the total result count and pages, and for each product its id, link, name, current and regular price ranges in US dollars, price label, rating, review count, colors, whether it ships or can be picked up, and image. When nothing matches, Kohl's still shows products from a related department, and they are returned as the page shows them. Pass a product id to Get Kohl's product. On a cloud browser, run it in us-east-1.
+Search Kohls.com by free-text query, 120 products a page plus the sponsored ones Kohl's mixes in (marked). Returns the total result count and pages, and for each product its id, link, name, current and regular price ranges in US dollars, price label, rating, review count, colors, whether it ships or can be picked up, and image. The cards show no stock, condition or delivery line, so those fields are null: Get Kohl's product has them. When nothing matches, Kohl's still shows products from a related department, and they are returned as the page shows them. Pass a product id to Get Kohl's product.
 
 ### How do I automatically search Kohl's products on kohls.com?
 

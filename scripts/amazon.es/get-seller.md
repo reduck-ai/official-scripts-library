@@ -4,7 +4,7 @@ Automatically get Amazon.es seller profile and feedback on amazon.es. Get an Ama
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get-seller`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-14 (v1)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/get-seller
 
 ### What does "Get Amazon.es seller profile and feedback" do?
 
-Look up an Amazon.es marketplace seller by seller ID: display name, storefront, description, customer service phone, registered business details, and feedback by period (30 days, 90 days, 12 months, lifetime) with the 12-month positive percentage.
+Look up an Amazon.es marketplace seller by seller ID: display name, storefront, description, customer service phone, registered business details, and feedback by period (30 days, 90 days, 12 months, lifetime) with the 12-month positive percentage. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically get Amazon.es seller profile and feedback on amazon.es?
 

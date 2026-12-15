@@ -4,7 +4,7 @@ Automatically list Amazon.com.au deals on amazon.com.au. Get the deals on Amazon
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/list_deals`
-- Updated: 2026-12-07 (v4)
+- Updated: 2026-12-14 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

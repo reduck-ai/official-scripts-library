@@ -4,7 +4,7 @@ Automatically search Best Buy products on bestbuy.com. Search Best Buy (US) prod
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/search-products`
-- Updated: 2026-12-10 (v15)
+- Updated: 2026-12-14 (v16)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -24,6 +24,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.com/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page, 18 products a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order.
+- `zipCode` (string, optional): US ZIP code the shipping line of each result (shipping_price, delivery) is for.
 - `price_max` (number, optional): Highest price in US dollars.
 - `price_min` (number, optional): Lowest price in US dollars.
 - `refinements` (array, optional): Filters from Best Buy's left column, each as the refinement string List Best Buy search filters returns, e.g. "bbyonly_facet=Sold & shipped by~Best Buy". Values of one filter are alternatives; different filters all apply.
@@ -55,7 +56,7 @@ You do not need one. "Search Best Buy products" drives the real bestbuy.com page
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, price_max, price_min, refinements, all_categories.
+Required: query. Optional: page, sort, zipCode, price_max, price_min, refinements, all_categories.
 
 ### What does it return?
 

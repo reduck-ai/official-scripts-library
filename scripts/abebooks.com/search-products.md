@@ -1,0 +1,85 @@
+# Search AbeBooks listings
+
+Automatically search AbeBooks listings on abebooks.com. Search AbeBooks.com by keywords, title, author or ISBN, with the site's sort orders and filters (condition, binding, first edition, signed, dust jacket, seller pictures, print on demand, product type, language, price range). Returns one page of 30 listings: each listing is one copy offered by one seller, with its id, URL, name, author, publisher line, ISBN, price in US dollars, condition, quantity available, shipping price and the "Ships from ... to ..." line for the chosen destination (U.S.A. by default), seller name, URL and rating, the seller's description, and its picture. Listings carry no product rating. has_next_page is false on the last page; a search with no match returns an empty list.
+
+- Site: abebooks.com
+- Address: `reduck/abebooks.com/search-products`
+- Updated: 2026-12-14 (v2)
+- Author: Reduck AI (reduck)
+
+## Run it
+
+Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/abebooks.com/search-products`, or run it from a terminal:
+
+```bash
+npx @reduck-ai/cli@latest run --script reduck/abebooks.com/search-products
+```
+
+## Input
+
+- `query` (string, required): Keywords, title, author or ISBN.
+- `page` (integer, optional): Result page, 30 listings a page.
+- `sort` (integer, optional): Sort order: 20 relevance, 2 lowest price, 1 highest price, 17 lowest total price (with shipping), 0 most recently listed, 15 seller rating, 5 author A-Z, 4 author Z-A, 7 title A-Z, 6 title Z-A, 19 year of publication ascending, 18 descending.
+- `signed` (boolean, optional)
+- `binding` (string, optional): h hardcover, s softcover.
+- `ship_to` (string, optional): Shipping destination of the site's preferences, as a three-letter country code (USA, CAN, GBR): shipping prices and the ships-to line are for it.
+- `language` (string, optional): Language code as the site writes it, for example ENG, FRA, DEU, ITA, SPA.
+- `condition` (string, optional): Condition filter, as the site writes it: "new", "an fine nf" (as new, fine or near fine), "vg good" (very good or good), "fair poor", "uns" (as described).
+- `price_max` (number, optional): Maximum price in US dollars.
+- `price_min` (number, optional): Minimum price in US dollars.
+- `dust_jacket` (boolean, optional)
+- `product_type` (string, optional): Books, magazines, comics, sheet music, art, photographs, maps, manuscripts.
+- `first_edition` (boolean, optional)
+- `seller_images` (boolean, optional): Only listings with the seller's own pictures.
+- `exclude_print_on_demand` (boolean, optional)
+
+## Output
+
+- `url` (string, required)
+- `page` (integer, required)
+- `items` (array, required)
+- `query` (string, required)
+- `currency` (string, required)
+- `has_next_page` (boolean, required)
+- `ship_to` (string, optional)
+- `total_results` (string | null, optional): The count as the page writes it, for example "Over 11,000 results".
+
+## FAQ
+
+### What does "Search AbeBooks listings" do?
+
+Search AbeBooks.com by keywords, title, author or ISBN, with the site's sort orders and filters (condition, binding, first edition, signed, dust jacket, seller pictures, print on demand, product type, language, price range). Returns one page of 30 listings: each listing is one copy offered by one seller, with its id, URL, name, author, publisher line, ISBN, price in US dollars, condition, quantity available, shipping price and the "Ships from ... to ..." line for the chosen destination (U.S.A. by default), seller name, URL and rating, the seller's description, and its picture. Listings carry no product rating. has_next_page is false on the last page; a search with no match returns an empty list.
+
+### How do I automatically search AbeBooks listings on abebooks.com?
+
+Ask an AI agent connected to Reduck to run reduck/abebooks.com/search-products, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/abebooks.com/search-products
+
+### Is there a abebooks.com API to search AbeBooks listings?
+
+You do not need one. "Search AbeBooks listings" drives the real abebooks.com pages in a browser, so it works whether or not abebooks.com offers an API for this.
+
+### What information do I need to provide?
+
+Required: query. Optional: page, sort, signed, binding, ship_to, language, condition, price_max, price_min, dust_jacket, product_type, first_edition, seller_images, exclude_print_on_demand.
+
+### What does it return?
+
+It returns url, page, items, query, ship_to, currency, has_next_page, total_results.
+
+### Do I need to be logged in to abebooks.com?
+
+No. It only uses pages of abebooks.com that are reachable without signing in.
+
+### Does it change anything on abebooks.com, or only read data?
+
+It only reads. It looks things up on abebooks.com and changes nothing there.
+
+### How do I run it?
+
+Ask an AI agent connected to Reduck to run reduck/abebooks.com/search-products, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/abebooks.com/search-products
+
+### Who maintains it?
+
+It is one of Reduck's official scripts.
+
+Source: https://reduck.ai/explore/scripts/reduck/abebooks.com/search-products

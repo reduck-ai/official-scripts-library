@@ -4,7 +4,7 @@ Automatically get Amazon.co.jp product offers from all sellers on amazon.co.jp. 
 
 - Site: amazon.co.jp
 - Address: `reduck/amazon.co.jp/get-product-offers`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-14 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.jp/get-product-offers
 
 ### What does "Get Amazon.co.jp product offers from all sellers" do?
 
-List every seller offering an Amazon.co.jp product, one page of 10 offers at a time: price as the page shows it (with its currency sign), condition, seller name and id, seller rating, ships-from and delivery estimate. Page 1 also carries the buy-box offer. Pinned to a Japanese postcode.
+List every seller offering an Amazon.co.jp product, one page of 10 offers at a time: price as a number with its currency code and the page's text, condition, seller name and id, seller rating, ships-from and delivery estimate. Page 1 also carries the buy-box offer. Pinned to a Japanese postcode. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically get Amazon.co.jp product offers from all sellers on amazon.co.jp?
 

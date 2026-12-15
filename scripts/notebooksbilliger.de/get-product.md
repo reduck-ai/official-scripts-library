@@ -4,7 +4,7 @@ Automatically get notebooksbilliger.de product on notebooksbilliger.de. Get a no
 
 - Site: notebooksbilliger.de
 - Address: `reduck/notebooksbilliger.de/get-product`
-- Updated: 2026-12-05 (v7)
+- Updated: 2026-12-14 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,13 +33,17 @@ npx @reduck-ai/cli@latest run --script reduck/notebooksbilliger.de/get-product
 - `brand` (string | null, optional)
 - `price` (number | null, optional): Price in euros.
 - `images` (array, optional)
-- `rating` (number | null, optional)
+- `rating` (number | null, optional): Average rating, out of 5. Null when nobody rated the product.
 - `currency` (string | null, optional)
+- `delivery` (string | null, optional): The delivery line of the page, in German: Kostenloser Versand (free delivery), or zzgl. Versand (delivery costs extra). Null when it shows none.
+- `condition` (string | null, optional): The state of the item the page shows, in German, for example Neu (new), or Wie neu and Sehr gut on a B-Ware product. Null when it shows none.
 - `list_price` (number | null, optional): List price the page states in euros, when higher than the price.
 - `description` (string | null, optional)
-- `availability` (string | null, optional): schema.org availability, e.g. InStock.
-- `review_count` (integer | null, optional)
+- `availability` (string | null, optional): The stock line of the page, for example Sofort ab Lager / Express. Null when it shows none.
+- `review_count` (integer | null, optional): Null when nobody rated the product.
 - `article_number` (string | null, optional)
+- `shipping_price` (number | null, optional): Delivery cost in euros: 0 when delivery is free. Null when it costs extra, as the page does not show the amount.
+- `offer_availability` (string | null, optional): The schema.org availability of the page's product data, for example InStock.
 
 ## FAQ
 
@@ -61,7 +65,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, mpn, url, gtin, name, brand, price, images, rating, currency, list_price, description, availability, review_count, article_number.
+It returns id, mpn, url, gtin, name, brand, price, images, rating, currency, delivery, condition, list_price, description, availability, review_count, article_number, shipping_price, offer_availability.
 
 ### Do I need to be logged in to notebooksbilliger.de?
 

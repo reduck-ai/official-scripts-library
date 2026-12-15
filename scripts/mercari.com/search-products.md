@@ -1,10 +1,10 @@
 # Search Mercari US products
 
-Automatically search Mercari US products on mercari.com. Search the listings of Mercari US (mercari.com) by text, category or brand, with the filters of its search page: condition, on sale or sold, price range in US dollars, and its sort orders. Returns up to limit items from the first results Mercari loads (100 for a search, 50 when only one brand or one category is given, which opens that brand or category page), each with id, title, URL, photo, price, the earlier price when the seller lowered it, the deal label as Mercari writes it, brand and category with their ids, condition and status, plus the count of results Mercari gives and whether there are more. A search with no match returns an empty list.
+Automatically search Mercari US products on mercari.com. Search the listings of Mercari US (mercari.com) by text, category or brand, with the filters of its search page: condition, on sale or sold, price range in US dollars, and its sort orders. Returns up to limit items from the first results Mercari loads (100 for a search, 50 when only one brand or one category is given, which opens that brand or category page), each with id, name, URL, photos, price, the earlier price when the seller lowered it, the deal label as Mercari writes it, brand and category with their ids, condition, status and availability (the SOLD badge of a sold item), plus the count of results Mercari gives and whether there are more. A search card shows no rating, shipping or delivery: those fields are null here, and get-product gives them. A search with no match returns an empty list. A browser Mercari refuses ends with a blocked error.
 
 - Site: mercari.com
 - Address: `reduck/mercari.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/mercari.com/search-products
 
 ### What does "Search Mercari US products" do?
 
-Search the listings of Mercari US (mercari.com) by text, category or brand, with the filters of its search page: condition, on sale or sold, price range in US dollars, and its sort orders. Returns up to limit items from the first results Mercari loads (100 for a search, 50 when only one brand or one category is given, which opens that brand or category page), each with id, title, URL, photo, price, the earlier price when the seller lowered it, the deal label as Mercari writes it, brand and category with their ids, condition and status, plus the count of results Mercari gives and whether there are more. A search with no match returns an empty list.
+Search the listings of Mercari US (mercari.com) by text, category or brand, with the filters of its search page: condition, on sale or sold, price range in US dollars, and its sort orders. Returns up to limit items from the first results Mercari loads (100 for a search, 50 when only one brand or one category is given, which opens that brand or category page), each with id, name, URL, photos, price, the earlier price when the seller lowered it, the deal label as Mercari writes it, brand and category with their ids, condition, status and availability (the SOLD badge of a sold item), plus the count of results Mercari gives and whether there are more. A search card shows no rating, shipping or delivery: those fields are null here, and get-product gives them. A search with no match returns an empty list. A browser Mercari refuses ends with a blocked error.
 
 ### How do I automatically search Mercari US products on mercari.com?
 

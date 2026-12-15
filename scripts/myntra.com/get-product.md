@@ -4,7 +4,7 @@ Automatically get Myntra product on myntra.com. Get one Myntra product with its 
 
 - Site: myntra.com
 - Address: `reduck/myntra.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-14 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,14 +40,20 @@ npx @reduck-ai/cli@latest run --script reduck/myntra.com/get-product
 - `sellers` (array, optional)
 - `category` (string | null, optional)
 - `currency` (string, optional)
+- `delivery` (string | null, optional): Null: the page shows its delivery line only for a pincode.
+- `condition` (string | null, optional): Null: Myntra states no condition.
+- `availability` (string | null, optional): Null: the page shows no stock line before a size is chosen, and its delivery line only for a pincode.
+- `out_of_stock` (boolean, optional)
 - `rating_count` (integer | null, optional)
+- `review_count` (integer | null, optional): The count beside the rating ("22 Ratings").
+- `shipping_price` (number | null, optional): Null: the page shows a delivery price only for a pincode.
 - `country_of_origin` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get Myntra product" do?
 
-Read one myntra.com product by its link: name, brand, price and MRP in rupees, colour, category, gender, country of origin, rating, rating count, details, images, sellers, and every size with its sku, price and availability. Takes the link Search Myntra products returns.
+Read one myntra.com product by its link: name, brand, price and MRP in rupees, colour, category, gender, country of origin, rating, review count, details, images, sellers, whether it is out of stock, and every size with its sku, price and availability. Delivery and its price show only for a pincode, so they are null. Takes the link Search Myntra products returns. Myntra answers datacenter browsers differently: run it from an Indian address.
 
 ### How do I automatically get Myntra product on myntra.com?
 
@@ -63,7 +69,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, mrp, url, name, brand, price, sizes, colour, gender, images, rating, details, sellers, category, currency, rating_count, country_of_origin.
+It returns id, mrp, url, name, brand, price, sizes, colour, gender, images, rating, details, sellers, category, currency, delivery, condition, availability, out_of_stock, rating_count, review_count, shipping_price, country_of_origin.
 
 ### Do I need to be logged in to myntra.com?
 

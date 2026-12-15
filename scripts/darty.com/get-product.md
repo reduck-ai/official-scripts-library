@@ -4,7 +4,7 @@ Automatically get Darty product on darty.com. Get one Darty.com product with its
 
 - Site: darty.com
 - Address: `reduck/darty.com/get-product`
-- Updated: 2026-12-07 (v6)
+- Updated: 2026-12-14 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

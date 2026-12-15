@@ -4,7 +4,7 @@ Automatically search Myntra products on myntra.com. Search Myntra products by ke
 
 - Site: myntra.com
 - Address: `reduck/myntra.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-14 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/myntra.com/search-products
 
 ### What does "Search Myntra products" do?
 
-Search myntra.com by keyword, one results page at a time: each product's id, link, name, brand, price and MRP in rupees, discount, rating, rating count, sizes, gender, category, colour and image, with the result count and whether more pages follow.
+Search myntra.com by keyword, one results page at a time: each product's id, link, name, brand, price and MRP in rupees, discount, rating, review count, sizes, gender, category, colour and image, with the result count and whether more pages follow. A card shows no stock, condition or delivery, so those fields are null. Myntra answers datacenter browsers differently: run it from an Indian address.
 
 ### How do I automatically search Myntra products on myntra.com?
 

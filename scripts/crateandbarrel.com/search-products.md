@@ -4,7 +4,7 @@ Automatically search Crate & Barrel products on crateandbarrel.com. Search the C
 
 - Site: crateandbarrel.com
 - Address: `reduck/crateandbarrel.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-14 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -21,23 +21,26 @@ npx @reduck-ai/cli@latest run --script reduck/crateandbarrel.com/search-products
 
 ## Input
 
-- `query` (string, required): Words to search for, as typed in the site's search box (for example "table lamp").
+- `query` (string, required): Words to search for, as typed in the site's search box (for example "table lamp"), or a product id.
 - `page` (integer, optional): Page of results, 100 products a page.
+- `sort` (string, optional): Order of the results, as the site's sort menu offers it.
 
 ## Output
 
 - `page` (integer, required)
+- `sort` (string, required)
 - `items` (array, required)
 - `query` (string, required)
-- `total_pages` (integer | null, required)
+- `currency` (string, required): The currency of every price: USD.
+- `total_pages` (integer, required)
 - `has_next_page` (boolean, required)
-- `total_results` (integer, required): Number of products the site found for the query.
+- `total_results` (integer, required): Number of products the site finds for the query.
 
 ## FAQ
 
 ### What does "Search Crate & Barrel products" do?
 
-Search the Crate & Barrel catalogue (crateandbarrel.com, US) for a query and return one page of products (100 a page, in the site's order): id, name, link, price, regular price, rating, review count, image and color variants, with the total number of results.
+Search the Crate & Barrel catalogue (crateandbarrel.com, US) for a query and return one page of products (100 a page), in the site's order or a sort of its menu: id, name, link, price, regular price, price label (Sale, Clearance), pictures, rating, review count, free shipping, stock codes, brand, category and colors, with the total number of results.
 
 ### How do I automatically search Crate & Barrel products on crateandbarrel.com?
 
@@ -49,11 +52,11 @@ You do not need one. "Search Crate & Barrel products" drives the real crateandba
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, sort.
 
 ### What does it return?
 
-It returns page, items, query, total_pages, has_next_page, total_results.
+It returns page, sort, items, query, currency, total_pages, has_next_page, total_results.
 
 ### Do I need to be logged in to crateandbarrel.com?
 

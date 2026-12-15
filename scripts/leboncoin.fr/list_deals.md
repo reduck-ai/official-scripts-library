@@ -4,7 +4,7 @@ Automatically list Leboncoin deals (Bons plans) on leboncoin.fr. List the offers
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

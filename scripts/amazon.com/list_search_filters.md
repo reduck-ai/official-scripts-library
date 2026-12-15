@@ -4,7 +4,7 @@ Automatically list Amazon search filters on amazon.com. List the filters Amazon 
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/list_search_filters`
-- Updated: 2026-12-11 (v10)
+- Updated: 2026-12-14 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com/list_search_filters
 
 ### What does "List Amazon search filters" do?
 
-List the filters Amazon offers for a product search: the departments, the sort orders, and the refinements of its left column for this query (Prime and delivery speed, brands, customer reviews, price bands, condition, seller, deals, and the product's own attributes such as length or color). Each filter comes with the value Search Amazon products takes: department and sort as they are, refinements as group:value. Refinements depend on the query and the department, so ask for the search you will run.
+List the filters Amazon offers for a product search: the departments, the sort orders, and the refinements of its left column for this query (Prime and delivery speed, brands, customer reviews, price bands, condition, seller, deals, and the product's own attributes such as length or color). Each filter comes with the value Search Amazon products takes: department and sort as they are, refinements as group:value. Refinements depend on the query and the department, so ask for the search you will run. When Amazon refuses this browser, the run fails with cause "blocked": run it again on a different browser.
 
 ### How do I automatically list Amazon search filters on amazon.com?
 

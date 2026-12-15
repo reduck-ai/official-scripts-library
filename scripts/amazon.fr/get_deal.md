@@ -4,7 +4,7 @@ Automatically get an Amazon.fr deal on amazon.fr. Get one Amazon.fr deal and eve
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get_deal`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,21 +26,21 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.fr/get_deal
 
 ## Output
 
-- `url` (string, required)
-- `deal_id` (string, required)
-- `products` (array, required)
-- `ends_at` (string | null, optional)
-- `deal_type` (string | null, optional)
-- `deal_label` (string | null, optional)
-- `deal_state` (string | null, optional)
-- `discount_label` (string | null, optional)
-- `percent_claimed` (number | null, optional)
+- `url` (string, required): The deals page of this deal, as Amazon opened it.
+- `deal_id` (string, required): Amazon's id for the deal, as asked.
+- `products` (array, required): Every product the deal covers, as its card shows it.
+- `ends_at` (string | null, optional): End of the deal's countdown, ISO 8601 in UTC. Null when the page shows none.
+- `deal_type` (string | null, optional): Amazon's kind of deal: LIGHTNING_DEAL, BEST_DEAL or TOP_DEAL.
+- `deal_label` (string | null, optional): The deal's label as the page writes it, or "Ends in" before a countdown. Null when the page shows none.
+- `deal_state` (string | null, optional): Amazon's state of the deal, for example AVAILABLE.
+- `discount_label` (string | null, optional): The discount badge as the page writes it, for example "20% off".
+- `percent_claimed` (number | null, optional): Share of a lightning deal already claimed, in percent. Null for other deals.
 
 ## FAQ
 
 ### What does "Get an Amazon.fr deal" do?
 
-Get one Amazon.fr deal by its id (deal_id from List Amazon.fr deals or Get Amazon.fr product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, title, URL, image, deal price and list price, rating and review count. A deal that has ended or does not exist is refused with a message that says so.
+Get one Amazon.fr deal by its id (deal_id from List Amazon.fr deals or Get Amazon.fr product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, name, URL, images, deal price and list price, rating and review count. A deal card shows no delivery line: shipping_price and delivery are null. A deal that has ended or does not exist is refused with a message that says so. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically get an Amazon.fr deal on amazon.fr?
 

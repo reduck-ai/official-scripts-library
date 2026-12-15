@@ -4,7 +4,7 @@ Automatically list Amazon.es search filters on amazon.es. List the filters Amazo
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/list_search_filters`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/list_search_filters
 
 ### What does "List Amazon.es search filters" do?
 
-List the filters Amazon.es offers for a product search: departments, sort orders and the refinements of its left column for this query. Each filter gives the value Search Amazon.es products takes.
+List the filters Amazon.es offers for a product search: departments, sort orders and the refinements of its left column for this query. Each filter gives the value Search Amazon.es products takes. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically list Amazon.es search filters on amazon.es?
 

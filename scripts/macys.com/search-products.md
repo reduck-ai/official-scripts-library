@@ -4,7 +4,7 @@ Automatically search Macy's products on macys.com. Search Macy's products by tex
 
 - Site: macys.com
 - Address: `reduck/macys.com/search-products`
-- Updated: 2026-12-05 (v8)
+- Updated: 2026-12-15 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/macys.com/search-products
 
 ### What does "Search Macy's products" do?
 
-Search Macys.com by free-text query, one page at a time: total results and pages, has_next_page, and for each product its id, name, brand, link, price and regular price in US dollars, the price text and deal label Macy's shows, rating, review count and every picture of its card. A page past the last returns an empty list. Pass a product id or link to Get Macy's product. On a cloud browser, run it in us-east-1: Macy's refuses the other regions.
+Search Macys.com by free-text query, one page at a time: total results and pages, has_next_page, and for each product its id, name, brand, link, price and regular price in US dollars, the price text and deal label Macy's shows, rating, review count and every picture of its card. A card shows no stock or delivery line: Get Macy's product gives them. A page past the last returns an empty list. Macy's serves only browsers in the United States: callers must run it there. When Macy's refuses this browser, the run fails with cause "blocked": run it again on a different browser.
 
 ### How do I automatically search Macy's products on macys.com?
 

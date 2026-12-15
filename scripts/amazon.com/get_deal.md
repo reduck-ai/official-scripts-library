@@ -4,7 +4,7 @@ Automatically get an Amazon deal on amazon.com. Get an Amazon.com deal by its id
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get_deal`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com/get_deal
 
 ### What does "Get an Amazon deal" do?
 
-Get one Amazon.com deal by its id (deal_id from List Amazon deals or Get Amazon product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, title, URL, image, deal price, list price, rating and review count. A deal that has ended or does not exist is refused with a message that says so.
+Get one Amazon.com deal by its id (deal_id from List Amazon deals or Get Amazon product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, name, URL, images, deal price, list price, rating and review count. A deal that has ended or does not exist is refused with a message that says so. When Amazon refuses this browser, the run fails with cause "blocked": run it again on a different browser.
 
 ### How do I automatically get an Amazon deal on amazon.com?
 

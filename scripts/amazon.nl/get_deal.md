@@ -4,7 +4,7 @@ Automatically get an Amazon.nl deal on amazon.nl. Get one Amazon.nl deal with ev
 
 - Site: amazon.nl
 - Address: `reduck/amazon.nl/get_deal`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,21 +25,21 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.nl/get_deal
 
 ## Output
 
-- `url` (string, required)
-- `deal_id` (string, required)
-- `products` (array, required)
-- `ends_at` (string | null, optional)
-- `deal_type` (string | null, optional)
-- `deal_label` (string | null, optional)
-- `deal_state` (string | null, optional)
-- `discount_label` (string | null, optional)
-- `percent_claimed` (number | null, optional)
+- `url` (string, required): The deal page read.
+- `deal_id` (string, required): Amazon's id for the deal.
+- `products` (array, required): Every product of the deal.
+- `ends_at` (string | null, optional): End of the deal's countdown, ISO 8601 in UTC. Null when the page shows none.
+- `deal_type` (string | null, optional): Amazon's kind of deal: LIGHTNING_DEAL, BEST_DEAL or TOP_DEAL.
+- `deal_label` (string | null, optional): The deal's label as the page writes it, or "Ends in" before a countdown.
+- `deal_state` (string | null, optional): Amazon's state of the deal, for example AVAILABLE.
+- `discount_label` (string | null, optional): The discount badge as the page writes it, for example "20% off".
+- `percent_claimed` (number | null, optional): Share of a lightning deal already claimed, in percent.
 
 ## FAQ
 
 ### What does "Get an Amazon.nl deal" do?
 
-Read one deal on Amazon.nl by its deal id (the 8-character id in an amazon.nl/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, title, URL, image, deal price and list price with their labels, rating, review count and brand. A deal that Amazon shows no product for is refused.
+Read one deal on Amazon.nl by its deal id (the 8-character id in an amazon.nl/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, name, URL, images, deal price and list price with their labels, rating, review count and brand. A deal that Amazon shows no product for is refused. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically get an Amazon.nl deal on amazon.nl?
 

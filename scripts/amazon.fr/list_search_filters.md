@@ -4,7 +4,7 @@ Automatically list Amazon.fr search filters on amazon.fr. List the filters Amazo
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/list_search_filters`
-- Updated: 2026-11-30 (v1)
+- Updated: 2026-12-14 (v1)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.fr/list_search_filters
 
 ### What does "List Amazon.fr search filters" do?
 
-List the filters Amazon.fr offers for a product search: the departments, the sort orders, and the refinements of its left column for this query (Prime and delivery speed, brands, customer reviews, price bands, condition, seller, deals, and the product's own attributes such as length or color). Each filter comes with the value Search Amazon products takes: department and sort as they are, refinements as group:value. Refinements depend on the query and the department, so ask for the search you will run.
+List the filters Amazon.fr offers for a product search: the departments, the sort orders, and the refinements of its left column for this query (Prime and delivery speed, brands, customer reviews, price bands, condition, seller, deals, and the product's own attributes such as length or color). Each filter comes with the value Search Amazon products takes: department and sort as they are, refinements as group:value. Refinements depend on the query and the department, so ask for the search you will run. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically list Amazon.fr search filters on amazon.fr?
 

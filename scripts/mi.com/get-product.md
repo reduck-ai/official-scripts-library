@@ -4,7 +4,7 @@ Automatically get Xiaomi product on mi.com. Get one product of the Xiaomi UK sto
 
 - Site: mi.com
 - Address: `reduck/mi.com/get-product`
-- Updated: 2026-12-10 (v5)
+- Updated: 2026-12-14 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -37,6 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/mi.com/get-product
 - `options` (array, optional)
 - `currency` (string, optional): GBP for uk, EUR for the other stores.
 - `delivery` (string | null, optional): The text of the store's delivery box on the page, in its words, e.g. "Lieferung in 2–5 Werktagen." with its lines for large items, or the UK's "Free for orders over £59".
+- `condition` (string | null, optional): Null: the store sells new items and its buy page shows no condition.
 - `product_id` (string | null, optional)
 - `availability` (string | null, optional): The stock line of the selected variant, in the page's words. Null when the page shows none.
 - `review_count` (integer | null, optional)
@@ -63,7 +64,7 @@ Required: product. Optional: store.
 
 ### What does it return?
 
-It returns url, name, slug, price, store, images, rating, options, currency, delivery, variants, product_id, availability, review_count, shipping_price, selected_item_id.
+It returns url, name, slug, price, store, images, rating, options, currency, delivery, variants, condition, product_id, availability, review_count, shipping_price, selected_item_id.
 
 ### Do I need to be logged in to mi.com?
 

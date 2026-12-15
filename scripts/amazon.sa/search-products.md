@@ -1,10 +1,10 @@
 # Search Amazon.sa products
 
-Automatically search Amazon.sa products on amazon.sa. Search Amazon.sa (Saudi Arabia) by free-text query, with Amazon's own filters: department, sort order, price range and the refinements of its left column (brand, customer reviews, delivery, the product's attributes). Returns one page of results (limit cuts it): query, page, url, currency, has_next_page and items (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats). Prices are in the currency the store displays, returned as currency: Saudi riyal (SAR) unless the browser prefers another. has_next_page is false on the last page, on a page past the last one and when nothing matches; then Amazon can still show a few unrelated sponsored products.
+Automatically search Amazon.sa products on amazon.sa. Search Amazon.sa (Saudi Arabia) by free-text query, with Amazon's own filters: department, sort order, price range and the refinements of its left column (brand, customer reviews, delivery, the product's attributes). Returns one page of results: query, page, zip, url, currency, has_next_page and items (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, sponsored, deal, badges, formats). delivery is the card's first delivery line as Amazon writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. Prices are in the currency the store displays, returned as currency: Saudi riyal (SAR) unless the browser prefers another. has_next_page is false on the last page, on a page past the last one and when nothing matches; then Amazon can still show a few unrelated sponsored products. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
 
 - Site: amazon.sa
 - Address: `reduck/amazon.sa/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,7 +20,6 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.sa/search-products
 - `query` (string, required): Free-text search query, in English or Arabic, for example air fryer.
 - `page` (integer, optional): Result page, from 1 (Amazon stops near page 20). has_next_page says when to stop.
 - `sort` (string, optional): Sort order: relevanceblender (featured, the default), price-asc-rank, price-desc-rank, review-rank (average customer review), date-desc-rank (newest arrivals), exact-aware-popularity-rank (best sellers).
-- `limit` (integer, optional): Return at most this many results of the page, in page order. Omit for all of them.
 - `price_max` (number, optional): Maximum price, in Saudi riyal.
 - `price_min` (number, optional): Minimum price, in Saudi riyal.
 - `department` (string, optional): Department to search in, as its search alias (the i= parameter of an Amazon.sa results URL), for example electronics. Default: all departments.
@@ -28,18 +27,19 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.sa/search-products
 
 ## Output
 
-- `url` (string, required): The results URL the run read.
+- `url` (string, required)
+- `zip` (string, required): Empty: amazon.sa has no postcode, it delivers by city, and the store keeps the location Amazon sets for the browser.
 - `page` (integer, required)
-- `items` (array, required): The results in page order, sponsored ones included.
+- `items` (array, required): The results in page order, sponsored ones included. When nothing matches the query, Amazon can still show a few sponsored products that are not about it.
 - `query` (string, required)
-- `currency` (string, required): ISO 4217 code of every price in this result, as the store displays it.
-- `has_next_page` (boolean, required)
+- `currency` (string, required): ISO 4217 code of the currency of every price in this result, as the store displays it: the store's own (Saudi riyal, SAR) unless the browser prefers another, which Amazon then shows instead.
+- `has_next_page` (boolean, required): True when Amazon offers a next page of results for this search. False on the last page, on a page past the last one, and when nothing matches the query.
 
 ## FAQ
 
 ### What does "Search Amazon.sa products" do?
 
-Search Amazon.sa (Saudi Arabia) by free-text query, with Amazon's own filters: department, sort order, price range and the refinements of its left column (brand, customer reviews, delivery, the product's attributes). Returns one page of results (limit cuts it): query, page, url, currency, has_next_page and items (asin, title, url, price, list_price, rating, review_count, image_url, sponsored, deal, badges, formats). Prices are in the currency the store displays, returned as currency: Saudi riyal (SAR) unless the browser prefers another. has_next_page is false on the last page, on a page past the last one and when nothing matches; then Amazon can still show a few unrelated sponsored products.
+Search Amazon.sa (Saudi Arabia) by free-text query, with Amazon's own filters: department, sort order, price range and the refinements of its left column (brand, customer reviews, delivery, the product's attributes). Returns one page of results: query, page, zip, url, currency, has_next_page and items (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, sponsored, deal, badges, formats). delivery is the card's first delivery line as Amazon writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. Prices are in the currency the store displays, returned as currency: Saudi riyal (SAR) unless the browser prefers another. has_next_page is false on the last page, on a page past the last one and when nothing matches; then Amazon can still show a few unrelated sponsored products. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically search Amazon.sa products on amazon.sa?
 
@@ -51,11 +51,11 @@ You do not need one. "Search Amazon.sa products" drives the real amazon.sa pages
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, limit, price_max, price_min, department, refinements.
+Required: query. Optional: page, sort, price_max, price_min, department, refinements.
 
 ### What does it return?
 
-It returns url, page, items, query, currency, has_next_page.
+It returns url, zip, page, items, query, currency, has_next_page.
 
 ### Do I need to be logged in to amazon.sa?
 

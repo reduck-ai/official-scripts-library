@@ -4,7 +4,7 @@ Automatically get Crate & Barrel product on crateandbarrel.com. Get a Crate & Ba
 
 - Site: crateandbarrel.com
 - Address: `reduck/crateandbarrel.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-14 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,32 +25,33 @@ npx @reduck-ai/cli@latest run --script reduck/crateandbarrel.com/get-product
 
 ## Output
 
-- `id` (string, required): Product id (SKU).
+- `id` (string, required): Product id (SKU): the number after /s in the product link.
 - `url` (string | null, required)
 - `name` (string, required)
 - `price` (number | null, required): Current price in USD.
-- `currency` (string | null, required)
-- `variants` (array, required): Each variant is its own product id. Empty when the product has no color or size choices.
-- `availability` (string | null, required): schema.org availability the page gives, for example InStock, OutOfStock, BackOrder.
+- `images` (array, required)
+- `rating` (number | null, required): Average rating out of 5. Null when no one rated it.
+- `currency` (string | null, required): USD. Null when price is null.
+- `variants` (array, required): The products of its family that the site's search lists with it, each its own product id. Often only this product: the other sizes and colors of a family are not all listed.
+- `condition` (null, required): Always null: Crate & Barrel sells new products and shows no condition.
+- `review_count` (integer | null, required)
+- `shipping_price` (number | null, required): 0 when the site gives the product free shipping. Null otherwise: the site's delivery price depends on the order (free from $79 on many items, a fee for furniture).
 - `brand` (string | null, optional)
-- `images` (array, optional)
-- `rating` (number | null, optional)
-- `details` (string | null, optional)
+- `colors` (array, optional)
+- `is_new` (boolean | null, optional)
 - `category` (string | null, optional)
-- `family_id` (string | null, optional)
-- `list_price` (number | null, optional): Regular price in USD.
-- `price_text` (string | null, optional): The price as the site writes it.
+- `family_id` (string | null, optional): The id of its family of sizes and colors.
+- `list_price` (number | null, optional): Regular price in USD. Higher than price when the product is reduced.
 - `description` (string | null, optional)
-- `review_count` (integer | null, optional)
-- `is_backordered` (boolean | null, optional)
-- `can_add_to_cart` (boolean, optional): True when the page lets a person add the product to the cart.
-- `delivery_message` (string | null, optional): The delivery date the page shows, for example "Arrives Tue, Dec 1".
+- `price_label` (string | null, optional): The site's word for a reduced price, for example "Sale" or "Clearance". Null at the regular price.
+- `stock_status` (array, optional): The stock codes the site's search gives for the product, for example InStock, Backorder, OutOfStock. Not a line the page writes.
+- `free_shipping` (boolean | null, optional)
 
 ## FAQ
 
 ### What does "Get Crate & Barrel product" do?
 
-Read one Crate & Barrel product (crateandbarrel.com, US) from its id or link: name, price, regular price, currency, stock status and delivery message, rating, review count, images, brand, category, description, and its variants (color, size) with the id of each.
+Read one Crate & Barrel product (crateandbarrel.com, US) from its id or link, as the site's search gives it: name, price, regular price, price label (Sale, Clearance), pictures, rating, review count, free shipping, stock codes, brand, category, colors, description and family id. It gives no delivery date and no size options.
 
 ### How do I automatically get Crate & Barrel product on crateandbarrel.com?
 
@@ -66,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, details, category, currency, variants, family_id, list_price, price_text, description, availability, review_count, is_backordered, can_add_to_cart, delivery_message.
+It returns id, url, name, brand, price, colors, images, is_new, rating, category, currency, variants, condition, family_id, list_price, description, price_label, review_count, stock_status, free_shipping, shipping_price.
 
 ### Do I need to be logged in to crateandbarrel.com?
 

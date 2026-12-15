@@ -4,7 +4,7 @@ Automatically search Xiaomi products on mi.com. Search the Xiaomi UK store and g
 
 - Site: mi.com
 - Address: `reduck/mi.com/search-products`
-- Updated: 2026-12-10 (v5)
+- Updated: 2026-12-14 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

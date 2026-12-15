@@ -4,7 +4,7 @@ Automatically get Amazon Bestsellers by Category on amazon.com. Read Amazon's Be
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/get_bestsellers_category`
-- Updated: 2026-11-30 (v10)
+- Updated: 2026-12-14 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com/get_bestsellers_categor
 
 ### What does "Get Amazon Bestsellers by Category" do?
 
-Reads Amazon's Best Sellers list for a top-level category (rank, title, price, rating, review count). Prices are in the currency the store displays, returned as currency: US dollars unless the browser prefers another.
+Reads Amazon's Best Sellers list for a top-level category (rank, title, price, rating, review count). Prices are in the currency the store displays, returned as currency: US dollars unless the browser prefers another. When Amazon refuses this browser, the run fails with cause "blocked": run it again on a different browser.
 
 ### How do I automatically get Amazon Bestsellers by Category on amazon.com?
 

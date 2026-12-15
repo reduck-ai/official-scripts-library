@@ -4,7 +4,7 @@ Automatically list Barnes & Noble deals on barnesandnoble.com. List the deals of
 
 - Site: barnesandnoble.com
 - Address: `reduck/barnesandnoble.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

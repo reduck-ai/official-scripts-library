@@ -4,7 +4,7 @@ Automatically get Amazon.it product offers from all sellers on amazon.it. List e
 
 - Site: amazon.it
 - Address: `reduck/amazon.it/get-product-offers`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-14 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.it/get-product-offers
 
 ### What does "Get Amazon.it product offers from all sellers" do?
 
-List every seller offering an Amazon.it product, one page of 10 offers at a time: price as the page shows it, condition, seller name and id, seller rating, ships-from and delivery estimate. Page 1 also carries the buy-box offer. Prices are pinned to an Italian postcode.
+List every seller offering an Amazon.it product, one page of 10 offers at a time: price as a number with its currency code and the page's text, condition, seller name and id, seller rating, ships-from and delivery estimate. Page 1 also carries the buy-box offer. Prices are pinned to an Italian postcode. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically get Amazon.it product offers from all sellers on amazon.it?
 

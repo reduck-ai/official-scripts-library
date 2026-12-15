@@ -4,7 +4,7 @@ Automatically get Amazon.in product on amazon.in. Get one Amazon.in product: tit
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/get-product`
-- Updated: 2026-12-12 (v7)
+- Updated: 2026-12-14 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -61,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.in/get-product
 
 ### What does "Get Amazon.in product" do?
 
-Fetch a single Amazon.in product page by ASIN. Returns name, byline, brand, price and its currency, list_price, rating, review_count, rating_breakdown, availability, breadcrumb, image_url, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty.
+Fetch a single Amazon.in product page by ASIN. Returns name, byline, brand, price and its currency, list_price, shipping_price, delivery, rating, review_count, rating_breakdown, availability, condition, breadcrumb, image_url, images, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. delivery is the featured offer's first delivery line as the page writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a minimum basket) or with no price. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically get Amazon.in product on amazon.in?
 

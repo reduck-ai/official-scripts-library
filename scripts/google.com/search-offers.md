@@ -4,7 +4,7 @@ Automatically search Google Shopping offers on google.com. Search Google Shoppin
 
 - Site: google.com
 - Address: `reduck/google.com/search-offers`
-- Updated: 2026-12-09 (v16)
+- Updated: 2026-12-14 (v17)
 - Author: Reduck AI (reduck)
 
 ## About

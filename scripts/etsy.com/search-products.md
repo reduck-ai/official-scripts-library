@@ -4,7 +4,7 @@ Automatically search Etsy products on etsy.com. Search Etsy listings by keyword 
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/search-products`
-- Updated: 2026-12-07 (v6)
+- Updated: 2026-12-14 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/etsy.com/search-products
 
 ### What does "Search Etsy products" do?
 
-Search Etsy (etsy.com) listings by keyword, one results page (about 60 listings, ads included as Etsy shows them) at a time. Returns Etsy's match total, whether a next page exists, and for each listing its id (the productId other Etsy scripts take), name, link, price, original price when on sale, currency, shop and image. Digital downloads are excluded, as Etsy does by default. A query with no match returns an empty list; Etsy often shows near matches instead. A page past the last one returns an empty list. On a managed browser, set the country to US, or run it on your paired browser: Etsy blocks the search from a datacenter address.
+Search Etsy (etsy.com) listings by keyword, one results page (about 60 listings, ads included as Etsy shows them) at a time. Returns Etsy's match total, whether a next page exists, and for each listing its id (the productId other Etsy scripts take), name, link, price, original price when on sale, currency, shop, image, and free shipping when the card shows it (shipping_price 0 and its line in delivery; null when the card shows no delivery price). Digital downloads are excluded, as Etsy does by default. A query with no match returns an empty list; Etsy often shows near matches instead. A page past the last one returns an empty list. When Etsy refuses this browser, the run fails with cause blocked: run it again on another browser. On a managed browser, set the country to US, or run it on your paired browser: Etsy blocks the search from a datacenter address.
 
 ### How do I automatically search Etsy products on etsy.com?
 

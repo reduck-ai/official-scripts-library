@@ -4,7 +4,7 @@ Automatically get Amazon.es bestsellers by category on amazon.es. Get the Amazon
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get_bestsellers_category`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/get_bestsellers_category
 
 ### What does "Get Amazon.es bestsellers by category" do?
 
-Read Amazon.es's Best Sellers list for a top-level category: rank, ASIN, title, price, rating and review count. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pass the category's URL slug, as it appears on amazon.es/gp/bestsellers.
+Read Amazon.es's Best Sellers list for a top-level category: rank, ASIN, title, price, rating and review count. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pass the category's URL slug, as it appears on amazon.es/gp/bestsellers. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically get Amazon.es bestsellers by category on amazon.es?
 

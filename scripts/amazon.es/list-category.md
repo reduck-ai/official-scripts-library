@@ -4,7 +4,7 @@ Automatically list Amazon.es category page on amazon.es. Get the products of one
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/list-category`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-14 (v1)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/list-category
 
 ### What does "List Amazon.es category page" do?
 
-List one page of an Amazon.es search or category listing, from its link as shown on Amazon: the products in page order (ASIN, position, sponsored flag). Pass the ASINs to Get Amazon.es product for details.
+List one page of an Amazon.es search or category listing, from its link as shown on Amazon: the products in page order (ASIN, position, sponsored flag). Pass the ASINs to Get Amazon.es product for details. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
 
 ### How do I automatically list Amazon.es category page on amazon.es?
 

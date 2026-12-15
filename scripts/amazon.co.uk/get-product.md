@@ -4,7 +4,7 @@ Automatically get Amazon.co.uk product on amazon.co.uk. Get the full details of 
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get-product`
-- Updated: 2026-12-12 (v10)
+- Updated: 2026-12-14 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -61,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/get-product
 
 ### What does "Get Amazon.co.uk product" do?
 
-Fetch one Amazon.co.uk product page by ASIN: name, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. Prices are in pounds (GBP), as a UK shopper sees them, whatever the country of the browser: the script sets the store's currency and a UK postcode. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Early Black Friday" or "Ends in" before a countdown) and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant.
+Fetch one Amazon.co.uk product page by ASIN: name, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery line and shipping price, delivery estimate, return policy and seller. Prices are in pounds (GBP), as a UK shopper sees them, whatever the country of the browser: the script sets the store's currency and a UK postcode. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Early Black Friday" or "Ends in" before a countdown) and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. When Amazon refuses the browser, the run fails at once with cause "blocked": run it again on another browser.
 
 ### How do I automatically get Amazon.co.uk product on amazon.co.uk?
 

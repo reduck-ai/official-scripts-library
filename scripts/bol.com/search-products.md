@@ -4,7 +4,7 @@ Automatically search bol.com products on bol.com. Search bol.com and get one pag
 
 - Site: bol.com
 - Address: `reduck/bol.com/search-products`
-- Updated: 2026-12-05 (v7)
+- Updated: 2026-12-14 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/bol.com/search-products
 
 ### What does "Search bol.com products" do?
 
-Search bol.com (Netherlands, Dutch site) by free text and get one page of results: for each product its id, name, link, brand, seller, price in euros, picture, rating, review count, whether it is sponsored and whether it has an offer to buy now. Also returns the number of the last page and the product categories the search offers, each with the id to pass back as category_id to narrow the search. Page 1 is the default; stop paging at the last page. A search with no result returns an empty list. Pass a product id to Get bol.com product. On a cloud browser, run it with country "NL": bol.com shows an "Access blocked" page to datacenter browsers, and the script then fails with an error that says so.
+Search bol.com (Netherlands, Dutch site) by free text and get one page of results: for each product its id, name, link, brand, seller, price in euros, picture, rating, review count, availability, condition, delivery line, whether it is sponsored and whether it has an offer to buy now. Also returns the number of the last page and the product categories the search offers, each with the id to pass back as category_id to narrow the search. Page 1 is the default; stop paging at the last page; a page past the last returns an empty list. Pass a product id to Get bol.com product. On a cloud browser, run it with country "NL".
 
 ### How do I automatically search bol.com products on bol.com?
 

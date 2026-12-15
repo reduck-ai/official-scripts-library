@@ -4,7 +4,7 @@ Automatically get an Amazon.de deal on amazon.de. Get the details of one Amazon.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/get_deal`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -26,21 +26,21 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.de/get_deal
 
 ## Output
 
-- `url` (string, required)
-- `deal_id` (string, required)
-- `products` (array, required)
-- `ends_at` (string | null, optional)
-- `deal_type` (string | null, optional)
-- `deal_label` (string | null, optional)
-- `deal_state` (string | null, optional)
-- `discount_label` (string | null, optional)
-- `percent_claimed` (number | null, optional)
+- `url` (string, required): The deal's page read.
+- `deal_id` (string, required): Amazon's id for the deal: 8 hexadecimal characters.
+- `ends_at` (string | null, required): End of the deal's countdown, ISO 8601 in UTC. Null when the page shows none.
+- `products` (array, required): Every product the deal covers, as its cards show them.
+- `deal_type` (string | null, required): Amazon's kind of deal: LIGHTNING_DEAL, BEST_DEAL or TOP_DEAL.
+- `deal_label` (string | null, required): The deal's label as the page writes it, or "Ends in" before a countdown.
+- `deal_state` (string | null, required): Amazon's state of the deal, for example AVAILABLE.
+- `discount_label` (string | null, required): The discount badge as the page writes it, for example "20% off".
+- `percent_claimed` (number | null, required): Share of a lightning deal already claimed, in percent.
 
 ## FAQ
 
 ### What does "Get an Amazon.de deal" do?
 
-Get one Amazon.de deal by its id (deal_id from List Amazon.de deals or Get Amazon.de product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, title, URL, image, deal price and list price, rating and review count. A deal that has ended or does not exist is refused with a message that says so.
+Get one Amazon.de deal by its id (deal_id from List Amazon.de deals or Get Amazon.de product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, name, URL, images, deal price and list price, rating and review count. A deal card shows no stock or delivery line: availability, delivery and shipping_price are null, and Get Amazon.de product gives them. A deal that has ended or does not exist is refused with a message that says so. When Amazon refuses the browser, the run fails at once with cause "blocked": run it again on another browser.
 
 ### How do I automatically get an Amazon.de deal on amazon.de?
 

@@ -4,7 +4,7 @@ Automatically get GameStop product on gamestop.com. Read a GameStop product: pri
 
 - Site: gamestop.com
 - Address: `reduck/gamestop.com/get-product`
-- Updated: 2026-12-12 (v9)
+- Updated: 2026-12-15 (v10)
 - Author: Reduck AI (reduck)
 
 ## About

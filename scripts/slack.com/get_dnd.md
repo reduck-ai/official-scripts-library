@@ -1,11 +1,15 @@
 # Get Slack Do-Not-Disturb
 
-Automatically get Slack Do-Not-Disturb on slack.com. Get your (or another user's) Do-Not-Disturb state: whether DND is on, its scheduled window, and any active snooze. Requires login.
+Automatically get Slack Do-Not-Disturb on slack.com. Check the Slack Do Not Disturb state of you or another user: on or off, its schedule and any active snooze.
 
 - Site: slack.com
 - Address: `reduck/slack.com/get_dnd`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to know if a person can get notifications now, before you send a message. You get whether Do Not Disturb is on, its scheduled hours and any snooze in progress. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns nextEnd, nextStart, dndEnabled, snoozeEnabled, snoozeEndtime.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/get_dnd, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/get_dnd

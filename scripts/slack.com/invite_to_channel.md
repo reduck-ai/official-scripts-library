@@ -1,11 +1,15 @@
 # Invite to Slack channel
 
-Automatically invite to Slack channel on slack.com. Add one or more members to a channel, identified by channel name/id and users given as @handles or user ids (U…). Returns which users were added and any that failed. Requires login.
+Automatically invite to Slack channel on slack.com. Add one or more members to a Slack channel and see who was added and who failed.
 
 - Site: slack.com
 - Address: `reduck/slack.com/invite_to_channel`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel name or id and the users as handles or user ids. It adds them to the channel as you. The answer lists the users that were added and the ones that failed. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns ok, failed, channel, invited.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/invite_to_channel, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/invite_to_channel

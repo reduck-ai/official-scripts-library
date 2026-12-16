@@ -1,11 +1,15 @@
 # List Slack channel members
 
-Automatically list Slack channel members on slack.com. List the members of a Slack channel by channel id (get it from List Slack channels), each with their id and display name, as Slack's member list shows them. Returns the first page Slack loads; nextCursor is set when Slack has more members than that page. Requires login and the workspace host.
+Automatically list Slack channel members on slack.com. List the members of a Slack channel with their id and display name.
 
 - Site: slack.com
 - Address: `reduck/slack.com/list_channel_members`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel id from the Slack channel list script and the workspace. It returns the first page of members that Slack loads, and tells you when there are more. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns channel, members, nextCursor.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/list_channel_members
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/list_channel_members

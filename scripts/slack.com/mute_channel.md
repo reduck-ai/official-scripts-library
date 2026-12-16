@@ -1,11 +1,15 @@
 # Mute Slack channel
 
-Automatically mute Slack channel on slack.com. Mute a Slack channel by id so it stops notifying and greys out in the sidebar. Returns muted, and alreadyMuted when it was muted before. Requires login and the workspace host.
+Automatically mute Slack channel on slack.com. Mute a Slack channel so it stops sending notifications.
 
 - Site: slack.com
 - Address: `reduck/slack.com/mute_channel`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel id and the workspace address. The channel turns grey in the sidebar. You get the result, and the run tells you if the channel was already muted. It changes your settings as you. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns ok, muted, channel, alreadyMuted.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/mute_channel, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/mute_channel

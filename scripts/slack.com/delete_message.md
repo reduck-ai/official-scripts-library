@@ -1,11 +1,15 @@
 # Delete Slack message
 
-Automatically delete Slack message on slack.com. Delete one of your own messages by channel (name or id) and message ts. Returns the channel and ts deleted. Requires login.
+Automatically delete Slack message on slack.com. Delete one of your own Slack messages by its channel and timestamp.
 
 - Site: slack.com
 - Address: `reduck/slack.com/delete_message`
-- Updated: 2026-11-24 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to remove a message you posted. It deletes the message as you, and returns the channel and timestamp it deleted. It works only on your own messages. It needs a browser signed in to Slack.
 
 ## Run it
 

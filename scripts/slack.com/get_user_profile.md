@@ -1,11 +1,15 @@
 # Get Slack user profile
 
-Automatically get Slack user profile on slack.com. Get one Slack member's full profile by member id (get it from List Slack members). Returns handle, real and display name, title, email (when visible), timezone, status and admin, owner, bot and guest flags. An id the workspace does not know is reported as such. Requires login.
+Automatically get Slack user profile on slack.com. Get the full profile of one Slack member: name, title, email, timezone and status.
 
 - Site: slack.com
 - Address: `reduck/slack.com/get_user_profile`
-- Updated: 2026-11-09 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a member id from List Slack members. You also see if the member is an admin, an owner, a bot or a guest. The email shows only when the workspace makes it visible. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -65,7 +69,7 @@ It returns id, tz, name, email, image, phone, title, is_bot, deleted, is_admin, 
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -77,6 +81,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/get_user_profile, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/get_user_profile

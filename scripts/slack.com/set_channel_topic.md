@@ -1,11 +1,15 @@
 # Set Slack channel topic
 
-Automatically set Slack channel topic on slack.com. Set a channel's topic (the short line shown in the header) by name or id. Topics are limited to 250 characters, and a longer one is refused up front rather than part-way through. Pass an empty string to clear the topic. Returns the applied topic. Requires login.
+Automatically set Slack channel topic on slack.com. Set or clear the topic of a Slack channel by its name or id.
 
 - Site: slack.com
 - Address: `reduck/slack.com/set_channel_topic`
-- Updated: 2026-11-16 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+The topic is the short line in the channel header. It changes the topic as you. A topic can have 250 characters at most, and a longer one is refused before any change. Give an empty text to clear it. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns ok, topic, channel, unchanged, workspace.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/set_channel_topic, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/set_channel_topic

@@ -1,11 +1,15 @@
 # Get the signed-in SNCF Connect user
 
-Automatically get the signed-in SNCF Connect user on sncf-connect.com. Report which SNCF Connect account this browser is signed in as: name and email from the account's personal space. When the browser is not signed in to SNCF Connect, the run fails with a signed-out error asking you to sign in, then retry.
+Automatically get the signed-in SNCF Connect user on sncf-connect.com. Check which SNCF Connect account this browser is signed in to: name and email.
 
 - Site: sncf-connect.com
 - Address: `reduck/sncf-connect.com/get_current_user`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other SNCF Connect scripts. If the browser is signed out, the run fails and asks you to sign in, then retry. It needs a browser signed in to SNCF Connect.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns name, email, loggedIn.
 
 ### Do I need to be logged in to sncf-connect.com?
 
-Yes. It acts as you on sncf-connect.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the sncf-connect.com cookies saved by the Reduck extension.
+Yes. It acts as you on sncf-connect.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for sncf-connect.com.
 
 ### Does it change anything on sncf-connect.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/sncf-connect.com/get_current_u
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/sncf-connect.com/get_current_user

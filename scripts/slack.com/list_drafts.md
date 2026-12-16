@@ -1,11 +1,15 @@
 # List Slack drafts
 
-Automatically list Slack drafts on slack.com. List your unsent message drafts. Returns each draft's id, destination channel(s) and text. Requires login.
+Automatically list Slack drafts on slack.com. List your unsent Slack message drafts, with their channels and text.
 
 - Site: slack.com
 - Address: `reduck/slack.com/list_drafts`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find messages you started and did not send. Each draft has its id, the channel or channels it is for, and its text. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns drafts, nextCursor.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/list_drafts, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/list_drafts

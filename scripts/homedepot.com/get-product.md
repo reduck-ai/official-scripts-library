@@ -4,7 +4,7 @@ Automatically get Home Depot product on homedepot.com. Get the details of one Ho
 
 - Site: homedepot.com
 - Address: `reduck/homedepot.com/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-15 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,32 +25,42 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.com/get-product
 
 ## Output
 
+- `images` (array, required)
 - `itemId` (string, required)
-- `currency` (string | null, required): ISO 4217 code of the currency the page shows the prices in, such as USD.
+- `currency` (string | null, required): ISO 4217 code of the prices: USD.
 - `upc` (string | null, optional)
 - `url` (string | null, optional)
 - `name` (string | null, optional)
 - `brand` (string | null, optional)
-- `image` (string | null, optional)
-- `price` (number | null, optional)
-- `images` (array, optional)
+- `price` (number | null, optional): The price at the store Home Depot chose for this browser.
 - `rating` (number | null, optional)
 - `buyable` (boolean | null, optional)
+- `inStock` (boolean | null, optional)
+- `condition` (null, optional): Always null: Home Depot sells new items and shows no condition.
 - `returnable` (string | null, optional)
+- `backordered` (boolean | null, optional)
 - `description` (string | null, optional)
 - `modelNumber` (string | null, optional)
-- `reviewCount` (number | null, optional)
 - `discontinued` (boolean | null, optional)
+- `review_count` (number | null, optional)
 - `originalPrice` (number | null, optional)
+- `pickupInStock` (boolean | null, optional)
+- `pickupService` (string | null, optional)
 - `quantityLimit` (number | null, optional)
+- `stockQuantity` (number | null, optional)
+- `shipping_price` (number | null, optional): What ship-to-home delivery adds to the price: 0 when Home Depot says it is free. Null when the item does not ship.
 - `storeSkuNumber` (string | null, optional)
+- `deliveryEndDate` (string | null, optional)
+- `deliveryService` (string | null, optional)
+- `pickupStartDate` (string | null, optional)
 - `availabilityType` (string | null, optional)
+- `deliveryStartDate` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get Home Depot product" do?
 
-Reads one homedepot.com product from its itemId (Internet number) or product link: name, brand, model, price, rating, description, images, availability and the per-order quantity limit. An unknown id or a link that is not a product page is refused with a clear message.
+Reads one homedepot.com product from its itemId (Internet number) or product link: name, brand, model, price, rating, review count, description, images, ship-to-home price, delivery and pickup dates and stock, and the per-order quantity limit. An unknown id is refused with a clear message. Run it on a managed browser in us-west-2 with no proxy, or through a US phone: Home Depot refuses a US residential proxy (cause "blocked").
 
 ### How do I automatically get Home Depot product on homedepot.com?
 
@@ -66,7 +76,7 @@ Required: product.
 
 ### What does it return?
 
-It returns upc, url, name, brand, image, price, images, itemId, rating, buyable, currency, returnable, description, modelNumber, reviewCount, discontinued, originalPrice, quantityLimit, storeSkuNumber, availabilityType.
+It returns upc, url, name, brand, price, images, itemId, rating, buyable, inStock, currency, condition, returnable, backordered, description, modelNumber, discontinued, review_count, originalPrice, pickupInStock, pickupService, quantityLimit, stockQuantity, shipping_price, storeSkuNumber, deliveryEndDate, deliveryService, pickupStartDate, availabilityType, deliveryStartDate.
 
 ### Do I need to be logged in to homedepot.com?
 

@@ -1,11 +1,15 @@
 # Create Slack channel
 
-Automatically create Slack channel on slack.com. Create a new channel. The name is normalized to Slack's rules (lowercased, spaces/invalid chars → hyphens, max 80 chars) so 'test 123' becomes 'test-123'. Pass isPrivate for a private channel. Returns the new channel's id and (normalized) name. Requires login (and permission to create channels).
+Automatically create Slack channel on slack.com. Create a new Slack channel, public or private, and get its id and name.
 
 - Site: slack.com
 - Address: `reduck/slack.com/create_channel`
-- Updated: 2026-11-16 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to set up a channel for a project or a team. Slack's naming rules apply: the name is made lowercase and spaces become hyphens, so 'test 123' becomes 'test-123'. It creates the channel as you. It needs a browser signed in to Slack, with permission to create channels.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns id, ok, name, workspace, is_private.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/create_channel, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/create_channel

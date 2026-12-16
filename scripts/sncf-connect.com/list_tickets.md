@@ -1,11 +1,15 @@
 # List SNCF Connect booked tickets (future / past / pending options)
 
-Automatically list SNCF Connect booked tickets (future / past / pending options) on sncf-connect.com. List the account's booked SNCF Connect tickets: upcoming trips, past trips, and pending free options (pre-reservations), with price paid, fare and its conditions, and insurance. SNCF Connect keeps no list of cancelled tickets: a cancelled trip disappears from these lists. Requires a signed-in SNCF Connect account; fails with a sign-in error otherwise.
+Automatically list SNCF Connect booked tickets (future / past / pending options) on sncf-connect.com. List your SNCF Connect train tickets: upcoming trips, past trips and pending options, with price and fare conditions.
 
 - Site: sncf-connect.com
 - Address: `reduck/sncf-connect.com/list_tickets`
-- Updated: 2026-10-29 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep track of your train travel or your expenses. Each ticket includes the price paid, the fare and its conditions, and the insurance. Cancelled tickets do not appear, because SNCF Connect does not list them. It needs a browser signed in to SNCF Connect.
 
 ## Run it
 
@@ -69,7 +73,7 @@ It returns note, past, future, options.
 
 ### Do I need to be logged in to sncf-connect.com?
 
-Yes. It acts as you on sncf-connect.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the sncf-connect.com cookies saved by the Reduck extension.
+Yes. It acts as you on sncf-connect.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for sncf-connect.com.
 
 ### Does it change anything on sncf-connect.com, or only read data?
 
@@ -81,7 +85,7 @@ Ask an AI agent connected to Reduck to run reduck/sncf-connect.com/list_tickets,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 ### Is there a SNCF Connect API to list your booked SNCF Connect tickets?
 

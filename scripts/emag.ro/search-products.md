@@ -4,7 +4,7 @@ Automatically search emag.ro products on emag.ro. Search emag.ro and get one pag
 
 - Site: emag.ro
 - Address: `reduck/emag.ro/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-15 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

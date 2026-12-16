@@ -1,11 +1,15 @@
 # Add Slack channel bookmark
 
-Automatically add Slack channel bookmark on slack.com. Add a link bookmark to a channel's header by channel name or id. Returns the new bookmark's id. Requires login.
+Automatically add Slack channel bookmark on slack.com. Add a link bookmark to the header of a Slack channel.
 
 - Site: slack.com
 - Address: `reduck/slack.com/add_bookmark`
-- Updated: 2026-11-24 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to pin a useful link where the whole channel can see it. Give the channel name or id and the link. It adds the bookmark as you and returns its id. It needs a browser signed in to Slack.
 
 ## Run it
 

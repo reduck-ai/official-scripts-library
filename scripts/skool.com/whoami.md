@@ -1,11 +1,15 @@
 # Skool whoami
 
-Report which Skool account this browser is signed in as: email, name and profile handle. When the browser is not signed in to Skool, the run fails with a signed-out error asking you to sign in, so it can be used to check a session before running other Skool scripts.
+Check which Skool account this browser is signed in to: email, name and profile handle.
 
 - Site: skool.com
 - Address: `reduck/skool.com/whoami`
-- Updated: 2026-11-18 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Skool scripts. If the browser is signed out, the run fails and asks you to sign in. It reads nothing else from the account.
 
 ## Run it
 
@@ -43,7 +47,7 @@ It returns name, email, handle, loggedIn, username.
 
 ### Do I need to be logged in to skool.com?
 
-Yes. It acts as you on skool.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the skool.com cookies saved by the Reduck extension.
+Yes. It acts as you on skool.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for skool.com.
 
 ### Does it change anything on skool.com, or only read data?
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/skool.com/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/skool.com/whoami

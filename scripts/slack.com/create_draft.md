@@ -1,11 +1,15 @@
 # Create Slack draft
 
-Automatically create Slack draft on slack.com. Write an unsent draft message to a channel or DM (by name '#social', channel/DM id C…/D…, or @handle/U… for a DM). The draft appears in your Drafts and in list_drafts; it is not sent. Slack allows only one draft per conversation: if one already exists for the destination the call errors (delete/send it first). Returns the new draft id. Requires login.
+Automatically create Slack draft on slack.com. Write an unsent draft message to a Slack channel or DM and get the draft's id.
 
 - Site: slack.com
 - Address: `reduck/slack.com/create_draft`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to prepare a message that you review and send yourself. The draft shows in your Drafts and is not sent. Slack allows only one draft per conversation, so the run fails if one already exists. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns id, ok, channel, dateCreated.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/create_draft, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/create_draft

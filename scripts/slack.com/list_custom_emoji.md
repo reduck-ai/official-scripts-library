@@ -1,11 +1,15 @@
 # List Slack custom emoji
 
-Automatically list Slack custom emoji on slack.com. List the workspace's own custom emoji as a name to URL map (aliases point to 'alias:<name>'), with count, total and whether the list is complete (the first 100 only). Requires login and the workspace host.
+Automatically list Slack custom emoji on slack.com. List the custom emoji of a Slack workspace, with the image link of each one.
 
 - Site: slack.com
 - Address: `reduck/slack.com/list_custom_emoji`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the workspace address. You get each emoji name with its link, and aliases point to the name they copy. You also get the count and the total. Only the first 100 emoji come back, and the run tells you if the list is complete. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns count, emoji, total, complete.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/list_custom_emoji, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/list_custom_emoji

@@ -1,11 +1,15 @@
 # SNCF Connect unofficial API: search train journeys and fares
 
-Automatically search train journeys and fares on sncf-connect.com. An unofficial SNCF Connect API for train search: SNCF Connect has no public API for journeys and fares, and this returns them as JSON, programmatically. Search trains between two places on a date or a number of days after today (for searches that run on a schedule), from a time of day, Paris time. Give each place as sncf-connect.com/suggest_places returns it, or by its name: a name is used only when SNCF has exactly one city (else one place) with that exact label, and otherwise fails with the candidates. Returns SNCF's status for the search and each journey it lists from about that time (a page of about 5 to 10): times, duration, operator, best price, and all of its fare offers (class, fare name, price, flexibility label, and the exchange and refund conditions as SNCF writes them). A train not yet on sale has no offers. For later trains, search again from a later time. No journeys, with a status other than RESULTS, means no tickets are on sale for that date. International routes are on sale for a shorter time ahead than domestic ones.
+Automatically search train journeys and fares on sncf-connect.com. Search trains on SNCF Connect between two places, with times, duration and every fare offer.
 
 - Site: sncf-connect.com
 - Address: `reduck/sncf-connect.com/search_journeys`
-- Updated: 2026-11-29 (v24)
+- Updated: 2026-11-30 (v24)
 - Author: Reduck AI (reduck)
+
+## About
+
+SNCF Connect has no public API for journeys and fares; this gives them to you as data. Search for a date, or for a number of days from today, so the same search can run every day to follow prices. Each journey comes with its fare offers and their exchange and refund conditions. You get about 5 to 10 trains per search; search again from a later time for the next ones. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # List Slack invoices
 
-Automatically list Slack invoices on slack.com. List Slack billing statements from the workspace's billing history. Returns workspace, total and invoices (date, statement, billId, amount, status, description, pdfUrl) — metadata only. Feed a row's pdfUrl (or billId) to slack.com/download_invoice to fetch that statement's PDF. Requires a workspace billing admin; defaults to the primary workspace, or pass workspaceDomain (e.g. acme.slack.com).
+Automatically list Slack invoices on slack.com. List your Slack workspace's billing statements, with amount, status and a PDF link for each.
 
 - Site: slack.com
 - Address: `reduck/slack.com/list_invoices`
-- Updated: 2026-10-23 (v13)
+- Updated: 2026-12-01 (v13)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Slack invoices for your accounting. To get a statement's PDF, use the download_invoice script. It uses your primary workspace unless you give another one. It needs a browser signed in to Slack as a billing admin.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns total, invoices, workspace.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/list_invoices, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/list_invoices

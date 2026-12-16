@@ -1,11 +1,15 @@
 # Get Slack user presence
 
-Automatically get Slack user presence on slack.com. Get a Slack user's presence (active or away) and display name, by user id (U…), shown beside a channel or DM the signed-in account is in. Fails if the user is not in the workspace or the channel cannot be opened. Requires login.
+Automatically get Slack user presence on slack.com. Check if a Slack user is active or away, with their display name.
 
 - Site: slack.com
 - Address: `reduck/slack.com/get_user_presence`
-- Updated: 2026-11-05 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see if a colleague is available before you message them. Give it the user's id. The user must be in a channel or a direct message that you are in, or the run fails. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns user, presence, userName.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/get_user_presence, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/get_user_presence

@@ -4,7 +4,7 @@ Automatically get emag.ro product on emag.ro. Get one eMAG Romania product with 
 
 - Site: emag.ro
 - Address: `reduck/emag.ro/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-15 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -38,6 +38,8 @@ npx @reduck-ai/cli@latest run --script reduck/emag.ro/get-product
 - `seller` (string | null, optional)
 - `category` (string | null, optional)
 - `currency` (string | null, optional)
+- `delivery` (string | null, optional): The delivery line of the featured offer in the other-offers panel, as written (Livrare standard: GRATUIT). Null when the panel does not list that offer.
+- `condition` (string | null, optional): Null: the page states no condition for the featured offer.
 - `orderable` (boolean | null, optional)
 - `seller_id` (string | null, optional)
 - `attributes` (array, optional)
@@ -48,6 +50,7 @@ npx @reduck-ai/cli@latest run --script reduck/emag.ro/get-product
 - `offers_count` (integer | null, optional)
 - `review_count` (integer | null, optional)
 - `seller_rating` (number | null, optional)
+- `shipping_price` (number | null, optional): Standard delivery price in lei of the featured offer, as the other-offers panel shows it; 0 when free. Null when the panel does not list that offer.
 
 ## FAQ
 
@@ -69,7 +72,7 @@ Required: product.
 
 ### What does it return?
 
-It returns mpn, pnk, url, name, brand, price, images, rating, seller, offerId, category, currency, orderable, productId, seller_id, attributes, breadcrumb, list_price, description, availability, offers_count, review_count, seller_rating.
+It returns mpn, pnk, url, name, brand, price, images, rating, seller, offerId, category, currency, delivery, condition, orderable, productId, seller_id, attributes, breadcrumb, list_price, description, availability, offers_count, review_count, seller_rating, shipping_price.
 
 ### Do I need to be logged in to emag.ro?
 

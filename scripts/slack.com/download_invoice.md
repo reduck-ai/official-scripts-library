@@ -1,10 +1,10 @@
 # Slack unofficial API: download a Slack invoice PDF
 
-Automatically download a Slack invoice PDF on slack.com. An unofficial Slack API to download billing invoice PDFs. Download one Slack billing statement, given the pdfUrl or billId that slack.com/list_invoices returns. Returns the real filename plus the file bytes inline as base64, so decode and write it yourself — nothing is left on disk. Requires being a workspace billing admin.
+Automatically download a Slack invoice PDF on slack.com. Download one Slack billing invoice as a PDF, from the list that the Slack list_invoices script returns.
 
 - Site: slack.com
 - Address: `reduck/slack.com/download_invoice`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -56,7 +56,7 @@ It returns filename, pdf_base64, size_bytes, content_type.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -68,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/download_invoice, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/download_invoice

@@ -1,11 +1,15 @@
 # Get a Staples product
 
-Automatically get a Staples product on staples.com. Read one Staples product by item number or product link: name, price, regular price, stock for delivery, rating, images, brand, seller and the item numbers of its variants (colors, sizes).
+Automatically get a Staples product on staples.com. Get a Staples product: price, regular price, stock for delivery, rating, images, brand and seller.
 
 - Site: staples.com
 - Address: `reduck/staples.com/get-product`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and stock of one product. Give the item number or the product link. You also get the item numbers of its variants, such as colors and sizes. No account is needed.
 
 ## Run it
 

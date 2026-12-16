@@ -1,11 +1,15 @@
 # Remove Slack channel bookmark
 
-Automatically remove Slack channel bookmark on slack.com. Remove a bookmark from a channel's header by channel (name or id) and bookmark id (from list_bookmarks). Requires login.
+Automatically remove Slack channel bookmark on slack.com. Remove a bookmark from the header of a Slack channel.
 
 - Site: slack.com
 - Address: `reduck/slack.com/remove_bookmark`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the channel and the bookmark id. Get the id from the list_bookmarks script. It removes the bookmark as you. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns ok, channel, bookmarkId.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/remove_bookmark, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/remove_bookmark

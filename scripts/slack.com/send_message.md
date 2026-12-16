@@ -1,11 +1,15 @@
 # Send Slack message
 
-Automatically send Slack message on slack.com. Post a message to a channel or DM, identified by name ('social', '#social'), channel/DM id (C…/D…), or a user (@handle or U…) for a direct message. Pass threadTs to reply inside a thread (with broadcast to also send it to the channel). Returns the new message ts, channel id and permalink. Requires login.
+Automatically send Slack message on slack.com. Post a message to a Slack channel, a DM or a thread.
 
 - Site: slack.com
 - Address: `reduck/slack.com/send_message`
-- Updated: 2026-11-16 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to send updates or alerts from an agent. Give a channel name or id, or a user for a direct message. You can reply inside a thread and also send the reply to the channel. It posts as you and gives back the message's link. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns ok, ts, channel, permalink, workspace.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/send_message, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/send_message

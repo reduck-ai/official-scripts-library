@@ -4,7 +4,7 @@ Automatically list Microsoft Store US deals on microsoft.com. List the deals of 
 
 - Site: microsoft.com
 - Address: `reduck/microsoft.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-15 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

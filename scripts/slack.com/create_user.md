@@ -1,11 +1,15 @@
 # Invite user to Slack workspace
 
-Automatically invite user to Slack workspace on slack.com. Invite a new person into the workspace by email (workspace-level, not channel-level). New invites join as a Regular Member; use change_role afterward once they accept to promote to Admin/Owner. Requires login and workspace admin permission.
+Automatically invite user to Slack workspace on slack.com. Invite a new person to your Slack workspace by email.
 
 - Site: slack.com
 - Address: `reduck/slack.com/create_user`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+It sends the invite as you. New people join as regular members: use the change_role script after they accept to make them admin or owner. It needs a browser signed in to Slack as a workspace admin.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns ok, email, status, inviteId, expirationTs.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/create_user, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/create_user

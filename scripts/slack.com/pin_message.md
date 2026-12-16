@@ -1,11 +1,15 @@
 # Pin Slack message
 
-Automatically pin Slack message on slack.com. Pin a message in a Slack channel, given the channel id and the message ts. Safe to repeat: an already pinned message reports already_present. Fails with a clear message for an archived channel or one the account has not joined.
+Automatically pin Slack message on slack.com. Pin a message in a Slack channel.
 
 - Site: slack.com
 - Address: `reduck/slack.com/pin_message`
-- Updated: 2026-11-24 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel id and the message's time stamp. It pins the message as you. You can run it again safely: a message that is already pinned is reported. An archived channel, or one you did not join, gives a clear error. It needs a browser signed in to Slack.
 
 ## Run it
 

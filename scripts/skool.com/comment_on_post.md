@@ -1,11 +1,15 @@
 # Comment on a Skool post
 
-Automatically comment on a Skool post on skool.com. Add a comment to a Skool community post, addressed by the post's URL. Returns the account that commented, a preview of what was published, and whether an identical comment from that account was already on the post before this ran, so a repeated call is visible rather than silently duplicated. The comment is confirmed by reading it back from the post itself after publishing, not from the editor. This is a write: the comment is visible to everyone who can see the post.
+Automatically comment on a Skool post on skool.com. Post a comment on a Skool community post, by the post's link.
 
 - Site: skool.com
 - Address: `reduck/skool.com/comment_on_post`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+It publishes the comment as you, and everyone who can see the post can see it. It returns the account that commented and a preview of the comment, read back from the post. It also tells you if the same comment from your account was already there, so a repeat is visible. It needs a browser signed in to Skool.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns posted, postUrl, accountUsed, alreadyPresent, commentPreview.
 
 ### Do I need to be logged in to skool.com?
 
-Yes. It acts as you on skool.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the skool.com cookies saved by the Reduck extension.
+Yes. It acts as you on skool.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for skool.com.
 
 ### Does it change anything on skool.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/skool.com/comment_on_post, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/skool.com/comment_on_post

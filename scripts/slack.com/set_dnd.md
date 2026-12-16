@@ -1,11 +1,15 @@
 # Set Slack Do-Not-Disturb
 
-Automatically set Slack Do-Not-Disturb on slack.com. Pause Slack notifications for N minutes, or resume them with minutes = 0. Returns the snooze state and end time. Requires login.
+Automatically set Slack Do-Not-Disturb on slack.com. Pause your Slack notifications for a number of minutes, or turn them on again.
 
 - Site: slack.com
 - Address: `reduck/slack.com/set_dnd`
-- Updated: 2026-11-05 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to stay focused during a meeting or a work block. Give the number of minutes, or 0 to resume notifications. It returns the snooze state and its end time. It changes this setting on your account. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns ok, snoozeEnabled, snoozeEndtime.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/set_dnd, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/set_dnd

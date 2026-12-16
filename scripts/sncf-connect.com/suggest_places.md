@@ -1,11 +1,15 @@
 # Suggest SNCF Connect places
 
-Automatically suggest SNCF Connect places on sncf-connect.com. Look up places on SNCF Connect by name, as its Departure and Arrival fields suggest them while you type, in SNCF's own order: cities and stations, then city stops, points of interest and addresses. Returns each place's id, label, type, description (often its region or country) and the group SNCF lists it in. Pass a place unchanged to sncf-connect.com/search_journeys as origin or destination. A text SNCF has no suggestion for returns an empty list.
+Automatically suggest SNCF Connect places on sncf-connect.com. Find SNCF Connect places by name: cities, stations, stops, points of interest and addresses.
 
 - Site: sncf-connect.com
 - Address: `reduck/sncf-connect.com/suggest_places`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to get the place values that the sncf-connect.com search_journeys script takes as origin and destination. You get each place's label, type, region or country and its group, in SNCF's own order. A text with no match returns an empty list. No account is needed.
 
 ## Run it
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/sncf-connect.com/suggest_place
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/sncf-connect.com/suggest_places

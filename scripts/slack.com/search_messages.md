@@ -1,11 +1,15 @@
 # Search Slack messages
 
-Automatically search Slack messages on slack.com. Full-text search across the workspace's messages, supporting Slack's modifiers (from:@user, in:#channel, before:/after:date, "exact phrase"). One page per call. Requires login.
+Automatically search Slack messages on slack.com. Search the messages of your Slack workspace, with Slack's search filters.
 
 - Site: slack.com
 - Address: `reduck/slack.com/search_messages`
-- Updated: 2026-11-17 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a past message, a decision or a link. You can filter by person, channel, date or exact phrase, as in Slack's own search. Each call returns one page of results. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns page, query, total, matches, pageCount.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/search_messages, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/search_messages

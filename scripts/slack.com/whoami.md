@@ -1,11 +1,15 @@
 # Slack whoami (signed-in account)
 
-Report which Slack account this browser is signed in as: the user's name, email, user id and the workspace the app opens (the one this browser last used). If the browser is not signed in to Slack, the run fails with a signed-out error that asks you to sign in to app.slack.com; loggedIn is true on every answer.
+Check which Slack account this browser is signed in to: name, email, user id and workspace.
 
 - Site: slack.com
 - Address: `reduck/slack.com/whoami`
-- Updated: 2026-11-18 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Slack scripts. The workspace is the one this browser used last. If the browser is signed out, the run fails and asks you to sign in to app.slack.com.
 
 ## Run it
 
@@ -47,7 +51,7 @@ It returns name, team, email, teamId, userId, teamUrl, evidence, loggedIn, works
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/whoami, or run it fr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/whoami

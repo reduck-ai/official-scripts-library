@@ -1,11 +1,15 @@
 # Open Slack DM
 
-Automatically open Slack DM on slack.com. Open (or fetch) a direct message with one user, or a group DM with several, given as @handles or user ids (U…). Returns the conversation id you can then post to. Requires login.
+Automatically open Slack DM on slack.com. Open a Slack direct message with one person, or a group message with several, and get its conversation id.
 
 - Site: slack.com
 - Address: `reduck/slack.com/open_dm`
-- Updated: 2026-11-24 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it @handles or user ids. It opens the conversation, or finds the one that already exists, as you. You can then post to that conversation with its id. It needs a browser signed in to Slack.
 
 ## Run it
 

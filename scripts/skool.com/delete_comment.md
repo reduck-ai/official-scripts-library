@@ -1,11 +1,15 @@
 # Delete your own Skool comment
 
-Automatically delete your own Skool comment on skool.com. Remove a comment you wrote from a Skool post, identified by the post URL and the text of the comment. Only your own comments can be removed. If the text matches more than one of your comments the run refuses rather than guessing which to remove, and if it matches none it says so without touching the post. Removal is confirmed by reloading the post and checking the comment is gone, not from the confirmation screen. This cannot be undone.
+Automatically delete your own Skool comment on skool.com. Delete one of your own comments from a Skool post, found by the post link and the comment's text.
 
 - Site: skool.com
 - Address: `reduck/skool.com/delete_comment`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to remove a comment you wrote. If the text matches more than one of your comments, it refuses. If it matches none, it says so and changes nothing. It checks that the comment is gone by reloading the post. This cannot be undone. It needs a browser signed in to Skool.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns deleted, postUrl, accountUsed, deletedPreview.
 
 ### Do I need to be logged in to skool.com?
 
-Yes. It acts as you on skool.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the skool.com cookies saved by the Reduck extension.
+Yes. It acts as you on skool.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for skool.com.
 
 ### Does it change anything on skool.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/skool.com/delete_comment, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/skool.com/delete_comment

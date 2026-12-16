@@ -4,7 +4,7 @@ Automatically get Samsung product on samsung.com. Get a Samsung store product of
 
 - Site: samsung.com
 - Address: `reduck/samsung.com/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-15 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -41,16 +41,21 @@ npx @reduck-ai/cli@latest run --script reduck/samsung.com/get-product
 - `options` (array, optional): Option types of the family and their values.
 - `category` (string | null, optional)
 - `currency` (string | null, optional): ISO 4217 code, for example USD or EUR.
+- `delivery` (string | null, optional): The delivery line of the US page, in its words. Null when the page shows none.
 - `familyId` (string | null, optional)
 - `selected` (array, optional)
 - `buyButton` (string | null, optional): The action the product page offers, as the site names it (for example inStock or learnMore).
+- `condition` (string | null, optional): Always null: the store sells its own new products and shows no condition.
 - `modelName` (string | null, optional)
 - `familyName` (string | null, optional)
 - `energyLabel` (object | null, optional): The EU energy label the store shows; null when it shows none.
 - `keyFeatures` (array, optional): The product's key features as the store lists them.
-- `reviewCount` (integer | null, optional): Number of customer reviews; Get Samsung product reviews reads them.
+- `reviewCount` (integer | null, optional): Number of customer reviews; Get Samsung product reviews reads them. Same as review_count.
 - `stockStatus` (string | null, optional)
+- `availability` (string | null, optional): The delivery line the US page shows, for example Get it by Dec. 21. Null when the page shows none (France, Germany, a TV page before a zip code).
 - `regularPrice` (number | null, optional): Price before discount in currency.
+- `review_count` (integer | null, optional): The count shown beside the rating.
+- `shipping_price` (number | null, optional): Always null: the product page shows no delivery price.
 - `durabilityIndex` (number | null, optional): The French durability index out of 10; null when the store shows none.
 - `repairabilityIndex` (object | null, optional): The French repairability index; null when the store shows none.
 
@@ -58,7 +63,7 @@ npx @reduck-ai/cli@latest run --script reduck/samsung.com/get-product
 
 ### What does "Get Samsung product" do?
 
-Get a product of the Samsung store of the US, France or Germany by its model code (SKU) or its product link (read in the store it belongs to). Returns the model asked for (name, family, category, link, sale and regular price, saving and currency, stock status, badge, rating, review count, key features, images) with the energy label and its product fiche, and the repairability and durability indexes the European stores show, and every configuration of its product family (color, storage, size, carrier...), each with its own model code to pass to Add a product to the Samsung cart, its options, price, stock status and link. A link to a product family page with no model code in it, a link to another store, and a model code the store does not sell fail with an error that says so.
+Get a product of the Samsung store of the US, France or Germany by its model code (SKU) or its product link (read in the store it belongs to). Returns the model asked for (name, family, category, link, sale and regular price, saving and currency, stock status, badge, rating, review count, key features, images), the delivery line the US page shows (for example Get it by Dec. 21) as availability and delivery, with the energy label and its product fiche, and the repairability and durability indexes the European stores show, and every configuration of its product family (color, storage, size, carrier...), each with its own model code to pass to Add a product to the Samsung cart, its options, price, stock status and link. The delivery line is null in France and Germany and on a TV page, which asks for a zip code first; the store shows no condition and no delivery price, so both are null. A link to a product family page with no model code in it, a link to another store, and a model code the store does not sell fail with an error that says so. When Samsung refuses this browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically get Samsung product on samsung.com?
 
@@ -74,7 +79,7 @@ Optional: url, country, product_id.
 
 ### What does it return?
 
-It returns url, name, badge, price, images, rating, saving, country, offerId, options, category, currency, familyId, selected, variants, buyButton, modelName, productId, familyName, energyLabel, keyFeatures, reviewCount, stockStatus, regularPrice, durabilityIndex, repairabilityIndex.
+It returns url, name, badge, price, images, rating, saving, country, offerId, options, category, currency, delivery, familyId, selected, variants, buyButton, condition, modelName, productId, familyName, energyLabel, keyFeatures, reviewCount, stockStatus, availability, regularPrice, review_count, shipping_price, durabilityIndex, repairabilityIndex.
 
 ### Do I need to be logged in to samsung.com?
 

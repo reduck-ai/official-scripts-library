@@ -1,11 +1,15 @@
 # Edit Slack message
 
-Automatically edit Slack message on slack.com. Edit one of your own messages, given the channel (name '#social' or id C…/D…) and the message ts. Pass the new text (supports Slack mrkdwn). Defaults to the active workspace; pass workspaceDomain (e.g. acme.slack.com) to target another. Confirm the target workspace with the user before running. Returns the edited ts, channel id and new text. Requires login.
+Automatically edit Slack message on slack.com. Change the text of one of your own Slack messages.
 
 - Site: slack.com
 - Address: `reduck/slack.com/edit_message`
-- Updated: 2026-11-24 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fix or update a message you posted. Give it the channel and the message, then the new text. It edits the message as you, so check the workspace first. You can only edit your own messages. It needs a browser signed in to Slack.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Add Slack reaction
 
-Automatically add Slack reaction on slack.com. Add an emoji reaction to a Slack message by channel id and message ts. Emoji name without colons. Returns alreadyPresent true and changes nothing when this account already left that reaction. Fails when the channel or message is not found.
+Automatically add Slack reaction on slack.com. Add an emoji reaction to a Slack message.
 
 - Site: slack.com
 - Address: `reduck/slack.com/add_reaction`
-- Updated: 2026-11-24 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel, the message and the emoji's name. If you already reacted with that emoji, nothing changes. It reacts as you. It needs a browser signed in to that Slack workspace.
 
 ## Run it
 

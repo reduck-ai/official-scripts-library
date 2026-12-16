@@ -1,11 +1,15 @@
 # Get Slack mentions
 
-Automatically get Slack mentions on slack.com. Read the Activity feed's Mentions tab — messages that @-mention you (direct, @channel/@everyone, user-group and keyword alerts). Newest first. Pass unreadOnly to restrict to unread. Item shape mirrors Slack's activity feed. Requires login.
+Automatically get Slack mentions on slack.com. Get the Slack messages that mention you, from the Mentions tab of the Activity feed, newest first.
 
 - Site: slack.com
 - Address: `reduck/slack.com/get_mentions`
-- Updated: 2026-11-24 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to catch up on what needs your answer. It includes direct mentions, @channel and @everyone, user-group mentions and keyword alerts. You can ask for unread mentions only. It needs a browser signed in to Slack.
 
 ## Run it
 

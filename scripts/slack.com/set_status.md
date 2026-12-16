@@ -1,11 +1,15 @@
 # Set Slack status
 
-Automatically set Slack status on slack.com. Set your own Slack status: text plus an emoji (with colons, e.g. ':coffee:'), optionally auto-clearing after expireInMinutes. Pass empty text to clear. Returns the applied status. Requires login.
+Automatically set Slack status on slack.com. Set or clear your Slack status, with text and an emoji.
 
 - Site: slack.com
 - Address: `reduck/slack.com/set_status`
-- Updated: 2026-11-24 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to show that you are in a meeting, on a break or away. You can make the status clear itself after a number of minutes. Send empty text to clear it. It changes your status as you. It needs a browser signed in to Slack.
 
 ## Run it
 

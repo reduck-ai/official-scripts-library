@@ -1,11 +1,15 @@
 # List Slack channels
 
-Automatically list Slack channels on slack.com. List the channels that Slack's channel browser shows (archived channels excluded), with id, name, member count, purpose and whether you are a member, 50 per page. Pass cursor to read the next page. Requires login.
+Automatically list Slack channels on slack.com. Get the channels of your Slack workspace, with member count, purpose and whether you are a member.
 
 - Site: slack.com
 - Address: `reduck/slack.com/list_channels`
-- Updated: 2026-11-16 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a channel or to see which channels you can join. It reads the channels that Slack's channel browser shows, 50 per page, without archived channels. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns total, channels, workspace, nextCursor.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/list_channels, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/list_channels

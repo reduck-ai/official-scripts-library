@@ -1,11 +1,15 @@
 # Remove user from Slack workspace
 
-Automatically remove user from Slack workspace on slack.com. Deactivate a member's account, removing them from the entire workspace (not just one channel), identified by email. Their messages/files remain but they can no longer sign in. Requires login and workspace admin/owner permission.
+Automatically remove user from Slack workspace on slack.com. Deactivate a member's account in a Slack workspace, found by email.
 
 - Site: slack.com
 - Address: `reduck/slack.com/delete_user`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it when a person leaves your team. It removes them from the whole workspace, not only from one channel. Their messages and files stay, but they cannot sign in. You must be an admin or owner of the workspace. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns ok, email, userId, deactivated.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/delete_user, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/delete_user

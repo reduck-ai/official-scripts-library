@@ -1,11 +1,15 @@
 # Get Slack workspace info
 
-Automatically get Slack workspace info on slack.com. Get the current workspace's identity: id, name, url domain, email domain and icon URL. Requires login.
+Automatically get Slack workspace info on slack.com. Get the identity of your Slack workspace: id, name, web address, email domain and icon.
 
 - Site: slack.com
 - Address: `reduck/slack.com/team_info`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Slack scripts, to know which workspace you work in. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns id, icon, name, domain, emailDomain.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/team_info, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/team_info

@@ -4,7 +4,7 @@ Automatically ask Claude on claude.ai on claude.ai. Send one question to Claude 
 
 - Site: claude.ai
 - Address: `reduck/claude.ai/ask`
-- Updated: 2026-12-03 (v34)
+- Updated: 2026-12-15 (v35)
 - Author: Reduck AI (reduck)
 
 ## About

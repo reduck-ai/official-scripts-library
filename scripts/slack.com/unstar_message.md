@@ -1,11 +1,15 @@
 # Unsave (unstar) Slack message
 
-Automatically unsave (unstar) Slack message on slack.com. Remove a message from your Saved items by channel (name or id) and message ts. Requires login.
+Automatically unsave (unstar) Slack message on slack.com. Remove a Slack message from your Saved items.
 
 - Site: slack.com
 - Address: `reduck/slack.com/unstar_message`
-- Updated: 2026-11-24 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel, by name or id, and the message's timestamp. It changes your Saved items as you and does not touch the message itself. It needs a browser signed in to Slack.
 
 ## Run it
 

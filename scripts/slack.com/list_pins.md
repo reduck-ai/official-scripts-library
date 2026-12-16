@@ -1,11 +1,15 @@
 # List Slack pinned items
 
-Automatically list Slack pinned items on slack.com. List a Slack channel's pinned items by channel id (get it from List Slack channels). Returns each pin's message timestamp, author id and name, text and type; a pinned file has no message, so those fields are empty. A channel with no pins returns an empty list. Requires login.
+Automatically list Slack pinned items on slack.com. List the pinned items of a Slack channel.
 
 - Site: slack.com
 - Address: `reduck/slack.com/list_pins`
-- Updated: 2026-11-09 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the channel id from List Slack channels. For each pin you get the message time, the author, the text and the type. A pinned file has no message, so those fields are empty. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns pins, channel.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/list_pins, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/list_pins

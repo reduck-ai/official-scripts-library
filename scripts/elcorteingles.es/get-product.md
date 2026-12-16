@@ -4,7 +4,7 @@ Automatically get El Corte Inglés product on elcorteingles.es. Get the full dat
 
 - Site: elcorteingles.es
 - Address: `reduck/elcorteingles.es/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-15 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,20 +29,26 @@ npx @reduck-ai/cli@latest run --script reduck/elcorteingles.es/get-product
 - `name` (string | null, required)
 - `price` (number | null, required): Price in euros, VAT included, of the colour and size the page shows first.
 - `offers` (array, required): The marketplace sellers that offer the version the page shows first, each with its price. Empty when El Corte Inglés sells it alone.
+- `rating` (number | null, required): Null: the product page shows no rating.
 - `seller` (string | null, required): El Corte Inglés, or the name of the marketplace seller.
 - `currency` (string, required): The currency of price, as a code: EUR.
+- `delivery` (string | null, required): The first home-delivery option of the page's shipping panel, in Spanish, with its cost, for example "Entrega el jueves, 17 de diciembre - 5,90 €". Null when the page offers no home delivery.
 - `variants` (array, required): Every colour and size of the product, each with its own reference. One entry when the product has a single version.
+- `condition` (string | null, required): Null: the product page states no condition.
 - `requested` (string, required): The product argument as given.
 - `product_id` (string, required)
+- `availability` (string | null, required): The first home-delivery line of the page, as in delivery. Null when the page offers no home delivery.
+- `review_count` (integer | null, required): Null: the product page shows no review count.
+- `shipping_price` (number | null, required): The cost of that delivery option in euros; 0 when the page says it is free. Null when the page shows no cost for it.
 - `ean` (string | null, optional): EAN barcode of the colour and size the page shows first.
 - `brand` (string | null, optional)
 - `images` (array, optional): Images of the colour the page shows first.
+- `status` (string | null, optional): Status as El Corte Inglés codes it, for example ADD (can be bought).
 - `image_url` (string | null, optional)
 - `breadcrumb` (array, optional): Category path, in Spanish.
 - `list_price` (number | null, optional): Struck-through price in euros, null when none is shown.
 - `description` (string | null, optional): Product description as plain text.
 - `marketplace` (boolean | null, optional)
-- `availability` (string | null, optional): Status as El Corte Inglés codes it, for example ADD (can be bought).
 - `specifications` (array, optional): Technical data as the site lists it, in Spanish.
 - `discount_percentage` (number | null, optional)
 
@@ -50,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/elcorteingles.es/get-product
 
 ### What does "Get El Corte Inglés product" do?
 
-Fetch one El Corte Inglés Spain (elcorteingles.es) product page by product id or product link. Returns title, link, brand, barcode number, price and struck-through price in euros, discount, main image and all images, status, seller (El Corte Inglés or a marketplace seller), category path, description, technical data, every colour and size with its own reference, price and status, and the offers of the marketplace sellers when the page lists them. Texts are in Spanish. An unknown product id fails with an error that says so. Ratings are not returned: the site does not give them with the product data.
+Fetch one El Corte Inglés Spain (elcorteingles.es) product page by product id or product link. Returns name, link, brand, barcode number, price and struck-through price in euros, discount, main image and all images, the site's status code, seller (El Corte Inglés or a marketplace seller), category path, description, technical data, every colour and size with its own reference, price and status, the offers of the marketplace sellers when the page lists them, and the first home-delivery option of the page with its date and cost (delivery, shipping_price: 0 when free, null when the page shows no cost). Rating, review count and condition are null: the product page shows none. Texts are in Spanish. An unknown product id fails with an error that says so. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
 
 ### How do I automatically get El Corte Inglés product on elcorteingles.es?
 
@@ -66,7 +72,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, images, offers, seller, currency, variants, image_url, requested, breadcrumb, list_price, product_id, description, marketplace, availability, specifications, discount_percentage.
+It returns ean, url, name, brand, price, images, offers, rating, seller, status, currency, delivery, variants, condition, image_url, requested, breadcrumb, list_price, product_id, description, marketplace, availability, review_count, shipping_price, specifications, discount_percentage.
 
 ### Do I need to be logged in to elcorteingles.es?
 

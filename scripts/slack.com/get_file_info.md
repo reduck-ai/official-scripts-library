@@ -1,11 +1,15 @@
 # Get Slack file info
 
-Automatically get Slack file info on slack.com. Get metadata for a file by its id (F…): name, title, type, size, uploader, timestamp, and permalink/download URLs. Requires login.
+Automatically get Slack file info on slack.com. Get the details of a Slack file: name, type, size, uploader, date and links.
 
 - Site: slack.com
 - Address: `reduck/slack.com/get_file_info`
-- Updated: 2026-11-09 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the file id. Use it to find who shared a file and to get its link or download link. It only reads data. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns id, name, size, user, title, created, channels, filetype, permalink, 
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/get_file_info, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/get_file_info

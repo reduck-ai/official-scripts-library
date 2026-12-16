@@ -1,11 +1,15 @@
 # Get Slack channel messages
 
-Automatically get Slack channel messages on slack.com. Read the latest messages of a Slack channel by its id (C…, G… or D…), as the Slack app loads them when the channel is opened: one page of recent history, in Slack's own order. Authors are resolved to display names. Opening the channel does not mark it read. Requires being signed in to that workspace.
+Automatically get Slack channel messages on slack.com. Read the latest messages of a Slack channel, with each author's name.
 
 - Site: slack.com
 - Address: `reduck/slack.com/get_channel_messages`
-- Updated: 2026-11-24 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get the recent history Slack loads when you open the channel. Use it to summarize a channel or catch up on a discussion. Opening the channel does not mark it as read. It needs a browser signed in to that Slack workspace.
 
 ## Run it
 

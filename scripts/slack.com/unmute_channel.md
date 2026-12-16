@@ -1,11 +1,15 @@
 # Unmute Slack channel
 
-Automatically unmute Slack channel on slack.com. Unmute a Slack channel by id, choosing what it notifies about afterwards (all new posts or just mentions). Returns muted, and alreadyUnmuted when it was not muted. Requires login and the workspace host.
+Automatically unmute Slack channel on slack.com. Unmute a Slack channel and choose what it notifies you about: all new posts or only mentions.
 
 - Site: slack.com
 - Address: `reduck/slack.com/unmute_channel`
-- Updated: 2026-11-09 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel's id and the workspace. It changes your notification settings for that channel, and tells you if the channel was not muted. It needs a browser signed in to the Slack workspace.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns ok, muted, notify, channel, alreadyUnmuted.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/unmute_channel, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/unmute_channel

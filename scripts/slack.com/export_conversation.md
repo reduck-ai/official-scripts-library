@@ -1,11 +1,15 @@
 # Export a Slack conversation to a JSON file
 
-Automatically export a Slack conversation to a JSON file on slack.com. Downloads the full accessible history of one Slack conversation as a JSON file, including thread replies. Works for a channel, a direct message, a group message or your own saved messages, addressed by name, by ID or by the other person's handle.
+Automatically export a Slack conversation to a JSON file on slack.com. Download the full history of a Slack conversation as a JSON file, with thread replies.
 
 - Site: slack.com
 - Address: `reduck/slack.com/export_conversation`
-- Updated: 2026-09-23 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep an archive of a channel or a chat, or to read it with another tool. It works for a channel, a direct message, a group message or your saved messages, given by name, by id or by the other person's handle. You get only the history your account can see. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -64,7 +68,7 @@ It returns account, download, pageCount, workspace, threadCount, counterparty, m
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -76,6 +80,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/export_conversation,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/export_conversation

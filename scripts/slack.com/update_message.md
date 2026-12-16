@@ -1,11 +1,15 @@
 # Edit Slack message
 
-Automatically edit Slack message on slack.com. Edit one of your own messages by channel (name or id) and message ts, replacing its text. Returns the channel, ts and new text. Requires login.
+Automatically edit Slack message on slack.com. Edit the text of one of your own Slack messages.
 
 - Site: slack.com
 - Address: `reduck/slack.com/update_message`
-- Updated: 2026-11-16 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the channel and the message's timestamp id, with the new text. It replaces the text of the message as you, and you get the channel, the id and the new text. You can edit only your own messages. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns ok, ts, text, channel, workspace.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/update_message, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/update_message

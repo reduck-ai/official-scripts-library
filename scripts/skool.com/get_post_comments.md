@@ -1,11 +1,15 @@
 # Get comments on a Skool post
 
-Automatically get comments on a Skool post on skool.com. Read the comments on a Skool community post, addressed by the post's URL. Returns each comment with its author name and handle, profile link, text, time, upvote count, and how it sits in the thread — whether it is a reply and which comment it answers — plus a flag marking the comments written by the signed-in account. Replies are included and keep their position under the comment they answer. Reports the post's own comment total alongside the number returned, and says plainly when a thread is too large to return in full rather than trimming it silently.
+Automatically get comments on a Skool post on skool.com. Read all the comments on a Skool community post, with replies in their place.
 
 - Site: skool.com
 - Address: `reduck/skool.com/get_post_comments`
-- Updated: 2026-10-28 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post's link. Each comment gives the author, profile link, text, time and upvotes, and shows which comment it answers. Your own comments are marked. You get the post's comment total, and the run tells you when a thread is too large to return in full. It needs a browser signed in to Skool.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns count, group, postId, postUrl, comments, complete, postTitle, account
 
 ### Do I need to be logged in to skool.com?
 
-Yes. It acts as you on skool.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the skool.com cookies saved by the Reduck extension.
+Yes. It acts as you on skool.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for skool.com.
 
 ### Does it change anything on skool.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/skool.com/get_post_comments, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/skool.com/get_post_comments

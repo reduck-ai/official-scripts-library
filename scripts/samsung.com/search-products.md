@@ -4,7 +4,7 @@ Automatically search Samsung products on samsung.com. Search the Samsung store o
 
 - Site: samsung.com
 - Address: `reduck/samsung.com/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-15 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/samsung.com/search-products
 
 ### What does "Search Samsung products" do?
 
-Search products on the Samsung store of the US, France or Germany (samsung.com/us, /fr, /de), 15 results a page. Returns each result with its model code (SKU), name, link, sale and regular price and currency, stock status, rating, review count, category, badge, image and the model codes of the other configurations on its card, plus the result tabs (product, accessory, other) with their counts, the total and whether a next page exists. Pass tab to read another tab and page to go to the next page. Samsung's search is semantic: a query with no close match can still return popular products, and showingResultsFor gives the words Samsung searched for. A page after the last one returns an empty list.
+Search products on the Samsung store of the US, France or Germany (samsung.com/us, /fr, /de), 15 results a page. Returns each result with its model code (SKU), name, link, sale and regular price and currency, stock status, rating, review count, category, badge, image and the model codes of the other configurations on its card, plus the result tabs (product, accessory, other) with their counts, the total and whether a next page exists. A result card shows no stock or delivery line, no delivery price and no condition, so these are null: Get Samsung product gives the delivery line. Pass tab to read another tab and page to go to the next page. Samsung's search is semantic: a query with no close match can still return popular products, and showingResultsFor gives the words Samsung searched for. A page after the last one returns an empty list. When Samsung refuses this browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically search Samsung products on samsung.com?
 

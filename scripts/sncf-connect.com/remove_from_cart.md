@@ -1,11 +1,15 @@
 # Remove train ticket from SNCF Connect cart
 
-Automatically remove train ticket from SNCF Connect cart on sncf-connect.com. Remove a specific train ticket from the SNCF Connect cart (or the only one if there's just one). Requires login. Pass `match` (substring of origin/destination, e.g. "Bordeaux") to pick which item when the cart has several; omitted `match` is fine only when exactly one item is in the cart. Confirms the site's own removal dialog. To empty the whole cart, call once per item. Runs only via the local browser extension, not the hosted cloud browser.
+Automatically remove train ticket from SNCF Connect cart on sncf-connect.com. Remove a train ticket from your SNCF Connect cart.
 
 - Site: sncf-connect.com
 - Address: `reduck/sncf-connect.com/remove_from_cart`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+If the cart has several tickets, give part of the origin or destination name to pick one. To empty the cart, run it once per ticket. It runs only on your own browser, through the Reduck extension. It needs a browser signed in to SNCF Connect.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns dryRun, removed, cartEmpty, removedItem, itemsRemaining.
 
 ### Do I need to be logged in to sncf-connect.com?
 
-Yes. It acts as you on sncf-connect.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the sncf-connect.com cookies saved by the Reduck extension.
+Yes. It acts as you on sncf-connect.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for sncf-connect.com.
 
 ### Does it change anything on sncf-connect.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/sncf-connect.com/remove_from_c
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/sncf-connect.com/remove_from_cart

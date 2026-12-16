@@ -1,11 +1,15 @@
 # List Slack channel bookmarks
 
-Automatically list Slack channel bookmarks on slack.com. List a channel's bookmarks (the links pinned to its header) by channel name or id. Returns each bookmark's id, title, link and type. Requires login.
+Automatically list Slack channel bookmarks on slack.com. List the bookmarks pinned to the header of a Slack channel.
 
 - Site: slack.com
 - Address: `reduck/slack.com/list_bookmarks`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel by name or id. Use it to find the key links of a channel. You get each bookmark's title, link and type. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns channel, bookmarks.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/list_bookmarks, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/list_bookmarks

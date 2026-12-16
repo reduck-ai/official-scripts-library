@@ -1,11 +1,15 @@
 # Remove Slack reaction
 
-Automatically remove Slack reaction on slack.com. Remove this account's own emoji reaction from a Slack message by channel id and message ts. Emoji name without colons. Returns alreadyAbsent true and changes nothing when this account has no such reaction. Fails when the channel or message is not found.
+Automatically remove Slack reaction on slack.com. Remove your own emoji reaction from a Slack message.
 
 - Site: slack.com
 - Address: `reduck/slack.com/remove_reaction`
-- Updated: 2026-11-24 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel id, the message's timestamp id and the emoji name without colons. It removes the reaction as you. If you have no such reaction on the message, it changes nothing and says so. It fails when the channel or the message is not found. It needs a browser signed in to Slack.
 
 ## Run it
 

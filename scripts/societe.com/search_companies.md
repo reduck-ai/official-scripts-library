@@ -1,11 +1,15 @@
 # Search societe.com companies
 
-Automatically search societe.com companies on societe.com. Search societe.com for French companies by name or keyword. Returns query, url, count, and companies (each with siren, name, url, activity, address).
+Automatically search societe.com companies on societe.com. Get French companies from societe.com that match a name or keyword, with their SIREN number and address.
 
 - Site: societe.com
 - Address: `reduck/societe.com/search_companies`
-- Updated: 2026-11-03 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a French company and its official registration number. Each result gives the SIREN number, name, link, activity and address. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/societe.com/search_companies, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/societe.com/search_companies

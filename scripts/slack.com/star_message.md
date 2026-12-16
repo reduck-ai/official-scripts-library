@@ -1,11 +1,15 @@
 # Save (star) Slack message
 
-Automatically save (star) Slack message on slack.com. Save a message for later (adds it to your Saved items) by channel (name or id) and message ts. Requires login.
+Automatically save (star) Slack message on slack.com. Save a Slack message for later, so it shows in your Saved items.
 
 - Site: slack.com
 - Address: `reduck/slack.com/star_message`
-- Updated: 2026-11-24 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel name or id and the message's timestamp. Use it to keep track of messages you must come back to. It saves the message as you. It needs a browser signed in to Slack.
 
 ## Run it
 

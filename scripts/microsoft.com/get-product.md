@@ -4,7 +4,7 @@ Automatically get a Microsoft Store US product on microsoft.com. Read one produc
 
 - Site: microsoft.com
 - Address: `reduck/microsoft.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-15 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,14 +30,19 @@ npx @reduck-ai/cli@latest run --script reduck/microsoft.com/get-product
 - `brand` (string | null, optional)
 - `price` (number | null, optional): Price of the selected variant, or the lowest price of the product when the page selects none (configurator).
 - `offers` (array, optional): The offers the page declares for search engines: each variant label, price and stock.
+- `rating` (number | null, optional): Always null: store product pages show no rating.
 - `heading` (string | null, optional): The heading of the page, e.g. the name with the selected colour.
 - `options` (array, optional): The configuration choices of a configurable device.
 - `currency` (string | null, optional)
+- `delivery` (string | null, optional): The delivery estimate line of the page, e.g. Get it as soon as December 17 to 90245 when you choose express shipping.
 - `available` (boolean | null, optional): Whether the selected variant can be added to the cart.
+- `condition` (string | null, optional): Always null: store product pages show no condition.
 - `deal_label` (string | null, optional): The savings badge, e.g. Save $15.93 or Save up to $900.00.
 - `list_price` (number | null, optional): Price before discount of the selected variant.
 - `description` (string | null, optional)
 - `availability` (string | null, optional): The purchase button of the selected variant as the page writes it, e.g. Add to cart or Out of stock.
+- `review_count` (integer | null, optional): Always null: store product pages show no reviews.
+- `shipping_price` (number | null, optional): What the store's default delivery adds to price, 0 when free. Null when the page loads no delivery cost (digital products, the configurator).
 
 ## FAQ
 
@@ -59,7 +64,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, from, name, brand, price, images, offers, heading, options, currency, variants, available, deal_label, list_price, description, availability.
+It returns id, url, from, name, brand, price, images, offers, rating, heading, options, currency, delivery, variants, available, condition, deal_label, list_price, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to microsoft.com?
 

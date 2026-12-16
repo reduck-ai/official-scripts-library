@@ -4,7 +4,7 @@ Automatically search SATURN products on saturn.de. Search SATURN Germany by text
 
 - Site: saturn.de
 - Address: `reduck/saturn.de/search-products`
-- Updated: 2026-12-12 (v11)
+- Updated: 2026-12-15 (v12)
 - Author: Reduck AI (reduck)
 
 ## About

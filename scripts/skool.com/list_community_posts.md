@@ -1,11 +1,15 @@
 # List Skool community posts
 
-Automatically list Skool community posts on skool.com. List one page of the posts in a Skool community feed, in the order Skool shows them, pinned posts first on page 1. Returns per post the title, body text, author name and handle, creation time, comment and upvote counts, whether it is pinned, the channel it was posted in, and a direct url, plus the community's total post count. Takes the community slug as it appears in the URL (case-insensitive) and a page number; ask for the next page until one returns no posts. Fails with a clear message when the slug does not exist, the community is private to this account, or the browser is not signed in to Skool.
+Automatically list Skool community posts on skool.com. List one page of posts from a Skool community feed, pinned posts first.
 
 - Site: skool.com
 - Address: `reduck/skool.com/list_community_posts`
-- Updated: 2026-10-30 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow or summarize a community. For each post you get the title, text, author, date, comment and upvote counts, channel and link, plus the community's total post count. Give the community name as it shows in the link, and ask for the next page until one is empty. It fails on a private community you cannot see. It needs a browser signed in to Skool.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns page, count, group, posts, totalInCommunity.
 
 ### Do I need to be logged in to skool.com?
 
-Yes. It acts as you on skool.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the skool.com cookies saved by the Reduck extension.
+Yes. It acts as you on skool.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for skool.com.
 
 ### Does it change anything on skool.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/skool.com/list_community_posts
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/skool.com/list_community_posts

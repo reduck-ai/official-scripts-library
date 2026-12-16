@@ -1,11 +1,15 @@
 # Delete Slack file
 
-Automatically delete Slack file on slack.com. Delete a file you own by its id (F…). Permanent. Returns the deleted file id. Requires login.
+Automatically delete Slack file on slack.com. Delete a Slack file that you own, by its id.
 
 - Site: slack.com
 - Address: `reduck/slack.com/delete_file`
-- Updated: 2026-11-24 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to remove a file you shared. It deletes the file as you, and you cannot undo it. It needs a browser signed in to Slack.
 
 ## Run it
 

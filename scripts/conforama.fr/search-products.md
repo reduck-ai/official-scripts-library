@@ -4,7 +4,7 @@ Automatically search Conforama products on conforama.fr. Search Conforama produc
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-15 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,8 +23,8 @@ npx @reduck-ai/cli@latest run --script reduck/conforama.fr/search-products
 
 - `query` (string, required): Free-text search, for example "table basse".
 - `page` (integer, optional): Result page, starting at 1. Pages after the first take a second page load.
-- `sort` (string, optional): Sort order id from the sorts of a previous search, such as /TW-4145 for price ascending. Leave out for the site's relevance order.
-- `filters` (array, optional): Filter ids from the filters of a previous search, such as /NW-12689-vendu-par~conforama. Each one narrows the results.
+- `sort` (string, optional): Sort order id from the sorts of a previous search, such as P1-PRODUCTS_price_asc (or /TW-4145 when the search showed a category). Leave out for the site's relevance order.
+- `filters` (array, optional): Filter ids from the filters of a previous search for the same query, such as segmentWeb=Console%20de%20jeux (or /NW-12689-vendu-par~conforama when the search showed a category). Values of one filter are alternatives; different filters all apply.
 
 ## Output
 

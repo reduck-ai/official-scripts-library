@@ -4,7 +4,7 @@ Automatically get Reddit subreddit threads on reddit.com. List the posts of a su
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/get_subreddit_threads`
-- Updated: 2026-12-04 (v39)
+- Updated: 2026-12-15 (v40)
 - Author: Reduck AI (reduck)
 
 ## About

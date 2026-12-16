@@ -1,11 +1,15 @@
 # Cancel a pending SNCF Connect train option (pre-reservation)
 
-Automatically cancel a pending SNCF Connect train option (pre-reservation) on sncf-connect.com. Cancels a pending free option (pre-reservation) on SNCF Connect, releasing the hold it placed on a train's price and seat. Defaults to a dry run: it reports the option it would cancel and backs out without touching it. Pass confirm=true to actually cancel, which is irreversible — the blocked price is lost. When more than one option is pending, `match` picks the right one by part of its destination and/or travel date. Requires being signed in to SNCF Connect. Runs only via the local browser extension, not the hosted cloud browser.
+Automatically cancel a pending SNCF Connect train option (pre-reservation) on sncf-connect.com. Cancel a pending free option (pre-reservation) on SNCF Connect, which releases the held price and seat.
 
 - Site: sncf-connect.com
 - Address: `reduck/sncf-connect.com/cancel_option`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-12-01 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+By default it is a dry run: it shows the option it would cancel and changes nothing. Ask it to confirm to cancel for real. This cannot be undone, and the held price is lost. When you have more than one option, pick one by part of its destination or its travel date. It runs only on your own browser, through the Reduck extension, and it needs a browser signed in to SNCF Connect.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns dryRun, option, verified, cancelled, remainingOptions.
 
 ### Do I need to be logged in to sncf-connect.com?
 
-Yes. It acts as you on sncf-connect.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the sncf-connect.com cookies saved by the Reduck extension.
+Yes. It acts as you on sncf-connect.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for sncf-connect.com.
 
 ### Does it change anything on sncf-connect.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/sncf-connect.com/cancel_option
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/sncf-connect.com/cancel_option

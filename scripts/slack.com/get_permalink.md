@@ -1,11 +1,15 @@
 # Get Slack message permalink
 
-Automatically get Slack message permalink on slack.com. Get the shareable permalink URL for a Slack message from its workspace, channel (id or name) and message ts, after checking that the message is in that channel. Returns the channel id too. Works for top-level messages; thread replies are not supported. Requires being signed in to that workspace.
+Automatically get Slack message permalink on slack.com. Get the shareable link of a Slack message from its workspace, channel and timestamp.
 
 - Site: slack.com
 - Address: `reduck/slack.com/get_permalink`
-- Updated: 2026-11-24 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to share or save a link to one message. It first checks that the message is in that channel, and it also returns the channel id. Thread replies are not supported. It needs a browser signed in to that Slack workspace.
 
 ## Run it
 

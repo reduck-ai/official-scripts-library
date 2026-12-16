@@ -1,11 +1,15 @@
 # List Slack user groups
 
-Automatically list Slack user groups on slack.com. List the workspace's user groups (@-groups). Returns each group's id, handle, name, description and member count. Empty on plans without user groups. Requires login.
+Automatically list Slack user groups on slack.com. List the user groups of a Slack workspace with their handle, name, description and member count.
 
 - Site: slack.com
 - Address: `reduck/slack.com/list_user_groups`
-- Updated: 2026-11-23 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see which groups you can mention with @ in a workspace. On plans without user groups, the list is empty. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns groups.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/list_user_groups, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/list_user_groups

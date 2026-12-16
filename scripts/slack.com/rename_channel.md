@@ -1,11 +1,15 @@
 # Rename Slack channel
 
-Automatically rename Slack channel on slack.com. Rename a channel (by name or id). The new name is normalized to Slack's rules (lowercased, spaces/invalid chars → hyphens). Returns the channel id and new name. Requires login.
+Automatically rename Slack channel on slack.com. Rename a Slack channel by its name or id.
 
 - Site: slack.com
 - Address: `reduck/slack.com/rename_channel`
-- Updated: 2026-11-12 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to tidy up channel names in a workspace. The new name follows Slack's rules: lower case, with hyphens in place of spaces and other characters. It renames the channel as you and returns the channel id and new name. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns ok, name, channel, unchanged, workspace, previousName.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/rename_channel, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/rename_channel

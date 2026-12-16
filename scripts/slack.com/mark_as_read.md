@@ -1,11 +1,15 @@
 # Mark Slack channel read
 
-Automatically mark Slack channel read on slack.com. Mark a channel (by name or id) read up to a given message ts (defaults to the latest message). Clears the unread badge. Requires login.
+Automatically mark Slack channel read on slack.com. Mark a Slack channel as read and clear its unread badge.
 
 - Site: slack.com
 - Address: `reduck/slack.com/mark_as_read`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the channel name or id. It marks the channel read up to the latest message, or up to a message you choose. It changes the read state as you. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns ok, ts, channel.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/mark_as_read, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/mark_as_read

@@ -4,7 +4,7 @@ Automatically search Microsoft Store US products on microsoft.com. Search the Mi
 
 - Site: microsoft.com
 - Address: `reduck/microsoft.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-15 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

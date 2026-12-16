@@ -1,11 +1,15 @@
 # List Slack saved items
 
-Automatically list Slack saved items on slack.com. List the items in your Slack Saved view (in progress, not archived or completed), as Slack returns them, with Slack's counts per view and a cursor when there are more. Requires login and the workspace host.
+Automatically list Slack saved items on slack.com. List the items in your Slack Saved view that are still in progress.
 
 - Site: slack.com
 - Address: `reduck/slack.com/list_saved`
-- Updated: 2026-11-09 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see the messages you saved for later. You get the items as Slack returns them, with Slack's counts per view, and a cursor when there are more. Archived and completed items are not included. It needs a browser signed in to your Slack workspace.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns items, counts, nextCursor.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/list_saved, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/list_saved

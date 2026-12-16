@@ -1,11 +1,15 @@
 # Get societe.com company info
 
-Automatically get societe.com company info on societe.com. Fetch a French company's public profile from societe.com by SIREN. Returns url, siren, name, country, status, headcount, resume, and legal.
+Automatically get societe.com company info on societe.com. Get the public profile of a French company from societe.com by its SIREN number: name, status, headcount, summary and legal details.
 
 - Site: societe.com
 - Address: `reduck/societe.com/get_company_info`
-- Updated: 2026-10-28 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a French company before you work with it. Give its SIREN number. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/societe.com/get_company_info, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/societe.com/get_company_info

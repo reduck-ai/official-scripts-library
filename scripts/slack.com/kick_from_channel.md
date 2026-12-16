@@ -1,11 +1,15 @@
 # Remove member from Slack channel
 
-Automatically remove member from Slack channel on slack.com. Remove (kick) a member from a channel, by channel name/id and user @handle or id (U…). Requires login and permission. Returns the channel and removed user.
+Automatically remove member from Slack channel on slack.com. Remove a member from a Slack channel.
 
 - Site: slack.com
 - Address: `reduck/slack.com/kick_from_channel`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the channel name or id and the member's handle or id. It removes the member as you and returns the channel and the removed user. You must have the permission to remove members from that channel. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns ok, user, channel.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/kick_from_channel, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/kick_from_channel

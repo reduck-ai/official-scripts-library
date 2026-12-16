@@ -1,11 +1,15 @@
 # Set Slack channel purpose
 
-Automatically set Slack channel purpose on slack.com. Set the description of a Slack channel this account has joined, by name or id. An empty string clears it. Returns the description Slack saved. Requires login.
+Automatically set Slack channel purpose on slack.com. Set or clear the description of a Slack channel you have joined, and get back the description Slack saved.
 
 - Site: slack.com
 - Address: `reduck/slack.com/set_channel_purpose`
-- Updated: 2026-11-05 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep channel descriptions up to date. Give the channel name or id and the text; an empty text clears it. It changes the channel as you. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns ok, channel, purpose.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/set_channel_purpose,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/set_channel_purpose

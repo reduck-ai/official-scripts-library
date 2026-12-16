@@ -4,7 +4,7 @@ Automatically search Adorama products on adorama.com. Search Adorama.com by free
 
 - Site: adorama.com
 - Address: `reduck/adorama.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-15 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -1,11 +1,15 @@
 # List Slack members
 
-Automatically list Slack members on slack.com. List the members that Slack's member directory shows, with id, handle, real and display name, title, email and phone (when visible), status, avatar and guest flags, 50 per page. Admin, owner, bot, deleted and timezone are null when the directory does not give them. Pass cursor to read the next page. Requires login.
+Automatically list Slack members on slack.com. Get the members of a Slack workspace, with name, handle, title, status and, when visible, email and phone.
 
 - Site: slack.com
 - Address: `reduck/slack.com/list_members`
-- Updated: 2026-11-16 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to build a contact list or to find who is in a workspace. It reads the member directory 50 people at a time, and you can ask for the next page. Some fields, such as admin or timezone, are empty when the directory does not show them. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns total, members, workspace, nextCursor.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/list_members, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/list_members

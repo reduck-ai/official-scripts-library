@@ -1,11 +1,15 @@
 # Download a file from Slack
 
-Automatically download a file from Slack on slack.com. Downloads a file stored in Slack to the machine running the browser, taking the file's ID or its Slack link, and reports where it was saved, the file's name, type and size, and the signed-in account (id and handle). Fails when the file does not exist or is not visible to the account, when it is only a link to an external service, or with a sign-in error when the browser is not signed in to the workspace.
+Automatically download a file from Slack on slack.com. Download a file stored in Slack to the computer running the browser.
 
 - Site: slack.com
 - Address: `reduck/slack.com/download_file`
-- Updated: 2026-10-23 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the file's id or its Slack link. It tells you where the file was saved, with its name, type and size, and the account that downloaded it. It fails when the file does not exist, you cannot see it, or it is only a link to another service. It needs a browser signed in to the Slack workspace.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns file, account, download, workspace.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/download_file, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/download_file

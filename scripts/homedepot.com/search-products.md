@@ -4,7 +4,7 @@ Automatically search Home Depot products on homedepot.com. Search Home Depot (US
 
 - Site: homedepot.com
 - Address: `reduck/homedepot.com/search-products`
-- Updated: 2026-12-05 (v9)
+- Updated: 2026-12-15 (v16)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,16 +27,17 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.com/search-products
 ## Output
 
 - `page` (integer, required)
-- `items` (array, required)
+- `items` (array, required): The products of the page, 24 at most. Empty past the last page Home Depot serves.
 - `query` (string, required)
-- `url` (string, optional)
-- `total` (integer | null, optional)
+- `url` (string, optional): The Home Depot page that shows these results, at this page's offset.
+- `total` (integer | null, optional): The number of products Home Depot reports for the search.
+- `currency` (string, optional): ISO 4217 code of the prices: USD.
 
 ## FAQ
 
 ### What does "Search Home Depot products" do?
 
-Search HomeDepot.com (US) products by free-text query, one page at a time.
+Search HomeDepot.com (US) products by free-text query, 24 per page: name, brand, price and price before discount in USD, pictures, rating, review count, ship-to-home price, delivery dates and stock. Run it on a managed browser in us-west-2 with no proxy, or through a US phone: Home Depot refuses a US residential proxy (cause "blocked").
 
 ### How do I automatically search Home Depot products on homedepot.com?
 
@@ -52,7 +53,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns url, page, items, query, total.
+It returns url, page, items, query, total, currency.
 
 ### Do I need to be logged in to homedepot.com?
 

@@ -4,7 +4,7 @@ Automatically get a Sarenza product on sarenza.com. Read one product of Sarenza 
 
 - Site: sarenza.com
 - Address: `reduck/sarenza.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-14 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

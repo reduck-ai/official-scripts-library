@@ -1,11 +1,15 @@
 # Add a product to the Staples cart
 
-Automatically add a product to the Staples cart on staples.com. Add a Staples product to the cart, for delivery, in the quantity asked. Returns the cart after the add, with the line of the product and how many units were added.
+Automatically add a product to the Staples cart on staples.com. Add a Staples product to your cart for delivery, and see the cart after.
 
 - Site: staples.com
 - Address: `reduck/staples.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill an office supplies order. Give the product and the quantity. It adds the product to the cart of this browser and tells you how many units were added. No account is needed.
 
 ## Run it
 

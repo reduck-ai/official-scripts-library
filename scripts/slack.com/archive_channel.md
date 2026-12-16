@@ -1,11 +1,15 @@
 # Archive Slack channel
 
-Automatically archive Slack channel on slack.com. Archive a channel by id (C…/G…, from slack.com/list_channels) through the channel's settings. Archived channels are read-only and hidden from the active list (recoverable by an admin). Returns alreadyArchived true and changes nothing when it was archived before. The workspace's general channel cannot be archived. Requires login and the workspace host.
+Automatically archive Slack channel on slack.com. Archive a Slack channel by its id.
 
 - Site: slack.com
 - Address: `reduck/slack.com/archive_channel`
-- Updated: 2026-11-16 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up channels that are no longer used. An archived channel is read-only and hidden from the active list, and an admin can restore it. If the channel is already archived, nothing changes. You cannot archive the general channel. It archives the channel as you. It needs a browser signed in to Slack.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns ok, channel, workspace, alreadyArchived.
 
 ### Do I need to be logged in to slack.com?
 
-Yes. It acts as you on slack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the slack.com cookies saved by the Reduck extension.
+Yes. It acts as you on slack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for slack.com.
 
 ### Does it change anything on slack.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/slack.com/archive_channel, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/slack.com/archive_channel

@@ -4,7 +4,7 @@ Automatically get Lazada Singapore product on lazada.sg. Read one product of Laz
 
 - Site: lazada.sg
 - Address: `reduck/lazada.sg/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-15 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

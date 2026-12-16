@@ -4,7 +4,7 @@ Automatically list AliExpress deals on aliexpress.com. List the deals of AliExpr
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/list_deals`
-- Updated: 2026-12-10 (v2)
+- Updated: 2026-12-15 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

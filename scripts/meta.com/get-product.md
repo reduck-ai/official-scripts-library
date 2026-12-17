@@ -1,10 +1,10 @@
 # Get Meta Store product
 
-Automatically get Meta Store product on meta.com. Read one product of the Meta Store (meta.com, US) from its URL, as Search Meta Store products gives it: name, price in US dollars, stock, condition, delivery price, pictures, SKU, GTIN, brand and description, as the store's product data gives them for the product the page opens on. Works on the pages of accessories and AI glasses; the landing pages of headsets and refurbished units are not read yet and fail. The store shows no ratings or reviews: rating and review_count are null. When meta.com refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically get Meta Store product on meta.com. Read one product of the Meta Store (meta.com, US) from its URL, as Search Meta Store products gives it: name, price in US dollars, stock, condition, delivery price, pictures, SKU, GTIN, brand and description, as the store's product data gives them for the product the page opens on. When one link covers several sizes or colors, that is the one the page has selected, for example the Standard size of a pair of glasses. Run it from a browser in the US: elsewhere meta.com opens the store of that country, and the run fails with an error that says which one. Works on the pages of accessories and AI glasses; the landing pages of headsets and refurbished units are not read yet and fail. The store shows no ratings or reviews: rating and review_count are null. When meta.com refuses this browser, the run fails with cause "blocked": run it again on a different browser.
 
 - Site: meta.com
 - Address: `reduck/meta.com/get-product`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-16 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -41,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/meta.com/get-product
 
 ### What does "Get Meta Store product" do?
 
-Read one product of the Meta Store (meta.com, US) from its URL, as Search Meta Store products gives it: name, price in US dollars, stock, condition, delivery price, pictures, SKU, GTIN, brand and description, as the store's product data gives them for the product the page opens on. Works on the pages of accessories and AI glasses; the landing pages of headsets and refurbished units are not read yet and fail. The store shows no ratings or reviews: rating and review_count are null. When meta.com refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Read one product of the Meta Store (meta.com, US) from its URL, as Search Meta Store products gives it: name, price in US dollars, stock, condition, delivery price, pictures, SKU, GTIN, brand and description, as the store's product data gives them for the product the page opens on. When one link covers several sizes or colors, that is the one the page has selected, for example the Standard size of a pair of glasses. Run it from a browser in the US: elsewhere meta.com opens the store of that country, and the run fails with an error that says which one. Works on the pages of accessories and AI glasses; the landing pages of headsets and refurbished units are not read yet and fail. The store shows no ratings or reviews: rating and review_count are null. When meta.com refuses this browser, the run fails with cause "blocked": run it again on a different browser.
 
 ### How do I automatically get Meta Store product on meta.com?
 

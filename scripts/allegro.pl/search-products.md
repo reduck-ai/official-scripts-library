@@ -4,7 +4,7 @@ Automatically search Allegro products on allegro.pl. Search Allegro offers with 
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/search-products`
-- Updated: 2026-12-07 (v4)
+- Updated: 2026-12-16 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/allegro.pl/search-products
 
 ### What does "Search Allegro products" do?
 
-Search Allegro (allegro.pl) offers by free-text query, with Allegro's own filters: category, sort order, price range in zloty, condition, offer type (buy now or auction), free delivery and Super Seller only. Returns one page of results: query, page, total_results, last_page, has_next_page and items (product_id, catalog_product_id, name, url, price, list_price, currency, rating, review_count, images, seller, delivery_price, price_with_delivery, free_delivery, promoted, sponsored). Prices are in Polish zloty (PLN). product_id is the offer number that Get Allegro product and Get Allegro product reviews take. Results include promoted and sponsored offers, marked as such. Allegro also answers a query that matches nothing exactly with loosely related offers; has_next_page is false on the last page. Brand, color and other category-specific filters are not offered. Allegro's bot check blocks Reduck cloud browsers. Run this script on a paired browser.
+Search Allegro (allegro.pl) offers by free-text query, with Allegro's own filters: category, sort order, price range in zloty, condition, offer type (buy now or auction), free delivery and Super Seller only. Returns one page of results: query, page, total_results, last_page, has_next_page and items (product_id, catalog_product_id, name, url, price, list_price, currency, rating, review_count, images, seller, condition, availability, delivery, shipping_price, delivery_price, price_with_delivery, free_delivery, promoted, sponsored). Prices are in Polish zloty (PLN); delivery is the card's delivery line in Polish, and shipping_price what the cheapest delivery adds (0 when free). product_id is the offer number that Get Allegro product and Get Allegro product reviews take. Results include promoted and sponsored offers, marked as such. Allegro also answers a query that matches nothing exactly with loosely related offers; has_next_page is false on the last page. Brand, color and other category-specific filters are not offered. Allegro refuses most managed browsers: run it on a managed browser with country DE, or through a phone in Germany. When Allegro refuses the browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically search Allegro products on allegro.pl?
 

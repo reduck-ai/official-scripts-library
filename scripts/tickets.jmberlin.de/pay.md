@@ -1,11 +1,15 @@
 # Place a Jewish Museum Berlin ticket order
 
-Place the order for the basket filled with add_to_cart, as the booker given with fill_booking_details, on the official Jewish Museum Berlin ticket shop. With dryRun true (the default) it opens the basket, checks that the order can be placed, and stops before the final "place your binding order" step; nothing is ordered. It returns the basket's reviewHash. With dryRun false and that reviewHash it places the order, which is binding, and the shop emails the tickets; this is only done for a basket whose total is 0, so the script never pays. If the basket changed since the dry run, nothing is ordered and the error gives the current basket and its reviewHash. Returns the basket lines, the total, whether the order was placed, and the order id and the confirmation page the shop gives. An empty basket, or a browser without booking details, fails with an error that names the script to run first.
+Place your ticket order on the Jewish Museum Berlin ticket shop, with a dry run first.
 
 - Site: tickets.jmberlin.de
 - Address: `reduck/tickets.jmberlin.de/pay`
-- Updated: 2026-11-13 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it after you fill the basket and the booking details with the other scripts of the shop. The dry run, on by default, checks the basket and stops before the binding order. Then it places the order, and the shop emails the tickets. It only places an order when the total is 0, so it never pays. No account is needed.
 
 ## Run it
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/tickets.jmberlin.de/pay, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tickets.jmberlin.de/pay

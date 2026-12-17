@@ -1,11 +1,15 @@
 # Get Ticketmaster event lowest ticket price
 
-Automatically get Ticketmaster event lowest ticket price on ticketmaster.com. Open a Ticketmaster event page and return the lowest listed ticket price (Ticketmaster's own default "lowest price first" ticket list ordering) plus currency. Fails with a signed-out error when the browser is not signed in to Ticketmaster, and with an error when the event shows no ticket list (cancelled, sold out or off sale).
+Automatically get Ticketmaster event lowest ticket price on ticketmaster.com. Get the lowest listed ticket price and its currency for a Ticketmaster event.
 
 - Site: ticketmaster.com
 - Address: `reduck/ticketmaster.com/get_lowest_price`
-- Updated: 2026-10-29 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow ticket prices for an event. It reads the event page with Ticketmaster's own lowest-price-first order. It fails when the event shows no ticket list, for example when it is cancelled, sold out or off sale. It needs a browser signed in to Ticketmaster.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns url, currency, lowestPrice.
 
 ### Do I need to be logged in to ticketmaster.com?
 
-Yes. It acts as you on ticketmaster.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the ticketmaster.com cookies saved by the Reduck extension.
+Yes. It acts as you on ticketmaster.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for ticketmaster.com.
 
 ### Does it change anything on ticketmaster.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/ticketmaster.com/get_lowest_pr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ticketmaster.com/get_lowest_price

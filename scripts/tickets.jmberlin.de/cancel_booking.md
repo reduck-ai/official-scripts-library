@@ -1,11 +1,15 @@
 # Cancel a free Jewish Museum Berlin order
 
-Automatically cancel a free Jewish Museum Berlin order on tickets.jmberlin.de. Cancel a free order placed on the official Jewish Museum Berlin ticket shop, from the order link in its booking confirmation email. Pass the order number too, to make sure the link opens that order. Returns the order number and cancelled when the shop confirms it, or no_cancel_option when the order page offers no cancellation (an order already cancelled, or a paid order, which the museum's terms do not let a visitor cancel). Cancelling cannot be undone, and the tickets go back on sale.
+Automatically cancel a free Jewish Museum Berlin order on tickets.jmberlin.de. Cancel a free order from the Jewish Museum Berlin ticket shop, with the link in its confirmation email.
 
 - Site: tickets.jmberlin.de
 - Address: `reduck/tickets.jmberlin.de/cancel_booking`
-- Updated: 2026-10-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the order link and the order number, so the right order is cancelled. It tells you if the shop confirmed the cancellation, or if the order cannot be cancelled, as with an order already cancelled or a paid order. This cannot be undone, and the tickets go back on sale. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/tickets.jmberlin.de/cancel_boo
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tickets.jmberlin.de/cancel_booking

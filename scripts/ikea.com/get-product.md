@@ -4,7 +4,7 @@ Automatically get IKEA France product on ikea.com. Get one product of the IKEA F
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/get-product`
-- Updated: 2026-12-07 (v6)
+- Updated: 2026-12-16 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,10 +33,12 @@ npx @reduck-ai/cli@latest run --script reduck/ikea.com/get-product
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated the product.
 - `category` (array, required)
 - `currency` (string | null, required)
+- `delivery` (null, required): Always null: the product page shows no delivery line until a postal code is given, only a link to check the delivery options.
 - `condition` (null, required): Always null: the page shows no condition.
 - `variations` (array, required)
 - `availability` (string | null, required): What the page states about stock, in French: for a product IKEA does not sell online, the words it shows in place of the buy button (Uniquement vendu en magasin). Null for a product sold online: the page shows stock and delivery only once a postal code is given. Never a button's words.
 - `review_count` (integer | null, required): The count of reviews that rating averages. Null when nobody rated the product.
+- `shipping_price` (null, required): Always null: the product page shows no delivery price until a postal code is given.
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
 - `type_name` (string | null, optional)
@@ -54,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/ikea.com/get-product
 
 ### What does "Get IKEA France product" do?
 
-Fetch one product of the IKEA France shop (ikea.com/fr/fr) by article number or product link. Returns its name, type, size, description, price in euros, rating, brand, color, categories, images, whether it can be bought online (or only in store, or is coming soon) and its variants such as other sizes or colors, each with its own article number and link. A link or number that is not an IKEA France product fails with an error that says so.
+Fetch one product of the IKEA France shop (ikea.com/fr/fr) by article number or product link. Returns its name, type, size, description, price in euros, rating, brand, color, categories, images, whether it can be bought online (or only in store, or is coming soon) and its variants such as other sizes or colors, each with its own article number and link. Delivery and its price stay empty: the page shows them only once a postal code is given. A link or number that is not an IKEA France product fails with an error that says so. When IKEA refuses this browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically get IKEA France product on ikea.com?
 
@@ -70,7 +72,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, images, rating, category, currency, condition, type_name, variations, coming_soon, description, measurement, availability, review_count, article_number, previous_price, online_sellable, price_offer_type, sold_in_store_only, previous_price_label.
+It returns id, url, name, brand, color, price, images, rating, category, currency, delivery, condition, type_name, variations, coming_soon, description, measurement, availability, review_count, article_number, previous_price, shipping_price, online_sellable, price_offer_type, sold_in_store_only, previous_price_label.
 
 ### Do I need to be logged in to ikea.com?
 

@@ -1,11 +1,15 @@
 # Delete Substack comment
 
-Automatically delete Substack comment on substack.com. Delete one of the logged-in account's own comments on a Substack post, by the post URL and the comment's id (from post_comment or get_post_comments). Only your own comments can be deleted, and this cannot be undone.
+Automatically delete Substack comment on substack.com. Delete one of your own comments on a Substack post.
 
 - Site: substack.com
 - Address: `reduck/substack.com/delete_comment`
-- Updated: 2026-11-19 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the post link and the comment's id, from post_comment or get_post_comments. It deletes the comment as you, and you cannot undo it. You can delete only your own comments. It needs a browser signed in to Substack.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns url, deleted, commentId.
 
 ### Do I need to be logged in to substack.com?
 
-Yes. It acts as you on substack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the substack.com cookies saved by the Reduck extension.
+Yes. It acts as you on substack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for substack.com.
 
 ### Does it change anything on substack.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/substack.com/delete_comment, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/substack.com/delete_comment

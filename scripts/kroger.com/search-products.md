@@ -4,7 +4,7 @@ Automatically search Kroger products on kroger.com. Search Kroger products, with
 
 - Site: kroger.com
 - Address: `reduck/kroger.com/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-16 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/kroger.com/search-products
 
 ### What does "Search Kroger products" do?
 
-Search Kroger.com by free-text query, one page at a time (24 results a page, plus sponsored ones, marked). Returns the total count, the store whose prices are shown, and for each product its UPC, link, name, brand, size, price in US dollars, regular price when on sale, unit price text, rating, review count and image. A query with no match, or a page past the last, returns an empty list. Pass a UPC to Get Kroger product.
+Search Kroger.com by free-text query, one page at a time (24 results a page, plus sponsored ones, marked). Returns the total count, the store whose prices are shown, and for each product its UPC, link, name, brand, size, price in US dollars, regular price when on sale, unit price text, rating, review count and image. A query with no match, or a page past the last, returns an empty list. Pass a UPC to Get Kroger product. When Kroger refuses the browser, the run fails at once with the cause blocked: run it again from another browser.
 
 ### How do I automatically search Kroger products on kroger.com?
 

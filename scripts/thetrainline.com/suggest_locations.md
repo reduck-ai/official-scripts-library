@@ -1,11 +1,15 @@
 # Suggest Trainline stations and cities
 
-Automatically suggest Trainline stations and cities on thetrainline.com. Look up stations and cities on Trainline by name, as its From and To fields suggest them while you type, in Trainline's own order. Returns each place's name, type (station or city), country code and Trainline code, which thetrainline.com/search_journeys takes as origin and destination. Trainline's matching is loose: a name it does not know can still bring up an unrelated place, so check the names before you search. A text Trainline has no suggestion for returns an empty list.
+Automatically suggest Trainline stations and cities on thetrainline.com. Find Trainline stations and cities by name, with the codes its journey search takes.
 
 - Site: thetrainline.com
 - Address: `reduck/thetrainline.com/suggest_locations`
-- Updated: 2026-10-31 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before you search train journeys on Trainline. For each place you get its name, type (station or city), country code and Trainline code. The matching is loose, so check the names before you search. A text with no suggestion returns an empty list. No account is needed.
 
 ## Run it
 
@@ -59,6 +63,6 @@ Ask an AI agent connected to Reduck to run reduck/thetrainline.com/suggest_locat
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/thetrainline.com/suggest_locations

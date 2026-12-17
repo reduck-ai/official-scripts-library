@@ -1,11 +1,15 @@
 # List Team Members and Roles
 
-Automatically list Team Members and Roles on supabase.com. Lists every organization the current Supabase account belongs to, with each org's active members (email, username, role, MFA status) and pending invitations (email, role, invited-at). No scoping argument — loops every visible organization, mirroring the existing list_invoices convention for this host.
+Automatically list Team Members and Roles on supabase.com. List the members of each of your Supabase organizations, with role and MFA status, and the pending invitations.
 
 - Site: supabase.com
 - Address: `reduck/supabase.com/list_users_and_roles`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review who has access to your Supabase organizations. It reads every organization the account can see; you cannot choose one. Each member has an email, username, role and MFA status. It needs a browser signed in to Supabase.
 
 ## Run it
 
@@ -39,7 +43,7 @@ Nothing. It takes no input.
 
 ### Do I need to be logged in to supabase.com?
 
-Yes. It acts as you on supabase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the supabase.com cookies saved by the Reduck extension.
+Yes. It acts as you on supabase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for supabase.com.
 
 ### Does it change anything on supabase.com, or only read data?
 
@@ -51,6 +55,6 @@ Ask an AI agent connected to Reduck to run reduck/supabase.com/list_users_and_ro
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/supabase.com/list_users_and_roles

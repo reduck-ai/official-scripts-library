@@ -1,11 +1,15 @@
 # Supabase whoami (signed-in account)
 
-Report which Supabase dashboard account this browser is signed in as: the account email. Being signed out is reported as a normal answer (loggedIn false), not an error, so it can be used to check a session before running other Supabase scripts.
+Check which Supabase account this browser is signed in to, by its email.
 
 - Site: supabase.com
 - Address: `reduck/supabase.com/whoami`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Supabase scripts. If the browser is signed out, you get a normal answer that says so, not an error. It reads nothing else from the account.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns email, evidence, loggedIn.
 
 ### Do I need to be logged in to supabase.com?
 
-Yes. It acts as you on supabase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the supabase.com cookies saved by the Reduck extension.
+Yes. It acts as you on supabase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for supabase.com.
 
 ### Does it change anything on supabase.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/supabase.com/whoami, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/supabase.com/whoami

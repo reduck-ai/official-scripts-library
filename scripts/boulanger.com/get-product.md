@@ -4,7 +4,7 @@ Automatically get Boulanger product on boulanger.com. Get the details of one Bou
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/get-product`
-- Updated: 2026-12-12 (v11)
+- Updated: 2026-12-16 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 - `rating` (number | null, optional): Average stars out of 5, null when there are no reviews.
 - `seller` (string | null, optional): boulanger, or the marketplace seller. Null only for a product with no offer.
 - `currency` (string, optional): The currency of price, as a code: EUR.
-- `delivery` (array, optional): Every delivery line of the page, as Boulanger writes it: the delivery mode (Retrait en magasin, Livraison à domicile) and its status (Disponible, Indisponible, Dès demain). Empty when the page shows none.
+- `delivery` (string | null, optional): The home delivery line, in French as the page writes it, with its cost when the page marks it as free: Livraison à domicile OFFERTE : Dès samedi 19 décembre, or Livraison à domicile : Indisponible. Null when the page shows none. Store pickup is in delivery_options.
 - `offer_id` (string | null, optional): The offer the page shows, the input of Add to cart. Null only for a product with no offer.
 - `condition` (string | null, optional): The condition the page shows for the offer, in French, for example Reconditionné. Null for a new product, which shows none.
 - `image_url` (string | null, optional)
@@ -44,10 +44,11 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 - `breadcrumb` (array, optional)
 - `list_price` (number | null, optional): Struck-through reference price in euros, null when none is shown.
 - `description` (string | null, optional)
-- `availability` (string | null, optional): What the page shows about stock, in French: the first delivery line it draws, its label and its status as written (Retrait en magasin : Disponible, Retrait en magasin : Indisponible). Null when the page draws no delivery line. Never a button's words.
+- `availability` (string | null, optional): Whether and when the product can be had, in French: the first delivery line of an option that can be had, as the page writes it (Retrait en magasin : Disponible, or Livraison à domicile OFFERTE : Dès samedi 19 décembre when no store has it). When no option can be had, the first line (Retrait en magasin : Indisponible). Null when the page draws no delivery line. Never a button's words.
 - `requested_id` (string, optional)
 - `review_count` (integer | null, optional): Number of reviews shown beside the rating, null when the page shows none.
-- `shipping_price` (number | null, optional): What home delivery adds to price, in euros: 0 when the page marks it as free (Offerte). Null when the page shows no delivery price: Boulanger shows the amount of a paid delivery only once the shopper gives an address.
+- `shipping_price` (number | null, optional): What home delivery adds to price, in euros: 0 when the page marks it as free (Offerte). Null when it is free only with a loyalty program, or when the page shows no delivery price: Boulanger shows the amount of a paid delivery only once the shopper gives an address.
+- `delivery_options` (array, optional): Every delivery line of the page, as Boulanger writes it: the delivery mode (Retrait en magasin, Livraison à domicile) and its status (Disponible, Indisponible, Dès demain). Empty when the page shows none.
 - `product_condition` (string | null, optional): Boulanger's code for the condition, for example neuf or reconditionne.
 - `schema_availability` (string | null, optional): The schema.org availability the page declares in its structured data, for example InStock or OutOfStock.
 
@@ -55,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 
 ### What does "Get Boulanger product" do?
 
-Fetch one Boulanger.com product page by its id (the product reference that Search Boulanger products returns, for example 1204873) or its link. Returns title, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, delivery lines, shipping_price, condition, seller, breadcrumb, images, description and the technical characteristics. An unknown id fails with an error that says so.
+Fetch one Boulanger.com product page by its id (the product reference that Search Boulanger products returns, for example 1204873) or its link. Returns name, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, delivery, delivery_options, shipping_price, condition, seller, breadcrumb, images, description and the technical characteristics. delivery is the home delivery line in the page's words; availability is the first delivery line of an option that can be had, store pickup or home delivery; delivery_options holds every line. An unknown id fails with an error that says so. When Boulanger refuses the browser, the run fails at once with the cause blocked: run it again from another browser, in France if possible.
 
 ### How do I automatically get Boulanger product on boulanger.com?
 
@@ -71,7 +72,7 @@ Required: id.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, grade, price, images, rating, seller, currency, delivery, offer_id, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, shipping_price, product_condition, schema_availability.
+It returns id, ean, url, name, brand, grade, price, images, rating, seller, currency, delivery, offer_id, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, shipping_price, delivery_options, product_condition, schema_availability.
 
 ### Do I need to be logged in to boulanger.com?
 

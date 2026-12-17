@@ -1,11 +1,15 @@
 # Get Threads profile
 
-Automatically get Threads profile on threads.com. Fetch a Threads user's profile: display name, bio, avatar, website, topic tags, and follower count.
+Automatically get Threads profile on threads.com. Get a Threads user's public profile: name, bio, avatar, website, topics and follower count.
 
 - Site: threads.com
 - Address: `reduck/threads.com/get_profile`
-- Updated: 2026-11-20 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to look up a creator or a brand on Threads. It reads the profile only, not the posts. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/threads.com/get_profile, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/threads.com/get_profile

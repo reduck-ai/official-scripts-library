@@ -1,11 +1,15 @@
 # Search Events (FR)
 
-Automatically search Events (FR) on ticketmaster.fr. Search Ticketmaster France for events by keyword. Returns each event's starting price in EUR, venue, city, genre, and date.
+Automatically search Events (FR) on ticketmaster.fr. Search Ticketmaster France for events, with the starting price in euros, venue, city and date.
 
 - Site: ticketmaster.fr
 - Address: `reduck/ticketmaster.fr/search_events`
-- Updated: 2026-10-28 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find events by keyword and compare their prices. Each event also gives its genre. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/ticketmaster.fr/search_events,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ticketmaster.fr/search_events

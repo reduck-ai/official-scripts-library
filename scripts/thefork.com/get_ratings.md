@@ -1,11 +1,15 @@
 # Restaurant TheFork + TripAdvisor ratings
 
-Open a TheFork restaurant page (by slug + legacyId) and read both ratings it carries: TheFork (/10) and TripAdvisor (/5), each with its review count. Works on a fresh or managed browser, and since TheFork is a TripAdvisor company the TripAdvisor rating is included, so no separate TripAdvisor lookup is needed.
+Get the TheFork rating out of 10 and the TripAdvisor rating out of 5 of a restaurant, with review counts.
 
 - Site: thefork.com
 - Address: `reduck/thefork.com/get_ratings`
-- Updated: 2026-11-09 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a restaurant's reputation in one step. TheFork pages also show the TripAdvisor rating, so you do not need a separate TripAdvisor lookup. No account is needed.
 
 ## Run it
 
@@ -57,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/thefork.com/get_ratings, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/thefork.com/get_ratings

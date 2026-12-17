@@ -1,11 +1,15 @@
 # Create Threads post
 
-Automatically create Threads post on threads.com. Publish a new text post (thread) to Threads from the logged-in account.
+Automatically create Threads post on threads.com. Publish a text post on Threads.
 
 - Site: threads.com
 - Address: `reduck/threads.com/create_post`
-- Updated: 2026-11-20 (v11)
+- Updated: 2026-12-01 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to post on Threads from a chat or a workflow. It publishes the post as you, from the account the browser uses. It needs a browser signed in to Threads.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns text, postId, username, createdAt, permalink, published.
 
 ### Do I need to be logged in to threads.com?
 
-Yes. It acts as you on threads.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the threads.com cookies saved by the Reduck extension.
+Yes. It acts as you on threads.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for threads.com.
 
 ### Does it change anything on threads.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/threads.com/create_post, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/threads.com/create_post

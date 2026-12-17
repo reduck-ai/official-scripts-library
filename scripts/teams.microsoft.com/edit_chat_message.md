@@ -1,11 +1,15 @@
 # Edit Microsoft Teams chat message
 
-Automatically edit Microsoft Teams chat message on teams.microsoft.com. Edit one of your own previously-sent messages in a 1:1 Teams chat, identified by its message id (mid), replacing its text.
+Automatically edit Microsoft Teams chat message on teams.microsoft.com. Change the text of a message you already sent in a 1:1 Microsoft Teams chat.
 
 - Site: teams.microsoft.com
 - Address: `reduck/teams.microsoft.com/edit_chat_message`
-- Updated: 2026-11-03 (v16)
+- Updated: 2026-12-01 (v16)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the message's id and the new text. It edits the message as you, so the other person sees the new text. It works only on your own messages in 1:1 chats. It needs a browser signed in to Microsoft Teams.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns mid, text, edited.
 
 ### Do I need to be logged in to teams.microsoft.com?
 
-Yes. It acts as you on teams.microsoft.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the teams.microsoft.com cookies saved by the Reduck extension.
+Yes. It acts as you on teams.microsoft.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for teams.microsoft.com.
 
 ### Does it change anything on teams.microsoft.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/teams.microsoft.com/edit_chat_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/teams.microsoft.com/edit_chat_message

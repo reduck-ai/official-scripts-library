@@ -4,7 +4,7 @@ Automatically get Conforama product on conforama.fr. Get the details of one Conf
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-16 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

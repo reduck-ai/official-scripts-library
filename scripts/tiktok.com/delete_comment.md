@@ -1,11 +1,15 @@
 # Delete your own TikTok comment
 
-Automatically delete your own TikTok comment on tiktok.com. Remove a comment you posted on a TikTok video, given the comment's id. Pass the video as well and the script re-reads that video's comments afterwards to confirm the comment is really gone rather than trusting the response. You can only delete comments published from your own account, and deletion cannot be undone.
+Automatically delete your own TikTok comment on tiktok.com. Delete a comment you posted on a TikTok video.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/delete_comment`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the comment's id. If you also give the video, it reads the comments again to confirm the comment is gone. You can only delete your own comments, and you cannot undo the deletion. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns deleted, videoId, commentId, account_used, verified_absent.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/delete_comment, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/delete_comment

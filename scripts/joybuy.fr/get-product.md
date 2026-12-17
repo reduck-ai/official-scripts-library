@@ -4,7 +4,7 @@ Automatically get Joybuy France product on joybuy.fr. Get the full details of a 
 
 - Site: joybuy.fr
 - Address: `reduck/joybuy.fr/get-product`
-- Updated: 2026-12-12 (v8)
+- Updated: 2026-12-16 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,7 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/joybuy.fr/get-product
 - `url` (string, required): The product page's own link.
 - `name` (string | null, required)
 - `brand` (string | null, required)
-- `price` (number | null, required): The price to pay, in currency: the one the web product page shows first. Null when the page shows none, or when it marks that price as for the store's app only: the price is then in welcome_price.
+- `price` (number | null, required): The price the web product page shows first, in currency. It can be for the store's app only: price_app and app_only_label tell when. Null when the page shows no price.
 - `specs` (array, required): The specifications table.
 - `store` (string, required)
 - `images` (array, required)
@@ -45,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/joybuy.fr/get-product
 - `list_price` (number | null, required): Struck-through reference price, in currency, when shown.
 - `availability` (string | null, required): When the product can be had, in the page's words: the delivery time of the option the page selects, or the line it shows when it cannot deliver the product to the postcode ("Actuellement indisponible").
 - `review_count` (integer | null, required)
-- `welcome_price` (number | null, required): The price, in currency, that the page marks as for the store's app only (app_only_label), such as the offer for new customers (Offre de bienvenue). Null when the page marks none.
+- `welcome_price` (number | null, required): Always the same value as price_app, which is the one to read.
 - `shipping_price` (number | null, required): What home delivery to the store's default postcode adds to price, in currency, for one unit. 0 when the page says it is free. Null when the page shows no amount, for example for a product it cannot deliver now.
 - `sold` (string | null, optional): Sales count as the page shows it, for example "49k+".
 - `model` (string | null, optional)
@@ -53,6 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/joybuy.fr/get-product
 - `discount` (string | null, optional): Discount as the page shows it, for example "18 % de réduction".
 - `postcode` (string | null, optional): Postcode the delivery estimate is for: the store's default one.
 - `vat_note` (string | null, optional)
+- `price_app` (number | null, optional): The same price as price, when the page marks it as for the store's app only (app_only_label), such as the offer for new customers (Offre de bienvenue). Null when the page has no such mark.
 - `bestseller` (object | null, optional): The bestseller rank of the product, when the page shows one.
 - `guarantees` (array, optional)
 - `promotions` (array, optional): The promotions of the product with their price and their dates, as the page's data gives them. Empty when there are none.
@@ -70,7 +71,7 @@ npx @reduck-ai/cli@latest run --script reduck/joybuy.fr/get-product
 
 ### What does "Get Joybuy France product" do?
 
-Read one Joybuy France (joybuy.fr) product page by product id: name, brand, category path, the price the web page shows first with its reference price, discount, unit price, promotions with their end date, and whether the page marks the price as for the store's app only, availability, purchase limit, rating, sales count, bestseller rank, images, description, specifications, variants (each option with the product ids it applies to), the related products of its series, delivery options and fees, seller (Joybuy or a marketplace seller), guarantees, return policy, energy label, and the reviews the page shows: rating breakdown, AI summary, frequent topics and up to 10 reviews. The page does not always show the same price: on some loads it shows an offer with the mark "Réservé à l'application" (app_only_label); on other loads it shows the regular price, and the offer is only in promotions, with app_only false. When the page marks its price as for the store's app only, that price is in welcome_price and price is null. Texts are in French and prices in euros (EUR). Product ids belong to this store: an id from joybuy.co.uk or joybuy.de fails with an error that says the store has no such product.
+Read one Joybuy France (joybuy.fr) product page by product id: name, brand, category path, the price the web page shows first with its reference price, discount, unit price, promotions with their end date, and whether the page marks the price as for the store's app only, availability, purchase limit, rating, sales count, bestseller rank, images, description, specifications, variants (each option with the product ids it applies to), the related products of its series, delivery options and fees, seller (Joybuy or a marketplace seller), guarantees, return policy, energy label, and the reviews the page shows: rating breakdown, AI summary, frequent topics and up to 10 reviews. The page does not always show the same price: on some loads it shows an offer with the mark "Réservé à l'application" (app_only_label); on other loads it shows the regular price, and the offer is only in promotions, with app_only false. When the page marks its price as for the store's app only, price is that price, and price_app gives it too; without the mark, price_app is null. Texts are in French and prices in euros (EUR). Product ids belong to this store: an id from joybuy.co.uk or joybuy.de fails with an error that says the store has no such product.
 
 ### How do I automatically get Joybuy France product on joybuy.fr?
 
@@ -86,7 +87,7 @@ Required: sku_id.
 
 ### What does it return?
 
-It returns url, name, sold, brand, model, price, specs, store, images, pickup, rating, seller, series, sku_id, reviews, currency, delivery, discount, postcode, variants, vat_note, condition, bestseller, breadcrumb, guarantees, list_price, promotions, unit_price, description, availability, energy_label, review_count, return_policy, welcome_price, app_only_label, purchase_limit, shipping_price, list_price_label, availability_code, bought_separately_price.
+It returns url, name, sold, brand, model, price, specs, store, images, pickup, rating, seller, series, sku_id, reviews, currency, delivery, discount, postcode, variants, vat_note, condition, price_app, bestseller, breadcrumb, guarantees, list_price, promotions, unit_price, description, availability, energy_label, review_count, return_policy, welcome_price, app_only_label, purchase_limit, shipping_price, list_price_label, availability_code, bought_separately_price.
 
 ### Do I need to be logged in to joybuy.fr?
 

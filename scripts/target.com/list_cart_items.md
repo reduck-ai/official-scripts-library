@@ -1,11 +1,15 @@
 # List Target.com cart items
 
-Automatically list Target.com cart items on target.com. List the items in the Target.com cart of this browser, as the site holds it: for each line its line id, product id (tcin), name, seller, quantity, unit price and line price in dollars, plus the number of items and the cart subtotal before shipping and tax. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list Target.com cart items on target.com. Get the items in the Target.com cart of this browser, with prices and the subtotal.
 
 - Site: target.com
 - Address: `reduck/target.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you add or remove products. For each line you get the product, seller, quantity, unit price and line price, plus the item count and the subtotal before shipping and tax. An empty cart gives an empty list. No account is needed.
 
 ## Run it
 

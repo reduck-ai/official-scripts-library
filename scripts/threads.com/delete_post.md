@@ -1,11 +1,15 @@
 # Delete Threads post
 
-Automatically delete Threads post on threads.com. Delete a post or reply owned by the logged-in Threads account.
+Automatically delete Threads post on threads.com. Delete a post or a reply from your own Threads account.
 
 - Site: threads.com
 - Address: `reduck/threads.com/delete_post`
-- Updated: 2026-11-20 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up posts you no longer want. It deletes the post as you, and only posts that the signed-in account owns. It needs a browser signed in to Threads.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns postId, deleted.
 
 ### Do I need to be logged in to threads.com?
 
-Yes. It acts as you on threads.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the threads.com cookies saved by the Reduck extension.
+Yes. It acts as you on threads.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for threads.com.
 
 ### Does it change anything on threads.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/threads.com/delete_post, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/threads.com/delete_post

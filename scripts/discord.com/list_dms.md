@@ -4,7 +4,7 @@ Automatically list Discord direct messages on discord.com. List your Discord dir
 
 - Site: discord.com
 - Address: `reduck/discord.com/list_dms`
-- Updated: 2026-12-08 (v15)
+- Updated: 2026-12-16 (v16)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -21,18 +21,18 @@ npx @reduck-ai/cli@latest run --script reduck/discord.com/list_dms
 
 ## Input
 
-- `limit` (integer, optional): Return at most this many conversations, most recent first. Omit to list them all.
+- `limit` (integer, optional): Return at most this many conversations, from the top of the sidebar. Omit to list them all.
 
 ## Output
 
-- `dms` (array, required): Most recent first, in sidebar order.
+- `dms` (array, required): In sidebar order: the conversations the account marked as favorites first, then the others, most recent first in each.
 - `count` (integer, required)
 
 ## FAQ
 
 ### What does "List Discord direct messages" do?
 
-Lists the direct messages (DMs) of the signed-in Discord account, one-to-one and group DMs, most recent first, as the Direct Messages sidebar shows them: the conversation's name, its channelId, its url, whether it has unread messages (unread) and the number on its sidebar badge (mentionCount, 0 when none; in a DM Discord counts each unread message). Reading the list marks nothing as read. Pass a conversation's url to discord.com/read_messages to read it, or use discord.com/list_unreads for the unread messages themselves. Requires being logged in.
+Lists the direct messages (DMs) of the signed-in Discord account, one-to-one and group DMs, in the order of the Direct Messages sidebar: the conversations the account marked as favorites first, then the others, most recent first in each. Each one comes with the conversation's name, its channelId, its url, whether it has unread messages (unread) and the number on its sidebar badge (mentionCount, 0 when none; in a DM Discord counts each unread message). Reading the list marks nothing as read. Pass a conversation's url to discord.com/read_messages to read it, or use discord.com/list_unreads for the unread messages themselves. Requires being logged in.
 
 ### How do I automatically list Discord direct messages on discord.com?
 

@@ -1,11 +1,15 @@
 # Search Trainline train journeys (+ all stops)
 
-Automatically search Trainline train journeys (+ all stops) on thetrainline.com. Search train journeys on Trainline between two stations or cities, given as Trainline codes from thetrainline.com/suggest_locations, on a date or a number of days after today (for searches that run on a schedule), from a time of day. Returns the journeys Trainline lists from about that time (about 10), across carriers such as SNCF and Deutsche Bahn: departure and arrival times, ISO duration, changes and legs (stations, train, train number, carrier), and the prices as Trainline sells them. A journey is sold as one ticket or as several, and each ticket lists its offers: price, currency, flexibility, seller, and each fare's name, exchange and refund conditions and class on each train. For later trains, search again from a later time. With includeStops=true, each leg also gets every calling point of its train with scheduled times, platform and live status; Trainline has these only for near-term trains, so a leg far ahead gets null. A route Trainline sells no tickets on returns an empty list.
+Automatically search Trainline train journeys (+ all stops) on thetrainline.com. Search train journeys on Trainline between two stations, with times, changes, carriers and every fare.
 
 - Site: thetrainline.com
 - Address: `reduck/thetrainline.com/search_journeys`
-- Updated: 2026-10-31 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+It covers carriers such as SNCF and Deutsche Bahn. Search for a date, or for a number of days from today, so the same search can run every day to follow prices. Each fare comes with its exchange and refund conditions. You get about 10 journeys per search. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/thetrainline.com/search_journe
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/thetrainline.com/search_journeys

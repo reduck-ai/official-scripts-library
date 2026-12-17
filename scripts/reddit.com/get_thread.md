@@ -4,7 +4,7 @@ Automatically get Reddit thread on reddit.com. Read a full Reddit thread: the po
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/get_thread`
-- Updated: 2026-12-02 (v30)
+- Updated: 2026-12-16 (v31)
 - Author: Reduck AI (reduck)
 
 ## About

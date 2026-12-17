@@ -1,11 +1,15 @@
 # Search Target.com products
 
-Automatically search Target.com products on target.com. Search Target.com by free-text query and return one page of results (about 24 to 30 products, sponsored ones flagged): total result and page counts, has_next_page, and for each product its id (tcin), title, brand, link, current price and regular price in dollars, rating, review count, image, availability and whether it is sponsored. Pass page to read further; has_next_page is false on the last page, and a page past the last returns an empty list. An optional zipCode (5-digit US ZIP) asks for prices and availability for that area instead of the browser's own. Target can answer a query it does not match with popular products instead of an empty list: the results are what Target shows for the query. Pass a tcin or link to Get Target.com product.
+Automatically search Target.com products on target.com. Search Target.com products, and get the price, rating, reviews and availability of each result.
 
 - Site: target.com
 - Address: `reduck/target.com/search-products`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-16 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get about 24 to 30 products per page, with sponsored products marked. Give a US ZIP code to get prices and availability for that area. Use it to compare products or follow prices. No account is needed.
 
 ## Run it
 
@@ -35,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/target.com/search-products
 
 ### What does "Search Target.com products" do?
 
-Search Target.com by free-text query and return one page of results (about 24 to 30 products, sponsored ones flagged): total result and page counts, has_next_page, and for each product its id (tcin), title, brand, link, current price and regular price in dollars, rating, review count, image, availability and whether it is sponsored. Pass page to read further; has_next_page is false on the last page, and a page past the last returns an empty list. An optional zipCode (5-digit US ZIP) asks for prices and availability for that area instead of the browser's own. Target can answer a query it does not match with popular products instead of an empty list: the results are what Target shows for the query. Pass a tcin or link to Get Target.com product.
+Search Target.com by free-text query and return one page of results (about 24 to 30 products, sponsored ones flagged): total result and page counts, has_next_page, and for each product its id (tcin), name, brand, link, current price and regular price in dollars, rating, review_count (the number of ratings behind the rating), written_review_count, image, availability, availability_status, condition, delivery, shipping_price and whether it is sponsored. availability is the words the card shows (its stock line such as "Only 2 left at Cedar Mill", else its button: "Add to cart", "Preorder", "Check stores"), null when the page does not draw the card; availability_status is Target's own shipping status; condition is always null, as Target's cards show none. delivery is the card's shipping line ("Shipping arrives Wed, Dec 16 Ships free - exclusions apply"); shipping_price is 0 when the card says it ships free and the product ships free on its own, else null (Target asks a $35 order for most free shipping and shows no amount). Target answers some queries with one of its category pages ("gifts for teens" opens Gift Ideas for Teens): that category's products are returned, with availability, delivery and shipping_price null. Pass page to read further; has_next_page is false on the last page, and a page past the last returns an empty list. An optional zipCode (5-digit US ZIP) asks for prices and availability for that area instead of the browser's own. Target can answer a query it does not match with popular products instead of an empty list: the results are what Target shows for the query. When Target answers 403 or 429 with no challenge, it fails with cause "blocked": run it again from another browser. Pass a tcin or link to Get Target.com product.
 
 ### How do I automatically search Target.com products on target.com?
 

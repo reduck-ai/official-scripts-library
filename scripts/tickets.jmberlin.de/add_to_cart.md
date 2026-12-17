@@ -1,11 +1,15 @@
 # Add Jewish Museum Berlin tickets to the basket
 
-Automatically add Jewish Museum Berlin tickets to the basket on tickets.jmberlin.de. Put tickets for one date and one entry slot in the basket of the official Jewish Museum Berlin ticket shop, with a quantity per ticket type (adults, under age of 18). Take the slot and the ticket types from check_availability: a slot is its time (HH:MM) or its startsAt value, a ticket type is its id or a part of its title. Returns the basket lines (ticket, slot, quantity, unit price, line total) and the total in euros. The basket lives in this browser: tickets already in it stay, unless emptyBasketFirst is true. Nothing is booked until pay places the order. A slot with too few places, an unknown slot or ticket type, or a quantity above the most one order can hold fails with an error that names the valid values.
+Automatically add Jewish Museum Berlin tickets to the basket on tickets.jmberlin.de. Put Jewish Museum Berlin tickets for one date and time slot in the basket.
 
 - Site: tickets.jmberlin.de
 - Address: `reduck/tickets.jmberlin.de/add_to_cart`
-- Updated: 2026-11-13 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Take the slot and the ticket types from the check_availability script, then give a quantity for each type. It adds the tickets to the basket of this browser and returns each line and the total in euros. Nothing is booked until the pay script places the order. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/tickets.jmberlin.de/add_to_car
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tickets.jmberlin.de/add_to_cart

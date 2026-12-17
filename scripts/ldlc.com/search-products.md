@@ -4,7 +4,7 @@ Automatically search LDLC products on ldlc.com. Search LDLC.com and get one page
 
 - Site: ldlc.com
 - Address: `reduck/ldlc.com/search-products`
-- Updated: 2026-12-12 (v7)
+- Updated: 2026-12-16 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,7 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/ldlc.com/search-products
 
 ## Output
 
-- `url` (string, required)
+- `url` (string, required): The page LDLC answered with: its results page, or the page of the product when the search has one match.
 - `page` (integer, required)
 - `items` (array, required)
 - `query` (string, required)

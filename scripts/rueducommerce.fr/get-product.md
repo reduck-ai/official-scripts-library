@@ -4,7 +4,7 @@ Automatically get Rue du Commerce product on rueducommerce.fr. Read a Rue du Com
 
 - Site: rueducommerce.fr
 - Address: `reduck/rueducommerce.fr/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-16 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -21,11 +21,11 @@ npx @reduck-ai/cli@latest run --script reduck/rueducommerce.fr/get-product
 
 ## Input
 
-- `product` (string, required): A www.rueducommerce.fr/p/<id>.html link, or the product id from search-products (for example r25109147605).
+- `product` (string, required): A www.rueducommerce.fr/p/<id>.html link, or the product id from search-products (for example r25109147605). A link with an offerId, as the site's search writes it, gives that offer.
 
 ## Output
 
-- `url` (string, required)
+- `url` (string, required): The page that was read. It has no offerId when the offer of the link is no longer sold: the other fields are then those of the product's main offer.
 - `name` (string | null, required)
 - `price` (number | null, required)
 - `offerId` (string | null, required): Offer id to pass to add_to_cart. Null when the page has no add-to-cart button.
@@ -37,17 +37,21 @@ npx @reduck-ai/cli@latest run --script reduck/rueducommerce.fr/get-product
 - `images` (array, optional)
 - `seller` (string | null, optional)
 - `currency` (string | null, optional)
-- `condition` (string | null, optional)
+- `delivery` (string | null, optional): The home delivery line, in French: its date, when the page gives one, then its cost (Livré entre vendredi 18/12 et samedi 19/12 - Livraison offerte). Null when the page shows none, as for a sold-out product.
+- `condition` (string | null, optional): The condition the page shows, in French, with its grade when there is one, for example Neuf or Reconditionné - Bon état.
 - `categories` (array, optional)
 - `description` (string | null, optional)
-- `availability` (string | null, optional): Schema.org availability, for example InStock or OutOfStock.
+- `availability` (string | null, optional): The stock line of the offer, in French as the page writes it, for example En stock, 1 seul(e) en stock !, En stock dans 7/15 jours, Dispo Fournisseur or Rupture (sold out).
 - `isMarketplace` (boolean | null, optional)
+- `shipping_price` (number | null, optional): What home delivery adds to price, in euros. 0 when the page says delivery is free. Null when the page shows no delivery price, as for a sold-out product.
+- `product_condition` (string | null, optional): The schema.org condition the page declares in its data: NewCondition, RefurbishedCondition or UsedCondition.
+- `schema_availability` (string | null, optional): The schema.org availability the page declares in its data, for example InStock, BackOrder or OutOfStock. It can be InStock for a marketplace offer that the page shows as sold out: availability is the one to trust.
 
 ## FAQ
 
 ### What does "Get Rue du Commerce product" do?
 
-Reads a rueducommerce.fr product page from its link or product id and returns its name, brand, price in euros, seller, availability, condition, images, categories and the offer id used to add it to the cart. A link that is not a product page is refused.
+Reads a rueducommerce.fr product page from its link or product id and returns its name, brand, price in euros, seller, availability, condition and home delivery line in the page's words (French), delivery price, images, categories and the offer id used to add it to the cart. A link with an offerId gives that offer, for example a refurbished one. A link that is not a product page is refused.
 
 ### How do I automatically get Rue du Commerce product on rueducommerce.fr?
 
@@ -63,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns mpn, sku, url, gtin, name, brand, price, images, seller, offerId, currency, condition, productId, categories, description, availability, isMarketplace.
+It returns mpn, sku, url, gtin, name, brand, price, images, seller, offerId, currency, delivery, condition, productId, categories, description, availability, isMarketplace, shipping_price, product_condition, schema_availability.
 
 ### Do I need to be logged in to rueducommerce.fr?
 

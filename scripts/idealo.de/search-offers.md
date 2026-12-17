@@ -4,7 +4,7 @@ Automatically search idealo.de offers on idealo.de. Search the idealo.de price c
 
 - Site: idealo.de
 - Address: `reduck/idealo.de/search-offers`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-16 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

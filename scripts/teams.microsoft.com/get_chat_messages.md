@@ -1,11 +1,15 @@
 # Get Microsoft Teams chat messages
 
-Automatically get Microsoft Teams chat messages on teams.microsoft.com. Read messages from a 1:1 Teams chat by contact name. Finds the person, opens their chat, and returns every currently-loaded message with sender, ISO timestamp and text. Needs no admin or export permission.
+Automatically get Microsoft Teams chat messages on teams.microsoft.com. Read the messages of a one-to-one Microsoft Teams chat, by the contact's name.
 
 - Site: teams.microsoft.com
 - Address: `reduck/teams.microsoft.com/get_chat_messages`
-- Updated: 2026-10-22 (v12)
+- Updated: 2026-12-01 (v12)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to summarize or search a conversation. It finds the person, opens the chat and returns each loaded message with its sender, time and text. It does not need admin or export rights. It needs a browser signed in to Microsoft Teams.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns messages, contactName.
 
 ### Do I need to be logged in to teams.microsoft.com?
 
-Yes. It acts as you on teams.microsoft.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the teams.microsoft.com cookies saved by the Reduck extension.
+Yes. It acts as you on teams.microsoft.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for teams.microsoft.com.
 
 ### Does it change anything on teams.microsoft.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/teams.microsoft.com/get_chat_m
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/teams.microsoft.com/get_chat_messages

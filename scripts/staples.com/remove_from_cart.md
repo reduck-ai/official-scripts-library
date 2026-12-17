@@ -1,11 +1,15 @@
 # Remove a product from the Staples cart
 
-Automatically remove a product from the Staples cart on staples.com. Remove a product from the Staples cart, whatever its quantity. Returns the cart after the removal; removed is false and the cart unchanged when the product is not in the cart.
+Automatically remove a product from the Staples cart on staples.com. Remove a product from the Staples cart and get the cart after the removal.
 
 - Site: staples.com
 - Address: `reduck/staples.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up a cart before you check out. It removes the product whatever its quantity. If the product is not in the cart, nothing changes and the result says so. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Search TheFork restaurants near a coordinate
 
-Automatically search TheFork restaurants near a coordinate on thefork.com. Search TheFork restaurants near a lat/lng, one page (site paginates 25/page). Returns pagination (totalCount/totalPage/hasNext) and per-restaurant: name, address, coords, distanceM from the input point, theforkRating (/10) plus reviews, avgPriceEur, priceRangeLevel, cuisine, promoPct (max %% discount in deals) and raw deals, url. Results come back in the site's default quality order, not by distance, so filter by distanceM caller-side and loop `page` to totalPage.
+Automatically search TheFork restaurants near a coordinate on thefork.com. Find TheFork restaurants near a location, with ratings, prices and deals.
 
 - Site: thefork.com
 - Address: `reduck/thefork.com/search_nearby`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a latitude and longitude. Each restaurant has its address, distance, rating out of 10, reviews, average price, cuisine, discounts and link. Results come 25 per page in TheFork's own order, not by distance. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/thefork.com/search_nearby, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/thefork.com/search_nearby

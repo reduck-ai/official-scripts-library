@@ -1,11 +1,15 @@
 # Threads whoami (signed-in account)
 
-Report which Threads account this browser is signed in as: the user id and @username. When the browser is signed out of Threads, the run fails with a signed-out error asking you to sign in to threads.com.
+Check which Threads account this browser is signed in to: user id and username.
 
 - Site: threads.com
 - Address: `reduck/threads.com/whoami`
-- Updated: 2026-11-27 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Threads scripts. If the browser is signed out, the run fails and asks you to sign in to threads.com. It needs a browser signed in to Threads.
 
 ## Run it
 

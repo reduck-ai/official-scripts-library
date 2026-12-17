@@ -1,11 +1,15 @@
 # Add a product to the Target.com cart
 
-Automatically add a product to the Target.com cart on target.com. Add a Target.com product to the shopping cart from its id (tcin) or product page link, with an optional quantity from 1 to 10, shipped to the buyer, and return the cart as the site holds it afterwards: each line with its product id, name, seller, quantity, unit price and line price in dollars, plus the item count and subtotal. Works as a guest, with no account: the cart lives in the browser, so lines already in it stay and are listed too. Nothing is paid or ordered. A product that cannot be shipped (sold out, store pickup only, or a family where one variant must be chosen), a quantity above the site's limit for the item, or a link that is not a Target product page fails with an error.
+Automatically add a product to the Target.com cart on target.com. Add a Target.com product to the cart for shipping and get the cart afterwards.
 
 - Site: target.com
 - Address: `reduck/target.com/add_to_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to fill a Target cart from a product's id or link, 1 to 10 units. You get each line with its seller, quantity and prices in dollars, and the subtotal. A product that cannot be shipped, or a quantity above the site's limit, fails with an error. Nothing is paid or ordered. No account is needed: the cart stays in the browser.
 
 ## Run it
 

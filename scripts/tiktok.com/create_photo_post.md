@@ -1,11 +1,15 @@
 # Post photos to TikTok
 
-Automatically post photos to TikTok on tiktok.com. Publish a photo post with a caption on the signed-in TikTok account, through TikTok Studio. Runs in practice mode by default: it uploads the image and fills the caption, then stops before Post. Pass dryRun:false to publish for real; it then re-reads your profile and returns the new post's id and URL. Posting is public and immediate, so show the exact image and caption to the person and get their confirmation first. Use the delete-post script to remove it.
+Automatically post photos to TikTok on tiktok.com. Post a photo with a caption on your TikTok account.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/create_photo_post`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+By default it runs as a test: it uploads the image and fills the caption, then stops before Post. When you turn the test off, it publishes the post as you and returns the new post's id and link. The post is public at once, so check the image and caption first. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -41,7 +45,7 @@ Required: photo, caption. Optional: dryRun.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/create_photo_post, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/create_photo_post

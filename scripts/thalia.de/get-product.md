@@ -1,11 +1,15 @@
 # Get Thalia product
 
-Automatically get Thalia product on thalia.de. Read one product of the Thalia Germany store (thalia.de) from its Thalia product id or product page link: name, authors, series, format, ISBN, barcode number, price and struck-through earlier price in euros, delivery status, stock, condition, whether it can be added to the cart, category and breadcrumb, rating, review count, description, images, the product details table (publisher, pages, release date and more) and the other formats, publishers and editions of the title with their product ids. An id that Thalia does not know fails with a message that says so.
+Automatically get Thalia product on thalia.de. Get the details of a Thalia book or product: price in euros, ISBN, delivery status, reviews and other editions.
 
 - Site: thalia.de
 - Address: `reduck/thalia.de/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the Thalia product id or page link from thalia.de, the German store. You get the name, authors, series, format, price and earlier price, stock, rating, description, the details table such as publisher and pages, and the other formats and editions of the title. An unknown id gives an error. No account is needed.
 
 ## Run it
 
@@ -21,9 +25,9 @@ npx @reduck-ai/cli@latest run --script reduck/thalia.de/get-product
 
 ## Output
 
+- `url` (string, required)
 - `gtin` (string | null, required): Barcode number (EAN).
 - `isbn` (string | null, required)
-- `link` (string, required)
 - `name` (string | null, required)
 - `price` (number | null, required): Price in euros.
 - `format` (string | null, required): Format of this product as the site names it, for example Hardcover, Taschenbuch or eBook.
@@ -65,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns gtin, isbn, link, name, price, format, images, rating, series, authors, details, inStock, category, currency, variants, condition, listPrice, productId, categories, description, reviewCount, availability, canAddToCart.
+It returns url, gtin, isbn, name, price, format, images, rating, series, authors, details, inStock, category, currency, variants, condition, listPrice, productId, categories, description, reviewCount, availability, canAddToCart.
 
 ### Do I need to be logged in to thalia.de?
 

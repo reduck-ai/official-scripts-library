@@ -4,7 +4,7 @@ Create a Facebook Marketplace listing with photos, title, price, category, condi
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/publish_marketplace_listing`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-16 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Get TikTok video comments
 
-Automatically get TikTok video comments on tiktok.com. List the top-level comments on a TikTok video, given its URL or id, one page at a time in TikTok's order, with the total count. Pass the returned cursor to get the next page; cursor is null on the last page. A video id that does not exist is an error.
+Automatically get TikTok video comments on tiktok.com. Get the top-level comments of a TikTok video, page by page, with the total count.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_comments`
-- Updated: 2026-11-05 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read reactions to a video, for research or moderation. Give the video link or id, then use the returned cursor for the next page. It does not include replies to comments. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_comments, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_comments

@@ -4,7 +4,7 @@ Automatically get Darty product on darty.com. Get one Darty.com product with its
 
 - Site: darty.com
 - Address: `reduck/darty.com/get-product`
-- Updated: 2026-12-14 (v7)
+- Updated: 2026-12-16 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,26 +28,27 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required): Price in euros.
+- `price` (number | null, required): Price in euros. Null when the page shows none, as for a sold-out product.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
-- `currency` (string, required): The currency of price, as a code: EUR.
+- `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
 - `condition` (string | null, required): The state the page shows for the offer of price, in French, for example Neuf or Reconditionné - Parfait. Null when it shows none, as for most offers Darty sells itself. The states of the other sellers' offers are not its condition.
 - `attributes` (array, required): Technical characteristics, in page order. Several values of one characteristic are joined with commas.
 - `breadcrumb` (array, required)
 - `list_price` (number | null, required): Struck-through reference price in euros, null when none is shown.
-- `availability` (string | null, required): What the page shows about stock for the offer, in French: the first delivery line of its buy box (Livré dès demain, Livré dès le 13/01, En stock dans plus de 20 magasins). Null when the buy box draws no delivery line. Never a button's words.
+- `availability` (string | null, required): Whether and when the offer can be had, in French: the first line of the buy box for an option that can be had, home delivery or store pickup (Livré dès demain, En stock dans plus de 20 magasins). When no option can be had, the first line (Retrait indisponible à proximité de PARIS). When the product is sold out, the title of its box (Bientôt de retour en stock). Null when the page shows none of these. Never a button's words.
 - `requested_id` (string, required)
 - `review_count` (integer | null, required): Number of reviews shown beside the rating, null when the page shows none.
 - `ean` (string | null, optional)
 - `brand` (string | null, optional)
 - `seller` (string | null, optional): Seller of the offer shown, DARTY for Darty itself.
 - `category` (string | null, optional)
-- `delivery` (array, optional): Every delivery line of the buy box, as Darty writes it, for example Livré dès demain and En stock dans plus de 20 magasins.
+- `delivery` (string | null, optional): The first home delivery line of the buy box, in French as Darty writes it, with the price and conditions written beside it, joined with " - ": Livré dès le 18/12 - 4,99 €, LIVRAISON GRATUITE - Livré dès le 26/12 (Darty also writes it Livré dès le 26/12 - GRATUIT), or Livré dès le 24/12 - Installé et mis en service - 39 €. Null when the page shows none, as for a product sold in stores only. Store pickup is in delivery_options.
 - `image_url` (string | null, optional)
 - `description` (string | null, optional)
 - `seller_count` (integer | null, optional): Number of sellers that offer this product.
-- `shipping_price` (number | null, optional): Shipping price in euros that Darty states for the offer shown.
+- `shipping_price` (number | null, optional): The price of the first home delivery option the page shows, in euros: 0 when the page says it is free. Null when the page shows no delivery price, as for a product sold in stores only or sold out. The page can show a price with no delivery date: delivery is then null.
+- `delivery_options` (array, optional): Every delivery line of the buy box, home delivery then store pickup, as Darty writes it, for example Livré dès demain and En stock dans plus de 20 magasins. Empty when the page shows none.
 - `product_condition` (string | null, optional): Darty's code for the condition, for example neuf.
 - `schema_availability` (string | null, optional): The schema.org availability the page declares in its structured data, for example InStock or InStoreOnly.
 
@@ -55,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product
 
 ### What does "Get Darty product" do?
 
-Fetch one Darty.com product page by its id (the product code that Search Darty products returns, for example 8194050). Returns title, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, condition, seller, the number of sellers, shipping price, category, breadcrumb, images, description and the technical characteristics. An unknown id fails with an error that says so. On a managed browser, the site often blocks the run. Use your own browser (a paired device) for reliable runs.
+Fetch one Darty.com product page by its id (the product code that Search Darty products returns, for example 8194050). Returns name, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, delivery, delivery_options, condition, seller, the number of sellers, shipping price, category, breadcrumb, images, description and the technical characteristics. delivery is the home delivery line in the page's words, with its price; availability is the first delivery line of an option that can be had, home delivery or store pickup, or the stock line of a sold-out product; delivery_options holds every delivery line. An unknown id fails with an error that says so. When Darty refuses the browser, the run fails with the cause blocked: run it again from another browser, in France if possible.
 
 ### How do I automatically get Darty product on darty.com?
 
@@ -71,7 +72,7 @@ Required: id.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, rating, seller, category, currency, delivery, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, seller_count, shipping_price, product_condition, schema_availability.
+It returns id, ean, url, name, brand, price, images, rating, seller, category, currency, delivery, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, seller_count, shipping_price, delivery_options, product_condition, schema_availability.
 
 ### Do I need to be logged in to darty.com?
 

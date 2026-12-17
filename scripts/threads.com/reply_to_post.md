@@ -1,11 +1,15 @@
 # Reply to Threads post
 
-Automatically reply to Threads post on threads.com. Publish a text reply to a specific Threads post from the logged-in account.
+Automatically reply to Threads post on threads.com. Post a text reply to a Threads post.
 
 - Site: threads.com
 - Address: `reduck/threads.com/reply_to_post`
-- Updated: 2026-11-20 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to answer a post from your account without opening the app. It publishes the reply as you, and other people can see it. It needs a browser signed in to Threads.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns text, replyId, createdAt, permalink, published.
 
 ### Do I need to be logged in to threads.com?
 
-Yes. It acts as you on threads.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the threads.com cookies saved by the Reduck extension.
+Yes. It acts as you on threads.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for threads.com.
 
 ### Does it change anything on threads.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/threads.com/reply_to_post, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/threads.com/reply_to_post

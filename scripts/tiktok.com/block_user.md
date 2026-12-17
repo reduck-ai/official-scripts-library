@@ -1,11 +1,15 @@
 # Block a TikTok user
 
-Automatically block a TikTok user on tiktok.com. Block a TikTok account by @username, as the signed-in account. Safe to repeat: if the account is already blocked nothing is sent and the run says so. Blocking also removes any follow relationship in both directions and hides your content from that account, so it is not a purely local change — confirm the exact account with the person asking before running it. The run reports the state TikTok holds afterwards, and the companion unblock script reverses it.
+Automatically block a TikTok user on tiktok.com. Block a TikTok account by its username, as your signed-in account.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/block_user`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Blocking also removes any follow in both directions and hides your content from that account, so check the account name first. If the account is already blocked, nothing is sent and the run says so. The companion unblock script reverses it. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns userId, blocked, nickname, username, verified, account_used, already_
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/block_user, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/block_user

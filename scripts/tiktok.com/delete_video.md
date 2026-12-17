@@ -1,11 +1,15 @@
 # Delete a TikTok post
 
-Automatically delete a TikTok post on tiktok.com. Delete one of your own TikTok posts (video or photo), given its URL or id, from the TikTok Studio posts list. Runs in practice mode by default: it finds the post and opens its Delete option, then stops. Pass dryRun:false to delete for real; it confirms the dialog, then reloads the list to prove the post is gone. If the post isn't in your list, it reports alreadyAbsent instead of failing, so repeating it is safe. TikTok keeps deleted posts in Recently deleted for 30 days.
+Automatically delete a TikTok post on tiktok.com. Delete one of your own TikTok posts, video or photo, by its link or id.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/delete_video`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+By default it is a practice run: it finds the post and opens its Delete option, then stops. Turn the practice run off to delete for real; it then checks that the post is gone. If the post is not in your list, it says so, so a repeat is safe. TikTok keeps deleted posts in Recently deleted for 30 days. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns id, dryRun, deleted, alreadyAbsent.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/delete_video, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/delete_video

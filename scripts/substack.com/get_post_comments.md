@@ -1,11 +1,15 @@
 # Get Substack post comments
 
-Automatically get Substack post comments on substack.com. Get the comments on a Substack post by its URL, including nested replies. Supports sorting by top reactions or newest first. Returns each comment's author, text, date, reaction count, and reply thread.
+Automatically get Substack post comments on substack.com. Get the comments on a Substack post, with the replies, authors, dates and reaction counts.
 
 - Site: substack.com
 - Address: `reduck/substack.com/get_post_comments`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read the discussion under a post or find the most liked comments. Give it the post link, and sort by top reactions or newest first. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/substack.com/get_post_comments
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/substack.com/get_post_comments

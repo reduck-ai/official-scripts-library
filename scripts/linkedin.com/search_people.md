@@ -4,7 +4,7 @@ Automatically search LinkedIn people on linkedin.com. Find people on LinkedIn by
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/search_people`
-- Updated: 2026-11-30 (v36)
+- Updated: 2026-12-16 (v37)
 - Author: Reduck AI (reduck)
 
 ## About

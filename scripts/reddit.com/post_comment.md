@@ -4,7 +4,7 @@ Automatically post Reddit comment on reddit.com. Post a comment on a Reddit post
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/post_comment`
-- Updated: 2026-11-30 (v19)
+- Updated: 2026-12-16 (v20)
 - Author: Reduck AI (reduck)
 
 ## About

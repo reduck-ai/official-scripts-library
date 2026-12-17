@@ -1,11 +1,15 @@
 # Search Staples products
 
-Automatically search Staples products on staples.com. Search the Staples catalogue by keyword and read one page of results: id, name, link, price, regular price, rating, image, brand and stock for each product.
+Automatically search Staples products on staples.com. Search the Staples catalogue by keyword and get one page of products with price, rating, brand and stock.
 
 - Site: staples.com
 - Address: `reduck/staples.com/search-products`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare office supplies on Staples. Each product comes with its id, name, link, price, regular price and image. It reads one page of results at a time. No account is needed.
 
 ## Run it
 

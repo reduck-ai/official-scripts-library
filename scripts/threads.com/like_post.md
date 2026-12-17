@@ -1,11 +1,15 @@
 # Like a Threads post
 
-Automatically like a Threads post on threads.com. Like a post on Threads by its URL, as the signed-in account. Reports whether the post was already liked so a repeat run does not double-count.
+Automatically like a Threads post on threads.com. Like a Threads post from its link, as your account.
 
 - Site: threads.com
 - Address: `reduck/threads.com/like_post`
-- Updated: 2026-11-20 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to like posts from an agent or a workflow. It likes the post as you. It tells you if the post was already liked, so a second run does not like it twice. It needs a browser signed in to Threads.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns code, liked, postUrl, likeCount, alreadyLiked.
 
 ### Do I need to be logged in to threads.com?
 
-Yes. It acts as you on threads.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the threads.com cookies saved by the Reduck extension.
+Yes. It acts as you on threads.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for threads.com.
 
 ### Does it change anything on threads.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/threads.com/like_post, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/threads.com/like_post

@@ -4,7 +4,7 @@ Automatically search B&H products on bhphotovideo.com. Get the B&H Photo Video p
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/search-products`
-- Updated: 2026-12-13 (v7)
+- Updated: 2026-12-16 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/bhphotovideo.com/search-products
 
 ### What does "Search B&H products" do?
 
-Search B&H Photo Video for products with a keyword, one results page at a time. Returns the total number of results, the page count and, for each product, its B&H item id, name, link, price, price before discount, star rating, review count, image, stock status and B&H and maker part numbers.
+Search B&H Photo Video for products with a keyword, one results page at a time. Returns the total number of results, the page count and, for each product, its B&H item id, name, link, price, price before discount, star rating, review count, image, stock status, delivery line and delivery price, returns line, and B&H and maker part numbers.
 
 ### How do I automatically search B&H products on bhphotovideo.com?
 

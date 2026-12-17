@@ -1,11 +1,15 @@
 # Get Target.com product
 
-Automatically get Target.com product on target.com. Fetch one Target.com product page by its id (tcin, as returned by Search Target.com products) or by its product link. Returns title, brand, link, current and regular price in dollars, rating, rating and review counts, availability for shipping, barcode, DPCI, purchase limit, description, highlights, images, breadcrumb and the other variants of the same family (size, count, color) each with its own id. An id that is a family of variants rather than one item fails with an error listing the variant ids. An unknown id fails with an error that says so. An optional zipCode (5-digit US ZIP) asks for prices and availability for that area.
+Automatically get Target.com product on target.com. Get the details of one Target.com product: price, rating, availability for shipping and its variants.
 
 - Site: target.com
 - Address: `reduck/target.com/get-product`
-- Updated: 2026-11-28 (v3)
+- Updated: 2026-12-16 (v14)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or link. You get the title, brand, current and regular price, reviews count, barcode, purchase limit, description, images and the other sizes or colors with their ids. Add a US ZIP code to get prices and availability for that area. No account is needed.
 
 ## Run it
 
@@ -23,30 +27,35 @@ npx @reduck-ai/cli@latest run --script reduck/target.com/get-product
 ## Output
 
 - `tcin` (string, required)
+- `rating` (number | null, required): Average rating out of 5. Null when nobody rated the product.
+- `currency` (string | null, required): ISO 4217 code of the currency the page shows the prices in, such as USD.
+- `delivery` (string | null, required): The page's shipping line, such as "Arrives by Fri, Dec 18 Ships free - exclusions apply". Null when the page offers no shipping (pickup only, out of stock).
+- `condition` (null, required): Always null: Target's product pages show no condition.
+- `availability` (string | null, required): The words the page shows about buying the item: its stock line ("Only 3 left"), else "Out of stock" when its button is disabled, else its button ("Add to cart", "Preorder"). Null when the page drew neither.
+- `review_count` (integer | null, required): Number of ratings the rating averages (the page's guest ratings). Null when nobody rated the product.
+- `shipping_price` (number | null, required): 0 when the page says the item ships free with no minimum order. Null when free shipping takes a membership or an order of $35 or more, or when the page shows no shipping.
+- `availability_status` (string | null, required): Target's shipping availability code, e.g. IN_STOCK, OUT_OF_STOCK, PRE_ORDER_SELLABLE.
 - `url` (string | null, optional)
 - `dpci` (string | null, optional)
+- `name` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
-- `title` (string | null, optional)
 - `images` (array, optional)
-- `rating` (number | null, optional)
 - `barcode` (string | null, optional)
 - `variants` (array, optional)
 - `breadcrumb` (array, optional)
 - `highlights` (array, optional)
 - `price_text` (string | null, optional)
 - `description` (string | null, optional)
-- `availability` (string | null, optional)
-- `rating_count` (integer | null, optional)
-- `review_count` (integer | null, optional)
 - `regular_price` (number | null, optional)
 - `purchase_limit` (integer | null, optional)
+- `written_review_count` (integer | null, optional): Number of written reviews, a part of the ratings.
 
 ## FAQ
 
 ### What does "Get Target.com product" do?
 
-Fetch one Target.com product page by its id (tcin, as returned by Search Target.com products) or by its product link. Returns title, brand, link, current and regular price in dollars, rating, rating and review counts, availability for shipping, barcode, DPCI, purchase limit, description, highlights, images, breadcrumb and the other variants of the same family (size, count, color) each with its own id. An id that is a family of variants rather than one item fails with an error listing the variant ids. An unknown id fails with an error that says so. An optional zipCode (5-digit US ZIP) asks for prices and availability for that area.
+Fetch one Target.com product page by its id (tcin, as returned by Search Target.com products) or by its product link. Returns title, brand, link, current and regular price in dollars, rating, review_count (the number of ratings behind the rating), written_review_count, availability, availability_status, condition, delivery, shipping_price, barcode, DPCI, purchase limit, description, highlights, images, breadcrumb and the other variants of the same family (size, count, color) each with its own id. availability is the words the page shows about buying the item (its stock line such as "Only 3 left", else the "Out of stock" line it shows beside a disabled button, else its button: "Add to cart", "Preorder"), null when the page does not draw them; availability_status is Target's own shipping status; condition is always null, as Target's product pages show none. delivery is the page's shipping line ("Arrives by Wed, Dec 16 Ships free with Target Circle 360™ or $35 orders - exclusions apply"); shipping_price is 0 when it ships free with no condition, else null. An id that is a family of variants rather than one item fails with an error listing the variant ids. An unknown id fails with an error that says so. When Target answers 403 or 429 with no challenge, it fails with cause "blocked": run it again from another browser. An optional zipCode (5-digit US ZIP) asks for prices and availability for that area.
 
 ### How do I automatically get Target.com product on target.com?
 
@@ -62,7 +71,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, dpci, tcin, brand, price, title, images, rating, barcode, variants, breadcrumb, highlights, price_text, description, availability, rating_count, review_count, regular_price, purchase_limit.
+It returns url, dpci, name, tcin, brand, price, images, rating, barcode, currency, delivery, variants, condition, breadcrumb, highlights, price_text, description, availability, review_count, regular_price, purchase_limit, shipping_price, availability_status, written_review_count.
 
 ### Do I need to be logged in to target.com?
 

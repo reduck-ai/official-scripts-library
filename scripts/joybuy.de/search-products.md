@@ -4,7 +4,7 @@ Automatically search Joybuy Germany products on joybuy.de. Search Joybuy Germany
 
 - Site: joybuy.de
 - Address: `reduck/joybuy.de/search-products`
-- Updated: 2026-12-12 (v5)
+- Updated: 2026-12-16 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -48,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/joybuy.de/search-products
 
 ### What does "Search Joybuy Germany products" do?
 
-Search Joybuy Germany (joybuy.de) by free-text query, with the store's own sort orders and filters: price range, category, brands, product attributes and services (in stock, JoyExpress, bestsellers, 4 stars and up), whose values List Joybuy Germany search filters gives. Returns one page of 20 results with total_results, page_count, has_next_page, currency and items: sku_id, url, name, brand, image, price, reference price and its label, discount, member price, rating, sales count, in_stock, has_options, deal labels, badges, delivery and seller labels, and sponsored. Texts are in German and prices in euros (EUR), as the store shows them. Sold-out products are included, with in_stock false. A search with no match, or a page past the last one, returns no items and has_next_page false. Product ids belong to this store: an id from joybuy.de does not open on joybuy.co.uk or joybuy.fr.
+Search Joybuy Germany (joybuy.de) by free-text query, with the store's own sort orders and filters: price range, category, brands, product attributes and services (in stock, JoyExpress, bestsellers, 4 stars and up), whose values List Joybuy Germany search filters gives. Returns one page of 20 results with total_results, page_count, has_next_page, currency and items: sku_id, url, name, brand, image, price, reference price and its label, discount, member price, rating, sales count, in_stock, has_options, deal labels, badges, delivery and seller labels, and sponsored. price is the price the card shows first. It can be the price of a welcome offer (Willkommensangebot), for new customers in the store's app: price_app then gives it too, and is null on the other cards. Texts are in German and prices in euros (EUR), as the store shows them. Sold-out products are included, with in_stock false. A search with no match, or a page past the last one, returns no items and has_next_page false. Product ids belong to this store: an id from joybuy.de does not open on joybuy.co.uk or joybuy.fr.
 
 ### How do I automatically search Joybuy Germany products on joybuy.de?
 

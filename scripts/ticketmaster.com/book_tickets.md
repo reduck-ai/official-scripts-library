@@ -1,11 +1,15 @@
 # Reserve Ticketmaster tickets
 
-Automatically reserve Ticketmaster tickets on ticketmaster.com. Reserve tickets for a Ticketmaster event: returns the quantity held, the subtotal in USD and the link to Ticketmaster's timed hold page. Nothing is paid; the hold expires on its own if not completed. Fails with a signed-out error when the browser is not signed in to Ticketmaster, and says so when the event offers no tickets (over, sold out, not yet on sale), only code-locked presale offers, or not the quantity asked.
+Automatically reserve Ticketmaster tickets on ticketmaster.com. Hold tickets for a Ticketmaster event and get the subtotal in USD and the link to finish the purchase.
 
 - Site: ticketmaster.com
 - Address: `reduck/ticketmaster.com/book_tickets`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+It reserves the tickets as you and returns the quantity held and the link to Ticketmaster's timed hold page. Nothing is paid, and the hold ends on its own if you do not complete it. It says so when the event has no tickets, only code-locked presale offers, or not the quantity you asked for. It needs a browser signed in to Ticketmaster.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns url, currency, quantity, subtotal, reservedUrl.
 
 ### Do I need to be logged in to ticketmaster.com?
 
-Yes. It acts as you on ticketmaster.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the ticketmaster.com cookies saved by the Reduck extension.
+Yes. It acts as you on ticketmaster.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for ticketmaster.com.
 
 ### Does it change anything on ticketmaster.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/ticketmaster.com/book_tickets,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ticketmaster.com/book_tickets

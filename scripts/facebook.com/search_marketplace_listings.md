@@ -4,7 +4,7 @@ Automatically search Facebook Marketplace listings on facebook.com. Search Faceb
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/search_marketplace_listings`
-- Updated: 2026-11-30 (v6)
+- Updated: 2026-12-16 (v8)
 - Author: Reduck AI (reduck)
 
 ## About

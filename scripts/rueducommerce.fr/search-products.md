@@ -4,7 +4,7 @@ Automatically search Rue du Commerce products on rueducommerce.fr. Search Rue du
 
 - Site: rueducommerce.fr
 - Address: `reduck/rueducommerce.fr/search-products`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-16 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

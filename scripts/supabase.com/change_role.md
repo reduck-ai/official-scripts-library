@@ -1,11 +1,15 @@
 # Change Team Member Role
 
-Automatically change Team Member Role on supabase.com. Changes an existing active member's role in a Supabase organization, identified by email. Matches the requested role against the org's own role picker (e.g. Owner/Administrator/Developer). Only works on already-active members — a pending invitee's role must be set at invite time (create_user) since Supabase disables role editing until the invite is accepted. Returns the role before and after the change.
+Automatically change Team Member Role on supabase.com. Change the role of an active member of your Supabase organization, found by email.
 
 - Site: supabase.com
 - Address: `reduck/supabase.com/change_role`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to give a team member more or less access, with the roles your organization offers, such as Owner, Administrator or Developer. It returns the role before and after the change. It works only on active members: set the role of a pending invite when you send the invite. It needs a browser signed in to Supabase.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns email, orgId, roleAfter, roleBefore.
 
 ### Do I need to be logged in to supabase.com?
 
-Yes. It acts as you on supabase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the supabase.com cookies saved by the Reduck extension.
+Yes. It acts as you on supabase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for supabase.com.
 
 ### Does it change anything on supabase.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/supabase.com/change_role, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/supabase.com/change_role

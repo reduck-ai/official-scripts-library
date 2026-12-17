@@ -1,11 +1,15 @@
 # List my Strava activities
 
-Automatically list my Strava activities on strava.com. Lists the signed-in athlete's own Strava activities, 20 per page: id, name, sport, start time, distance, moving and elapsed time, elevation gain, and whether it is private, a commute or on a trainer. Filter by title keywords, sport, workout tags, private only or trainer only, and sort by date, title, time, distance, elevation or relative effort; the gear filter is not offered. Distances are in meters, times in seconds. An account or filter with no activities returns an empty list. Pass page to read further; total and has_more say how many there are.
+Automatically list my Strava activities on strava.com. List your own Strava activities, 20 per page, with distance, time and elevation for each one.
 
 - Site: strava.com
 - Address: `reduck/strava.com/list_activities`
-- Updated: 2026-10-28 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review or export your training log. You can filter by title keywords, sport, workout tags, private only or trainer only, and sort by date, distance, elevation and more. Distances are in meters and times in seconds. There is no filter by gear. It needs a browser signed in to Strava.
 
 ## Run it
 
@@ -56,7 +60,7 @@ It returns page, total, has_more, activities.
 
 ### Do I need to be logged in to strava.com?
 
-Yes. It acts as you on strava.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the strava.com cookies saved by the Reduck extension.
+Yes. It acts as you on strava.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for strava.com.
 
 ### Does it change anything on strava.com, or only read data?
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/strava.com/list_activities, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/strava.com/list_activities

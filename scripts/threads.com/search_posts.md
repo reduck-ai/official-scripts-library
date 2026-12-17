@@ -1,11 +1,15 @@
 # Search Threads posts
 
-Automatically search Threads posts on threads.com. Search Threads for posts matching a keyword, hashtag, or topic and return the matching posts with author, text, and engagement counts. Returns an empty list when Threads finds nothing. Signed out, Threads shows only its first few results.
+Automatically search Threads posts on threads.com. Search Threads for posts on a keyword, hashtag or topic, with author, text and engagement counts.
 
 - Site: threads.com
 - Address: `reduck/threads.com/search_posts`
-- Updated: 2026-11-05 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow what people say about a subject. When Threads finds nothing, the list is empty. Without an account, Threads shows only its first few results. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/threads.com/search_posts, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/threads.com/search_posts

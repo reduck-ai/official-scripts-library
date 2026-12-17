@@ -4,7 +4,7 @@ Automatically get a Back Market Germany product on backmarket.de. Reads one prod
 
 - Site: backmarket.de
 - Address: `reduck/backmarket.de/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-16 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

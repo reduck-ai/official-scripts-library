@@ -1,11 +1,15 @@
 # List the Staples cart items
 
-Automatically list the Staples cart items on staples.com. Read the Staples cart: each line with its item number, offer, name, seller, quantity, unit price and line price, plus the unit count and the item subtotal without tax or shipping.
+Automatically list the Staples cart items on staples.com. List the items in your Staples cart, with seller, quantity, prices and the subtotal.
 
 - Site: staples.com
 - Address: `reduck/staples.com/list_cart_items`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you buy. You get each line with its item number, name, seller, quantity, unit price and line price, plus the unit count and the item subtotal. The subtotal does not include tax or shipping. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Search Takealot products
 
-Automatically search Takealot products on takealot.com. Search Takealot (takealot.com, South Africa) by free-text query, with Takealot's sort order, a price range in rand and a brand filter. Returns one page of up to 36 results: query, total_results, next_cursor and items (product_id, title, subtitle, brand, url, price, price_max, list_price, currency, rating, review_count, image_url, availability, stock_status). Prices are in South African rand; price is the lowest price the card asks, price_max the highest when the product has options at several prices, list_price the struck-through price. To get the next page, pass next_cursor back as cursor; next_cursor is null on the last page. Sponsored products that Takealot shows beside the results are not included. Other Takealot filters (category, deals, rating, availability) are not offered.
+Automatically search Takealot products on takealot.com. Search Takealot in South Africa, with prices in rand, rating and stock for each product.
 
 - Site: takealot.com
 - Address: `reduck/takealot.com/search-products`
-- Updated: 2026-11-28 (v2)
+- Updated: 2026-12-08 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products on Takealot. You can sort, and filter by price range and brand. It returns up to 36 results per page. Sponsored products are not included, and filters for category, deals, rating and availability are not offered. No account is needed.
 
 ## Run it
 
@@ -36,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/takealot.com/search-products
 
 ### What does "Search Takealot products" do?
 
-Search Takealot (takealot.com, South Africa) by free-text query, with Takealot's sort order, a price range in rand and a brand filter. Returns one page of up to 36 results: query, total_results, next_cursor and items (product_id, title, subtitle, brand, url, price, price_max, list_price, currency, rating, review_count, image_url, availability, stock_status). Prices are in South African rand; price is the lowest price the card asks, price_max the highest when the product has options at several prices, list_price the struck-through price. To get the next page, pass next_cursor back as cursor; next_cursor is null on the last page. Sponsored products that Takealot shows beside the results are not included. Other Takealot filters (category, deals, rating, availability) are not offered.
+Search Takealot (takealot.com, South Africa) by free-text query, with Takealot's sort order, a price range in rand and a brand filter. Returns one page of up to 36 results: query, total_results, next_cursor and items (product_id, name, subtitle, brand, url, price, price_max, list_price, currency, rating, review_count, images, availability, stock_status). Prices are in South African rand; price is the lowest price the card asks, price_max the highest when the product has options at several prices, list_price the struck-through price. To get the next page, pass next_cursor back as cursor; next_cursor is null on the last page. Sponsored products that Takealot shows beside the results are not included. Other Takealot filters (category, deals, rating, availability) are not offered.
 
 ### How do I automatically search Takealot products on takealot.com?
 

@@ -1,11 +1,15 @@
 # Invite Supabase Team Member
 
-Automatically invite Supabase Team Member on supabase.com. Invites a new member to a Supabase organization by email with a given role (matched against the org's own role picker, e.g. Owner/Administrator/Developer). Supabase org membership is invite-based, so this sends an invitation rather than creating an active member directly. Returns the invited email, matched role, and pending status.
+Automatically invite Supabase Team Member on supabase.com. Invite a new member to a Supabase organization by email, with a role.
 
 - Site: supabase.com
 - Address: `reduck/supabase.com/create_user`
-- Updated: 2026-11-19 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to add a team member to your Supabase organization. The role is matched against the roles of your organization, for example Owner, Administrator or Developer. Supabase sends an invitation as you, so the member stays pending until they accept it. It needs a browser signed in to Supabase.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns role, email, orgId, status, invitedAt.
 
 ### Do I need to be logged in to supabase.com?
 
-Yes. It acts as you on supabase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the supabase.com cookies saved by the Reduck extension.
+Yes. It acts as you on supabase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for supabase.com.
 
 ### Does it change anything on supabase.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/supabase.com/create_user, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/supabase.com/create_user

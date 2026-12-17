@@ -4,7 +4,7 @@ Automatically list unread Discord messages on discord.com. List everything you h
 
 - Site: discord.com
 - Address: `reduck/discord.com/list_unreads`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-16 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

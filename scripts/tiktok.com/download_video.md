@@ -1,11 +1,15 @@
 # Download TikTok video (mp4)
 
-Automatically download TikTok video (mp4) on tiktok.com. Download a TikTok video as an mp4 file by URL or id. Returns the saved file's name, its path on your own Chrome (or a link on a managed browser) and its size. Pick a quality to control size. An unknown, deleted or private video fails with a message to check the URL or id.
+Automatically download TikTok video (mp4) on tiktok.com. Download a TikTok video as an mp4 file, from its link or id.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/download_video`
-- Updated: 2026-11-02 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to keep a copy of a video. Pick a quality to control the file size. You get the file's name, size and its path on your own Chrome, or a link on a managed browser. An unknown, deleted or private video fails. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/download_video, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/download_video

@@ -1,11 +1,15 @@
 # Search Ticketmaster events
 
-Automatically search Ticketmaster events on ticketmaster.com. Search Ticketmaster for events by keyword and return the top results: title, id, url, venue/city/state, start date, and cancelled/soldOut flags.
+Automatically search Ticketmaster events on ticketmaster.com. Search Ticketmaster events by keyword and get the top results with venue and date.
 
 - Site: ticketmaster.com
 - Address: `reduck/ticketmaster.com/search_events`
-- Updated: 2026-10-29 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find an event before you check prices or hold tickets. For each result you get the title, id, link, venue, city, state, start date, and whether it is cancelled or sold out. It returns the top results only. It needs a browser signed in to Ticketmaster.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns query, total, events.
 
 ### Do I need to be logged in to ticketmaster.com?
 
-Yes. It acts as you on ticketmaster.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the ticketmaster.com cookies saved by the Reduck extension.
+Yes. It acts as you on ticketmaster.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for ticketmaster.com.
 
 ### Does it change anything on ticketmaster.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/ticketmaster.com/search_events
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ticketmaster.com/search_events

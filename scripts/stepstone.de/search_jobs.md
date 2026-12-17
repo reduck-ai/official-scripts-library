@@ -1,11 +1,15 @@
 # Search StepStone (Germany) jobs
 
-Automatically search StepStone (Germany) jobs on stepstone.de. Search StepStone.de's German job listings by free-text keyword and optional free-text location. Returns total and jobs (id, title, url, company, companyUrl, location, salary, workFromHome, datePosted, snippet, quickApply). Pagination is 1-based (arg page), 25 results per page. Both an unmatched keyword and an unrecognized location legitimately return total:0, jobs:[] — StepStone's own location matching is strict (no silent nationwide fallback), so this is a real empty result, not a coerced one.
+Automatically search StepStone (Germany) jobs on stepstone.de. Search job offers on StepStone Germany by keyword and location.
 
 - Site: stepstone.de
 - Address: `reduck/stepstone.de/search_jobs`
-- Updated: 2026-11-23 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and follow jobs in Germany. You get the total count and 25 jobs per page, each with its title, company, location, salary, remote work, date and a short text. StepStone matches locations strictly, so an unknown location gives no result. No account is needed.
 
 ## Run it
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/stepstone.de/search_jobs, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/stepstone.de/search_jobs

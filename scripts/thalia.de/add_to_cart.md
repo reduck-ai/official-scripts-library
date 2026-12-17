@@ -1,11 +1,15 @@
 # Add a product to the Thalia cart
 
-Automatically add a product to the Thalia cart on thalia.de. Add a product of the Thalia Germany store (thalia.de) to the shopping cart of this browser, by product id or product link, with a quantity from 1 to 10. Returns the product id, offer id (always null), name, the number of units added, and the cart afterwards: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in euros, plus the number of units and the value of the products. Works as a guest, with no account: lines already in the cart stay and are listed too. Nothing is paid or ordered. An unknown product id, a link that is not a Thalia product page, and a product the page does not offer to add to the cart fail with an error that says so, and add nothing.
+Automatically add a product to the Thalia cart on thalia.de. Add a Thalia Germany product to your cart and get the cart back, with prices in euros.
 
 - Site: thalia.de
 - Address: `reduck/thalia.de/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or link and a quantity from 1 to 10. You get each cart line with its price, and the value of the products. Lines already in the cart stay. An unknown product, or one the page does not offer to add, gives an error and adds nothing. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

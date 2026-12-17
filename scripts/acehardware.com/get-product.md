@@ -1,0 +1,90 @@
+# Get Ace Hardware product
+
+Automatically get Ace Hardware product on acehardware.com. Read one product of acehardware.com from its item number or its URL: name, brand, item and manufacturer numbers, UPC, price and the struck-through price before a discount with the page's price label (for example Sale) and saving, currency, images, rating and review count, description, features, specifications, options when the product comes in several, and the pickup and shipping tiles with their stock lines for the store the site picks from the browser's location. Returns the URL and item number of the page the browser ends on. An item number that does not exist fails with cause not_found. When Ace Hardware refuses this browser, the run fails with cause "blocked": run it again on another browser.
+
+- Site: acehardware.com
+- Address: `reduck/acehardware.com/get-product`
+- Updated: 2026-12-16 (v1)
+- Author: Reduck AI (reduck)
+
+## Run it
+
+Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/acehardware.com/get-product`, or run it from a terminal:
+
+```bash
+npx @reduck-ai/cli@latest run --script reduck/acehardware.com/get-product
+```
+
+## Input
+
+- `id` (string, optional): Ace Hardware item number, the id of Search Ace Hardware products (for example 2020832).
+- `url` (string, optional): The product page URL on acehardware.com. Give id or url.
+
+## Output
+
+- `id` (string, required)
+- `url` (string, required)
+- `name` (string, required)
+- `price` (number | null, required)
+- `images` (array, required)
+- `rating` (number | null, required): Average stars out of 5; null when nobody rated it.
+- `currency` (string | null, required)
+- `delivery` (string | null, required): The Ship or Delivery tile's lines, for example "Ship: Usually ships next day".
+- `condition` (string | null, required): Null: the page states no condition.
+- `availability` (string | null, required): The first tile the shopper can get, with its lines, for example "Ships to Store for Pickup: Get it Sat, Dec 19, FREE, 75 available".
+- `review_count` (integer | null, required)
+- `shipping_price` (number | null, required): Null: the page shows the shipping cost only at checkout.
+- `upc` (string | null, optional)
+- `brand` (string | null, optional)
+- `store` (string | null, optional): The store the page shows pickup for.
+- `badges` (array, optional)
+- `saving` (string | null, optional): As the page writes it, for example Save 43%.
+- `options` (array, optional)
+- `features` (array, optional)
+- `list_price` (number | null, optional): The struck-through price, null when the page shows none.
+- `breadcrumbs` (array, optional)
+- `description` (string | null, optional)
+- `fulfillment` (array, optional)
+- `price_label` (string | null, optional): The label above the price, for example Sale.
+- `specifications` (array, optional)
+- `mfr_part_number` (string | null, optional)
+
+## FAQ
+
+### What does "Get Ace Hardware product" do?
+
+Read one product of acehardware.com from its item number or its URL: name, brand, item and manufacturer numbers, UPC, price and the struck-through price before a discount with the page's price label (for example Sale) and saving, currency, images, rating and review count, description, features, specifications, options when the product comes in several, and the pickup and shipping tiles with their stock lines for the store the site picks from the browser's location. Returns the URL and item number of the page the browser ends on. An item number that does not exist fails with cause not_found. When Ace Hardware refuses this browser, the run fails with cause "blocked": run it again on another browser.
+
+### How do I automatically get Ace Hardware product on acehardware.com?
+
+Ask an AI agent connected to Reduck to run reduck/acehardware.com/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/acehardware.com/get-product
+
+### Is there a acehardware.com API to get Ace Hardware product?
+
+You do not need one. "Get Ace Hardware product" drives the real acehardware.com pages in a browser, so it works whether or not acehardware.com offers an API for this.
+
+### What information do I need to provide?
+
+Optional: id, url.
+
+### What does it return?
+
+It returns id, upc, url, name, brand, price, store, badges, images, rating, saving, options, currency, delivery, features, condition, list_price, breadcrumbs, description, fulfillment, price_label, availability, review_count, shipping_price, specifications, mfr_part_number.
+
+### Do I need to be logged in to acehardware.com?
+
+No. It only uses pages of acehardware.com that are reachable without signing in.
+
+### Does it change anything on acehardware.com, or only read data?
+
+It only reads. It looks things up on acehardware.com and changes nothing there.
+
+### How do I run it?
+
+Ask an AI agent connected to Reduck to run reduck/acehardware.com/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/acehardware.com/get-product
+
+### Who maintains it?
+
+It is one of Reduck's official scripts.
+
+Source: https://reduck.ai/explore/scripts/reduck/acehardware.com/get-product

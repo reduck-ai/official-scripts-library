@@ -4,7 +4,7 @@ Automatically search Leboncoin products on leboncoin.fr. Search the classified a
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/search-products`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-16 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

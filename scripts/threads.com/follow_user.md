@@ -1,11 +1,15 @@
 # Follow a Threads account
 
-Automatically follow a Threads account on threads.com. Follow a Threads account by username, as the signed-in account. Reports whether the account was already followed so a repeat run does not toggle it off.
+Automatically follow a Threads account on threads.com. Follow a Threads account by its username.
 
 - Site: threads.com
 - Address: `reduck/threads.com/follow_user`
-- Updated: 2026-11-20 (v7)
+- Updated: 2026-11-30 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow accounts without opening the app. It follows the account as you. If you already follow the account, it says so and does not unfollow it, so you can run it again safely. It needs a browser signed in to Threads.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns username, following, profileUrl, followersText, alreadyFollowing.
 
 ### Do I need to be logged in to threads.com?
 
-Yes. It acts as you on threads.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the threads.com cookies saved by the Reduck extension.
+Yes. It acts as you on threads.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for threads.com.
 
 ### Does it change anything on threads.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/threads.com/follow_user, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/threads.com/follow_user

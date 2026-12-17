@@ -1,11 +1,15 @@
 # Search Thalia products
 
-Automatically search Thalia products on thalia.de. Search the Thalia Germany store (thalia.de) by words, title, author or ISBN, one page of up to 24 products at a time, with the site's sort orders, filters (language, author, series, delivery status, product group and more, from an earlier search) and a price range in euros. For each product: Thalia product id, name, authors, format, other formats flag, link, price and struck-through earlier price in euros, category, delivery status, badges, rating, review count and image. Also gives the result count (null when the site gives only a floor such as more than 1,000), the page count, and the filters, product groups and sort orders the site offers. A query with no result returns an empty list and a zero count. A query that opens another page of the site returns no products and that page.
+Automatically search Thalia products on thalia.de. Search the Thalia Germany book store by words, title, author or ISBN, with prices in euros.
 
 - Site: thalia.de
 - Address: `reduck/thalia.de/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find books and other products on thalia.de. Results come 24 a page, with sort orders, filters and a price range. Each product has its authors, format, price, delivery status, rating and image. A search with no result gives an empty list. No account is needed.
 
 ## Run it
 
@@ -28,9 +32,9 @@ npx @reduck-ai/cli@latest run --script reduck/thalia.de/search-products
 
 - `url` (string, required)
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `facets` (array, required): Filters the site offers for this search.
-- `products` (array, required)
 - `pageCount` (integer | null, required)
 - `totalText` (string | null, required): The result count as the site writes it.
 - `categories` (array, required): Product groups the site offers for this search (books, used books, eBooks and more), each a filter to pass back.
@@ -43,7 +47,7 @@ npx @reduck-ai/cli@latest run --script reduck/thalia.de/search-products
 
 ### What does "Search Thalia products" do?
 
-Search the Thalia Germany store (thalia.de) by words, title, author or ISBN, one page of up to 24 products at a time, with the site's sort orders, filters (language, author, series, delivery status, product group and more, from an earlier search) and a price range in euros. For each product: Thalia product id, name, authors, format, other formats flag, link, price and struck-through earlier price in euros, category, delivery status, badges, rating, review count and image. Also gives the result count (null when the site gives only a floor such as more than 1,000), the page count, and the filters, product groups and sort orders the site offers. A query with no result returns an empty list and a zero count. A query that opens another page of the site returns no products and that page.
+Search the Thalia Germany store (thalia.de) by words, name, author or ISBN, one page of up to 24 products at a time, with the site's sort orders, filters (language, author, series, delivery status, product group and more, from an earlier search) and a price range in euros. For each product: Thalia product id, name, authors, format, other formats flag, link, price and struck-through earlier price in euros, category, delivery status, badges, rating, review count and image. Also gives the result count (null when the site gives only a floor such as more than 1,000), the page count, and the filters, product groups and sort orders the site offers. A query with no result returns an empty list and a zero count. A query that opens another page of the site returns no products and that page.
 
 ### How do I automatically search Thalia products on thalia.de?
 
@@ -59,7 +63,7 @@ Required: query. Optional: page, sort, filters, maxPrice, minPrice.
 
 ### What does it return?
 
-It returns url, page, query, facets, products, pageCount, totalText, categories, hasNextPage, sortOptions, redirectedTo, totalResults.
+It returns url, page, items, query, facets, pageCount, totalText, categories, hasNextPage, sortOptions, redirectedTo, totalResults.
 
 ### Do I need to be logged in to thalia.de?
 

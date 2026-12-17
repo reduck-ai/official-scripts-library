@@ -1,11 +1,15 @@
 # Post Substack comment
 
-Automatically post Substack comment on substack.com. Post a comment on a Substack post as the logged-in account. The account needs a display name set up on Substack first (via any post's comment box) — the script fails loudly with instructions if it isn't.
+Automatically post Substack comment on substack.com. Post a comment on a Substack post.
 
 - Site: substack.com
 - Address: `reduck/substack.com/post_comment`
-- Updated: 2026-11-19 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to reply to a newsletter post. It posts the comment as you. Your account needs a display name on Substack first, and the run fails with instructions if it has none. It needs a browser signed in to Substack.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns url, text, postId, postedAt, commentId.
 
 ### Do I need to be logged in to substack.com?
 
-Yes. It acts as you on substack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the substack.com cookies saved by the Reduck extension.
+Yes. It acts as you on substack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for substack.com.
 
 ### Does it change anything on substack.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/substack.com/post_comment, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/substack.com/post_comment

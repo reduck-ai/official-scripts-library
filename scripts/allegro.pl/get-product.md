@@ -4,7 +4,7 @@ Automatically get Allegro product on allegro.pl. Get one Allegro offer with its 
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-16 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/allegro.pl/get-product
 - `rating` (number | null, optional): Average product rating out of 5.
 - `seller` (object | null, optional)
 - `currency` (string | null, optional)
+- `delivery` (string | null, optional): The page's delivery line beside the price, in Polish, with its date, cost and condition.
 - `condition` (string | null, optional): schema.org condition, for example NewCondition or UsedCondition.
 - `image_url` (string | null, optional)
 - `list_price` (number | null, optional): Struck-through reference price in zloty, null when none.
@@ -44,6 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/allegro.pl/get-product
 - `rating_count` (integer | null, optional)
 - `review_count` (integer | null, optional): Number of ratings with a written review.
 - `category_path` (array, optional): Category path from the top down. The ids are the ones Search Allegro products takes as category_id.
+- `shipping_price` (number | null, optional): What delivery adds to the price, in zloty, as the page's delivery line gives it first (the price with no condition); 0 when the page says delivery is free.
 - `available_quantity` (integer | null, optional)
 - `catalog_product_id` (string | null, optional): Allegro catalog product of the offer, shared by the offers of the same product.
 
@@ -51,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/allegro.pl/get-product
 
 ### What does "Get Allegro product" do?
 
-Fetch one Allegro (allegro.pl) offer by its offer number (the product_id of Search Allegro products) or by its allegro.pl link. Returns title, price, list_price, currency, rating, rating_count, review_count, availability, condition, available_quantity, brand, gtin, seller (login, id, super seller, positive feedback), catalog_product_id, category_path, image_url and images, parameters and description. Prices are in Polish zloty (PLN); list_price is the struck-through reference price Allegro shows next to a discount. Text is in Polish. An unknown or ended offer fails with an error that says so.
+Fetch one Allegro (allegro.pl) offer by its offer number (the product_id of Search Allegro products) or by its allegro.pl link. Returns title, price, list_price, currency, rating, rating_count, review_count, availability, condition, available_quantity, brand, gtin, seller (login, id, super seller, positive feedback), catalog_product_id, category_path, image_url and images, parameters, description, delivery (the delivery line beside the price, in Polish, with its date, cost and condition) and shipping_price (the delivery cost that line gives first, 0 when free). Prices are in Polish zloty (PLN); list_price is the struck-through reference price Allegro shows next to a discount. Text is in Polish. An unknown or ended offer fails with an error that says so. Allegro refuses most managed browsers: run it on a managed browser with country DE, or through a phone in Germany. When Allegro refuses the browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically get Allegro product on allegro.pl?
 
@@ -67,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, gtin, name, brand, price, images, rating, seller, currency, condition, image_url, list_price, parameters, product_id, description, availability, rating_count, review_count, category_path, available_quantity, catalog_product_id.
+It returns url, gtin, name, brand, price, images, rating, seller, currency, delivery, condition, image_url, list_price, parameters, product_id, description, availability, rating_count, review_count, category_path, shipping_price, available_quantity, catalog_product_id.
 
 ### Do I need to be logged in to allegro.pl?
 

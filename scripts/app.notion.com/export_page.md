@@ -4,7 +4,7 @@ Automatically export a Notion page to PDF, HTML or Markdown on app.notion.com. E
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/export_page`
-- Updated: 2026-12-01 (v6)
+- Updated: 2026-12-16 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

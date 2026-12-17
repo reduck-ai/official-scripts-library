@@ -4,7 +4,7 @@ Automatically list Facebook Marketplace categories on facebook.com. List the Fac
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/list_marketplace_categories`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-16 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

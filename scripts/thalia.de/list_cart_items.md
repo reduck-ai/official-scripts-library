@@ -1,11 +1,15 @@
 # List Thalia cart items
 
-Automatically list Thalia cart items on thalia.de. List the items in the Thalia Germany (thalia.de) shopping cart of this browser, as the site holds it: for each line its line id, product id, offer id (always null), name, seller (always Thalia), quantity, unit price and line price in euros, plus the number of units and the value of the products before shipping. The cart is the guest cart of the browser, so no sign-in is needed. An empty cart returns an empty list and a zero count.
+Automatically list Thalia cart items on thalia.de. Get the items in the Thalia Germany cart of your browser, with quantity, prices in euros and the cart value.
 
 - Site: thalia.de
 - Address: `reduck/thalia.de/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or buy. Each line gives its line id, product id, name, quantity, unit price and line price. The value is before shipping. An empty cart gives an empty list. No account is needed.
 
 ## Run it
 

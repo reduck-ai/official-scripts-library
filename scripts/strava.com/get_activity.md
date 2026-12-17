@@ -1,11 +1,15 @@
 # Get a Strava activity
 
-Automatically get a Strava activity on strava.com. Returns one Strava activity: name, description, sport, local start time, location, distance, moving time, elevation gain, power and energy when recorded, the athlete, kudos and comment counts, and its segment efforts. Distances are in meters, times in seconds. The start time is null for activities whose page does not carry it as data (runs, for example), and shows 00:00:01 when the athlete hides start times. Fails when the activity does not exist or this account cannot see it.
+Automatically get a Strava activity on strava.com. Get one Strava activity with its distance, times, elevation, kudos and segment efforts.
 
 - Site: strava.com
 - Address: `reduck/strava.com/get_activity`
-- Updated: 2026-10-28 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to analyse a workout. You get the name, description, sport, start time, location, distance in meters, moving time in seconds, elevation gain, power and energy when recorded, and its segment efforts. The start time can be empty for some activities, such as runs. It fails when the activity does not exist or you cannot see it. It needs a browser signed in to Strava.
 
 ## Run it
 
@@ -63,7 +67,7 @@ It returns date, name, type, trainer, location, avg_watts, athlete_id, distance_
 
 ### Do I need to be logged in to strava.com?
 
-Yes. It acts as you on strava.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the strava.com cookies saved by the Reduck extension.
+Yes. It acts as you on strava.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for strava.com.
 
 ### Does it change anything on strava.com, or only read data?
 
@@ -75,6 +79,6 @@ Ask an AI agent connected to Reduck to run reduck/strava.com/get_activity, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/strava.com/get_activity

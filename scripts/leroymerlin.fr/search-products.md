@@ -4,7 +4,7 @@ Automatically search Leroy Merlin products on leroymerlin.fr. Search Leroy Merli
 
 - Site: leroymerlin.fr
 - Address: `reduck/leroymerlin.fr/search-products`
-- Updated: 2026-12-07 (v12)
+- Updated: 2026-12-16 (v13)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/leroymerlin.fr/search-products
 
 ### What does "Search Leroy Merlin products" do?
 
-Search leroymerlin.fr by free-text query, with the site's sort order, one page at a time of about 48 products. Returns the page number, the page count, has_next_page, the result count the site shows (it stops counting at 10000), and for each product its reference, offer id, name, brand, link, price in euros, rating, review count, seller and image. Prices are those the site shows for the browser's current store, or the online price when no store is chosen. Stop paging when has_next_page is false. Pass the link to Get Leroy Merlin product or Add Leroy Merlin product to cart. On a managed browser, set the country to FR: Leroy Merlin blocks the search from a datacenter address.
+Search leroymerlin.fr by free-text query, with the site's sort order, one page at a time of about 48 products. Returns the page number, the page count, has_next_page, the result count the site shows (it stops counting at 10000), and for each product its reference, offer id, name, brand, link, price and struck-through price in euros, price per unit, rating, review count, seller, image, condition, delivery line and shipping price (0 when the card says delivery is free, else null). Prices are those the site shows for the browser's current store, or the online price when no store is chosen. Stop paging when has_next_page is false. Pass the link to Get Leroy Merlin product or Add Leroy Merlin product to cart. A refusal by Leroy Merlin fails with cause "blocked". On a managed browser, set the country to FR: Leroy Merlin blocks the search from a datacenter address.
 
 ### How do I automatically search Leroy Merlin products on leroymerlin.fr?
 

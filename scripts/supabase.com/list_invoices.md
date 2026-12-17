@@ -1,11 +1,15 @@
 # List Supabase invoices
 
-Automatically list Supabase invoices on supabase.com. List invoices for a Supabase organization's billing (supabase.com/dashboard/org/<slug>/billing). Requires login. Auto-resolves the org from the picker when no slug is given (pass `org` to target a specific one; needed for multi-org accounts). Honors `limit`. Returns org + invoices[{id, number, status, subtotal, amount_due, period_end_ts, invoice_pdf}]. invoice_pdf is a public tokenized URL downloadable without auth. amount fields are raw integers from the API; free-plan invoices are 0.
+Automatically list Supabase invoices on supabase.com. List the billing invoices of a Supabase organization, with their status, amounts and a PDF link.
 
 - Site: supabase.com
 - Address: `reduck/supabase.com/list_invoices`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect invoices for your accounting. You get each invoice's number, status, amounts, period end and a link to download the PDF. If you have more than one organization, give the one you want. Amounts are raw numbers from Supabase, and free plan invoices are 0. It needs a browser signed in to Supabase.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns org, invoices.
 
 ### Do I need to be logged in to supabase.com?
 
-Yes. It acts as you on supabase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the supabase.com cookies saved by the Reduck extension.
+Yes. It acts as you on supabase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for supabase.com.
 
 ### Does it change anything on supabase.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/supabase.com/list_invoices, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/supabase.com/list_invoices

@@ -1,11 +1,15 @@
 # Check Jewish Museum Berlin ticket availability
 
-Automatically check Jewish Museum Berlin ticket availability on tickets.jmberlin.de. For one visit date on the official Jewish Museum Berlin ticket shop, list the entry time slots of one ticket type (adults by default) for one exhibition (the core exhibition by default), with the places left and the slot's total places, plus every ticket type sold for that exhibition that day with its price in euros and the most one order can hold. A day that is not on sale (in the past, too far ahead, or closed) returns no slots and a reason. Pass time (HH:MM) to get only that slot, with available and, when it cannot be booked, the reason (full, not on sale, or no entry at that time) instead of an error; the shop shows past, too-far-ahead and closed days the same way, so all three come back as not on sale.
+Automatically check Jewish Museum Berlin ticket availability on tickets.jmberlin.de. Check the free entry time slots and ticket prices of the Jewish Museum Berlin for one date.
 
 - Site: tickets.jmberlin.de
 - Address: `reduck/tickets.jmberlin.de/check_availability`
-- Updated: 2026-10-28 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to plan a visit. For one date, you get each entry time with the places left, and every ticket type sold that day with its price in euros. Give a time to check only that slot. A day that is past, too far ahead or closed comes back as not on sale. No account is needed.
 
 ## Run it
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/tickets.jmberlin.de/check_avai
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tickets.jmberlin.de/check_availability

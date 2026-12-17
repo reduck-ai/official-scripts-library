@@ -1,11 +1,15 @@
 # List Substack newsletter posts
 
-Automatically list Substack newsletter posts on substack.com. List a Substack publication's posts from its archive, newest or top first, with optional keyword search and pagination. Returns each post's title, slug, publish date, paywall status, and reaction/comment/restack counts.
+Automatically list Substack newsletter posts on substack.com. List the posts of a Substack newsletter, newest or top first, with an optional keyword search.
 
 - Site: substack.com
 - Address: `reduck/substack.com/list_newsletter_posts`
-- Updated: 2026-11-16 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow or study a newsletter. Each post gives its title, publish date, whether it is paid, and its reaction, comment and restack counts. You can go through the archive page by page. No account is needed.
 
 ## Run it
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/substack.com/list_newsletter_p
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/substack.com/list_newsletter_posts

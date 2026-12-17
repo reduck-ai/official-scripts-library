@@ -4,7 +4,7 @@ Automatically search a Reddit subreddit on reddit.com. Search the posts of one s
 
 - Site: reddit.com
 - Address: `reduck/reddit.com/search_subreddit`
-- Updated: 2026-11-30 (v14)
+- Updated: 2026-12-16 (v15)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -4,7 +4,7 @@ Automatically get AliExpress product reviews on aliexpress.com. Fetch the review
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/get-product-reviews`
-- Updated: 2026-12-09 (v3)
+- Updated: 2026-12-16 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

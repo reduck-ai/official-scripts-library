@@ -4,7 +4,7 @@ Sign in to the Stripe Dashboard with your Google account and get the Stripe user
 
 - Site: dashboard.stripe.com
 - Address: `reduck/dashboard.stripe.com/login_with_google`
-- Updated: 2026-11-30 (v5)
+- Updated: 2026-12-16 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

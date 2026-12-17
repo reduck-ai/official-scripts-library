@@ -1,11 +1,15 @@
 # Remove a product from the Thalia cart
 
-Automatically remove a product from the Thalia cart on thalia.de. Remove a product from the Thalia Germany (thalia.de) shopping cart of this browser by its product id or product link, whatever its quantity, and return what is left in the cart: each line with its line id, product id, offer id (always null), name, seller, quantity, unit price and line price in euros, plus the number of units and the value of the products. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove a product from the Thalia cart on thalia.de. Remove a product from the Thalia Germany cart of your browser and get what is left, with prices in euros.
 
 - Site: thalia.de
 - Address: `reduck/thalia.de/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a product id or product link. It removes the product, whatever its quantity, and gives the lines left, the number of units and the value of the products. A product that is not in the cart leaves the cart unchanged and is not a failure. No account is needed.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get Threads user posts
 
-Automatically get Threads user posts on threads.com. Fetch the posts on a Threads user's profile timeline, with text and engagement counts.
+Automatically get Threads user posts on threads.com. Get the posts on a Threads profile, with their text and engagement counts.
 
 - Site: threads.com
 - Address: `reduck/threads.com/get_user_posts`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow what an account posts on Threads, or to compare which posts get the most engagement. It reads the posts on the profile timeline. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/threads.com/get_user_posts, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/threads.com/get_user_posts

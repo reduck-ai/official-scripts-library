@@ -1,11 +1,15 @@
 # Remove a product from the Target.com cart
 
-Automatically remove a product from the Target.com cart on target.com. Remove a product from the Target.com cart of this browser by its product id (tcin), whatever its quantity, and return what is left in the cart: each line with its product id, name, seller, quantity, unit price and line price in dollars, plus the item count and subtotal. Only the line of that product is touched. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Works as a guest, with no account.
+Automatically remove a product from the Target.com cart on target.com. Remove a product from the Target.com cart and get what is left in it.
 
 - Site: target.com
 - Address: `reduck/target.com/remove_from_cart`
-- Updated: 2026-11-25 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean the cart before checkout. It removes the whole line of that product, whatever its quantity. If the product is not in the cart, it says so and changes nothing. No account is needed.
 
 ## Run it
 

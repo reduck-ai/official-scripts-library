@@ -1,11 +1,15 @@
 # Get Substack post
 
-Automatically get Substack post on substack.com. Fetch a single Substack post by its URL: title, subtitle, author, publish date, paywall status, full HTML body (when accessible), word count, and reaction/comment/restack counts.
+Automatically get Substack post on substack.com. Get one Substack post from its link: title, author, date, full text and reaction counts.
 
 - Site: substack.com
 - Address: `reduck/substack.com/get_post`
-- Updated: 2026-11-03 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read, quote or summarize a Substack post. You also get the subtitle, whether it is paywalled, the word count, and the counts of comments and restacks. The full body comes back only when it is accessible. No account is needed.
 
 ## Run it
 
@@ -80,6 +84,6 @@ Ask an AI agent connected to Reduck to run reduck/substack.com/get_post, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/substack.com/get_post

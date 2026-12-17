@@ -1,11 +1,15 @@
 # Get a Strava segment and its leaderboard
 
-Automatically get a Strava segment and its leaderboard on strava.com. Returns a Strava segment's name, sport, location, distance, grade and elevation, its effort and athlete totals, the KOM, QOM and Local Legend holders, and one page (25 rows) of its leaderboard. The leaderboard can be everyone, your own efforts, people you follow, one age group or one weight class, filtered by gender and by today, this week, this month or this year; has_more says whether another page exists. Club leaderboards are not offered. Distances are in meters, times in seconds, speeds in meters per second. Fails when the segment does not exist or is private.
+Automatically get a Strava segment and its leaderboard on strava.com. Get a Strava segment's details and one page of its leaderboard.
 
 - Site: strava.com
 - Address: `reduck/strava.com/get_segment`
-- Updated: 2026-10-28 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+You get the segment's distance, grade and elevation, its totals, and the KOM, QOM and Local Legend holders. The leaderboard shows 25 rows a page and can show everyone, you, people you follow, an age group or a weight class, filtered by gender and period. Club leaderboards are not available. It fails when the segment does not exist or is private. It needs a browser signed in to Strava.
 
 ## Run it
 
@@ -77,7 +81,7 @@ It returns name, page, filter, gender, hazard, has_more, location, verified, dat
 
 ### Do I need to be logged in to strava.com?
 
-Yes. It acts as you on strava.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the strava.com cookies saved by the Reduck extension.
+Yes. It acts as you on strava.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for strava.com.
 
 ### Does it change anything on strava.com, or only read data?
 
@@ -89,6 +93,6 @@ Ask an AI agent connected to Reduck to run reduck/strava.com/get_segment, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/strava.com/get_segment

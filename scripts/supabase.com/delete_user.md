@@ -1,11 +1,15 @@
 # Remove Supabase Team Member
 
-Automatically remove Supabase Team Member on supabase.com. Removes a member from a Supabase organization by email — revokes membership for an active member, or cancels their invite if they're only a pending invitee. Returns their prior status and confirmation of removal.
+Automatically remove Supabase Team Member on supabase.com. Remove a member from a Supabase organization by email, or cancel a pending invite.
 
 - Site: supabase.com
 - Address: `reduck/supabase.com/delete_user`
-- Updated: 2026-11-04 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it when a person leaves the team. It removes the member as you and returns their status before the removal. It needs a browser signed in to Supabase.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns email, orgId, status, previousStatus.
 
 ### Do I need to be logged in to supabase.com?
 
-Yes. It acts as you on supabase.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the supabase.com cookies saved by the Reduck extension.
+Yes. It acts as you on supabase.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for supabase.com.
 
 ### Does it change anything on supabase.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/supabase.com/delete_user, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/supabase.com/delete_user

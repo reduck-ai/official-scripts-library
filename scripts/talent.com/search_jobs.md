@@ -1,11 +1,15 @@
 # Search talent.com jobs
 
-Automatically search talent.com jobs on talent.com. Search talent.com's aggregated job listings by keyword and optional city or region. Returns each job's title, company, location, salary range, remote flag, job type, posting date and description, about 18 to 20 per page. There is no total count, so page until an empty list comes back. Location text is matched loosely, the same as the site's own search box (for example "paris" can resolve to Paris, Texas). A query with no matches returns an empty list, not an error.
+Automatically search talent.com jobs on talent.com. Search job offers on talent.com by keyword and place, with title, company, salary range, remote flag and description.
 
 - Site: talent.com
 - Address: `reduck/talent.com/search_jobs`
-- Updated: 2026-10-29 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect job offers for a role or a city. You get about 18 to 20 jobs per page, with no total count, so read pages until one is empty. The place is matched loosely, as on the site, so a city name can match a city in another country. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/talent.com/search_jobs, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/talent.com/search_jobs

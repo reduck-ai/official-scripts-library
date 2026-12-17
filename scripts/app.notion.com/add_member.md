@@ -4,7 +4,7 @@ Automatically invite workspace member (Notion) on app.notion.com. Invite someone
 
 - Site: app.notion.com
 - Address: `reduck/app.notion.com/add_member`
-- Updated: 2026-12-01 (v26)
+- Updated: 2026-12-16 (v32)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,7 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/app.notion.com/add_member
 
 ## Output
 
-- `role` (string, required)
+- `role` (string, required): The role asked for. It is not applied to someone who is already in the workspace.
 - `sent` (boolean, required)
 - `email` (string, required)
 - `dryRun` (boolean, required)
@@ -36,13 +36,14 @@ npx @reduck-ai/cli@latest run --script reduck/app.notion.com/add_member
 - `found` (boolean, optional)
 - `before` (object, optional)
 - `foundIn` (string | null, optional)
+- `already_member` (boolean, optional): True when the email was in the workspace before this run: no invite was sent.
 - `verifiedNoInvite` (boolean, optional)
 
 ## FAQ
 
 ### What does "Invite workspace member (Notion)" do?
 
-Invite someone to a Notion workspace by email, with a chosen role and built-in verification. Records the People page before and after, returning invited / verified — proof the invite actually landed. dryRun (default true) fills the invite form and cancels without sending; set it to false to actually send the invite. Role defaults to "Restricted member" (available on all plans); "Workspace owner" is also supported. The "Member" role requires a paid Notion Plus plan and is rejected up front rather than silently opening a billing/upgrade dialog. Acts on the workspace currently active in the browser, so there is no workspace name to pass. Requires being signed into Notion with permission to invite members.
+Invite someone to a Notion workspace by email, with a chosen role and built-in verification. Records the People page before and after, returning invited / verified — proof the invite actually landed. Someone who is already in the workspace is not invited again: the run returns already_member true and sent false, and leaves their role as it is. dryRun (default true) fills the invite form and cancels without sending; set it to false to actually send the invite. Role defaults to "Restricted member" (available on all plans); "Workspace owner" is also supported. The "Member" role requires a paid Notion Plus plan and is rejected up front rather than silently opening a billing/upgrade dialog. Acts on the workspace currently active in the browser, so there is no workspace name to pass. Requires being signed into Notion with permission to invite members.
 
 ### How do I automatically invite workspace member (Notion) on app.notion.com?
 
@@ -58,7 +59,7 @@ Required: email. Optional: role, dryRun, message.
 
 ### What does it return?
 
-It returns role, sent, after, email, found, before, dryRun, foundIn, verifiedNoInvite.
+It returns role, sent, after, email, found, before, dryRun, foundIn, already_member, verifiedNoInvite.
 
 ### Do I need to be logged in to app.notion.com?
 

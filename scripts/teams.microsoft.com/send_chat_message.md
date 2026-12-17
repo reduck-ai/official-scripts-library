@@ -1,11 +1,15 @@
 # Send Chat Message
 
-Automatically send Chat Message on teams.microsoft.com. Send a message in a 1:1 Teams chat by contact name — finds the person, opens their chat, sends the message, then reads the sent message back to confirm it posted.
+Automatically send Chat Message on teams.microsoft.com. Send a message in a one-to-one Microsoft Teams chat, by the contact's name.
 
 - Site: teams.microsoft.com
 - Address: `reduck/teams.microsoft.com/send_chat_message`
-- Updated: 2026-09-17 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+It finds the person, opens the chat and sends the message as you. Then it reads the message back to confirm it was posted. It works only for one-to-one chats. It needs a browser signed in to Microsoft Teams.
 
 ## Run it
 
@@ -51,11 +55,11 @@ It returns mid, sent, text, contactName.
 
 ### Do I need to be logged in to teams.microsoft.com?
 
-Yes. It acts as you on teams.microsoft.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the teams.microsoft.com cookies saved by the Reduck extension.
+Yes. It acts as you on teams.microsoft.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for teams.microsoft.com.
 
 ### Does it change anything on teams.microsoft.com, or only read data?
 
-It makes changes on teams.microsoft.com, like sending, posting or booking something.
+It makes changes on teams.microsoft.com, like sending, posting, booking or buying something.
 
 ### How do I run it?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/teams.microsoft.com/send_chat_
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/teams.microsoft.com/send_chat_message

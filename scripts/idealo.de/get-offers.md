@@ -4,7 +4,7 @@ Automatically get idealo.de offers on idealo.de. Get the full details of an idea
 
 - Site: idealo.de
 - Address: `reduck/idealo.de/get-offers`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-16 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

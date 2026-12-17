@@ -4,7 +4,7 @@ Automatically search Darty products on darty.com. Search Darty and get up to 30 
 
 - Site: darty.com
 - Address: `reduck/darty.com/search-products`
-- Updated: 2026-12-14 (v10)
+- Updated: 2026-12-16 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -42,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/search-products
 
 ### What does "Search Darty products" do?
 
-Search Darty.com by free-text query, with Darty's own sort order and filters (brand, category, seller, condition, customer rating, availability and the product's characteristics). Returns one page of up to 30 results: the total result count, has_next_page, the items (id, name, brand, url, price, list_price, rating, review_count, images, marketplace_seller, availability, delivery, condition) and the filters the page offers for this search, each value with the id to pass back in filters. availability, delivery and condition are the card's own French words, for example Livré dès demain and Reconditionné - Parfait. Prices are in euros. A search with no match gives an empty items list with total_results 0. Pass an id to Get Darty product. Use your own browser (a paired device) for reliable runs: Darty often refuses a managed browser.
+Search Darty.com by free-text query, with Darty's own sort order and filters (brand, category, seller, condition, customer rating, availability and the product's characteristics). Returns one page of up to 30 results: the total result count, has_next_page, the items (id, name, brand, url, price, list_price, rating, review_count, images, marketplace_seller, availability, delivery, delivery_options, condition) and the filters the page offers for this search, each value with the id to pass back in filters. The texts are the card's own French words. delivery is the home delivery line; availability is the first delivery line of an option that can be had, home delivery or store pickup, or the stock line of a sold-out product; delivery_options holds every delivery line. Prices are in euros. A search with no match gives an empty items list with total_results 0. Pass an id to Get Darty product. When Darty refuses the browser, the run fails with the cause blocked: run it again from another browser, in France if possible.
 
 ### How do I automatically search Darty products on darty.com?
 

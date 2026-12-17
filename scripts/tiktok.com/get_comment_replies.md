@@ -1,11 +1,15 @@
 # Get TikTok comment replies
 
-Automatically get TikTok comment replies on tiktok.com. List one page of replies to a TikTok comment, given the parent comment id and the video. Returns TikTok's total reply count, hasMore, and a nextCursor to pass back as cursor for the next page.
+Automatically get TikTok comment replies on tiktok.com. List the replies to a TikTok comment, one page at a time.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_comment_replies`
-- Updated: 2026-11-04 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the video and the id of the parent comment. Use it to read a full conversation under a comment. You get one page of replies, the total reply count and a cursor to read the next page. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_comment_replies
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_comment_replies

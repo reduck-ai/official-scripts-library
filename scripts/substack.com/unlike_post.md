@@ -1,11 +1,15 @@
 # Unlike Substack post
 
-Automatically unlike Substack post on substack.com. Remove the logged-in account's like from a Substack post.
+Automatically unlike Substack post on substack.com. Remove your like from a Substack post.
 
 - Site: substack.com
 - Address: `reduck/substack.com/unlike_post`
-- Updated: 2026-11-19 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to undo a like. It removes the like as you. It needs a browser signed in to Substack.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns url, liked, postId.
 
 ### Do I need to be logged in to substack.com?
 
-Yes. It acts as you on substack.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the substack.com cookies saved by the Reduck extension.
+Yes. It acts as you on substack.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for substack.com.
 
 ### Does it change anything on substack.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/substack.com/unlike_post, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/substack.com/unlike_post

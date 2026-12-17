@@ -1,11 +1,15 @@
 # Get the signed-in Strava athlete
 
-Automatically get the signed-in Strava athlete on strava.com. Returns the Strava athlete this browser is signed in as: id, display name, subscriber status and profile photo. Fails with a sign-in message when no one is signed in.
+Automatically get the signed-in Strava athlete on strava.com. Check which Strava athlete this browser is signed in as: name, subscriber status and profile photo.
 
 - Site: strava.com
 - Address: `reduck/strava.com/whoami`
-- Updated: 2026-11-18 (v3)
+- Updated: 2026-11-30 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Strava scripts. You get the athlete id, display name, subscriber status and profile photo. If the browser is signed out, the run fails and asks you to sign in.
 
 ## Run it
 
@@ -53,7 +57,7 @@ It returns name, userId, premium, loggedIn, photo_url, athlete_id, profile_url.
 
 ### Do I need to be logged in to strava.com?
 
-Yes. It acts as you on strava.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the strava.com cookies saved by the Reduck extension.
+Yes. It acts as you on strava.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for strava.com.
 
 ### Does it change anything on strava.com, or only read data?
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/strava.com/whoami, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/strava.com/whoami

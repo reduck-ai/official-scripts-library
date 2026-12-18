@@ -1,11 +1,15 @@
 # List the Ulta Beauty cart items
 
-Automatically list the Ulta Beauty cart items on ulta.com. List the items in the Ulta Beauty (ulta.com) bag of this browser, as the site holds it. For each line you get the line id, the product id, the offer id (the sku id of the shade or size), the name with the shade or size, the seller, the quantity, the unit price and the line price in US dollars. You also get the number of units and the value of the items, before shipping and tax. The bag is the guest bag of the browser, so no sign-in is necessary. An empty bag returns an empty list and a count of 0. Saved-for-later items are not included.
+Automatically list the Ulta Beauty cart items on ulta.com. List the items in your Ulta Beauty bag with shade or size, quantity and prices in US dollars.
 
 - Site: ulta.com
 - Address: `reduck/ulta.com/list_cart_items`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review the bag before you change or order it. You also get the number of units and the value of the items before shipping and tax. Saved-for-later items are not included. No account is needed.
 
 ## Run it
 

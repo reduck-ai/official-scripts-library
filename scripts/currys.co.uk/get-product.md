@@ -4,7 +4,7 @@ Automatically get Currys product on currys.co.uk. Get a Currys product: price in
 
 - Site: currys.co.uk
 - Address: `reduck/currys.co.uk/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-17 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

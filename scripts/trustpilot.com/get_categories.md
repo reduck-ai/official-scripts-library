@@ -1,11 +1,15 @@
 # Get Trustpilot categories
 
-Automatically get Trustpilot categories on trustpilot.com. List Trustpilot's full category tree: each top-level category with its categoryId, displayName and subcategories (null when the site lists none). The categoryId is what get_category takes.
+Automatically get Trustpilot categories on trustpilot.com. Get the full Trustpilot category tree, with each category's id and its subcategories.
 
 - Site: trustpilot.com
 - Address: `reduck/trustpilot.com/get_categories`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the category id that the get_category script takes, to then list the companies in a category. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/trustpilot.com/get_categories,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trustpilot.com/get_categories

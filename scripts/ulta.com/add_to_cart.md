@@ -1,11 +1,15 @@
 # Add a product to the Ulta Beauty cart
 
-Automatically add a product to the Ulta Beauty cart on ulta.com. Add a product to the Ulta Beauty (ulta.com) bag of this browser for shipping, by its link or by its product id and sku id, with a quantity. A product with more than one shade or size needs the sku id of one (from Get Ulta Beauty product). The call returns the whole bag after the add: each line with its line id, product id, offer id (sku id), name, seller, quantity, unit price and line price in US dollars, plus the number of units and the value of the items. Lines already in the bag stay. Ulta Beauty sells at most 10 units of one sku per order; a quantity above that limit fails and adds nothing. An unknown product, a sku the product does not have, a missing sku and a sku that cannot ship now fail with an error that says so. Works as a guest. Nothing is paid or ordered.
+Automatically add a product to the Ulta Beauty cart on ulta.com. Add an Ulta Beauty product to your bag for shipping and get the whole bag after the add.
 
 - Site: ulta.com
 - Address: `reduck/ulta.com/add_to_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product link or id and a quantity. For a product with several shades or sizes, give the sku id of one, from the Get Ulta Beauty product script. Ulta sells at most 10 units of one sku per order, and a larger quantity adds nothing. It adds the product to the bag of this browser, as a guest. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

@@ -4,7 +4,7 @@ Automatically get Target.com product on target.com. Get the details of one Targe
 
 - Site: target.com
 - Address: `reduck/target.com/get-product`
-- Updated: 2026-12-16 (v14)
+- Updated: 2026-12-17 (v15)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,11 +1,15 @@
 # Get TikTok hashtag info
 
-Automatically get TikTok hashtag info on tiktok.com. Get a TikTok hashtag/challenge's stats (exact video & view counts), id, title and description by name (with or without a leading #). TikTok removed the web hashtag video feed, so only the hashtag's metadata is available — to list videos, use search_videos by keyword.
+Automatically get TikTok hashtag info on tiktok.com. Get the stats of a TikTok hashtag: its number of videos and views, id, title and description.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_hashtag_info`
-- Updated: 2026-11-05 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the hashtag name, with or without the #. You get its exact video and view counts. It does not list the hashtag's videos, because TikTok removed that feed from the web: use the search_videos script with a keyword for that. No account is needed.
 
 ## Run it
 
@@ -65,6 +69,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_hashtag_info, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_hashtag_info

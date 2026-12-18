@@ -1,11 +1,15 @@
 # Get Ulta Beauty product
 
-Automatically get Ulta Beauty product on ulta.com. Read one Ulta Beauty (ulta.com) product page by its link, or by its product id with an optional sku id. You get the product id, the sku id of the shade or size shown, the link, the name, the brand, the shade or size name, the size, the price and the regular price in US dollars, the availability, the rating, the review count, the badges, the category path, the highlights, the description, the usage, the ingredients, the images, and every shade or size of the product with its sku id, name, description, availability and link. Pass a sku id from this list to Add a product to the Ulta Beauty cart. Without a sku, the page shows its default shade or size. An unknown product id, a sku the product does not have and a link that is not a product page fail with an error that says so.
+Automatically get Ulta Beauty product on ulta.com. Get one Ulta Beauty product with its price, rating, ingredients and every shade or size.
 
 - Site: ulta.com
 - Address: `reduck/ulta.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a beauty product before you buy it. Give it a product link, or a product id with an optional sku id. Each shade or size comes with its availability and its sku id, which you can pass to Add a product to the Ulta Beauty cart. Without a sku id, you get the default shade or size. No account is needed.
 
 ## Run it
 

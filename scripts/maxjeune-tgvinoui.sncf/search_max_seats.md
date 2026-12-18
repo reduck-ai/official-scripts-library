@@ -4,7 +4,7 @@ Automatically search remaining MAX JEUNE seats per train on SNCF Max Planner on 
 
 - Site: maxjeune-tgvinoui.sncf
 - Address: `reduck/maxjeune-tgvinoui.sncf/search_max_seats`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-17 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

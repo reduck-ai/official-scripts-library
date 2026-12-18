@@ -1,11 +1,15 @@
 # Vercel login (Google SSO)
 
-Log into Vercel using Sign in with Google, ending on your Vercel dashboard. Returns straight away if you are already signed in, so it is safe to run repeatedly. Optionally pass which Google account to pick when several are signed in.
+Sign in to Vercel with your Google account and land on your dashboard.
 
 - Site: vercel.com
 - Address: `reduck/vercel.com/login_with_google`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other Vercel scripts. If you are already signed in, it returns at once, so it is safe to run again. You can choose which Google account to use when several are signed in. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -41,7 +45,7 @@ It returns url, account, loggedIn.
 
 ### Do I need to be logged in to vercel.com?
 
-Yes. It acts as you on vercel.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the vercel.com cookies saved by the Reduck extension.
+Yes. It acts as you on vercel.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for vercel.com.
 
 ### Does it change anything on vercel.com, or only read data?
 
@@ -53,6 +57,6 @@ Ask an AI agent connected to Reduck to run reduck/vercel.com/login_with_google, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/vercel.com/login_with_google

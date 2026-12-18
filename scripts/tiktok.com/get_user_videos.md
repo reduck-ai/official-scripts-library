@@ -1,11 +1,15 @@
 # Get TikTok user videos
 
-Automatically get TikTok user videos on tiktok.com. List a TikTok user's videos (newest first) by @username, up to `count`.
+Automatically get TikTok user videos on tiktok.com. Get the videos of a TikTok user, newest first.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_user_videos`
-- Updated: 2026-10-05 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give a TikTok username and the number of videos you want. Use it to follow what an account posts. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns videos, hasMore, username.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_user_videos, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_user_videos

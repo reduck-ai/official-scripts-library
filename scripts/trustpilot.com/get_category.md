@@ -1,11 +1,15 @@
 # Get Trustpilot category companies
 
-Automatically get Trustpilot category companies on trustpilot.com. List one page of companies ranked in a Trustpilot category (categoryId from get_categories). Supports the site's own filters as args: page, sort (recommended/reviews_count/latest_review), country, trustscore (3.0/4.0/4.5), claimed. Returns each company's domain, TrustScore, stars, review count, location, contact, categories.
+Automatically get Trustpilot category companies on trustpilot.com. List the companies Trustpilot ranks in one category, with TrustScore, stars and review count.
 
 - Site: trustpilot.com
 - Address: `reduck/trustpilot.com/get_category`
-- Updated: 2026-11-09 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare companies in a market. You can filter by country, minimum TrustScore and claimed profiles, and sort by recommended, review count or latest review. It returns one page at a time, with each company's domain, location and contact. No account is needed.
 
 ## Run it
 
@@ -70,6 +74,6 @@ Ask an AI agent connected to Reduck to run reduck/trustpilot.com/get_category, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trustpilot.com/get_category

@@ -4,7 +4,7 @@ Automatically get Mercado Libre Argentina product on mercadolibre.com.ar. Get a 
 
 - Site: mercadolibre.com.ar
 - Address: `reduck/mercadolibre.com.ar/get-product`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-18 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

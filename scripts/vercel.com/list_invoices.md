@@ -1,11 +1,15 @@
 # Vercel — list invoices
 
-Automatically list invoices on vercel.com. List a Vercel team's billing invoices, newest first: billing period, status, total and currency as Vercel gives them, invoiced date, invoice id, a direct PDF download link, and a link to the invoice's detail page. Optionally pass a team URL slug; defaults to the account's own scope. A scope with no invoices returns an empty list.
+Automatically list invoices on vercel.com. List a Vercel team's billing invoices, newest first, with a PDF link for each.
 
 - Site: vercel.com
 - Address: `reduck/vercel.com/list_invoices`
-- Updated: 2026-10-22 (v10)
+- Updated: 2026-12-01 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect your Vercel invoices for your accounting. For each invoice you get the billing period, status, total, currency, date, id and links. It uses your own account scope unless you give a team. It needs a browser signed in to Vercel.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns team, count, invoices.
 
 ### Do I need to be logged in to vercel.com?
 
-Yes. It acts as you on vercel.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the vercel.com cookies saved by the Reduck extension.
+Yes. It acts as you on vercel.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for vercel.com.
 
 ### Does it change anything on vercel.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/vercel.com/list_invoices, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/vercel.com/list_invoices

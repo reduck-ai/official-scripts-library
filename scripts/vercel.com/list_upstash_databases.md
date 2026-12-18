@@ -1,11 +1,15 @@
 # List Upstash Redis databases of a Vercel team and their access
 
-Automatically list Upstash Redis databases of a Vercel team and their access on vercel.com. Lists the Upstash databases attached to a Vercel team through the Upstash integration, opens each one in the Upstash console through Vercel's single sign-on, and returns its name, plan, region and access control users as the console shows them. Secrets and tokens are never returned. Read-only. Fails with a sign-in error when the browser is not signed in to Vercel.
+Automatically list Upstash Redis databases of a Vercel team and their access on vercel.com. List the Upstash Redis databases of a Vercel team, with their plan, region and access users.
 
 - Site: vercel.com
 - Address: `reduck/vercel.com/list_upstash_databases`
-- Updated: 2026-11-24 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to audit who can access your team's Upstash databases. It opens each database in the Upstash console through Vercel and reads its name, plan, region and access users. It never returns secrets or tokens. It only reads. It needs a browser signed in to Vercel.
 
 ## Run it
 

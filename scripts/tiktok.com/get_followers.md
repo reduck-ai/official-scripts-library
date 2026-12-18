@@ -1,11 +1,15 @@
 # Get TikTok followers
 
-Automatically get TikTok followers on tiktok.com. List a TikTok user's followers by @username, one page at a time, newest first as TikTok gives them, with the total count. Pass the returned cursor to get the next page; cursor is null on the last page. A username nobody owns, or an account whose followers TikTok does not show (a private account), is an error with the reason.
+Automatically get TikTok followers on tiktok.com. Get the followers of a TikTok user, one page at a time, with the total count.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_followers`
-- Updated: 2026-11-19 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a TikTok username to see who follows that account. You get one page of followers, newest first, and a cursor to read the next page. A username that does not exist, or a private account, gives an error with the reason. No account is needed.
 
 ## Run it
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_followers, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_followers

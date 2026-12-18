@@ -1,11 +1,15 @@
 # Get Upwork job description
 
-Automatically get Upwork job description on upwork.com. Fetch a single Upwork job posting's full details by its ciphertext (the ~0… token in the job URL, returned by search_jobs). Covers title, full description, category, occupation, skills, budget or hourly range, workload and duration, experience level, screening questions and attachments. Also covers client activity (applicants, interviews, invites, hires) and the client: country, city, payment verified, member since, score and spend. No Upwork account needed. A job that does not exist or was removed fails with a clear error. Read-only.
+Automatically get Upwork job description on upwork.com. Get the full details of an Upwork job post: description, skills, budget, workload and client information.
 
 - Site: upwork.com
 - Address: `reduck/upwork.com/get_job_description`
-- Updated: 2026-11-19 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to judge a job before you apply. Give it the job token that the search_jobs script returns. You also get the client activity (applicants, interviews, hires) and the client's country, spend and payment status. A removed job fails with an error. No account is needed.
 
 ## Run it
 
@@ -83,6 +87,6 @@ Ask an AI agent connected to Reduck to run reduck/upwork.com/get_job_description
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/upwork.com/get_job_description

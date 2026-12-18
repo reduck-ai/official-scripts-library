@@ -1,11 +1,15 @@
 # Get Tripadvisor restaurant details
 
-Automatically get Tripadvisor restaurant details on tripadvisor.com. Fetch a restaurant's Tripadvisor listing: name, cuisine, rating, review count, price range, address, phone, hours, and menu link. No login required.
+Automatically get Tripadvisor restaurant details on tripadvisor.com. Get a restaurant's Tripadvisor listing: cuisine, rating, review count, price range, address, phone and hours.
 
 - Site: tripadvisor.com
 - Address: `reduck/tripadvisor.com/get_restaurant`
-- Updated: 2026-11-16 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a restaurant before you go or to compare several. You also get the menu link. No account is needed.
 
 ## Run it
 
@@ -77,6 +81,6 @@ Ask an AI agent connected to Reduck to run reduck/tripadvisor.com/get_restaurant
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tripadvisor.com/get_restaurant

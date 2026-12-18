@@ -4,7 +4,7 @@ Automatically create a Gmail draft on mail.google.com. Write a Gmail email and s
 
 - Site: mail.google.com
 - Address: `reduck/mail.google.com/create_draft`
-- Updated: 2026-11-30 (v46)
+- Updated: 2026-12-17 (v47)
 - Author: Reduck AI (reduck)
 
 ## About

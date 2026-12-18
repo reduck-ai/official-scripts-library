@@ -1,11 +1,15 @@
 # Get Veepee product
 
-Automatically get Veepee product on veepee.fr. Read one veepee.fr product by its link: name, sale, seller, price, retail price and discount in euros, images, details, and every size or model with its option id and the stock left. Takes the link Search Veepee products returns; needs a signed-in Veepee member.
+Automatically get Veepee product on veepee.fr. Get one Veepee product: price, retail price, discount, images and the stock left for each size.
 
 - Site: veepee.fr
 - Address: `reduck/veepee.fr/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product of a Veepee sale from the link that Search Veepee products gives. You get the name, sale, seller, prices in euros, details, and each size or model with its stock. It needs a browser signed in to a Veepee member account.
 
 ## Run it
 

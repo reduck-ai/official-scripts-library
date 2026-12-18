@@ -1,11 +1,15 @@
 # Get TikTok related videos
 
-Automatically get TikTok related videos on tiktok.com. Get the “you may like” related-video recommendations shown next to a TikTok video (a single ~12-item snapshot, not a paginable list).
+Automatically get TikTok related videos on tiktok.com. Get the related videos TikTok recommends next to a video.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_related_videos`
-- Updated: 2026-10-29 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find videos similar to one you like. It returns one set of about 12 videos, as TikTok shows them, and cannot get more pages. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_related_videos,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_related_videos

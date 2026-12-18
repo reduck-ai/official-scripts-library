@@ -1,11 +1,15 @@
 # Send a TikTok direct message
 
-Automatically send a TikTok direct message on tiktok.com. Send a direct message to a TikTok user by @username, as the signed-in account. The message reaches a real person the moment this runs, so show the exact recipient and text to the person asking and get their confirmation first. An existing conversation is reused, otherwise one is started from the person's profile, and the thread's own header is checked against the handle you asked for before anything is typed, so a message cannot land in the wrong conversation. If the newest message in the thread is already the same text from your account, nothing is sent again. Delivery is then confirmed by re-opening the thread fresh, because a message TikTok will not deliver still shows up in the thread at first: messages refused by TikTok's content moderation, or by the recipient's privacy settings, are reported as not sent, with TikTok's own explanation, rather than counted as delivered.
+Automatically send a TikTok direct message on tiktok.com. Send a TikTok direct message to a user by their username, as your account.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/send_message`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+The message goes to a real person when it runs, so check the recipient and text first. It reuses an existing conversation or starts one, and checks that the thread is the right one before it types. If your last message in the thread is the same text, it does not send it again. It then confirms delivery, and reports messages that TikTok or the recipient's settings refused as not sent. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -57,7 +61,7 @@ It returns sent, text, userId, nickname, username, account_used, already_sent, c
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/send_message, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/send_message

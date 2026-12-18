@@ -1,11 +1,15 @@
 # Get TikTok sound/music videos
 
-Automatically get TikTok sound/music videos on tiktok.com. List videos that use a given TikTok sound, by music id, up to `count`.
+Automatically get TikTok sound/music videos on tiktok.com. List the TikTok videos that use one sound, by its music id.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_music_videos`
-- Updated: 2026-11-19 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see how a sound is used and how far it spreads. You choose how many videos to get. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns title, videos, hasMore, musicId.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_music_videos, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_music_videos

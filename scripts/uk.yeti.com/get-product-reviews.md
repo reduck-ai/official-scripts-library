@@ -1,11 +1,15 @@
 # Get YETI UK product reviews
 
-Automatically get YETI UK product reviews on uk.yeti.com. Read one page of the customer reviews of a YETI UK product (uk.yeti.com), 8 at a time as the site loads them, sorted most helpful, newest, oldest, highest or lowest rated, optionally only one star rating or only reviews with photos or videos. Each review gives its rating, title, text, pros, cons, author, location, date, language, recommendation, helpful votes, badges, photos, videos and the YETI site it was first posted on (reviews from other YETI stores are shown too, in their own language). Also the product's average rating and rating distribution for the filters, total count and page count. A product id the store has no reviews product for fails with an error that says so. Works on a managed browser without a proxy.
+Automatically get YETI UK product reviews on uk.yeti.com. Read the customer reviews of a YETI UK product, 8 at a time, with the average rating.
 
 - Site: uk.yeti.com
 - Address: `reduck/uk.yeti.com/get-product-reviews`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what buyers say about a product. You can sort the reviews and keep only one star rating, or only reviews with photos or videos. Each review gives its rating, text, pros, cons, date and helpful votes. Reviews from other YETI stores show too, in their own language. No account is needed.
 
 ## Run it
 

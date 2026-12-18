@@ -4,7 +4,7 @@ Automatically search Galeries Lafayette products on galerieslafayette.com. Searc
 
 - Site: galerieslafayette.com
 - Address: `reduck/galerieslafayette.com/search-products`
-- Updated: 2026-12-12 (v6)
+- Updated: 2026-12-17 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

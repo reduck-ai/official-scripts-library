@@ -1,11 +1,15 @@
 # Remove from Veepee cart
 
-Automatically remove from Veepee cart on veepee.fr. Remove one line from the signed-in member's veepee.fr cart. Takes the line id and its review_hash from List Veepee cart items, refuses when the line changed since, then returns the cart.
+Automatically remove from Veepee cart on veepee.fr. Remove one line from your Veepee cart and get the cart back.
 
 - Site: veepee.fr
 - Address: `reduck/veepee.fr/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-11-30 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean your veepee.fr cart before checkout. It takes a line from List Veepee cart items and removes it as you. If the line changed since you listed it, it refuses and changes nothing. It needs a browser signed in to Veepee.
 
 ## Run it
 

@@ -1,11 +1,15 @@
 # Get TikTok trending videos
 
-Automatically get TikTok trending videos on tiktok.com. Get one snapshot of TikTok's Explore (trending) feed, optionally for one Explore category. TikTok re-ranks the feed on every request and can return fewer videos than asked; run again for another snapshot. An unknown category is an error.
+Automatically get TikTok trending videos on tiktok.com. Get a snapshot of the trending videos on TikTok's Explore feed, for all topics or for one category.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_trending_videos`
-- Updated: 2026-11-05 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see what is popular on TikTok now. TikTok changes the order of the feed on each request and can return fewer videos than you ask for, so run it again for a new snapshot. An unknown category is an error. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_trending_videos
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_trending_videos

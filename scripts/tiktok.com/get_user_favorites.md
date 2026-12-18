@@ -1,11 +1,15 @@
 # Get TikTok user favorites
 
-Automatically get TikTok user favorites on tiktok.com. List the videos a TikTok user has added to their Favorites, by @username, one page per run (pass the returned cursor for the next). Fails with an error when the account keeps its Favorites private (the default).
+Automatically get TikTok user favorites on tiktok.com. Get the videos that a TikTok user added to their Favorites, one page at a time.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_user_favorites`
-- Updated: 2026-11-16 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a TikTok username. You get one page of favorite videos per run, and a cursor for the next page. Most accounts keep their Favorites private, and then the run fails with an error. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -51,7 +55,7 @@ It returns cursor, videos, hasMore, username.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_user_favorites,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_user_favorites

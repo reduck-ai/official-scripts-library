@@ -1,11 +1,15 @@
 # Get Tripadvisor reviews
 
-Automatically get Tripadvisor reviews on tripadvisor.com. Fetch the reviews Tripadvisor shows first for a restaurant, by its location id: reviewer name, rating, title, date, trip type and review text. A restaurant with no reviews returns an empty list. An id that does not exist, or that is a hotel or attraction, is an error.
+Automatically get Tripadvisor reviews on tripadvisor.com. Get the first reviews Tripadvisor shows for a restaurant: rating, title, date and text.
 
 - Site: tripadvisor.com
 - Address: `reduck/tripadvisor.com/get_reviews`
-- Updated: 2026-11-23 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read what diners say about a restaurant. Give it the restaurant's location id. You get each review's author, rating, title, date, trip type and text. It works for restaurants only, not hotels or attractions. No account is needed.
 
 ## Run it
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/tripadvisor.com/get_reviews, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tripadvisor.com/get_reviews

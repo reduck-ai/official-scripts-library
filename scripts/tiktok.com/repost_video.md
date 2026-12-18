@@ -1,11 +1,15 @@
 # Repost a TikTok video
 
-Automatically repost a TikTok video on tiktok.com. Repost a TikTok video to your own profile, as the signed-in account, given the video's URL or id. A repost is public: it appears on the Reposts tab of your profile and can be shown to your followers, so confirm the exact video with the person asking before running this. The run first checks whether you have already reposted it and does nothing if so, echoes back whose video it is, and confirms afterwards that the repost really is on your profile. Use the list-user-reposts script to see reposts, including the ones this creates.
+Automatically repost a TikTok video on tiktok.com. Repost a TikTok video to your own profile.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/repost_video`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the video's link or id. It reposts the video as you, and the repost is public. It checks first if you already reposted it, tells you whose video it is, and confirms the repost is on your profile. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns author, videoId, reposted, description, account_used, repostsScanned,
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/repost_video, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/repost_video

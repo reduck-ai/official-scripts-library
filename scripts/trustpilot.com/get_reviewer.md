@@ -1,11 +1,15 @@
 # Get Trustpilot reviewer profile
 
-Automatically get Trustpilot reviewer profile on trustpilot.com. Get a Trustpilot reviewer's public profile by user id (as returned by trustpilot.com/get_reviews): display name, country, review count, stats, and one page of their reviews with the company each one is about. An unknown id or a page past the last one is refused.
+Automatically get Trustpilot reviewer profile on trustpilot.com. Get the public profile of a Trustpilot reviewer: name, country, review count, stats and one page of their reviews.
 
 - Site: trustpilot.com
 - Address: `reduck/trustpilot.com/get_reviewer`
-- Updated: 2026-11-19 (v11)
+- Updated: 2026-11-30 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check who wrote a review and what else they reviewed. Give it the reviewer id that the get_reviews script returns. Each review comes with the company it is about. An unknown id or a page after the last one is refused. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/trustpilot.com/get_reviewer, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trustpilot.com/get_reviewer

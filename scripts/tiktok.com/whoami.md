@@ -1,11 +1,15 @@
 # TikTok whoami (signed-in account)
 
-Report which TikTok account this browser is signed in as: the username, name (nickname) and user id. When the browser is signed out, the run fails with a signed-out error asking you to sign in to tiktok.com.
+Check which TikTok account this browser is signed in to: username, name and user id.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/whoami`
-- Updated: 2026-11-18 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other TikTok scripts. If the browser is signed out, the run fails and asks you to sign in to tiktok.com. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -44,7 +48,7 @@ It returns name, userId, evidence, loggedIn, nickname, username.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -56,6 +60,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/whoami, or run it f
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/whoami

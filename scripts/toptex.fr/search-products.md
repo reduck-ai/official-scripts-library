@@ -1,11 +1,15 @@
 # Search TopTex products
 
-Automatically search TopTex products on toptex.fr. Search toptex.fr for products by free-text query. Returns one page of products (reference, name, brand, color, from-price, image, product page url) with the total count; page is 0-based. A query with no match returns an empty list. Catalogue prices are public, so no login is required.
+Automatically search TopTex products on toptex.fr. Search the TopTex catalogue and get one page of products with reference, brand, color, starting price and link.
 
 - Site: toptex.fr
 - Address: `reduck/toptex.fr/search-products`
-- Updated: 2026-11-04 (v6)
+- Updated: 2026-12-05 (v11)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare products and prices in the catalogue. You also get the total count. A query with no match gives an empty list. No account is needed.
 
 ## Run it
 
@@ -24,10 +28,10 @@ npx @reduck-ai/cli@latest run --script reduck/toptex.fr/search-products
 ## Output
 
 - `page` (integer, required)
+- `items` (array, required)
 - `query` (string, required)
 - `nbHits` (integer, required): Total matching products across all pages.
 - `nbPages` (integer, required)
-- `products` (array, required)
 - `hitsPerPage` (integer, required)
 
 ## FAQ
@@ -50,7 +54,7 @@ Required: query. Optional: page, hitsPerPage.
 
 ### What does it return?
 
-It returns page, query, nbHits, nbPages, products, hitsPerPage.
+It returns page, items, query, nbHits, nbPages, hitsPerPage.
 
 ### Do I need to be logged in to toptex.fr?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/toptex.fr/search-products, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/toptex.fr/search-products

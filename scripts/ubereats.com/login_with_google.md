@@ -1,11 +1,15 @@
 # Uber Eats login (Google SSO)
 
-Log into Uber Eats with Continue with Google through Uber's sign-in, handling the Google account chooser and consent screen, and land on your orders page. Returns straight away if you are already signed in, and reports the Uber account name (and email when Uber Eats exposes it). Stops with a clear message if Uber asks for a phone number or SMS code instead of filling anything in. Needs a browser already signed in to Google and a Google account that already has an Uber account. Uber keeps rider and Eats sessions separate.
+Sign in to Uber Eats with your Google account and get the Uber account name.
 
 - Site: ubereats.com
 - Address: `reduck/ubereats.com/login_with_google`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Uber Eats scripts that need a signed-in session. It goes through the Google account chooser and consent screen for you. If Uber asks for a phone number or an SMS code, it stops and tells you. Your Google account must already have an Uber account. It needs a browser signed in to Google.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/ubereats.com/login_with_google
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ubereats.com/login_with_google

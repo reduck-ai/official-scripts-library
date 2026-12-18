@@ -4,7 +4,7 @@ Automatically search E.Leclerc products on e.leclerc. Search E.Leclerc products 
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-17 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/e.leclerc/search-products
 - `items` (array, required)
 - `query` (string, required)
 - `total_pages` (integer, required)
-- `redirect_url` (string | null, required): Set when e.leclerc sends this query to a category page instead of listing products (e.g. "lego"); items is then empty
+- `redirect_url` (string | null, required): Set when e.leclerc sends this query to a category page instead of search results (e.g. "ciseaux de couture"); items are then the products of that page. A shop page (e.g. "lego") shows only a selection: total_results counts the whole category, and there is no next page.
 - `has_next_page` (boolean, required)
 - `total_results` (integer, required)
 
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/e.leclerc/search-products
 
 ### What does "Search E.Leclerc products" do?
 
-Search e.leclerc by keyword.
+Search e.leclerc by keyword, 40 products a page: barcode number, name, brand, link, picture, and the price, struck price and seller the product's card shows, with the total and the number of pages. A product sold in stores only has a price but no seller and no offer; some show no price. When e.leclerc sends the words to a category page, redirect_url gives it and items are its products.
 
 ### How do I automatically search E.Leclerc products on e.leclerc?
 

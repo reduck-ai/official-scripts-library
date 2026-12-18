@@ -1,11 +1,15 @@
 # List Toptex products in a category
 
-Automatically list Toptex products in a category on toptex.fr. List one page of products from a toptex.fr category page (e.g. /produits/vetements/categories/t-shirts.html). Returns products (reference, name, brand, from-price, image, PDP url) with deterministic pagination; page is 0-based. No login required.
+Automatically list Toptex products in a category on toptex.fr. List one page of products from a toptex.fr category, with reference, name, brand, starting price and link.
 
 - Site: toptex.fr
 - Address: `reduck/toptex.fr/list-category`
-- Updated: 2026-11-04 (v5)
+- Updated: 2026-11-30 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to collect the catalogue of a category, for example t-shirts. Give it the link of the category page. Pages start at 0 and always come in the same order. No account is needed.
 
 ## Run it
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/toptex.fr/list-category, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/toptex.fr/list-category

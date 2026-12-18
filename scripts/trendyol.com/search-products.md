@@ -1,11 +1,15 @@
 # Search Trendyol products
 
-Automatically search Trendyol products on trendyol.com. Search Trendyol Turkey (trendyol.com) by free-text query, with Trendyol's sort order, price range, brand and category filters. Returns one page of up to 36 results: query, page, total_results, has_next_page and items (product_id, title, brand, url, price, list_price, currency, rating, review_count, image_url, category, seller_id, free_shipping, sponsored). Prices are in Turkish lira from the Turkish storefront, whatever the country of the browser; price is the price after the basket discount the card shows, list_price the struck-through price. Sponsored results are included and marked. When nothing matches exactly, Trendyol can return a few loosely related products instead of an empty list. has_next_page is false on the last page. Other Trendyol filters (color, seller type, delivery speed, campaigns) are not offered.
+Automatically search Trendyol products on trendyol.com. Search Trendyol Turkey by keyword, with sort, price, brand and category filters, and get products with prices in Turkish lira.
 
 - Site: trendyol.com
 - Address: `reduck/trendyol.com/search-products`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-16 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products on trendyol.com. You get up to 36 products per page with title, brand, price, struck-through price, rating, category and seller. Sponsored results are included and marked. When nothing matches exactly, Trendyol can return loosely related products. No account is needed.
 
 ## Run it
 
@@ -38,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/trendyol.com/search-products
 
 ### What does "Search Trendyol products" do?
 
-Search Trendyol Turkey (trendyol.com) by free-text query, with Trendyol's sort order, price range, brand and category filters. Returns one page of up to 36 results: query, page, total_results, has_next_page and items (product_id, title, brand, url, price, list_price, currency, rating, review_count, image_url, category, seller_id, free_shipping, sponsored). Prices are in Turkish lira from the Turkish storefront, whatever the country of the browser; price is the price after the basket discount the card shows, list_price the struck-through price. Sponsored results are included and marked. When nothing matches exactly, Trendyol can return a few loosely related products instead of an empty list. has_next_page is false on the last page. Other Trendyol filters (color, seller type, delivery speed, campaigns) are not offered.
+Search Trendyol Turkey (trendyol.com) by free-text query, with Trendyol's sort order, price range, brand and category filters. Returns one page of up to 36 results: query, page, total_results, has_next_page and items (product_id, name, brand, url, price, list_price, currency, rating, review_count, images, category, seller_id, free_shipping, shipping_price, sponsored; availability, condition and delivery are null, as a card draws none). Prices are in Turkish lira from the Turkish storefront, whatever the country of the browser; price is the price after the basket discount the card shows, list_price the struck-through price, shipping_price 0 when the card shows free shipping. Sponsored results are included and marked. When nothing matches exactly, Trendyol can return a few loosely related products instead of an empty list. has_next_page is false on the last page. Other Trendyol filters (color, seller type, delivery speed, campaigns) are not offered. When Trendyol refuses this browser, the run fails with cause "blocked": run it again on a different browser.
 
 ### How do I automatically search Trendyol products on trendyol.com?
 

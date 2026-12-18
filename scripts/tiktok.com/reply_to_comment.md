@@ -1,11 +1,15 @@
 # Reply to a TikTok comment
 
-Automatically reply to a TikTok comment on tiktok.com. Publish a reply to a specific comment on a TikTok video, given the video, the comment's id and the text to post. Use this instead of the post-comment script when the reply must sit under an existing comment rather than at the top level. Before posting it checks whether you already left the same reply under that comment, so re-running does not create duplicates, and afterwards it re-reads the comment's replies to confirm the reply is really there and reports which account it was published from. Posting is public and immediate — show the exact text to the person asking and get their confirmation before running this. Use the delete-comment script to remove it again.
+Automatically reply to a TikTok comment on tiktok.com. Reply to a specific comment on a TikTok video, under that comment.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/reply_to_comment`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the video, the comment's id and your text. It posts the reply as you, in public and at once, so check the text first. It does not post the same reply twice, and it confirms that the reply is there and which account posted it. Use the delete comment script to remove it. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -60,7 +64,7 @@ It returns text, posted, videoId, commentId, createTime, account_used, replyToRe
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -72,6 +76,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/reply_to_comment, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/reply_to_comment

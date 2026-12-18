@@ -4,7 +4,7 @@ Automatically search Mango products on mango.com. Search a Mango shop (country a
 
 - Site: mango.com
 - Address: `reduck/mango.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-17 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

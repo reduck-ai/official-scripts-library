@@ -4,7 +4,7 @@ Automatically search REI products on rei.com. Search rei.com (REI Co-op, US) by 
 
 - Site: rei.com
 - Address: `reduck/rei.com/search-products`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-17 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

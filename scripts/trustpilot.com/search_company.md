@@ -1,11 +1,15 @@
 # Search Trustpilot companies
 
-Automatically search Trustpilot companies on trustpilot.com. Search Trustpilot businesses by name/keyword. Returns each company's identifyingName (the domain key used by get_company/get_reviews), TrustScore, stars, review count, location, contact and categories. Paginated.
+Automatically search Trustpilot companies on trustpilot.com. Search Trustpilot companies by name or keyword, with TrustScore, stars and review count.
 
 - Site: trustpilot.com
 - Address: `reduck/trustpilot.com/search_company`
-- Updated: 2026-10-28 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find the right company before you read its reviews. For each result you get its TrustScore, stars, review count, location, contact and categories, plus the domain key that get_company and get_reviews take. Results come in pages. No account is needed.
 
 ## Run it
 
@@ -63,6 +67,6 @@ Ask an AI agent connected to Reduck to run reduck/trustpilot.com/search_company,
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trustpilot.com/search_company

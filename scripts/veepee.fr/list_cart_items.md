@@ -1,11 +1,15 @@
 # List Veepee cart items
 
-Automatically list Veepee cart items on veepee.fr. Read the signed-in member's veepee.fr cart: each line's id, product, sale, size, quantity, unit and line price in euros, and the review_hash that Remove from Veepee cart needs, plus the item count, total and when the cart's hold on the items ends.
+Automatically list Veepee cart items on veepee.fr. Read your Veepee cart: each item with its sale, size, quantity and price in euros, and when the cart's hold ends.
 
 - Site: veepee.fr
 - Address: `reduck/veepee.fr/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check your cart before the hold on the items ends. It also gives what the Remove from Veepee cart script needs. It needs a browser signed in to veepee.fr.
 
 ## Run it
 

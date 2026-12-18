@@ -1,11 +1,15 @@
 # Search Tractor Supply products
 
-Automatically search Tractor Supply products on tractorsupply.com. Search Tractor Supply (tractorsupply.com) by free-text query. Returns one page of 48 results in the order the site shows them: total_results, total_pages, has_next_page, the store whose prices and stock apply, the filters the site shows with their counts, and items (product_id, sku, name, brand, url, image_url, price, price_min, price_max, price_per_unit, rating, review_count, availability, badge, has_variants, pickup_available, delivery_available, same_day_delivery_available). Prices are in US dollars. When the site corrects or shortens the query, corrected_query or relaxed_query says so. Filters, sort orders and sponsored listings are not offered. A page past the last one is refused with an error.
+Automatically search Tractor Supply products on tractorsupply.com. Search Tractor Supply products and get one page of 48 results, with prices, ratings and stock.
 
 - Site: tractorsupply.com
 - Address: `reduck/tractorsupply.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare products at Tractor Supply. Each item gives its name, brand, link, price in US dollars, rating, availability, and whether pickup or delivery is possible. Prices and stock are for the store the site picks. You cannot apply filters or a sort order. No account is needed.
 
 ## Run it
 
@@ -27,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/tractorsupply.com/search-products
 - `items` (array, required)
 - `query` (string, required)
 - `facets` (array, required)
+- `currency` (string, required): The currency of price, as a code: USD.
 - `total_pages` (integer, required)
 - `has_next_page` (boolean, required)
 - `total_results` (integer, required)
@@ -39,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/tractorsupply.com/search-products
 
 ### What does "Search Tractor Supply products" do?
 
-Search Tractor Supply (tractorsupply.com) by free-text query. Returns one page of 48 results in the order the site shows them: total_results, total_pages, has_next_page, the store whose prices and stock apply, the filters the site shows with their counts, and items (product_id, sku, name, brand, url, image_url, price, price_min, price_max, price_per_unit, rating, review_count, availability, badge, has_variants, pickup_available, delivery_available, same_day_delivery_available). Prices are in US dollars. When the site corrects or shortens the query, corrected_query or relaxed_query says so. Filters, sort orders and sponsored listings are not offered. A page past the last one is refused with an error.
+Search Tractor Supply (tractorsupply.com) by free-text query. Returns one page of 48 results in the order the site shows them: total_results, total_pages, has_next_page, the store whose prices and stock apply, the filters the site shows with their counts, and items (product_id, sku, name, brand, url, images, price, price_min, price_max, price_per_unit, rating, review_count, availability, badge, has_variants, pickup_available, delivery_available, same_day_delivery_available). Prices are in US dollars. When the site corrects or shortens the query, corrected_query or relaxed_query says so. Filters, sort orders and sponsored listings are not offered. A page past the last one is refused with an error.
 
 ### How do I automatically search Tractor Supply products on tractorsupply.com?
 
@@ -55,7 +60,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns url, page, items, query, facets, store_id, total_pages, redirect_url, has_next_page, relaxed_query, total_results, corrected_query.
+It returns url, page, items, query, facets, currency, store_id, total_pages, redirect_url, has_next_page, relaxed_query, total_results, corrected_query.
 
 ### Do I need to be logged in to tractorsupply.com?
 

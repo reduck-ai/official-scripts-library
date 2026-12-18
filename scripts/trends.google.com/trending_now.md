@@ -1,11 +1,15 @@
 # Google Trends trending now searches
 
-Google Trends "Trending Now": every trending search for a country over the last 4h/24h/48h/7d — title, search volume, growth %, start/end time, active flag, breakdown terms.
+Get the searches that trend now on Google in a country, with their search volume and growth.
 
 - Site: trends.google.com
 - Address: `reduck/trends.google.com/trending_now`
-- Updated: 2026-11-03 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find what people search for today in a country. Choose the last 4 hours, 24 hours, 48 hours or 7 days. You get each trend's title, search volume, growth, start and end time, whether it is still active, and related terms. No account is needed.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/trends.google.com/trending_now
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trends.google.com/trending_now

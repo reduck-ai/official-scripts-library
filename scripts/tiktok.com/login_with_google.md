@@ -1,11 +1,15 @@
 # TikTok login (Google SSO)
 
-Log into TikTok with Continue with Google, picking the given Google account in Google's sign-in window. Returns straight away if already signed in, and reports the TikTok @username that is signed in. Needs a browser that is already signed in to that Google account, and the Google account must already be linked to a TikTok account.
+Sign in to TikTok with your Google account and get the signed-in username.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/login_with_google`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Run it before other TikTok scripts. If the browser is already signed in, it returns at once. It needs a browser already signed in to that Google account, and the Google account must already be linked to a TikTok account.
 
 ## Run it
 
@@ -55,6 +59,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/login_with_google, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/login_with_google

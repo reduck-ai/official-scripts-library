@@ -1,11 +1,15 @@
 # Uber Eats whoami (signed-in account)
 
-Report which Uber Eats account this browser is signed in as: the account name, the email when Uber Eats exposes it, and a hashed email that identifies the account otherwise. When the browser is signed out of Uber Eats, the run fails with a signed-out error asking you to sign in to ubereats.com.
+Check which Uber Eats account this browser is signed in to: name and email.
 
 - Site: ubereats.com
 - Address: `reduck/ubereats.com/whoami`
-- Updated: 2026-11-18 (v6)
+- Updated: 2026-11-30 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Uber Eats scripts. When Uber Eats does not show the email, you get a hashed email that still identifies the account. If the browser is signed out, the run fails and asks you to sign in to ubereats.com.
 
 ## Run it
 
@@ -45,7 +49,7 @@ It returns name, email, userId, account, evidence, loggedIn, hashedEmail.
 
 ### Do I need to be logged in to ubereats.com?
 
-Yes. It acts as you on ubereats.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the ubereats.com cookies saved by the Reduck extension.
+Yes. It acts as you on ubereats.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for ubereats.com.
 
 ### Does it change anything on ubereats.com, or only read data?
 
@@ -57,6 +61,6 @@ Ask an AI agent connected to Reduck to run reduck/ubereats.com/whoami, or run it
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ubereats.com/whoami

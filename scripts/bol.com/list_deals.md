@@ -4,7 +4,7 @@ Automatically list bol.com deals on bol.com. List the products of a deals page o
 
 - Site: bol.com
 - Address: `reduck/bol.com/list_deals`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-17 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

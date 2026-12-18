@@ -1,11 +1,15 @@
 # Get Truffaut product offers
 
-Automatically get Truffaut product offers on truffaut.com. List every offer for one product of the Truffaut French store (truffaut.com), the marketplace: the first offer the product page puts forward, then the other sellers' offers in the site's order. For each offer: offer id (null for the offer Truffaut sells itself), seller and seller page link, price and former price in euros (taxes included), shipping and earliest delivery date as the site writes them in French, the seller's share of positive reviews and review count, and the most units the site lets you add. Takes a product id or product page link from Search Truffaut products; one the site does not know fails with an error that says so. Pass an offer id to Add Truffaut product to cart.
+Automatically get Truffaut product offers on truffaut.com. See every offer for one Truffaut product, from Truffaut and the marketplace sellers, with prices in euros and delivery.
 
 - Site: truffaut.com
 - Address: `reduck/truffaut.com/get-product-offers`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare sellers before you buy. For each offer you get the seller, the price and former price, shipping, the earliest delivery date, the seller's reviews and the most units you can add. Pass an offer id to the Add Truffaut product to cart script. Shipping and delivery texts are in French. No account is needed.
 
 ## Run it
 

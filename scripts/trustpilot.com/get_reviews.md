@@ -1,11 +1,15 @@
 # Get Trustpilot company reviews
 
-Automatically get Trustpilot company reviews on trustpilot.com. Get one page (20) of a company's Trustpilot reviews: author, rating, title, text, dates, likes, verification and the company's reply. Supports the site's own filters as args (page, sort, stars, language, keyword search, verified, date range). Defaults to returning reviews in every language so none are silently filtered out by locale.
+Automatically get Trustpilot company reviews on trustpilot.com. Get a company's Trustpilot reviews, 20 at a time, with rating, text, date and the company's reply.
 
 - Site: trustpilot.com
 - Address: `reduck/trustpilot.com/get_reviews`
-- Updated: 2026-11-19 (v10)
+- Updated: 2026-11-30 (v10)
 - Author: Reduck AI (reduck)
+
+## About
+
+You can filter as on the site: stars, language, keyword, verified reviews and dates. Reviews in every language come back by default, so none are left out. Use it to see what customers complain about or to compare competitors. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/trustpilot.com/get_reviews, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trustpilot.com/get_reviews

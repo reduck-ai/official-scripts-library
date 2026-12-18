@@ -1,11 +1,15 @@
 # Check a word against the UK trade mark register
 
-Automatically check a word against the UK trade mark register on trademarks.ipo.gov.uk. Search the UK Intellectual Property Office's trade mark register for a word or phrase and return the marks it finds: the registration number and its page on the register, the status, the mark text as registered, the filing date, and the Nice classes it covers.
+Automatically check a word against the UK trade mark register on trademarks.ipo.gov.uk. Search the UK trade mark register for a word and get the marks that match, with status and classes.
 
 - Site: trademarks.ipo.gov.uk
 - Address: `reduck/trademarks.ipo.gov.uk/check_trademark`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check if a name is already a UK trade mark. You can choose how close the match must be and limit the search to some classes of goods and services. You get ten marks per page, with the number, status, mark text, filing date and classes. A search with more than a thousand matches is refused by the register. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/trademarks.ipo.gov.uk/check_tr
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trademarks.ipo.gov.uk/check_trademark

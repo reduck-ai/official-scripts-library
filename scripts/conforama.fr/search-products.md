@@ -4,7 +4,7 @@ Automatically search Conforama products on conforama.fr. Search Conforama produc
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/search-products`
-- Updated: 2026-12-15 (v6)
+- Updated: 2026-12-17 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/conforama.fr/search-products
 
 ### What does "Search Conforama products" do?
 
-Search Conforama.fr by free-text query. Returns one page of results with the total result and page counts, has_next_page, the items (product id, name, url, price and struck-through list price in euros, eco-participation, rating, review count, image, marketplace flag, badges and main characteristics), the sort orders and the filters the site offers for this search, each with the id to pass back in sort or filters and its result count. A query that matches a category of the shop lists that category. Pass page for further pages and stop when has_next_page is false. Pass a product id or url from the items to Get Conforama product.
+Search Conforama.fr by free-text query. Returns one page of results with the total result and page counts, has_next_page, the items (product id, name, url, price and struck-through list price in euros, eco-participation, rating, review count, image, marketplace flag, badges, main characteristics, and the pickup and delivery lines each card shows with the shipping price when the card gives a fixed one), the sort orders and the filters the site offers for this search, each with the id to pass back in sort or filters and its result count. A query that matches a category of the shop lists that category. Pass page for further pages and stop when has_next_page is false. Pass a product id or url from the items to Get Conforama product. When Conforama refuses this browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically search Conforama products on conforama.fr?
 

@@ -4,7 +4,7 @@ Automatically get JCPenney product on jcpenney.com. Read one jcpenney.com produc
 
 - Site: jcpenney.com
 - Address: `reduck/jcpenney.com/get-product`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-17 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

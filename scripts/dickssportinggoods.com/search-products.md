@@ -4,7 +4,7 @@ Automatically search DICK'S products on dickssportinggoods.com. Search DICK'S Sp
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/search-products`
-- Updated: 2026-12-07 (v6)
+- Updated: 2026-12-17 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,13 +36,13 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/search-prod
 - `page_size` (integer, required)
 - `has_next_page` (boolean, required)
 - `total_results` (integer, required): The site's count of products for the search and filters.
-- `landing_page_url` (string | null, required): The category page the site opens instead of results for some queries (a category word such as "golf balls"). Then items is empty. Null otherwise.
+- `landing_page_url` (string | null, required): The category page the site opens instead of results for some queries (a category word such as "golf balls"). Then items is empty and landing_page_url gives that page. Null otherwise.
 
 ## FAQ
 
 ### What does "Search DICK'S products" do?
 
-Search DICK'S Sporting Goods (US) by free-text query, with the site's sort orders, page sizes (48, 96 or 144) and its filters (brand, category, color, price band, rating and the product's own attributes). Returns one page of products in the site's order: product id, name, brand, link, price range and regular price in US dollars, discount, rating, review count, badge and colors, plus the total count, has_next_page and the filters the site offers for the search, each value with its count and the string to pass back. The site sends some queries (a category word such as golf balls) to a category page: then items is empty and landing_page_url gives that page. A query with no match returns an empty list. Works on a managed browser without a proxy.
+Search DICK'S Sporting Goods (US) by free-text query, with the site's sort orders, page sizes (48, 96 or 144) and its filters (brand, category, color, price band, rating and the product's own attributes). Returns one page of products in the site's order: product id, name, brand, link, price range and regular price in US dollars, discount, rating, review count, badge and colors, plus the total count, has_next_page and the filters the site offers for the search, each value with its count and the string to pass back. A query with one match, or a product id, returns that one product. The site sends some queries (a category word such as golf balls) to a category page: then items is empty and landing_page_url gives that page. A query with no match returns an empty list.
 
 ### How do I automatically search DICK'S products on dickssportinggoods.com?
 

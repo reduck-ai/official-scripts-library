@@ -1,11 +1,15 @@
 # Add to Veepee cart
 
-Automatically add to Veepee cart on veepee.fr. Add one size or model of a veepee.fr product to the signed-in member's cart, in a quantity from 1 to 5, then return the cart. Takes the product link and the option_id that Get Veepee product returns. Veepee holds cart items for a limited time; nothing is ordered.
+Automatically add to Veepee cart on veepee.fr. Add one size or model of a Veepee product to your cart, then see the cart.
 
 - Site: veepee.fr
 - Address: `reduck/veepee.fr/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to hold a product during a Veepee sale. Give it the product link and the option id from Get Veepee product, with a quantity from 1 to 5. It adds the item as you. Veepee holds cart items for a limited time, and nothing is ordered. It needs a browser signed in to veepee.fr.
 
 ## Run it
 

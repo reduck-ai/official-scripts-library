@@ -1,11 +1,15 @@
 # Search Tripadvisor
 
-Automatically search Tripadvisor on tripadvisor.com. Search Tripadvisor's typeahead for places (restaurants, hotels, attractions, cities): name, location id, address, coordinates, and place type. No login required.
+Automatically search Tripadvisor on tripadvisor.com. Search Tripadvisor for restaurants, hotels, attractions and cities, and get each place's id, address and coordinates.
 
 - Site: tripadvisor.com
 - Address: `reduck/tripadvisor.com/search`
-- Updated: 2026-10-22 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a place and its Tripadvisor id before you read more about it. It uses the suggestions of the search box. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/tripadvisor.com/search, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tripadvisor.com/search

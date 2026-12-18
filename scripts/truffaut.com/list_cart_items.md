@@ -1,11 +1,15 @@
 # List Truffaut cart items
 
-Automatically list Truffaut cart items on truffaut.com. List the items in the shopping cart of this browser on the Truffaut French store (truffaut.com): the item count, the items total in euros (taxes included, delivery not included), the currency, and each line with its line id, product id, offer id (null for a product Truffaut sells itself), name, seller, quantity, unit price and line price. Works as a guest, with no account: the cart lives in the browser, so a new browser has an empty cart. An empty cart returns an empty list.
+Automatically list Truffaut cart items on truffaut.com. Get the items in the Truffaut cart of your browser, with quantity, prices in euros and the items total.
 
 - Site: truffaut.com
 - Address: `reduck/truffaut.com/list_cart_items`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the cart before you change it or buy. Each line gives its line id, product id, seller, quantity, unit price and line price. The total includes taxes but not delivery. The cart lives in the browser, so a new browser has an empty cart. No account is needed.
 
 ## Run it
 

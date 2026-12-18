@@ -4,7 +4,7 @@ Automatically get Mango product on mango.com. Read one product page of a Mango s
 
 - Site: mango.com
 - Address: `reduck/mango.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-17 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

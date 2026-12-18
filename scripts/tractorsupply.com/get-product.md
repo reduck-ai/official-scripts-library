@@ -1,11 +1,15 @@
 # Get Tractor Supply product
 
-Automatically get Tractor Supply product on tractorsupply.com. Get one Tractor Supply product (tractorsupply.com) by its product link: name, brand, SKU, description, price, highest variant price, list price and savings in US dollars, rating, review count, where it is sold, the stock status and quantity the page gives, breadcrumbs, specifications, image, documents and variants. A link that names one variant gives that variant's SKU and price. An unknown product link is refused with an error.
+Automatically get Tractor Supply product on tractorsupply.com. Get the details of a Tractor Supply product from its link: price and savings in US dollars, stock, rating, specifications and variants.
 
 - Site: tractorsupply.com
 - Address: `reduck/tractorsupply.com/get-product`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a product's price and stock before you buy. A link that names one variant gives that variant's SKU and price. An unknown product link gives an error. No account is needed.
 
 ## Run it
 
@@ -24,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/tractorsupply.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `images` (array, required)
+- `currency` (string, required): The currency of price, as a code: USD.
 - `variants` (array, required)
 - `documents` (array, required)
 - `product_id` (string, required)
@@ -62,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns sku, url, name, brand, price, images, rating, savings, variants, documents, price_max, list_price, product_id, breadcrumbs, description, availability, review_count, specifications, inventory_status, available_quantity.
+It returns sku, url, name, brand, price, images, rating, savings, currency, variants, documents, price_max, list_price, product_id, breadcrumbs, description, availability, review_count, specifications, inventory_status, available_quantity.
 
 ### Do I need to be logged in to tractorsupply.com?
 

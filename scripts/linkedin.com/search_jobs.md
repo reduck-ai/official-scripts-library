@@ -4,7 +4,7 @@ Automatically search LinkedIn jobs on linkedin.com. Search LinkedIn jobs with ev
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/search_jobs`
-- Updated: 2026-11-30 (v22)
+- Updated: 2026-12-17 (v23)
 - Author: Reduck AI (reduck)
 
 ## About

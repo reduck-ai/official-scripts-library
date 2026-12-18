@@ -4,7 +4,7 @@ Automatically search Orange shop products on orange.fr. Search the Orange shop (
 
 - Site: orange.fr
 - Address: `reduck/orange.fr/search-products`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-17 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

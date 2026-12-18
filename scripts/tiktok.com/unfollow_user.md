@@ -1,11 +1,15 @@
 # Unfollow a TikTok user
 
-Automatically unfollow a TikTok user on tiktok.com. Unfollow a TikTok user (as the logged-in account) by @username. Safe to repeat: it does nothing if you don't follow them.
+Automatically unfollow a TikTok user on tiktok.com. Unfollow a TikTok user by username.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/unfollow_user`
-- Updated: 2026-10-22 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to clean up the accounts you follow. It unfollows as you. If you do not follow the user, it does nothing. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns changed, username, following.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/unfollow_user, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/unfollow_user

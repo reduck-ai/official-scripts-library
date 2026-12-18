@@ -1,11 +1,15 @@
 # Get Trustpilot similar companies
 
-Automatically get Trustpilot similar companies on trustpilot.com. Get the companies Trustpilot lists as similar to a business on its profile page, each with its domain key, TrustScore, stars, review count and logo. A domain with no Trustpilot page is an error.
+Automatically get Trustpilot similar companies on trustpilot.com. Get the companies that Trustpilot lists as similar to a business, with TrustScore, stars and review count.
 
 - Site: trustpilot.com
 - Address: `reduck/trustpilot.com/get_similar_companies`
-- Updated: 2026-11-19 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find competitors of a company and compare their ratings. Give it the domain of the business. A domain with no Trustpilot page gives an error. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/trustpilot.com/get_similar_com
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trustpilot.com/get_similar_companies

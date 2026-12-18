@@ -4,7 +4,7 @@ Automatically list Fnac deals on fnac.com. List the products of a deals page of 
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/list_deals`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-17 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

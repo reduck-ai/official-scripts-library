@@ -4,7 +4,7 @@ Automatically get DICK'S product on dickssportinggoods.com. Get the details of o
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/get-product`
-- Updated: 2026-12-07 (v8)
+- Updated: 2026-12-17 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/get-product
 ## Input
 
 - `product` (string, required): The product id (for example 17YETARMBLR30WMGSODR, as Search DICK'S products returns it) or a www.dickssportinggoods.com product link (/p/...).
+- `zipCode` (string, optional): US ZIP code that delivery is for. Without it, delivery is null.
 
 ## Output
 
@@ -32,10 +33,12 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/get-product
 - `images` (array, required): The pictures of the page's gallery, main one first, for the color the page shows: the color of the link's color parameter, else the first color swatch.
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated the product.
 - `currency` (string, required): The currency of price, as a code: USD.
+- `delivery` (string | null, required): The dates the site estimates for ground shipping to zipCode, as it sends them ("2026-12-18 to 2026-12-19", first and last day), for the color that images shows, in its first variant with online stock. For another color, pass the product link with its color parameter. Null without zipCode, when that color has no online stock, or when the site gives no date.
 - `variants` (array, required): Every variant of the product, as the site lists them. Two variants can share a color: the site sells both.
 - `condition` (null, required): Always null: the site shows no condition for a product.
 - `availability` (null, required): Always null. The product page refuses managed browsers, so the script reads the site's product data, which has no stock text. Stock is per variant: variants[].buyable and online_quantity.
 - `review_count` (integer | null, required): The count of ratings that rating averages. Null when nobody rated the product.
+- `shipping_price` (null, required): Always null: the site gives no delivery price before the cart.
 - `brand` (string | null, optional)
 - `clearance` (boolean, optional)
 - `price_max` (number | null, optional): Highest price of the variants, in US dollars.
@@ -50,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/get-product
 
 ### What does "Get DICK'S product" do?
 
-Read one DICK'S Sporting Goods product from its product id or link: name, brand, link, price range and regular price in US dollars, the pictures of its gallery, rating and review count, description, highlights, specifications, and every variant (color, size) with its own sku, price, regular price, discount, image and the quantity the site can ship online. A link with a color parameter gives the pictures of that color. An id or link the site does not know fails with an error that says so. Works on a managed browser without a proxy.
+Read one DICK'S Sporting Goods product from its product id or link: name, brand, link, price range and regular price in US dollars, the pictures of its gallery, rating and review count, description, highlights, specifications, and every variant (color, size) with its own sku, price, regular price, discount, image and the quantity the site can ship online. With a US ZIP code, also the dates the site estimates for ground shipping there. A link with a color parameter gives the pictures and the dates of that color. The delivery price is always null: the site gives none before the cart. An id or link the site does not know fails with an error that says so.
 
 ### How do I automatically get DICK'S product on dickssportinggoods.com?
 
@@ -62,11 +65,11 @@ You do not need one. "Get DICK'S product" drives the real dickssportinggoods.com
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, currency, variants, clearance, condition, price_max, highlights, list_price, description, availability, product_type, review_count, list_price_max, specifications.
+It returns id, url, name, brand, price, images, rating, currency, delivery, variants, clearance, condition, price_max, highlights, list_price, description, availability, product_type, review_count, list_price_max, shipping_price, specifications.
 
 ### Do I need to be logged in to dickssportinggoods.com?
 

@@ -1,11 +1,15 @@
 # Search YETI UK products
 
-Automatically search YETI UK products on uk.yeti.com. Search the YETI UK store (uk.yeti.com, prices in pounds sterling, texts in English) by free-text query, with the site's sort orders and its filters (category, color, collection, size, features, material, lid type, price range). Returns one page of 24 products in the site's order: product id, handle (the id Get YETI UK product takes), link, series, name, subline, full title, product type, SKU, price and struck-through price in pounds, image and the number of colors, plus the total count, page count, has_next_page and the filters the site offers, each value with the string to pass back. Each color of a product is its own result. A search with no match returns an empty list. Works on a managed browser without a proxy.
+Automatically search YETI UK products on uk.yeti.com. Search products on YETI UK, with prices in pounds, colors and the store's filters.
 
 - Site: uk.yeti.com
 - Address: `reduck/uk.yeti.com/search-products`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-12-05 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare YETI products, with filters such as category, color, size and price. Each page has 24 products with the name, price, struck-through price, image and a handle for Get YETI UK product. Each color of a product is a separate result. No account is needed.
 
 ## Run it
 

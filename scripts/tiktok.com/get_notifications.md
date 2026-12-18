@@ -1,11 +1,15 @@
 # Get TikTok notifications
 
-Automatically get TikTok notifications on tiktok.com. List the logged-in account's activity notifications (the Activity inbox): likes, follows, comments and mentions received, newest first. Each notification carries who triggered it, the target video/comment, and read state.
+Automatically get TikTok notifications on tiktok.com. List your TikTok activity notifications: likes, follows, comments and mentions, newest first.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_notifications`
-- Updated: 2026-11-16 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to follow what happens on your account without opening the app. Each notification says who did it, the video or comment, and if you read it. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns cursor, hasMore, notifications.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_notifications, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_notifications

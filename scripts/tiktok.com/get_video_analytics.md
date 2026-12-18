@@ -1,11 +1,15 @@
 # Get TikTok post analytics
 
-Automatically get TikTok post analytics on tiktok.com. Read the TikTok Studio analytics for one of your own posts (video or photo), given its URL or id. Returns views, likes, comments, shares, saves, total play time, average watch time, finish rate, new followers and traffic sources (For You, Follow, Search…). Metrics TikTok hasn't computed yet (it needs more views) come back as null. Read-only. It fails with a clear error if the post isn't on the signed-in account.
+Automatically get TikTok post analytics on tiktok.com. Get the TikTok Studio analytics of one of your own posts: views, likes, watch time and traffic sources.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_video_analytics`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the link or id of your video or photo post. You get views, likes, comments, shares, saves, play time, average watch time, finish rate, new followers and where the views came from. Some numbers stay empty until the post has more views. It works only on posts of the signed-in account. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -65,7 +69,7 @@ It returns id, url, note, type, likes, saves, views, author, shares, comments, c
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -77,6 +81,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_video_analytics
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_video_analytics

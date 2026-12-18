@@ -4,7 +4,7 @@ Automatically get E.Leclerc product on e.leclerc. Get the details of one E.Lecle
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-17 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

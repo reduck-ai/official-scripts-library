@@ -1,11 +1,15 @@
 # Get Trendyol product reviews
 
-Automatically get Trendyol product reviews on trendyol.com. Fetch the customer reviews of one Trendyol Turkey (trendyol.com) product, 20 at a time, by its id (the product_id of Search Trendyol products) or its trendyol.com product link. Takes Trendyol's sort orders and a star filter. Returns the product's rating summary (average, rating count, comment count, count per star), page, total_pages, has_next_page and reviews (id, rating, text, author, date, seller, likes, images). Only ratings with a written comment are listed. Review text is in Turkish, as written; author names are masked by Trendyol. When nothing matches the star filter, reviews is empty.
+Automatically get Trendyol product reviews on trendyol.com. Get the customer reviews of one Trendyol product, 20 at a time, with its rating summary.
 
 - Site: trendyol.com
 - Address: `reduck/trendyol.com/get-product-reviews`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-02 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read what buyers on trendyol.com (Turkey) say about a product. You can sort the reviews and filter by stars. Only ratings with a written comment are listed, in Turkish, and Trendyol masks the author names. No account is needed.
 
 ## Run it
 

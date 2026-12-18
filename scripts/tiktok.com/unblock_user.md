@@ -1,11 +1,15 @@
 # Unblock a TikTok user
 
-Automatically unblock a TikTok user on tiktok.com. Unblock a TikTok account by @username, as the signed-in account. Safe to repeat: if the account is not blocked nothing is sent and the run says so. Unblocking does not restore a follow relationship that blocking removed. The run reports the state TikTok holds afterwards, and the companion block script is the reverse.
+Automatically unblock a TikTok user on tiktok.com. Unblock a TikTok account by its @username, as your signed-in account.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/unblock_user`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to undo a block. It is safe to run again: if the account is not blocked, it sends nothing and tells you so. Unblocking does not follow the account again if the block removed a follow. You get the state that TikTok holds after the run. The block script does the reverse. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -54,7 +58,7 @@ It returns userId, blocked, nickname, username, verified, account_used, blocked_
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -66,6 +70,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/unblock_user, or ru
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/unblock_user

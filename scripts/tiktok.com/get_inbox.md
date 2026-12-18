@@ -1,11 +1,15 @@
 # Get TikTok direct message inbox
 
-Automatically get TikTok direct message inbox on tiktok.com. List the signed-in account's direct message conversations, newest activity first: who each one is with, the last message preview as the inbox shows it, and the timestamp label. Handles and nicknames are resolved for every participant, so a conversation can be read afterwards with the get-conversation script. This is the private messages list, not the activity feed of likes and follows — use the notifications script for those.
+Automatically get TikTok direct message inbox on tiktok.com. List your TikTok direct message conversations, newest first, with the last message of each.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_inbox`
-- Updated: 2026-10-23 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to see who wrote to you. For each conversation you get the people in it, a preview of the last message and its time. You can then read a conversation with the get-conversation script. It does not show likes or follows: use the notifications script for those. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -50,7 +54,7 @@ It returns hasMore, complete, account_used, conversations.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -62,6 +66,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_inbox, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_inbox

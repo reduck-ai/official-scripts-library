@@ -1,11 +1,15 @@
 # Remove a product from the Ulta Beauty cart
 
-Automatically remove a product from the Ulta Beauty cart on ulta.com. Remove a shade or size from the Ulta Beauty (ulta.com) bag of this browser by its sku id (the offerId of List the Ulta Beauty cart items), whatever its quantity, and return the bag after the removal: each line with its line id, product id, offer id, name, seller, quantity, unit price and line price in US dollars, plus the number of units and the value of the items. When the sku is on more than one line (shipping and pickup), every line of it is removed. A sku that is not in the bag gives removed false, and nothing is changed.
+Automatically remove a product from the Ulta Beauty cart on ulta.com. Remove a shade or size from your Ulta Beauty bag, and see the bag after, with prices in US dollars.
 
 - Site: ulta.com
 - Address: `reduck/ulta.com/remove_from_cart`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to change a beauty order before you pay. It removes the item whatever its quantity, also when it is on both a shipping line and a pickup line. If the item is not in the bag, nothing changes. No account is needed.
 
 ## Run it
 

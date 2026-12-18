@@ -1,11 +1,15 @@
 # Get YETI UK product
 
-Automatically get YETI UK product on uk.yeti.com. Read one product of the YETI UK store (uk.yeti.com, prices in pounds sterling, texts in English) from its handle or product link: product id, title, series, name, subline, product type, price and struck-through price in pounds, whether it can be bought, its color, its variants with SKU, barcode and availability, the other colors and sizes of the product (each its own product, with its handle and link), description, features, breadcrumb, images, and the rating, review count and rating distribution from its reviews, with the id Get YETI UK product reviews takes. A handle the store does not know fails with an error that says so. Works on a managed browser without a proxy.
+Automatically get YETI UK product on uk.yeti.com. Get the full details of one YETI UK product: price in pounds, variants, availability, features and reviews.
 
 - Site: uk.yeti.com
 - Address: `reduck/uk.yeti.com/get-product`
-- Updated: 2026-11-29 (v1)
+- Updated: 2026-12-02 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product's handle or link. You get the title, price and old price, if it can be bought, its variants with SKU and stock, the other colors and sizes, the description, images and the rating summary. An unknown product fails with an error that says so. No account is needed.
 
 ## Run it
 

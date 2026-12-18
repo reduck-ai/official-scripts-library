@@ -1,11 +1,15 @@
 # Search Ulta Beauty products
 
-Automatically search Ulta Beauty products on ulta.com. Search Ulta Beauty (ulta.com) by free text and get one page of results, up to 64 products and the sponsored products the page shows. For each product you get the product id, the sku id of the shade or size the card shows, the link, the name, the brand, the price as shown (a range when shades or sizes differ) with its low and high values, the regular price when on sale, the rating, the review count, the number of shades or sizes, the badge and the sponsored flag. Sort by relevance, best sellers, price, new arrivals or top rated. A query with no match returns an empty list and a total of 0. A page past the last one returns an empty list. When Ulta Beauty sends a query to a brand or category page instead of a result list, the list is empty and redirect_url gives that page.
+Automatically search Ulta Beauty products on ulta.com. Search Ulta Beauty and get up to 64 products per page, with brand, price, rating, reviews and shades or sizes.
 
 - Site: ulta.com
 - Address: `reduck/ulta.com/search-products`
-- Updated: 2026-11-26 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find and compare beauty products. You can sort by relevance, best sellers, price, new arrivals or top rated, and sponsored products are flagged. When Ulta Beauty sends a query to a brand or category page, the list is empty and the answer gives that page. No account is needed.
 
 ## Run it
 

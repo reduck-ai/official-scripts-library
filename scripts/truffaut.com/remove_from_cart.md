@@ -1,11 +1,15 @@
 # Remove product from Truffaut cart
 
-Automatically remove product from Truffaut cart on truffaut.com. Remove a product from the shopping cart of this browser on the Truffaut French store (truffaut.com), by its product id (as List Truffaut cart items returns it), whatever its quantity, as the cart page's delete link does: every line of it, or only the line of one offer id or one line id. Returns removed and the cart as it is after the removal, in the shape List Truffaut cart items gives. A product that is not in the cart gives removed false and the cart unchanged, not an error. Works as a guest, with no account.
+Automatically remove product from Truffaut cart on truffaut.com. Remove a product from your Truffaut cart, whatever its quantity, and get the cart as it is after.
 
 - Site: truffaut.com
 - Address: `reduck/truffaut.com/remove_from_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give the product's id from List Truffaut cart items. It removes every line of that product, or only the line of one offer or one line id. If the product is not in the cart, the cart does not change and the result says so. It removes the product from the cart of this browser. No account is needed.
 
 ## Run it
 

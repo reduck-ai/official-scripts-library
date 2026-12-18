@@ -4,7 +4,7 @@ Automatically suggest Facebook Marketplace locations on facebook.com. Find the p
 
 - Site: facebook.com
 - Address: `reduck/facebook.com/suggest_marketplace_locations`
-- Updated: 2026-12-16 (v7)
+- Updated: 2026-12-17 (v8)
 - Author: Reduck AI (reduck)
 
 ## About

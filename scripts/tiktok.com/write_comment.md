@@ -1,11 +1,15 @@
 # Post a comment on a TikTok video
 
-Automatically post a comment on a TikTok video on tiktok.com. Publish a comment on a TikTok video, given the video's URL or id and the text to post. Before posting it checks whether you have already left the exact same comment on that video, so re-running does not create duplicates. After posting it re-reads the video's comments to confirm the comment is really there, and tells you which account it was published from. Posting is public and immediate — show the exact text to the person asking and get their confirmation before running this. Use the companion delete-comment script to remove it again.
+Automatically post a comment on a TikTok video on tiktok.com. Post a comment on a TikTok video and confirm that it is published.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/write_comment`
-- Updated: 2026-10-22 (v2)
+- Updated: 2026-12-01 (v2)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the video's link or id and your text. It posts the comment as you, in public and at once, then reads the comments again to confirm it is there. If you already posted the same comment on that video, it does not post it twice. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns text, posted, videoId, commentId, createTime, account_used, already_p
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/write_comment, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/write_comment

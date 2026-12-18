@@ -1,11 +1,15 @@
 # Save (Favourite) TikTok Video
 
-Automatically save (Favourite) TikTok Video on tiktok.com. Adds a public TikTok video to this account's Favourites. Idempotent — already-saved videos are reported, not re-saved.
+Automatically save (Favourite) TikTok Video on tiktok.com. Add a public TikTok video to your Favourites.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/save_video`
-- Updated: 2026-10-22 (v8)
+- Updated: 2026-12-01 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the video link. It saves the video as you. If the video is already in your Favourites, the answer says so and nothing changes. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns saved, video_url, already_saved.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/save_video, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/save_video

@@ -1,11 +1,15 @@
 # Get TikTok video
 
-Automatically get TikTok video on tiktok.com. Get a TikTok video's caption, stats, author, music, hashtags and metadata by URL or video id.
+Automatically get TikTok video on tiktok.com. Get the details of a TikTok video: caption, stats, author, music and hashtags.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_video`
-- Updated: 2026-10-23 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it a video link or id. Use it to study a video or to track how it performs. You get the caption, the counts, the author, the music, the hashtags and other data about the video. No account is needed.
 
 ## Run it
 
@@ -68,6 +72,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_video, or run i
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_video

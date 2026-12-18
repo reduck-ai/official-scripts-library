@@ -4,7 +4,7 @@ Automatically get StockX product on stockx.com. Reads one product of StockX (a r
 
 - Site: stockx.com
 - Address: `reduck/stockx.com/get-product`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-17 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

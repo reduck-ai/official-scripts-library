@@ -1,11 +1,15 @@
 # Get single Trustpilot review
 
-Automatically get single Trustpilot review on trustpilot.com. Get one Trustpilot review by its id (the review.id from get_reviews) via its permalink: author, rating, title, full text, dates, likes, verification, the company's reply, and the business it's about.
+Automatically get single Trustpilot review on trustpilot.com. Get one full Trustpilot review, with the company's reply.
 
 - Site: trustpilot.com
 - Address: `reduck/trustpilot.com/get_review`
-- Updated: 2026-11-19 (v8)
+- Updated: 2026-11-30 (v8)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to read a review in full after you find it with the get_reviews script. You get the author, rating, title, full text, dates, likes, verification, the company's reply and the business it is about. No account is needed.
 
 ## Run it
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/trustpilot.com/get_review, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trustpilot.com/get_review

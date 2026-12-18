@@ -1,11 +1,15 @@
 # Get Trustpilot company profile
 
-Automatically get Trustpilot company profile on trustpilot.com. Get a Trustpilot company profile: TrustScore, stars, review count, full 1-5 star rating distribution, categories, breadcrumb, contact info, claim status and reply behavior. Input is the domain key (e.g. "amazon.com"); the resolved identifyingName is returned (may differ via redirect).
+Automatically get Trustpilot company profile on trustpilot.com. Get a company's Trustpilot profile: TrustScore, number of reviews, star distribution and how it replies to reviews.
 
 - Site: trustpilot.com
 - Address: `reduck/trustpilot.com/get_company`
-- Updated: 2026-11-19 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the company's domain, for example amazon.com. Use it to compare competitors or follow a company's reputation over time. You also get its categories, contact details and whether it claimed its profile. No account is needed.
 
 ## Run it
 
@@ -74,6 +78,6 @@ Ask an AI agent connected to Reduck to run reduck/trustpilot.com/get_company, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trustpilot.com/get_company

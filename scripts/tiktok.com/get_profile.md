@@ -1,11 +1,15 @@
 # Get TikTok profile
 
-Automatically get TikTok profile on tiktok.com. Get a TikTok user's profile (bio, stats, verified, secUid) by @username.
+Automatically get TikTok profile on tiktok.com. Get a TikTok user's profile: bio, stats and verified status, from their username.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_profile`
-- Updated: 2026-10-23 (v4)
+- Updated: 2026-11-30 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check a creator before you contact or follow them. You get the bio, follower and other stats, and whether the account is verified. No account is needed.
 
 ## Run it
 
@@ -71,6 +75,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_profile, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_profile

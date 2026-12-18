@@ -1,11 +1,15 @@
 # Get the signed-in Trustpilot account
 
-Automatically get the signed-in Trustpilot account on trustpilot.com. Report which Trustpilot account this browser is signed in as: the email and display name from the account settings. loggedIn is always true. A signed-out browser fails with a signed-out error asking to sign in to trustpilot.com, so it can be used to check a session before running other Trustpilot scripts.
+Automatically get the signed-in Trustpilot account on trustpilot.com. Check which Trustpilot account this browser is signed in to: email and display name.
 
 - Site: trustpilot.com
 - Address: `reduck/trustpilot.com/whoami`
-- Updated: 2026-10-22 (v3)
+- Updated: 2026-12-01 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+A quick check to run before other Trustpilot scripts. If the browser is signed out, the run fails and asks you to sign in to trustpilot.com. It reads the account settings only.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns email, loggedIn, displayName.
 
 ### Do I need to be logged in to trustpilot.com?
 
-Yes. It acts as you on trustpilot.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the trustpilot.com cookies saved by the Reduck extension.
+Yes. It acts as you on trustpilot.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for trustpilot.com.
 
 ### Does it change anything on trustpilot.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/trustpilot.com/whoami, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trustpilot.com/whoami

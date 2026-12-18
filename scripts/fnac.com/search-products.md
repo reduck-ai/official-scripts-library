@@ -4,7 +4,7 @@ Automatically search Fnac products on fnac.com. Search Fnac products with Fnac's
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/search-products`
-- Updated: 2026-12-14 (v13)
+- Updated: 2026-12-17 (v15)
 - Author: Reduck AI (reduck)
 
 ## About

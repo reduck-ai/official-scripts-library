@@ -1,11 +1,15 @@
 # Get Truffaut product
 
-Automatically get Truffaut product on truffaut.com. Read one product of the Truffaut French store (truffaut.com) from its product id or its product page link: reference, name, link, price and former price in euros (taxes included) of the first offer, eco-participation, online availability, color, category, images, description text, the number of offers and the first offer the page puts forward (Truffaut or a marketplace seller, with its offer id, shipping and delivery date). Stock and price are what a new guest sees online, with no store chosen. A product id or link that the site does not know fails with an error that says so. Get Truffaut product offers lists every seller's offer.
+Automatically get Truffaut product on truffaut.com. Get the details of one Truffaut product: price, availability, images and the offer the page puts forward.
 
 - Site: truffaut.com
 - Address: `reduck/truffaut.com/get-product`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-02 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to check the price and stock of a product on the French store truffaut.com, from its id or link. You get the name, price and former price in euros, eco-participation, online availability, description, images and the first offer with its seller and delivery date. Price and stock are what a new guest sees online, with no store chosen. No account is needed.
 
 ## Run it
 

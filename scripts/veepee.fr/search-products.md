@@ -1,11 +1,15 @@
 # Search Veepee products
 
-Automatically search Veepee products on veepee.fr. Search veepee.fr private sales by keyword, 50 products per page: each product's id, sale id, link, brand, name, price, retail price and discount in euros, and image, along with the result count and page count. Needs a signed-in Veepee member.
+Automatically search Veepee products on veepee.fr. Search Veepee private sales by keyword and get 50 products per page with prices and discounts in euros.
 
 - Site: veepee.fr
 - Address: `reduck/veepee.fr/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v3)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find a brand or product in the current Veepee sales. For each product you get its link, brand, name, price, retail price, discount and image, plus the result and page counts. It needs a browser signed in to Veepee as a member.
 
 ## Run it
 

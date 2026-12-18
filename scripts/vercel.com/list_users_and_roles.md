@@ -1,11 +1,15 @@
 # List Vercel team members and roles
 
-Automatically list Vercel team members and roles on vercel.com. List a Vercel team's members with their username, email and role. Read-only — changes nothing. Pass the optional email arg to also get a present true/false verdict for that address, which is the quick way to confirm an offboarding landed. team is required (the team's URL slug). Requires being signed into Vercel. Complements vercel.com/delete_user, which already snapshots the member list before and after its own action.
+Automatically list Vercel team members and roles on vercel.com. List the members of a Vercel team with their username, email and role.
 
 - Site: vercel.com
 - Address: `reduck/vercel.com/list_users_and_roles`
-- Updated: 2026-07-30 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to review who has access to a team. Give an email too, and you get a yes or no answer for that address: a quick way to confirm that someone was removed. It changes nothing. It needs a browser signed in to Vercel.
 
 ## Run it
 
@@ -52,7 +56,7 @@ It returns team, count, members, present, checkedEmail.
 
 ### Do I need to be logged in to vercel.com?
 
-Yes. It acts as you on vercel.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the vercel.com cookies saved by the Reduck extension.
+Yes. It acts as you on vercel.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for vercel.com.
 
 ### Does it change anything on vercel.com, or only read data?
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/vercel.com/list_users_and_role
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/vercel.com/list_users_and_roles

@@ -1,11 +1,15 @@
 # Search Truffaut products
 
-Automatically search Truffaut products on truffaut.com. Search the Truffaut French store (truffaut.com), plants, garden, pets and home, by free text and return one page of results in the site's own order, 48 a page: the total result count, has_next_page, and for each product its product id, reference, name, brand, link, price and former price in euros (taxes included), online availability, the seller line, whether Truffaut or a marketplace seller sells it, categories and image. The site also puts advice articles among the results: they keep their place, with kind article and no product id. Prices are those a new guest sees online, with no store chosen. Stop paging when has_next_page is false; a page past the last one returns an empty list. A search with no match returns an empty list. Pass a product id to Get Truffaut product or Get Truffaut product offers.
+Automatically search Truffaut products on truffaut.com. Search Truffaut products for garden, plants, pets and home, with prices in euros and availability, 48 per page.
 
 - Site: truffaut.com
 - Address: `reduck/truffaut.com/search-products`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-05 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to compare prices on truffaut.com, the French store. Each product shows whether Truffaut or a marketplace seller sells it. Advice articles also come in the results, marked as articles. Prices are those a new guest sees online, with no store chosen. No account is needed.
 
 ## Run it
 

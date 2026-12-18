@@ -1,11 +1,15 @@
 # Read a TikTok direct message conversation
 
-Automatically read a TikTok direct message conversation on tiktok.com. Read the messages in one of the signed-in account's direct message threads, addressed either by the other person's @username or by the conversation id the inbox script returns. Messages come back oldest to newest with the timestamp labels TikTok shows between them, and system notices in the thread (such as a message request being accepted) are marked as notices rather than passed off as messages. Opening a thread marks it as read, which is what the site does too. Pairs with the inbox script, which lists the threads.
+Automatically read a TikTok direct message conversation on tiktok.com. Read the messages of one TikTok direct message thread, oldest first.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_conversation`
-- Updated: 2026-10-22 (v4)
+- Updated: 2026-12-01 (v4)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the other person's @username or the conversation id from the inbox script. You get each message with the time labels that TikTok shows, and notices in the thread are marked as notices. Opening the thread marks it as read, as the site does. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -55,7 +59,7 @@ It returns hasMore, messages, nickname, username, account_used, participants, co
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -67,6 +71,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_conversation, o
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_conversation

@@ -1,11 +1,15 @@
 # Get TikTok music info
 
-Automatically get TikTok music info on tiktok.com. Get a TikTok sound's metadata by music id: title, author, duration, video count, original/commercial flags, cover and play URL. Complements get_music_videos (which lists the videos using the sound).
+Automatically get TikTok music info on tiktok.com. Get the details of a TikTok sound: title, author, duration and how many videos use it.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_music_info`
-- Updated: 2026-11-09 (v5)
+- Updated: 2026-12-01 (v5)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the music id. You also get whether the sound is original or commercial, its cover and a link to play it. To list the videos that use the sound, use the get_music_videos script. No account is needed.
 
 ## Run it
 
@@ -69,6 +73,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_music_info, or 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_music_info

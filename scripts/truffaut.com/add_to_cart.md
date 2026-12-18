@@ -1,11 +1,15 @@
 # Add Truffaut product to cart
 
-Automatically add Truffaut product to cart on truffaut.com. Add a product of the Truffaut French store (truffaut.com) to the shopping cart of this browser, from its product id or product page link, with a quantity from 1 to 10, as the product page's add to cart buttons do. Without an offer id it adds the first offer the page puts forward; pass an offer id from Get Truffaut product offers to buy from another marketplace seller. Returns the cart as the site holds it afterwards, in the shape List Truffaut cart items gives, plus the product id, offer id, name and units added. Works as a guest, with no account: lines already in the cart stay. A product the site does not know, an offer that is not on the product page, and an add the site refuses fail with an error that says so. Nothing is paid or ordered.
+Automatically add Truffaut product to cart on truffaut.com. Add a Truffaut product to the cart of this browser, from Truffaut or a marketplace seller, and get the cart afterwards.
 
 - Site: truffaut.com
 - Address: `reduck/truffaut.com/add_to_cart`
-- Updated: 2026-11-27 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the product id or link and a quantity from 1 to 10. Without an offer id it adds the first offer the page shows; pass an offer id from the Get Truffaut product offers script to buy from another seller. It adds the item as you, and lines already in the cart stay. Nothing is paid or ordered. No account is needed.
 
 ## Run it
 

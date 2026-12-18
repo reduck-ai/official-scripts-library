@@ -1,11 +1,15 @@
 # Get Trovaprezzi price history
 
-Automatically get Trovaprezzi price history on trovaprezzi.it. Get the price history Trovaprezzi.it shows for one product, by the link of its product page (from Search Trovaprezzi products). Returns the product title and category, the lowest price on the page now and the number of offers, and the lowest price of each day of the last 6 months in euros, oldest first, which is the only period the site shows. The statistics give the figures of the chart's detail view: average price of the 6 months, highest and lowest price, and yesterday's price, each null when the site does not show it. Trovaprezzi leaves the prices of some shops out of its history when they ask it to. A link that is not a Trovaprezzi product page fails with a message that says so.
+Automatically get Trovaprezzi price history on trovaprezzi.it. Get the daily lowest price of a product on Trovaprezzi.it for the last 6 months, in euros.
 
 - Site: trovaprezzi.it
 - Address: `reduck/trovaprezzi.it/get_price_history`
-- Updated: 2026-11-24 (v1)
+- Updated: 2026-12-01 (v1)
 - Author: Reduck AI (reduck)
+
+## About
+
+Give it the link of the product page, from the Trovaprezzi search script. You get the lowest price now, the number of offers, the price of each day, and the average, highest and lowest price of the period. The site shows only 6 months, and some shops are not in its history. No account is needed.
 
 ## Run it
 

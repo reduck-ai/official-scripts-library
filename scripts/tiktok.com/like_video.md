@@ -1,11 +1,15 @@
 # Like a TikTok video
 
-Automatically like a TikTok video on tiktok.com. Like a TikTok video (as the logged-in account) by URL or id. Safe to repeat: it does nothing if you already liked it.
+Automatically like a TikTok video on tiktok.com. Like a TikTok video from its link or id.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/like_video`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+It likes the video as you. It is safe to run again: if you already liked the video, it does nothing. It needs a browser signed in to TikTok.
 
 ## Run it
 
@@ -49,7 +53,7 @@ It returns liked, changed, videoId.
 
 ### Do I need to be logged in to tiktok.com?
 
-Yes. It acts as you on tiktok.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the tiktok.com cookies saved by the Reduck extension.
+Yes. It acts as you on tiktok.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for tiktok.com.
 
 ### Does it change anything on tiktok.com, or only read data?
 
@@ -61,6 +65,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/like_video, or run 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/like_video

@@ -1,11 +1,15 @@
 # Get TikTok search suggestions
 
-Automatically get TikTok search suggestions on tiktok.com. Get the search suggestions TikTok shows as you type a query, in TikTok's order. Suggestions that start with # are hashtags (marked isHashtag). TikTok web has no hashtag results page, so this is the way to find hashtags from a keyword. An empty list means TikTok has no suggestion for the query.
+Automatically get TikTok search suggestions on tiktok.com. Get the search suggestions TikTok shows for a query, with hashtags marked.
 
 - Site: tiktok.com
 - Address: `reduck/tiktok.com/get_search_suggestions`
-- Updated: 2026-11-04 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find hashtags and popular searches from a keyword. TikTok web has no hashtag results page, so this is a way to find hashtags. The suggestions come in TikTok's order. An empty list means TikTok has no suggestion. No account is needed.
 
 ## Run it
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/tiktok.com/get_search_suggesti
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/tiktok.com/get_search_suggestions

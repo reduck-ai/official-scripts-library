@@ -4,7 +4,7 @@ Automatically list Best Buy deals on bestbuy.com. List the products Best Buy (US
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/list_deals`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-17 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

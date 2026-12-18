@@ -1,11 +1,15 @@
 # List Uber Eats orders
 
-Automatically list Uber Eats orders on ubereats.com. List past Uber Eats orders with their detail. Returns total and orders (date, restaurant, items, total, itemCount, orderId, hasInvoice, pdfUrl); pdfUrl is only present for orders that have a receipt (hasInvoice true).
+Automatically list Uber Eats orders on ubereats.com. Get your past Uber Eats orders: date, restaurant, items, total and a receipt link.
 
 - Site: ubereats.com
 - Address: `reduck/ubereats.com/list_orders`
-- Updated: 2026-11-02 (v6)
+- Updated: 2026-12-01 (v6)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to track what you spend on food delivery or to collect receipts. Each order has its date, restaurant, items and total. A receipt link is given only for orders that have a receipt. It needs a browser signed in to Uber Eats.
 
 ## Run it
 
@@ -48,7 +52,7 @@ It returns total, orders.
 
 ### Do I need to be logged in to ubereats.com?
 
-Yes. It acts as you on ubereats.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the ubereats.com cookies saved by the Reduck extension.
+Yes. It acts as you on ubereats.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for ubereats.com.
 
 ### Does it change anything on ubereats.com, or only read data?
 
@@ -60,6 +64,6 @@ Ask an AI agent connected to Reduck to run reduck/ubereats.com/list_orders, or r
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/ubereats.com/list_orders

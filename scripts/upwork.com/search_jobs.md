@@ -1,11 +1,15 @@
 # Search Upwork Jobs
 
-Automatically search Upwork Jobs on upwork.com. Search Upwork's public job board by free-text query, one results page at a time (10 jobs per page; pass page for the next ones; sort by relevance or recency). Returns structured job cards (title, description, budget, skills, experience level, posting date) and the total match count. Upwork's other filters are not applied. A query with no match returns an empty list. Client details stay empty for visitors who are not signed in. When Upwork shows its login wall instead of results, the run fails with an error that says so.
+Automatically search Upwork Jobs on upwork.com. Search the public Upwork job board by keyword and get 10 jobs per page with budget, skills and level.
 
 - Site: upwork.com
 - Address: `reduck/upwork.com/search_jobs`
-- Updated: 2026-10-22 (v9)
+- Updated: 2026-11-30 (v9)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it to find freelance work that fits your skills. You can sort by relevance or by date. Other Upwork filters are not applied, and client details stay empty when you are not signed in. If Upwork shows its login wall, the run fails and says so. No account is needed.
 
 ## Run it
 
@@ -64,6 +68,6 @@ Ask an AI agent connected to Reduck to run reduck/upwork.com/search_jobs, or run
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/upwork.com/search_jobs

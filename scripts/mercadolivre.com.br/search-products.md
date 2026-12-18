@@ -4,7 +4,7 @@ Automatically search Mercado Livre products on mercadolivre.com.br. Search Merca
 
 - Site: mercadolivre.com.br
 - Address: `reduck/mercadolivre.com.br/search-products`
-- Updated: 2026-12-15 (v2)
+- Updated: 2026-12-17 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it

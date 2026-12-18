@@ -4,7 +4,7 @@ Automatically search Sweetwater products on sweetwater.com. Search Sweetwater (s
 
 - Site: sweetwater.com
 - Address: `reduck/sweetwater.com/search-products`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-17 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

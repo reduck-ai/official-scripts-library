@@ -4,7 +4,7 @@ Automatically search Etsy products on etsy.com. Search Etsy listings by keyword 
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/search-products`
-- Updated: 2026-12-14 (v8)
+- Updated: 2026-12-17 (v12)
 - Author: Reduck AI (reduck)
 
 ## About

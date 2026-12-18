@@ -1,11 +1,15 @@
 # Trello login
 
-Log into Trello via Google SSO (through Atlassian identity). Drives the sign-in flow and lands on your boards.
+Sign in to Trello with your Google account and open your boards.
 
 - Site: trello.com
 - Address: `reduck/trello.com/login_with_google`
-- Updated: 2026-10-22 (v7)
+- Updated: 2026-12-01 (v7)
 - Author: Reduck AI (reduck)
+
+## About
+
+Use it before other Trello scripts when the browser is signed out. It goes through the Google sign-in, by way of Atlassian, and stops on your boards. It needs a browser signed in to a Google account that has access to Trello.
 
 ## Run it
 
@@ -42,7 +46,7 @@ It returns url, account, loggedIn, already_signed_in.
 
 ### Do I need to be logged in to trello.com?
 
-Yes. It acts as you on trello.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the trello.com cookies saved by the Reduck extension.
+Yes. It acts as you on trello.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for trello.com.
 
 ### Does it change anything on trello.com, or only read data?
 
@@ -54,6 +58,6 @@ Ask an AI agent connected to Reduck to run reduck/trello.com/login_with_google, 
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 Source: https://reduck.ai/explore/scripts/reduck/trello.com/login_with_google

@@ -4,7 +4,7 @@ Automatically list Leroy Merlin deals on leroymerlin.fr. List the products of a 
 
 - Site: leroymerlin.fr
 - Address: `reduck/leroymerlin.fr/list_deals`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-17 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

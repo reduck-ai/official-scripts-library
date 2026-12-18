@@ -1,0 +1,83 @@
+# Search Boozt products
+
+Automatically search Boozt products on boozt.com. Search Boozt (Swiss store, prices in CHF) by free text, with the site's filters (department, brand, category, colour, material, activity, price range) and sort (popular, price low to high, price high to low). Returns one page of 60 results: each product's id, URL, name, brand, price and struck-through price as the card shows them, the deal line ("CHF 95.40 mit 40% Deal"), badges, pictures, colour, sizes and stock flag, plus the total, the page count and the filters the page offers with their ids. Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. Boozt can answer a query it does not know with other popular products instead of an empty page. When Boozt refuses this browser, the run fails with cause "blocked": run it again on another browser.
+
+- Site: boozt.com
+- Address: `reduck/boozt.com/search-products`
+- Updated: 2026-12-17 (v1)
+- Author: Reduck AI (reduck)
+
+## Run it
+
+Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/boozt.com/search-products`, or run it from a terminal:
+
+```bash
+npx @reduck-ai/cli@latest run --script reduck/boozt.com/search-products
+```
+
+## Input
+
+- `query` (string, required): Free-text search query.
+- `page` (integer, optional): Result page, 60 results a page. page_count says how many there are.
+- `sort` (string, optional): popular (Beliebt, the default), price_asc (Preis niedrig-hoch), price_desc (Preis hoch-niedrig).
+- `brands` (array, optional): Brand ids from filters (key brands).
+- `colors` (array, optional): Colour ids from filters (key colors).
+- `materials` (array, optional): Material ids from filters (key materials).
+- `price_max` (number, optional): Maximum price in CHF.
+- `price_min` (number, optional): Minimum price in CHF.
+- `activities` (array, optional): Activity ids from filters (key activities).
+- `categories` (array, optional): Category ids from filters (key categories).
+- `department` (string, optional): Department id from filters (key departments): 1 Damen, 2 Herren, and so on. Default: all.
+
+## Output
+
+- `url` (string, required)
+- `page` (integer, required)
+- `items` (array, required)
+- `query` (string, required)
+- `total` (integer | null, required)
+- `filters` (array, required)
+- `currency` (string, required)
+- `page_count` (integer | null, required)
+- `sort` (string | null, optional): The sort the page applied, in its words.
+- `has_next_page` (boolean, optional)
+
+## FAQ
+
+### What does "Search Boozt products" do?
+
+Search Boozt (Swiss store, prices in CHF) by free text, with the site's filters (department, brand, category, colour, material, activity, price range) and sort (popular, price low to high, price high to low). Returns one page of 60 results: each product's id, URL, name, brand, price and struck-through price as the card shows them, the deal line ("CHF 95.40 mit 40% Deal"), badges, pictures, colour, sizes and stock flag, plus the total, the page count and the filters the page offers with their ids. Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. Boozt can answer a query it does not know with other popular products instead of an empty page. When Boozt refuses this browser, the run fails with cause "blocked": run it again on another browser.
+
+### How do I automatically search Boozt products on boozt.com?
+
+Ask an AI agent connected to Reduck to run reduck/boozt.com/search-products, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/boozt.com/search-products
+
+### Is there a boozt.com API to search Boozt products?
+
+You do not need one. "Search Boozt products" drives the real boozt.com pages in a browser, so it works whether or not boozt.com offers an API for this.
+
+### What information do I need to provide?
+
+Required: query. Optional: page, sort, brands, colors, materials, price_max, price_min, activities, categories, department.
+
+### What does it return?
+
+It returns url, page, sort, items, query, total, filters, currency, page_count, has_next_page.
+
+### Do I need to be logged in to boozt.com?
+
+No. It only uses pages of boozt.com that are reachable without signing in.
+
+### Does it change anything on boozt.com, or only read data?
+
+It only reads. It looks things up on boozt.com and changes nothing there.
+
+### How do I run it?
+
+Ask an AI agent connected to Reduck to run reduck/boozt.com/search-products, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/boozt.com/search-products
+
+### Who maintains it?
+
+It is one of Reduck's official scripts.
+
+Source: https://reduck.ai/explore/scripts/reduck/boozt.com/search-products

@@ -4,7 +4,7 @@ Automatically get E.Leclerc product on e.leclerc. Get the details of one E.Lecle
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/get-product`
-- Updated: 2026-12-17 (v5)
+- Updated: 2026-12-18 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,10 +29,16 @@ npx @reduck-ai/cli@latest run --script reduck/e.leclerc/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `price` (number | null, required)
+- `images` (array, required)
+- `rating` (number | null, required): The product's average rating out of 5, unrounded (the page rounds it to one decimal). Null when nobody rated it.
 - `currency` (string, required)
+- `delivery` (string | null, required): The line of that delivery option, in the page's words, with its price and dates ("Livraison standard OFFERTE - Prévue le 23/12/26"). Null when the page lists none, as for a product sold in stores only.
+- `condition` (string | null, required): The condition of the offer of price ("Neuf"). Null when the page sells no offer online, as for a product sold in stores only.
+- `availability` (string | null, required): The stock line of the buy box, in the page's words ("En stock", "Disponible en magasin"). Null when it shows none.
+- `review_count` (integer | null, required): The number of reviews shown beside the rating. Null when there is none.
+- `shipping_price` (number | null, required): The price of the first delivery option the page lists for the offer of price, pickup in an E.Leclerc store left out; 0 when it is free. The page writes it "à partir de" (from) for E.Leclerc's own offers. Null when the page lists no delivery option.
 - `brand` (string | null, optional)
 - `specs` (object, optional): Labelled product facts, e.g. Marque, Nombre de pièces
-- `images` (array, optional)
 - `seller` (string | null, optional)
 - `category` (string | null, optional)
 - `in_stock` (boolean, optional)
@@ -46,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/e.leclerc/get-product
 
 ### What does "Get E.Leclerc product" do?
 
-Read one e.leclerc product by its link or barcode number.
+Read one e.leclerc product by its link or barcode number: price, struck price, seller, stock line, condition, rating and review count, the first delivery option with its price and dates, pictures, specs and description. A product sold in stores only has no seller, condition or delivery. When e.leclerc refuses this browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically get E.Leclerc product on e.leclerc?
 
@@ -62,7 +68,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, specs, images, seller, category, currency, in_stock, offer_id, image_urls, list_price, description, offers_count.
+It returns id, url, name, brand, price, specs, images, rating, seller, category, currency, delivery, in_stock, offer_id, condition, image_urls, list_price, description, availability, offers_count, review_count, shipping_price.
 
 ### Do I need to be logged in to e.leclerc?
 

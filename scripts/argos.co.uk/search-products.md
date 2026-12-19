@@ -4,7 +4,7 @@ Automatically search Argos products on argos.co.uk. Search Argos by keywords and
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-18 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/search-products
 
 ### What does "Search Argos products" do?
 
-Search Argos (argos.co.uk) by free-text query, with the site's sort orders and the filters it offers for the search (category, brand, price range, customer rating and the product's own attributes). Returns one page of up to 60 products: product number, name, link, brand, price and earlier price in pounds sterling, offer text, rating, review count, image, delivery cost, delivery and store reservation flags, clearance and variant flags, plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. Argos sends some queries to a curated list page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters. Argos can also apply a category to a search by itself. When nothing matches, items is empty.
+Search Argos (argos.co.uk) by free-text query, with the site's sort orders and the filters it offers for the search (category, brand, price range, customer rating and the product's own attributes). Returns one page of up to 60 products: product number, name, link, brand, price and earlier price in pounds sterling, offer text, rating, review count, image, the collection and delivery line of its card with the delivery cost, delivery and store reservation flags, clearance and variant flags, plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. Stock and delivery dates need a postcode, so they are not given. Argos sends some queries to a curated list page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters. Argos can also apply a category to a search by itself. When nothing matches, items is empty.
 
 ### How do I automatically search Argos products on argos.co.uk?
 

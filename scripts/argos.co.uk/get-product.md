@@ -4,7 +4,7 @@ Automatically get Argos product on argos.co.uk. Get one Argos product with its p
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-18 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,13 +28,18 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `price` (number | null, required): Price in pounds sterling (GBP), VAT included.
+- `images` (array, required)
+- `rating` (number | null, required): Average rating out of 5. Null when nobody rated the product.
 - `currency` (string, required): The currency of price, as a code: GBP.
+- `delivery` (string | null, required): Null: the product page shows no delivery line without a postcode.
+- `condition` (null, required): Always null: an Argos product page states no condition.
 - `requested` (string, required)
 - `product_id` (string, required)
+- `availability` (string | null, required): Null: without a postcode the product page shows no stock and no delivery or collection line (it asks for a postcode). out_of_stock, deliverable and collectable give what the site's data says.
+- `review_count` (integer | null, required)
+- `shipping_price` (number | null, required): Null: the product page shows no delivery price without a postcode. delivery_cost gives the cost in the site's data; Search Argos products gives the delivery line of the product's card.
 - `ean` (string | null, optional): EAN barcode.
 - `brand` (string | null, optional)
-- `images` (array, optional)
-- `rating` (number | null, optional): Average rating out of 5. Null when nobody rated the product.
 - `seller` (string | null, optional): Argos, or the partner seller's name.
 - `variants` (array, optional): Every version of the product (color, size), this one included, each with its own product number. Empty when there is one version.
 - `image_url` (string | null, optional)
@@ -45,7 +50,6 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/get-product
 - `deliverable` (boolean | null, optional): Argos can deliver it.
 - `description` (string | null, optional): Description and specifications as plain text, list items starting with "- ".
 - `out_of_stock` (boolean | null, optional): True when Argos shows it out of stock everywhere.
-- `review_count` (integer | null, optional)
 - `delivery_cost` (number | null, optional): Delivery cost in pounds.
 - `free_delivery` (boolean | null, optional)
 
@@ -69,7 +73,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, images, rating, seller, currency, variants, image_url, requested, breadcrumb, list_price, offer_text, product_id, collectable, deliverable, description, out_of_stock, review_count, delivery_cost, free_delivery.
+It returns ean, url, name, brand, price, images, rating, seller, currency, delivery, variants, condition, image_url, requested, breadcrumb, list_price, offer_text, product_id, collectable, deliverable, description, availability, out_of_stock, review_count, delivery_cost, free_delivery, shipping_price.
 
 ### Do I need to be logged in to argos.co.uk?
 

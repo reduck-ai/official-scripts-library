@@ -4,7 +4,7 @@ Automatically get Carrefour product on carrefour.fr. Get the full details of one
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/get-product`
-- Updated: 2026-12-07 (v6)
+- Updated: 2026-12-18 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,11 +34,13 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.fr/get-product
 - `rating` (number | null, required): The product's average rating out of 5, not the seller's. Null when nobody rated it.
 - `seller` (string, required)
 - `currency` (string, required): The currency of price, as a code: EUR.
+- `delivery` (string | null, required): The delivery line of the offer, as the buy box writes it: "Disponible en livraison" for Carrefour's home delivery, or a partner seller's line with its cost and delay ("Livraison 59.99€ sous 2 à 7 jours ouvrés"). Null for a store pickup or grocery offer, and when postal_code made the product another offer than the one the page selects.
 - `available` (boolean, required): Whether the offer can be bought in its fulfillment mode, and only in that mode. Without postal_code, a store_pickup offer is the virtual store's (store.is_virtual): true does not mean that a real store has it. With postal_code, store_pickup is kept only when a store of pickup_stores has the product in stock; otherwise the offer is the next available option of the buy box (Livraison, then Vendeurs partenaires), or store_pickup with false when there is none.
 - `condition` (string | null, required): Always null: the page shows no condition.
 - `fulfillment` (string | null, required): How the buyer gets the offer: store_pickup (pickup in a store), home_delivery (Carrefour delivers), marketplace_delivery (a partner seller delivers), or drive_or_delivery (a grocery item of the store, for its Drive or its delivery). Without postal_code, the option the buy box selects first for a visitor with no store. Null when the product has no offer.
 - `availability` (string | null, required): What the buy box of the product page says about getting the offer it selects for a visitor with no store, copied: the line under the option buttons ("Dès aujourd'hui selon votre magasin", "Disponible en livraison"), else a partner seller's delivery line ("Livraison 59.99€ sous 2 à 7 jours ouvrés"). Null when the page shows neither, as on a grocery page, and when postal_code made the product another offer than that one.
 - `review_count` (integer | null, required): The number of ratings beside the product's stars. Null when nobody rated it.
+- `shipping_price` (number | null, required): What delivery adds to price, in euros, as a partner seller's delivery line gives it; 0 when the line says that it is free ("Livraison offerte"). Null when delivery is null, and for Carrefour's home delivery, whose fee depends on the cart: delivery_terms gives its fees.
 - `purchase_options` (array, required): The option buttons of the buy box ("Options d'achat et de livraison") as a visitor with no store sees them, in page order, whatever postal_code is. A non-food page has "Retrait magasin" and "Livraison", and "Vendeurs partenaires" when partner sellers sell it. A grocery page has one "Drive ou Livraison" block. Empty when the page shows only partner sellers.
 - `fulfillment_label` (string | null, required): The page's label for fulfillment: "Retrait magasin", "Livraison", "Vendeurs partenaires" or "Drive ou Livraison".
 - `brand` (string | null, optional)
@@ -75,7 +77,7 @@ Required: product. Optional: postal_code.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, store, images, rating, seller, category, currency, offer_id, available, condition, list_price, description, fulfillment, availability, max_quantity, other_offers, review_count, pickup_stores, delivery_terms, promotion_labels, purchase_options, unit_price_label, fulfillment_label, best_other_offer_price.
+It returns id, url, name, brand, price, store, images, rating, seller, category, currency, delivery, offer_id, available, condition, list_price, description, fulfillment, availability, max_quantity, other_offers, review_count, pickup_stores, delivery_terms, shipping_price, promotion_labels, purchase_options, unit_price_label, fulfillment_label, best_other_offer_price.
 
 ### Do I need to be logged in to carrefour.fr?
 

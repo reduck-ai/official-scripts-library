@@ -4,7 +4,7 @@ Automatically list Conforama deals on conforama.fr. List the products on Confora
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/list_deals`
-- Updated: 2026-12-17 (v2)
+- Updated: 2026-12-18 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

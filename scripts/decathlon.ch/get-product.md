@@ -4,7 +4,7 @@ Automatically get Decathlon Switzerland product on decathlon.ch. Get the details
 
 - Site: decathlon.ch
 - Address: `reduck/decathlon.ch/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-18 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,11 +30,16 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.ch/get-product
 - `price` (number | null, required): The price the page shows first, in Swiss francs: that of the first size of the color the link opens (the price of each size is in variants). Null when no size has a price.
 - `images` (array, required): Every picture of the color the link opens, main one first.
 - `currency` (string | null, required): The currency of price, as a code: CHF. Null when price is null.
+- `delivery` (string | null, required): The home delivery line, as written (Livraison à domicile: Livraison le sam. 19 déc.). Null when the page shows none.
 - `variants` (array, required): The sizes of the color the link opens, in the page's order.
+- `condition` (string | null, required): Decathlon's code for the condition of the offer of price when it is not new (for example SECOND_HAND_LIKE_NEW). Null for a new product, as the page then shows none.
+- `availability` (string | null, required): The first delivery or pickup line of an option the shopper can get, mode and status as written (Livraison à domicile: Livraison le sam. 19 déc.), else the first line shown. Null when the page shows none.
+- `shipping_price` (number | null, required): Always null: the page shows no delivery price before a postal code is given.
 - `brand` (string | null, optional)
 - `color` (string | null, optional): The color the link opens.
 - `rating` (number | null, optional)
 - `model_id` (string | null, optional)
+- `fulfilment` (array, optional): Every line of the page's Comment l'obtenir block, in its order.
 - `description` (string | null, optional)
 - `other_colors` (array, optional)
 - `review_count` (integer | null, optional)
@@ -60,7 +65,7 @@ Required: url.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, images, rating, currency, model_id, variants, description, other_colors, review_count, item_group_id.
+It returns url, name, brand, color, price, images, rating, currency, delivery, model_id, variants, condition, fulfilment, description, availability, other_colors, review_count, item_group_id, shipping_price.
 
 ### Do I need to be logged in to decathlon.ch?
 

@@ -4,7 +4,7 @@ Automatically list B&H deals on bhphotovideo.com. List the products of B&H Photo
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/list_deals`
-- Updated: 2026-12-12 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

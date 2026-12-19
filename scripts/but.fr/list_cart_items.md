@@ -4,7 +4,7 @@ Automatically list BUT.fr cart items on but.fr. See what is in your BUT.fr cart,
 
 - Site: but.fr
 - Address: `reduck/but.fr/list_cart_items`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

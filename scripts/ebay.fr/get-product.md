@@ -1,10 +1,10 @@
 # Get eBay.fr product
 
-Automatically get eBay.fr product on ebay.fr. Reads one ebay.fr listing from its item id or link, as search-products returns them. It returns the title, the price in euros, the struck-through price and the coupon price, Buy It Now, best offer and auction details, the condition as eBay writes it with its definition, the seller (name, private or professional, feedback, detailed ratings, legal information), the item specifics with brand, MPN and EAN, the stock or delivery line as availability, the shipping price and delivery line to France, import charges, returns, the variations with the price of each variant, eBay's status message (for example when the listing ended), the rating with its review count, and every picture. When the seller lists in another currency, price is eBay's approximate euro amount, priceApproximate is true, and sellerPrice gives the seller's own price and currency. An id with no listing fails with an error that says so. Texts are in French. Run it on a cloud browser with country FR, or on a paired device.
+Automatically get eBay.fr product on ebay.fr. Reads one ebay.fr listing from its item id or link, as search-products returns them. It returns the title, the price in euros, the struck-through price and the coupon price, Buy It Now, best offer and auction details, the condition as eBay writes it with its definition, the seller (name, private or professional, feedback, detailed ratings, legal information), the item specifics with brand, MPN and EAN, the stock or delivery line as availability, the shipping price and delivery line to France, import charges, returns, the variations with the price of each variant, eBay's status message (for example when the listing ended), the rating with its review count, and every picture. When the seller lists in another currency, price is eBay's approximate euro amount, priceApproximate is true, and sellerPrice gives the seller's own price and currency. An id with no listing fails with an error that says so. Texts are in French.
 
 - Site: ebay.fr
 - Address: `reduck/ebay.fr/get-product`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -69,7 +69,7 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.fr/get-product
 
 ### What does "Get eBay.fr product" do?
 
-Reads one ebay.fr listing from its item id or link, as search-products returns them. It returns the title, the price in euros, the struck-through price and the coupon price, Buy It Now, best offer and auction details, the condition as eBay writes it with its definition, the seller (name, private or professional, feedback, detailed ratings, legal information), the item specifics with brand, MPN and EAN, the stock or delivery line as availability, the shipping price and delivery line to France, import charges, returns, the variations with the price of each variant, eBay's status message (for example when the listing ended), the rating with its review count, and every picture. When the seller lists in another currency, price is eBay's approximate euro amount, priceApproximate is true, and sellerPrice gives the seller's own price and currency. An id with no listing fails with an error that says so. Texts are in French. Run it on a cloud browser with country FR, or on a paired device.
+Reads one ebay.fr listing from its item id or link, as search-products returns them. It returns the title, the price in euros, the struck-through price and the coupon price, Buy It Now, best offer and auction details, the condition as eBay writes it with its definition, the seller (name, private or professional, feedback, detailed ratings, legal information), the item specifics with brand, MPN and EAN, the stock or delivery line as availability, the shipping price and delivery line to France, import charges, returns, the variations with the price of each variant, eBay's status message (for example when the listing ended), the rating with its review count, and every picture. When the seller lists in another currency, price is eBay's approximate euro amount, priceApproximate is true, and sellerPrice gives the seller's own price and currency. An id with no listing fails with an error that says so. Texts are in French.
 
 ### How do I automatically get eBay.fr product on ebay.fr?
 

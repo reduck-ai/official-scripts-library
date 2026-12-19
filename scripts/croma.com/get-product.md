@@ -4,7 +4,7 @@ Automatically get Croma product on croma.com. Get one Croma product from its cod
 
 - Site: croma.com
 - Address: `reduck/croma.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-18 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,10 +34,14 @@ npx @reduck-ai/cli@latest run --script reduck/croma.com/get-product
 - `model` (string | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional)
+- `delivery` (string | null, optional): The first delivery option of the page's delivery card, label and date in its words ("Standard home delivery - Will be delivered by tomorrow").
 - `in_stock` (boolean | null, optional)
+- `condition` (string | null, optional): Null: Croma's product page states no condition (it sells new items).
 - `categories` (array, optional)
 - `description` (string | null, optional)
+- `availability` (string | null, optional): The first line of the page's delivery options card, in its words. Null when the card shows none.
 - `review_count` (number | null, optional)
+- `shipping_price` (number | null, optional): Null: Croma's product page shows no delivery price.
 
 ## FAQ
 
@@ -59,7 +63,7 @@ Required: product.
 
 ### What does it return?
 
-It returns sku, url, name, brand, model, price, images, rating, currency, in_stock, categories, description, review_count.
+It returns sku, url, name, brand, model, price, images, rating, currency, delivery, in_stock, condition, categories, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to croma.com?
 

@@ -4,7 +4,7 @@ Automatically get AJIO product on ajio.com. Get the full details of one AJIO pro
 
 - Site: ajio.com
 - Address: `reduck/ajio.com/get-product`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-18 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,18 +35,25 @@ npx @reduck-ai/cli@latest run --script reduck/ajio.com/get-product
 - `color` (string | null, optional)
 - `colors` (array, optional)
 - `images` (array, optional)
+- `rating` (number | null, optional): Average stars out of 5. Null when no one rated it.
 - `details` (array, optional)
 - `category` (string | null, optional)
+- `delivery` (string | null, optional): Null: the page shows a delivery date only once a pincode is set.
 - `discount` (string | null, optional)
 - `in_stock` (boolean, optional)
+- `condition` (string | null, optional): Null: AJIO states no condition.
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
+- `availability` (string | null, optional): Null: the page shows no stock or delivery line until a size and a pincode are chosen; sizes gives the stock of each size.
+- `review_count` (integer | null, optional): The count of ratings beside the rating, as a number (4.1K is 4100). Null when none.
+- `shipping_price` (number | null, optional): Null: AJIO's delivery fee depends on the basket total.
+- `review_count_text` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get AJIO product" do?
 
-Get one AJIO (ajio.com, India) product by its code (e.g. 704004700_navy, as Search AJIO products gives it) or its product link: name, brand, link, price and price before discount in Indian rupees, discount, colour, category, description, details (fabric, fit…), images, the other colours of the product with their codes, and every size with its SKU, price, stock level and whether it is in stock. An unknown product fails with an error that says so.
+Get one AJIO (ajio.com, India) product by its code (e.g. 704004700_navy, as Search AJIO products gives it) or its product link: name, brand, link, price and price before discount in Indian rupees, discount, colour, category, description, details (fabric, fit…), images, rating and rating count, the other colours of the product with their codes, and every size with its SKU, price, stock level and whether it is in stock. AJIO shows a delivery date and fee only once a pincode is set, and states no condition: availability, delivery, shipping price and condition are null. An unknown product fails with an error that says so. When AJIO refuses this browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically get AJIO product on ajio.com?
 
@@ -62,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, code, name, brand, color, price, sizes, colors, images, details, category, currency, discount, in_stock, list_price, description.
+It returns url, code, name, brand, color, price, sizes, colors, images, rating, details, category, currency, delivery, discount, in_stock, condition, list_price, description, availability, review_count, shipping_price, review_count_text.
 
 ### Do I need to be logged in to ajio.com?
 

@@ -1,10 +1,10 @@
 # Search Boots products
 
-Automatically search Boots products on boots.com. Search Boots (boots.com, UK) by free-text query, with Boots' own filters (brand, category, rating, promotions and the product attributes its left column offers, as group:value) and sort order. Returns the first page of results as Boots loads it (about 46 to 48 products), the total count Boots states, the filters available for this search with their counts, and for each product its URL, name, brand, price in GBP, the struck-through price and its label ("Was" or "Worth"), the saving, the unit price, rating and review count, picture, the promotion texts of the card and whether it is in stock. A search with no match returns an empty list. Boots refuses many browsers outside the UK: run it on a cloud browser in the UK (browser: "cloud", country: "GB").
+Automatically search Boots products on boots.com. Search Boots (boots.com, UK) by free-text query, with Boots' own filters (brand, category, rating, promotions and the product attributes its left column offers, as group:value) and sort order. Returns the first page of results (up to 48 products), the total count Boots states, the filters available for this search with their counts, and for each product its URL, name, brand, price in GBP, the struck-through price and its label ("Was" or "Worth"), the saving, the unit price, rating and review count, picture, the promotion texts of the card and whether it is in stock. A search with no match returns an empty list. Boots serves UK shoppers and refuses many visitors from elsewhere.
 
 - Site: boots.com
 - Address: `reduck/boots.com/search-products`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/boots.com/search-products
 
 ### What does "Search Boots products" do?
 
-Search Boots (boots.com, UK) by free-text query, with Boots' own filters (brand, category, rating, promotions and the product attributes its left column offers, as group:value) and sort order. Returns the first page of results as Boots loads it (about 46 to 48 products), the total count Boots states, the filters available for this search with their counts, and for each product its URL, name, brand, price in GBP, the struck-through price and its label ("Was" or "Worth"), the saving, the unit price, rating and review count, picture, the promotion texts of the card and whether it is in stock. A search with no match returns an empty list. Boots refuses many browsers outside the UK: run it on a cloud browser in the UK (browser: "cloud", country: "GB").
+Search Boots (boots.com, UK) by free-text query, with Boots' own filters (brand, category, rating, promotions and the product attributes its left column offers, as group:value) and sort order. Returns the first page of results (up to 48 products), the total count Boots states, the filters available for this search with their counts, and for each product its URL, name, brand, price in GBP, the struck-through price and its label ("Was" or "Worth"), the saving, the unit price, rating and review count, picture, the promotion texts of the card and whether it is in stock. A search with no match returns an empty list. Boots serves UK shoppers and refuses many visitors from elsewhere.
 
 ### How do I automatically search Boots products on boots.com?
 

@@ -4,7 +4,7 @@ Automatically search BUT.fr products on but.fr. Search BUT.fr for furniture, mat
 
 - Site: but.fr
 - Address: `reduck/but.fr/search-products`
-- Updated: 2026-12-05 (v6)
+- Updated: 2026-12-18 (v10)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,0 +1,83 @@
+# Get AJ Madison product
+
+Automatically get AJ Madison product on ajmadison.com. Read one product of ajmadison.com (US appliance store) from its URL or its model number (sku, as search-products returns it). Returns its name, brand, description, price and the MSRP struck through beside it in US dollars, its pictures, the stock badge, the delivery estimate and the free delivery banner, its rating and review count, its color and the other colors of the same model with their price and stock, and its UPC. When AJ Madison refuses this browser, the run fails with cause "blocked": run it again on another browser.
+
+- Site: ajmadison.com
+- Address: `reduck/ajmadison.com/get-product`
+- Updated: 2026-12-18 (v2)
+- Author: Reduck AI (reduck)
+
+## Run it
+
+Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/ajmadison.com/get-product`, or run it from a terminal:
+
+```bash
+npx @reduck-ai/cli@latest run --script reduck/ajmadison.com/get-product
+```
+
+## Input
+
+- `sku` (string, optional): The model number, e.g. SHP78CM5N. Used when url is not given.
+- `url` (string, optional): The product page URL, e.g. https://www.ajmadison.com/cgi-bin/ajmadison/SHP78CM5N.html
+
+## Output
+
+- `sku` (string, required)
+- `url` (string, required)
+- `name` (string, required)
+- `price` (number | null, required)
+- `images` (array, required)
+- `rating` (number | null, required)
+- `currency` (string | null, required)
+- `delivery` (string | null, required): The delivery estimate, e.g. "Get it as soon as Mon, December 28th".
+- `condition` (string | null, required)
+- `availability` (string | null, required): The stock badge, e.g. "In stock", else the delivery estimate.
+- `review_count` (integer | null, required)
+- `shipping_price` (number | null, required): 0 when the page says free delivery is available, else null.
+- `upc` (string | null, optional)
+- `brand` (string | null, optional)
+- `color` (string | null, optional)
+- `variants` (array, optional)
+- `list_price` (number | null, optional): The struck-through MSRP beside the price. Null when the page shows none.
+- `description` (string | null, optional)
+- `delivery_banner` (string | null, optional): e.g. "FREE Delivery Available".
+
+## FAQ
+
+### What does "Get AJ Madison product" do?
+
+Read one product of ajmadison.com (US appliance store) from its URL or its model number (sku, as search-products returns it). Returns its name, brand, description, price and the MSRP struck through beside it in US dollars, its pictures, the stock badge, the delivery estimate and the free delivery banner, its rating and review count, its color and the other colors of the same model with their price and stock, and its UPC. When AJ Madison refuses this browser, the run fails with cause "blocked": run it again on another browser.
+
+### How do I automatically get AJ Madison product on ajmadison.com?
+
+Ask an AI agent connected to Reduck to run reduck/ajmadison.com/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/ajmadison.com/get-product
+
+### Is there a ajmadison.com API to get AJ Madison product?
+
+You do not need one. "Get AJ Madison product" drives the real ajmadison.com pages in a browser, so it works whether or not ajmadison.com offers an API for this.
+
+### What information do I need to provide?
+
+Optional: sku, url.
+
+### What does it return?
+
+It returns sku, upc, url, name, brand, color, price, images, rating, currency, delivery, variants, condition, list_price, description, availability, review_count, shipping_price, delivery_banner.
+
+### Do I need to be logged in to ajmadison.com?
+
+No. It only uses pages of ajmadison.com that are reachable without signing in.
+
+### Does it change anything on ajmadison.com, or only read data?
+
+It only reads. It looks things up on ajmadison.com and changes nothing there.
+
+### How do I run it?
+
+Ask an AI agent connected to Reduck to run reduck/ajmadison.com/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/ajmadison.com/get-product
+
+### Who maintains it?
+
+It is one of Reduck's official scripts.
+
+Source: https://reduck.ai/explore/scripts/reduck/ajmadison.com/get-product

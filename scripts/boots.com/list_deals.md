@@ -1,10 +1,10 @@
 # List Boots deals
 
-Automatically list Boots deals on boots.com. List the products on a Boots (boots.com, UK) offers page, and the offers pages Boots links from its Offers hub. Without tab, reads Boots' fragrance offers; pass tab, the id of one of the returned tabs (for example "toiletries/toiletries-offers"), to read another. Returns the first page of that listing as Boots loads it (up to 48 products) with its total count, and for each product its URL, name, brand, price in GBP, the struck-through price and its label ("Was" or "Worth") with the saving when it is reduced, the promotion texts of the card (multibuys, codes), rating, review count, picture and stock. A product on the page with a promotion but no price cut has list_price null. A tab that is a campaign page with no product list is refused with an error. Boots refuses many browsers outside the UK: run it on a cloud browser with a UK address (browser: "cloud", country: "GB").
+Automatically list Boots deals on boots.com. List the products on a Boots (boots.com, UK) offers page, and the offers pages Boots links from its Offers hub. Without tab, reads Boots' fragrance offers; pass tab, the id of one of the returned tabs (for example "toiletries/toiletries-offers"), to read another. Returns the first page of that listing (up to 48 products) with its total count, and for each product its URL, name, brand, price in GBP, the struck-through price and its label ("Was" or "Worth") with the saving when it is reduced, the promotion texts of the card (multibuys, codes), rating, review count, picture and stock. A product on the page with a promotion but no price cut has list_price null. A tab that is a campaign page with no product list is refused with an error. Boots serves UK shoppers and refuses many visitors from elsewhere.
 
 - Site: boots.com
 - Address: `reduck/boots.com/list_deals`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/boots.com/list_deals
 
 ### What does "List Boots deals" do?
 
-List the products on a Boots (boots.com, UK) offers page, and the offers pages Boots links from its Offers hub. Without tab, reads Boots' fragrance offers; pass tab, the id of one of the returned tabs (for example "toiletries/toiletries-offers"), to read another. Returns the first page of that listing as Boots loads it (up to 48 products) with its total count, and for each product its URL, name, brand, price in GBP, the struck-through price and its label ("Was" or "Worth") with the saving when it is reduced, the promotion texts of the card (multibuys, codes), rating, review count, picture and stock. A product on the page with a promotion but no price cut has list_price null. A tab that is a campaign page with no product list is refused with an error. Boots refuses many browsers outside the UK: run it on a cloud browser with a UK address (browser: "cloud", country: "GB").
+List the products on a Boots (boots.com, UK) offers page, and the offers pages Boots links from its Offers hub. Without tab, reads Boots' fragrance offers; pass tab, the id of one of the returned tabs (for example "toiletries/toiletries-offers"), to read another. Returns the first page of that listing (up to 48 products) with its total count, and for each product its URL, name, brand, price in GBP, the struck-through price and its label ("Was" or "Worth") with the saving when it is reduced, the promotion texts of the card (multibuys, codes), rating, review count, picture and stock. A product on the page with a promotion but no price cut has list_price null. A tab that is a campaign page with no product list is refused with an error. Boots serves UK shoppers and refuses many visitors from elsewhere.
 
 ### How do I automatically list Boots deals on boots.com?
 

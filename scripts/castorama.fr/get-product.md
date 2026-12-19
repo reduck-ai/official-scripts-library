@@ -4,7 +4,7 @@ Automatically get Castorama product on castorama.fr. Get the full detail of one 
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-18 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,7 +35,9 @@ npx @reduck-ai/cli@latest run --script reduck/castorama.fr/get-product
 - `status` (string | null, optional)
 - `offerId` (string | null, optional)
 - `currency` (string | null, optional)
+- `delivery` (string | null, optional): The home-delivery line when home delivery is available ("Livraison sous 3 à 5 jours ouvrés - Offerte"). Null otherwise.
 - `features` (array, optional)
+- `condition` (string | null, optional): Null: Castorama states no condition on its product pages.
 - `listPrice` (number | null, optional): Struck-through price in euros, when the product is discounted.
 - `breadcrumb` (array, optional)
 - `fulfilment` (object, optional)
@@ -43,6 +45,9 @@ npx @reduck-ai/cli@latest run --script reduck/castorama.fr/get-product
 - `description` (string | null, optional)
 - `purchasable` (boolean | null, optional)
 - `reviewCount` (integer | null, optional)
+- `availability` (string | null, optional): The first fulfilment line of an option the shopper can get, in the page's words ("Livré chez vous sous 4 jours ouvrés", "Disponible en Drive 2h"), else the first line. Null when the page draws none.
+- `review_count` (integer | null, optional): The count beside the rating stars. Null when the page shows none.
+- `shipping_price` (number | null, optional): 0 when the delivery line says Offerte, its amount when it shows one, else null (Castorama's own items show no delivery price).
 - `specifications` (array, optional)
 
 ## FAQ
@@ -65,7 +70,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, price, images, rating, seller, status, offerId, currency, features, listPrice, productId, breadcrumb, fulfilment, sellerType, description, purchasable, reviewCount, specifications.
+It returns url, name, price, images, rating, seller, status, offerId, currency, delivery, features, condition, listPrice, productId, breadcrumb, fulfilment, sellerType, description, purchasable, reviewCount, availability, review_count, shipping_price, specifications.
 
 ### Do I need to be logged in to castorama.fr?
 

@@ -4,7 +4,7 @@ Automatically search Auchan products on auchan.fr. Search Auchan France by keywo
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-18 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

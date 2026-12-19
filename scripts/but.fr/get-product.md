@@ -4,7 +4,7 @@ Automatically get BUT.fr product on but.fr. Get the details of a BUT.fr product:
 
 - Site: but.fr
 - Address: `reduck/but.fr/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-18 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,14 +32,17 @@ npx @reduck-ai/cli@latest run --script reduck/but.fr/get-product
 - `brand` (string | null, required)
 - `price` (number | null, required): Price in euros, taxes included.
 - `images` (array, required)
-- `rating` (number | null, required)
+- `rating` (number | null, required): Null when nobody rated it.
 - `seller` (string | null, required)
 - `currency` (string | null, required)
+- `delivery` (string | null, required): The home delivery line of the page, in its words, with its date and cost. Null when the page shows none.
+- `condition` (string | null, required): Null: a BUT.fr product page states no condition for a new offer.
 - `breadcrumb` (array, required)
-- `list_price` (number | null, required): Struck-through price in euros.
+- `list_price` (number | null, required): Struck-through price in euros. Null when the page shows none.
 - `description` (string | null, required)
 - `availability` (object, required)
 - `review_count` (integer | null, required)
+- `shipping_price` (number | null, required): What home delivery adds to price, in euros, as the page shows it: the lowest cost of the delivery options of BUT, or the cost of the first delivery option of a partner seller. 0 when the page says Offert.
 - `discount_percent` (number | null, required)
 
 ## FAQ
@@ -62,7 +65,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, rating, seller, currency, breadcrumb, list_price, description, availability, review_count, discount_percent.
+It returns id, ean, url, name, brand, price, images, rating, seller, currency, delivery, condition, breadcrumb, list_price, description, availability, review_count, shipping_price, discount_percent.
 
 ### Do I need to be logged in to but.fr?
 

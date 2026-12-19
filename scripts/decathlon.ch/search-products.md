@@ -4,7 +4,7 @@ Automatically search Decathlon Switzerland products on decathlon.ch. Search Deca
 
 - Site: decathlon.ch
 - Address: `reduck/decathlon.ch/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-18 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

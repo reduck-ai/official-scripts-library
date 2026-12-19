@@ -4,7 +4,7 @@ Automatically search E.Leclerc products on e.leclerc. Search E.Leclerc products 
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/search-products`
-- Updated: 2026-12-17 (v5)
+- Updated: 2026-12-18 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/e.leclerc/search-products
 
 ### What does "Search E.Leclerc products" do?
 
-Search e.leclerc by keyword, 40 products a page: barcode number, name, brand, link, picture, and the price, struck price and seller the product's card shows, with the total and the number of pages. A product sold in stores only has a price but no seller and no offer; some show no price. When e.leclerc sends the words to a category page, redirect_url gives it and items are its products.
+Search e.leclerc by keyword, 40 products a page: barcode number, name, brand, link, picture, the price, struck price and seller the product's card shows, and the rating and review count of the card, with the total and the number of pages. A card shows no stock, condition or delivery: get-product gives them. A product sold in stores only has a price but no seller and no offer; some show no price. When e.leclerc sends the words to a category page, redirect_url gives it and items are its products. When e.leclerc refuses this browser, the run fails with cause "blocked": run it again on another browser.
 
 ### How do I automatically search E.Leclerc products on e.leclerc?
 

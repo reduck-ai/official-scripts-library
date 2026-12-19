@@ -4,7 +4,7 @@ Automatically get a CVS product on cvs.com. Get the details of one CVS product: 
 
 - Site: cvs.com
 - Address: `reduck/cvs.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-18 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,8 +35,11 @@ npx @reduck-ai/cli@latest run --script reduck/cvs.com/get-product
 - `rating` (number | null, optional): The average rating out of 5, or null with no review.
 - `category` (string | null, optional): The category path the site gives, e.g. "Vitamins > Letter Vitamins > Vitamin C".
 - `currency` (string | null, optional)
-- `availability` (string | null, optional): The availability the site states, e.g. InStock.
+- `delivery` (string | null, optional): The line of the page's Delivery option, e.g. "Delivery: Order by 9:00 AM, get it by 12:00 PM", or null when delivery is not offered.
+- `condition` (string | null, optional): Always null: the site sells new items only and shows no condition.
+- `availability` (string | null, optional): The line of the option the page selects under "How to get it", e.g. "Pickup: Order by 9:00 AM, ready by 10:00 AM", for the store the site picks for the browser's location.
 - `review_count` (integer | null, optional)
+- `shipping_price` (number | null, optional): Always null: the page shows no delivery price.
 
 ## FAQ
 
@@ -58,7 +61,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, category, currency, variants, availability, review_count.
+It returns id, url, name, brand, price, images, rating, category, currency, delivery, variants, condition, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to cvs.com?
 

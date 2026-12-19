@@ -1,0 +1,87 @@
+# Get Canada Computers product
+
+Automatically get Canada Computers product on canadacomputers.com. Read one product of canadacomputers.com from its URL or its product id (from Search Canada Computers products): name, brand, part number, item code, UPC, price in CAD, the saving the page states, the open-box offer beside it, pictures, the delivery line and the store pickup line (for the store the site picks from the browser's location), free shipping, rating, review count and the first page of reviews (5 a page). An unknown product fails with cause not_found. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+
+- Site: canadacomputers.com
+- Address: `reduck/canadacomputers.com/get-product`
+- Updated: 2026-12-18 (v1)
+- Author: Reduck AI (reduck)
+
+## Run it
+
+Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/canadacomputers.com/get-product`, or run it from a terminal:
+
+```bash
+npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/get-product
+```
+
+## Input
+
+- `id` (string, optional): The product id, as search results give it. Give url or id.
+- `url` (string, optional): The product page URL, as search results give it.
+
+## Output
+
+- `id` (string, required)
+- `url` (string, required)
+- `name` (string, required)
+- `price` (number | null, required)
+- `images` (array, required)
+- `rating` (number | null, required): Average stars out of 5, null when nobody rated it.
+- `reviews` (array, required)
+- `currency` (string, required)
+- `delivery` (string | null, required)
+- `condition` (string | null, required)
+- `availability` (string | null, required): The delivery line when the item ships, else the pickup line when it can be picked up, else the delivery line.
+- `review_count` (integer | null, required)
+- `shipping_price` (number | null, required): 0 when the page shows Free Shipping, else null.
+- `upc` (string | null, optional)
+- `brand` (string | null, optional)
+- `category` (string | null, optional)
+- `open_box` (object | null, optional)
+- `item_code` (string | null, optional)
+- `price_text` (string | null, optional)
+- `part_number` (string | null, optional)
+- `savings_text` (string | null, optional): The saving line under the price, as the page writes it ("SAVE $600.00"). Null when the page shows none.
+- `pickup_availability` (string | null, optional)
+- `delivery_availability` (string | null, optional)
+
+## FAQ
+
+### What does "Get Canada Computers product" do?
+
+Read one product of canadacomputers.com from its URL or its product id (from Search Canada Computers products): name, brand, part number, item code, UPC, price in CAD, the saving the page states, the open-box offer beside it, pictures, the delivery line and the store pickup line (for the store the site picks from the browser's location), free shipping, rating, review count and the first page of reviews (5 a page). An unknown product fails with cause not_found. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+
+### How do I automatically get Canada Computers product on canadacomputers.com?
+
+Ask an AI agent connected to Reduck to run reduck/canadacomputers.com/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/get-product
+
+### Is there a canadacomputers.com API to get Canada Computers product?
+
+You do not need one. "Get Canada Computers product" drives the real canadacomputers.com pages in a browser, so it works whether or not canadacomputers.com offers an API for this.
+
+### What information do I need to provide?
+
+Optional: id, url.
+
+### What does it return?
+
+It returns id, upc, url, name, brand, price, images, rating, reviews, category, currency, delivery, open_box, condition, item_code, price_text, part_number, availability, review_count, savings_text, shipping_price, pickup_availability, delivery_availability.
+
+### Do I need to be logged in to canadacomputers.com?
+
+No. It only uses pages of canadacomputers.com that are reachable without signing in.
+
+### Does it change anything on canadacomputers.com, or only read data?
+
+It only reads. It looks things up on canadacomputers.com and changes nothing there.
+
+### How do I run it?
+
+Ask an AI agent connected to Reduck to run reduck/canadacomputers.com/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/get-product
+
+### Who maintains it?
+
+It is one of Reduck's official scripts.
+
+Source: https://reduck.ai/explore/scripts/reduck/canadacomputers.com/get-product

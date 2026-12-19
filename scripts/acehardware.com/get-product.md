@@ -4,7 +4,7 @@ Automatically get Ace Hardware product on acehardware.com. Read one product of a
 
 - Site: acehardware.com
 - Address: `reduck/acehardware.com/get-product`
-- Updated: 2026-12-17 (v3)
+- Updated: 2026-12-18 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

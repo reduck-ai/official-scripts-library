@@ -4,7 +4,7 @@ Automatically get Alternate product on alternate.de. Get an Alternate Germany pr
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-18 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,19 +35,24 @@ npx @reduck-ai/cli@latest run --script reduck/alternate.de/get-product
 - `seller` (string | null, required)
 - `category` (string | null, required)
 - `currency` (string | null, required)
+- `delivery` (string | null, required): The delivery line of the availability info, for example Lieferung zwischen Mi. 23. und Do. 24. Dezember. Null when the page gives none.
 - `condition` (string | null, required): For example NewCondition.
 - `productId` (string, required)
 - `description` (string | null, required)
-- `ratingCount` (number | null, required)
-- `availability` (string | null, required): Availability as the site gives it to search engines, for example InStock.
+- `ratingCount` (number | null, required): The same as review_count.
+- `availability` (string | null, required): Availability as the page writes it, in German, for example Sofort verfügbar.
 - `canAddToCart` (boolean, required): True when the product page shows an add to cart button.
+- `review_count` (number | null, required): The count of ratings shown beside the stars ("bei 101 Bewertungen").
+- `shippingLabel` (string | null, required): The words of the page beside the price about VAT and delivery.
+- `shipping_price` (number | null, required): The delivery cost the page shows beside the price ("zzgl. Versandkosten ab € 7,99": the cheapest option), in euros. 0 when the page says delivery is free.
+- `availabilityCode` (string | null, required): Availability as the site gives it to search engines, for example InStock.
 - `manufacturerPartNumber` (string | null, required)
 
 ## FAQ
 
 ### What does "Get Alternate product" do?
 
-Get one product of Alternate Germany (alternate.de, the German store) from its Alternate product id (Art.-Nr.) or product page link: name, brand, category, link, image, description, barcode number, manufacturer part number, price and currency (euros, VAT included), availability, condition, seller, average rating out of 5 and rating count, and whether the page offers an add to cart button. An id that is not an Alternate product fails with an error that says so.
+Get one product of Alternate Germany (alternate.de, the German store) from its Alternate product id (Art.-Nr.) or product page link: name, brand, category, link, image, description, barcode number, manufacturer part number, price and currency (euros, VAT included), availability in the page's words (Sofort verfügbar), condition, seller, average rating out of 5 and review count, the shipping price beside the price (Versandkosten ab, the cheapest option), the delivery line (Lieferung zwischen Mi. 23. und Do. 24. Dezember), and whether the page offers an add to cart button. An id that is not an Alternate product fails with an error that says so. Run it with a German address (browser "cloud", country "DE"): Alternate shows a datacenter browser higher prices.
 
 ### How do I automatically get Alternate product on alternate.de?
 
@@ -63,7 +68,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, images, rating, seller, category, currency, condition, productId, description, ratingCount, availability, canAddToCart, manufacturerPartNumber.
+It returns ean, url, name, brand, price, images, rating, seller, category, currency, delivery, condition, productId, description, ratingCount, availability, canAddToCart, review_count, shippingLabel, shipping_price, availabilityCode, manufacturerPartNumber.
 
 ### Do I need to be logged in to alternate.de?
 

@@ -1,10 +1,10 @@
 # List eBay.fr deals
 
-Automatically list eBay.fr deals on ebay.fr. List the deals of ebay.fr (eBay Bons Plans), 24 at a time: the trending deals (the default), the deals of one category, a top category (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know fails with an error that lists the tabs online. Texts are in French. Run it on a cloud browser with country FR, or on a paired device.
+Automatically list eBay.fr deals on ebay.fr. List the deals of ebay.fr (eBay Bons Plans), 24 at a time: the trending deals (the default), the deals of one category, a top category (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know fails with an error that lists the tabs online. Texts are in French.
 
 - Site: ebay.fr
 - Address: `reduck/ebay.fr/list_deals`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-18 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.fr/list_deals
 
 ### What does "List eBay.fr deals" do?
 
-List the deals of ebay.fr (eBay Bons Plans), 24 at a time: the trending deals (the default), the deals of one category, a top category (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know fails with an error that lists the tabs online. Texts are in French. Run it on a cloud browser with country FR, or on a paired device.
+List the deals of ebay.fr (eBay Bons Plans), 24 at a time: the trending deals (the default), the deals of one category, a top category (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know fails with an error that lists the tabs online. Texts are in French.
 
 ### How do I automatically list eBay.fr deals on ebay.fr?
 

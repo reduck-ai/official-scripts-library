@@ -4,7 +4,7 @@ Automatically get B&H product on bhphotovideo.com. Get one B&H Photo Video produ
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/get-product`
-- Updated: 2026-12-13 (v6)
+- Updated: 2026-12-18 (v8)
 - Author: Reduck AI (reduck)
 
 ## About

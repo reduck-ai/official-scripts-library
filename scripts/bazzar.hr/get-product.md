@@ -1,0 +1,96 @@
+# Get Bazzar.hr product
+
+Automatically get Bazzar.hr product on bazzar.hr. Read one product of the Croatian marketplace Bazzar.hr from its URL or its product code (Šifra proizvoda, e.g. DEG2XAV): name, brand, price in EUR as the page shows it first in large type with its label (some products show a second, higher price for payment in instalments: both are in prices, each with its label), price before the discount, discount label, the lowest price of the last 30 days and the earlier price notes, availability (the stock line, e.g. "Dostupno odmah") and delivery (e.g. "Stiže za 1–3 radna dana"), sizes or other variants with which are sold out, rating, review count, rating breakdown, the reviews the page shows, images, description, breadcrumb, EAN, and the seller who ships it. The page shows no delivery price and no condition: shipping_price and condition are null. A code or URL of a product that does not exist fails with cause "not_found". When Bazzar.hr refuses the browser, the run fails with cause "blocked": run it again on another browser.
+
+- Site: bazzar.hr
+- Address: `reduck/bazzar.hr/get-product`
+- Updated: 2026-12-18 (v1)
+- Author: Reduck AI (reduck)
+
+## Run it
+
+Ask an AI agent connected to Reduck over MCP (`https://mcp.reduck.ai/mcp`) to run `reduck/bazzar.hr/get-product`, or run it from a terminal:
+
+```bash
+npx @reduck-ai/cli@latest run --script reduck/bazzar.hr/get-product
+```
+
+## Input
+
+- `id` (string, optional): The product code (Šifra proizvoda), e.g. DEG2XAV: the id of a search result. Give url or id.
+- `url` (string, optional): The product's page on bazzar.hr, e.g. https://bazzar.hr/p/DEG2XAV-bosch-bbh3all28-... (the url of a search result).
+
+## Output
+
+- `id` (string, required)
+- `url` (string, required)
+- `name` (string, required)
+- `price` (number | null, required): The price the page shows in large type.
+- `images` (array, required)
+- `rating` (number | null, required): Average out of 5. Null when nobody rated it.
+- `currency` (string | null, required)
+- `delivery` (string | null, required)
+- `condition` (null, required): Null: the page states no condition.
+- `availability` (string | null, required)
+- `review_count` (integer | null, required)
+- `shipping_price` (null, required): Null: the product page shows no delivery price.
+- `sku` (string | null, optional)
+- `gtin` (string | null, optional)
+- `brand` (string | null, optional)
+- `prices` (array, optional): Every price the page shows, in page order, each with its label.
+- `seller` (string | null, optional): Who ships it (Šalje).
+- `reviews` (array, optional): The reviews the page shows (its first page).
+- `variants` (array, optional): The sizes or other options the page offers. Empty when it offers none.
+- `breadcrumb` (array, optional)
+- `list_price` (number | null, optional)
+- `price_text` (string | null, optional)
+- `seller_url` (string | null, optional)
+- `description` (string | null, optional)
+- `price_facts` (array, optional)
+- `price_label` (string | null, optional): The label above that price, e.g. "Akcijska cijena uz popust za jednokratno plaćanje" (sale price with the one-time payment discount). Null when it has none.
+- `price_notes` (array, optional)
+- `discount_label` (string | null, optional)
+- `shipping_notes` (array, optional)
+- `variants_label` (string | null, optional)
+- `list_price_text` (string | null, optional)
+- `rating_breakdown` (array, optional)
+
+## FAQ
+
+### What does "Get Bazzar.hr product" do?
+
+Read one product of the Croatian marketplace Bazzar.hr from its URL or its product code (Šifra proizvoda, e.g. DEG2XAV): name, brand, price in EUR as the page shows it first in large type with its label (some products show a second, higher price for payment in instalments: both are in prices, each with its label), price before the discount, discount label, the lowest price of the last 30 days and the earlier price notes, availability (the stock line, e.g. "Dostupno odmah") and delivery (e.g. "Stiže za 1–3 radna dana"), sizes or other variants with which are sold out, rating, review count, rating breakdown, the reviews the page shows, images, description, breadcrumb, EAN, and the seller who ships it. The page shows no delivery price and no condition: shipping_price and condition are null. A code or URL of a product that does not exist fails with cause "not_found". When Bazzar.hr refuses the browser, the run fails with cause "blocked": run it again on another browser.
+
+### How do I automatically get Bazzar.hr product on bazzar.hr?
+
+Ask an AI agent connected to Reduck to run reduck/bazzar.hr/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/bazzar.hr/get-product
+
+### Is there a bazzar.hr API to get Bazzar.hr product?
+
+You do not need one. "Get Bazzar.hr product" drives the real bazzar.hr pages in a browser, so it works whether or not bazzar.hr offers an API for this.
+
+### What information do I need to provide?
+
+Optional: id, url.
+
+### What does it return?
+
+It returns id, sku, url, gtin, name, brand, price, images, prices, rating, seller, reviews, currency, delivery, variants, condition, breadcrumb, list_price, price_text, seller_url, description, price_facts, price_label, price_notes, availability, review_count, discount_label, shipping_notes, shipping_price, variants_label, list_price_text, rating_breakdown.
+
+### Do I need to be logged in to bazzar.hr?
+
+No. It only uses pages of bazzar.hr that are reachable without signing in.
+
+### Does it change anything on bazzar.hr, or only read data?
+
+It only reads. It looks things up on bazzar.hr and changes nothing there.
+
+### How do I run it?
+
+Ask an AI agent connected to Reduck to run reduck/bazzar.hr/get-product, or run it from a terminal with the Reduck CLI: npx @reduck-ai/cli@latest run --script reduck/bazzar.hr/get-product
+
+### Who maintains it?
+
+It is one of Reduck's official scripts.
+
+Source: https://reduck.ai/explore/scripts/reduck/bazzar.hr/get-product

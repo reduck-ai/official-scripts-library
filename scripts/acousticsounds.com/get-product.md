@@ -1,10 +1,10 @@
 # Get Acoustic Sounds product
 
-Automatically get Acoustic Sounds product on acousticsounds.com. Read one product of the Acoustic Sounds store (a record, SACD, CD or piece of audio equipment) from its URL or id: its name, artist, edition, label, genre, catalogue number, UPC, availability, category (format), price in US dollars, original price and notes when it is reduced, picture, customer rating and rating count, description and track list. A product that does not exist fails with cause "not_found". When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Acoustic Sounds product on acousticsounds.com. Read one product of the Acoustic Sounds store (a record, SACD, CD or piece of audio equipment) from its URL or id: its name, artist, edition, label, genre, catalogue number, UPC, availability, category (format), price in US dollars, original price and notes when it is reduced, picture, customer rating and rating count, description and track list. A product that does not exist fails with cause "not_found".
 
 - Site: acousticsounds.com
 - Address: `reduck/acousticsounds.com/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -53,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/acousticsounds.com/get-product
 
 ### What does "Get Acoustic Sounds product" do?
 
-Read one product of the Acoustic Sounds store (a record, SACD, CD or piece of audio equipment) from its URL or id: its name, artist, edition, label, genre, catalogue number, UPC, availability, category (format), price in US dollars, original price and notes when it is reduced, picture, customer rating and rating count, description and track list. A product that does not exist fails with cause "not_found". When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of the Acoustic Sounds store (a record, SACD, CD or piece of audio equipment) from its URL or id: its name, artist, edition, label, genre, catalogue number, UPC, availability, category (format), price in US dollars, original price and notes when it is reduced, picture, customer rating and rating count, description and track list. A product that does not exist fails with cause "not_found".
 
 ### How do I automatically get Acoustic Sounds product on acousticsounds.com?
 

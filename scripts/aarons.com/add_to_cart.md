@@ -1,10 +1,10 @@
 # Add Aaron's product to cart
 
-Automatically add Aaron's product to cart on aarons.com. Put one Aaron's (rent-to-own) product in the cart of the browser, from its SKU or its URL, with the lease plan the product page offers: weekly (with EZPay) or monthly payments, and the plan length in months (for example 12, 18 or 24, as the product's plan tiles show them; omit it to keep the page's selected plan). It does not sign in, apply or check out. Aaron's cart holds one lease at a time: adding a product replaces the one already in the cart. Returns the product's cart line (SKU, title, brand, URL, picture) and the number of items in the cart. A product with no lease button (out of stock) fails with an error that says so, and a plan length the product does not offer fails with the lengths it offers. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), because the site blocks other browsers.
+Automatically add Aaron's product to cart on aarons.com. Put one Aaron's (rent-to-own) product in the cart of the browser, from its SKU or its URL, with the lease plan the product page offers: weekly (with EZPay) or monthly payments, and the plan length in months (for example 12, 18 or 24, as the product's plan tiles show them; omit it to keep the page's selected plan). It does not sign in, apply or check out. Aaron's cart holds one lease at a time: adding a product replaces the one already in the cart. Returns the product's cart line (SKU, title, brand, URL, picture) and the number of items in the cart. A product with no lease button (out of stock) fails with an error that says so, and a plan length the product does not offer fails with the lengths it offers.
 
 - Site: aarons.com
 - Address: `reduck/aarons.com/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/aarons.com/add_to_cart
 
 ### What does "Add Aaron's product to cart" do?
 
-Put one Aaron's (rent-to-own) product in the cart of the browser, from its SKU or its URL, with the lease plan the product page offers: weekly (with EZPay) or monthly payments, and the plan length in months (for example 12, 18 or 24, as the product's plan tiles show them; omit it to keep the page's selected plan). It does not sign in, apply or check out. Aaron's cart holds one lease at a time: adding a product replaces the one already in the cart. Returns the product's cart line (SKU, title, brand, URL, picture) and the number of items in the cart. A product with no lease button (out of stock) fails with an error that says so, and a plan length the product does not offer fails with the lengths it offers. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), because the site blocks other browsers.
+Put one Aaron's (rent-to-own) product in the cart of the browser, from its SKU or its URL, with the lease plan the product page offers: weekly (with EZPay) or monthly payments, and the plan length in months (for example 12, 18 or 24, as the product's plan tiles show them; omit it to keep the page's selected plan). It does not sign in, apply or check out. Aaron's cart holds one lease at a time: adding a product replaces the one already in the cart. Returns the product's cart line (SKU, title, brand, URL, picture) and the number of items in the cart. A product with no lease button (out of stock) fails with an error that says so, and a plan length the product does not offer fails with the lengths it offers.
 
 ### How do I automatically add Aaron's product to cart on aarons.com?
 

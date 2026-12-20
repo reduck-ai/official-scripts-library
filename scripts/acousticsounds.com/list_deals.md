@@ -1,10 +1,10 @@
 # List Acoustic Sounds deals
 
-Automatically list Acoustic Sounds deals on acousticsounds.com. List the reduced products of the Acoustic Sounds store: its clearance sections of records and discs sold with a damaged cover or case (vinyl LPs by default, or CDs, SACDs and DVDs by tab), one page at a time. Each product gives its id, URL, name, catalogue number, category, label, price in US dollars, original price and its label when the store shows one, the discount note, availability, condition and picture. A product without an original price can appear in a section; its list_price is null. Returns the sections in tabs, the total count and has_next_page. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Acoustic Sounds deals on acousticsounds.com. List the reduced products of the Acoustic Sounds store: its clearance sections of records and discs sold with a damaged cover or case (vinyl LPs by default, or CDs, SACDs and DVDs by tab), one page at a time. Each product gives its id, URL, name, catalogue number, category, label, price in US dollars, original price and its label when the store shows one, the discount note, availability, condition and picture. A product without an original price can appear in a section; its list_price is null. Returns the sections in tabs, the total count and has_next_page.
 
 - Site: acousticsounds.com
 - Address: `reduck/acousticsounds.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/acousticsounds.com/list_deals
 
 ### What does "List Acoustic Sounds deals" do?
 
-List the reduced products of the Acoustic Sounds store: its clearance sections of records and discs sold with a damaged cover or case (vinyl LPs by default, or CDs, SACDs and DVDs by tab), one page at a time. Each product gives its id, URL, name, catalogue number, category, label, price in US dollars, original price and its label when the store shows one, the discount note, availability, condition and picture. A product without an original price can appear in a section; its list_price is null. Returns the sections in tabs, the total count and has_next_page. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the reduced products of the Acoustic Sounds store: its clearance sections of records and discs sold with a damaged cover or case (vinyl LPs by default, or CDs, SACDs and DVDs by tab), one page at a time. Each product gives its id, URL, name, catalogue number, category, label, price in US dollars, original price and its label when the store shows one, the discount note, availability, condition and picture. A product without an original price can appear in a section; its list_price is null. Returns the sections in tabs, the total count and has_next_page.
 
 ### How do I automatically list Acoustic Sounds deals on acousticsounds.com?
 

@@ -1,10 +1,10 @@
 # List AJ Madison deals
 
-Automatically list AJ Madison deals on ajmadison.com. List the reduced products of ajmadison.com (US appliance store): by default its Appliance Deals page, or another deals or sale page of the site given by its id in tab (the ids come back in tabs, read from the site's own links, such as its flash sale). Returns one page of 24 deals with total_results and total_pages, each with its model number (sku, which get-product takes), name, brand, price, the struck-through price before savings, the savings line, pictures, rating, stock badge and free delivery line. A deals page with no product returns deals empty. When AJ Madison refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list AJ Madison deals on ajmadison.com. List the reduced products of ajmadison.com (US appliance store): by default its Appliance Deals page, or another deals or sale page of the site given by its id in tab (the ids come back in tabs, read from the site's own links, such as its flash sale). Returns one page of 24 deals with total_results and total_pages, each with its model number (sku, which get-product takes), name, brand, price, the struck-through price before savings, the savings line, pictures, rating, stock badge and free delivery line. A deals page with no product returns deals empty.
 
 - Site: ajmadison.com
 - Address: `reduck/ajmadison.com/list_deals`
-- Updated: 2026-12-18 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/ajmadison.com/list_deals
 
 ### What does "List AJ Madison deals" do?
 
-List the reduced products of ajmadison.com (US appliance store): by default its Appliance Deals page, or another deals or sale page of the site given by its id in tab (the ids come back in tabs, read from the site's own links, such as its flash sale). Returns one page of 24 deals with total_results and total_pages, each with its model number (sku, which get-product takes), name, brand, price, the struck-through price before savings, the savings line, pictures, rating, stock badge and free delivery line. A deals page with no product returns deals empty. When AJ Madison refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the reduced products of ajmadison.com (US appliance store): by default its Appliance Deals page, or another deals or sale page of the site given by its id in tab (the ids come back in tabs, read from the site's own links, such as its flash sale). Returns one page of 24 deals with total_results and total_pages, each with its model number (sku, which get-product takes), name, brand, price, the struck-through price before savings, the savings line, pictures, rating, stock badge and free delivery line. A deals page with no product returns deals empty.
 
 ### How do I automatically list AJ Madison deals on ajmadison.com?
 

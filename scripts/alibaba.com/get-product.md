@@ -4,7 +4,7 @@ Automatically get Alibaba.com product on alibaba.com. Get one Alibaba.com produc
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-19 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -38,11 +38,15 @@ npx @reduck-ai/cli@latest run --script reduck/alibaba.com/get-product
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `category` (array, optional)
+- `delivery` (string | null, optional): The fee line and the date line of the shipping option the page selects, in the page's words.
+- `condition` (string | null, optional): Alibaba.com shows no condition: always null.
 - `price_max` (number | null, optional)
 - `sold_text` (string | null, optional)
 - `attributes` (array, optional)
 - `price_text` (string | null, optional): The price as the page shows it, for example "€6.47-7.40".
+- `availability` (string | null, optional): The estimated delivery line of the shipping option the page selects, in the page's words. Null when the page quotes no shipping.
 - `review_count` (integer | null, optional)
+- `shipping_price` (number | null, optional): The shipping fee of the option the page selects, for the minimum order quantity, in the display currency. 0 for free shipping. Null when the page quotes no shipping.
 - `can_add_to_cart` (boolean, optional): False for a product that the supplier sells only through a quote request.
 - `variant_attributes` (array, optional)
 - `minimum_order_quantity` (number | null, optional)
@@ -67,7 +71,7 @@ Required: product_id.
 
 ### What does it return?
 
-It returns url, name, unit, price, images, rating, category, currency, shipping, supplier, variants, price_max, sold_text, attributes, price_text, product_id, price_tiers, review_count, can_add_to_cart, variant_attributes, minimum_order_quantity.
+It returns url, name, unit, price, images, rating, category, currency, delivery, shipping, supplier, variants, condition, price_max, sold_text, attributes, price_text, product_id, price_tiers, availability, review_count, shipping_price, can_add_to_cart, variant_attributes, minimum_order_quantity.
 
 ### Do I need to be logged in to alibaba.com?
 

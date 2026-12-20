@@ -1,10 +1,10 @@
 # List AO.com deals
 
-Automatically list AO.com deals on ao.com. List the products of AO.com's deals pages (UK electricals). Without tab, reads All deals; tabs gives the deals pages of AO's Deals hub (Cooling deals, Member deals, Clearance and the others of the day), each with the id to pass back as tab. Paging, page size (12, 30 or 60) and AO's sort orders as on its listings. Each deal has id, url, name, brand, price (non-member price), list_price with its label (Was or RRP), member_price (AO member price), images, availability, rating, review_count, shipping_price, delivery, price_with_delivery, energy_rating, features, category and colour; prices in GBP. A product of a deals page may show no price before discount (a member-only saving): its list_price is null. When ao.com refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically list AO.com deals on ao.com. List the products of AO.com's deals pages (UK electricals). Without tab, reads All deals; tabs gives the deals pages of AO's Deals hub (Cooling deals, Member deals, Clearance and the others of the day), each with the id to pass back as tab. Paging, page size (12, 30 or 60) and AO's sort orders as on its listings. Each deal has id, url, name, brand, price (non-member price), list_price with its label (Was or RRP), member_price (AO member price), images, availability, rating, review_count, shipping_price, delivery, price_with_delivery, energy_rating, features, category and colour; prices in GBP. A product of a deals page may show no price before discount (a member-only saving): its list_price is null.
 
 - Site: ao.com
 - Address: `reduck/ao.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/ao.com/list_deals
 
 ### What does "List AO.com deals" do?
 
-List the products of AO.com's deals pages (UK electricals). Without tab, reads All deals; tabs gives the deals pages of AO's Deals hub (Cooling deals, Member deals, Clearance and the others of the day), each with the id to pass back as tab. Paging, page size (12, 30 or 60) and AO's sort orders as on its listings. Each deal has id, url, name, brand, price (non-member price), list_price with its label (Was or RRP), member_price (AO member price), images, availability, rating, review_count, shipping_price, delivery, price_with_delivery, energy_rating, features, category and colour; prices in GBP. A product of a deals page may show no price before discount (a member-only saving): its list_price is null. When ao.com refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+List the products of AO.com's deals pages (UK electricals). Without tab, reads All deals; tabs gives the deals pages of AO's Deals hub (Cooling deals, Member deals, Clearance and the others of the day), each with the id to pass back as tab. Paging, page size (12, 30 or 60) and AO's sort orders as on its listings. Each deal has id, url, name, brand, price (non-member price), list_price with its label (Was or RRP), member_price (AO member price), images, availability, rating, review_count, shipping_price, delivery, price_with_delivery, energy_rating, features, category and colour; prices in GBP. A product of a deals page may show no price before discount (a member-only saving): its list_price is null.
 
 ### How do I automatically list AO.com deals on ao.com?
 

@@ -1,10 +1,10 @@
 # Get Angus & Coote product
 
-Automatically get Angus & Coote product on anguscoote.com.au. Read one product of Angus & Coote (anguscoote.com.au, Australia) from its URL: item number, name, description, price and the regular price when it is on sale (with their labels as the site writes them), currency, pictures, the stock line (for example "Available Now"), badge, the other sizes with their links, the jewellery details of its table (centre stone, clarity, colour, carat weight) and the reviews the page shows. A link that leads to another product is refused with the product it led to. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically get Angus & Coote product on anguscoote.com.au. Read one product of Angus & Coote (anguscoote.com.au, Australia) from its URL: item number, name, description, price and the regular price when it is on sale (with their labels as the site writes them), currency, pictures, the stock line (for example "Available Now"), badge, the other sizes with their links, the jewellery details of its table (centre stone, clarity, colour, carat weight) and the reviews the page shows. A link that leads to another product is refused with the product it led to.
 
 - Site: anguscoote.com.au
 - Address: `reduck/anguscoote.com.au/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -49,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/anguscoote.com.au/get-product
 
 ### What does "Get Angus & Coote product" do?
 
-Read one product of Angus & Coote (anguscoote.com.au, Australia) from its URL: item number, name, description, price and the regular price when it is on sale (with their labels as the site writes them), currency, pictures, the stock line (for example "Available Now"), badge, the other sizes with their links, the jewellery details of its table (centre stone, clarity, colour, carat weight) and the reviews the page shows. A link that leads to another product is refused with the product it led to. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Read one product of Angus & Coote (anguscoote.com.au, Australia) from its URL: item number, name, description, price and the regular price when it is on sale (with their labels as the site writes them), currency, pictures, the stock line (for example "Available Now"), badge, the other sizes with their links, the jewellery details of its table (centre stone, clarity, colour, carat weight) and the reviews the page shows. A link that leads to another product is refused with the product it led to.
 
 ### How do I automatically get Angus & Coote product on anguscoote.com.au?
 

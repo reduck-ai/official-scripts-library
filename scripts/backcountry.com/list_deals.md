@@ -1,10 +1,10 @@
 # List Backcountry deals
 
-Automatically list Backcountry deals on backcountry.com. List the products of a sale page of Backcountry.com (US), one page of about 42 at a time: Shop All Sale by default, or another sale page by its id from tabs (Clearance, New to Sale, Latest Price Drops, the men's, women's, kids', activity, brand and outlet sale pages of the site's Sale menu). Each deal gives its id, URL, name, brand, price range in US dollars, regular price and "up to % off", promotion label, pictures, colours, stock, rating and review count. Returns tabs, the sale pages of the menu, with their id and label. has_next_page is false on the last page. A tab that does not exist fails with cause "not_found". When Backcountry refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Backcountry deals on backcountry.com. List the products of a sale page of Backcountry.com (US), one page of about 42 at a time: Shop All Sale by default, or another sale page by its id from tabs (Clearance, New to Sale, Latest Price Drops, the men's, women's, kids', activity, brand and outlet sale pages of the site's Sale menu). Each deal gives its id, URL, name, brand, price range in US dollars, regular price and "up to % off", promotion label, pictures, colours, stock, rating and review count. Returns tabs, the sale pages of the menu, with their id and label. has_next_page is false on the last page. A tab that does not exist fails with cause "not_found".
 
 - Site: backcountry.com
 - Address: `reduck/backcountry.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/backcountry.com/list_deals
 
 ### What does "List Backcountry deals" do?
 
-List the products of a sale page of Backcountry.com (US), one page of about 42 at a time: Shop All Sale by default, or another sale page by its id from tabs (Clearance, New to Sale, Latest Price Drops, the men's, women's, kids', activity, brand and outlet sale pages of the site's Sale menu). Each deal gives its id, URL, name, brand, price range in US dollars, regular price and "up to % off", promotion label, pictures, colours, stock, rating and review count. Returns tabs, the sale pages of the menu, with their id and label. has_next_page is false on the last page. A tab that does not exist fails with cause "not_found". When Backcountry refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products of a sale page of Backcountry.com (US), one page of about 42 at a time: Shop All Sale by default, or another sale page by its id from tabs (Clearance, New to Sale, Latest Price Drops, the men's, women's, kids', activity, brand and outlet sale pages of the site's Sale menu). Each deal gives its id, URL, name, brand, price range in US dollars, regular price and "up to % off", promotion label, pictures, colours, stock, rating and review count. Returns tabs, the sale pages of the menu, with their id and label. has_next_page is false on the last page. A tab that does not exist fails with cause "not_found".
 
 ### How do I automatically list Backcountry deals on backcountry.com?
 

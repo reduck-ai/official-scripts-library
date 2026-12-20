@@ -4,7 +4,7 @@ Automatically list AT&T accessory deals on att.com. List the products AT&T's onl
 
 - Site: att.com
 - Address: `reduck/att.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

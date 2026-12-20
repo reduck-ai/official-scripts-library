@@ -4,7 +4,7 @@ Automatically search AT&T products on att.com. Search the Shop results of AT&T's
 
 - Site: att.com
 - Address: `reduck/att.com/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -1,10 +1,10 @@
 # Get AUTODOC France (auto-doc.fr) product
 
-Automatically get AUTODOC France (auto-doc.fr) product on auto-doc.fr. Read one car part of AUTODOC France (auto-doc.fr) from its URL or its numeric id (as Search AUTODOC France car parts returns them): name and the line under it, brand, article number, EAN, price in euros with VAT, the recommended retail price (PVC) and discount when shown, stock line, delivery date line, seller, condition, badges, pictures, rating on the site's 10-point scale and review count, breadcrumb, every specification, and the customer reviews the page carries. Prices are without delivery costs, which the page does not show, so shipping_price is null. An id the site does not know sends it back to its home page: the run then fails with cause "not_found". When the site refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get AUTODOC France (auto-doc.fr) product on auto-doc.fr. Read one car part of AUTODOC France (auto-doc.fr) from its URL or its numeric id (as Search AUTODOC France car parts returns them): name and the line under it, brand, article number, EAN, price in euros with VAT, the recommended retail price (PVC) and discount when shown, stock line, delivery date line, seller, condition, badges, pictures, rating on the site's 10-point scale and review count, breadcrumb, every specification, and the customer reviews the page carries. Prices are without delivery costs, which the page does not show, so shipping_price is null. An id the site does not know sends it back to its home page: the run then fails with cause "not_found".
 
 - Site: auto-doc.fr
 - Address: `reduck/auto-doc.fr/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -53,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/auto-doc.fr/get-product
 
 ### What does "Get AUTODOC France (auto-doc.fr) product" do?
 
-Read one car part of AUTODOC France (auto-doc.fr) from its URL or its numeric id (as Search AUTODOC France car parts returns them): name and the line under it, brand, article number, EAN, price in euros with VAT, the recommended retail price (PVC) and discount when shown, stock line, delivery date line, seller, condition, badges, pictures, rating on the site's 10-point scale and review count, breadcrumb, every specification, and the customer reviews the page carries. Prices are without delivery costs, which the page does not show, so shipping_price is null. An id the site does not know sends it back to its home page: the run then fails with cause "not_found". When the site refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Read one car part of AUTODOC France (auto-doc.fr) from its URL or its numeric id (as Search AUTODOC France car parts returns them): name and the line under it, brand, article number, EAN, price in euros with VAT, the recommended retail price (PVC) and discount when shown, stock line, delivery date line, seller, condition, badges, pictures, rating on the site's 10-point scale and review count, breadcrumb, every specification, and the customer reviews the page carries. Prices are without delivery costs, which the page does not show, so shipping_price is null. An id the site does not know sends it back to its home page: the run then fails with cause "not_found".
 
 ### How do I automatically get AUTODOC France (auto-doc.fr) product on auto-doc.fr?
 

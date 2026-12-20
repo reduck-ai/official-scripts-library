@@ -1,10 +1,10 @@
 # List ASDA Groceries Rollback deals
 
-Automatically list ASDA Groceries Rollback deals on asda.com. List the products on Rollback at ASDA Groceries (asda.com/groceries/rollback), ASDA's page of products sold below their earlier price, one page of up to 63 at a time: each product's id, URL, name, brand, Rollback price and the price before it, price per unit, offer badge, label (for example "New"), size, picture, rating, review count and stock. Returns in tabs the Rollback sections that list products (View All, and seasonal ones such as "1000 Rollbacks"): pass a tab's id back as tab to read that section only. Without tab, it reads View All. When the section holds no product, deals is empty. When ASDA refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically list ASDA Groceries Rollback deals on asda.com. List the products on Rollback at ASDA Groceries (asda.com/groceries/rollback), ASDA's page of products sold below their earlier price, one page of up to 63 at a time: each product's id, URL, name, brand, Rollback price and the price before it, price per unit, offer badge, label (for example "New"), size, picture, rating, review count and stock. Returns in tabs the Rollback sections that list products (View All, and seasonal ones such as "1000 Rollbacks"): pass a tab's id back as tab to read that section only. Without tab, it reads View All. When the section holds no product, deals is empty.
 
 - Site: asda.com
 - Address: `reduck/asda.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/asda.com/list_deals
 
 ### What does "List ASDA Groceries Rollback deals" do?
 
-List the products on Rollback at ASDA Groceries (asda.com/groceries/rollback), ASDA's page of products sold below their earlier price, one page of up to 63 at a time: each product's id, URL, name, brand, Rollback price and the price before it, price per unit, offer badge, label (for example "New"), size, picture, rating, review count and stock. Returns in tabs the Rollback sections that list products (View All, and seasonal ones such as "1000 Rollbacks"): pass a tab's id back as tab to read that section only. Without tab, it reads View All. When the section holds no product, deals is empty. When ASDA refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+List the products on Rollback at ASDA Groceries (asda.com/groceries/rollback), ASDA's page of products sold below their earlier price, one page of up to 63 at a time: each product's id, URL, name, brand, Rollback price and the price before it, price per unit, offer badge, label (for example "New"), size, picture, rating, review count and stock. Returns in tabs the Rollback sections that list products (View All, and seasonal ones such as "1000 Rollbacks"): pass a tab's id back as tab to read that section only. Without tab, it reads View All. When the section holds no product, deals is empty.
 
 ### How do I automatically list ASDA Groceries Rollback deals on asda.com?
 

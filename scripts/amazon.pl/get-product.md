@@ -4,7 +4,7 @@ Automatically get Amazon.pl product on amazon.pl. Get an Amazon.pl product page:
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/get-product`
-- Updated: 2026-12-14 (v7)
+- Updated: 2026-12-19 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -61,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.pl/get-product
 
 ### What does "Get Amazon.pl product" do?
 
-Fetch one Amazon.pl product page by ASIN: name, byline, brand, price and its currency, list price, shipping price, delivery, rating, review count, rating breakdown, availability, condition, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line as the page writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
+Fetch one Amazon.pl product page by ASIN: name, byline, brand, price and its currency, list price, shipping price, delivery, rating, review count, rating breakdown, availability, condition, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line as the page writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant.
 
 ### How do I automatically get Amazon.pl product on amazon.pl?
 

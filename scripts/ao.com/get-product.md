@@ -1,10 +1,10 @@
 # Get AO.com product
 
-Automatically get AO.com product on ao.com. Read one AO.com product (UK electricals) from its URL, as search-products or list_deals give it: id (AO's product code), mpn, url, name, brand, category, colour, description, price (non-member price) and list_price (the price the page strikes through), member_price (AO member price), currency (GBP), images, availability (the stock line, for example "Available"), rating out of 5 and review_count, condition, shipping_price (what delivery adds to the non-member price, 0 when free), delivery (the delivery line, for example "From tomorrow, Sat 19th December"), the other colours of the product as variants, and its specifications. The list of reviews is not returned: AO loads them from its review provider, not from the page. When the URL leads to no product, the run fails with a user error. When ao.com refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically get AO.com product on ao.com. Read one AO.com product (UK electricals) from its URL, as search-products or list_deals give it: id (AO's product code), mpn, url, name, brand, category, colour, description, price (non-member price) and list_price (the price the page strikes through), member_price (AO member price), currency (GBP), images, availability (the stock line, for example "Available"), rating out of 5 and review_count, condition, shipping_price (what delivery adds to the non-member price, 0 when free), delivery (the delivery line, for example "From tomorrow, Sat 19th December"), the other colours of the product as variants, and its specifications. The list of reviews is not returned: AO loads them from its review provider, not from the page. When the URL leads to no product, the run fails with a user error.
 
 - Site: ao.com
 - Address: `reduck/ao.com/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -49,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/ao.com/get-product
 
 ### What does "Get AO.com product" do?
 
-Read one AO.com product (UK electricals) from its URL, as search-products or list_deals give it: id (AO's product code), mpn, url, name, brand, category, colour, description, price (non-member price) and list_price (the price the page strikes through), member_price (AO member price), currency (GBP), images, availability (the stock line, for example "Available"), rating out of 5 and review_count, condition, shipping_price (what delivery adds to the non-member price, 0 when free), delivery (the delivery line, for example "From tomorrow, Sat 19th December"), the other colours of the product as variants, and its specifications. The list of reviews is not returned: AO loads them from its review provider, not from the page. When the URL leads to no product, the run fails with a user error. When ao.com refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Read one AO.com product (UK electricals) from its URL, as search-products or list_deals give it: id (AO's product code), mpn, url, name, brand, category, colour, description, price (non-member price) and list_price (the price the page strikes through), member_price (AO member price), currency (GBP), images, availability (the stock line, for example "Available"), rating out of 5 and review_count, condition, shipping_price (what delivery adds to the non-member price, 0 when free), delivery (the delivery line, for example "From tomorrow, Sat 19th December"), the other colours of the product as variants, and its specifications. The list of reviews is not returned: AO loads them from its review provider, not from the page. When the URL leads to no product, the run fails with a user error.
 
 ### How do I automatically get AO.com product on ao.com?
 

@@ -4,7 +4,7 @@ Automatically get Amazon.in product offers from all sellers on amazon.in. See ev
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/get-product-offers`
-- Updated: 2026-12-14 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.in/get-product-offers
 
 ### What does "Get Amazon.in product offers from all sellers" do?
 
-See every seller offering an Amazon.in product, not just the one that won the buy box. Returns one page of Amazon's offer list (10 offers a page; page 1 also carries the buy-box offer), the total number of offers Amazon counts, and whether there is a next page. For each offer you get the price, item condition, seller name and id, seller rating and rating count, where the item ships from, and the delivery estimate. Prices, availability and delivery dates are pinned to an Indian postcode you choose. A seller can appear more than once when they list the same item under different conditions. A page past the last one returns no offers. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
+See every seller offering an Amazon.in product, not just the one that won the buy box. Returns one page of Amazon's offer list (10 offers a page; page 1 also carries the buy-box offer), the total number of offers Amazon counts, and whether there is a next page. For each offer you get the price, item condition, seller name and id, seller rating and rating count, where the item ships from, and the delivery estimate. Prices, availability and delivery dates are pinned to an Indian postcode you choose. A seller can appear more than once when they list the same item under different conditions. A page past the last one returns no offers.
 
 ### How do I automatically get Amazon.in product offers from all sellers on amazon.in?
 

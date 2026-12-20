@@ -4,7 +4,7 @@ Automatically search Alza.cz products on alza.cz. Search Alza.cz by keyword and 
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-19 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -31,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/alza.cz/search-products
 - `query` (string, required)
 - `pageUrl` (string, required): Address of the result page the site showed.
 - `hasNextPage` (boolean, required)
+- `currency` (string, optional): CZK: every price of the page is in Czech crowns.
 
 ## FAQ
 
@@ -52,7 +53,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns page, items, query, pageUrl, hasNextPage.
+It returns page, items, query, pageUrl, currency, hasNextPage.
 
 ### Do I need to be logged in to alza.cz?
 

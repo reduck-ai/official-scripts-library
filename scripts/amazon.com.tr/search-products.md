@@ -4,7 +4,7 @@ Automatically search Amazon.com.tr products on amazon.com.tr. Search Amazon Turk
 
 - Site: amazon.com.tr
 - Address: `reduck/amazon.com.tr/search-products`
-- Updated: 2026-12-14 (v7)
+- Updated: 2026-12-19 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.tr/search-products
 
 ### What does "Search Amazon.com.tr products" do?
 
-Search Amazon.com.tr by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats, availability, condition, delivery, shipping_price) with currency and has_next_page. delivery is the card's first delivery line as Amazon writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card. Prices are in the currency the store displays, returned as currency: Turkish lira unless the browser prefers another. Pinned to a Turkish postcode. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
+Search Amazon.com.tr by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats, availability, condition, delivery, shipping_price) with currency and has_next_page. delivery is the card's first delivery line as Amazon writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card. Prices are in the currency the store displays, returned as currency: Turkish lira unless the browser prefers another. Pinned to a Turkish postcode.
 
 ### How do I automatically search Amazon.com.tr products on amazon.com.tr?
 

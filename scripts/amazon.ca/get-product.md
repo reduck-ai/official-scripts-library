@@ -4,7 +4,7 @@ Automatically get Amazon.ca product on amazon.ca. Get the details of one Amazon.
 
 - Site: amazon.ca
 - Address: `reduck/amazon.ca/get-product`
-- Updated: 2026-12-14 (v8)
+- Updated: 2026-12-19 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -61,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.ca/get-product
 
 ### What does "Get Amazon.ca product" do?
 
-Fetch one Amazon.ca product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Fetch one Amazon.ca product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant.
 
 ### How do I automatically get Amazon.ca product on amazon.ca?
 

@@ -1,10 +1,10 @@
 # Search ASDA Groceries products
 
-Automatically search ASDA Groceries products on asda.com. Search ASDA Groceries (asda.com/groceries) by free text, one page of up to 60 results at a time: each product's id, URL, name, brand, price in pounds, price before a Rollback, price per unit, ASDA's price type (List, Rollback, Dropped...), offer badge (for example "Any 2 for £4"), label (for example "New"), size, picture, rating, review count, whether it is in stock and whether it is sponsored. Returns the total count of results and the count of pages. An empty items list means ASDA found nothing for the query. Prices are those of ASDA's default store, for a shopper who has not set a postcode. When ASDA refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically search ASDA Groceries products on asda.com. Search ASDA Groceries (asda.com/groceries) by free text, one page of up to 60 results at a time: each product's id, URL, name, brand, price in pounds, price before a Rollback, price per unit, ASDA's price type (List, Rollback, Dropped...), offer badge (for example "Any 2 for £4"), label (for example "New"), size, picture, rating, review count, whether it is in stock and whether it is sponsored. Returns the total count of results and the count of pages. An empty items list means ASDA found nothing for the query. Prices are those of ASDA's default store, for a shopper who has not set a postcode.
 
 - Site: asda.com
 - Address: `reduck/asda.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/asda.com/search-products
 
 ### What does "Search ASDA Groceries products" do?
 
-Search ASDA Groceries (asda.com/groceries) by free text, one page of up to 60 results at a time: each product's id, URL, name, brand, price in pounds, price before a Rollback, price per unit, ASDA's price type (List, Rollback, Dropped...), offer badge (for example "Any 2 for £4"), label (for example "New"), size, picture, rating, review count, whether it is in stock and whether it is sponsored. Returns the total count of results and the count of pages. An empty items list means ASDA found nothing for the query. Prices are those of ASDA's default store, for a shopper who has not set a postcode. When ASDA refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Search ASDA Groceries (asda.com/groceries) by free text, one page of up to 60 results at a time: each product's id, URL, name, brand, price in pounds, price before a Rollback, price per unit, ASDA's price type (List, Rollback, Dropped...), offer badge (for example "Any 2 for £4"), label (for example "New"), size, picture, rating, review count, whether it is in stock and whether it is sponsored. Returns the total count of results and the count of pages. An empty items list means ASDA found nothing for the query. Prices are those of ASDA's default store, for a shopper who has not set a postcode.
 
 ### How do I automatically search ASDA Groceries products on asda.com?
 

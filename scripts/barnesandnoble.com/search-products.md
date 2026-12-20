@@ -1,10 +1,10 @@
 # Search Barnes & Noble products
 
-Automatically search Barnes & Noble products on barnesandnoble.com. Search the Barnes & Noble (barnesandnoble.com, US) catalogue by free text, with the sort and the filters of its search page (availability, department, subject, format, age, price range, language). Returns the total number of results, up to limit distinct items (EAN and URL that get-product takes, name, contributors, format, price in USD, price before discount, badges, images) and the filter values the page offers for the search. The search cards show no stock, rating or delivery: those fields are null, and get-product gives them. A browser the site refuses gets an error with cause blocked: retry from another browser.
+Automatically search Barnes & Noble products on barnesandnoble.com. Search the Barnes & Noble (barnesandnoble.com, US) catalogue by free text, with the sort and the filters of its search page (availability, department, subject, format, age, price range, language). Returns the total number of results, up to limit distinct items (EAN and URL that get-product takes, name, contributors, format, price in USD, price before discount, badges, images) and the filter values the page offers for the search. The search cards show no stock, rating or delivery: those fields are null, and get-product gives them.
 
 - Site: barnesandnoble.com
 - Address: `reduck/barnesandnoble.com/search-products`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/barnesandnoble.com/search-products
 
 ### What does "Search Barnes & Noble products" do?
 
-Search the Barnes & Noble (barnesandnoble.com, US) catalogue by free text, with the sort and the filters of its search page (availability, department, subject, format, age, price range, language). Returns the total number of results, up to limit distinct items (EAN and URL that get-product takes, name, contributors, format, price in USD, price before discount, badges, images) and the filter values the page offers for the search. The search cards show no stock, rating or delivery: those fields are null, and get-product gives them. A browser the site refuses gets an error with cause blocked: retry from another browser.
+Search the Barnes & Noble (barnesandnoble.com, US) catalogue by free text, with the sort and the filters of its search page (availability, department, subject, format, age, price range, language). Returns the total number of results, up to limit distinct items (EAN and URL that get-product takes, name, contributors, format, price in USD, price before discount, badges, images) and the filter values the page offers for the search. The search cards show no stock, rating or delivery: those fields are null, and get-product gives them.
 
 ### How do I automatically search Barnes & Noble products on barnesandnoble.com?
 

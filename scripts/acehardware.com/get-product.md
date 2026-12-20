@@ -1,10 +1,10 @@
 # Get Ace Hardware product
 
-Automatically get Ace Hardware product on acehardware.com. Read one product of acehardware.com from its item number or its URL: name, brand, item and manufacturer numbers, UPC, price and the struck-through price before a discount with the page's price label (for example Sale) and saving, currency, images, rating and review count, description, features, specifications, options when the product comes in several, and the pickup and shipping tiles with their stock lines for the store the site picks from the browser's location. Returns the URL and item number of the page the browser ends on. An item number that does not exist fails with cause not_found. When Ace Hardware refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Ace Hardware product on acehardware.com. Read one product of acehardware.com from its item number or its URL: name, brand, item and manufacturer numbers, UPC, price and the struck-through price before a discount with the page's price label (for example Sale) and saving, currency, images, rating and review count, description, features, specifications, options when the product comes in several, and the pickup and shipping tiles with their stock lines for the store the site picks from the browser's location. Returns the URL and item number of the page the browser ends on. An item number that does not exist fails with cause not_found.
 
 - Site: acehardware.com
 - Address: `reduck/acehardware.com/get-product`
-- Updated: 2026-12-18 (v5)
+- Updated: 2026-12-19 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -53,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/acehardware.com/get-product
 
 ### What does "Get Ace Hardware product" do?
 
-Read one product of acehardware.com from its item number or its URL: name, brand, item and manufacturer numbers, UPC, price and the struck-through price before a discount with the page's price label (for example Sale) and saving, currency, images, rating and review count, description, features, specifications, options when the product comes in several, and the pickup and shipping tiles with their stock lines for the store the site picks from the browser's location. Returns the URL and item number of the page the browser ends on. An item number that does not exist fails with cause not_found. When Ace Hardware refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of acehardware.com from its item number or its URL: name, brand, item and manufacturer numbers, UPC, price and the struck-through price before a discount with the page's price label (for example Sale) and saving, currency, images, rating and review count, description, features, specifications, options when the product comes in several, and the pickup and shipping tiles with their stock lines for the store the site picks from the browser's location. Returns the URL and item number of the page the browser ends on. An item number that does not exist fails with cause not_found.
 
 ### How do I automatically get Ace Hardware product on acehardware.com?
 

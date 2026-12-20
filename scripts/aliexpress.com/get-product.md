@@ -4,7 +4,7 @@ Automatically get AliExpress product on aliexpress.com. Get the details of one A
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/get-product`
-- Updated: 2026-12-16 (v16)
+- Updated: 2026-12-19 (v16)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -57,7 +57,7 @@ npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product
 
 ### What does "Get AliExpress product" do?
 
-Fetch one AliExpress product from its id or its product page link (as returned by Search AliExpress products), optionally on one variant (sku_id). Returns the title; the price and currency of the selected variant (the one the page selects, often its cheapest, or the sku_id asked; variants gives each variant's price); its shipping cost and shipping line, its delivery line and where it ships from (ships_from, as the page writes it), the returns line and the tax line under the price, store coupons and payment offers in the page's words (never taken off the price); availability, rating, review count, sold-count text, images, category, badges; the seller (store name, store id, seller id, positive feedback rate, followers, country); and every variant with its sku id, options, price, stock line and whether it can be bought. When the page says the product cannot be shipped to the browser's address, shipping_text holds that line, shipping_price and delivery are null and available is false: a search card's "local shipping" banner does not prove delivery. A sold-out variant asked by sku_id comes back with available false, and no shipping or delivery. Prices and texts follow the AliExpress site and currency of the browser: run it in the buyer's country (a cloud browser with that country, or through the buyer's phone). An unknown product, a sku_id the product does not have, a product AliExpress does not sell in the browser's region, or a link that is not a product page fails with an error that says so.
+Fetch one AliExpress product from its id or its product page link (as returned by Search AliExpress products), optionally on one variant (sku_id). Returns the title; the price and currency of the selected variant (the one the page selects, often its cheapest, or the sku_id asked; variants gives each variant's price); its shipping cost and shipping line, its delivery line and where it ships from (ships_from, as the page writes it), the returns line and the tax line under the price, store coupons and payment offers in the page's words (never taken off the price); availability, rating, review count, sold-count text, images, category, badges; the seller (store name, store id, seller id, positive feedback rate, followers, country); and every variant with its sku id, options, price, stock line and whether it can be bought. When the page says the product cannot be shipped to the browser's address, shipping_text holds that line, shipping_price and delivery are null and available is false: a search card's "local shipping" banner does not prove delivery. A sold-out variant asked by sku_id comes back with available false, and no shipping or delivery. Prices and texts follow the AliExpress site and currency of the browser. An unknown product, a sku_id the product does not have, a product AliExpress does not sell in the browser's region, or a link that is not a product page fails with an error that says so.
 
 ### How do I automatically get AliExpress product on aliexpress.com?
 

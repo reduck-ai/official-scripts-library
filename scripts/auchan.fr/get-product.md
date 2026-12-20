@@ -4,7 +4,7 @@ Automatically get an Auchan product on auchan.fr. Get an Auchan France product w
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-19 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,25 +28,30 @@ npx @reduck-ai/cli@latest run --script reduck/auchan.fr/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
+- `price` (number | null, required): Price in euros of the offer shown, null when the site shows none (no store chosen).
+- `images` (array, required)
+- `rating` (number | null, required)
+- `currency` (string | null, required)
+- `delivery` (string | null, required): The home delivery option of the page, in French as it writes it: its name, estimated date and price ("Livraison à domicile - Estimée le 23/12/2026 - 7,00€"). Null when the product cannot be delivered home.
+- `condition` (string | null, required): Null: Auchan states no condition beside the offer (a refurbished product says it in its name).
 - `productId` (string, required)
 - `reference` (string | null, required)
+- `availability` (string | null, required): Availability as the page states it (a schema.org value).
+- `review_count` (integer | null, required): Number of reviews shown beside the rating. Null when the page shows none.
+- `shipping_price` (number | null, required): Price in euros of home delivery as the page's delivery section lists it; 0 when it says free. Null when the product cannot be delivered home (pickup only).
 - `brand` (string | null, optional)
-- `price` (number | null, optional): Price in euros of the offer shown, null when the site shows none (no store chosen).
 - `stock` (integer | null, optional)
 - `store` (object | null, optional): The store this run chose from the postcode, or null when no postcode was given.
-- `images` (array, optional)
-- `rating` (number | null, optional)
 - `seller` (string | null, optional): Marketplace seller of the offer shown; null for an offer of the Auchan store.
 - `offerId` (string | null, optional)
-- `currency` (string | null, optional)
 - `sellerId` (string | null, optional)
 - `packaging` (string | null, optional)
 - `breadcrumb` (array, optional)
+- `list_price` (number | null, optional): The struck-through price of the offer shown, in euros. Null when the page shows none.
 - `offerCount` (integer, optional): Number of sellers that offer the product (1 when only one offer is shown).
 - `sellerType` (string | null, optional)
 - `description` (string | null, optional)
-- `reviewCount` (integer | null, optional)
-- `availability` (string | null, optional): Availability as the page states it (a schema.org value).
+- `reviewCount` (integer | null, optional): The same as review_count.
 - `canAddToCart` (boolean, optional)
 - `pricePerUnit` (string | null, optional)
 - `deliveryChannel` (string | null, optional)
@@ -71,7 +76,7 @@ Required: product. Optional: postcode.
 
 ### What does it return?
 
-It returns url, name, brand, price, stock, store, images, rating, seller, offerId, currency, sellerId, packaging, productId, reference, breadcrumb, offerCount, sellerType, description, reviewCount, availability, canAddToCart, pricePerUnit, deliveryChannel.
+It returns url, name, brand, price, stock, store, images, rating, seller, offerId, currency, delivery, sellerId, condition, packaging, productId, reference, breadcrumb, list_price, offerCount, sellerType, description, reviewCount, availability, canAddToCart, pricePerUnit, review_count, shipping_price, deliveryChannel.
 
 ### Do I need to be logged in to auchan.fr?
 

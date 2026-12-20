@@ -4,7 +4,7 @@ Automatically get Amazon.co.uk bestsellers by category on amazon.co.uk. Get the 
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get_bestsellers_category`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/get_bestsellers_categ
 
 ### What does "Get Amazon.co.uk bestsellers by category" do?
 
-Read Amazon.co.uk's Best Sellers list for a top-level category: rank, ASIN, title, price, rating and review count. Prices are in the currency the store displays, returned as currency: pounds sterling unless the browser prefers another. Pass the category's URL slug, as it appears in the Best Sellers URL. When Amazon refuses the browser, the run fails at once with cause "blocked": run it again on another browser.
+Read Amazon.co.uk's Best Sellers list for a top-level category: rank, ASIN, title, price, rating and review count. Prices are in the currency the store displays, returned as currency: pounds sterling unless the browser prefers another. Pass the category's URL slug, as it appears in the Best Sellers URL.
 
 ### How do I automatically get Amazon.co.uk bestsellers by category on amazon.co.uk?
 

@@ -1,10 +1,10 @@
 # Get Backcountry product
 
-Automatically get Backcountry product on backcountry.com. Read one product page of Backcountry.com (US) from its URL: id, name, brand, price range in US dollars, regular price and "up to % off" when some variants are on sale, promotion label, pictures, colours, sizes, each variant (SKU) with its colour, size, price, regular price and stock, rating and review count, highlights, specifications, description and category path. A URL that no longer leads to a product fails with cause "not_found". When Backcountry refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Backcountry product on backcountry.com. Read one product page of Backcountry.com (US) from its URL: id, name, brand, price range in US dollars, regular price and "up to % off" when some variants are on sale, promotion label, pictures, colours, sizes, each variant (SKU) with its colour, size, price, regular price and stock, rating and review count, highlights, specifications, description and category path. A URL that no longer leads to a product fails with cause "not_found".
 
 - Site: backcountry.com
 - Address: `reduck/backcountry.com/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -51,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/backcountry.com/get-product
 
 ### What does "Get Backcountry product" do?
 
-Read one product page of Backcountry.com (US) from its URL: id, name, brand, price range in US dollars, regular price and "up to % off" when some variants are on sale, promotion label, pictures, colours, sizes, each variant (SKU) with its colour, size, price, regular price and stock, rating and review count, highlights, specifications, description and category path. A URL that no longer leads to a product fails with cause "not_found". When Backcountry refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product page of Backcountry.com (US) from its URL: id, name, brand, price range in US dollars, regular price and "up to % off" when some variants are on sale, promotion label, pictures, colours, sizes, each variant (SKU) with its colour, size, price, regular price and stock, rating and review count, highlights, specifications, description and category path. A URL that no longer leads to a product fails with cause "not_found".
 
 ### How do I automatically get Backcountry product on backcountry.com?
 

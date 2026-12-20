@@ -4,7 +4,7 @@ Automatically get Amazon.fr product offers from all sellers on amazon.fr. See ev
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get-product-offers`
-- Updated: 2026-12-14 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.fr/get-product-offers
 
 ### What does "Get Amazon.fr product offers from all sellers" do?
 
-See every seller offering an Amazon.fr product, not just the one that won the buy box. Returns one page of Amazon's offer list (10 offers a page; page 1 also carries the buy-box offer), the total number of offers Amazon counts, and whether there is a next page. For each offer you get the price, item condition, seller name and id, seller rating and rating count, where the item ships from, and the delivery estimate. Prices, availability and delivery dates are pinned to a French postcode you choose. A seller can appear more than once when they list the same item under different conditions. A page past the last one returns no offers. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
+See every seller offering an Amazon.fr product, not just the one that won the buy box. Returns one page of Amazon's offer list (10 offers a page; page 1 also carries the buy-box offer), the total number of offers Amazon counts, and whether there is a next page. For each offer you get the price, item condition, seller name and id, seller rating and rating count, where the item ships from, and the delivery estimate. Prices, availability and delivery dates are pinned to a French postcode you choose. A seller can appear more than once when they list the same item under different conditions. A page past the last one returns no offers.
 
 ### How do I automatically get Amazon.fr product offers from all sellers on amazon.fr?
 

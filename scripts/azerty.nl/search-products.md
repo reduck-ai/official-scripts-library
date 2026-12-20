@@ -1,10 +1,10 @@
 # Search Azerty.nl products
 
-Automatically search Azerty.nl products on azerty.nl. Search the products of Azerty.nl by free text, with the shop's sort orders and page size. Returns one page of results: each product's URL, article number, name, short specifications, price in euros with and without VAT, picture, delivery line and labels, and whether a next page exists. A search with no match returns an empty list. When the shop answers the search with a product page, that one product is returned. When Azerty refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically search Azerty.nl products on azerty.nl. Search the products of Azerty.nl by free text, with the shop's sort orders and page size. Returns one page of results: each product's URL, article number, name, short specifications, price in euros with and without VAT, picture, delivery line and labels, and whether a next page exists. A search with no match returns an empty list. When the shop answers the search with a product page, that one product is returned.
 
 - Site: azerty.nl
 - Address: `reduck/azerty.nl/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/azerty.nl/search-products
 
 ### What does "Search Azerty.nl products" do?
 
-Search the products of Azerty.nl by free text, with the shop's sort orders and page size. Returns one page of results: each product's URL, article number, name, short specifications, price in euros with and without VAT, picture, delivery line and labels, and whether a next page exists. A search with no match returns an empty list. When the shop answers the search with a product page, that one product is returned. When Azerty refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Search the products of Azerty.nl by free text, with the shop's sort orders and page size. Returns one page of results: each product's URL, article number, name, short specifications, price in euros with and without VAT, picture, delivery line and labels, and whether a next page exists. A search with no match returns an empty list. When the shop answers the search with a product page, that one product is returned.
 
 ### How do I automatically search Azerty.nl products on azerty.nl?
 

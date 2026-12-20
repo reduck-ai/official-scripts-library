@@ -4,7 +4,7 @@ Automatically get an Amazon.com.au deal on amazon.com.au. Get the details of one
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/get_deal`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/get_deal
 
 ### What does "Get an Amazon.com.au deal" do?
 
-Get one Amazon.com.au deal by its id (deal_id from List Amazon.com.au deals or Get Amazon.com.au product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, name, URL, images, deal price and list price, rating and review count. Prices are pinned to an Australian postcode. A deal that has ended or does not exist is refused with a message that says so. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Get one Amazon.com.au deal by its id (deal_id from List Amazon.com.au deals or Get Amazon.com.au product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, name, URL, images, deal price and list price, rating and review count. Prices are pinned to an Australian postcode. A deal that has ended or does not exist is refused with a message that says so.
 
 ### How do I automatically get an Amazon.com.au deal on amazon.com.au?
 

@@ -4,7 +4,7 @@ Automatically get a Back Market Germany product on backmarket.de. Reads one prod
 
 - Site: backmarket.de
 - Address: `reduck/backmarket.de/get-product`
-- Updated: 2026-12-16 (v2)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,16 +37,21 @@ npx @reduck-ai/cli@latest run --script reduck/backmarket.de/get-product
 - `scores` (array, optional): The scores the page gives the model (durability, performance, camera, screen), out of 100.
 - `category` (string | null, optional)
 - `currency` (string | null, optional): EUR. Null when price is null.
+- `delivery` (string | null, optional): The standard delivery line of the offer, in the page's words, with its cost and dates (Kostenlose Lieferung: 24 bis 28. Dez.). Null when the page shows none.
 - `fullName` (string | null, optional): The name with storage, colour and contract, as the page title gives it.
 - `inTheBox` (array, optional)
 - `subtitle` (string | null, optional): Colour, storage and SIM, as the page shows them under the name.
+- `condition` (string | null, optional): The grade of the offer of price, in the site's words (Premium, Hervorragend, Sehr gut, Gut). Null when out of stock.
 - `description` (string | null, optional)
 - `productType` (string | null, optional): Refurbished or New.
 - `reviewCount` (number | null, optional)
+- `availability` (string | null, optional): The delivery line the page shows for the offer, in its words. Null when the page shows none.
 - `discountCode` (string | null, optional)
 - `isOutOfStock` (boolean | null, optional)
 - `priceWhenNew` (number | null, optional): The price new that the page shows struck through.
+- `review_count` (number | null, optional): The count shown beside the rating.
 - `ratingDetails` (array, optional)
+- `shipping_price` (number | null, optional): What the standard delivery adds to price, in EUR: 0 when it is free. Null when out of stock.
 - `specifications` (array, optional)
 - `discountPercent` (number | null, optional)
 - `lastLowestPrice` (number | null, optional): The last lowest price of a price drop (seller_flash_sales), or null.
@@ -74,7 +79,7 @@ Required: link.
 
 ### What does it return?
 
-It returns url, name, brand, color, model, offer, price, images, rating, scores, choices, reviews, category, currency, fullName, inTheBox, subtitle, dealTypes, productId, description, productType, reviewCount, discountCode, isOutOfStock, priceWhenNew, ratingDetails, specifications, discountPercent, lastLowestPrice, checkoutDiscount, reviewsNextCursor, priceAfterCheckoutDiscount.
+It returns url, name, brand, color, model, offer, price, images, rating, scores, choices, reviews, category, currency, delivery, fullName, inTheBox, subtitle, condition, dealTypes, productId, description, productType, reviewCount, availability, discountCode, isOutOfStock, priceWhenNew, review_count, ratingDetails, shipping_price, specifications, discountPercent, lastLowestPrice, checkoutDiscount, reviewsNextCursor, priceAfterCheckoutDiscount.
 
 ### Do I need to be logged in to backmarket.de?
 

@@ -4,7 +4,7 @@ Automatically get Allegro product on allegro.pl. Get one Allegro offer with its 
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/get-product`
-- Updated: 2026-12-16 (v5)
+- Updated: 2026-12-19 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -53,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/allegro.pl/get-product
 
 ### What does "Get Allegro product" do?
 
-Fetch one Allegro (allegro.pl) offer by its offer number (the product_id of Search Allegro products) or by its allegro.pl link. Returns title, price, list_price, currency, rating, rating_count, review_count, availability, condition, available_quantity, brand, gtin, seller (login, id, super seller, positive feedback), catalog_product_id, category_path, image_url and images, parameters, description, delivery (the delivery line beside the price, in Polish, with its date, cost and condition) and shipping_price (the delivery cost that line gives first, 0 when free). Prices are in Polish zloty (PLN); list_price is the struck-through reference price Allegro shows next to a discount. Text is in Polish. An unknown or ended offer fails with an error that says so. Allegro refuses most managed browsers: run it on a managed browser with country DE, or through a phone in Germany. When Allegro refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Fetch one Allegro (allegro.pl) offer by its offer number (the product_id of Search Allegro products) or by its allegro.pl link. Returns title, price, list_price, currency, rating, rating_count, review_count, availability, condition, available_quantity, brand, gtin, seller (login, id, super seller, positive feedback), catalog_product_id, category_path, image_url and images, parameters, description, delivery (the delivery line beside the price, in Polish, with its date, cost and condition) and shipping_price (the delivery cost that line gives first, 0 when free). Prices are in Polish zloty (PLN); list_price is the struck-through reference price Allegro shows next to a discount. Text is in Polish. An unknown or ended offer fails with an error that says so.
 
 ### How do I automatically get Allegro product on allegro.pl?
 

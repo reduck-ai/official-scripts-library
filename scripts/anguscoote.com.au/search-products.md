@@ -1,10 +1,10 @@
 # Search Angus & Coote products
 
-Automatically search Angus & Coote products on anguscoote.com.au. Search Angus & Coote (anguscoote.com.au, Australia) by free-text query, with the site's sort orders and filters, 24 results a page. Each result gives its id, URL, name, price and the regular price when it is on sale (with their labels as the site writes them, like "Now" and "Reg."), currency, pictures, the badge of the card (for example "Sale") and the sizes it links to. Returns the total count, whether a next page exists, the sort orders and the filters the site offers for this search, with the count of each option. An empty list means the site found nothing. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically search Angus & Coote products on anguscoote.com.au. Search Angus & Coote (anguscoote.com.au, Australia) by free-text query, with the site's sort orders and filters, 24 results a page. Each result gives its id, URL, name, price and the regular price when it is on sale (with their labels as the site writes them, like "Now" and "Reg."), currency, pictures, the badge of the card (for example "Sale") and the sizes it links to. Returns the total count, whether a next page exists, the sort orders and the filters the site offers for this search, with the count of each option. An empty list means the site found nothing.
 
 - Site: anguscoote.com.au
 - Address: `reduck/anguscoote.com.au/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/anguscoote.com.au/search-products
 
 ### What does "Search Angus & Coote products" do?
 
-Search Angus & Coote (anguscoote.com.au, Australia) by free-text query, with the site's sort orders and filters, 24 results a page. Each result gives its id, URL, name, price and the regular price when it is on sale (with their labels as the site writes them, like "Now" and "Reg."), currency, pictures, the badge of the card (for example "Sale") and the sizes it links to. Returns the total count, whether a next page exists, the sort orders and the filters the site offers for this search, with the count of each option. An empty list means the site found nothing. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Search Angus & Coote (anguscoote.com.au, Australia) by free-text query, with the site's sort orders and filters, 24 results a page. Each result gives its id, URL, name, price and the regular price when it is on sale (with their labels as the site writes them, like "Now" and "Reg."), currency, pictures, the badge of the card (for example "Sale") and the sizes it links to. Returns the total count, whether a next page exists, the sort orders and the filters the site offers for this search, with the count of each option. An empty list means the site found nothing.
 
 ### How do I automatically search Angus & Coote products on anguscoote.com.au?
 

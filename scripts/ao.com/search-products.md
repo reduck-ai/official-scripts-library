@@ -1,10 +1,10 @@
 # Search AO.com products
 
-Automatically search AO.com products on ao.com. Search AO.com (UK electricals) by free text, with AO's sort orders, page size and paging. AO often answers a search with the matching category page (for example "fridge freezer" opens Fridge Freezers); the products of that page are returned, with its URL. Returns url, title, total, has_next_page, the sort options the page offers, currency (GBP) and items: id, url, name, brand, price (non-member price), list_price with its label (Was or RRP), member_price (AO member price), images, availability, rating, review_count, shipping_price and delivery (the first delivery line), price_with_delivery, energy_rating, features, category and colour. An empty items list means AO said it found nothing. When ao.com refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically search AO.com products on ao.com. Search AO.com (UK electricals) by free text, with AO's sort orders, page size and paging. AO often answers a search with the matching category page (for example "fridge freezer" opens Fridge Freezers); the products of that page are returned, with its URL. Returns url, title, total, has_next_page, the sort options the page offers, currency (GBP) and items: id, url, name, brand, price (non-member price), list_price with its label (Was or RRP), member_price (AO member price), images, availability, rating, review_count, shipping_price and delivery (the first delivery line), price_with_delivery, energy_rating, features, category and colour. An empty items list means AO said it found nothing.
 
 - Site: ao.com
 - Address: `reduck/ao.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/ao.com/search-products
 
 ### What does "Search AO.com products" do?
 
-Search AO.com (UK electricals) by free text, with AO's sort orders, page size and paging. AO often answers a search with the matching category page (for example "fridge freezer" opens Fridge Freezers); the products of that page are returned, with its URL. Returns url, title, total, has_next_page, the sort options the page offers, currency (GBP) and items: id, url, name, brand, price (non-member price), list_price with its label (Was or RRP), member_price (AO member price), images, availability, rating, review_count, shipping_price and delivery (the first delivery line), price_with_delivery, energy_rating, features, category and colour. An empty items list means AO said it found nothing. When ao.com refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Search AO.com (UK electricals) by free text, with AO's sort orders, page size and paging. AO often answers a search with the matching category page (for example "fridge freezer" opens Fridge Freezers); the products of that page are returned, with its URL. Returns url, title, total, has_next_page, the sort options the page offers, currency (GBP) and items: id, url, name, brand, price (non-member price), list_price with its label (Was or RRP), member_price (AO member price), images, availability, rating, review_count, shipping_price and delivery (the first delivery line), price_with_delivery, energy_rating, features, category and colour. An empty items list means AO said it found nothing.
 
 ### How do I automatically search AO.com products on ao.com?
 

@@ -1,10 +1,10 @@
 # Search AJ Madison products
 
-Automatically search AJ Madison products on ajmadison.com. Search ajmadison.com (US appliance store) by free text. Returns one page of results (24 a page) with total_results and total_pages, each with its model number (sku, which get-product takes), brand, series, name, price and the struck-through price before savings in US dollars, pictures, rating, review count, stock badge and the free delivery line. When AJ Madison answers a search with a category landing page that lists no products, the run fails with an error that gives that page's URL. When AJ Madison refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search AJ Madison products on ajmadison.com. Search ajmadison.com (US appliance store) by free text. Returns one page of results (24 a page) with total_results and total_pages, each with its model number (sku, which get-product takes), brand, series, name, price and the struck-through price before savings in US dollars, pictures, rating, review count, stock badge and the free delivery line. When AJ Madison answers a search with a category landing page that lists no products, the run fails with an error that gives that page's URL.
 
 - Site: ajmadison.com
 - Address: `reduck/ajmadison.com/search-products`
-- Updated: 2026-12-18 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/ajmadison.com/search-products
 
 ### What does "Search AJ Madison products" do?
 
-Search ajmadison.com (US appliance store) by free text. Returns one page of results (24 a page) with total_results and total_pages, each with its model number (sku, which get-product takes), brand, series, name, price and the struck-through price before savings in US dollars, pictures, rating, review count, stock badge and the free delivery line. When AJ Madison answers a search with a category landing page that lists no products, the run fails with an error that gives that page's URL. When AJ Madison refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search ajmadison.com (US appliance store) by free text. Returns one page of results (24 a page) with total_results and total_pages, each with its model number (sku, which get-product takes), brand, series, name, price and the struck-through price before savings in US dollars, pictures, rating, review count, stock badge and the free delivery line. When AJ Madison answers a search with a category landing page that lists no products, the run fails with an error that gives that page's URL.
 
 ### How do I automatically search AJ Madison products on ajmadison.com?
 

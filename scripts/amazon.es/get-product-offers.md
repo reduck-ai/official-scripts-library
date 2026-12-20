@@ -4,7 +4,7 @@ Automatically get Amazon.es product offers from all sellers on amazon.es. List e
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get-product-offers`
-- Updated: 2026-12-14 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/get-product-offers
 
 ### What does "Get Amazon.es product offers from all sellers" do?
 
-List every seller offering an Amazon.es product, one page of 10 offers at a time: price as a number with its currency code and the page's text, condition, seller name and id, seller rating, ships-from and delivery estimate. Page 1 also carries the buy-box offer. Prices are pinned to a Spanish postcode. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
+List every seller offering an Amazon.es product, one page of 10 offers at a time: price as a number with its currency code and the page's text, condition, seller name and id, seller rating, ships-from and delivery estimate. Page 1 also carries the buy-box offer. Prices are pinned to a Spanish postcode.
 
 ### How do I automatically get Amazon.es product offers from all sellers on amazon.es?
 

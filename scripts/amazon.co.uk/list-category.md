@@ -4,7 +4,7 @@ Automatically list Amazon.co.uk category page on amazon.co.uk. List the products
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/list-category`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/list-category
 
 ### What does "List Amazon.co.uk category page" do?
 
-List one page of an Amazon.co.uk search or category listing, from its link as shown on Amazon: the products in page order (ASIN, position, sponsored flag). Pass the ASINs to Get Amazon.co.uk product for details. When Amazon refuses the browser, the run fails at once with cause "blocked": run it again on another browser.
+List one page of an Amazon.co.uk search or category listing, from its link as shown on Amazon: the products in page order (ASIN, position, sponsored flag). Pass the ASINs to Get Amazon.co.uk product for details.
 
 ### How do I automatically list Amazon.co.uk category page on amazon.co.uk?
 

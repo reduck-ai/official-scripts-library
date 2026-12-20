@@ -4,7 +4,7 @@ Automatically list Amazon.co.uk search filters on amazon.co.uk. Get the filters 
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/list_search_filters`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/list_search_filters
 
 ### What does "List Amazon.co.uk search filters" do?
 
-List the filters Amazon.co.uk offers for a product search: departments, sort orders and the refinements of its left column for this query. Each filter gives the value Search Amazon.co.uk products takes. When Amazon refuses the browser, the run fails at once with cause "blocked": run it again on another browser.
+List the filters Amazon.co.uk offers for a product search: departments, sort orders and the refinements of its left column for this query. Each filter gives the value Search Amazon.co.uk products takes.
 
 ### How do I automatically list Amazon.co.uk search filters on amazon.co.uk?
 

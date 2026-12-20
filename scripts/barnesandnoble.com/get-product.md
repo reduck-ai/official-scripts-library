@@ -1,10 +1,10 @@
 # Get Barnes & Noble product
 
-Automatically get Barnes & Noble product on barnesandnoble.com. Get one Barnes & Noble (barnesandnoble.com, US) product from its URL or its EAN: name, contributors with their role, format, publisher, imprint, publication date, pages, language, price and price before the discount (null when the page shows none), currency, the badge of the image (for example "50% Off"), availability (the stock line, such as In stock or a release date), the delivery lines with the free-shipping condition, the shipping price when the page gives one without a condition, description, images, promotions, the other formats of the same work with their EAN and price, and its reviews: the average rating, the review count, the count for each star rating and the reviews the page shows first (up to 8). An unknown product is refused. A browser the site refuses gets an error with cause blocked: retry from another browser.
+Automatically get Barnes & Noble product on barnesandnoble.com. Get one Barnes & Noble (barnesandnoble.com, US) product from its URL or its EAN: name, contributors with their role, format, publisher, imprint, publication date, pages, language, price and price before the discount (null when the page shows none), currency, the badge of the image (for example "50% Off"), availability (the stock line, such as In stock or a release date), the delivery lines with the free-shipping condition, the shipping price when the page gives one without a condition, description, images, promotions, the other formats of the same work with their EAN and price, and its reviews: the average rating, the review count, the count for each star rating and the reviews the page shows first (up to 8). An unknown product is refused.
 
 - Site: barnesandnoble.com
 - Address: `reduck/barnesandnoble.com/get-product`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -58,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/barnesandnoble.com/get-product
 
 ### What does "Get Barnes & Noble product" do?
 
-Get one Barnes & Noble (barnesandnoble.com, US) product from its URL or its EAN: name, contributors with their role, format, publisher, imprint, publication date, pages, language, price and price before the discount (null when the page shows none), currency, the badge of the image (for example "50% Off"), availability (the stock line, such as In stock or a release date), the delivery lines with the free-shipping condition, the shipping price when the page gives one without a condition, description, images, promotions, the other formats of the same work with their EAN and price, and its reviews: the average rating, the review count, the count for each star rating and the reviews the page shows first (up to 8). An unknown product is refused. A browser the site refuses gets an error with cause blocked: retry from another browser.
+Get one Barnes & Noble (barnesandnoble.com, US) product from its URL or its EAN: name, contributors with their role, format, publisher, imprint, publication date, pages, language, price and price before the discount (null when the page shows none), currency, the badge of the image (for example "50% Off"), availability (the stock line, such as In stock or a release date), the delivery lines with the free-shipping condition, the shipping price when the page gives one without a condition, description, images, promotions, the other formats of the same work with their EAN and price, and its reviews: the average rating, the review count, the count for each star rating and the reviews the page shows first (up to 8). An unknown product is refused.
 
 ### How do I automatically get Barnes & Noble product on barnesandnoble.com?
 

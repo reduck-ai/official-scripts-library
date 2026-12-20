@@ -1,10 +1,10 @@
 # Get an Autotrader UK car advert
 
-Automatically get an Autotrader UK car advert on autotrader.co.uk. Read one car advert of Autotrader UK from its URL or its advert id (as search-products gives): title and version, price in pounds, Autotrader's price rating against the market, all pictures and videos, key specification (mileage, registration, fuel, body, engine, gearbox, doors, seats, colour), the seller's description, vehicle history and MOT, stock and reservation status, home delivery and its cost, and the seller (dealer or private) with location, phone and rating. An advert that is gone sends the browser back to the search and fails with cause "not_found". When Autotrader refuses this browser, the run fails with cause "blocked": run it again on another browser, from the United Kingdom.
+Automatically get an Autotrader UK car advert on autotrader.co.uk. Read one car advert of Autotrader UK from its URL or its advert id (as search-products gives): title and version, price in pounds, Autotrader's price rating against the market, all pictures and videos, key specification (mileage, registration, fuel, body, engine, gearbox, doors, seats, colour), the seller's description, vehicle history and MOT, stock and reservation status, home delivery and its cost, and the seller (dealer or private) with location, phone and rating. An advert that is gone sends the browser back to the search and fails with cause "not_found".
 
 - Site: autotrader.co.uk
 - Address: `reduck/autotrader.co.uk/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -53,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/autotrader.co.uk/get-product
 
 ### What does "Get an Autotrader UK car advert" do?
 
-Read one car advert of Autotrader UK from its URL or its advert id (as search-products gives): title and version, price in pounds, Autotrader's price rating against the market, all pictures and videos, key specification (mileage, registration, fuel, body, engine, gearbox, doors, seats, colour), the seller's description, vehicle history and MOT, stock and reservation status, home delivery and its cost, and the seller (dealer or private) with location, phone and rating. An advert that is gone sends the browser back to the search and fails with cause "not_found". When Autotrader refuses this browser, the run fails with cause "blocked": run it again on another browser, from the United Kingdom.
+Read one car advert of Autotrader UK from its URL or its advert id (as search-products gives): title and version, price in pounds, Autotrader's price rating against the market, all pictures and videos, key specification (mileage, registration, fuel, body, engine, gearbox, doors, seats, colour), the seller's description, vehicle history and MOT, stock and reservation status, home delivery and its cost, and the seller (dealer or private) with location, phone and rating. An advert that is gone sends the browser back to the search and fails with cause "not_found".
 
 ### How do I automatically get an Autotrader UK car advert on autotrader.co.uk?
 

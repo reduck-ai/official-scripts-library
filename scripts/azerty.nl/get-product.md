@@ -1,10 +1,10 @@
 # Get Azerty.nl product
 
-Automatically get Azerty.nl product on azerty.nl. Read one Azerty.nl product from its page URL or its article number: name, subtitle, brand, EAN, category, price in euros with VAT (and without VAT, and the former price when the page shows one), pictures, delivery line, stock per location, rating and review count, labels, the notice the page shows, pros and cons, and the variants with their links. A product that no longer exists fails with cause "not_found". When Azerty refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically get Azerty.nl product on azerty.nl. Read one Azerty.nl product from its page URL or its article number: name, subtitle, brand, EAN, category, price in euros with VAT (and without VAT, and the former price when the page shows one), pictures, delivery line, stock per location, rating and review count, labels, the notice the page shows, pros and cons, and the variants with their links. A product that no longer exists fails with cause "not_found".
 
 - Site: azerty.nl
 - Address: `reduck/azerty.nl/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -52,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/azerty.nl/get-product
 
 ### What does "Get Azerty.nl product" do?
 
-Read one Azerty.nl product from its page URL or its article number: name, subtitle, brand, EAN, category, price in euros with VAT (and without VAT, and the former price when the page shows one), pictures, delivery line, stock per location, rating and review count, labels, the notice the page shows, pros and cons, and the variants with their links. A product that no longer exists fails with cause "not_found". When Azerty refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Read one Azerty.nl product from its page URL or its article number: name, subtitle, brand, EAN, category, price in euros with VAT (and without VAT, and the former price when the page shows one), pictures, delivery line, stock per location, rating and review count, labels, the notice the page shows, pros and cons, and the variants with their links. A product that no longer exists fails with cause "not_found".
 
 ### How do I automatically get Azerty.nl product on azerty.nl?
 

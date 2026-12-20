@@ -1,10 +1,10 @@
 # Search Ace Hardware products
 
-Automatically search Ace Hardware products on acehardware.com. Search acehardware.com by free text, with its sort orders and the filters of its left column (category, brand, price range, special offers such as Sale or Clearance, customer rating), 30 results a page. Returns the total count, has_next_page, the filters the page offers with their values, and items: item number, name, URL, brand, price and the struck-through price before a discount, currency, images, rating and review count, badges such as Sale, the card's promotion line, and its pickup and shipping lines for the store the site picks from the browser's location. A search that finds nothing, or a page past the last one, returns an empty list. When Ace Hardware refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Ace Hardware products on acehardware.com. Search acehardware.com by free text, with its sort orders and the filters of its left column (category, brand, price range, special offers such as Sale or Clearance, customer rating), 30 results a page. Returns the total count, has_next_page, the filters the page offers with their values, and items: item number, name, URL, brand, price and the struck-through price before a discount, currency, images, rating and review count, badges such as Sale, the card's promotion line, and its pickup and shipping lines for the store the site picks from the browser's location. A search that finds nothing, or a page past the last one, returns an empty list.
 
 - Site: acehardware.com
 - Address: `reduck/acehardware.com/search-products`
-- Updated: 2026-12-18 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/acehardware.com/search-products
 
 ### What does "Search Ace Hardware products" do?
 
-Search acehardware.com by free text, with its sort orders and the filters of its left column (category, brand, price range, special offers such as Sale or Clearance, customer rating), 30 results a page. Returns the total count, has_next_page, the filters the page offers with their values, and items: item number, name, URL, brand, price and the struck-through price before a discount, currency, images, rating and review count, badges such as Sale, the card's promotion line, and its pickup and shipping lines for the store the site picks from the browser's location. A search that finds nothing, or a page past the last one, returns an empty list. When Ace Hardware refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search acehardware.com by free text, with its sort orders and the filters of its left column (category, brand, price range, special offers such as Sale or Clearance, customer rating), 30 results a page. Returns the total count, has_next_page, the filters the page offers with their values, and items: item number, name, URL, brand, price and the struck-through price before a discount, currency, images, rating and review count, badges such as Sale, the card's promotion line, and its pickup and shipping lines for the store the site picks from the browser's location. A search that finds nothing, or a page past the last one, returns an empty list.
 
 ### How do I automatically search Ace Hardware products on acehardware.com?
 

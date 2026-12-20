@@ -4,7 +4,7 @@ Automatically list Amazon.de category page on amazon.de. List the products of on
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/list-category`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.de/list-category
 
 ### What does "List Amazon.de category page" do?
 
-List one page of an Amazon.de search or category listing, every product card in page order. Takes the listing's link as you see it on Amazon after a search or a category click. Returns the link, the heading, and the products (ASIN, position on the page, and whether the card is sponsored). A product can appear twice, once as a sponsored card and once as a regular result. Only the ASINs are returned; pass them to Get Amazon product for the details. When Amazon refuses the browser, the run fails at once with cause "blocked": run it again on another browser.
+List one page of an Amazon.de search or category listing, every product card in page order. Takes the listing's link as you see it on Amazon after a search or a category click. Returns the link, the heading, and the products (ASIN, position on the page, and whether the card is sponsored). A product can appear twice, once as a sponsored card and once as a regular result. Only the ASINs are returned; pass them to Get Amazon product for the details.
 
 ### How do I automatically list Amazon.de category page on amazon.de?
 

@@ -1,10 +1,10 @@
 # Search Backcountry products
 
-Automatically search Backcountry products on backcountry.com. Search Backcountry.com (US) by free-text query, one page of results at a time (about 42 a page), in a sort order the site offers. Each result gives its id, URL, name, brand, price range in US dollars, regular price and "up to % off" when some variants are on sale, promotion label, pictures and colours, stock, rating and review count. has_next_page is false on the last page. A query with no match returns an empty list. When Backcountry refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Backcountry products on backcountry.com. Search Backcountry.com (US) by free-text query, one page of results at a time (about 42 a page), in a sort order the site offers. Each result gives its id, URL, name, brand, price range in US dollars, regular price and "up to % off" when some variants are on sale, promotion label, pictures and colours, stock, rating and review count. has_next_page is false on the last page. A query with no match returns an empty list.
 
 - Site: backcountry.com
 - Address: `reduck/backcountry.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/backcountry.com/search-products
 
 ### What does "Search Backcountry products" do?
 
-Search Backcountry.com (US) by free-text query, one page of results at a time (about 42 a page), in a sort order the site offers. Each result gives its id, URL, name, brand, price range in US dollars, regular price and "up to % off" when some variants are on sale, promotion label, pictures and colours, stock, rating and review count. has_next_page is false on the last page. A query with no match returns an empty list. When Backcountry refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search Backcountry.com (US) by free-text query, one page of results at a time (about 42 a page), in a sort order the site offers. Each result gives its id, URL, name, brand, price range in US dollars, regular price and "up to % off" when some variants are on sale, promotion label, pictures and colours, stock, rating and review count. has_next_page is false on the last page. A query with no match returns an empty list.
 
 ### How do I automatically search Backcountry products on backcountry.com?
 

@@ -1,10 +1,10 @@
 # Search AllYourGames.nl products
 
-Automatically search AllYourGames.nl products on allyourgames.nl. Search the AllYourGames.nl games shop by free-text query, with the shop's sort, price range, brand and the filters of its left column (platform, genre, age), one page at a time. Returns the total count, the page and page count, the filters the search offers with their ids, and the products: name, URL, price in euros, pictures, labels as the shop writes them (for example "KERST DEAL", "SALE" or a release date), stock line and delivery line. A search with no match returns an empty list. When the shop refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search AllYourGames.nl products on allyourgames.nl. Search the AllYourGames.nl games shop by free-text query, with the shop's sort, price range, brand and the filters of its left column (platform, genre, age), one page at a time. Returns the total count, the page and page count, the filters the search offers with their ids, and the products: name, URL, price in euros, pictures, labels as the shop writes them (for example "KERST DEAL", "SALE" or a release date), stock line and delivery line. A search with no match returns an empty list.
 
 - Site: allyourgames.nl
 - Address: `reduck/allyourgames.nl/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -41,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/allyourgames.nl/search-products
 
 ### What does "Search AllYourGames.nl products" do?
 
-Search the AllYourGames.nl games shop by free-text query, with the shop's sort, price range, brand and the filters of its left column (platform, genre, age), one page at a time. Returns the total count, the page and page count, the filters the search offers with their ids, and the products: name, URL, price in euros, pictures, labels as the shop writes them (for example "KERST DEAL", "SALE" or a release date), stock line and delivery line. A search with no match returns an empty list. When the shop refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search the AllYourGames.nl games shop by free-text query, with the shop's sort, price range, brand and the filters of its left column (platform, genre, age), one page at a time. Returns the total count, the page and page count, the filters the search offers with their ids, and the products: name, URL, price in euros, pictures, labels as the shop writes them (for example "KERST DEAL", "SALE" or a release date), stock line and delivery line. A search with no match returns an empty list.
 
 ### How do I automatically search AllYourGames.nl products on allyourgames.nl?
 

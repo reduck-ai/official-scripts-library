@@ -1,10 +1,10 @@
 # Search Acoustic Sounds products
 
-Automatically search Acoustic Sounds products on acousticsounds.com. Search the Acoustic Sounds store (records, SACDs, CDs, audio equipment) by free text, with its sort order, page size and filters by category, availability and label. Returns one page of results with the total count: each product's id, URL, name, catalogue number, category (format), label, price in US dollars, original price when it is reduced, availability, condition for preowned or damaged items, and picture. An empty list means the store found nothing. Pass page to read the next page; has_next_page says when to stop. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Acoustic Sounds products on acousticsounds.com. Search the Acoustic Sounds store (records, SACDs, CDs, audio equipment) by free text, with its sort order, page size and filters by category, availability and label. Returns one page of results with the total count: each product's id, URL, name, catalogue number, category (format), label, price in US dollars, original price when it is reduced, availability, condition for preowned or damaged items, and picture. An empty list means the store found nothing. Pass page to read the next page; has_next_page says when to stop.
 
 - Site: acousticsounds.com
 - Address: `reduck/acousticsounds.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/acousticsounds.com/search-products
 
 ### What does "Search Acoustic Sounds products" do?
 
-Search the Acoustic Sounds store (records, SACDs, CDs, audio equipment) by free text, with its sort order, page size and filters by category, availability and label. Returns one page of results with the total count: each product's id, URL, name, catalogue number, category (format), label, price in US dollars, original price when it is reduced, availability, condition for preowned or damaged items, and picture. An empty list means the store found nothing. Pass page to read the next page; has_next_page says when to stop. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search the Acoustic Sounds store (records, SACDs, CDs, audio equipment) by free text, with its sort order, page size and filters by category, availability and label. Returns one page of results with the total count: each product's id, URL, name, catalogue number, category (format), label, price in US dollars, original price when it is reduced, availability, condition for preowned or damaged items, and picture. An empty list means the store found nothing. Pass page to read the next page; has_next_page says when to stop.
 
 ### How do I automatically search Acoustic Sounds products on acousticsounds.com?
 

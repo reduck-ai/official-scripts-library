@@ -4,7 +4,7 @@ Automatically get Amazon.co.uk product offers from all sellers on amazon.co.uk. 
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get-product-offers`
-- Updated: 2026-12-14 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/get-product-offers
 
 ### What does "Get Amazon.co.uk product offers from all sellers" do?
 
-List every seller offering an Amazon.co.uk product, one page of 10 offers at a time: price as a number with its currency code and the page's text, condition, seller name and id, seller rating, ships-from and delivery estimate. Page 1 also carries the buy-box offer. Prices are pinned to a UK postcode. When Amazon refuses the browser, the run fails at once with cause "blocked": run it again on another browser.
+List every seller offering an Amazon.co.uk product, one page of 10 offers at a time: price as a number with its currency code and the page's text, condition, seller name and id, seller rating, ships-from and delivery estimate. Page 1 also carries the buy-box offer. Prices are pinned to a UK postcode.
 
 ### How do I automatically get Amazon.co.uk product offers from all sellers on amazon.co.uk?
 

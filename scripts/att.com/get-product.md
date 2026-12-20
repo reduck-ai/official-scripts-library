@@ -4,7 +4,7 @@ Automatically get AT&T product on att.com. Read one product of AT&T's online sto
 
 - Site: att.com
 - Address: `reduck/att.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,14 +35,18 @@ npx @reduck-ai/cli@latest run --script reduck/att.com/get-product
 - `rating` (number | null, optional): Average star rating out of 5.
 - `capacity` (string | null, optional): Storage capacity of the variant, as AT&T writes it (256 GB).
 - `currency` (string, optional): USD.
-- `delivery` (array, optional): Delivery and pickup options of the variant.
+- `delivery` (string | null, optional): The first shipping line of the page, in its words (Free shipping: As soon as Dec 24), without the location. Null when the page shows none.
 - `features` (array, optional): Key features the page lists.
 - `in_stock` (boolean | null, optional): False when AT&T marks the variant out of stock.
+- `condition` (string | null, optional): Condition badge of the variant (AT&T Certified Pre-Owned). Null on a new product, which shows none.
 - `breadcrumb` (array, optional): Category path of the page.
 - `list_price` (number | null, optional): Regular full price the page strikes through, when higher than price.
 - `product_id` (string | null, optional): AT&T product id.
 - `description` (string | null, optional): Product description.
+- `availability` (string | null, optional): The first line of the page's delivery options, in its words (Free shipping: As soon as Dec 24), without the location. Null when the page shows none.
 - `review_count` (integer | null, optional): Number of reviews.
+- `shipping_price` (number | null, optional): What that shipping line costs in USD: 0 for Free shipping. Null when the page shows no price.
+- `delivery_options` (array, optional): Delivery and pickup options of the variant, from the page's data.
 
 ## FAQ
 
@@ -64,7 +68,7 @@ Required: url.
 
 ### What does it return?
 
-It returns url, kind, name, brand, color, model, price, images, rating, sku_id, capacity, currency, delivery, features, in_stock, breadcrumb, list_price, product_id, variations, description, review_count, price_options.
+It returns url, kind, name, brand, color, model, price, images, rating, sku_id, capacity, currency, delivery, features, in_stock, condition, breadcrumb, list_price, product_id, variations, description, availability, review_count, price_options, shipping_price, delivery_options.
 
 ### Do I need to be logged in to att.com?
 

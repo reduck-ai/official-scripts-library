@@ -4,7 +4,7 @@ Automatically get Amazon.nl product on amazon.nl. Get an Amazon.nl product page:
 
 - Site: amazon.nl
 - Address: `reduck/amazon.nl/get-product`
-- Updated: 2026-12-14 (v9)
+- Updated: 2026-12-19 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -60,7 +60,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.nl/get-product
 
 ### What does "Get Amazon.nl product" do?
 
-Fetch one Amazon.nl product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title. Amazon.nl takes no postcode from a signed-out visitor (only a country), so the delivery estimate is for the location the browser already has and zip is empty. The returned asin can differ from the requested one when Amazon resolves a variant. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Fetch one Amazon.nl product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title. Amazon.nl takes no postcode from a signed-out visitor (only a country), so the delivery estimate is for the location the browser already has and zip is empty. The returned asin can differ from the requested one when Amazon resolves a variant.
 
 ### How do I automatically get Amazon.nl product on amazon.nl?
 

@@ -1,10 +1,10 @@
 # Get AllYourGames.nl product
 
-Automatically get AllYourGames.nl product on allyourgames.nl. Read one product of the AllYourGames.nl games shop from its URL: name, brand, EAN, price in euros, pictures, labels as the shop writes them (for example "KERST DEAL" or a release date), stock line ("Op voorraad", "Niet op voorraad", "Pre-order"), delivery line, free-shipping badge, its rating out of 10, the count of reviews per star and the reviews the page lists, and the categories it is shown in. A URL that is not a product of the shop fails with cause "not_found". When the shop refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get AllYourGames.nl product on allyourgames.nl. Read one product of the AllYourGames.nl games shop from its URL: name, brand, EAN, price in euros, pictures, labels as the shop writes them (for example "KERST DEAL" or a release date), stock line ("Op voorraad", "Niet op voorraad", "Pre-order"), delivery line, free-shipping badge, its rating out of 10, the count of reviews per star and the reviews the page lists, and the categories it is shown in. A URL that is not a product of the shop fails with cause "not_found".
 
 - Site: allyourgames.nl
 - Address: `reduck/allyourgames.nl/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -48,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/allyourgames.nl/get-product
 
 ### What does "Get AllYourGames.nl product" do?
 
-Read one product of the AllYourGames.nl games shop from its URL: name, brand, EAN, price in euros, pictures, labels as the shop writes them (for example "KERST DEAL" or a release date), stock line ("Op voorraad", "Niet op voorraad", "Pre-order"), delivery line, free-shipping badge, its rating out of 10, the count of reviews per star and the reviews the page lists, and the categories it is shown in. A URL that is not a product of the shop fails with cause "not_found". When the shop refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of the AllYourGames.nl games shop from its URL: name, brand, EAN, price in euros, pictures, labels as the shop writes them (for example "KERST DEAL" or a release date), stock line ("Op voorraad", "Niet op voorraad", "Pre-order"), delivery line, free-shipping badge, its rating out of 10, the count of reviews per star and the reviews the page lists, and the categories it is shown in. A URL that is not a product of the shop fails with cause "not_found".
 
 ### How do I automatically get AllYourGames.nl product on allyourgames.nl?
 

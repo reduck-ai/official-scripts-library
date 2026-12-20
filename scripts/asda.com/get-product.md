@@ -1,10 +1,10 @@
 # Get ASDA Groceries product
 
-Automatically get ASDA Groceries product on asda.com. Read one product of ASDA Groceries (asda.com/groceries) from its URL or its id: name, brand, price in pounds, price per unit, the price before a discount when the page shows one, the offer badge (for example "Any 2 for £4"), size, rating and review count, pictures, its category path, EAN and stock. ASDA shows no delivery line on a product: delivery is booked as a slot for the whole basket, so delivery and shipping_price are null. A product that ASDA no longer lists fails with an error. When ASDA refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically get ASDA Groceries product on asda.com. Read one product of ASDA Groceries (asda.com/groceries) from its URL or its id: name, brand, price in pounds, price per unit, the price before a discount when the page shows one, the offer badge (for example "Any 2 for £4"), size, rating and review count, pictures, its category path, EAN and stock. ASDA shows no delivery line on a product: delivery is booked as a slot for the whole basket, so delivery and shipping_price are null. A product that ASDA no longer lists fails with an error.
 
 - Site: asda.com
 - Address: `reduck/asda.com/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -49,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/asda.com/get-product
 
 ### What does "Get ASDA Groceries product" do?
 
-Read one product of ASDA Groceries (asda.com/groceries) from its URL or its id: name, brand, price in pounds, price per unit, the price before a discount when the page shows one, the offer badge (for example "Any 2 for £4"), size, rating and review count, pictures, its category path, EAN and stock. ASDA shows no delivery line on a product: delivery is booked as a slot for the whole basket, so delivery and shipping_price are null. A product that ASDA no longer lists fails with an error. When ASDA refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Read one product of ASDA Groceries (asda.com/groceries) from its URL or its id: name, brand, price in pounds, price per unit, the price before a discount when the page shows one, the offer badge (for example "Any 2 for £4"), size, rating and review count, pictures, its category path, EAN and stock. ASDA shows no delivery line on a product: delivery is booked as a slot for the whole basket, so delivery and shipping_price are null. A product that ASDA no longer lists fails with an error.
 
 ### How do I automatically get ASDA Groceries product on asda.com?
 

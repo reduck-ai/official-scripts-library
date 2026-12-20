@@ -4,7 +4,7 @@ Automatically list Amazon deals on amazon.com. List the current deals on Amazon.
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/list_deals`
-- Updated: 2026-12-14 (v7)
+- Updated: 2026-12-19 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com/list_deals
 
 ### What does "List Amazon deals" do?
 
-List the deals on Amazon.com's deals page (Today's Deals, Black Friday), one page of 30 at a time: each deal's ASIN, name, URL, images, deal price and list price with their labels as Amazon writes them, the discount badge (for example "50% off"), the deal label (for example "Black Friday Deal", or "Ends in" before a countdown) and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page (Lightning deals, Doorbusters, Top 100+…) by the id from tabs, refinements as group:value taken from refinements (department, brand, customer reviews, Prime programs), a discount range in percent and a price range. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null. When Amazon refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+List the deals on Amazon.com's deals page (Today's Deals, Black Friday), one page of 30 at a time: each deal's ASIN, name, URL, images, deal price and list price with their labels as Amazon writes them, the discount badge (for example "50% off"), the deal label (for example "Black Friday Deal", or "Ends in" before a countdown) and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page (Lightning deals, Doorbusters, Top 100+…) by the id from tabs, refinements as group:value taken from refinements (department, brand, customer reviews, Prime programs), a discount range in percent and a price range. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
 
 ### How do I automatically list Amazon deals on amazon.com?
 

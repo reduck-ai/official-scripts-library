@@ -4,7 +4,7 @@ Automatically get Academy product reviews on academy.com. Read the customer revi
 
 - Site: academy.com
 - Address: `reduck/academy.com/get-product-reviews`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/academy.com/get-product-reviews
 
 ### What does "Get Academy product reviews" do?
 
-Read one page of the customer reviews of an Academy Sports + Outdoors product by its part number, 10 at a time, sorted newest first, most helpful, highest or lowest rated, or oldest, optionally only one star rating, only reviews with photos or only verified purchases. Each review gives its rating, title, text, author, date, recommendation, helpful votes, verified and incentivized badges, the site it was first posted on, photos and secondary ratings. total_results is the count for the filters. A part number with no review returns an empty list, and so does one the site does not know: its review service answers both the same way. Works on a managed browser without a proxy.
+Read one page of the customer reviews of an Academy Sports + Outdoors product by its part number, 10 at a time, sorted newest first, most helpful, highest or lowest rated, or oldest, optionally only one star rating, only reviews with photos or only verified purchases. Each review gives its rating, title, text, author, date, recommendation, helpful votes, verified and incentivized badges, the site it was first posted on, photos and secondary ratings. total_results is the count for the filters. A part number with no review returns an empty list, and so does one the site does not know: its review service answers both the same way.
 
 ### How do I automatically get Academy product reviews on academy.com?
 

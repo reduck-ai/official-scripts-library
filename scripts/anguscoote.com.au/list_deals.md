@@ -1,10 +1,10 @@
 # List Angus & Coote deals
 
-Automatically list Angus & Coote deals on anguscoote.com.au. List the products on sale at Angus & Coote (anguscoote.com.au, Australia), 24 a page, from its Sale page or one of its sections (earrings, rings, watches, gold, diamonds…) by the id from tabs. Each deal gives its id, URL, name, sale price and regular price with their labels as the site writes them ("Now", "Reg."), currency, pictures, badge and sizes. Returns the sections of the sale in tabs, the total count, whether a next page exists, and the sort orders and filters the page offers. An empty list means the section has no product on sale today. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically list Angus & Coote deals on anguscoote.com.au. List the products on sale at Angus & Coote (anguscoote.com.au, Australia), 24 a page, from its Sale page or one of its sections (earrings, rings, watches, gold, diamonds…) by the id from tabs. Each deal gives its id, URL, name, sale price and regular price with their labels as the site writes them ("Now", "Reg."), currency, pictures, badge and sizes. Returns the sections of the sale in tabs, the total count, whether a next page exists, and the sort orders and filters the page offers. An empty list means the section has no product on sale today.
 
 - Site: anguscoote.com.au
 - Address: `reduck/anguscoote.com.au/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/anguscoote.com.au/list_deals
 
 ### What does "List Angus & Coote deals" do?
 
-List the products on sale at Angus & Coote (anguscoote.com.au, Australia), 24 a page, from its Sale page or one of its sections (earrings, rings, watches, gold, diamonds…) by the id from tabs. Each deal gives its id, URL, name, sale price and regular price with their labels as the site writes them ("Now", "Reg."), currency, pictures, badge and sizes. Returns the sections of the sale in tabs, the total count, whether a next page exists, and the sort orders and filters the page offers. An empty list means the section has no product on sale today. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+List the products on sale at Angus & Coote (anguscoote.com.au, Australia), 24 a page, from its Sale page or one of its sections (earrings, rings, watches, gold, diamonds…) by the id from tabs. Each deal gives its id, URL, name, sale price and regular price with their labels as the site writes them ("Now", "Reg."), currency, pictures, badge and sizes. Returns the sections of the sale in tabs, the total count, whether a next page exists, and the sort orders and filters the page offers. An empty list means the section has no product on sale today.
 
 ### How do I automatically list Angus & Coote deals on anguscoote.com.au?
 

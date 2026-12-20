@@ -1,10 +1,10 @@
 # Get AJ Madison product
 
-Automatically get AJ Madison product on ajmadison.com. Read one product of ajmadison.com (US appliance store) from its URL or its model number (sku, as search-products returns it). Returns its name, brand, description, price and the MSRP struck through beside it in US dollars, its pictures, the stock badge, the delivery estimate and the free delivery banner, its rating and review count, its color and the other colors of the same model with their price and stock, and its UPC. When AJ Madison refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get AJ Madison product on ajmadison.com. Read one product of ajmadison.com (US appliance store) from its URL or its model number (sku, as search-products returns it). Returns its name, brand, description, price and the MSRP struck through beside it in US dollars, its pictures, the stock badge, the delivery estimate and the free delivery banner, its rating and review count, its color and the other colors of the same model with their price and stock, and its UPC.
 
 - Site: ajmadison.com
 - Address: `reduck/ajmadison.com/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/ajmadison.com/get-product
 
 ### What does "Get AJ Madison product" do?
 
-Read one product of ajmadison.com (US appliance store) from its URL or its model number (sku, as search-products returns it). Returns its name, brand, description, price and the MSRP struck through beside it in US dollars, its pictures, the stock badge, the delivery estimate and the free delivery banner, its rating and review count, its color and the other colors of the same model with their price and stock, and its UPC. When AJ Madison refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of ajmadison.com (US appliance store) from its URL or its model number (sku, as search-products returns it). Returns its name, brand, description, price and the MSRP struck through beside it in US dollars, its pictures, the stock badge, the delivery estimate and the free delivery banner, its rating and review count, its color and the other colors of the same model with their price and stock, and its UPC.
 
 ### How do I automatically get AJ Madison product on ajmadison.com?
 

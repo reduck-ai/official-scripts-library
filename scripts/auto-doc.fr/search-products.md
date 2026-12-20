@@ -1,10 +1,10 @@
 # Search AUTODOC France (auto-doc.fr) car parts
 
-Automatically search AUTODOC France (auto-doc.fr) car parts on auto-doc.fr. Search the car parts of AUTODOC France (auto-doc.fr) by free text (a part name, a brand, an article or OE number), one page of 20 results at a time. Each result gives its id and URL (which Get AUTODOC France product takes), name, the line under the name, article number, brand, price in euros with VAT, the recommended retail price (PVC) and discount when shown, picture, rating on the site's 10-point scale with its review count, the delivery date line, condition, seller and the specifications the card lists. Shipping is never shown on a result (prices are without delivery costs), so shipping_price is null. Returns the result count the page states and whether a next page exists. A search with no match returns an empty list. When the site refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search AUTODOC France (auto-doc.fr) car parts on auto-doc.fr. Search the car parts of AUTODOC France (auto-doc.fr) by free text (a part name, a brand, an article or OE number), one page of 20 results at a time. Each result gives its id and URL (which Get AUTODOC France product takes), name, the line under the name, article number, brand, price in euros with VAT, the recommended retail price (PVC) and discount when shown, picture, rating on the site's 10-point scale with its review count, the delivery date line, condition, seller and the specifications the card lists. Shipping is never shown on a result (prices are without delivery costs), so shipping_price is null. Returns the result count the page states and whether a next page exists. A search with no match returns an empty list.
 
 - Site: auto-doc.fr
 - Address: `reduck/auto-doc.fr/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/auto-doc.fr/search-products
 
 ### What does "Search AUTODOC France (auto-doc.fr) car parts" do?
 
-Search the car parts of AUTODOC France (auto-doc.fr) by free text (a part name, a brand, an article or OE number), one page of 20 results at a time. Each result gives its id and URL (which Get AUTODOC France product takes), name, the line under the name, article number, brand, price in euros with VAT, the recommended retail price (PVC) and discount when shown, picture, rating on the site's 10-point scale with its review count, the delivery date line, condition, seller and the specifications the card lists. Shipping is never shown on a result (prices are without delivery costs), so shipping_price is null. Returns the result count the page states and whether a next page exists. A search with no match returns an empty list. When the site refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Search the car parts of AUTODOC France (auto-doc.fr) by free text (a part name, a brand, an article or OE number), one page of 20 results at a time. Each result gives its id and URL (which Get AUTODOC France product takes), name, the line under the name, article number, brand, price in euros with VAT, the recommended retail price (PVC) and discount when shown, picture, rating on the site's 10-point scale with its review count, the delivery date line, condition, seller and the specifications the card lists. Shipping is never shown on a result (prices are without delivery costs), so shipping_price is null. Returns the result count the page states and whether a next page exists. A search with no match returns an empty list.
 
 ### How do I automatically search AUTODOC France (auto-doc.fr) car parts on auto-doc.fr?
 

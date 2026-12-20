@@ -1,10 +1,10 @@
 # Search Amazon.ae products
 
-Automatically search Amazon.ae products on amazon.ae. Search Amazon.ae (United Arab Emirates) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results: query, page, url, currency, has_next_page and items (asin, name, url, price, list_price, rating, review_count, images, availability, delivery, shipping_price, condition, sponsored, deal, badges, formats). deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: UAE dirhams unless the browser prefers another. Delivery lines are for the store's default location (Dubai). has_next_page is false on the last page, on a page past the last one and when nothing matches; then Amazon can still show a few unrelated sponsored products. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
+Automatically search Amazon.ae products on amazon.ae. Search Amazon.ae (United Arab Emirates) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results: query, page, url, currency, has_next_page and items (asin, name, url, price, list_price, rating, review_count, images, availability, delivery, shipping_price, condition, sponsored, deal, badges, formats). deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: UAE dirhams unless the browser prefers another. Delivery lines are for the store's default location (Dubai). has_next_page is false on the last page, on a page past the last one and when nothing matches; then Amazon can still show a few unrelated sponsored products.
 
 - Site: amazon.ae
 - Address: `reduck/amazon.ae/search-products`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.ae/search-products
 
 ### What does "Search Amazon.ae products" do?
 
-Search Amazon.ae (United Arab Emirates) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results: query, page, url, currency, has_next_page and items (asin, name, url, price, list_price, rating, review_count, images, availability, delivery, shipping_price, condition, sponsored, deal, badges, formats). deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: UAE dirhams unless the browser prefers another. Delivery lines are for the store's default location (Dubai). has_next_page is false on the last page, on a page past the last one and when nothing matches; then Amazon can still show a few unrelated sponsored products. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
+Search Amazon.ae (United Arab Emirates) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results: query, page, url, currency, has_next_page and items (asin, name, url, price, list_price, rating, review_count, images, availability, delivery, shipping_price, condition, sponsored, deal, badges, formats). deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: UAE dirhams unless the browser prefers another. Delivery lines are for the store's default location (Dubai). has_next_page is false on the last page, on a page past the last one and when nothing matches; then Amazon can still show a few unrelated sponsored products.
 
 ### How do I automatically search Amazon.ae products on amazon.ae?
 

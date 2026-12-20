@@ -1,10 +1,10 @@
 # List Ace Hardware deals
 
-Automatically list Ace Hardware deals on acehardware.com. List the products of acehardware.com's Sales & Specials pages, 30 a page: by default the page its Deals menu opens (Top Sales and Specials), or another sales page by the id from tabs. Each deal gives its item number, name, URL, brand, price and the struck-through price before the discount, currency, images, rating and review count, badges such as Sale or Clearance, the card's promotion line, and its pickup and shipping lines for the store the site picks from the browser's location. Takes the sort orders and the filters of the page (category, brand, price, special offers such as Sale, Clearance or Buy & Get, rating), whose values come back in filters. Returns tabs (the sales pages of the site, with their ids), total_results and has_next_page. A sales page with no product returns an empty list. When Ace Hardware refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Ace Hardware deals on acehardware.com. List the products of acehardware.com's Sales & Specials pages, 30 a page: by default the page its Deals menu opens (Top Sales and Specials), or another sales page by the id from tabs. Each deal gives its item number, name, URL, brand, price and the struck-through price before the discount, currency, images, rating and review count, badges such as Sale or Clearance, the card's promotion line, and its pickup and shipping lines for the store the site picks from the browser's location. Takes the sort orders and the filters of the page (category, brand, price, special offers such as Sale, Clearance or Buy & Get, rating), whose values come back in filters. Returns tabs (the sales pages of the site, with their ids), total_results and has_next_page. A sales page with no product returns an empty list.
 
 - Site: acehardware.com
 - Address: `reduck/acehardware.com/list_deals`
-- Updated: 2026-12-18 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/acehardware.com/list_deals
 
 ### What does "List Ace Hardware deals" do?
 
-List the products of acehardware.com's Sales & Specials pages, 30 a page: by default the page its Deals menu opens (Top Sales and Specials), or another sales page by the id from tabs. Each deal gives its item number, name, URL, brand, price and the struck-through price before the discount, currency, images, rating and review count, badges such as Sale or Clearance, the card's promotion line, and its pickup and shipping lines for the store the site picks from the browser's location. Takes the sort orders and the filters of the page (category, brand, price, special offers such as Sale, Clearance or Buy & Get, rating), whose values come back in filters. Returns tabs (the sales pages of the site, with their ids), total_results and has_next_page. A sales page with no product returns an empty list. When Ace Hardware refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products of acehardware.com's Sales & Specials pages, 30 a page: by default the page its Deals menu opens (Top Sales and Specials), or another sales page by the id from tabs. Each deal gives its item number, name, URL, brand, price and the struck-through price before the discount, currency, images, rating and review count, badges such as Sale or Clearance, the card's promotion line, and its pickup and shipping lines for the store the site picks from the browser's location. Takes the sort orders and the filters of the page (category, brand, price, special offers such as Sale, Clearance or Buy & Get, rating), whose values come back in filters. Returns tabs (the sales pages of the site, with their ids), total_results and has_next_page. A sales page with no product returns an empty list.
 
 ### How do I automatically list Ace Hardware deals on acehardware.com?
 

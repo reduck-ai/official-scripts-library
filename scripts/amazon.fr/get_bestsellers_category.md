@@ -4,7 +4,7 @@ Automatically get Amazon.fr Bestsellers by Category on amazon.fr. Get Amazon.fr'
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get_bestsellers_category`
-- Updated: 2026-12-14 (v4)
+- Updated: 2026-12-19 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.fr/get_bestsellers_category
 
 ### What does "Get Amazon.fr Bestsellers by Category" do?
 
-Reads Amazon.fr's Best Sellers list for a top-level category (rank, title, price, rating, review count). Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
+Reads Amazon.fr's Best Sellers list for a top-level category (rank, title, price, rating, review count). Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another.
 
 ### How do I automatically get Amazon.fr Bestsellers by Category on amazon.fr?
 

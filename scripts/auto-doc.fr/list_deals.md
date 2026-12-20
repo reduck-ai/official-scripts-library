@@ -1,10 +1,10 @@
 # List AUTODOC France (auto-doc.fr) deals
 
-Automatically list AUTODOC France (auto-doc.fr) deals on auto-doc.fr. List the products on offer at AUTODOC France (auto-doc.fr), from the offers of its "Offres %" page, 20 at a time. The page is made of promotion banners: each one that leads to a list of products is a tab, with its id and its banner picture. Without a tab, the first one is read. Each deal gives its id and URL (which Get AUTODOC France product takes), name, brand, article number, price in euros with VAT, the recommended retail price (PVC) it is compared to and the discount badge, picture, rating on the site's 10-point scale and review count, delivery date line when the page loaded it, condition, seller and specifications. Tabs change with each promotion: read them from tabs, never keep an old id. When the offers page holds no promotion list, deals is empty. When the site refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list AUTODOC France (auto-doc.fr) deals on auto-doc.fr. List the products on offer at AUTODOC France (auto-doc.fr), from the offers of its "Offres %" page, 20 at a time. The page is made of promotion banners: each one that leads to a list of products is a tab, with its id and its banner picture. Without a tab, the first one is read. Each deal gives its id and URL (which Get AUTODOC France product takes), name, brand, article number, price in euros with VAT, the recommended retail price (PVC) it is compared to and the discount badge, picture, rating on the site's 10-point scale and review count, delivery date line when the page loaded it, condition, seller and specifications. Tabs change with each promotion: read them from tabs, never keep an old id. When the offers page holds no promotion list, deals is empty.
 
 - Site: auto-doc.fr
 - Address: `reduck/auto-doc.fr/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/auto-doc.fr/list_deals
 
 ### What does "List AUTODOC France (auto-doc.fr) deals" do?
 
-List the products on offer at AUTODOC France (auto-doc.fr), from the offers of its "Offres %" page, 20 at a time. The page is made of promotion banners: each one that leads to a list of products is a tab, with its id and its banner picture. Without a tab, the first one is read. Each deal gives its id and URL (which Get AUTODOC France product takes), name, brand, article number, price in euros with VAT, the recommended retail price (PVC) it is compared to and the discount badge, picture, rating on the site's 10-point scale and review count, delivery date line when the page loaded it, condition, seller and specifications. Tabs change with each promotion: read them from tabs, never keep an old id. When the offers page holds no promotion list, deals is empty. When the site refuses the browser, the run fails with cause "blocked": run it again on another browser.
+List the products on offer at AUTODOC France (auto-doc.fr), from the offers of its "Offres %" page, 20 at a time. The page is made of promotion banners: each one that leads to a list of products is a tab, with its id and its banner picture. Without a tab, the first one is read. Each deal gives its id and URL (which Get AUTODOC France product takes), name, brand, article number, price in euros with VAT, the recommended retail price (PVC) it is compared to and the discount badge, picture, rating on the site's 10-point scale and review count, delivery date line when the page loaded it, condition, seller and specifications. Tabs change with each promotion: read them from tabs, never keep an old id. When the offers page holds no promotion list, deals is empty.
 
 ### How do I automatically list AUTODOC France (auto-doc.fr) deals on auto-doc.fr?
 

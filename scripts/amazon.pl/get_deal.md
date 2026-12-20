@@ -4,7 +4,7 @@ Automatically get an Amazon.pl deal on amazon.pl. Read one Amazon.pl deal and ev
 
 - Site: amazon.pl
 - Address: `reduck/amazon.pl/get_deal`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.pl/get_deal
 
 ### What does "Get an Amazon.pl deal" do?
 
-Read one deal on Amazon.pl by its deal id (the 8-character id in an amazon.pl/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, title, URL, image, deal price and list price with their labels, rating, review count and brand. A deal that Amazon shows no product for is refused. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
+Read one deal on Amazon.pl by its deal id (the 8-character id in an amazon.pl/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, title, URL, image, deal price and list price with their labels, rating, review count and brand. A deal that Amazon shows no product for is refused.
 
 ### How do I automatically get an Amazon.pl deal on amazon.pl?
 

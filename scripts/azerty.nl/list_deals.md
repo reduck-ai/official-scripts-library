@@ -1,10 +1,10 @@
 # List Azerty.nl sale products
 
-Automatically list Azerty.nl sale products on azerty.nl. List the products of Azerty.nl's Sale page (Aanbiedingen, kortingen en deals), one page at a time, with the shop's sort orders and page size: each product's URL, article number, name, short specifications, price in euros with and without VAT, the former price when the card shows one, picture, delivery line and labels (Sale, Kersttip). The Sale cards show no price before the discount, so list_price is usually null. tabs lists the sections the Sale page links to (for example voordeelbundels for bundles, kerst for Christmas gifts); pass a tab's id to read that section. An unknown section fails with cause "not_found". When Azerty refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically list Azerty.nl sale products on azerty.nl. List the products of Azerty.nl's Sale page (Aanbiedingen, kortingen en deals), one page at a time, with the shop's sort orders and page size: each product's URL, article number, name, short specifications, price in euros with and without VAT, the former price when the card shows one, picture, delivery line and labels (Sale, Kersttip). The Sale cards show no price before the discount, so list_price is usually null. tabs lists the sections the Sale page links to (for example voordeelbundels for bundles, kerst for Christmas gifts); pass a tab's id to read that section. An unknown section fails with cause "not_found".
 
 - Site: azerty.nl
 - Address: `reduck/azerty.nl/list_deals`
-- Updated: 2026-12-18 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/azerty.nl/list_deals
 
 ### What does "List Azerty.nl sale products" do?
 
-List the products of Azerty.nl's Sale page (Aanbiedingen, kortingen en deals), one page at a time, with the shop's sort orders and page size: each product's URL, article number, name, short specifications, price in euros with and without VAT, the former price when the card shows one, picture, delivery line and labels (Sale, Kersttip). The Sale cards show no price before the discount, so list_price is usually null. tabs lists the sections the Sale page links to (for example voordeelbundels for bundles, kerst for Christmas gifts); pass a tab's id to read that section. An unknown section fails with cause "not_found". When Azerty refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+List the products of Azerty.nl's Sale page (Aanbiedingen, kortingen en deals), one page at a time, with the shop's sort orders and page size: each product's URL, article number, name, short specifications, price in euros with and without VAT, the former price when the card shows one, picture, delivery line and labels (Sale, Kersttip). The Sale cards show no price before the discount, so list_price is usually null. tabs lists the sections the Sale page links to (for example voordeelbundels for bundles, kerst for Christmas gifts); pass a tab's id to read that section. An unknown section fails with cause "not_found".
 
 ### How do I automatically list Azerty.nl sale products on azerty.nl?
 

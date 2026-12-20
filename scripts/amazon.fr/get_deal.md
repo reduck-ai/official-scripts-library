@@ -4,7 +4,7 @@ Automatically get an Amazon.fr deal on amazon.fr. Get one Amazon.fr deal and eve
 
 - Site: amazon.fr
 - Address: `reduck/amazon.fr/get_deal`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.fr/get_deal
 
 ### What does "Get an Amazon.fr deal" do?
 
-Get one Amazon.fr deal by its id (deal_id from List Amazon.fr deals or Get Amazon.fr product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, name, URL, images, deal price and list price, rating and review count. A deal card shows no delivery line: shipping_price and delivery are null. A deal that has ended or does not exist is refused with a message that says so. When Amazon refuses this browser, the run fails with cause "blocked": run it again from another browser.
+Get one Amazon.fr deal by its id (deal_id from List Amazon.fr deals or Get Amazon.fr product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, name, URL, images, deal price and list price, rating and review count. A deal card shows no delivery line: shipping_price and delivery are null. A deal that has ended or does not exist is refused with a message that says so.
 
 ### How do I automatically get an Amazon.fr deal on amazon.fr?
 

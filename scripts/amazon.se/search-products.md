@@ -1,10 +1,10 @@
 # Search Amazon.se products
 
-Automatically search Amazon.se products on amazon.se. Search Amazon.se by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. Prices are in the currency the store displays, returned as currency: Swedish kronor unless the browser prefers another. Pinned to a Swedish postcode. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Amazon.se products on amazon.se. Search Amazon.se by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. Prices are in the currency the store displays, returned as currency: Swedish kronor unless the browser prefers another. Pinned to a Swedish postcode.
 
 - Site: amazon.se
 - Address: `reduck/amazon.se/search-products`
-- Updated: 2026-12-15 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.se/search-products
 
 ### What does "Search Amazon.se products" do?
 
-Search Amazon.se by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. Prices are in the currency the store displays, returned as currency: Swedish kronor unless the browser prefers another. Pinned to a Swedish postcode. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Search Amazon.se by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. Prices are in the currency the store displays, returned as currency: Swedish kronor unless the browser prefers another. Pinned to a Swedish postcode.
 
 ### How do I automatically search Amazon.se products on amazon.se?
 

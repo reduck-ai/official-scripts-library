@@ -1,10 +1,10 @@
 # List AllYourGames.nl deals
 
-Automatically list AllYourGames.nl deals on allyourgames.nl. List the products of the deals pages of the AllYourGames.nl games shop (for example "KERST DEALS"), one page at a time: name, URL, price in euros, price before discount when the card shows one, pictures, labels as the shop writes them, stock line and delivery line. Returns the deals pages the shop has now in tabs; pass a tab id to read that page, else the first one is read. When the shop has no deals page now, deals and tabs are empty. When the shop refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list AllYourGames.nl deals on allyourgames.nl. List the products of the deals pages of the AllYourGames.nl games shop (for example "KERST DEALS"), one page at a time: name, URL, price in euros, price before discount when the card shows one, pictures, labels as the shop writes them, stock line and delivery line. Returns the deals pages the shop has now in tabs; pass a tab id to read that page, else the first one is read. When the shop has no deals page now, deals and tabs are empty.
 
 - Site: allyourgames.nl
 - Address: `reduck/allyourgames.nl/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/allyourgames.nl/list_deals
 
 ### What does "List AllYourGames.nl deals" do?
 
-List the products of the deals pages of the AllYourGames.nl games shop (for example "KERST DEALS"), one page at a time: name, URL, price in euros, price before discount when the card shows one, pictures, labels as the shop writes them, stock line and delivery line. Returns the deals pages the shop has now in tabs; pass a tab id to read that page, else the first one is read. When the shop has no deals page now, deals and tabs are empty. When the shop refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products of the deals pages of the AllYourGames.nl games shop (for example "KERST DEALS"), one page at a time: name, URL, price in euros, price before discount when the card shows one, pictures, labels as the shop writes them, stock line and delivery line. Returns the deals pages the shop has now in tabs; pass a tab id to read that page, else the first one is read. When the shop has no deals page now, deals and tabs are empty.
 
 ### How do I automatically list AllYourGames.nl deals on allyourgames.nl?
 

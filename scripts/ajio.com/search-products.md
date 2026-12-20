@@ -4,7 +4,7 @@ Automatically search AJIO products on ajio.com. Search AJIO products by keywords
 
 - Site: ajio.com
 - Address: `reduck/ajio.com/search-products`
-- Updated: 2026-12-18 (v4)
+- Updated: 2026-12-19 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/ajio.com/search-products
 
 ### What does "Search AJIO products" do?
 
-Search AJIO (ajio.com, India) by keywords, one page at a time in the store's order of relevance: for each product its code (pass it to Get AJIO product), name, brand, link, price and price before discount in Indian rupees, discount, category, image, and its rating and rating count when the card shows them, plus the total number of results and pages. A search card shows no stock, delivery or condition: those fields are null. A search with no match, or a page after the last, gives an empty list. When AJIO refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search AJIO (ajio.com, India) by keywords, one page at a time in the store's order of relevance: for each product its code (pass it to Get AJIO product), name, brand, link, price and price before discount in Indian rupees, discount, category, image, and its rating and rating count when the card shows them, plus the total number of results and pages. A search card shows no stock, delivery or condition: those fields are null. A search with no match, or a page after the last, gives an empty list.
 
 ### How do I automatically search AJIO products on ajio.com?
 

@@ -1,10 +1,10 @@
 # List Alternate deals
 
-Automatically list Alternate deals on alternate.de. List the deals of Alternate Germany (alternate.de, the German store) from its TagesDeals page: each deal with its Alternate product id (Art.-Nr.), name, brand, variant line, link, image, deal price and the struck-through price before it (the manufacturer's UVP or Alternate's earlier price, when the card shows one) in euros, VAT included, its badges (Adventsdeal, Wochendeal), the share still available at the deal price and the countdown as the page writes them, rating and review count, availability and key specifications. The page shows its sections together (TAGESDEALS, the deals of the day; WOCHENDEALS, the deals of the week): tabs lists them, and each deal names its section in tab. Shipping and delivery are null: a deal card shows neither, Get Alternate product gives them. Run it with a German address (browser "cloud", country "DE"): Alternate shows a datacenter browser higher prices.
+Automatically list Alternate deals on alternate.de. List the deals of Alternate Germany (alternate.de, the German store) from its TagesDeals page: each deal with its Alternate product id (Art.-Nr.), name, brand, variant line, link, image, deal price and the struck-through price before it (the manufacturer's UVP or Alternate's earlier price, when the card shows one) in euros, VAT included, its badges (Adventsdeal, Wochendeal), the share still available at the deal price and the countdown as the page writes them, rating and review count, availability and key specifications. The page shows its sections together (TAGESDEALS, the deals of the day; WOCHENDEALS, the deals of the week): tabs lists them, and each deal names its section in tab. Shipping and delivery are null: a deal card shows neither, Get Alternate product gives them.
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ It takes no input.
 
 ### What does "List Alternate deals" do?
 
-List the deals of Alternate Germany (alternate.de, the German store) from its TagesDeals page: each deal with its Alternate product id (Art.-Nr.), name, brand, variant line, link, image, deal price and the struck-through price before it (the manufacturer's UVP or Alternate's earlier price, when the card shows one) in euros, VAT included, its badges (Adventsdeal, Wochendeal), the share still available at the deal price and the countdown as the page writes them, rating and review count, availability and key specifications. The page shows its sections together (TAGESDEALS, the deals of the day; WOCHENDEALS, the deals of the week): tabs lists them, and each deal names its section in tab. Shipping and delivery are null: a deal card shows neither, Get Alternate product gives them. Run it with a German address (browser "cloud", country "DE"): Alternate shows a datacenter browser higher prices.
+List the deals of Alternate Germany (alternate.de, the German store) from its TagesDeals page: each deal with its Alternate product id (Art.-Nr.), name, brand, variant line, link, image, deal price and the struck-through price before it (the manufacturer's UVP or Alternate's earlier price, when the card shows one) in euros, VAT included, its badges (Adventsdeal, Wochendeal), the share still available at the deal price and the countdown as the page writes them, rating and review count, availability and key specifications. The page shows its sections together (TAGESDEALS, the deals of the day; WOCHENDEALS, the deals of the week): tabs lists them, and each deal names its section in tab. Shipping and delivery are null: a deal card shows neither, Get Alternate product gives them.
 
 ### How do I automatically list Alternate deals on alternate.de?
 

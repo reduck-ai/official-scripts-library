@@ -4,7 +4,7 @@ Automatically get Academy product on academy.com. Get an Academy Sports + Outdoo
 
 - Site: academy.com
 - Address: `reduck/academy.com/get-product`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-19 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,25 +28,30 @@ npx @reduck-ai/cli@latest run --script reduck/academy.com/get-product
 - `id` (string, required): The product's name in its link.
 - `url` (string, required)
 - `name` (string, required)
-- `images` (array, required): Empty: the script does not read the pictures.
+- `images` (array, required): The pictures of the colour the page opens on, main one first.
 - `currency` (string, required): The currency of price, as a code: USD.
 - `variants` (array, required)
 - `part_number` (string, required): The site's product number, as Get Academy product reviews takes it.
 - `brand` (string | null, optional)
-- `price` (number | null, optional): Lowest price of the variants, in US dollars.
+- `price` (number | null, optional): The price of the variant the page opens on, in US dollars.
 - `rating` (number | null, optional): Average stars out of 5.
+- `delivery` (string | null, optional): The shipping estimate of the page's shipping option (Shipping Dec. 28-Dec. 29). Null when the item cannot ship or the site gave no estimate.
 - `features` (array, optional)
+- `condition` (string | null, optional): Null: Academy sells new items and shows no condition.
 - `price_max` (number | null, optional)
+- `price_min` (number | null, optional): Lowest price of the variants.
 - `breadcrumb` (array, optional)
 - `description` (string | null, optional)
+- `availability` (string | null, optional): The online stock line of the variant the page opens on, in the site's words (In Stock Online, Out Of Stock), else its store pickup line.
 - `review_count` (integer | null, optional)
+- `shipping_price` (number | null, optional): In US dollars: 0 when the site marks the item free to ship. Null when it shows no price.
 - `specifications` (array, optional)
 
 ## FAQ
 
 ### What does "Get Academy product" do?
 
-Read one Academy Sports + Outdoors product page from its link or the product name in its link: part number, name, brand, breadcrumb, price range in US dollars, rating and review count, description, features, specifications, and every variant (color, size, volume) with its sku, price, regular price, savings, image, badge and online stock (status and quantity, as the site states them). A product the site does not know fails with an error that says so. Run it on a managed browser with the country set to US. Without a country, or on a browser outside the US, Academy can show a "Press & Hold" check that no script can pass.
+Read one Academy Sports + Outdoors product page from its link or the product name in its link: part number, name, brand, breadcrumb, price range in US dollars, rating and review count, description, features, specifications, and every variant (color, size, volume) with its sku, price, regular price, savings, image, badge and online stock (status and quantity, as the site states them). A product the site does not know fails with an error that says so.
 
 ### How do I automatically get Academy product on academy.com?
 
@@ -62,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, currency, features, variants, price_max, breadcrumb, description, part_number, review_count, specifications.
+It returns id, url, name, brand, price, images, rating, currency, delivery, features, variants, condition, price_max, price_min, breadcrumb, description, part_number, availability, review_count, shipping_price, specifications.
 
 ### Do I need to be logged in to academy.com?
 

@@ -1,10 +1,10 @@
 # Get Aaron's product reviews
 
-Automatically get Aaron's product reviews on aarons.com. Read the customer reviews of one Aaron's (rent-to-own) product, from its URL or its SKU, 8 per page as the product's reviews panel shows them, with the panel's sort orders (most relevant, most helpful, highest or lowest rating, most recent) and its star filter. Returns each review's rating, title, text, date, author, location, whether the reviewer recommends the product, helpful and not-helpful votes, badges, photo links and, for a review first posted elsewhere, its source site; plus the product's overall rating, review count, recommend count and star distribution, the number of reviews that match the sort and filter, and whether a next page exists (pass page to continue). A product with no reviews returns reviews empty. Ratings-only submissions without text are not listed, as on the panel. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), because the site blocks other browsers.
+Automatically get Aaron's product reviews on aarons.com. Read the customer reviews of one Aaron's (rent-to-own) product, from its URL or its SKU, 8 per page as the product's reviews panel shows them, with the panel's sort orders (most relevant, most helpful, highest or lowest rating, most recent) and its star filter. Returns each review's rating, title, text, date, author, location, whether the reviewer recommends the product, helpful and not-helpful votes, badges, photo links and, for a review first posted elsewhere, its source site; plus the product's overall rating, review count, recommend count and star distribution, the number of reviews that match the sort and filter, and whether a next page exists (pass page to continue). A product with no reviews returns reviews empty. Ratings-only submissions without text are not listed, as on the panel.
 
 - Site: aarons.com
 - Address: `reduck/aarons.com/get-product-reviews`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/aarons.com/get-product-reviews
 
 ### What does "Get Aaron's product reviews" do?
 
-Read the customer reviews of one Aaron's (rent-to-own) product, from its URL or its SKU, 8 per page as the product's reviews panel shows them, with the panel's sort orders (most relevant, most helpful, highest or lowest rating, most recent) and its star filter. Returns each review's rating, title, text, date, author, location, whether the reviewer recommends the product, helpful and not-helpful votes, badges, photo links and, for a review first posted elsewhere, its source site; plus the product's overall rating, review count, recommend count and star distribution, the number of reviews that match the sort and filter, and whether a next page exists (pass page to continue). A product with no reviews returns reviews empty. Ratings-only submissions without text are not listed, as on the panel. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), because the site blocks other browsers.
+Read the customer reviews of one Aaron's (rent-to-own) product, from its URL or its SKU, 8 per page as the product's reviews panel shows them, with the panel's sort orders (most relevant, most helpful, highest or lowest rating, most recent) and its star filter. Returns each review's rating, title, text, date, author, location, whether the reviewer recommends the product, helpful and not-helpful votes, badges, photo links and, for a review first posted elsewhere, its source site; plus the product's overall rating, review count, recommend count and star distribution, the number of reviews that match the sort and filter, and whether a next page exists (pass page to continue). A product with no reviews returns reviews empty. Ratings-only submissions without text are not listed, as on the panel.
 
 ### How do I automatically get Aaron's product reviews on aarons.com?
 

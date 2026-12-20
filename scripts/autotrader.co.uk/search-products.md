@@ -1,10 +1,10 @@
 # Search Autotrader UK cars
 
-Automatically search Autotrader UK cars on autotrader.co.uk. Search the used and new cars for sale on Autotrader UK, by free text, make and model, price range and any of the site's other filters (fuel type, body type, gearbox, year, mileage, distance...), around a UK postcode, with the site's sort orders. Returns one page of results (about 25 adverts) with their advert id, name, price in pounds, pictures, mileage, registration, Autotrader's price rating, location, seller type and dealer rating, plus the total count and has_next_page. Promoted and featured adverts are included and marked sponsored. A search with no match returns an empty list. When Autotrader refuses this browser, the run fails with cause "blocked": run it again on another browser, from the United Kingdom.
+Automatically search Autotrader UK cars on autotrader.co.uk. Search the used and new cars for sale on Autotrader UK, by free text, make and model, price range and any of the site's other filters (fuel type, body type, gearbox, year, mileage, distance...), around a UK postcode, with the site's sort orders. Returns one page of results (about 25 adverts) with their advert id, name, price in pounds, pictures, mileage, registration, Autotrader's price rating, location, seller type and dealer rating, plus the total count and has_next_page. Promoted and featured adverts are included and marked sponsored. A search with no match returns an empty list.
 
 - Site: autotrader.co.uk
 - Address: `reduck/autotrader.co.uk/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -41,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/autotrader.co.uk/search-products
 
 ### What does "Search Autotrader UK cars" do?
 
-Search the used and new cars for sale on Autotrader UK, by free text, make and model, price range and any of the site's other filters (fuel type, body type, gearbox, year, mileage, distance...), around a UK postcode, with the site's sort orders. Returns one page of results (about 25 adverts) with their advert id, name, price in pounds, pictures, mileage, registration, Autotrader's price rating, location, seller type and dealer rating, plus the total count and has_next_page. Promoted and featured adverts are included and marked sponsored. A search with no match returns an empty list. When Autotrader refuses this browser, the run fails with cause "blocked": run it again on another browser, from the United Kingdom.
+Search the used and new cars for sale on Autotrader UK, by free text, make and model, price range and any of the site's other filters (fuel type, body type, gearbox, year, mileage, distance...), around a UK postcode, with the site's sort orders. Returns one page of results (about 25 adverts) with their advert id, name, price in pounds, pictures, mileage, registration, Autotrader's price rating, location, seller type and dealer rating, plus the total count and has_next_page. Promoted and featured adverts are included and marked sponsored. A search with no match returns an empty list.
 
 ### How do I automatically search Autotrader UK cars on autotrader.co.uk?
 

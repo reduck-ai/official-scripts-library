@@ -4,7 +4,7 @@ Automatically get Alza.cz product on alza.cz. Get the name, brand, price in Czec
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-19 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -31,12 +31,16 @@ npx @reduck-ai/cli@latest run --script reduck/alza.cz/get-product
 - `brand` (string | null, required)
 - `price` (number | null, required): Current price in Czech crowns, taxes included.
 - `images` (array, required)
+- `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
+- `delivery` (string | null, required): Null: the page shows no delivery line to an address until the shopper gives one, only pickup promotions.
+- `condition` (string | null, required): The selected condition option of the page, for example Nový or Použitý. Null when the page offers none.
 - `productId` (string, required)
 - `description` (string | null, required)
-- `ratingCount` (integer | null, required)
-- `ratingValue` (number | null, required)
-- `availability` (string | null, required): Availability as the site declares it, for example InStock.
+- `availability` (string | null, required): The page's stock line, in its words, for example Skladem > 5 ks. Null when the site gave none.
+- `review_count` (integer | null, required): The number of ratings shown beside the stars.
+- `shipping_price` (number | null, required): Null: the page shows no price of delivery to an address until the shopper gives one.
+- `stock_status` (string | null, optional): The stock status the page declares in its data, for example InStock.
 
 ## FAQ
 
@@ -58,7 +62,7 @@ Required: url.
 
 ### What does it return?
 
-It returns url, code, name, brand, price, images, currency, productId, description, ratingCount, ratingValue, availability.
+It returns url, code, name, brand, price, images, rating, currency, delivery, condition, productId, description, availability, review_count, stock_status, shipping_price.
 
 ### Do I need to be logged in to alza.cz?
 

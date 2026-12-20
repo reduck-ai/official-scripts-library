@@ -1,10 +1,10 @@
 # List Autotrader UK new car deals
 
-Automatically list Autotrader UK new car deals on autotrader.co.uk. List the brand new cars that Autotrader UK sells below the manufacturer's RRP: the full list behind "Brand new car deals" on its deals page, one page of about 25 at a time, around a UK postcode, optionally for one make and model and with the site's sort orders. Each deal gives its advert id (for get-product), name, price and RRP in pounds, the saving, pictures, stock line, location and dealer rating. Autotrader mixes a few lease offers into this list: they show a monthly price and no cash price, so their price is null. Returns tabs (the deals sections of the site), total_results and has_next_page. When Autotrader refuses this browser, the run fails with cause "blocked": run it again on another browser, from the United Kingdom.
+Automatically list Autotrader UK new car deals on autotrader.co.uk. List the brand new cars that Autotrader UK sells below the manufacturer's RRP: the full list behind "Brand new car deals" on its deals page, one page of about 25 at a time, around a UK postcode, optionally for one make and model and with the site's sort orders. Each deal gives its advert id (for get-product), name, price and RRP in pounds, the saving, pictures, stock line, location and dealer rating. Autotrader mixes a few lease offers into this list: they show a monthly price and no cash price, so their price is null. Returns tabs (the deals sections of the site), total_results and has_next_page.
 
 - Site: autotrader.co.uk
 - Address: `reduck/autotrader.co.uk/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/autotrader.co.uk/list_deals
 
 ### What does "List Autotrader UK new car deals" do?
 
-List the brand new cars that Autotrader UK sells below the manufacturer's RRP: the full list behind "Brand new car deals" on its deals page, one page of about 25 at a time, around a UK postcode, optionally for one make and model and with the site's sort orders. Each deal gives its advert id (for get-product), name, price and RRP in pounds, the saving, pictures, stock line, location and dealer rating. Autotrader mixes a few lease offers into this list: they show a monthly price and no cash price, so their price is null. Returns tabs (the deals sections of the site), total_results and has_next_page. When Autotrader refuses this browser, the run fails with cause "blocked": run it again on another browser, from the United Kingdom.
+List the brand new cars that Autotrader UK sells below the manufacturer's RRP: the full list behind "Brand new car deals" on its deals page, one page of about 25 at a time, around a UK postcode, optionally for one make and model and with the site's sort orders. Each deal gives its advert id (for get-product), name, price and RRP in pounds, the saving, pictures, stock line, location and dealer rating. Autotrader mixes a few lease offers into this list: they show a monthly price and no cash price, so their price is null. Returns tabs (the deals sections of the site), total_results and has_next_page.
 
 ### How do I automatically list Autotrader UK new car deals on autotrader.co.uk?
 

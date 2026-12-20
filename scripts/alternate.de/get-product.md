@@ -4,7 +4,7 @@ Automatically get Alternate product on alternate.de. Get an Alternate Germany pr
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/get-product`
-- Updated: 2026-12-18 (v5)
+- Updated: 2026-12-19 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -52,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/alternate.de/get-product
 
 ### What does "Get Alternate product" do?
 
-Get one product of Alternate Germany (alternate.de, the German store) from its Alternate product id (Art.-Nr.) or product page link: name, brand, category, link, image, description, barcode number, manufacturer part number, price and currency (euros, VAT included), availability in the page's words (Sofort verfügbar), condition, seller, average rating out of 5 and review count, the shipping price beside the price (Versandkosten ab, the cheapest option), the delivery line (Lieferung zwischen Mi. 23. und Do. 24. Dezember), and whether the page offers an add to cart button. An id that is not an Alternate product fails with an error that says so. Run it with a German address (browser "cloud", country "DE"): Alternate shows a datacenter browser higher prices.
+Get one product of Alternate Germany (alternate.de, the German store) from its Alternate product id (Art.-Nr.) or product page link: name, brand, category, link, image, description, barcode number, manufacturer part number, price and currency (euros, VAT included), availability in the page's words (Sofort verfügbar), condition, seller, average rating out of 5 and review count, the shipping price beside the price (Versandkosten ab, the cheapest option), the delivery line (Lieferung zwischen Mi. 23. und Do. 24. Dezember), and whether the page offers an add to cart button. An id that is not an Alternate product fails with an error that says so.
 
 ### How do I automatically get Alternate product on alternate.de?
 

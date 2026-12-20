@@ -4,7 +4,7 @@ Automatically search Amazon.co.jp products on amazon.co.jp. Search Amazon.co.jp 
 
 - Site: amazon.co.jp
 - Address: `reduck/amazon.co.jp/search-products`
-- Updated: 2026-12-14 (v7)
+- Updated: 2026-12-19 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.jp/search-products
 
 ### What does "Search Amazon.co.jp products" do?
 
-Search Amazon.co.jp by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, availability, condition, delivery, shipping_price, images, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: Japanese yen unless the browser prefers another. Pinned to a Japanese postcode. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Search Amazon.co.jp by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, availability, condition, delivery, shipping_price, images, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: Japanese yen unless the browser prefers another. Pinned to a Japanese postcode.
 
 ### How do I automatically search Amazon.co.jp products on amazon.co.jp?
 

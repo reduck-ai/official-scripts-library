@@ -4,7 +4,7 @@ Automatically get Amazon.de product on amazon.de. Get the details of one Amazon.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/get-product`
-- Updated: 2026-12-14 (v11)
+- Updated: 2026-12-19 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -61,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.de/get-product
 
 ### What does "Get Amazon.de product" do?
 
-Fetch a single Amazon.de product page by ASIN. Returns name, byline, brand, price and its currency, list_price, shipping_price, delivery, rating, review_count, rating_breakdown, availability, condition, breadcrumb, images, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. delivery is the first delivery line of the featured offer, as the page writes it, with its condition ("FREE delivery Thursday, 10 December on eligible first order."). shipping_price is the amount that line adds to price: 0 when delivery is free with no condition, null when the line shows no price or a price under a condition (a first order, an order minimum). availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Befristetes Angebot" or "Black Friday Deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. Audible audiobook ASINs open Audible's own product page instead, so they fail at once with an error that gives that page's URL. When Amazon refuses the browser, the run fails at once with cause "blocked": run it again on another browser.
+Fetch a single Amazon.de product page by ASIN. Returns name, byline, brand, price and its currency, list_price, shipping_price, delivery, rating, review_count, rating_breakdown, availability, condition, breadcrumb, images, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. delivery is the first delivery line of the featured offer, as the page writes it, with its condition ("FREE delivery Thursday, 10 December on eligible first order."). shipping_price is the amount that line adds to price: 0 when delivery is free with no condition, null when the line shows no price or a price under a condition (a first order, an order minimum). availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Befristetes Angebot" or "Black Friday Deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. Audible audiobook ASINs open Audible's own product page instead, so they fail at once with an error that gives that page's URL.
 
 ### How do I automatically get Amazon.de product on amazon.de?
 

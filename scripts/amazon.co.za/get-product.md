@@ -1,10 +1,10 @@
 # Get Amazon.co.za product
 
-Automatically get Amazon.co.za product on amazon.co.za. Fetch one Amazon.co.za (South Africa) product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. availability is the stock text, else the delivery line, never a button's words. Amazon.co.za takes no postcode from a signed-out visitor, so zip is empty. The returned asin can differ from the requested one when Amazon resolves a variant. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Amazon.co.za product on amazon.co.za. Fetch one Amazon.co.za (South Africa) product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. availability is the stock text, else the delivery line, never a button's words. Amazon.co.za takes no postcode from a signed-out visitor, so zip is empty. The returned asin can differ from the requested one when Amazon resolves a variant.
 
 - Site: amazon.co.za
 - Address: `reduck/amazon.co.za/get-product`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -56,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.za/get-product
 
 ### What does "Get Amazon.co.za product" do?
 
-Fetch one Amazon.co.za (South Africa) product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. availability is the stock text, else the delivery line, never a button's words. Amazon.co.za takes no postcode from a signed-out visitor, so zip is empty. The returned asin can differ from the requested one when Amazon resolves a variant. When Amazon refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Fetch one Amazon.co.za (South Africa) product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. availability is the stock text, else the delivery line, never a button's words. Amazon.co.za takes no postcode from a signed-out visitor, so zip is empty. The returned asin can differ from the requested one when Amazon resolves a variant.
 
 ### How do I automatically get Amazon.co.za product on amazon.co.za?
 

@@ -1,10 +1,10 @@
 # Get Barnes & Noble product reviews
 
-Automatically get Barnes & Noble product reviews on barnesandnoble.com. Get the reviews of one Barnes & Noble (barnesandnoble.com, US) product from its URL or its EAN, page after page: the average rating, the review count, the count for each star rating, and up to limit reviews (rating, title, text, author name, date, verified buyer, helpful and unhelpful votes, images), in the order of the product page. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): the site stops answering a browser that loaded many of its pages.
+Automatically get Barnes & Noble product reviews on barnesandnoble.com. Get the reviews of one Barnes & Noble (barnesandnoble.com, US) product from its URL or its EAN, page after page: the average rating, the review count, the count for each star rating, and up to limit reviews (rating, title, text, author name, date, verified buyer, helpful and unhelpful votes, images), in the order of the product page.
 
 - Site: barnesandnoble.com
 - Address: `reduck/barnesandnoble.com/get-product-reviews`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/barnesandnoble.com/get-product-rev
 
 ### What does "Get Barnes & Noble product reviews" do?
 
-Get the reviews of one Barnes & Noble (barnesandnoble.com, US) product from its URL or its EAN, page after page: the average rating, the review count, the count for each star rating, and up to limit reviews (rating, title, text, author name, date, verified buyer, helpful and unhelpful votes, images), in the order of the product page. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): the site stops answering a browser that loaded many of its pages.
+Get the reviews of one Barnes & Noble (barnesandnoble.com, US) product from its URL or its EAN, page after page: the average rating, the review count, the count for each star rating, and up to limit reviews (rating, title, text, author name, date, verified buyer, helpful and unhelpful votes, images), in the order of the product page.
 
 ### How do I automatically get Barnes & Noble product reviews on barnesandnoble.com?
 

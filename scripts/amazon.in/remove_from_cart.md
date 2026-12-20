@@ -4,7 +4,7 @@ Automatically remove Amazon.in product from cart on amazon.in. Remove a product 
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/remove_from_cart`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.in/remove_from_cart
 
 ### What does "Remove Amazon.in product from cart" do?
 
-Remove a product from your Amazon.in shopping cart by ASIN, whatever its quantity, and return what is left in the cart. A product that is not in the cart is reported as not present rather than failing. A browser that Amazon refuses with its "Access restricted" page fails with cause "blocked": run it again from another browser.
+Remove a product from your Amazon.in shopping cart by ASIN, whatever its quantity, and return what is left in the cart. A product that is not in the cart is reported as not present rather than failing.
 
 ### How do I automatically remove Amazon.in product from cart on amazon.in?
 

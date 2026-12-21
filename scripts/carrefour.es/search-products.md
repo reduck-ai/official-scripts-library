@@ -1,10 +1,10 @@
 # Search Carrefour Spain products
 
-Automatically search Carrefour Spain products on carrefour.es. Search Carrefour.es (supermarket and non-food) by free-text query, 24 results a page, with the price sorts and the site's filters (category, brand, price band, sold by Carrefour, size, colour). Returns the total results, has_next_page, the filters the search offers (pass a value's filter back in filters), and for each product its id, barcode, link, name, brand, price in euros with the struck-through price, unit price, picture, the card's delivery and pickup lines, whether it is in stock, badges (for example 3x2, Envío gratis), seller, whether it is online only, and the price of other sellers' offers. Search cards show no rating. Prices and delivery are those of Carrefour's default Madrid store (postal code 28232). A search with no match returns an empty list. When Carrefour refuses this browser, the run fails with cause "blocked". Texts are in Spanish.
+Automatically search Carrefour Spain products on carrefour.es. Search Carrefour.es (supermarket and non-food) by free-text query, 24 results a page, with the price sorts and the site's filters (category, brand, price band, sold by Carrefour, size, colour). Returns the total results, has_next_page, the filters the search offers (pass a value's filter back in filters), and for each product its id, barcode, link, name, brand, price in euros with the struck-through price, unit price, picture, the card's delivery and pickup lines, whether it is in stock, badges (for example 3x2, Envío gratis), seller, whether it is online only, and the price of other sellers' offers. Search cards show no rating. Prices and delivery are those of Carrefour's default Madrid store (postal code 28232). A search with no match returns an empty list. Texts are in Spanish.
 
 - Site: carrefour.es
 - Address: `reduck/carrefour.es/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.es/search-products
 
 ### What does "Search Carrefour Spain products" do?
 
-Search Carrefour.es (supermarket and non-food) by free-text query, 24 results a page, with the price sorts and the site's filters (category, brand, price band, sold by Carrefour, size, colour). Returns the total results, has_next_page, the filters the search offers (pass a value's filter back in filters), and for each product its id, barcode, link, name, brand, price in euros with the struck-through price, unit price, picture, the card's delivery and pickup lines, whether it is in stock, badges (for example 3x2, Envío gratis), seller, whether it is online only, and the price of other sellers' offers. Search cards show no rating. Prices and delivery are those of Carrefour's default Madrid store (postal code 28232). A search with no match returns an empty list. When Carrefour refuses this browser, the run fails with cause "blocked". Texts are in Spanish.
+Search Carrefour.es (supermarket and non-food) by free-text query, 24 results a page, with the price sorts and the site's filters (category, brand, price band, sold by Carrefour, size, colour). Returns the total results, has_next_page, the filters the search offers (pass a value's filter back in filters), and for each product its id, barcode, link, name, brand, price in euros with the struck-through price, unit price, picture, the card's delivery and pickup lines, whether it is in stock, badges (for example 3x2, Envío gratis), seller, whether it is online only, and the price of other sellers' offers. Search cards show no rating. Prices and delivery are those of Carrefour's default Madrid store (postal code 28232). A search with no match returns an empty list. Texts are in Spanish.
 
 ### How do I automatically search Carrefour Spain products on carrefour.es?
 

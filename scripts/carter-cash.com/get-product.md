@@ -1,10 +1,10 @@
 # Get Carter-Cash product
 
-Automatically get Carter-Cash product on carter-cash.com. Read one Carter-Cash (carter-cash.com, France) product page from its URL, as search-products returns it: name, reference (SKU), price in euros, pictures, brand, rating and review count, the reviews the page shows, its stock state, the pickup-in-store line and the delivery line with its date. A link to a product that no longer exists fails with cause "not_found". Run it from a French address.
+Automatically get Carter-Cash product on carter-cash.com. Read one Carter-Cash (carter-cash.com, France) product page from its URL, as search-products returns it: name, reference (SKU), price in euros, pictures, brand, rating and review count, the reviews the page shows, its stock state, the pickup-in-store line and the delivery line with its date. A link to a product that no longer exists fails with cause "not_found".
 
 - Site: carter-cash.com
 - Address: `reduck/carter-cash.com/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/carter-cash.com/get-product
 
 ### What does "Get Carter-Cash product" do?
 
-Read one Carter-Cash (carter-cash.com, France) product page from its URL, as search-products returns it: name, reference (SKU), price in euros, pictures, brand, rating and review count, the reviews the page shows, its stock state, the pickup-in-store line and the delivery line with its date. A link to a product that no longer exists fails with cause "not_found". Run it from a French address.
+Read one Carter-Cash (carter-cash.com, France) product page from its URL, as search-products returns it: name, reference (SKU), price in euros, pictures, brand, rating and review count, the reviews the page shows, its stock state, the pickup-in-store line and the delivery line with its date. A link to a product that no longer exists fails with cause "not_found".
 
 ### How do I automatically get Carter-Cash product on carter-cash.com?
 

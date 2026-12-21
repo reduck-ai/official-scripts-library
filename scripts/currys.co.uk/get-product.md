@@ -4,7 +4,7 @@ Automatically get Currys product on currys.co.uk. Get a Currys product: price in
 
 - Site: currys.co.uk
 - Address: `reduck/currys.co.uk/get-product`
-- Updated: 2026-12-18 (v6)
+- Updated: 2026-12-19 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -55,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/currys.co.uk/get-product
 
 ### What does "Get Currys product" do?
 
-Fetch one Currys (currys.co.uk) product page by product number or product link. Returns title, link, brand, barcode number, price and price before the reduction in pounds sterling, rating and review count, availability and the first home delivery line in the page's words with its price when the page gives a fixed one, store collection availability, condition when the item is not new, main image and all images, description, category path, delivery options with their cost, technical specifications, and every version of the product (color, size) with its own product number and price. An unknown product number fails with an error that says so. When Currys refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Fetch one Currys (currys.co.uk) product page by product number or product link. Returns title, link, brand, barcode number, price and price before the reduction in pounds sterling, rating and review count, availability and the first home delivery line in the page's words with its price when the page gives a fixed one, store collection availability, condition when the item is not new, main image and all images, description, category path, delivery options with their cost, technical specifications, and every version of the product (color, size) with its own product number and price. An unknown product number fails with an error that says so.
 
 ### How do I automatically get Currys product on currys.co.uk?
 

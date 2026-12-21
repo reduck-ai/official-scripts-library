@@ -1,10 +1,10 @@
 # List David Jones deals
 
-Automatically list David Jones deals on davidjones.com. List the reduced products of davidjones.com's Sale section (Australia, prices in AUD), one page of up to 24 at a time: id, URL, brand, name, sale price, price before the discount, the saving as the card writes it ("You save 30%"), the card's badge, pictures and average rating. tabs gives the places of the Sale menu (Clearance, Women, Men, Home, Beauty, offers of the moment...), each with the id to pass back as tab; without tab, the first place of that menu is read. Pages and sorts are those of the site. The places change with the site's events. When David Jones refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list David Jones deals on davidjones.com. List the reduced products of davidjones.com's Sale section (Australia, prices in AUD), one page of up to 24 at a time: id, URL, brand, name, sale price, price before the discount, the saving as the card writes it ("You save 30%"), the card's badge, pictures and average rating. tabs gives the places of the Sale menu (Clearance, Women, Men, Home, Beauty, offers of the moment...), each with the id to pass back as tab; without tab, the first place of that menu is read. Pages and sorts are those of the site. The places change with the site's events.
 
 - Site: davidjones.com
 - Address: `reduck/davidjones.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/list_deals
 
 ### What does "List David Jones deals" do?
 
-List the reduced products of davidjones.com's Sale section (Australia, prices in AUD), one page of up to 24 at a time: id, URL, brand, name, sale price, price before the discount, the saving as the card writes it ("You save 30%"), the card's badge, pictures and average rating. tabs gives the places of the Sale menu (Clearance, Women, Men, Home, Beauty, offers of the moment...), each with the id to pass back as tab; without tab, the first place of that menu is read. Pages and sorts are those of the site. The places change with the site's events. When David Jones refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the reduced products of davidjones.com's Sale section (Australia, prices in AUD), one page of up to 24 at a time: id, URL, brand, name, sale price, price before the discount, the saving as the card writes it ("You save 30%"), the card's badge, pictures and average rating. tabs gives the places of the Sale menu (Clearance, Women, Men, Home, Beauty, offers of the moment...), each with the id to pass back as tab; without tab, the first place of that menu is read. Pages and sorts are those of the site. The places change with the site's events.
 
 ### How do I automatically list David Jones deals on davidjones.com?
 

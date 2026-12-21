@@ -1,10 +1,10 @@
 # Search Best Denki Singapore products
 
-Automatically search Best Denki Singapore products on bestdenki.com.sg. Search the products of bestdenki.com.sg (Best Denki Singapore), one page at a time: each product's URL, SKU, name, brand line, price and price before the discount in Singapore dollars, sale label and picture. Optional: sort, sort direction, page size and page. When the site answers a search with a category page (for example "iphone"), the products of that page are returned and url says where the browser landed. An empty list means the site said the search has no result. Best Denki may refuse browsers outside Singapore: run it through Singapore.
+Automatically search Best Denki Singapore products on bestdenki.com.sg. Search the products of bestdenki.com.sg (Best Denki Singapore), one page at a time: each product's URL, SKU, name, brand line, price and price before the discount in Singapore dollars, sale label and picture. Optional: sort, sort direction, page size and page. When the site answers a search with a category page (for example "iphone"), the products of that page are returned and url says where the browser landed. An empty list means the site said the search has no result.
 
 - Site: bestdenki.com.sg
 - Address: `reduck/bestdenki.com.sg/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestdenki.com.sg/search-products
 
 ### What does "Search Best Denki Singapore products" do?
 
-Search the products of bestdenki.com.sg (Best Denki Singapore), one page at a time: each product's URL, SKU, name, brand line, price and price before the discount in Singapore dollars, sale label and picture. Optional: sort, sort direction, page size and page. When the site answers a search with a category page (for example "iphone"), the products of that page are returned and url says where the browser landed. An empty list means the site said the search has no result. Best Denki may refuse browsers outside Singapore: run it through Singapore.
+Search the products of bestdenki.com.sg (Best Denki Singapore), one page at a time: each product's URL, SKU, name, brand line, price and price before the discount in Singapore dollars, sale label and picture. Optional: sort, sort direction, page size and page. When the site answers a search with a category page (for example "iphone"), the products of that page are returned and url says where the browser landed. An empty list means the site said the search has no result.
 
 ### How do I automatically search Best Denki Singapore products on bestdenki.com.sg?
 

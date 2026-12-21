@@ -4,7 +4,7 @@ Automatically get AliExpress product on aliexpress.com. Get the details of one A
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/get-product`
-- Updated: 2026-12-19 (v16)
+- Updated: 2026-12-20 (v18)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product
 
 - `product` (string, required): AliExpress product id (the id of Search AliExpress products, e.g. 1005006609803679) or the link of a product page (https://www.aliexpress.com/item/<id>.html, any country site).
 - `sku_id` (string, optional): The variant to open, by the sku_id of one of the product's variants (from a run without it). The price, availability, shipping and delivery are then those of this variant. A sold-out variant comes back with available false and its stock line ("Ausverkauft"), and no shipping or delivery, as the page shows none for it. Omit it to get the variant the page selects.
+- `country` (string, optional): AliExpress's "Ship to" choice: the two-letter code of the shopper's country, e.g. "FR". The product is then read for that country: its store, language, currency, price, shipping and delivery. Without it, AliExpress picks the country of the browser's IP address.
 
 ## Output
 
@@ -30,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product
 - `name` (string | null, required)
 - `price` (number | null, required): Price of the selected variant: the one the page selects (often its cheapest, which can be another option than the one you want), or sku_id. variants gives the price of each one.
 - `currency` (string | null, required)
+- `ships_to` (string | null, required): The Ship to country the page's delivery is for, as AliExpress's Ship to picker names it, e.g. "United States" or "France": every field is as the page shows it for that country. Null when the page names none.
 - `variants` (array, required)
 - `available` (boolean, required): True when the product has stock and can be bought. False when the page says it cannot deliver it to the browser's address (it then shows no buy button). With sku_id: when that variant can be bought.
 - `productId` (string, required): The product id AliExpress opened. It can differ from the requested one: the US-site ids (3256...) open the same product under its global id (1005...).
@@ -69,11 +71,11 @@ You do not need one. "Get AliExpress product" drives the real aliexpress.com pag
 
 ### What information do I need to provide?
 
-Required: product. Optional: sku_id.
+Required: product. Optional: sku_id, country.
 
 ### What does it return?
 
-It returns url, name, price, badges, images, rating, seller, sku_id, coupons, returns, currency, delivery, tax_note, variants, available, condition, productId, sold_text, price_text, ships_from, category_id, availability, review_count, payment_offer, shipping_text, shipping_price.
+It returns url, name, price, badges, images, rating, seller, sku_id, coupons, returns, currency, delivery, ships_to, tax_note, variants, available, condition, productId, sold_text, price_text, ships_from, category_id, availability, review_count, payment_offer, shipping_text, shipping_price.
 
 ### Do I need to be logged in to aliexpress.com?
 

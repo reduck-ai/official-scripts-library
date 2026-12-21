@@ -4,7 +4,7 @@ Automatically get Best Buy product on bestbuy.com. Get one Best Buy (US) product
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/get-product`
-- Updated: 2026-12-07 (v10)
+- Updated: 2026-12-20 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.com/get-product
 - `seller` (string | null, required): "Best Buy", or the Marketplace seller's name. Null when the page names none (inactive product).
 - `status` (string, required): active, or inactive for a product Best Buy no longer sells.
 - `currency` (string | null, required): ISO 4217 code of the currency the page shows the prices in, such as USD.
+- `ships_to` (string | null, required): The place the shipping line, price and stock are for, as Best Buy names it: the US ZIP code ("10001"), which is zipCode. Null when Best Buy answered nothing for it.
 - `condition` (string | null, required): The condition of this SKU at price, in Best Buy's words, as the product name writes it: New, Refurbished Excellent, Refurbished Good.
 - `availability` (string | null, required): Whether and when it can be had, in the page's words. Best Buy shows no stock line for the product itself, so it is the delivery line, the same text as delivery. Never a button's words: a sold-out product, whose page shows only a "Sold Out" button, gives null (button_state says SOLD_OUT). Null too for an inactive product.
 - `review_count` (integer | null, required): The number of ratings that rating averages. Null when the page says "Not yet reviewed".
@@ -78,7 +79,7 @@ Required: sku. Optional: zipCode.
 
 ### What does it return?
 
-It returns sku, upc, url, name, brand, model, price, images, offers, rating, seller, status, savings, category, currency, delivery, shipping, condition, image_url, description, availability, button_state, review_count, price_message, rating_source, regular_price, shipping_price, specifications, can_add_to_cart, sold_by_best_buy, is_constrained_high_velocity.
+It returns sku, upc, url, name, brand, model, price, images, offers, rating, seller, status, savings, category, currency, delivery, shipping, ships_to, condition, image_url, description, availability, button_state, review_count, price_message, rating_source, regular_price, shipping_price, specifications, can_add_to_cart, sold_by_best_buy, is_constrained_high_velocity.
 
 ### Do I need to be logged in to bestbuy.com?
 

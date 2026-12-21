@@ -4,7 +4,7 @@ Automatically search Amazon products on amazon.com. Search Amazon products with 
 
 - Site: amazon.com
 - Address: `reduck/amazon.com/search-products`
-- Updated: 2026-12-19 (v30)
+- Updated: 2026-12-20 (v31)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -24,6 +24,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page (about 16 to 22 organic results a page; Amazon stops near page 20). has_next_page says when to stop.
 - `sort` (string, optional): Sort order: relevanceblender (featured, the default), price-asc-rank, price-desc-rank, review-rank (average customer review), date-desc-rank (newest arrivals), exact-aware-popularity-rank (best sellers).
+- `country` (string, optional): A country code (FR) for delivery outside the US, from the countries Amazon's "Deliver to" picker lists. zipCode is then not used.
 - `zipCode` (string, optional): US ZIP used to pin the store location (prices, availability).
 - `price_max` (number, optional): Maximum price, in US dollars: the store's own currency, even when the page displays another.
 - `price_min` (number, optional): Minimum price, in US dollars: the store's own currency, even when the page displays another.
@@ -44,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com/search-products
 
 ### What does "Search Amazon products" do?
 
-Search Amazon by free-text query, with Amazon's own filters: department, sort order, price range, and the refinements of its left column (Prime, delivery speed, brand, customer reviews, condition, seller and the product's attributes), whose values List Amazon search filters gives. Returns one page of results: query, page, zip, url, currency, has_next_page and items (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats). deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. formats lists each edition a result links to (for example Hardcover, Kindle and Audiobook for a book), with its own ASIN, URL and price when shown. Prices are in the currency the store displays, returned as currency: US dollars unless the browser prefers another. has_next_page is false on the last page, on a page past the last one (Amazon stops near page 20) and when nothing matches; then Amazon can still show a few unrelated sponsored products. Organic results are stable per page but sponsored slots rotate between fetches. For some searches that name a brand, Amazon opens the brand's store page instead of results: the run then fails with an error that gives that page's URL.
+Search Amazon by free-text query, with Amazon's own filters: department, sort order, price range, and the refinements of its left column (Prime, delivery speed, brand, customer reviews, condition, seller and the product's attributes), whose values List Amazon search filters gives. Returns one page of results: query, page, zip, url, currency, has_next_page and items (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats, ships_to). deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. formats lists each edition a result links to (for example Hardcover, Kindle and Audiobook for a book), with its own ASIN, URL and price when shown. Prices are in the currency the store displays, returned as currency: US dollars unless the browser prefers another. has_next_page is false on the last page, on a page past the last one (Amazon stops near page 20) and when nothing matches; then Amazon can still show a few unrelated sponsored products. Organic results are stable per page but sponsored slots rotate between fetches. For some searches that name a brand, Amazon opens the brand's store page instead of results: the run then fails with an error that gives that page's URL. zipCode sets a delivery ZIP code in the US; country sets a delivery to another country that Amazon's "Deliver to" list offers (zip is then empty). ships_to is the delivery place as the page names it.
 
 ### How do I automatically search Amazon products on amazon.com?
 
@@ -56,7 +57,7 @@ You do not need one. "Search Amazon products" drives the real amazon.com pages i
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, zipCode, price_max, price_min, department, refinements.
+Required: query. Optional: page, sort, country, zipCode, price_max, price_min, department, refinements.
 
 ### What does it return?
 

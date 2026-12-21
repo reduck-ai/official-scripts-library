@@ -1,10 +1,10 @@
 # Search David Jones products
 
-Automatically search David Jones products on davidjones.com. Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), the card's badge (for example "Bestseller"), pictures and average rating. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item. When David Jones refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search David Jones products on davidjones.com. Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), the card's badge (for example "Bestseller"), pictures and average rating. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item.
 
 - Site: davidjones.com
 - Address: `reduck/davidjones.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/search-products
 
 ### What does "Search David Jones products" do?
 
-Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), the card's badge (for example "Bestseller"), pictures and average rating. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item. When David Jones refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), the card's badge (for example "Bestseller"), pictures and average rating. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item.
 
 ### How do I automatically search David Jones products on davidjones.com?
 

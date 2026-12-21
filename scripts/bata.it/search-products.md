@@ -1,10 +1,10 @@
 # Search Bata Italy products
 
-Automatically search Bata Italy products on bata.it. Search the Italian Bata store (bata.it, served from bata.com/it) by free text, with its sort orders and pages of 24 results. Returns query, page, url, total, has_next_page, currency (EUR) and items: id, name, brand, url, price, list_price (struck-through price), discount, promotion, labels, colors, images. Bata shows no rating, stock or delivery line on its results, so those fields are null. Bata answers a query with no exact match with related products, as its page does. When Bata refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Bata Italy products on bata.it. Search the Italian Bata store (bata.it, served from bata.com/it) by free text, with its sort orders and pages of 24 results. Returns query, page, url, total, has_next_page, currency (EUR) and items: id, name, brand, url, price, list_price (struck-through price), discount, promotion, labels, colors, images. Bata shows no rating, stock or delivery line on its results, so those fields are null. Bata answers a query with no exact match with related products, as its page does.
 
 - Site: bata.it
 - Address: `reduck/bata.it/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/bata.it/search-products
 
 ### What does "Search Bata Italy products" do?
 
-Search the Italian Bata store (bata.it, served from bata.com/it) by free text, with its sort orders and pages of 24 results. Returns query, page, url, total, has_next_page, currency (EUR) and items: id, name, brand, url, price, list_price (struck-through price), discount, promotion, labels, colors, images. Bata shows no rating, stock or delivery line on its results, so those fields are null. Bata answers a query with no exact match with related products, as its page does. When Bata refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search the Italian Bata store (bata.it, served from bata.com/it) by free text, with its sort orders and pages of 24 results. Returns query, page, url, total, has_next_page, currency (EUR) and items: id, name, brand, url, price, list_price (struck-through price), discount, promotion, labels, colors, images. Bata shows no rating, stock or delivery line on its results, so those fields are null. Bata answers a query with no exact match with related products, as its page does.
 
 ### How do I automatically search Bata Italy products on bata.it?
 

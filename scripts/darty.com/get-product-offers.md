@@ -4,7 +4,7 @@ Automatically get Darty product offers on darty.com. List every offer for a Dart
 
 - Site: darty.com
 - Address: `reduck/darty.com/get-product-offers`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product-offers
 
 ### What does "Get Darty product offers" do?
 
-List every offer for one Darty.com (France) product from its id or link, as the product's offers page shows them: Darty's own offer and each marketplace seller's, with the offer id (none for Darty's own), the cart code, seller, seller id, rating and origin, condition, price and struck-through price in euros, and the delivery promise. Pass offer_id to Add a product to the Darty cart to buy from that seller. A product with no offer left gives an empty list; an id Darty does not know fails with an error that says so. Works in a cloud browser and in your own browser. On a managed browser, DataDome often blocks this site, at once or after its slider check. Use your own browser (a paired device) for reliable runs.
+List every offer for one Darty.com (France) product from its id or link, as the product's offers page shows them: Darty's own offer and each marketplace seller's, with the offer id (none for Darty's own), the cart code, seller, seller id, rating and origin, condition, price and struck-through price in euros, and the delivery promise. Pass offer_id to Add a product to the Darty cart to buy from that seller. A product with no offer left gives an empty list; an id Darty does not know fails with an error that says so. Works in a cloud browser and in your own browser. Use your own browser (a paired device) for reliable runs.
 
 ### How do I automatically get Darty product offers on darty.com?
 

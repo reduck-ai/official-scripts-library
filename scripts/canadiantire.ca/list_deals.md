@@ -1,10 +1,10 @@
 # List Canadian Tire deals
 
-Automatically list Canadian Tire deals on canadiantire.ca. List the reduced products of canadiantire.ca's deals pages, one page of 50 at a time: Weekly Deals by default, or Clearance with tab "clearance". Each deal has id, url, name, brand, price, list_price (the price before the deal), price_message ("Save 41% ($90.00)"), sale_ends, images, rating, review_count, availability (the stock line of the store nearest the browser), store_quantity, badges and sku_number. Returns the tabs, result_count and has_next_page; pass page for the next page. A deals page with no deal today returns an empty list. When Canadian Tire refuses this browser, the run fails with cause "blocked": run it again on another browser, from Canada.
+Automatically list Canadian Tire deals on canadiantire.ca. List the reduced products of canadiantire.ca's deals pages, one page of 50 at a time: Weekly Deals by default, or Clearance with tab "clearance". Each deal has id, url, name, brand, price, list_price (the price before the deal), price_message ("Save 41% ($90.00)"), sale_ends, images, rating, review_count, availability (the stock line of the store nearest the browser), store_quantity, badges and sku_number. Returns the tabs, result_count and has_next_page; pass page for the next page. A deals page with no deal today returns an empty list.
 
 - Site: canadiantire.ca
 - Address: `reduck/canadiantire.ca/list_deals`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadiantire.ca/list_deals
 
 ### What does "List Canadian Tire deals" do?
 
-List the reduced products of canadiantire.ca's deals pages, one page of 50 at a time: Weekly Deals by default, or Clearance with tab "clearance". Each deal has id, url, name, brand, price, list_price (the price before the deal), price_message ("Save 41% ($90.00)"), sale_ends, images, rating, review_count, availability (the stock line of the store nearest the browser), store_quantity, badges and sku_number. Returns the tabs, result_count and has_next_page; pass page for the next page. A deals page with no deal today returns an empty list. When Canadian Tire refuses this browser, the run fails with cause "blocked": run it again on another browser, from Canada.
+List the reduced products of canadiantire.ca's deals pages, one page of 50 at a time: Weekly Deals by default, or Clearance with tab "clearance". Each deal has id, url, name, brand, price, list_price (the price before the deal), price_message ("Save 41% ($90.00)"), sale_ends, images, rating, review_count, availability (the stock line of the store nearest the browser), store_quantity, badges and sku_number. Returns the tabs, result_count and has_next_page; pass page for the next page. A deals page with no deal today returns an empty list.
 
 ### How do I automatically list Canadian Tire deals on canadiantire.ca?
 

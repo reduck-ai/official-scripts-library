@@ -4,7 +4,7 @@ Automatically get bol.com product on bol.com. Get one bol.com product: title, br
 
 - Site: bol.com
 - Address: `reduck/bol.com/get-product`
-- Updated: 2026-12-14 (v8)
+- Updated: 2026-12-20 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,11 +22,14 @@ npx @reduck-ai/cli@latest run --script reduck/bol.com/get-product
 ## Input
 
 - `product` (string, required): A bol.com product id as returned by Search bol.com products (for example 9300000000353594), or the link of a bol.com product page.
+- `country` (string, optional): The country of the store, as bol.com's country picker offers it: NL (Netherlands) or BE (Belgium). Prices, stock and delivery are those of that country.
+- `zipCode` (string, optional): A postcode of the Netherlands (for example 9711LM), set as the page's own location dialog does: the delivery options are then those of that postcode, and ships_to names it. Only with country NL: bol.com's Belgian store has no postcode picker, and a zipCode with country BE fails.
 
 ## Output
 
 - `url` (string | null, required): The product page link, in the form this script takes.
 - `name` (string | null, required): The product name as the page writes it.
+- `ships_to` (string | null, required): The place the page names for its delivery, as it writes it: the postcode when zipCode is set (for example 9711LM), else the country of the store (Nederland or België).
 - `productId` (string, required)
 - `brand` (string | null, optional)
 - `price` (number | null, optional): The price of the best offer, the one the page shows first. Null when no offer is on sale.
@@ -41,16 +44,17 @@ npx @reduck-ai/cli@latest run --script reduck/bol.com/get-product
 - `description` (string | null, optional)
 - `reviewCount` (integer | null, optional)
 - `selectPrice` (number | null, optional): The price for Select members, when the page shows one.
-- `availability` (string | null, optional): The stock line of the best offer, else its delivery line, in Dutch, for example "Op voorraad. Voor 23:59 uur besteld, maandag in huis". "Niet leverbaar" when no offer is on sale.
+- `availability` (string | null, optional): The stock line of the best offer, else its delivery line, in Dutch. "Niet leverbaar" when no offer is on sale.
 - `review_count` (integer | null, optional): The number of reviews that rating is the average of. Null when there are none.
-- `shipping_price` (number | null, optional): 0 when the page says that the price includes delivery. Null when delivery is free only from a minimum order, as for a product below 25 euros that bol sells itself.
+- `shipping_price` (number | null, optional): 0 when the page says that the price includes delivery. Null when delivery is free only from a minimum order.
+- `delivery_options` (array, optional): The delivery option lines the page shows for that postcode, in Dutch, for example "Ook zondag in huis (bestel voor za 23:00)" or "Alleen standaard bezorgopties". Empty when no postcode is set.
 - `deliveryDescription` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get bol.com product" do?
 
-Fetch one bol.com product page (Netherlands, Dutch site) by product id or page link: name, link, brand, seller of the best offer, offer id, price in euros and the price for Select members, rating, review count, availability, condition, delivery line and shipping price, every picture (main one first) and description, and whether an offer is on sale now. A product with no offer returns available false and no price. An id or link that is not a bol.com product fails with an error that says so. On a cloud browser, run it with country "NL".
+Fetch one bol.com product page (Netherlands, Dutch site) by product id or page link: name, link, brand, seller of the best offer, offer id, price in euros and the price for Select members, rating, review count, availability, condition, delivery line and shipping price, every picture (main one first) and description, and whether an offer is on sale now. A product with no offer returns available false and no price. An id or link that is not a bol.com product fails with an error that says so.
 
 ### How do I automatically get bol.com product on bol.com?
 
@@ -62,11 +66,11 @@ You do not need one. "Get bol.com product" drives the real bol.com pages in a br
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, price, images, rating, seller, offerId, currency, delivery, available, condition, productId, description, reviewCount, selectPrice, availability, review_count, shipping_price, deliveryDescription.
+It returns url, name, brand, price, images, rating, seller, offerId, currency, delivery, ships_to, available, condition, productId, description, reviewCount, selectPrice, availability, review_count, shipping_price, delivery_options, deliveryDescription.
 
 ### Do I need to be logged in to bol.com?
 

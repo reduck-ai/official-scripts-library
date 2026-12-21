@@ -1,10 +1,10 @@
 # Search Caseking products
 
-Automatically search Caseking products on caseking.de. Search caseking.de, the German PC hardware shop, by free text, with its sort orders and its pages of 40 results. Returns the query, page, url, currency (EUR), total_results, has_next_page and items: each with its id (the Caseking article number that Get Caseking product takes), name, url, price, list_price (the struck-through price of a reduced item), availability as the card writes it (Auf Lager, Vorbestellung with its date), rating, review_count, images, badges (Spare 9%, Neu, Topseller), brand and short description. When a query names a category (rtx 5080), Caseking opens that category page instead of results: the items are then that page's products and url is its address. A query with no match returns an empty list. When Caseking refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Caseking products on caseking.de. Search caseking.de, the German PC hardware shop, by free text, with its sort orders and its pages of 40 results. Returns the query, page, url, currency (EUR), total_results, has_next_page and items: each with its id (the Caseking article number that Get Caseking product takes), name, url, price, list_price (the struck-through price of a reduced item), availability as the card writes it (Auf Lager, Vorbestellung with its date), rating, review_count, images, badges (Spare 9%, Neu, Topseller), brand and short description. When a query names a category (rtx 5080), Caseking opens that category page instead of results: the items are then that page's products and url is its address. A query with no match returns an empty list.
 
 - Site: caseking.de
 - Address: `reduck/caseking.de/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/caseking.de/search-products
 
 ### What does "Search Caseking products" do?
 
-Search caseking.de, the German PC hardware shop, by free text, with its sort orders and its pages of 40 results. Returns the query, page, url, currency (EUR), total_results, has_next_page and items: each with its id (the Caseking article number that Get Caseking product takes), name, url, price, list_price (the struck-through price of a reduced item), availability as the card writes it (Auf Lager, Vorbestellung with its date), rating, review_count, images, badges (Spare 9%, Neu, Topseller), brand and short description. When a query names a category (rtx 5080), Caseking opens that category page instead of results: the items are then that page's products and url is its address. A query with no match returns an empty list. When Caseking refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Search caseking.de, the German PC hardware shop, by free text, with its sort orders and its pages of 40 results. Returns the query, page, url, currency (EUR), total_results, has_next_page and items: each with its id (the Caseking article number that Get Caseking product takes), name, url, price, list_price (the struck-through price of a reduced item), availability as the card writes it (Auf Lager, Vorbestellung with its date), rating, review_count, images, badges (Spare 9%, Neu, Topseller), brand and short description. When a query names a category (rtx 5080), Caseking opens that category page instead of results: the items are then that page's products and url is its address. A query with no match returns an empty list.
 
 ### How do I automatically search Caseking products on caseking.de?
 

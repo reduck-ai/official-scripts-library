@@ -4,7 +4,7 @@ Automatically get Amazon.se product on amazon.se. Get an Amazon.se product page:
 
 - Site: amazon.se
 - Address: `reduck/amazon.se/get-product`
-- Updated: 2026-12-19 (v7)
+- Updated: 2026-12-20 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,6 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.se/get-product
 - `seller` (object | null, required): Sold-by seller {name, id}; id is null for Amazon Retail / when no seller link is shown. Both null when the page shows no seller.
 - `currency` (string | null, required): ISO 4217 code of price, list_price and shipping_price, as the page shows them. Null when the page shows no price.
 - `delivery` (string | null, required): The first delivery line of the featured offer, as the page writes it in its language, with its condition and without its countdown. Null when the page shows none.
+- `ships_to` (string | null, required): The place the page names for delivery, in its words, for example "Delivering to Stockholm 111 64": every field is as the page shows it for that place. Null when the page names none.
 - `condition` (string | null, required): The condition that the buy box states for the offer of price, copied from the page: its Condition line or the caption of its used or renewed offer, or a used-only buy box's line. Null when the page states no condition, as for a new offer.
 - `image_url` (string | null, required): Main product image (high-res when available).
 - `attributes` (object, required): Product-overview spec table; empty when not rendered.
@@ -61,7 +62,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.se/get-product
 
 ### What does "Get Amazon.se product" do?
 
-Fetch one Amazon.se product page by ASIN: name, byline, brand, price and its currency, list price, shipping price, delivery, rating, review count, rating breakdown, availability, condition, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line as the page writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title. The returned asin can differ from the requested one when Amazon resolves a variant.
+Fetch one Amazon.se product page by ASIN: name, byline, brand, price and its currency, list price, shipping price, delivery, rating, review count, rating breakdown, availability, condition, breadcrumb, image, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line as the page writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title. The returned asin can differ from the requested one when Amazon resolves a variant. zipCode sets the delivery postcode. ships_to is the delivery place as the page names it.
 
 ### How do I automatically get Amazon.se product on amazon.se?
 
@@ -77,7 +78,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, delivery, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.se?
 

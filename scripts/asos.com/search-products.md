@@ -4,7 +4,7 @@ Automatically search ASOS products on asos.com. Search ASOS UK products and get 
 
 - Site: asos.com
 - Address: `reduck/asos.com/search-products`
-- Updated: 2026-12-12 (v7)
+- Updated: 2026-12-20 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -24,9 +24,10 @@ npx @reduck-ai/cli@latest run --script reduck/asos.com/search-products
 - `query` (string, required): Words to search for, as typed in the ASOS search box.
 - `page` (integer, optional): Result page, from 1. Each page holds up to 72 products.
 - `sort` (string, optional): Sort order of the site.
+- `country` (string, optional): Country to shop in and ship to, as a two-letter code (DE, FR, US), as the site's Shop in picker sets it: the store, language and currency of that country. Without it, the UK store.
 - `filters` (array, optional): Filters to apply, each the filter value of a facet value from an earlier search (for example brand:12136 or base_colour:4). Values of one facet match any of them.
-- `maxPrice` (number, optional): Highest price, in pounds.
-- `minPrice` (number, optional): Lowest price, in pounds.
+- `maxPrice` (number, optional): Highest price, in the currency of the store.
+- `minPrice` (number, optional): Lowest price, in the currency of the store.
 
 ## Output
 
@@ -57,7 +58,7 @@ You do not need one. "Search ASOS products" drives the real asos.com pages in a 
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters, maxPrice, minPrice.
+Required: query. Optional: page, sort, country, filters, maxPrice, minPrice.
 
 ### What does it return?
 

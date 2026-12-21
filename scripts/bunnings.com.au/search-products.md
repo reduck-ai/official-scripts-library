@@ -1,10 +1,10 @@
 # Search Bunnings Australia products
 
-Automatically search Bunnings Australia products on bunnings.com.au. Search bunnings.com.au by free text, with the site's sort order and paging (36 results a page). Returns query, page, url, total_count, has_next_page, currency (AUD) and items: item_number (the id that Get Bunnings product takes), url, name, brand, price, images, rating, review_count, sponsored, offers (the card's offer labels, such as "Redemption Offer" or "New Arrival"), fulfilment (Click & Collect, Delivery, In-store) and categories. Prices are those of the site's default store, shown to a shopper who has not chosen one. A search with no match returns an empty list. When the site answers with another page (a category), the products of that page are returned. When Bunnings refuses this browser, the run fails with cause "blocked": run it again from another browser in Australia.
+Automatically search Bunnings Australia products on bunnings.com.au. Search bunnings.com.au by free text, with the site's sort order and paging (36 results a page). Returns query, page, url, total_count, has_next_page, currency (AUD) and items: item_number (the id that Get Bunnings product takes), url, name, brand, price, images, rating, review_count, sponsored, offers (the card's offer labels, such as "Redemption Offer" or "New Arrival"), fulfilment (Click & Collect, Delivery, In-store) and categories. Prices are those of the site's default store, shown to a shopper who has not chosen one. A search with no match returns an empty list. When the site answers with another page (a category), the products of that page are returned.
 
 - Site: bunnings.com.au
 - Address: `reduck/bunnings.com.au/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/bunnings.com.au/search-products
 
 ### What does "Search Bunnings Australia products" do?
 
-Search bunnings.com.au by free text, with the site's sort order and paging (36 results a page). Returns query, page, url, total_count, has_next_page, currency (AUD) and items: item_number (the id that Get Bunnings product takes), url, name, brand, price, images, rating, review_count, sponsored, offers (the card's offer labels, such as "Redemption Offer" or "New Arrival"), fulfilment (Click & Collect, Delivery, In-store) and categories. Prices are those of the site's default store, shown to a shopper who has not chosen one. A search with no match returns an empty list. When the site answers with another page (a category), the products of that page are returned. When Bunnings refuses this browser, the run fails with cause "blocked": run it again from another browser in Australia.
+Search bunnings.com.au by free text, with the site's sort order and paging (36 results a page). Returns query, page, url, total_count, has_next_page, currency (AUD) and items: item_number (the id that Get Bunnings product takes), url, name, brand, price, images, rating, review_count, sponsored, offers (the card's offer labels, such as "Redemption Offer" or "New Arrival"), fulfilment (Click & Collect, Delivery, In-store) and categories. Prices are those of the site's default store, shown to a shopper who has not chosen one. A search with no match returns an empty list. When the site answers with another page (a category), the products of that page are returned.
 
 ### How do I automatically search Bunnings Australia products on bunnings.com.au?
 

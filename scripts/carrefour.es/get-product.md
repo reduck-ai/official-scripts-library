@@ -1,10 +1,10 @@
 # Get Carrefour Spain product
 
-Automatically get Carrefour Spain product on carrefour.es. Read one Carrefour.es product page, supermarket or non-food, from its link (as Search Carrefour Spain products returns it): id, barcode, name, brand, price in euros with the struck-through price, unit price, pictures, availability, delivery line and the delivery options with their price, shipping price, rating and review count (supermarket products; non-food pages show only the seller's rating), seller with its rating, badges (for example Super Precio, 3x2), category path, description and every offer of the page. A supermarket product is delivered in the store's time slots: its delivery line is the first free slot, and its shipping price is null because it depends on the basket. Prices and delivery are those of Carrefour's default Madrid store (postal code 28232). A link to no product fails with cause "not_found". When Carrefour refuses this browser, the run fails with cause "blocked". Texts are in Spanish.
+Automatically get Carrefour Spain product on carrefour.es. Read one Carrefour.es product page, supermarket or non-food, from its link (as Search Carrefour Spain products returns it): id, barcode, name, brand, price in euros with the struck-through price, unit price, pictures, availability, delivery line and the delivery options with their price, shipping price, rating and review count (supermarket products; non-food pages show only the seller's rating), seller with its rating, badges (for example Super Precio, 3x2), category path, description and every offer of the page. A supermarket product is delivered in the store's time slots: its delivery line is the first free slot, and its shipping price is null because it depends on the basket. Prices and delivery are those of Carrefour's default Madrid store (postal code 28232). A link to no product fails with cause "not_found". Texts are in Spanish.
 
 - Site: carrefour.es
 - Address: `reduck/carrefour.es/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -53,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.es/get-product
 
 ### What does "Get Carrefour Spain product" do?
 
-Read one Carrefour.es product page, supermarket or non-food, from its link (as Search Carrefour Spain products returns it): id, barcode, name, brand, price in euros with the struck-through price, unit price, pictures, availability, delivery line and the delivery options with their price, shipping price, rating and review count (supermarket products; non-food pages show only the seller's rating), seller with its rating, badges (for example Super Precio, 3x2), category path, description and every offer of the page. A supermarket product is delivered in the store's time slots: its delivery line is the first free slot, and its shipping price is null because it depends on the basket. Prices and delivery are those of Carrefour's default Madrid store (postal code 28232). A link to no product fails with cause "not_found". When Carrefour refuses this browser, the run fails with cause "blocked". Texts are in Spanish.
+Read one Carrefour.es product page, supermarket or non-food, from its link (as Search Carrefour Spain products returns it): id, barcode, name, brand, price in euros with the struck-through price, unit price, pictures, availability, delivery line and the delivery options with their price, shipping price, rating and review count (supermarket products; non-food pages show only the seller's rating), seller with its rating, badges (for example Super Precio, 3x2), category path, description and every offer of the page. A supermarket product is delivered in the store's time slots: its delivery line is the first free slot, and its shipping price is null because it depends on the basket. Prices and delivery are those of Carrefour's default Madrid store (postal code 28232). A link to no product fails with cause "not_found". Texts are in Spanish.
 
 ### How do I automatically get Carrefour Spain product on carrefour.es?
 

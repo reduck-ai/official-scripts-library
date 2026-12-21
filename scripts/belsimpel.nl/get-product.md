@@ -1,10 +1,10 @@
 # Get Belsimpel product
 
-Automatically get Belsimpel product on belsimpel.nl. Read one product of Belsimpel.nl (Dutch phone and accessories shop) from its URL or its id (the path Search Belsimpel products returns, for example apple-iphone-16/128gb-zwart). Returns its name, price in euros (the device alone, without a subscription), pictures, online stock line and delivery line as the page writes them (for example "Op voorraad: Voor 23:59 uur besteld, morgen in huis"), shipping price (0 when the page says delivery is free), rating on Belsimpel's scale of 10 with the review count, brand, SKU and EAN, and the outlet offer the page links to when it shows one. Fails with cause "not_found" when the page does not exist. When Belsimpel refuses this browser, the run fails with cause "blocked": run it again on another browser, from the Netherlands.
+Automatically get Belsimpel product on belsimpel.nl. Read one product of Belsimpel.nl (Dutch phone and accessories shop) from its URL or its id (the path Search Belsimpel products returns, for example apple-iphone-16/128gb-zwart). Returns its name, price in euros (the device alone, without a subscription), pictures, online stock line and delivery line as the page writes them (for example "Op voorraad: Voor 23:59 uur besteld, morgen in huis"), shipping price (0 when the page says delivery is free), rating on Belsimpel's scale of 10 with the review count, brand, SKU and EAN, and the outlet offer the page links to when it shows one. Fails with cause "not_found" when the page does not exist.
 
 - Site: belsimpel.nl
 - Address: `reduck/belsimpel.nl/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -47,7 +47,7 @@ npx @reduck-ai/cli@latest run --script reduck/belsimpel.nl/get-product
 
 ### What does "Get Belsimpel product" do?
 
-Read one product of Belsimpel.nl (Dutch phone and accessories shop) from its URL or its id (the path Search Belsimpel products returns, for example apple-iphone-16/128gb-zwart). Returns its name, price in euros (the device alone, without a subscription), pictures, online stock line and delivery line as the page writes them (for example "Op voorraad: Voor 23:59 uur besteld, morgen in huis"), shipping price (0 when the page says delivery is free), rating on Belsimpel's scale of 10 with the review count, brand, SKU and EAN, and the outlet offer the page links to when it shows one. Fails with cause "not_found" when the page does not exist. When Belsimpel refuses this browser, the run fails with cause "blocked": run it again on another browser, from the Netherlands.
+Read one product of Belsimpel.nl (Dutch phone and accessories shop) from its URL or its id (the path Search Belsimpel products returns, for example apple-iphone-16/128gb-zwart). Returns its name, price in euros (the device alone, without a subscription), pictures, online stock line and delivery line as the page writes them (for example "Op voorraad: Voor 23:59 uur besteld, morgen in huis"), shipping price (0 when the page says delivery is free), rating on Belsimpel's scale of 10 with the review count, brand, SKU and EAN, and the outlet offer the page links to when it shows one. Fails with cause "not_found" when the page does not exist.
 
 ### How do I automatically get Belsimpel product on belsimpel.nl?
 

@@ -1,10 +1,10 @@
 # Search Canadian Tire products
 
-Automatically search Canadian Tire products on canadiantire.ca. Search canadiantire.ca by free-text query, with the site's sort and its page of results (up to 100 a page). Returns query, page, url, the store the prices and stock are shown for (the store nearest the browser), result_count, has_next_page, the sorts the site offers, currency (CAD) and items: id, url, name, brand, price, list_price (the price before a sale), price_message ("Save 41% ($90.00)"), sale_ends, images, rating, review_count, availability (the store stock line, "12 In Stock" or "Only 5 left"), store_quantity, badges and sku_number. A search with no match returns an empty list. When the site answers a search with another page (a product or a category), the run fails with an error that gives that page. When Canadian Tire refuses this browser, the run fails with cause "blocked": run it again on another browser, from Canada.
+Automatically search Canadian Tire products on canadiantire.ca. Search canadiantire.ca by free-text query, with the site's sort and its page of results (up to 100 a page). Returns query, page, url, the store the prices and stock are shown for (the store nearest the browser), result_count, has_next_page, the sorts the site offers, currency (CAD) and items: id, url, name, brand, price, list_price (the price before a sale), price_message ("Save 41% ($90.00)"), sale_ends, images, rating, review_count, availability (the store stock line, "12 In Stock" or "Only 5 left"), store_quantity, badges and sku_number. A search with no match returns an empty list. When the site answers a search with another page (a product or a category), the run fails with an error that gives that page.
 
 - Site: canadiantire.ca
 - Address: `reduck/canadiantire.ca/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadiantire.ca/search-products
 
 ### What does "Search Canadian Tire products" do?
 
-Search canadiantire.ca by free-text query, with the site's sort and its page of results (up to 100 a page). Returns query, page, url, the store the prices and stock are shown for (the store nearest the browser), result_count, has_next_page, the sorts the site offers, currency (CAD) and items: id, url, name, brand, price, list_price (the price before a sale), price_message ("Save 41% ($90.00)"), sale_ends, images, rating, review_count, availability (the store stock line, "12 In Stock" or "Only 5 left"), store_quantity, badges and sku_number. A search with no match returns an empty list. When the site answers a search with another page (a product or a category), the run fails with an error that gives that page. When Canadian Tire refuses this browser, the run fails with cause "blocked": run it again on another browser, from Canada.
+Search canadiantire.ca by free-text query, with the site's sort and its page of results (up to 100 a page). Returns query, page, url, the store the prices and stock are shown for (the store nearest the browser), result_count, has_next_page, the sorts the site offers, currency (CAD) and items: id, url, name, brand, price, list_price (the price before a sale), price_message ("Save 41% ($90.00)"), sale_ends, images, rating, review_count, availability (the store stock line, "12 In Stock" or "Only 5 left"), store_quantity, badges and sku_number. A search with no match returns an empty list. When the site answers a search with another page (a product or a category), the run fails with an error that gives that page.
 
 ### How do I automatically search Canadian Tire products on canadiantire.ca?
 

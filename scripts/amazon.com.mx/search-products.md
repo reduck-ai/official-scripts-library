@@ -4,7 +4,7 @@ Automatically search Amazon.com.mx products on amazon.com.mx. Search Amazon.com.
 
 - Site: amazon.com.mx
 - Address: `reduck/amazon.com.mx/search-products`
-- Updated: 2026-12-19 (v7)
+- Updated: 2026-12-20 (v9)
 - Author: Reduck AI (reduck)
 
 ## About

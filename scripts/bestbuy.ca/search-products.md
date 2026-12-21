@@ -1,10 +1,10 @@
 # Search Best Buy Canada products
 
-Automatically search Best Buy Canada products on bestbuy.ca. Search Best Buy Canada (bestbuy.ca) by free-text query, in English or French, with its sort order and its left-column filters (Current Offers such as On Sale or Open Box, brand, condition, price band, seller and the product's own attributes), passed as the filter path that facets returns. Returns one page of 24 results: total_results, page, total_pages, has_next_page, currency (CAD), the facets Best Buy offers for this search with each value's count and path, and per product its SKU, name, link, image, price, regular price, sale end date, rating, review count, category, seller (a Marketplace seller's name, or null when Best Buy sells it), whether it is a Marketplace offer, sponsored, on clearance, online only or in store only. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false. When Best Buy refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Best Buy Canada products on bestbuy.ca. Search Best Buy Canada (bestbuy.ca) by free-text query, in English or French, with its sort order and its left-column filters (Current Offers such as On Sale or Open Box, brand, condition, price band, seller and the product's own attributes), passed as the filter path that facets returns. Returns one page of 24 results: total_results, page, total_pages, has_next_page, currency (CAD), the facets Best Buy offers for this search with each value's count and path, and per product its SKU, name, link, image, price, regular price, sale end date, rating, review count, category, seller (a Marketplace seller's name, or null when Best Buy sells it), whether it is a Marketplace offer, sponsored, on clearance, online only or in store only. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false.
 
 - Site: bestbuy.ca
 - Address: `reduck/bestbuy.ca/search-products`
-- Updated: 2026-12-17 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.ca/search-products
 
 ### What does "Search Best Buy Canada products" do?
 
-Search Best Buy Canada (bestbuy.ca) by free-text query, in English or French, with its sort order and its left-column filters (Current Offers such as On Sale or Open Box, brand, condition, price band, seller and the product's own attributes), passed as the filter path that facets returns. Returns one page of 24 results: total_results, page, total_pages, has_next_page, currency (CAD), the facets Best Buy offers for this search with each value's count and path, and per product its SKU, name, link, image, price, regular price, sale end date, rating, review count, category, seller (a Marketplace seller's name, or null when Best Buy sells it), whether it is a Marketplace offer, sponsored, on clearance, online only or in store only. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false. When Best Buy refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search Best Buy Canada (bestbuy.ca) by free-text query, in English or French, with its sort order and its left-column filters (Current Offers such as On Sale or Open Box, brand, condition, price band, seller and the product's own attributes), passed as the filter path that facets returns. Returns one page of 24 results: total_results, page, total_pages, has_next_page, currency (CAD), the facets Best Buy offers for this search with each value's count and path, and per product its SKU, name, link, image, price, regular price, sale end date, rating, review count, category, seller (a Marketplace seller's name, or null when Best Buy sells it), whether it is a Marketplace offer, sponsored, on clearance, online only or in store only. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false.
 
 ### How do I automatically search Best Buy Canada products on bestbuy.ca?
 

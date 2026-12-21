@@ -4,7 +4,7 @@ Automatically search Argos products on argos.co.uk. Search Argos by keywords and
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/search-products`
-- Updated: 2026-12-18 (v5)
+- Updated: 2026-12-20 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/search-products
 - `page` (integer, optional): Result page, 60 products a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: relevance (the default), price_asc, price_desc, rating (customer rating), newest (new in).
 - `filters` (array, optional): Filters, each as field:value exactly as the filter of a value in facets gives it, for example "brands:sony", "category:820665", "price:£25 - £50" or "customer rating:4 or more". Values of one field are alternatives; different fields all apply. Price is one of the ranges the site offers.
+- `zipCode` (string, optional): A UK postcode ("M1 1AE"), set as the search page's "Add postcode" picker does: each card then shows its collection and delivery lines for it.
 
 ## Output
 
@@ -55,7 +56,7 @@ You do not need one. "Search Argos products" drives the real argos.co.uk pages i
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters.
+Required: query. Optional: page, sort, filters, zipCode.
 
 ### What does it return?
 

@@ -1,10 +1,10 @@
 # Remove a line from the Cricket Wireless cart
 
-Automatically remove a line from the Cricket Wireless cart on cricketwireless.com. Remove one line (a phone and its plan) from the Cricket Wireless guest cart, by its line id from list_cart_items or add_to_cart, as the cart's Delete button does after its confirmation. Returns the removed line id, the order id and the number of lines left. A line id the cart does not hold is refused. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), in the browser whose cart holds the line: Cricket refuses a guest cart to other browsers, and a guest cart lives only in the browser that filled it.
+Automatically remove a line from the Cricket Wireless cart on cricketwireless.com. Remove one line (a phone and its plan) from the Cricket Wireless guest cart, by its line id from list_cart_items or add_to_cart, as the cart's Delete button does after its confirmation. Returns the removed line id, the order id and the number of lines left. A line id the cart does not hold is refused. Run it in the browser whose cart holds the line: a guest cart lives only in the browser that filled it.
 
 - Site: cricketwireless.com
 - Address: `reduck/cricketwireless.com/remove_from_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/cricketwireless.com/remove_from_ca
 
 ### What does "Remove a line from the Cricket Wireless cart" do?
 
-Remove one line (a phone and its plan) from the Cricket Wireless guest cart, by its line id from list_cart_items or add_to_cart, as the cart's Delete button does after its confirmation. Returns the removed line id, the order id and the number of lines left. A line id the cart does not hold is refused. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), in the browser whose cart holds the line: Cricket refuses a guest cart to other browsers, and a guest cart lives only in the browser that filled it.
+Remove one line (a phone and its plan) from the Cricket Wireless guest cart, by its line id from list_cart_items or add_to_cart, as the cart's Delete button does after its confirmation. Returns the removed line id, the order id and the number of lines left. A line id the cart does not hold is refused. Run it in the browser whose cart holds the line: a guest cart lives only in the browser that filled it.
 
 ### How do I automatically remove a line from the Cricket Wireless cart on cricketwireless.com?
 

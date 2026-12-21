@@ -1,10 +1,10 @@
 # Get a Çiçeksepeti product
 
-Automatically get a Çiçeksepeti product on ciceksepeti.com. Read one Çiçeksepeti (ciceksepeti.com, Türkiye) product from its page URL, as search-products returns it: name, product code, price in Turkish lira, price before a discount and the discount label, gallery pictures, rating and review count, the reviews the page shows, the delivery line, the seller, and breadcrumb. A link that leads to no product page fails with an error that names the page. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get a Çiçeksepeti product on ciceksepeti.com. Read one Çiçeksepeti (ciceksepeti.com, Türkiye) product from its page URL, as search-products returns it: name, product code, price in Turkish lira, price before a discount and the discount label, gallery pictures, rating and review count, the reviews the page shows, the delivery line, the seller, and breadcrumb. A link that leads to no product page fails with an error that names the page.
 
 - Site: ciceksepeti.com
 - Address: `reduck/ciceksepeti.com/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/ciceksepeti.com/get-product
 
 ### What does "Get a Çiçeksepeti product" do?
 
-Read one Çiçeksepeti (ciceksepeti.com, Türkiye) product from its page URL, as search-products returns it: name, product code, price in Turkish lira, price before a discount and the discount label, gallery pictures, rating and review count, the reviews the page shows, the delivery line, the seller, and breadcrumb. A link that leads to no product page fails with an error that names the page. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one Çiçeksepeti (ciceksepeti.com, Türkiye) product from its page URL, as search-products returns it: name, product code, price in Turkish lira, price before a discount and the discount label, gallery pictures, rating and review count, the reviews the page shows, the delivery line, the seller, and breadcrumb. A link that leads to no product page fails with an error that names the page.
 
 ### How do I automatically get a Çiçeksepeti product on ciceksepeti.com?
 

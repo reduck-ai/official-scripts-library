@@ -1,10 +1,10 @@
 # List Blue Nile deals
 
-Automatically list Blue Nile deals on bluenile.com. List the reduced jewelry on Blue Nile's deals page (the Sale link of its menu): the number of products Blue Nile states and the first ones the page shows (up to 32), each with its id, name, URL, price paid now, price before the discount, discount label, picture, rating and review count. Prices are in US dollars. Returns the deals page in tabs. When Blue Nile refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically list Blue Nile deals on bluenile.com. List the reduced jewelry on Blue Nile's deals page (the Sale link of its menu): the number of products Blue Nile states and the first ones the page shows (up to 32), each with its id, name, URL, price paid now, price before the discount, discount label, picture, rating and review count. Prices are in US dollars. Returns the deals page in tabs.
 
 - Site: bluenile.com
 - Address: `reduck/bluenile.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/bluenile.com/list_deals
 
 ### What does "List Blue Nile deals" do?
 
-List the reduced jewelry on Blue Nile's deals page (the Sale link of its menu): the number of products Blue Nile states and the first ones the page shows (up to 32), each with its id, name, URL, price paid now, price before the discount, discount label, picture, rating and review count. Prices are in US dollars. Returns the deals page in tabs. When Blue Nile refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+List the reduced jewelry on Blue Nile's deals page (the Sale link of its menu): the number of products Blue Nile states and the first ones the page shows (up to 32), each with its id, name, URL, price paid now, price before the discount, discount label, picture, rating and review count. Prices are in US dollars. Returns the deals page in tabs.
 
 ### How do I automatically list Blue Nile deals on bluenile.com?
 

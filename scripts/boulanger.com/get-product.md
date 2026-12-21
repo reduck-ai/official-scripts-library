@@ -4,7 +4,7 @@ Automatically get Boulanger product on boulanger.com. Get the details of one Bou
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/get-product`
-- Updated: 2026-12-16 (v12)
+- Updated: 2026-12-19 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -56,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 
 ### What does "Get Boulanger product" do?
 
-Fetch one Boulanger.com product page by its id (the product reference that Search Boulanger products returns, for example 1204873) or its link. Returns name, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, delivery, delivery_options, shipping_price, condition, seller, breadcrumb, images, description and the technical characteristics. delivery is the home delivery line in the page's words; availability is the first delivery line of an option that can be had, store pickup or home delivery; delivery_options holds every line. An unknown id fails with an error that says so. When Boulanger refuses the browser, the run fails at once with the cause blocked: run it again from another browser, in France if possible.
+Fetch one Boulanger.com product page by its id (the product reference that Search Boulanger products returns, for example 1204873) or its link. Returns name, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, delivery, delivery_options, shipping_price, condition, seller, breadcrumb, images, description and the technical characteristics. delivery is the home delivery line in the page's words; availability is the first delivery line of an option that can be had, store pickup or home delivery; delivery_options holds every line. An unknown id fails with an error that says so.
 
 ### How do I automatically get Boulanger product on boulanger.com?
 

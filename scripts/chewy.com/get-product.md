@@ -1,10 +1,10 @@
 # Get a Chewy product
 
-Automatically get a Chewy product on chewy.com. Read one Chewy (chewy.com) product from its URL or id: name, brand, price, list price and savings, Autoship price, stock and delivery lines, deals, pictures, rating with its distribution and count, the variants (size, flavor, color) with their own id, price and stock, highlights, specifications and breadcrumbs. Prices are in US dollars. When Chewy sends the link to another item of the same product, the item of the page it ends on is returned. When Chewy refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get a Chewy product on chewy.com. Read one Chewy (chewy.com) product from its URL or id: name, brand, price, list price and savings, Autoship price, stock and delivery lines, deals, pictures, rating with its distribution and count, the variants (size, flavor, color) with their own id, price and stock, highlights, specifications and breadcrumbs. Prices are in US dollars. When Chewy sends the link to another item of the same product, the item of the page it ends on is returned.
 
 - Site: chewy.com
 - Address: `reduck/chewy.com/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -56,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/chewy.com/get-product
 
 ### What does "Get a Chewy product" do?
 
-Read one Chewy (chewy.com) product from its URL or id: name, brand, price, list price and savings, Autoship price, stock and delivery lines, deals, pictures, rating with its distribution and count, the variants (size, flavor, color) with their own id, price and stock, highlights, specifications and breadcrumbs. Prices are in US dollars. When Chewy sends the link to another item of the same product, the item of the page it ends on is returned. When Chewy refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Read one Chewy (chewy.com) product from its URL or id: name, brand, price, list price and savings, Autoship price, stock and delivery lines, deals, pictures, rating with its distribution and count, the variants (size, flavor, color) with their own id, price and stock, highlights, specifications and breadcrumbs. Prices are in US dollars. When Chewy sends the link to another item of the same product, the item of the page it ends on is returned.
 
 ### How do I automatically get a Chewy product on chewy.com?
 

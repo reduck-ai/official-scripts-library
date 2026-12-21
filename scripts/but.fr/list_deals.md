@@ -1,10 +1,10 @@
 # List BUT.fr deals
 
-Automatically list BUT.fr deals on but.fr. List the products on a BUT.fr deals page, 40 a page, in euros: by default "Toutes les promos" (Promos et bons plans). Each deal has its id, link, name, brand, price, struck-through list price and discount, the Ventes privees price when the card shows one (only a signed-in shopper pays it), badges, rating, review count, picture and seller. Returns the total, the page count and has_next_page, and tabs: the deals pages of the site's menu (Ventes privees, seasonal operations, Destockage) and the product families of the page. Pass a tab id as tab to read that place, and page to read further. Some products of a deals page show no struck-through price: their list_price is null. Pass the id or link to Get BUT product for delivery and stock. When BUT.fr refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list BUT.fr deals on but.fr. List the products on a BUT.fr deals page, 40 a page, in euros: by default "Toutes les promos" (Promos et bons plans). Each deal has its id, link, name, brand, price, struck-through list price and discount, the Ventes privees price when the card shows one (only a signed-in shopper pays it), badges, rating, review count, picture and seller. Returns the total, the page count and has_next_page, and tabs: the deals pages of the site's menu (Ventes privees, seasonal operations, Destockage) and the product families of the page. Pass a tab id as tab to read that place, and page to read further. Some products of a deals page show no struck-through price: their list_price is null. Pass the id or link to Get BUT product for delivery and stock.
 
 - Site: but.fr
 - Address: `reduck/but.fr/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/but.fr/list_deals
 
 ### What does "List BUT.fr deals" do?
 
-List the products on a BUT.fr deals page, 40 a page, in euros: by default "Toutes les promos" (Promos et bons plans). Each deal has its id, link, name, brand, price, struck-through list price and discount, the Ventes privees price when the card shows one (only a signed-in shopper pays it), badges, rating, review count, picture and seller. Returns the total, the page count and has_next_page, and tabs: the deals pages of the site's menu (Ventes privees, seasonal operations, Destockage) and the product families of the page. Pass a tab id as tab to read that place, and page to read further. Some products of a deals page show no struck-through price: their list_price is null. Pass the id or link to Get BUT product for delivery and stock. When BUT.fr refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products on a BUT.fr deals page, 40 a page, in euros: by default "Toutes les promos" (Promos et bons plans). Each deal has its id, link, name, brand, price, struck-through list price and discount, the Ventes privees price when the card shows one (only a signed-in shopper pays it), badges, rating, review count, picture and seller. Returns the total, the page count and has_next_page, and tabs: the deals pages of the site's menu (Ventes privees, seasonal operations, Destockage) and the product families of the page. Pass a tab id as tab to read that place, and page to read further. Some products of a deals page show no struck-through price: their list_price is null. Pass the id or link to Get BUT product for delivery and stock.
 
 ### How do I automatically list BUT.fr deals on but.fr?
 

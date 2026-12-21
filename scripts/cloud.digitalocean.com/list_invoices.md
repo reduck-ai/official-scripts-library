@@ -4,7 +4,7 @@ Automatically list DigitalOcean invoices on cloud.digitalocean.com. List the Dig
 
 - Site: cloud.digitalocean.com
 - Address: `reduck/cloud.digitalocean.com/list_invoices`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

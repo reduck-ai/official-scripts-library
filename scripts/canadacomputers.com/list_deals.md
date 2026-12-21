@@ -1,10 +1,10 @@
 # List Canada Computers deals
 
-Automatically list Canada Computers deals on canadacomputers.com. List the reduced products of canadacomputers.com's deals pages, 12 per page: Clearance by default, or Open Box Products (tab openbox). Each deal has its id, item code, url, name, price, the struck-through price before the discount, the saving the store states, the extra saving members get, rating, review count, picture, online and in-store availability, and free shipping, with prices in CAD. Also returns the tabs, the page's filters and sorts, total_results and has_next_page. Open Box Products also lists open-box items with no saving: their list_price is null. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Canada Computers deals on canadacomputers.com. List the reduced products of canadacomputers.com's deals pages, 12 per page: Clearance by default, or Open Box Products (tab openbox). Each deal has its id, item code, url, name, price, the struck-through price before the discount, the saving the store states, the extra saving members get, rating, review count, picture, online and in-store availability, and free shipping, with prices in CAD. Also returns the tabs, the page's filters and sorts, total_results and has_next_page. Open Box Products also lists open-box items with no saving: their list_price is null.
 
 - Site: canadacomputers.com
 - Address: `reduck/canadacomputers.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/list_deals
 
 ### What does "List Canada Computers deals" do?
 
-List the reduced products of canadacomputers.com's deals pages, 12 per page: Clearance by default, or Open Box Products (tab openbox). Each deal has its id, item code, url, name, price, the struck-through price before the discount, the saving the store states, the extra saving members get, rating, review count, picture, online and in-store availability, and free shipping, with prices in CAD. Also returns the tabs, the page's filters and sorts, total_results and has_next_page. Open Box Products also lists open-box items with no saving: their list_price is null. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the reduced products of canadacomputers.com's deals pages, 12 per page: Clearance by default, or Open Box Products (tab openbox). Each deal has its id, item code, url, name, price, the struck-through price before the discount, the saving the store states, the extra saving members get, rating, review count, picture, online and in-store availability, and free shipping, with prices in CAD. Also returns the tabs, the page's filters and sorts, total_results and has_next_page. Open Box Products also lists open-box items with no saving: their list_price is null.
 
 ### How do I automatically list Canada Computers deals on canadacomputers.com?
 

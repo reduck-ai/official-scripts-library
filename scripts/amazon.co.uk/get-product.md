@@ -4,7 +4,7 @@ Automatically get Amazon.co.uk product on amazon.co.uk. Get the full details of 
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/get-product`
-- Updated: 2026-12-19 (v12)
+- Updated: 2026-12-20 (v13)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,12 +22,13 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/get-product
 ## Input
 
 - `asin` (string, required): 10-character Amazon ASIN, as in /dp/<ASIN>.
+- `country` (string, optional): A country code (IE) for delivery outside the United Kingdom, from the countries Amazon's "Deliver to" picker lists. zipCode is then not used.
 - `zipCode` (string, optional): UK postcode used to pin the store location.
 
 ## Output
 
 - `url` (string, required): The page of the product read: /dp/ followed by its ASIN.
-- `zip` (string, required): UK postcode the store was pinned to for this fetch.
+- `zip` (string, required): UK postcode the store was pinned to for this fetch. Empty when country sets a delivery outside the United Kingdom.
 - `asin` (string | null, required): ASIN actually displayed (differs from requested when Amazon resolves a variant).
 - `deal` (object | null, required): The deal that the page shows for this product. Null when there is no deal.
 - `name` (string | null, required)
@@ -40,6 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/get-product
 - `seller` (object | null, required): Sold-by seller {name, id}; id is null for Amazon Retail / when no seller link is shown. Both null when the page shows no seller.
 - `currency` (string | null, required): ISO 4217 code of price, list_price and shipping_price, as the page shows them: GBP, the store's own currency, which the script sets whatever the browser's country. Null when the page shows no price.
 - `delivery` (string | null, required): The first delivery line of the featured offer, as the page writes it, with its condition and without its countdown, for example "FREE delivery Friday, 18 December on your first order to UK or Ireland.". Null when the page shows none.
+- `ships_to` (string | null, required): The place the page names for delivery, in its words, for example "Deliver to London SW1A 1AA" or "Deliver to Ireland": every field is as the page shows it for that place. Null when the page names none.
 - `condition` (string | null, required): The condition that the buy box states for the offer of price, copied from the page: its Condition line or the caption of its used or renewed offer ("Refurbished - Premium", "Used - Very Good"), or a used-only buy box's line. Null when the page states no condition, as for a new offer.
 - `image_url` (string | null, required): Main product image (high-res when available).
 - `attributes` (object, required): Product-overview spec table; empty when not rendered.
@@ -61,7 +63,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/get-product
 
 ### What does "Get Amazon.co.uk product" do?
 
-Fetch one Amazon.co.uk product page by ASIN: name, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery line and shipping price, delivery estimate, return policy and seller. Prices are in pounds (GBP), as a UK shopper sees them, whatever the country of the browser: the script sets the store's currency and a UK postcode. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Early Black Friday" or "Ends in" before a countdown) and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant.
+Fetch one Amazon.co.uk product page by ASIN: name, byline, brand, price and its currency, list price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery line and shipping price, delivery estimate, return policy and seller. Prices are in pounds (GBP), as a UK shopper sees them, whatever the country of the browser: the script sets the store's currency and a UK postcode (zipCode gives another). country sets a delivery to another country that Amazon's "Deliver to" list offers (zip is then empty). ships_to is the delivery place as the page names it. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Early Black Friday" or "Ends in" before a countdown) and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant.
 
 ### How do I automatically get Amazon.co.uk product on amazon.co.uk?
 
@@ -73,11 +75,11 @@ You do not need one. "Get Amazon.co.uk product" drives the real amazon.co.uk pag
 
 ### What information do I need to provide?
 
-Required: asin. Optional: zipCode.
+Required: asin. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, delivery, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.co.uk?
 

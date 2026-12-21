@@ -4,7 +4,7 @@ Automatically remove Dangdang product from cart on dangdang.com. Remove a produc
 
 - Site: dangdang.com
 - Address: `reduck/dangdang.com/remove_from_cart`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/dangdang.com/remove_from_cart
 
 ### What does "Remove Dangdang product from cart" do?
 
-Remove a product from the shopping cart of this browser on the Dangdang Chinese store (dangdang.com), by its product id (as List Dangdang cart items returns it), whatever its quantity, as the cart page's delete link does: every line of it, or only the line of one line id. Returns removed and the cart as it is after the removal, in the shape List Dangdang cart items gives. A product that is not in the cart gives removed false and the cart unchanged, not an error. Works as a guest, with no account. Use a managed browser in China (country CN): other places can get a slide verification.
+Remove a product from the shopping cart of this browser on the Dangdang Chinese store (dangdang.com), by its product id (as List Dangdang cart items returns it), whatever its quantity, as the cart page's delete link does: every line of it, or only the line of one line id. Returns removed and the cart as it is after the removal, in the shape List Dangdang cart items gives. A product that is not in the cart gives removed false and the cart unchanged, not an error. Works as a guest, with no account.
 
 ### How do I automatically remove Dangdang product from cart on dangdang.com?
 

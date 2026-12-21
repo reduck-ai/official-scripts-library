@@ -1,10 +1,10 @@
 # Get a Bata Italy product
 
-Automatically get a Bata Italy product on bata.it. Read one product of the Italian Bata store (bata.it, served from bata.com/it) from its URL or its id: name, brand, price, list_price (struck-through price), discount, currency (EUR), images, description, the selected color and the others, sizes with whether each can be chosen, in_stock, availability (the store pickup line the page shows), breadcrumbs. Bata shows no ratings or reviews, and no delivery price on the product page, so those fields are null. The url returned is the page the browser ends on. A product that no longer exists fails with cause "not_found". When Bata refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get a Bata Italy product on bata.it. Read one product of the Italian Bata store (bata.it, served from bata.com/it) from its URL or its id: name, brand, price, list_price (struck-through price), discount, currency (EUR), images, description, the selected color and the others, sizes with whether each can be chosen, in_stock, availability (the store pickup line the page shows), breadcrumbs. Bata shows no ratings or reviews, and no delivery price on the product page, so those fields are null. The url returned is the page the browser ends on. A product that no longer exists fails with cause "not_found".
 
 - Site: bata.it
 - Address: `reduck/bata.it/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -48,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/bata.it/get-product
 
 ### What does "Get a Bata Italy product" do?
 
-Read one product of the Italian Bata store (bata.it, served from bata.com/it) from its URL or its id: name, brand, price, list_price (struck-through price), discount, currency (EUR), images, description, the selected color and the others, sizes with whether each can be chosen, in_stock, availability (the store pickup line the page shows), breadcrumbs. Bata shows no ratings or reviews, and no delivery price on the product page, so those fields are null. The url returned is the page the browser ends on. A product that no longer exists fails with cause "not_found". When Bata refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of the Italian Bata store (bata.it, served from bata.com/it) from its URL or its id: name, brand, price, list_price (struck-through price), discount, currency (EUR), images, description, the selected color and the others, sizes with whether each can be chosen, in_stock, availability (the store pickup line the page shows), breadcrumbs. Bata shows no ratings or reviews, and no delivery price on the product page, so those fields are null. The url returned is the page the browser ends on. A product that no longer exists fails with cause "not_found".
 
 ### How do I automatically get a Bata Italy product on bata.it?
 

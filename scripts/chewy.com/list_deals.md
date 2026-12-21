@@ -1,10 +1,10 @@
 # List Chewy deals
 
-Automatically list Chewy deals on chewy.com. List the products on Chewy's (chewy.com) deals pages, one page of about 36 at a time: Today's Deals by default, or one of its sections (Dog Deals, Cat Deals, Healthcare Deals…) by the id from tabs. Each deal gives its id, name, URL, pictures, price, the struck-through list price when the card shows one, the Autoship price, the deal line (for example "Buy 3, get 4th free- mix & match"), the flag on its picture, rating, review count, brand and the card's delivery line. Returns the tabs found on the page and the total count; has_next_page says when to stop. Prices are in US dollars. When Chewy refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Chewy deals on chewy.com. List the products on Chewy's (chewy.com) deals pages, one page of about 36 at a time: Today's Deals by default, or one of its sections (Dog Deals, Cat Deals, Healthcare Deals…) by the id from tabs. Each deal gives its id, name, URL, pictures, price, the struck-through list price when the card shows one, the Autoship price, the deal line (for example "Buy 3, get 4th free- mix & match"), the flag on its picture, rating, review count, brand and the card's delivery line. Returns the tabs found on the page and the total count; has_next_page says when to stop. Prices are in US dollars.
 
 - Site: chewy.com
 - Address: `reduck/chewy.com/list_deals`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/chewy.com/list_deals
 
 ### What does "List Chewy deals" do?
 
-List the products on Chewy's (chewy.com) deals pages, one page of about 36 at a time: Today's Deals by default, or one of its sections (Dog Deals, Cat Deals, Healthcare Deals…) by the id from tabs. Each deal gives its id, name, URL, pictures, price, the struck-through list price when the card shows one, the Autoship price, the deal line (for example "Buy 3, get 4th free- mix & match"), the flag on its picture, rating, review count, brand and the card's delivery line. Returns the tabs found on the page and the total count; has_next_page says when to stop. Prices are in US dollars. When Chewy refuses the browser, the run fails with cause "blocked": run it again on another browser.
+List the products on Chewy's (chewy.com) deals pages, one page of about 36 at a time: Today's Deals by default, or one of its sections (Dog Deals, Cat Deals, Healthcare Deals…) by the id from tabs. Each deal gives its id, name, URL, pictures, price, the struck-through list price when the card shows one, the Autoship price, the deal line (for example "Buy 3, get 4th free- mix & match"), the flag on its picture, rating, review count, brand and the card's delivery line. Returns the tabs found on the page and the total count; has_next_page says when to stop. Prices are in US dollars.
 
 ### How do I automatically list Chewy deals on chewy.com?
 

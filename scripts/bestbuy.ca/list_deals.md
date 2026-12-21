@@ -1,10 +1,10 @@
 # List Best Buy Canada deals
 
-Automatically list Best Buy Canada deals on bestbuy.ca. List the products Best Buy Canada (bestbuy.ca) sells below their regular price, one page of 24 at a time, from its Current Offers across the whole catalogue: without a tab, its Top Deals; with a tab, another offer by its id from tabs (On Sale, On Clearance, Open Box, Refurbished, Best Buy Exclusive and the others Best Buy lists, each with its count). Each deal gives its SKU, name, link, image, price, regular price, sale end date, rating, review count, category, seller and whether it is a Marketplace offer, sponsored, on clearance or online only. Optional: a sort by price and the language (English or French). Returns the tab read, the tabs, the total count and whether there is a next page. A page past the last one returns no deals and has_next_page false. When Best Buy refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Best Buy Canada deals on bestbuy.ca. List the products Best Buy Canada (bestbuy.ca) sells below their regular price, one page of 24 at a time, from its Current Offers across the whole catalogue: without a tab, its Top Deals; with a tab, another offer by its id from tabs (On Sale, On Clearance, Open Box, Refurbished, Best Buy Exclusive and the others Best Buy lists, each with its count). Each deal gives its SKU, name, link, image, price, regular price, sale end date, rating, review count, category, seller and whether it is a Marketplace offer, sponsored, on clearance or online only. Optional: a sort by price and the language (English or French). Returns the tab read, the tabs, the total count and whether there is a next page. A page past the last one returns no deals and has_next_page false.
 
 - Site: bestbuy.ca
 - Address: `reduck/bestbuy.ca/list_deals`
-- Updated: 2026-12-17 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.ca/list_deals
 
 ### What does "List Best Buy Canada deals" do?
 
-List the products Best Buy Canada (bestbuy.ca) sells below their regular price, one page of 24 at a time, from its Current Offers across the whole catalogue: without a tab, its Top Deals; with a tab, another offer by its id from tabs (On Sale, On Clearance, Open Box, Refurbished, Best Buy Exclusive and the others Best Buy lists, each with its count). Each deal gives its SKU, name, link, image, price, regular price, sale end date, rating, review count, category, seller and whether it is a Marketplace offer, sponsored, on clearance or online only. Optional: a sort by price and the language (English or French). Returns the tab read, the tabs, the total count and whether there is a next page. A page past the last one returns no deals and has_next_page false. When Best Buy refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products Best Buy Canada (bestbuy.ca) sells below their regular price, one page of 24 at a time, from its Current Offers across the whole catalogue: without a tab, its Top Deals; with a tab, another offer by its id from tabs (On Sale, On Clearance, Open Box, Refurbished, Best Buy Exclusive and the others Best Buy lists, each with its count). Each deal gives its SKU, name, link, image, price, regular price, sale end date, rating, review count, category, seller and whether it is a Marketplace offer, sponsored, on clearance or online only. Optional: a sort by price and the language (English or French). Returns the tab read, the tabs, the total count and whether there is a next page. A page past the last one returns no deals and has_next_page false.
 
 ### How do I automatically list Best Buy Canada deals on bestbuy.ca?
 

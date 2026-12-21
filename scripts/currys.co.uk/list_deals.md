@@ -1,10 +1,10 @@
 # List Currys deals
 
-Automatically list Currys deals on currys.co.uk. List the products of Currys's deals page (Epic Deals, currys.co.uk), one page at a time: product number, name, link, brand, barcode number, price and price before the reduction in pounds sterling, the saving as the card writes it (for example "Save £200.00"), rating, review count, image, the card's delivery and store collection lines, stock status, category path and a flag for paid placements, plus the total count and has_next_page. Returns the page's tabs (All deals, Large appliances, Computing...), each with the id to pass back as tab to list that tab only; without tab, it lists All deals. Takes the site's sort orders and page sizes. When Currys refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Currys deals on currys.co.uk. List the products of Currys's deals page (Epic Deals, currys.co.uk), one page at a time: product number, name, link, brand, barcode number, price and price before the reduction in pounds sterling, the saving as the card writes it (for example "Save £200.00"), rating, review count, image, the card's delivery and store collection lines, stock status, category path and a flag for paid placements, plus the total count and has_next_page. Returns the page's tabs (All deals, Large appliances, Computing...), each with the id to pass back as tab to list that tab only; without tab, it lists All deals. Takes the site's sort orders and page sizes.
 
 - Site: currys.co.uk
 - Address: `reduck/currys.co.uk/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/currys.co.uk/list_deals
 
 ### What does "List Currys deals" do?
 
-List the products of Currys's deals page (Epic Deals, currys.co.uk), one page at a time: product number, name, link, brand, barcode number, price and price before the reduction in pounds sterling, the saving as the card writes it (for example "Save £200.00"), rating, review count, image, the card's delivery and store collection lines, stock status, category path and a flag for paid placements, plus the total count and has_next_page. Returns the page's tabs (All deals, Large appliances, Computing...), each with the id to pass back as tab to list that tab only; without tab, it lists All deals. Takes the site's sort orders and page sizes. When Currys refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products of Currys's deals page (Epic Deals, currys.co.uk), one page at a time: product number, name, link, brand, barcode number, price and price before the reduction in pounds sterling, the saving as the card writes it (for example "Save £200.00"), rating, review count, image, the card's delivery and store collection lines, stock status, category path and a flag for paid placements, plus the total count and has_next_page. Returns the page's tabs (All deals, Large appliances, Computing...), each with the id to pass back as tab to list that tab only; without tab, it lists All deals. Takes the site's sort orders and page sizes.
 
 ### How do I automatically list Currys deals on currys.co.uk?
 

@@ -1,10 +1,10 @@
 # Get David Yurman product
 
-Automatically get David Yurman product on davidyurman.com. Read one product of the David Yurman US store (davidyurman.com) from its URL or its product id: the id of the page it ends on, name as the page writes it, price of the selected variant and price before a discount when shown, currency, pictures, stock as the store's data gives it, style number, and the colours and sizes offered with the selected and unavailable ones. The store shows no ratings, reviews or delivery line on its product pages: those fields are null. A product that is gone fails with cause "not_found". When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get David Yurman product on davidyurman.com. Read one product of the David Yurman US store (davidyurman.com) from its URL or its product id: the id of the page it ends on, name as the page writes it, price of the selected variant and price before a discount when shown, currency, pictures, stock as the store's data gives it, style number, and the colours and sizes offered with the selected and unavailable ones. The store shows no ratings, reviews or delivery line on its product pages: those fields are null. A product that is gone fails with cause "not_found".
 
 - Site: davidyurman.com
 - Address: `reduck/davidyurman.com/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -45,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidyurman.com/get-product
 
 ### What does "Get David Yurman product" do?
 
-Read one product of the David Yurman US store (davidyurman.com) from its URL or its product id: the id of the page it ends on, name as the page writes it, price of the selected variant and price before a discount when shown, currency, pictures, stock as the store's data gives it, style number, and the colours and sizes offered with the selected and unavailable ones. The store shows no ratings, reviews or delivery line on its product pages: those fields are null. A product that is gone fails with cause "not_found". When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of the David Yurman US store (davidyurman.com) from its URL or its product id: the id of the page it ends on, name as the page writes it, price of the selected variant and price before a discount when shown, currency, pictures, stock as the store's data gives it, style number, and the colours and sizes offered with the selected and unavailable ones. The store shows no ratings, reviews or delivery line on its product pages: those fields are null. A product that is gone fails with cause "not_found".
 
 ### How do I automatically get David Yurman product on davidyurman.com?
 

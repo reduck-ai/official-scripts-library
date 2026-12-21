@@ -1,10 +1,10 @@
 # Get Carrefour UAE product
 
-Automatically get Carrefour UAE product on carrefouruae.com. Read one Carrefour UAE (carrefouruae.com) product page from its link or its product id (as Search Carrefour UAE products returns them): name, brand, price in dirhams with the struck-through price, discount and unit price, availability (the page's stock line, else its delivery line), delivery line and options, shipping price (0 when the page says free delivery), rating, review count, rating breakdown and the reviews the page shows, badges, seller and the other sellers' offers, variants (size, colour, capacity) with their product ids, highlights, description, specifications, quick-glance facts, warranty, barcode, breadcrumb and images. Prices and delivery are for the store's default Dubai location. An unknown product id fails with an error that says so. When Carrefour refuses this browser, the run fails with cause "blocked": run it again on another browser, from the UAE.
+Automatically get Carrefour UAE product on carrefouruae.com. Read one Carrefour UAE (carrefouruae.com) product page from its link or its product id (as Search Carrefour UAE products returns them): name, brand, price in dirhams with the struck-through price, discount and unit price, availability (the page's stock line, else its delivery line), delivery line and options, shipping price (0 when the page says free delivery), rating, review count, rating breakdown and the reviews the page shows, badges, seller and the other sellers' offers, variants (size, colour, capacity) with their product ids, highlights, description, specifications, quick-glance facts, warranty, barcode, breadcrumb and images. Prices and delivery are for the store's default Dubai location. An unknown product id fails with an error that says so.
 
 - Site: carrefouruae.com
 - Address: `reduck/carrefouruae.com/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -60,7 +60,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefouruae.com/get-product
 
 ### What does "Get Carrefour UAE product" do?
 
-Read one Carrefour UAE (carrefouruae.com) product page from its link or its product id (as Search Carrefour UAE products returns them): name, brand, price in dirhams with the struck-through price, discount and unit price, availability (the page's stock line, else its delivery line), delivery line and options, shipping price (0 when the page says free delivery), rating, review count, rating breakdown and the reviews the page shows, badges, seller and the other sellers' offers, variants (size, colour, capacity) with their product ids, highlights, description, specifications, quick-glance facts, warranty, barcode, breadcrumb and images. Prices and delivery are for the store's default Dubai location. An unknown product id fails with an error that says so. When Carrefour refuses this browser, the run fails with cause "blocked": run it again on another browser, from the UAE.
+Read one Carrefour UAE (carrefouruae.com) product page from its link or its product id (as Search Carrefour UAE products returns them): name, brand, price in dirhams with the struck-through price, discount and unit price, availability (the page's stock line, else its delivery line), delivery line and options, shipping price (0 when the page says free delivery), rating, review count, rating breakdown and the reviews the page shows, badges, seller and the other sellers' offers, variants (size, colour, capacity) with their product ids, highlights, description, specifications, quick-glance facts, warranty, barcode, breadcrumb and images. Prices and delivery are for the store's default Dubai location. An unknown product id fails with an error that says so.
 
 ### How do I automatically get Carrefour UAE product on carrefouruae.com?
 

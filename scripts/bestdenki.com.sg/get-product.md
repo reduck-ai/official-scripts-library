@@ -1,10 +1,10 @@
 # Get Best Denki Singapore product
 
-Automatically get Best Denki Singapore product on bestdenki.com.sg. Read one product of bestdenki.com.sg (Best Denki Singapore) from its URL: name, brand line, SKU, price and price before the discount in Singapore dollars, stock, pictures, overview and the specifications table. The site shows no ratings, reviews or delivery price on a product page, so those fields are null. Best Denki may refuse browsers outside Singapore: run it through Singapore.
+Automatically get Best Denki Singapore product on bestdenki.com.sg. Read one product of bestdenki.com.sg (Best Denki Singapore) from its URL: name, brand line, SKU, price and price before the discount in Singapore dollars, stock, pictures, overview and the specifications table. The site shows no ratings, reviews or delivery price on a product page, so those fields are null.
 
 - Site: bestdenki.com.sg
 - Address: `reduck/bestdenki.com.sg/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -48,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestdenki.com.sg/get-product
 
 ### What does "Get Best Denki Singapore product" do?
 
-Read one product of bestdenki.com.sg (Best Denki Singapore) from its URL: name, brand line, SKU, price and price before the discount in Singapore dollars, stock, pictures, overview and the specifications table. The site shows no ratings, reviews or delivery price on a product page, so those fields are null. Best Denki may refuse browsers outside Singapore: run it through Singapore.
+Read one product of bestdenki.com.sg (Best Denki Singapore) from its URL: name, brand line, SKU, price and price before the discount in Singapore dollars, stock, pictures, overview and the specifications table. The site shows no ratings, reviews or delivery price on a product page, so those fields are null.
 
 ### How do I automatically get Best Denki Singapore product on bestdenki.com.sg?
 

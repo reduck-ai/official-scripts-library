@@ -4,7 +4,7 @@ Automatically add Bershka product to cart on bershka.com. Add a size of a Bershk
 
 - Site: bershka.com
 - Address: `reduck/bershka.com/add_to_cart`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/bershka.com/add_to_cart
 
 ### What does "Add Bershka product to cart" do?
 
-Add one size of a Bershka France (bershka.com/fr) product to the cart of this browser, with a quantity from 1 to 10. Give the product id or link and the offerId of the size and length from Get Bershka product. Returns the cart after the add (each line, the number of units and the total in euros) with the product id, offerId, name and number of units added. A size that is not in stock, or an offerId that is not on the product, gives an error with the sizes of the product. Works without sign-in: the cart stays with the browser, and lines already in it stay. Bershka can refuse the add from a browser outside France: then the run fails and says so. Nothing is paid or ordered.
+Add one size of a Bershka France (bershka.com/fr) product to the cart of this browser, with a quantity from 1 to 10. Give the product id or link and the offerId of the size and length from Get Bershka product. Returns the cart after the add (each line, the number of units and the total in euros) with the product id, offerId, name and number of units added. A size that is not in stock, or an offerId that is not on the product, gives an error with the sizes of the product. Works without sign-in: the cart stays with the browser, and lines already in it stay. Nothing is paid or ordered.
 
 ### How do I automatically add Bershka product to cart on bershka.com?
 

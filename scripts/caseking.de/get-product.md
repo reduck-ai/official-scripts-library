@@ -1,10 +1,10 @@
 # Get Caseking product
 
-Automatically get Caseking product on caseking.de. Read one product of caseking.de, the German PC hardware shop, from its URL or its article number (LUNA-071, as Search Caseking products returns it). Returns its id, name, url, brand, EAN, price and list_price (the struck-through price of a reduced item) in EUR, availability as the page writes it (Auf Lager, Vorbestellung with its date), the shipping line, images, badges, breadcrumb, short description, rating, review_count and the reviews the page shows. A product that does not exist fails with cause "not_found". When Caseking refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Caseking product on caseking.de. Read one product of caseking.de, the German PC hardware shop, from its URL or its article number (LUNA-071, as Search Caseking products returns it). Returns its id, name, url, brand, EAN, price and list_price (the struck-through price of a reduced item) in EUR, availability as the page writes it (Auf Lager, Vorbestellung with its date), the shipping line, images, badges, breadcrumb, short description, rating, review_count and the reviews the page shows. A product that does not exist fails with cause "not_found".
 
 - Site: caseking.de
 - Address: `reduck/caseking.de/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -50,7 +50,7 @@ npx @reduck-ai/cli@latest run --script reduck/caseking.de/get-product
 
 ### What does "Get Caseking product" do?
 
-Read one product of caseking.de, the German PC hardware shop, from its URL or its article number (LUNA-071, as Search Caseking products returns it). Returns its id, name, url, brand, EAN, price and list_price (the struck-through price of a reduced item) in EUR, availability as the page writes it (Auf Lager, Vorbestellung with its date), the shipping line, images, badges, breadcrumb, short description, rating, review_count and the reviews the page shows. A product that does not exist fails with cause "not_found". When Caseking refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of caseking.de, the German PC hardware shop, from its URL or its article number (LUNA-071, as Search Caseking products returns it). Returns its id, name, url, brand, EAN, price and list_price (the struck-through price of a reduced item) in EUR, availability as the page writes it (Auf Lager, Vorbestellung with its date), the shipping line, images, badges, breadcrumb, short description, rating, review_count and the reviews the page shows. A product that does not exist fails with cause "not_found".
 
 ### How do I automatically get Caseking product on caseking.de?
 

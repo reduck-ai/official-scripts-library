@@ -1,10 +1,10 @@
 # List Çiçeksepeti deals
 
-Automatically list Çiçeksepeti deals on ciceksepeti.com. List the discounted products of Çiçeksepeti (ciceksepeti.com, Türkiye): the site has no deals page, so this reads a main category of its menu with the site's own discounted-products filter. Without tab it reads the flowers category (cicek); tabs lists the categories of the menu, each with the id to pass back as tab. Each deal has its URL, name, price in Turkish lira, price before the discount, the discount label or the basket-discount text, picture, rating, review count and delivery line. One page of about 30 deals; has_next_page says when to stop. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Çiçeksepeti deals on ciceksepeti.com. List the discounted products of Çiçeksepeti (ciceksepeti.com, Türkiye): the site has no deals page, so this reads a main category of its menu with the site's own discounted-products filter. Without tab it reads the flowers category (cicek); tabs lists the categories of the menu, each with the id to pass back as tab. Each deal has its URL, name, price in Turkish lira, price before the discount, the discount label or the basket-discount text, picture, rating, review count and delivery line. One page of about 30 deals; has_next_page says when to stop.
 
 - Site: ciceksepeti.com
 - Address: `reduck/ciceksepeti.com/list_deals`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/ciceksepeti.com/list_deals
 
 ### What does "List Çiçeksepeti deals" do?
 
-List the discounted products of Çiçeksepeti (ciceksepeti.com, Türkiye): the site has no deals page, so this reads a main category of its menu with the site's own discounted-products filter. Without tab it reads the flowers category (cicek); tabs lists the categories of the menu, each with the id to pass back as tab. Each deal has its URL, name, price in Turkish lira, price before the discount, the discount label or the basket-discount text, picture, rating, review count and delivery line. One page of about 30 deals; has_next_page says when to stop. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the discounted products of Çiçeksepeti (ciceksepeti.com, Türkiye): the site has no deals page, so this reads a main category of its menu with the site's own discounted-products filter. Without tab it reads the flowers category (cicek); tabs lists the categories of the menu, each with the id to pass back as tab. Each deal has its URL, name, price in Turkish lira, price before the discount, the discount label or the basket-discount text, picture, rating, review count and delivery line. One page of about 30 deals; has_next_page says when to stop.
 
 ### How do I automatically list Çiçeksepeti deals on ciceksepeti.com?
 

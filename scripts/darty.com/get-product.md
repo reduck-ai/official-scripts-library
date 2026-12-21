@@ -4,7 +4,7 @@ Automatically get Darty product on darty.com. Get one Darty.com product with its
 
 - Site: darty.com
 - Address: `reduck/darty.com/get-product`
-- Updated: 2026-12-16 (v9)
+- Updated: 2026-12-19 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -56,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product
 
 ### What does "Get Darty product" do?
 
-Fetch one Darty.com product page by its id (the product code that Search Darty products returns, for example 8194050). Returns name, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, delivery, delivery_options, condition, seller, the number of sellers, shipping price, category, breadcrumb, images, description and the technical characteristics. delivery is the home delivery line in the page's words, with its price; availability is the first delivery line of an option that can be had, home delivery or store pickup, or the stock line of a sold-out product; delivery_options holds every delivery line. An unknown id fails with an error that says so. When Darty refuses the browser, the run fails with the cause blocked: run it again from another browser, in France if possible.
+Fetch one Darty.com product page by its id (the product code that Search Darty products returns, for example 8194050). Returns name, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, delivery, delivery_options, condition, seller, the number of sellers, shipping price, category, breadcrumb, images, description and the technical characteristics. delivery is the home delivery line in the page's words, with its price; availability is the first delivery line of an option that can be had, home delivery or store pickup, or the stock line of a sold-out product; delivery_options holds every delivery line. An unknown id fails with an error that says so.
 
 ### How do I automatically get Darty product on darty.com?
 

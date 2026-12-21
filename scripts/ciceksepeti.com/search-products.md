@@ -1,10 +1,10 @@
 # Search Çiçeksepeti products
 
-Automatically search Çiçeksepeti products on ciceksepeti.com. Search Çiçeksepeti (ciceksepeti.com, Türkiye) by free text, with its sort order, price range and its discounted-only and personalised-only filters. Returns one page of about 30 results in page order: each with its URL, name, price in Turkish lira, the price before a discount and the discount label when the card shows them, picture, rating, review count, delivery line and badge. has_next_page says when to stop. A search with no match returns an empty list and the site's message. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Çiçeksepeti products on ciceksepeti.com. Search Çiçeksepeti (ciceksepeti.com, Türkiye) by free text, with its sort order, price range and its discounted-only and personalised-only filters. Returns one page of about 30 results in page order: each with its URL, name, price in Turkish lira, the price before a discount and the discount label when the card shows them, picture, rating, review count, delivery line and badge. has_next_page says when to stop. A search with no match returns an empty list and the site's message.
 
 - Site: ciceksepeti.com
 - Address: `reduck/ciceksepeti.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/ciceksepeti.com/search-products
 
 ### What does "Search Çiçeksepeti products" do?
 
-Search Çiçeksepeti (ciceksepeti.com, Türkiye) by free text, with its sort order, price range and its discounted-only and personalised-only filters. Returns one page of about 30 results in page order: each with its URL, name, price in Turkish lira, the price before a discount and the discount label when the card shows them, picture, rating, review count, delivery line and badge. has_next_page says when to stop. A search with no match returns an empty list and the site's message. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search Çiçeksepeti (ciceksepeti.com, Türkiye) by free text, with its sort order, price range and its discounted-only and personalised-only filters. Returns one page of about 30 results in page order: each with its URL, name, price in Turkish lira, the price before a discount and the discount label when the card shows them, picture, rating, review count, delivery line and badge. has_next_page says when to stop. A search with no match returns an empty list and the site's message.
 
 ### How do I automatically search Çiçeksepeti products on ciceksepeti.com?
 

@@ -1,10 +1,10 @@
 # Get Canadian Tire product
 
-Automatically get Canadian Tire product on canadiantire.ca. Read one canadiantire.ca product from its URL or its product code (as Search Canadian Tire products gives it, for example 0548723P). Returns id, url, name, brand, price, list_price (the price before a sale), price_message ("Save 41% ($90.00)"), sale_ends, currency (CAD), images, rating, review_count, availability (the stock line of the store nearest the browser, "5 In Stock" or "Only 5 left", else "In stock online"), store_quantity, the pickup, same-day delivery and ship-to-home options with whether each is available, description, feature_bullets, specifications, breadcrumb, badges, sku_number, part_number, warranty and the product's variants. A product that is gone fails with cause "not_found". When Canadian Tire refuses this browser, the run fails with cause "blocked": run it again on another browser, from Canada.
+Automatically get Canadian Tire product on canadiantire.ca. Read one canadiantire.ca product from its URL or its product code (as Search Canadian Tire products gives it, for example 0548723P). Returns id, url, name, brand, price, list_price (the price before a sale), price_message ("Save 41% ($90.00)"), sale_ends, currency (CAD), images, rating, review_count, availability (the stock line of the store nearest the browser, "5 In Stock" or "Only 5 left", else "In stock online"), store_quantity, the pickup, same-day delivery and ship-to-home options with whether each is available, description, feature_bullets, specifications, breadcrumb, badges, sku_number, part_number, warranty and the product's variants. A product that is gone fails with cause "not_found".
 
 - Site: canadiantire.ca
 - Address: `reduck/canadiantire.ca/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -58,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadiantire.ca/get-product
 
 ### What does "Get Canadian Tire product" do?
 
-Read one canadiantire.ca product from its URL or its product code (as Search Canadian Tire products gives it, for example 0548723P). Returns id, url, name, brand, price, list_price (the price before a sale), price_message ("Save 41% ($90.00)"), sale_ends, currency (CAD), images, rating, review_count, availability (the stock line of the store nearest the browser, "5 In Stock" or "Only 5 left", else "In stock online"), store_quantity, the pickup, same-day delivery and ship-to-home options with whether each is available, description, feature_bullets, specifications, breadcrumb, badges, sku_number, part_number, warranty and the product's variants. A product that is gone fails with cause "not_found". When Canadian Tire refuses this browser, the run fails with cause "blocked": run it again on another browser, from Canada.
+Read one canadiantire.ca product from its URL or its product code (as Search Canadian Tire products gives it, for example 0548723P). Returns id, url, name, brand, price, list_price (the price before a sale), price_message ("Save 41% ($90.00)"), sale_ends, currency (CAD), images, rating, review_count, availability (the stock line of the store nearest the browser, "5 In Stock" or "Only 5 left", else "In stock online"), store_quantity, the pickup, same-day delivery and ship-to-home options with whether each is available, description, feature_bullets, specifications, breadcrumb, badges, sku_number, part_number, warranty and the product's variants. A product that is gone fails with cause "not_found".
 
 ### How do I automatically get Canadian Tire product on canadiantire.ca?
 

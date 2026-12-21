@@ -1,10 +1,10 @@
 # Get Blue Nile jewelry product
 
-Automatically get Blue Nile jewelry product on bluenile.com. Read one Blue Nile jewelry product from its page URL (as Search Blue Nile jewelry returns it): its id, SKU, name, description, price paid now, price before the discount and discount label, pictures, metal, the ship-by date the page shows, rating and review count. Prices are in US dollars. A URL that Blue Nile does not know fails with a clear error. When Blue Nile refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically get Blue Nile jewelry product on bluenile.com. Read one Blue Nile jewelry product from its page URL (as Search Blue Nile jewelry returns it): its id, SKU, name, description, price paid now, price before the discount and discount label, pictures, metal, the ship-by date the page shows, rating and review count. Prices are in US dollars. A URL that Blue Nile does not know fails with a clear error.
 
 - Site: bluenile.com
 - Address: `reduck/bluenile.com/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -45,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/bluenile.com/get-product
 
 ### What does "Get Blue Nile jewelry product" do?
 
-Read one Blue Nile jewelry product from its page URL (as Search Blue Nile jewelry returns it): its id, SKU, name, description, price paid now, price before the discount and discount label, pictures, metal, the ship-by date the page shows, rating and review count. Prices are in US dollars. A URL that Blue Nile does not know fails with a clear error. When Blue Nile refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Read one Blue Nile jewelry product from its page URL (as Search Blue Nile jewelry returns it): its id, SKU, name, description, price paid now, price before the discount and discount label, pictures, metal, the ship-by date the page shows, rating and review count. Prices are in US dollars. A URL that Blue Nile does not know fails with a clear error.
 
 ### How do I automatically get Blue Nile jewelry product on bluenile.com?
 

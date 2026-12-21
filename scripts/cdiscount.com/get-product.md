@@ -4,7 +4,7 @@ Automatically get Cdiscount product on cdiscount.com. Get a Cdiscount.com produc
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/get-product`
-- Updated: 2026-12-18 (v8)
+- Updated: 2026-12-20 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/cdiscount.com/get-product
 ## Input
 
 - `sku` (string, required): Cdiscount product id, as Search Cdiscount products returns it (the last part of a product URL, after f-<number>-), for example jbl1200130029967.
+- `zipCode` (string, optional): A French postcode to deliver to, for example 13001, set as the page's place picker does. Without it, the page shows its default place (Paris). ships_to says which place the delivery is for.
 
 ## Output
 
@@ -35,6 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/cdiscount.com/get-product
 - `seller` (object | null, required)
 - `currency` (string, required): The currency of price, as a code: EUR.
 - `delivery` (string | null, required): The first delivery line the page shows for the offer shown, in French as Cdiscount writes it, for example "Livraison la plus rapide : dès après-demain - 129,99 €", "Livraison gratuite : dès lundi 14 décembre" or, for a product with one offer, "Livraison gratuite en point retrait". Null when the page shows none, for example when the product cannot be bought.
+- `ships_to` (string | null, required): The place the delivery box names, as the page writes it: "Paris" by default, the postcode once zipCode is set. Null when the page names none.
 - `variants` (array, required): Every variant of the product, this one included. Empty when the product has no variants.
 - `condition` (string | null, required): Condition of a used or refurbished offer as Cdiscount writes it, for example Reconditionné - Excellent état. Null for a new product.
 - `attributes` (array, required): Technical specifications, in page order.
@@ -73,11 +75,11 @@ You do not need one. "Get Cdiscount product" drives the real cdiscount.com pages
 
 ### What information do I need to provide?
 
-Required: sku.
+Required: sku. Optional: zipCode.
 
 ### What does it return?
 
-It returns ean, mpn, sku, url, name, brand, deals, price, images, rating, seller, currency, delivery, offer_id, variants, available, condition, image_url, attributes, breadcrumb, highlights, list_price, description, availability, other_offers, review_count, free_shipping, requested_sku, shipping_price, rating_breakdown, schema_availability.
+It returns ean, mpn, sku, url, name, brand, deals, price, images, rating, seller, currency, delivery, offer_id, ships_to, variants, available, condition, image_url, attributes, breadcrumb, highlights, list_price, description, availability, other_offers, review_count, free_shipping, requested_sku, shipping_price, rating_breakdown, schema_availability.
 
 ### Do I need to be logged in to cdiscount.com?
 

@@ -1,10 +1,10 @@
 # Search David Yurman products
 
-Automatically search David Yurman products on davidyurman.com. Search the David Yurman US store (davidyurman.com) and get one page of products: name as the tile writes it, full name, product id, URL, price (the first price of a range) with the top of the range, price before a discount when shown, currency, pictures, metal line, badge (for example "Most Loved") and the colours offered. Sort by best matches, price or best sellers; page with start and a limit of up to 96. Returns an empty list when the site says it found no result, and has_more when more results follow. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search David Yurman products on davidyurman.com. Search the David Yurman US store (davidyurman.com) and get one page of products: name as the tile writes it, full name, product id, URL, price (the first price of a range) with the top of the range, price before a discount when shown, currency, pictures, metal line, badge (for example "Most Loved") and the colours offered. Sort by best matches, price or best sellers; page with start and a limit of up to 96. Returns an empty list when the site says it found no result, and has_more when more results follow.
 
 - Site: davidyurman.com
 - Address: `reduck/davidyurman.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidyurman.com/search-products
 
 ### What does "Search David Yurman products" do?
 
-Search the David Yurman US store (davidyurman.com) and get one page of products: name as the tile writes it, full name, product id, URL, price (the first price of a range) with the top of the range, price before a discount when shown, currency, pictures, metal line, badge (for example "Most Loved") and the colours offered. Sort by best matches, price or best sellers; page with start and a limit of up to 96. Returns an empty list when the site says it found no result, and has_more when more results follow. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search the David Yurman US store (davidyurman.com) and get one page of products: name as the tile writes it, full name, product id, URL, price (the first price of a range) with the top of the range, price before a discount when shown, currency, pictures, metal line, badge (for example "Most Loved") and the colours offered. Sort by best matches, price or best sellers; page with start and a limit of up to 96. Returns an empty list when the site says it found no result, and has_more when more results follow.
 
 ### How do I automatically search David Yurman products on davidyurman.com?
 

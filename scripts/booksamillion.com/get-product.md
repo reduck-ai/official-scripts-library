@@ -1,10 +1,10 @@
 # Get Books-A-Million product
 
-Automatically get Books-A-Million product on booksamillion.com. Read one Books-A-Million (booksamillion.com) product page from its URL or its ISBN or item id (from Search Books-A-Million products): name, authors, format, price, struck-through retail price and savings label, online stock line, the shipping line ("FREE Shipping for Club Members"), pictures, description, rating out of 5, rating count, the share of reviewers who recommend it, and the reviews the page shows. Prices are in US dollars. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Books-A-Million product on booksamillion.com. Read one Books-A-Million (booksamillion.com) product page from its URL or its ISBN or item id (from Search Books-A-Million products): name, authors, format, price, struck-through retail price and savings label, online stock line, the shipping line ("FREE Shipping for Club Members"), pictures, description, rating out of 5, rating count, the share of reviewers who recommend it, and the reviews the page shows. Prices are in US dollars.
 
 - Site: booksamillion.com
 - Address: `reduck/booksamillion.com/get-product`
-- Updated: 2026-12-18 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/booksamillion.com/get-product
 
 ### What does "Get Books-A-Million product" do?
 
-Read one Books-A-Million (booksamillion.com) product page from its URL or its ISBN or item id (from Search Books-A-Million products): name, authors, format, price, struck-through retail price and savings label, online stock line, the shipping line ("FREE Shipping for Club Members"), pictures, description, rating out of 5, rating count, the share of reviewers who recommend it, and the reviews the page shows. Prices are in US dollars. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one Books-A-Million (booksamillion.com) product page from its URL or its ISBN or item id (from Search Books-A-Million products): name, authors, format, price, struck-through retail price and savings label, online stock line, the shipping line ("FREE Shipping for Club Members"), pictures, description, rating out of 5, rating count, the share of reviewers who recommend it, and the reviews the page shows. Prices are in US dollars.
 
 ### How do I automatically get Books-A-Million product on booksamillion.com?
 

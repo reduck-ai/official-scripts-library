@@ -1,10 +1,10 @@
 # List Bloomingdale's deals
 
-Automatically list Bloomingdale's deals on bloomingdales.com. List the products on sale at Bloomingdales.com, one page at a time: by default its Sale page, or one deals place of its Sale menu (The Designer Sale, New Markdowns, All Clearance, Women, Shoes, Home…) by the id from tabs. Each deal gives its id, name, brand, link, sale price and regular or original price in US dollars, the prices as Bloomingdale's writes them, the percent off, when the sale ends, badges, rating, review count and pictures. Also returns tabs: every place of the Sale menu with its id and the group it sits in. A card shows no stock or delivery line: Get Bloomingdale's product gives them. A place with no deal today returns an empty list. A page past the last returns an empty list. A tab that is not in the Sale menu is refused with the list of tabs. Bloomingdale's serves browsers in the United States: callers must run it there. When Bloomingdale's refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically list Bloomingdale's deals on bloomingdales.com. List the products on sale at Bloomingdales.com, one page at a time: by default its Sale page, or one deals place of its Sale menu (The Designer Sale, New Markdowns, All Clearance, Women, Shoes, Home…) by the id from tabs. Each deal gives its id, name, brand, link, sale price and regular or original price in US dollars, the prices as Bloomingdale's writes them, the percent off, when the sale ends, badges, rating, review count and pictures. Also returns tabs: every place of the Sale menu with its id and the group it sits in. A card shows no stock or delivery line: Get Bloomingdale's product gives them. A place with no deal today returns an empty list. A page past the last returns an empty list. A tab that is not in the Sale menu is refused with the list of tabs.
 
 - Site: bloomingdales.com
 - Address: `reduck/bloomingdales.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/bloomingdales.com/list_deals
 
 ### What does "List Bloomingdale's deals" do?
 
-List the products on sale at Bloomingdales.com, one page at a time: by default its Sale page, or one deals place of its Sale menu (The Designer Sale, New Markdowns, All Clearance, Women, Shoes, Home…) by the id from tabs. Each deal gives its id, name, brand, link, sale price and regular or original price in US dollars, the prices as Bloomingdale's writes them, the percent off, when the sale ends, badges, rating, review count and pictures. Also returns tabs: every place of the Sale menu with its id and the group it sits in. A card shows no stock or delivery line: Get Bloomingdale's product gives them. A place with no deal today returns an empty list. A page past the last returns an empty list. A tab that is not in the Sale menu is refused with the list of tabs. Bloomingdale's serves browsers in the United States: callers must run it there. When Bloomingdale's refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+List the products on sale at Bloomingdales.com, one page at a time: by default its Sale page, or one deals place of its Sale menu (The Designer Sale, New Markdowns, All Clearance, Women, Shoes, Home…) by the id from tabs. Each deal gives its id, name, brand, link, sale price and regular or original price in US dollars, the prices as Bloomingdale's writes them, the percent off, when the sale ends, badges, rating, review count and pictures. Also returns tabs: every place of the Sale menu with its id and the group it sits in. A card shows no stock or delivery line: Get Bloomingdale's product gives them. A place with no deal today returns an empty list. A page past the last returns an empty list. A tab that is not in the Sale menu is refused with the list of tabs.
 
 ### How do I automatically list Bloomingdale's deals on bloomingdales.com?
 

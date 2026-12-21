@@ -4,7 +4,7 @@ Automatically get Cultura product on cultura.com. Get the details of one Cultura
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/get-product`
-- Updated: 2026-12-18 (v10)
+- Updated: 2026-12-19 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -51,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/cultura.com/get-product
 
 ### What does "Get Cultura product" do?
 
-Read one cultura.com product page by its link or product id: name, the price of the offer the page selects (Cultura's own or a partner seller's), struck price, seller, condition, stock line, home delivery line and its cost, every picture, rating, category, description and marketplace offer count. When Cultura's own offer is selected, the page shows only a delivery to a store, so delivery and shipping_price are null. On a cloud browser, run it from France (country "FR", or a French phone): other cloud browsers do not get the page. When Cultura refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one cultura.com product page by its link or product id: name, the price of the offer the page selects (Cultura's own or a partner seller's), struck price, seller, condition, stock line, home delivery line and its cost, every picture, rating, category, description and marketplace offer count. When Cultura's own offer is selected, the page shows only a delivery to a store, so delivery and shipping_price are null.
 
 ### How do I automatically get Cultura product on cultura.com?
 

@@ -1,10 +1,10 @@
 # Get Beliani.be product
 
-Automatically get Beliani.be product on beliani.be. Read one product of the Belgian Beliani shop (beliani.be, in Dutch) from its page URL, as Search Beliani.be products gives it: name, article number, price in euros, struck-through price and discount, pictures, average rating and review count, stock line, estimated delivery, delivery cost as the page writes it ("Gratis"), the page's highlights, description, the options of the product (size, colour or fabric, each with the link to its own page and which one is shown), and the reviews the page shows. A link to a page that no longer exists fails with cause "not_found". When Beliani refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Beliani.be product on beliani.be. Read one product of the Belgian Beliani shop (beliani.be, in Dutch) from its page URL, as Search Beliani.be products gives it: name, article number, price in euros, struck-through price and discount, pictures, average rating and review count, stock line, estimated delivery, delivery cost as the page writes it ("Gratis"), the page's highlights, description, the options of the product (size, colour or fabric, each with the link to its own page and which one is shown), and the reviews the page shows. A link to a page that no longer exists fails with cause "not_found".
 
 - Site: beliani.be
 - Address: `reduck/beliani.be/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -45,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/beliani.be/get-product
 
 ### What does "Get Beliani.be product" do?
 
-Read one product of the Belgian Beliani shop (beliani.be, in Dutch) from its page URL, as Search Beliani.be products gives it: name, article number, price in euros, struck-through price and discount, pictures, average rating and review count, stock line, estimated delivery, delivery cost as the page writes it ("Gratis"), the page's highlights, description, the options of the product (size, colour or fabric, each with the link to its own page and which one is shown), and the reviews the page shows. A link to a page that no longer exists fails with cause "not_found". When Beliani refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of the Belgian Beliani shop (beliani.be, in Dutch) from its page URL, as Search Beliani.be products gives it: name, article number, price in euros, struck-through price and discount, pictures, average rating and review count, stock line, estimated delivery, delivery cost as the page writes it ("Gratis"), the page's highlights, description, the options of the product (size, colour or fabric, each with the link to its own page and which one is shown), and the reviews the page shows. A link to a page that no longer exists fails with cause "not_found".
 
 ### How do I automatically get Beliani.be product on beliani.be?
 

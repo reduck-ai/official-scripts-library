@@ -1,10 +1,10 @@
 # List Best Denki Singapore deals
 
-Automatically list Best Denki Singapore deals on bestdenki.com.sg. List the products of bestdenki.com.sg's (Best Denki Singapore) sale categories, one page at a time: each product's URL, SKU, name, price and price before the discount in Singapore dollars, sale label and picture. Without tab it reads the Sale category; tabs lists the other sale categories (Deals, Super Sale, Premium Deals, Home Sale) by id, to pass back as tab. A product of these categories that shows no price before the discount has list_price null. Best Denki may refuse browsers outside Singapore: run it through Singapore.
+Automatically list Best Denki Singapore deals on bestdenki.com.sg. List the products of bestdenki.com.sg's (Best Denki Singapore) sale categories, one page at a time: each product's URL, SKU, name, price and price before the discount in Singapore dollars, sale label and picture. Without tab it reads the Sale category; tabs lists the other sale categories (Deals, Super Sale, Premium Deals, Home Sale) by id, to pass back as tab. A product of these categories that shows no price before the discount has list_price null.
 
 - Site: bestdenki.com.sg
 - Address: `reduck/bestdenki.com.sg/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestdenki.com.sg/list_deals
 
 ### What does "List Best Denki Singapore deals" do?
 
-List the products of bestdenki.com.sg's (Best Denki Singapore) sale categories, one page at a time: each product's URL, SKU, name, price and price before the discount in Singapore dollars, sale label and picture. Without tab it reads the Sale category; tabs lists the other sale categories (Deals, Super Sale, Premium Deals, Home Sale) by id, to pass back as tab. A product of these categories that shows no price before the discount has list_price null. Best Denki may refuse browsers outside Singapore: run it through Singapore.
+List the products of bestdenki.com.sg's (Best Denki Singapore) sale categories, one page at a time: each product's URL, SKU, name, price and price before the discount in Singapore dollars, sale label and picture. Without tab it reads the Sale category; tabs lists the other sale categories (Deals, Super Sale, Premium Deals, Home Sale) by id, to pass back as tab. A product of these categories that shows no price before the discount has list_price null.
 
 ### How do I automatically list Best Denki Singapore deals on bestdenki.com.sg?
 

@@ -4,7 +4,7 @@ Automatically search Cultura products on cultura.com. Search the Cultura store b
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/search-products`
-- Updated: 2026-12-18 (v8)
+- Updated: 2026-12-19 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/cultura.com/search-products
 
 ### What does "Search Cultura products" do?
 
-Search cultura.com by keyword, as the site's results page shows it: 60 products per page, each with its name, link, id, picture, the price its card shows (Cultura's or a partner seller's), struck price, flag, stock line, rating and review count. A search with no match returns an empty list. On a cloud browser, run it from France (country "FR", or a French phone): other cloud browsers do not get the page. When Cultura refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search cultura.com by keyword, as the site's results page shows it: 60 products per page, each with its name, link, id, picture, the price its card shows (Cultura's or a partner seller's), struck price, flag, stock line, rating and review count. A search with no match returns an empty list.
 
 ### How do I automatically search Cultura products on cultura.com?
 

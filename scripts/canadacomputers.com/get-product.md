@@ -1,10 +1,10 @@
 # Get Canada Computers product
 
-Automatically get Canada Computers product on canadacomputers.com. Read one product of canadacomputers.com from its URL or its product id (from Search Canada Computers products): name, brand, part number, item code, UPC, price in CAD, the saving the page states, the open-box offer beside it, pictures, the delivery line and the store pickup line (for the store the site picks from the browser's location), free shipping, rating, review count and the first page of reviews (5 a page). An unknown product fails with cause not_found. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Canada Computers product on canadacomputers.com. Read one product of canadacomputers.com from its URL or its product id (from Search Canada Computers products): name, brand, part number, item code, UPC, price in CAD, the saving the page states, the open-box offer beside it, pictures, the delivery line and the store pickup line (for the store the site picks from the browser's location), free shipping, rating, review count and the first page of reviews (5 a page). An unknown product fails with cause not_found.
 
 - Site: canadacomputers.com
 - Address: `reduck/canadacomputers.com/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -50,7 +50,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/get-product
 
 ### What does "Get Canada Computers product" do?
 
-Read one product of canadacomputers.com from its URL or its product id (from Search Canada Computers products): name, brand, part number, item code, UPC, price in CAD, the saving the page states, the open-box offer beside it, pictures, the delivery line and the store pickup line (for the store the site picks from the browser's location), free shipping, rating, review count and the first page of reviews (5 a page). An unknown product fails with cause not_found. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of canadacomputers.com from its URL or its product id (from Search Canada Computers products): name, brand, part number, item code, UPC, price in CAD, the saving the page states, the open-box offer beside it, pictures, the delivery line and the store pickup line (for the store the site picks from the browser's location), free shipping, rating, review count and the first page of reviews (5 a page). An unknown product fails with cause not_found.
 
 ### How do I automatically get Canada Computers product on canadacomputers.com?
 

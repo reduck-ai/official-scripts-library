@@ -1,10 +1,10 @@
 # Add a Courir France product to the cart
 
-Automatically add a Courir France product to the cart on courir.com. Put one product of Courir France (courir.com) in the guest cart of the browser, from its link or its product id, in a size and a quantity. Returns the cart line of the product after the add (name, colour, size, quantity, most units allowed, price in euros and the price before the discount), the number of units in the cart, the subtotal and the total. A size that is out of stock or does not exist, a product with several sizes and no size given, or more units than Courir allows are refused. The cart is the one of the browser, not of an account. Courir answers HTTP 403 to managed browsers: run it on a device.
+Automatically add a Courir France product to the cart on courir.com. Put one product of Courir France (courir.com) in the guest cart of the browser, from its link or its product id, in a size and a quantity. Returns the cart line of the product after the add (name, colour, size, quantity, most units allowed, price in euros and the price before the discount), the number of units in the cart, the subtotal and the total. A size that is out of stock or does not exist, a product with several sizes and no size given, or more units than Courir allows are refused. The cart is the one of the browser, not of an account.
 
 - Site: courir.com
 - Address: `reduck/courir.com/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/courir.com/add_to_cart
 
 ### What does "Add a Courir France product to the cart" do?
 
-Put one product of Courir France (courir.com) in the guest cart of the browser, from its link or its product id, in a size and a quantity. Returns the cart line of the product after the add (name, colour, size, quantity, most units allowed, price in euros and the price before the discount), the number of units in the cart, the subtotal and the total. A size that is out of stock or does not exist, a product with several sizes and no size given, or more units than Courir allows are refused. The cart is the one of the browser, not of an account. Courir answers HTTP 403 to managed browsers: run it on a device.
+Put one product of Courir France (courir.com) in the guest cart of the browser, from its link or its product id, in a size and a quantity. Returns the cart line of the product after the add (name, colour, size, quantity, most units allowed, price in euros and the price before the discount), the number of units in the cart, the subtotal and the total. A size that is out of stock or does not exist, a product with several sizes and no size given, or more units than Courir allows are refused. The cart is the one of the browser, not of an account.
 
 ### How do I automatically add a Courir France product to the cart on courir.com?
 

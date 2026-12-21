@@ -1,10 +1,10 @@
 # Search Boozt products
 
-Automatically search Boozt products on boozt.com. Search Boozt (Swiss store, prices in CHF) by free text, with the site's filters (department, brand, category, colour, material, activity, price range) and sort (popular, price low to high, price high to low). Returns one page of 60 results: each product's id, URL, name, brand, price and struck-through price as the card shows them, the deal line ("CHF 95.40 mit 40% Deal"), badges, pictures, colour, sizes and stock flag, plus the total, the page count and the filters the page offers with their ids. Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. Boozt can answer a query it does not know with other popular products instead of an empty page. When Boozt refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Boozt products on boozt.com. Search Boozt (Swiss store, prices in CHF) by free text, with the site's filters (department, brand, category, colour, material, activity, price range) and sort (popular, price low to high, price high to low). Returns one page of 60 results: each product's id, URL, name, brand, price and struck-through price as the card shows them, the deal line ("CHF 95.40 mit 40% Deal"), badges, pictures, colour, sizes and stock flag, plus the total, the page count and the filters the page offers with their ids. Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. Boozt can answer a query it does not know with other popular products instead of an empty page.
 
 - Site: boozt.com
 - Address: `reduck/boozt.com/search-products`
-- Updated: 2026-12-17 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/boozt.com/search-products
 
 ### What does "Search Boozt products" do?
 
-Search Boozt (Swiss store, prices in CHF) by free text, with the site's filters (department, brand, category, colour, material, activity, price range) and sort (popular, price low to high, price high to low). Returns one page of 60 results: each product's id, URL, name, brand, price and struck-through price as the card shows them, the deal line ("CHF 95.40 mit 40% Deal"), badges, pictures, colour, sizes and stock flag, plus the total, the page count and the filters the page offers with their ids. Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. Boozt can answer a query it does not know with other popular products instead of an empty page. When Boozt refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search Boozt (Swiss store, prices in CHF) by free text, with the site's filters (department, brand, category, colour, material, activity, price range) and sort (popular, price low to high, price high to low). Returns one page of 60 results: each product's id, URL, name, brand, price and struck-through price as the card shows them, the deal line ("CHF 95.40 mit 40% Deal"), badges, pictures, colour, sizes and stock flag, plus the total, the page count and the filters the page offers with their ids. Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. Boozt can answer a query it does not know with other popular products instead of an empty page.
 
 ### How do I automatically search Boozt products on boozt.com?
 

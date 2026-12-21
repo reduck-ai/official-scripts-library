@@ -4,7 +4,7 @@ Automatically search Dangdang products on dangdang.com. Search the Dangdang stor
 
 - Site: dangdang.com
 - Address: `reduck/dangdang.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-19 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/dangdang.com/search-products
 
 ### What does "Search Dangdang products" do?
 
-Search the Dangdang Chinese store (dangdang.com), books, home, fashion, electronics and more, by free text (Chinese words work best) and return one page of results in the site's own order, 60 a page, up to page 100: the total result count, has_next_page, and for each product its product id, name, link, price and list price in yuan, review count, seller (Dangdang itself or a marketplace shop, with its shop id), book details when the site shows them, the promotion line and image. Stop paging when has_next_page is false; a page past the last one returns an empty list. A search with no match returns an empty list, not the products the site suggests instead. Use a managed browser in China (country CN). Pass a product id to Get Dangdang product.
+Search the Dangdang Chinese store (dangdang.com), books, home, fashion, electronics and more, by free text (Chinese words work best) and return one page of results in the site's own order, 60 a page, up to page 100: the total result count, has_next_page, and for each product its product id, name, link, price and list price in yuan, review count, seller (Dangdang itself or a marketplace shop, with its shop id), book details when the site shows them, the promotion line and image. Stop paging when has_next_page is false; a page past the last one returns an empty list. A search with no match returns an empty list, not the products the site suggests instead. Pass a product id to Get Dangdang product.
 
 ### How do I automatically search Dangdang products on dangdang.com?
 

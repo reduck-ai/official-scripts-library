@@ -1,10 +1,10 @@
 # Search Carter-Cash products
 
-Automatically search Carter-Cash products on carter-cash.com. Search Carter-Cash (carter-cash.com, France) by free text: car parts, batteries, oils, accessories and tyres. Returns one page of results as the site lists them: name, URL, price in euros, picture, brand, reference, rating and review count, the pickup-in-store line and the delivery line, and the total result count. Carter-Cash can answer a search with a category page (a search for "batterie" opens the car battery category): the results are then that page's products, and url gives the page. A search with no match returns an empty list. Run it from a French address; when the site refuses the browser, the run fails with cause "blocked".
+Automatically search Carter-Cash products on carter-cash.com. Search Carter-Cash (carter-cash.com, France) by free text: car parts, batteries, oils, accessories and tyres. Returns one page of results as the site lists them: name, URL, price in euros, picture, brand, reference, rating and review count, the pickup-in-store line and the delivery line, and the total result count. Carter-Cash can answer a search with a category page (a search for "batterie" opens the car battery category): the results are then that page's products, and url gives the page. A search with no match returns an empty list.
 
 - Site: carter-cash.com
 - Address: `reduck/carter-cash.com/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/carter-cash.com/search-products
 
 ### What does "Search Carter-Cash products" do?
 
-Search Carter-Cash (carter-cash.com, France) by free text: car parts, batteries, oils, accessories and tyres. Returns one page of results as the site lists them: name, URL, price in euros, picture, brand, reference, rating and review count, the pickup-in-store line and the delivery line, and the total result count. Carter-Cash can answer a search with a category page (a search for "batterie" opens the car battery category): the results are then that page's products, and url gives the page. A search with no match returns an empty list. Run it from a French address; when the site refuses the browser, the run fails with cause "blocked".
+Search Carter-Cash (carter-cash.com, France) by free text: car parts, batteries, oils, accessories and tyres. Returns one page of results as the site lists them: name, URL, price in euros, picture, brand, reference, rating and review count, the pickup-in-store line and the delivery line, and the total result count. Carter-Cash can answer a search with a category page (a search for "batterie" opens the car battery category): the results are then that page's products, and url gives the page. A search with no match returns an empty list.
 
 ### How do I automatically search Carter-Cash products on carter-cash.com?
 

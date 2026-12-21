@@ -1,10 +1,10 @@
 # Search Amazon.co.za products
 
-Automatically search Amazon.co.za products on amazon.co.za. Search Amazon.co.za (South Africa) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. Prices are in the currency the store displays, returned as currency: South African rand unless the browser prefers another. Amazon.co.za takes no postcode from a signed-out visitor, so zip is empty.
+Automatically search Amazon.co.za products on amazon.co.za. Search Amazon.co.za (South Africa) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, ships_to, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. Prices are in the currency the store displays, returned as currency: South African rand unless the browser prefers another. Amazon.co.za takes no postcode and no country from a signed-out visitor, so zip is empty and delivery is for the location Amazon infers from the browser; ships_to is that place as the page names it.
 
 - Site: amazon.co.za
 - Address: `reduck/amazon.co.za/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-20 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.za/search-products
 
 ### What does "Search Amazon.co.za products" do?
 
-Search Amazon.co.za (South Africa) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. Prices are in the currency the store displays, returned as currency: South African rand unless the browser prefers another. Amazon.co.za takes no postcode from a signed-out visitor, so zip is empty.
+Search Amazon.co.za (South Africa) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, ships_to, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. Prices are in the currency the store displays, returned as currency: South African rand unless the browser prefers another. Amazon.co.za takes no postcode and no country from a signed-out visitor, so zip is empty and delivery is for the location Amazon infers from the browser; ships_to is that place as the page names it.
 
 ### How do I automatically search Amazon.co.za products on amazon.co.za?
 

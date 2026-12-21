@@ -1,10 +1,10 @@
 # Get Bunnings Australia product
 
-Automatically get Bunnings Australia product on bunnings.com.au. Read one product of bunnings.com.au from its URL or its item number (I/N), as Search Bunnings Australia products gives them. Returns item_number, url, name, brand, price and currency (AUD), images (every picture of the gallery), rating and review_count, breadcrumb, description, specifications (the page's specification rows), offers (the product's offer labels) and campaign (the promotion the page shows, such as free delivery on tools). Prices are those of the site's default store, shown to a shopper who has not chosen one: the page then shows no stock or delivery line, so availability, delivery and shipping_price are null. A link that opens another product fails with an error that names it. When Bunnings refuses this browser, the run fails with cause "blocked": run it again from another browser in Australia.
+Automatically get Bunnings Australia product on bunnings.com.au. Read one product of bunnings.com.au from its URL or its item number (I/N), as Search Bunnings Australia products gives them. Returns item_number, url, name, brand, price and currency (AUD), images (every picture of the gallery), rating and review_count, breadcrumb, description, specifications (the page's specification rows), offers (the product's offer labels) and campaign (the promotion the page shows, such as free delivery on tools). Prices are those of the site's default store, shown to a shopper who has not chosen one: the page then shows no stock or delivery line, so availability, delivery and shipping_price are null. A link that opens another product fails with an error that names it.
 
 - Site: bunnings.com.au
 - Address: `reduck/bunnings.com.au/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/bunnings.com.au/get-product
 
 ### What does "Get Bunnings Australia product" do?
 
-Read one product of bunnings.com.au from its URL or its item number (I/N), as Search Bunnings Australia products gives them. Returns item_number, url, name, brand, price and currency (AUD), images (every picture of the gallery), rating and review_count, breadcrumb, description, specifications (the page's specification rows), offers (the product's offer labels) and campaign (the promotion the page shows, such as free delivery on tools). Prices are those of the site's default store, shown to a shopper who has not chosen one: the page then shows no stock or delivery line, so availability, delivery and shipping_price are null. A link that opens another product fails with an error that names it. When Bunnings refuses this browser, the run fails with cause "blocked": run it again from another browser in Australia.
+Read one product of bunnings.com.au from its URL or its item number (I/N), as Search Bunnings Australia products gives them. Returns item_number, url, name, brand, price and currency (AUD), images (every picture of the gallery), rating and review_count, breadcrumb, description, specifications (the page's specification rows), offers (the product's offer labels) and campaign (the promotion the page shows, such as free delivery on tools). Prices are those of the site's default store, shown to a shopper who has not chosen one: the page then shows no stock or delivery line, so availability, delivery and shipping_price are null. A link that opens another product fails with an error that names it.
 
 ### How do I automatically get Bunnings Australia product on bunnings.com.au?
 

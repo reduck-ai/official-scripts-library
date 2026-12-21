@@ -4,7 +4,7 @@ Automatically search Amazon.co.uk products on amazon.co.uk. Search Amazon.co.uk 
 
 - Site: amazon.co.uk
 - Address: `reduck/amazon.co.uk/search-products`
-- Updated: 2026-12-19 (v13)
+- Updated: 2026-12-20 (v14)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -24,6 +24,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order.
+- `country` (string, optional): A country code (IE) for delivery outside the United Kingdom, from the countries Amazon's "Deliver to" picker lists. zipCode is then not used.
 - `zipCode` (string, optional): UK postcode used to pin the store location (prices, availability).
 - `price_max` (number, optional): Maximum price, in pounds sterling: the store's own currency, even when the page displays another.
 - `price_min` (number, optional): Minimum price, in pounds sterling: the store's own currency, even when the page displays another.
@@ -44,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.co.uk/search-products
 
 ### What does "Search Amazon.co.uk products" do?
 
-Search Amazon.co.uk by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, availability, condition, delivery, shipping_price, images, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it (for example "Early Black Friday"), and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in pounds (GBP), as a UK shopper sees them, whatever the country of the browser: the script sets the store's currency and a UK postcode.
+Search Amazon.co.uk by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, availability, condition, delivery, shipping_price, ships_to, images, sponsored, deal, badges, formats) with currency and has_next_page. deal is the deal the card shows: its id, its label as Amazon writes it (for example "Early Black Friday"), and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in pounds (GBP), as a UK shopper sees them, whatever the country of the browser: the script sets the store's currency and a UK postcode (zipCode gives another). country sets a delivery to another country that Amazon's "Deliver to" list offers (zip is then empty). ships_to is the delivery place as the page names it.
 
 ### How do I automatically search Amazon.co.uk products on amazon.co.uk?
 
@@ -56,7 +57,7 @@ You do not need one. "Search Amazon.co.uk products" drives the real amazon.co.uk
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, zipCode, price_max, price_min, department, refinements.
+Required: query. Optional: page, sort, country, zipCode, price_max, price_min, department, refinements.
 
 ### What does it return?
 

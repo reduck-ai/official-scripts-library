@@ -1,10 +1,10 @@
 # Search Canada Computers products
 
-Automatically search Canada Computers products on canadacomputers.com. Search canadacomputers.com by free-text query, with the store's sort orders and its filters (brand, current offers such as On Sale or Open Box, availability by store, customer reviews and product attributes), whose ids and values each result returns in filters. Returns one page of 12 results: total_results, has_next_page, currency (CAD) and items, each with its id, item code, url, name, price, list price when the card shows a discount, the extra saving members get, rating, review count, picture, online and in-store availability, and free shipping. An empty items list means the store found nothing for the query. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Canada Computers products on canadacomputers.com. Search canadacomputers.com by free-text query, with the store's sort orders and its filters (brand, current offers such as On Sale or Open Box, availability by store, customer reviews and product attributes), whose ids and values each result returns in filters. Returns one page of 12 results: total_results, has_next_page, currency (CAD) and items, each with its id, item code, url, name, price, list price when the card shows a discount, the extra saving members get, rating, review count, picture, online and in-store availability, and free shipping. An empty items list means the store found nothing for the query.
 
 - Site: canadacomputers.com
 - Address: `reduck/canadacomputers.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/search-product
 
 ### What does "Search Canada Computers products" do?
 
-Search canadacomputers.com by free-text query, with the store's sort orders and its filters (brand, current offers such as On Sale or Open Box, availability by store, customer reviews and product attributes), whose ids and values each result returns in filters. Returns one page of 12 results: total_results, has_next_page, currency (CAD) and items, each with its id, item code, url, name, price, list price when the card shows a discount, the extra saving members get, rating, review count, picture, online and in-store availability, and free shipping. An empty items list means the store found nothing for the query. When the store refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search canadacomputers.com by free-text query, with the store's sort orders and its filters (brand, current offers such as On Sale or Open Box, availability by store, customer reviews and product attributes), whose ids and values each result returns in filters. Returns one page of 12 results: total_results, has_next_page, currency (CAD) and items, each with its id, item code, url, name, price, list price when the card shows a discount, the extra saving members get, rating, review count, picture, online and in-store availability, and free shipping. An empty items list means the store found nothing for the query.
 
 ### How do I automatically search Canada Computers products on canadacomputers.com?
 

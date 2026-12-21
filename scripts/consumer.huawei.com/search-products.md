@@ -1,10 +1,10 @@
 # Search Huawei Mexico products
 
-Automatically search Huawei Mexico products on consumer.huawei.com. Searches the products of Huawei Mexico (consumer.huawei.com/mx) by free text, as the site's search box does, one page of 10 at a time. Each result has its name, description, selling points, colours, picture, product line, product id and two links: url, the store page to buy it (which Get Huawei Mexico product reads) when the site offers one, else its product page; and product_page. The search page shows no prices, so price and currency are null: Get Huawei Mexico product gives them. total says how many products match; items is empty when nothing matches. Callers run it on a cloud browser that browses from the Americas.
+Automatically search Huawei Mexico products on consumer.huawei.com. Searches the products of Huawei Mexico (consumer.huawei.com/mx) by free text, as the site's search box does, one page of 10 at a time. Each result has its name, description, selling points, colours, picture, product line, product id and two links: url, the store page to buy it (which Get Huawei Mexico product reads) when the site offers one, else its product page; and product_page. The search page shows no prices, so price and currency are null: Get Huawei Mexico product gives them. total says how many products match; items is empty when nothing matches.
 
 - Site: consumer.huawei.com
 - Address: `reduck/consumer.huawei.com/search-products`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/consumer.huawei.com/search-product
 
 ### What does "Search Huawei Mexico products" do?
 
-Searches the products of Huawei Mexico (consumer.huawei.com/mx) by free text, as the site's search box does, one page of 10 at a time. Each result has its name, description, selling points, colours, picture, product line, product id and two links: url, the store page to buy it (which Get Huawei Mexico product reads) when the site offers one, else its product page; and product_page. The search page shows no prices, so price and currency are null: Get Huawei Mexico product gives them. total says how many products match; items is empty when nothing matches. Callers run it on a cloud browser that browses from the Americas.
+Searches the products of Huawei Mexico (consumer.huawei.com/mx) by free text, as the site's search box does, one page of 10 at a time. Each result has its name, description, selling points, colours, picture, product line, product id and two links: url, the store page to buy it (which Get Huawei Mexico product reads) when the site offers one, else its product page; and product_page. The search page shows no prices, so price and currency are null: Get Huawei Mexico product gives them. total says how many products match; items is empty when nothing matches.
 
 ### How do I automatically search Huawei Mexico products on consumer.huawei.com?
 

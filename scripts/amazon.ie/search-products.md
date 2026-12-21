@@ -1,10 +1,10 @@
 # Search Amazon.ie products
 
-Automatically search Amazon.ie products on amazon.ie. Search Amazon.ie (Ireland) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pinned to a Dublin postcode.
+Automatically search Amazon.ie products on amazon.ie. Search Amazon.ie (Ireland) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, ships_to, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pinned to a Dublin Eircode unless zipCode gives another. ships_to is the delivery place as the page names it.
 
 - Site: amazon.ie
 - Address: `reduck/amazon.ie/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-20 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.ie/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order.
+- `zipCode` (string, optional): An Irish Eircode to deliver to. Default D02 X285.
 - `price_max` (number, optional): Maximum price, in euros: the store's own currency.
 - `price_min` (number, optional): Minimum price, in euros: the store's own currency.
 - `department` (string, optional): Department search alias, as in Amazon's i= URL parameter.
@@ -39,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.ie/search-products
 
 ### What does "Search Amazon.ie products" do?
 
-Search Amazon.ie (Ireland) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pinned to a Dublin postcode.
+Search Amazon.ie (Ireland) by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, availability, condition, delivery, shipping_price, ships_to, sponsored, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pinned to a Dublin Eircode unless zipCode gives another. ships_to is the delivery place as the page names it.
 
 ### How do I automatically search Amazon.ie products on amazon.ie?
 
@@ -51,7 +52,7 @@ You do not need one. "Search Amazon.ie products" drives the real amazon.ie pages
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, price_max, price_min, department, refinements.
+Required: query. Optional: page, sort, zipCode, price_max, price_min, department, refinements.
 
 ### What does it return?
 

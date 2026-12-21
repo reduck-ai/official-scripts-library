@@ -4,7 +4,7 @@ Automatically get Amazon.com.au product on amazon.com.au. Get the details of one
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/get-product`
-- Updated: 2026-12-19 (v7)
+- Updated: 2026-12-20 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,12 +22,13 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/get-product
 ## Input
 
 - `asin` (string, required): 10-character Amazon ASIN, as in /dp/<ASIN>.
+- `country` (string, optional): A country code for delivery outside Australia. Amazon.com.au's "Deliver to" picker lists New Zealand (NZ) only. zipCode is then not used.
 - `zipCode` (string, optional): Australian postcode used to pin the store location (prices, availability).
 
 ## Output
 
 - `url` (string, required): The page of the product read: /dp/ followed by its ASIN.
-- `zip` (string, required): Australian postcode the store was pinned to for this fetch.
+- `zip` (string, required): Australian postcode the store was pinned to for this fetch. Empty when country sets a delivery abroad.
 - `asin` (string | null, required): ASIN actually displayed (differs from requested when Amazon resolves a variant).
 - `deal` (object | null, required): The deal that the page shows for this product. Null when there is no deal.
 - `name` (string | null, required)
@@ -40,6 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/get-product
 - `seller` (object | null, required): Sold-by seller {name, id}; id is null for Amazon Retail / when no seller link is shown. Both null when the page shows no seller.
 - `currency` (string | null, required): ISO 4217 code of price, list_price and shipping_price, AUD unless the browser prefers another. Null when the page shows no price.
 - `delivery` (string | null, required): The first delivery line of the featured offer, as the page writes it in its language, with its condition and without its countdown, for example "FREE delivery Thursday, 17 December". Null when the page shows none.
+- `ships_to` (string | null, required): The place the page names for delivery, in its words, for example "Deliver to Melbourne 3000": every field is as the page shows it for that place. Null when the page names none.
 - `condition` (string | null, required): The condition that the buy box states for the offer of price, copied from the page: its Condition line or the caption of its used or renewed offer ("Refurbished - Excellent", "Used - Very Good"), or a used-only buy box's line. Null when the page states no condition, as for a new offer.
 - `image_url` (string | null, required): Main product image (high-res when available).
 - `attributes` (object, required): Product-overview spec table; empty when not rendered.
@@ -61,7 +63,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/get-product
 
 ### What does "Get Amazon.com.au product" do?
 
-Fetch one Amazon.com.au product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Black Friday Deal" or "Limited time deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. Prices and availability are pinned to an Australian postcode. The returned asin can differ from the requested one when Amazon resolves a variant.
+Fetch one Amazon.com.au product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Black Friday Deal" or "Limited time deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. Prices and availability are pinned to an Australian postcode, which zipCode sets; country NZ sets a delivery to New Zealand, the only other country Amazon's "Deliver to" list offers (zip is then empty). ships_to is the delivery place as the page names it. The returned asin can differ from the requested one when Amazon resolves a variant.
 
 ### How do I automatically get Amazon.com.au product on amazon.com.au?
 
@@ -73,11 +75,11 @@ You do not need one. "Get Amazon.com.au product" drives the real amazon.com.au p
 
 ### What information do I need to provide?
 
-Required: asin. Optional: zipCode.
+Required: asin. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, delivery, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.com.au?
 

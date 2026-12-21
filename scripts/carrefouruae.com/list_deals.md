@@ -1,10 +1,10 @@
 # List Carrefour UAE deals
 
-Automatically list Carrefour UAE deals on carrefouruae.com. List the deals of Carrefour UAE's Deals Zone (carrefouruae.com), one page of 28 products at a time. tabs lists the sections of the Deals Zone (for example Top deals, Dubai's biggest deals, Smartphones deals), each with its id; pass one back as tab to read that section's full list, which the section's See All page shows. Without tab, the first section is read. Each deal has its product id (Get Carrefour UAE product takes it), link, name, price in dirhams and the struck-through price before the discount, discount label, unit price and size lines, images, availability, delivery line, rating, review count, badges, seller and whether it is sponsored. list_price is null when the card shows no struck-through price. The sections change with Carrefour's promotions: an unknown tab is refused with the list of the ones online. When Carrefour refuses this browser, the run fails with cause "blocked": run it again on another browser, from the UAE.
+Automatically list Carrefour UAE deals on carrefouruae.com. List the deals of Carrefour UAE's Deals Zone (carrefouruae.com), one page of 28 products at a time. tabs lists the sections of the Deals Zone (for example Top deals, Dubai's biggest deals, Smartphones deals), each with its id; pass one back as tab to read that section's full list, which the section's See All page shows. Without tab, the first section is read. Each deal has its product id (Get Carrefour UAE product takes it), link, name, price in dirhams and the struck-through price before the discount, discount label, unit price and size lines, images, availability, delivery line, rating, review count, badges, seller and whether it is sponsored. list_price is null when the card shows no struck-through price. The sections change with Carrefour's promotions: an unknown tab is refused with the list of the ones online.
 
 - Site: carrefouruae.com
 - Address: `reduck/carrefouruae.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefouruae.com/list_deals
 
 ### What does "List Carrefour UAE deals" do?
 
-List the deals of Carrefour UAE's Deals Zone (carrefouruae.com), one page of 28 products at a time. tabs lists the sections of the Deals Zone (for example Top deals, Dubai's biggest deals, Smartphones deals), each with its id; pass one back as tab to read that section's full list, which the section's See All page shows. Without tab, the first section is read. Each deal has its product id (Get Carrefour UAE product takes it), link, name, price in dirhams and the struck-through price before the discount, discount label, unit price and size lines, images, availability, delivery line, rating, review count, badges, seller and whether it is sponsored. list_price is null when the card shows no struck-through price. The sections change with Carrefour's promotions: an unknown tab is refused with the list of the ones online. When Carrefour refuses this browser, the run fails with cause "blocked": run it again on another browser, from the UAE.
+List the deals of Carrefour UAE's Deals Zone (carrefouruae.com), one page of 28 products at a time. tabs lists the sections of the Deals Zone (for example Top deals, Dubai's biggest deals, Smartphones deals), each with its id; pass one back as tab to read that section's full list, which the section's See All page shows. Without tab, the first section is read. Each deal has its product id (Get Carrefour UAE product takes it), link, name, price in dirhams and the struck-through price before the discount, discount label, unit price and size lines, images, availability, delivery line, rating, review count, badges, seller and whether it is sponsored. list_price is null when the card shows no struck-through price. The sections change with Carrefour's promotions: an unknown tab is refused with the list of the ones online.
 
 ### How do I automatically list Carrefour UAE deals on carrefouruae.com?
 

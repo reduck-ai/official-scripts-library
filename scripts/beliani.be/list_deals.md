@@ -1,10 +1,10 @@
 # List Beliani.be deals
 
-Automatically list Beliani.be deals on beliani.be. List the reduced products of the Belgian Beliani shop (beliani.be, in Dutch) from its sale pages ("Woonkamer aanbiedingen", "Lampen aanbiedingen"…). tabs lists the sale pages of the shop's menu, each with an id; pass one as tab to read that page, else the first of the menu is read. Returns the sale page's product count and the products it draws first, each with name, URL, price and struck-through price in euros, pictures, stars and review count, stock line, badge, colours and sizes. complete is false when the page counts more products than it draws. When Beliani refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Beliani.be deals on beliani.be. List the reduced products of the Belgian Beliani shop (beliani.be, in Dutch) from its sale pages ("Woonkamer aanbiedingen", "Lampen aanbiedingen"…). tabs lists the sale pages of the shop's menu, each with an id; pass one as tab to read that page, else the first of the menu is read. Returns the sale page's product count and the products it draws first, each with name, URL, price and struck-through price in euros, pictures, stars and review count, stock line, badge, colours and sizes. complete is false when the page counts more products than it draws.
 
 - Site: beliani.be
 - Address: `reduck/beliani.be/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/beliani.be/list_deals
 
 ### What does "List Beliani.be deals" do?
 
-List the reduced products of the Belgian Beliani shop (beliani.be, in Dutch) from its sale pages ("Woonkamer aanbiedingen", "Lampen aanbiedingen"…). tabs lists the sale pages of the shop's menu, each with an id; pass one as tab to read that page, else the first of the menu is read. Returns the sale page's product count and the products it draws first, each with name, URL, price and struck-through price in euros, pictures, stars and review count, stock line, badge, colours and sizes. complete is false when the page counts more products than it draws. When Beliani refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the reduced products of the Belgian Beliani shop (beliani.be, in Dutch) from its sale pages ("Woonkamer aanbiedingen", "Lampen aanbiedingen"…). tabs lists the sale pages of the shop's menu, each with an id; pass one as tab to read that page, else the first of the menu is read. Returns the sale page's product count and the products it draws first, each with name, URL, price and struck-through price in euros, pictures, stars and review count, stock line, badge, colours and sizes. complete is false when the page counts more products than it draws.
 
 ### How do I automatically list Beliani.be deals on beliani.be?
 

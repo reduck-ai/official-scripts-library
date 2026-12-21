@@ -1,10 +1,10 @@
 # List Bazzar.hr deals
 
-Automatically list Bazzar.hr deals on bazzar.hr. List the reduced products of the Croatian marketplace Bazzar.hr, from its deals page (Popusti i akcije), 48 a page: each deal's id, name, URL, brand, deal price and price before the discount (numbers and text, EUR), discount badge (e.g. "-20%"), other badges, sizes on the card, rating, review count and images. A few cards of the deals grid show no price before the discount: their list_price is null. Returns the page's tabs, the categories of reduced products with their counts: pass a tab's id as tab to list the deals of that category only (its own tabs are its sub-categories). total_deals is the count the page states, null in a tab, which states none; pass next_page back as page until it is null. A deal card shows no stock or delivery line: availability, delivery, shipping_price and condition are null, and Get Bazzar.hr product gives them. When Bazzar.hr refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Bazzar.hr deals on bazzar.hr. List the reduced products of the Croatian marketplace Bazzar.hr, from its deals page (Popusti i akcije), 48 a page: each deal's id, name, URL, brand, deal price and price before the discount (numbers and text, EUR), discount badge (e.g. "-20%"), other badges, sizes on the card, rating, review count and images. A few cards of the deals grid show no price before the discount: their list_price is null. Returns the page's tabs, the categories of reduced products with their counts: pass a tab's id as tab to list the deals of that category only (its own tabs are its sub-categories). total_deals is the count the page states, null in a tab, which states none; pass next_page back as page until it is null. A deal card shows no stock or delivery line: availability, delivery, shipping_price and condition are null, and Get Bazzar.hr product gives them.
 
 - Site: bazzar.hr
 - Address: `reduck/bazzar.hr/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/bazzar.hr/list_deals
 
 ### What does "List Bazzar.hr deals" do?
 
-List the reduced products of the Croatian marketplace Bazzar.hr, from its deals page (Popusti i akcije), 48 a page: each deal's id, name, URL, brand, deal price and price before the discount (numbers and text, EUR), discount badge (e.g. "-20%"), other badges, sizes on the card, rating, review count and images. A few cards of the deals grid show no price before the discount: their list_price is null. Returns the page's tabs, the categories of reduced products with their counts: pass a tab's id as tab to list the deals of that category only (its own tabs are its sub-categories). total_deals is the count the page states, null in a tab, which states none; pass next_page back as page until it is null. A deal card shows no stock or delivery line: availability, delivery, shipping_price and condition are null, and Get Bazzar.hr product gives them. When Bazzar.hr refuses the browser, the run fails with cause "blocked": run it again on another browser.
+List the reduced products of the Croatian marketplace Bazzar.hr, from its deals page (Popusti i akcije), 48 a page: each deal's id, name, URL, brand, deal price and price before the discount (numbers and text, EUR), discount badge (e.g. "-20%"), other badges, sizes on the card, rating, review count and images. A few cards of the deals grid show no price before the discount: their list_price is null. Returns the page's tabs, the categories of reduced products with their counts: pass a tab's id as tab to list the deals of that category only (its own tabs are its sub-categories). total_deals is the count the page states, null in a tab, which states none; pass next_page back as page until it is null. A deal card shows no stock or delivery line: availability, delivery, shipping_price and condition are null, and Get Bazzar.hr product gives them.
 
 ### How do I automatically list Bazzar.hr deals on bazzar.hr?
 

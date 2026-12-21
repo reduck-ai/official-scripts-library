@@ -1,10 +1,10 @@
 # Search brack.ch products
 
-Automatically search brack.ch products on brack.ch. Search the Swiss shop brack.ch: one page of up to 48 products in CHF, each with its article number, link, name, brand, price and price before a discount, pictures, the stock count its card shows, rating, review count, category, labels and EAN. Optional: a sort, manufacturers, and the kind of offer (sale, offer, new...) as the site's filters, and the page. brack.ch's search always fills the page with its closest matches, so a search with no exact match still returns products; total_results is the count the site gives. Pass next_page back as page; it is null on the last page. When brack.ch refuses the browser, the run fails with cause "blocked": run it on another browser.
+Automatically search brack.ch products on brack.ch. Search the Swiss shop brack.ch: one page of up to 48 products in CHF, each with its article number, link, name, brand, price and price before a discount, pictures, the stock count its card shows, rating, review count, category, labels and EAN. Optional: a sort, manufacturers, and the kind of offer (sale, offer, new...) as the site's filters, and the page. brack.ch's search always fills the page with its closest matches, so a search with no exact match still returns products; total_results is the count the site gives. Pass next_page back as page; it is null on the last page.
 
 - Site: brack.ch
 - Address: `reduck/brack.ch/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/brack.ch/search-products
 
 ### What does "Search brack.ch products" do?
 
-Search the Swiss shop brack.ch: one page of up to 48 products in CHF, each with its article number, link, name, brand, price and price before a discount, pictures, the stock count its card shows, rating, review count, category, labels and EAN. Optional: a sort, manufacturers, and the kind of offer (sale, offer, new...) as the site's filters, and the page. brack.ch's search always fills the page with its closest matches, so a search with no exact match still returns products; total_results is the count the site gives. Pass next_page back as page; it is null on the last page. When brack.ch refuses the browser, the run fails with cause "blocked": run it on another browser.
+Search the Swiss shop brack.ch: one page of up to 48 products in CHF, each with its article number, link, name, brand, price and price before a discount, pictures, the stock count its card shows, rating, review count, category, labels and EAN. Optional: a sort, manufacturers, and the kind of offer (sale, offer, new...) as the site's filters, and the page. brack.ch's search always fills the page with its closest matches, so a search with no exact match still returns products; total_results is the count the site gives. Pass next_page back as page; it is null on the last page.
 
 ### How do I automatically search brack.ch products on brack.ch?
 

@@ -1,10 +1,10 @@
 # Get David Jones product
 
-Automatically get David Jones product on davidjones.com. Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, colours and sizes with what is available, pictures, description, the stock or delivery-only line, the delivery line the page shows, and the average rating with its review count. When David Jones refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get David Jones product on davidjones.com. Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, colours and sizes with what is available, pictures, description, the stock or delivery-only line, the delivery line the page shows, and the average rating with its review count.
 
 - Site: davidjones.com
 - Address: `reduck/davidjones.com/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -52,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/get-product
 
 ### What does "Get David Jones product" do?
 
-Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, colours and sizes with what is available, pictures, description, the stock or delivery-only line, the delivery line the page shows, and the average rating with its review count. When David Jones refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, colours and sizes with what is available, pictures, description, the stock or delivery-only line, the delivery line the page shows, and the average rating with its review count.
 
 ### How do I automatically get David Jones product on davidjones.com?
 

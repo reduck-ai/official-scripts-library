@@ -4,7 +4,7 @@ Automatically search Boulanger products on boulanger.com. Search Boulanger.com a
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/search-products`
-- Updated: 2026-12-16 (v16)
+- Updated: 2026-12-19 (v17)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/search-products
 
 ### What does "Search Boulanger products" do?
 
-Search Boulanger.com by free-text query, with Boulanger's own sort order, a price range and the filters of its left column (brand, seller, condition, customer rating, product type and the product's attributes). Returns one page of up to 40 results: the total result count, has_next_page, the filters that apply, the items (id, offer_id, name, url, price, list_price, shipping_price, delivery, availability, delivery_options, rating, review_count, images, brand, seller, condition, available, badges such as Black Friday) and the filters the page offers for this search, each value with the id to pass back in filters and its result count. Prices are in euros. delivery is the home delivery line in the card's words; availability is the first delivery line of an option that can be had, store pickup or home delivery; delivery_options holds every line. Advertising cards between the results are left out. A search with no match, and a page past the last one, give an empty items list. Pass an id to Get Boulanger product. When Boulanger refuses the browser, the run fails at once with the cause blocked: run it again from another browser, in France if possible.
+Search Boulanger.com by free-text query, with Boulanger's own sort order, a price range and the filters of its left column (brand, seller, condition, customer rating, product type and the product's attributes). Returns one page of up to 40 results: the total result count, has_next_page, the filters that apply, the items (id, offer_id, name, url, price, list_price, shipping_price, delivery, availability, delivery_options, rating, review_count, images, brand, seller, condition, available, badges such as Black Friday) and the filters the page offers for this search, each value with the id to pass back in filters and its result count. Prices are in euros. delivery is the home delivery line in the card's words; availability is the first delivery line of an option that can be had, store pickup or home delivery; delivery_options holds every line. Advertising cards between the results are left out. A search with no match, and a page past the last one, give an empty items list. Pass an id to Get Boulanger product.
 
 ### How do I automatically search Boulanger products on boulanger.com?
 

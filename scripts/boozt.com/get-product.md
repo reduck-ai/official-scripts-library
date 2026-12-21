@@ -1,10 +1,10 @@
 # Get Boozt product
 
-Automatically get Boozt product on boozt.com. Read one product of Boozt (Swiss store, prices in CHF) from its URL or its id (the number at the end of its URL, which Search Boozt products returns): name, brand, price and struck-through price as the page shows them, the deal line and badges, pictures, the selected colour and the other colours, each size with its stock, the delivery line, the description, the product details, the breadcrumb, and the rating, rating count and written reviews the page shows (null when nobody rated it). Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. A product that no longer exists fails with cause "not_found". When Boozt refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Boozt product on boozt.com. Read one product of Boozt (Swiss store, prices in CHF) from its URL or its id (the number at the end of its URL, which Search Boozt products returns): name, brand, price and struck-through price as the page shows them, the deal line and badges, pictures, the selected colour and the other colours, each size with its stock, the delivery line, the description, the product details, the breadcrumb, and the rating, rating count and written reviews the page shows (null when nobody rated it). Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. A product that no longer exists fails with cause "not_found".
 
 - Site: boozt.com
 - Address: `reduck/boozt.com/get-product`
-- Updated: 2026-12-17 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -55,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/boozt.com/get-product
 
 ### What does "Get Boozt product" do?
 
-Read one product of Boozt (Swiss store, prices in CHF) from its URL or its id (the number at the end of its URL, which Search Boozt products returns): name, brand, price and struck-through price as the page shows them, the deal line and badges, pictures, the selected colour and the other colours, each size with its stock, the delivery line, the description, the product details, the breadcrumb, and the rating, rating count and written reviews the page shows (null when nobody rated it). Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. A product that no longer exists fails with cause "not_found". When Boozt refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of Boozt (Swiss store, prices in CHF) from its URL or its id (the number at the end of its URL, which Search Boozt products returns): name, brand, price and struck-through price as the page shows them, the deal line and badges, pictures, the selected colour and the other colours, each size with its stock, the delivery line, the description, the product details, the breadcrumb, and the rating, rating count and written reviews the page shows (null when nobody rated it). Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. A product that no longer exists fails with cause "not_found".
 
 ### How do I automatically get Boozt product on boozt.com?
 

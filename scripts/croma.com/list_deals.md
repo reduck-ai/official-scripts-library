@@ -1,10 +1,10 @@
 # List Croma deals
 
-Automatically list Croma deals on croma.com. List the products of Croma's Deals Corner (croma.com, India), 21 a page, in the store's own order: for each product its code (pass it to Get Croma product), name, link, brand, price and struck-through price in rupees, discount as the page writes it, offer text, rating and review count, and image. Returns the Deals Corner's categories as tabs: pass a tab's id to read that category only. Also gives the total number of products and whether another page follows. A tab the page does not offer is refused. When Croma refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Croma deals on croma.com. List the products of Croma's Deals Corner (croma.com, India), 21 a page, in the store's own order: for each product its code (pass it to Get Croma product), name, link, brand, price and struck-through price in rupees, discount as the page writes it, offer text, rating and review count, and image. Returns the Deals Corner's categories as tabs: pass a tab's id to read that category only. Also gives the total number of products and whether another page follows. A tab the page does not offer is refused.
 
 - Site: croma.com
 - Address: `reduck/croma.com/list_deals`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/croma.com/list_deals
 
 ### What does "List Croma deals" do?
 
-List the products of Croma's Deals Corner (croma.com, India), 21 a page, in the store's own order: for each product its code (pass it to Get Croma product), name, link, brand, price and struck-through price in rupees, discount as the page writes it, offer text, rating and review count, and image. Returns the Deals Corner's categories as tabs: pass a tab's id to read that category only. Also gives the total number of products and whether another page follows. A tab the page does not offer is refused. When Croma refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products of Croma's Deals Corner (croma.com, India), 21 a page, in the store's own order: for each product its code (pass it to Get Croma product), name, link, brand, price and struck-through price in rupees, discount as the page writes it, offer text, rating and review count, and image. Returns the Deals Corner's categories as tabs: pass a tab's id to read that category only. Also gives the total number of products and whether another page follows. A tab the page does not offer is refused.
 
 ### How do I automatically list Croma deals on croma.com?
 

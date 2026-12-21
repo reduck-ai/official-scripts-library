@@ -4,7 +4,7 @@ Automatically get Booking.com guest reviews on booking.com. Read the guest revie
 
 - Site: booking.com
 - Address: `reduck/booking.com/get_property_reviews`
-- Updated: 2026-12-01 (v4)
+- Updated: 2026-12-19 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

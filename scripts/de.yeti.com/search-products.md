@@ -4,7 +4,7 @@ Automatically search YETI Germany products on de.yeti.com. Get YETI Germany prod
 
 - Site: de.yeti.com
 - Address: `reduck/de.yeti.com/search-products`
-- Updated: 2026-12-05 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/de.yeti.com/search-products
 
 ### What does "Search YETI Germany products" do?
 
-Search the YETI Germany store (de.yeti.com, prices in euros, texts in German) by free-text query, with the site's sort orders and its filters (category, color, collection, size, features, material, lid type, price range). Returns one page of 24 products in the site's order: product id, handle (the id Get YETI Germany product takes), link, series, name, subline, full title, product type, SKU, price and struck-through price in euros, image and the number of colors, plus the total count, page count, has_next_page and the filters the site offers, each value with the string to pass back. Each color of a product is its own result. A search with no match returns an empty list. Works on a managed browser without a proxy.
+Search the YETI Germany store (de.yeti.com, prices in euros, texts in German) by free-text query, with the site's sort orders and its filters (category, color, collection, size, features, material, lid type, price range). Returns one page of 24 products in the site's order: product id, handle (the id Get YETI Germany product takes), link, series, name, subline, full title, product type, SKU, price and struck-through price in euros, image and the number of colors, plus the total count, page count, has_next_page and the filters the site offers, each value with the string to pass back. Each color of a product is its own result. A search with no match returns an empty list.
 
 ### How do I automatically search YETI Germany products on de.yeti.com?
 

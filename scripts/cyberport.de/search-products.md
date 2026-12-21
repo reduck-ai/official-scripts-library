@@ -1,10 +1,10 @@
 # Search cyberport.de products
 
-Automatically search cyberport.de products on cyberport.de. Search the cyberport.de shop (Germany) by free text, optionally only the products on sale. Returns the first page of results (20 products) in the shop's order: article number, name, brand, link, price in euros, picture, rating and review count, sale flag and bullet points, and the total count of matches. Availability and the shipping line are left null here: get-product gives them. An empty list means the shop found nothing. When cyberport.de refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically search cyberport.de products on cyberport.de. Search the cyberport.de shop (Germany) by free text, optionally only the products on sale. Returns the first page of results (20 products) in the shop's order: article number, name, brand, link, price in euros, picture, rating and review count, sale flag and bullet points, and the total count of matches. Availability and the shipping line are left null here: get-product gives them. An empty list means the shop found nothing.
 
 - Site: cyberport.de
 - Address: `reduck/cyberport.de/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,7 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/cyberport.de/search-products
 
 ### What does "Search cyberport.de products" do?
 
-Search the cyberport.de shop (Germany) by free text, optionally only the products on sale. Returns the first page of results (20 products) in the shop's order: article number, name, brand, link, price in euros, picture, rating and review count, sale flag and bullet points, and the total count of matches. Availability and the shipping line are left null here: get-product gives them. An empty list means the shop found nothing. When cyberport.de refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Search the cyberport.de shop (Germany) by free text, optionally only the products on sale. Returns the first page of results (20 products) in the shop's order: article number, name, brand, link, price in euros, picture, rating and review count, sale flag and bullet points, and the total count of matches. Availability and the shipping line are left null here: get-product gives them. An empty list means the shop found nothing.
 
 ### How do I automatically search cyberport.de products on cyberport.de?
 

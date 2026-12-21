@@ -4,7 +4,7 @@ Automatically get Conforama product on conforama.fr. Get the details of one Conf
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/get-product`
-- Updated: 2026-12-17 (v6)
+- Updated: 2026-12-19 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -49,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/conforama.fr/get-product
 
 ### What does "Get Conforama product" do?
 
-Fetch one Conforama.fr product page by its product id (for example 769466) or its page link, both returned by Search Conforama products. Returns name, EAN, price and struck-through list price in euros, eco-participation, availability and the first delivery line as the page writes them, the shipping price when the page gives a fixed one, the condition of a partner's offer, rating and review count, the seller, description, images, breadcrumb and the main characteristics. A link that is not a Conforama product page fails with an error that says so. When Conforama refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Fetch one Conforama.fr product page by its product id (for example 769466) or its page link, both returned by Search Conforama products. Returns name, EAN, price and struck-through list price in euros, eco-participation, availability and the first delivery line as the page writes them, the shipping price when the page gives a fixed one, the condition of a partner's offer, rating and review count, the seller, description, images, breadcrumb and the main characteristics. A link that is not a Conforama product page fails with an error that says so.
 
 ### How do I automatically get Conforama product on conforama.fr?
 

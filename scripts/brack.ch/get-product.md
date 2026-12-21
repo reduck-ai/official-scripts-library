@@ -1,10 +1,10 @@
 # Get a brack.ch product
 
-Automatically get a brack.ch product on brack.ch. Read one product of the Swiss shop brack.ch from its link or its article number: name, brand, subtitle, price in CHF and price before a discount, pictures, the stock line and count, the delivery date and the shipping line as the page writes them, rating and review count, variants (colour, size...) with their links, key points, manufacturer number, EAN, warranty and breadcrumbs. A link that leads to another product is refused and names it. When brack.ch refuses the browser, the run fails with cause "blocked": run it on another browser.
+Automatically get a brack.ch product on brack.ch. Read one product of the Swiss shop brack.ch from its link or its article number: name, brand, subtitle, price in CHF and price before a discount, pictures, the stock line and count, the delivery date and the shipping line as the page writes them, rating and review count, variants (colour, size...) with their links, key points, manufacturer number, EAN, warranty and breadcrumbs. A link that leads to another product is refused and names it.
 
 - Site: brack.ch
 - Address: `reduck/brack.ch/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -53,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/brack.ch/get-product
 
 ### What does "Get a brack.ch product" do?
 
-Read one product of the Swiss shop brack.ch from its link or its article number: name, brand, subtitle, price in CHF and price before a discount, pictures, the stock line and count, the delivery date and the shipping line as the page writes them, rating and review count, variants (colour, size...) with their links, key points, manufacturer number, EAN, warranty and breadcrumbs. A link that leads to another product is refused and names it. When brack.ch refuses the browser, the run fails with cause "blocked": run it on another browser.
+Read one product of the Swiss shop brack.ch from its link or its article number: name, brand, subtitle, price in CHF and price before a discount, pictures, the stock line and count, the delivery date and the shipping line as the page writes them, rating and review count, variants (colour, size...) with their links, key points, manufacturer number, EAN, warranty and breadcrumbs. A link that leads to another product is refused and names it.
 
 ### How do I automatically get a brack.ch product on brack.ch?
 

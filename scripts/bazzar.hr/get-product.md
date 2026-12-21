@@ -1,10 +1,10 @@
 # Get Bazzar.hr product
 
-Automatically get Bazzar.hr product on bazzar.hr. Read one product of the Croatian marketplace Bazzar.hr from its URL or its product code (Šifra proizvoda, e.g. DEG2XAV): name, brand, price in EUR as the page shows it first in large type with its label (some products show a second, higher price for payment in instalments: both are in prices, each with its label), price before the discount, discount label, the lowest price of the last 30 days and the earlier price notes, availability (the stock line, e.g. "Dostupno odmah") and delivery (e.g. "Stiže za 1–3 radna dana"), sizes or other variants with which are sold out, rating, review count, rating breakdown, the reviews the page shows, images, description, breadcrumb, EAN, and the seller who ships it. The page shows no delivery price and no condition: shipping_price and condition are null. A code or URL of a product that does not exist fails with cause "not_found". When Bazzar.hr refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Bazzar.hr product on bazzar.hr. Read one product of the Croatian marketplace Bazzar.hr from its URL or its product code (Šifra proizvoda, e.g. DEG2XAV): name, brand, price in EUR as the page shows it first in large type with its label (some products show a second, higher price for payment in instalments: both are in prices, each with its label), price before the discount, discount label, the lowest price of the last 30 days and the earlier price notes, availability (the stock line, e.g. "Dostupno odmah") and delivery (e.g. "Stiže za 1–3 radna dana"), sizes or other variants with which are sold out, rating, review count, rating breakdown, the reviews the page shows, images, description, breadcrumb, EAN, and the seller who ships it. The page shows no delivery price and no condition: shipping_price and condition are null. A code or URL of a product that does not exist fails with cause "not_found".
 
 - Site: bazzar.hr
 - Address: `reduck/bazzar.hr/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -59,7 +59,7 @@ npx @reduck-ai/cli@latest run --script reduck/bazzar.hr/get-product
 
 ### What does "Get Bazzar.hr product" do?
 
-Read one product of the Croatian marketplace Bazzar.hr from its URL or its product code (Šifra proizvoda, e.g. DEG2XAV): name, brand, price in EUR as the page shows it first in large type with its label (some products show a second, higher price for payment in instalments: both are in prices, each with its label), price before the discount, discount label, the lowest price of the last 30 days and the earlier price notes, availability (the stock line, e.g. "Dostupno odmah") and delivery (e.g. "Stiže za 1–3 radna dana"), sizes or other variants with which are sold out, rating, review count, rating breakdown, the reviews the page shows, images, description, breadcrumb, EAN, and the seller who ships it. The page shows no delivery price and no condition: shipping_price and condition are null. A code or URL of a product that does not exist fails with cause "not_found". When Bazzar.hr refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of the Croatian marketplace Bazzar.hr from its URL or its product code (Šifra proizvoda, e.g. DEG2XAV): name, brand, price in EUR as the page shows it first in large type with its label (some products show a second, higher price for payment in instalments: both are in prices, each with its label), price before the discount, discount label, the lowest price of the last 30 days and the earlier price notes, availability (the stock line, e.g. "Dostupno odmah") and delivery (e.g. "Stiže za 1–3 radna dana"), sizes or other variants with which are sold out, rating, review count, rating breakdown, the reviews the page shows, images, description, breadcrumb, EAN, and the seller who ships it. The page shows no delivery price and no condition: shipping_price and condition are null. A code or URL of a product that does not exist fails with cause "not_found".
 
 ### How do I automatically get Bazzar.hr product on bazzar.hr?
 

@@ -1,10 +1,10 @@
 # Get cyberport.de product
 
-Automatically get cyberport.de product on cyberport.de. Read one product of the cyberport.de shop (Germany) from its page link, as search-products returns it: article number, name, brand, price in euros and the struck-through UVP, pictures, online availability line ("Sofort verfügbar", "In 3 - 10 Tagen verfügbar"), shipping line ("zzgl. Versand ab 6,99 €"), rating and review count, the reviews the page shows, bullet points, the variants on offer (colour, storage) with their links, and the GTIN and maker part number. When the link leads to another product, the run fails and names it. When cyberport.de refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically get cyberport.de product on cyberport.de. Read one product of the cyberport.de shop (Germany) from its page link, as search-products returns it: article number, name, brand, price in euros and the struck-through UVP, pictures, online availability line ("Sofort verfügbar", "In 3 - 10 Tagen verfügbar"), shipping line ("zzgl. Versand ab 6,99 €"), rating and review count, the reviews the page shows, bullet points, the variants on offer (colour, storage) with their links, and the GTIN and maker part number. When the link leads to another product, the run fails and names it.
 
 - Site: cyberport.de
 - Address: `reduck/cyberport.de/get-product`
-- Updated: 2026-12-18 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -47,7 +47,7 @@ npx @reduck-ai/cli@latest run --script reduck/cyberport.de/get-product
 
 ### What does "Get cyberport.de product" do?
 
-Read one product of the cyberport.de shop (Germany) from its page link, as search-products returns it: article number, name, brand, price in euros and the struck-through UVP, pictures, online availability line ("Sofort verfügbar", "In 3 - 10 Tagen verfügbar"), shipping line ("zzgl. Versand ab 6,99 €"), rating and review count, the reviews the page shows, bullet points, the variants on offer (colour, storage) with their links, and the GTIN and maker part number. When the link leads to another product, the run fails and names it. When cyberport.de refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Read one product of the cyberport.de shop (Germany) from its page link, as search-products returns it: article number, name, brand, price in euros and the struck-through UVP, pictures, online availability line ("Sofort verfügbar", "In 3 - 10 Tagen verfügbar"), shipping line ("zzgl. Versand ab 6,99 €"), rating and review count, the reviews the page shows, bullet points, the variants on offer (colour, storage) with their links, and the GTIN and maker part number. When the link leads to another product, the run fails and names it.
 
 ### How do I automatically get cyberport.de product on cyberport.de?
 

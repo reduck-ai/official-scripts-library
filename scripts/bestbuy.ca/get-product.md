@@ -1,10 +1,10 @@
 # Get Best Buy Canada product
 
-Automatically get Best Buy Canada product on bestbuy.ca. Fetch one Best Buy Canada (bestbuy.ca) product by its SKU or its page URL, in English or French: name, link, all images, brand, model, UPC, category, descriptions, price, regular price and sale end date (CAD), environmental handling fee, condition, seller (Best Buy or the Marketplace seller), online and in-store availability, whether it ships free, specifications, what is in the box, warranties offered, rating, review count, star breakdown and the first page of reviews (up to 10, most relevant first). An unknown SKU fails with an error that says so. When Best Buy refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Best Buy Canada product on bestbuy.ca. Fetch one Best Buy Canada (bestbuy.ca) product by its SKU or its page URL, in English or French: name, link, all images, brand, model, UPC, category, descriptions, price, regular price and sale end date (CAD), environmental handling fee, condition, seller (Best Buy or the Marketplace seller), online and in-store availability, whether it ships free, specifications, what is in the box, warranties offered, rating, review count, star breakdown and the first page of reviews (up to 10, most relevant first). An unknown SKU fails with an error that says so.
 
 - Site: bestbuy.ca
 - Address: `reduck/bestbuy.ca/get-product`
-- Updated: 2026-12-17 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -62,7 +62,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.ca/get-product
 
 ### What does "Get Best Buy Canada product" do?
 
-Fetch one Best Buy Canada (bestbuy.ca) product by its SKU or its page URL, in English or French: name, link, all images, brand, model, UPC, category, descriptions, price, regular price and sale end date (CAD), environmental handling fee, condition, seller (Best Buy or the Marketplace seller), online and in-store availability, whether it ships free, specifications, what is in the box, warranties offered, rating, review count, star breakdown and the first page of reviews (up to 10, most relevant first). An unknown SKU fails with an error that says so. When Best Buy refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Fetch one Best Buy Canada (bestbuy.ca) product by its SKU or its page URL, in English or French: name, link, all images, brand, model, UPC, category, descriptions, price, regular price and sale end date (CAD), environmental handling fee, condition, seller (Best Buy or the Marketplace seller), online and in-store availability, whether it ships free, specifications, what is in the box, warranties offered, rating, review count, star breakdown and the first page of reviews (up to 10, most relevant first). An unknown SKU fails with an error that says so.
 
 ### How do I automatically get Best Buy Canada product on bestbuy.ca?
 

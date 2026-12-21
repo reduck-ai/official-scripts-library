@@ -1,10 +1,10 @@
 # List Boozt deals
 
-Automatically list Boozt deals on boozt.com. List the reduced products of Boozt's deals pages (Swiss store, prices in CHF), 80 a page: each product's id, URL, name, brand, deal price and price before the discount as the card shows them, the deal line ("CHF 67.60 mit 35% Deal"), badges, pictures, colour, sizes and stock flag. Without a tab it reads the women's deals page; tabs lists the deals pages of each department (Damen, Herren, Kinder, Wohnen) and the categories of the page read, each with the id to pass back as tab. Sort: popular (default), newest, best_deals, price_asc, price_desc, bestseller. Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. When Boozt refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Boozt deals on boozt.com. List the reduced products of Boozt's deals pages (Swiss store, prices in CHF), 80 a page: each product's id, URL, name, brand, deal price and price before the discount as the card shows them, the deal line ("CHF 67.60 mit 35% Deal"), badges, pictures, colour, sizes and stock flag. Without a tab it reads the women's deals page; tabs lists the deals pages of each department (Damen, Herren, Kinder, Wohnen) and the categories of the page read, each with the id to pass back as tab. Sort: popular (default), newest, best_deals, price_asc, price_desc, bestseller. Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total.
 
 - Site: boozt.com
 - Address: `reduck/boozt.com/list_deals`
-- Updated: 2026-12-17 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/boozt.com/list_deals
 
 ### What does "List Boozt deals" do?
 
-List the reduced products of Boozt's deals pages (Swiss store, prices in CHF), 80 a page: each product's id, URL, name, brand, deal price and price before the discount as the card shows them, the deal line ("CHF 67.60 mit 35% Deal"), badges, pictures, colour, sizes and stock flag. Without a tab it reads the women's deals page; tabs lists the deals pages of each department (Damen, Herren, Kinder, Wohnen) and the categories of the page read, each with the id to pass back as tab. Sort: popular (default), newest, best_deals, price_asc, price_desc, bestseller. Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total. When Boozt refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the reduced products of Boozt's deals pages (Swiss store, prices in CHF), 80 a page: each product's id, URL, name, brand, deal price and price before the discount as the card shows them, the deal line ("CHF 67.60 mit 35% Deal"), badges, pictures, colour, sizes and stock flag. Without a tab it reads the women's deals page; tabs lists the deals pages of each department (Damen, Herren, Kinder, Wohnen) and the categories of the page read, each with the id to pass back as tab. Sort: popular (default), newest, best_deals, price_asc, price_desc, bestseller. Prices shown are those with Boozt's deal switch on, its default; the deal applies from 2 items for CHF 69 in total.
 
 ### How do I automatically list Boozt deals on boozt.com?
 

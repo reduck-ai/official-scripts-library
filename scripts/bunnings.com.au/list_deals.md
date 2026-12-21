@@ -1,10 +1,10 @@
 # List Bunnings Australia deals
 
-Automatically list Bunnings Australia deals on bunnings.com.au. List the products bunnings.com.au marks with an offer, across the whole range, 36 a page. By default the products of its "New Lowest Prices" offer: those whose price Bunnings has lowered. Pass tab to read another offer the site lists (for example "Redemption Offer", a bonus from the brand on purchase), by its id from tabs. Returns tab, url, page, total_count, has_next_page, currency (AUD), tabs (each offer the site lists, with its product count) and deals: item_number (which Get Bunnings product takes), url, name, brand, price, list_price, images, rating, review_count, offers and fulfilment. Bunnings shows no price before a reduction, so list_price is null. An offer with no product today returns an empty list. When Bunnings refuses this browser, the run fails with cause "blocked": run it again from another browser in Australia.
+Automatically list Bunnings Australia deals on bunnings.com.au. List the products bunnings.com.au marks with an offer, across the whole range, 36 a page. By default the products of its "New Lowest Prices" offer: those whose price Bunnings has lowered. Pass tab to read another offer the site lists (for example "Redemption Offer", a bonus from the brand on purchase), by its id from tabs. Returns tab, url, page, total_count, has_next_page, currency (AUD), tabs (each offer the site lists, with its product count) and deals: item_number (which Get Bunnings product takes), url, name, brand, price, list_price, images, rating, review_count, offers and fulfilment. Bunnings shows no price before a reduction, so list_price is null. An offer with no product today returns an empty list.
 
 - Site: bunnings.com.au
 - Address: `reduck/bunnings.com.au/list_deals`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/bunnings.com.au/list_deals
 
 ### What does "List Bunnings Australia deals" do?
 
-List the products bunnings.com.au marks with an offer, across the whole range, 36 a page. By default the products of its "New Lowest Prices" offer: those whose price Bunnings has lowered. Pass tab to read another offer the site lists (for example "Redemption Offer", a bonus from the brand on purchase), by its id from tabs. Returns tab, url, page, total_count, has_next_page, currency (AUD), tabs (each offer the site lists, with its product count) and deals: item_number (which Get Bunnings product takes), url, name, brand, price, list_price, images, rating, review_count, offers and fulfilment. Bunnings shows no price before a reduction, so list_price is null. An offer with no product today returns an empty list. When Bunnings refuses this browser, the run fails with cause "blocked": run it again from another browser in Australia.
+List the products bunnings.com.au marks with an offer, across the whole range, 36 a page. By default the products of its "New Lowest Prices" offer: those whose price Bunnings has lowered. Pass tab to read another offer the site lists (for example "Redemption Offer", a bonus from the brand on purchase), by its id from tabs. Returns tab, url, page, total_count, has_next_page, currency (AUD), tabs (each offer the site lists, with its product count) and deals: item_number (which Get Bunnings product takes), url, name, brand, price, list_price, images, rating, review_count, offers and fulfilment. Bunnings shows no price before a reduction, so list_price is null. An offer with no product today returns an empty list.
 
 ### How do I automatically list Bunnings Australia deals on bunnings.com.au?
 

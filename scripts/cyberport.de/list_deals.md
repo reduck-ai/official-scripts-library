@@ -1,10 +1,10 @@
 # List cyberport.de deals
 
-Automatically list cyberport.de deals on cyberport.de. List the products the cyberport.de shop (Germany) marks as Sale, through its own Sale filter: the first 20 in the shop's order, optionally narrowed by a search text. Each deal has its article number, name, brand, link (for get-product), price in euros, picture, rating and review count; the total count of Sale products is given. The UVP before the discount is not in this list: get-product gives it. tabs lists the places the script reads (the Sale filter). An empty list means the shop has no Sale product for that text. When cyberport.de refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically list cyberport.de deals on cyberport.de. List the products the cyberport.de shop (Germany) marks as Sale, through its own Sale filter: the first 20 in the shop's order, optionally narrowed by a search text. Each deal has its article number, name, brand, link (for get-product), price in euros, picture, rating and review count; the total count of Sale products is given. The UVP before the discount is not in this list: get-product gives it. tabs lists the places the script reads (the Sale filter). An empty list means the shop has no Sale product for that text.
 
 - Site: cyberport.de
 - Address: `reduck/cyberport.de/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/cyberport.de/list_deals
 
 ### What does "List cyberport.de deals" do?
 
-List the products the cyberport.de shop (Germany) marks as Sale, through its own Sale filter: the first 20 in the shop's order, optionally narrowed by a search text. Each deal has its article number, name, brand, link (for get-product), price in euros, picture, rating and review count; the total count of Sale products is given. The UVP before the discount is not in this list: get-product gives it. tabs lists the places the script reads (the Sale filter). An empty list means the shop has no Sale product for that text. When cyberport.de refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+List the products the cyberport.de shop (Germany) marks as Sale, through its own Sale filter: the first 20 in the shop's order, optionally narrowed by a search text. Each deal has its article number, name, brand, link (for get-product), price in euros, picture, rating and review count; the total count of Sale products is given. The UVP before the discount is not in this list: get-product gives it. tabs lists the places the script reads (the Sale filter). An empty list means the shop has no Sale product for that text.
 
 ### How do I automatically list cyberport.de deals on cyberport.de?
 

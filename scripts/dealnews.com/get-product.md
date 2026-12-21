@@ -1,10 +1,10 @@
 # Get a dealnews deal
 
-Automatically get a dealnews deal on dealnews.com. Reads one deal of dealnews (dealnews.com) from its id (from list_deals or search-products) or its dealnews page URL: the deal card (title, store, price line, price and price before, shipping, badges, verified time, link), the product it is about when dealnews names one (name, brand, description, picture, and the price of each store dealnews tracks, with stock and end date), its features, the creators' picks, its details (published, popularity), tags and the related deals of the page. A store-wide sale has no product: its product fields are null. Callers must run it on a managed browser with a US proxy (browser: "cloud", country: "US"), because the site blocks other browsers.
+Automatically get a dealnews deal on dealnews.com. Reads one deal of dealnews (dealnews.com) from its id (from list_deals or search-products) or its dealnews page URL: the deal card (title, store, price line, price and price before, shipping, badges, verified time, link), the product it is about when dealnews names one (name, brand, description, picture, and the price of each store dealnews tracks, with stock and end date), its features, the creators' picks, its details (published, popularity), tags and the related deals of the page. A store-wide sale has no product: its product fields are null.
 
 - Site: dealnews.com
 - Address: `reduck/dealnews.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/dealnews.com/get-product
 
 ### What does "Get a dealnews deal" do?
 
-Reads one deal of dealnews (dealnews.com) from its id (from list_deals or search-products) or its dealnews page URL: the deal card (title, store, price line, price and price before, shipping, badges, verified time, link), the product it is about when dealnews names one (name, brand, description, picture, and the price of each store dealnews tracks, with stock and end date), its features, the creators' picks, its details (published, popularity), tags and the related deals of the page. A store-wide sale has no product: its product fields are null. Callers must run it on a managed browser with a US proxy (browser: "cloud", country: "US"), because the site blocks other browsers.
+Reads one deal of dealnews (dealnews.com) from its id (from list_deals or search-products) or its dealnews page URL: the deal card (title, store, price line, price and price before, shipping, badges, verified time, link), the product it is about when dealnews names one (name, brand, description, picture, and the price of each store dealnews tracks, with stock and end date), its features, the creators' picks, its details (published, popularity), tags and the related deals of the page. A store-wide sale has no product: its product fields are null.
 
 ### How do I automatically get a dealnews deal on dealnews.com?
 

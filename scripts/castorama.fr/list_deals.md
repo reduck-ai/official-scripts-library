@@ -1,10 +1,10 @@
 # List Castorama deals
 
-Automatically list Castorama deals on castorama.fr. List the products of a castorama.fr deals listing, one page of about 48 at a time: each product's id, name, link, price and struck-through list price in euros, the badge the card shows (Promotion, Déstockage, Top offre…), rating, review count, seller, the card's delivery line and image. The deals page (Bons plans > Bonnes affaires) has no products of its own: its banners lead to the listings, returned in tabs with their label and an id. Without a tab, the script reads the first banner's listing (today "Top prix maison en fête"); pass an id from tabs as tab to read another (bons plans outillage, offres exclu web, idées cadeaux…). The tabs change with Castorama's operations; an id not among today's tabs is refused with the list. Stop paging when has_next_page is false. Pass a product id to Get Castorama product for its full delivery and stock lines. When Castorama refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Castorama deals on castorama.fr. List the products of a castorama.fr deals listing, one page of about 48 at a time: each product's id, name, link, price and struck-through list price in euros, the badge the card shows (Promotion, Déstockage, Top offre…), rating, review count, seller, the card's delivery line and image. The deals page (Bons plans > Bonnes affaires) has no products of its own: its banners lead to the listings, returned in tabs with their label and an id. Without a tab, the script reads the first banner's listing (today "Top prix maison en fête"); pass an id from tabs as tab to read another (bons plans outillage, offres exclu web, idées cadeaux…). The tabs change with Castorama's operations; an id not among today's tabs is refused with the list. Stop paging when has_next_page is false. Pass a product id to Get Castorama product for its full delivery and stock lines.
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/castorama.fr/list_deals
 
 ### What does "List Castorama deals" do?
 
-List the products of a castorama.fr deals listing, one page of about 48 at a time: each product's id, name, link, price and struck-through list price in euros, the badge the card shows (Promotion, Déstockage, Top offre…), rating, review count, seller, the card's delivery line and image. The deals page (Bons plans > Bonnes affaires) has no products of its own: its banners lead to the listings, returned in tabs with their label and an id. Without a tab, the script reads the first banner's listing (today "Top prix maison en fête"); pass an id from tabs as tab to read another (bons plans outillage, offres exclu web, idées cadeaux…). The tabs change with Castorama's operations; an id not among today's tabs is refused with the list. Stop paging when has_next_page is false. Pass a product id to Get Castorama product for its full delivery and stock lines. When Castorama refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products of a castorama.fr deals listing, one page of about 48 at a time: each product's id, name, link, price and struck-through list price in euros, the badge the card shows (Promotion, Déstockage, Top offre…), rating, review count, seller, the card's delivery line and image. The deals page (Bons plans > Bonnes affaires) has no products of its own: its banners lead to the listings, returned in tabs with their label and an id. Without a tab, the script reads the first banner's listing (today "Top prix maison en fête"); pass an id from tabs as tab to read another (bons plans outillage, offres exclu web, idées cadeaux…). The tabs change with Castorama's operations; an id not among today's tabs is refused with the list. Stop paging when has_next_page is false. Pass a product id to Get Castorama product for its full delivery and stock lines.
 
 ### How do I automatically list Castorama deals on castorama.fr?
 

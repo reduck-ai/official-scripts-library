@@ -1,10 +1,10 @@
 # Search Books-A-Million products
 
-Automatically search Books-A-Million products on booksamillion.com. Search Books-A-Million (booksamillion.com) by free text, with its sort order and price range, one page of 20 results at a time. Each result has its ISBN or item id, name, URL, format (Hardcover, Paperback, Vinyl…), authors, price and the struck-through retail price when shown, the savings badge (for example "Save 15%"), picture, online stock line as the card writes it ("Online: In Stock", "Online: Unavailable") with its note ("Usually ships in 2-4 weeks"), rating out of 5 and rating count, and release month. Returns the total count of results the site states. The site answers searches that match nothing with loosely related products, so the list is rarely empty. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Books-A-Million products on booksamillion.com. Search Books-A-Million (booksamillion.com) by free text, with its sort order and price range, one page of 20 results at a time. Each result has its ISBN or item id, name, URL, format (Hardcover, Paperback, Vinyl…), authors, price and the struck-through retail price when shown, the savings badge (for example "Save 15%"), picture, online stock line as the card writes it ("Online: In Stock", "Online: Unavailable") with its note ("Usually ships in 2-4 weeks"), rating out of 5 and rating count, and release month. Returns the total count of results the site states. The site answers searches that match nothing with loosely related products, so the list is rarely empty.
 
 - Site: booksamillion.com
 - Address: `reduck/booksamillion.com/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/booksamillion.com/search-products
 
 ### What does "Search Books-A-Million products" do?
 
-Search Books-A-Million (booksamillion.com) by free text, with its sort order and price range, one page of 20 results at a time. Each result has its ISBN or item id, name, URL, format (Hardcover, Paperback, Vinyl…), authors, price and the struck-through retail price when shown, the savings badge (for example "Save 15%"), picture, online stock line as the card writes it ("Online: In Stock", "Online: Unavailable") with its note ("Usually ships in 2-4 weeks"), rating out of 5 and rating count, and release month. Returns the total count of results the site states. The site answers searches that match nothing with loosely related products, so the list is rarely empty. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search Books-A-Million (booksamillion.com) by free text, with its sort order and price range, one page of 20 results at a time. Each result has its ISBN or item id, name, URL, format (Hardcover, Paperback, Vinyl…), authors, price and the struck-through retail price when shown, the savings badge (for example "Save 15%"), picture, online stock line as the card writes it ("Online: In Stock", "Online: Unavailable") with its note ("Usually ships in 2-4 weeks"), rating out of 5 and rating count, and release month. Returns the total count of results the site states. The site answers searches that match nothing with loosely related products, so the list is rarely empty.
 
 ### How do I automatically search Books-A-Million products on booksamillion.com?
 

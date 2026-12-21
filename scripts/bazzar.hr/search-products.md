@@ -1,10 +1,10 @@
 # Search Bazzar.hr products
 
-Automatically search Bazzar.hr products on bazzar.hr. Search the Croatian marketplace Bazzar.hr by free text, with its sort order and its category filter. Returns one page of 48 results: query, page, url, currency (EUR), total_results, has_next_page, the categories the site offers for this search (each with the id the category arg takes and its count), and items (id, name, url, brand, price, list_price with their text, discount label, other badges, sizes shown on the card, rating, review_count, images). A search card shows no stock or delivery line: availability, delivery, shipping_price and condition are null there, and Get Bazzar.hr product gives them. A query that is a product code opens that product: items then holds that one product. When nothing matches, items is empty. When Bazzar.hr refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Bazzar.hr products on bazzar.hr. Search the Croatian marketplace Bazzar.hr by free text, with its sort order and its category filter. Returns one page of 48 results: query, page, url, currency (EUR), total_results, has_next_page, the categories the site offers for this search (each with the id the category arg takes and its count), and items (id, name, url, brand, price, list_price with their text, discount label, other badges, sizes shown on the card, rating, review_count, images). A search card shows no stock or delivery line: availability, delivery, shipping_price and condition are null there, and Get Bazzar.hr product gives them. A query that is a product code opens that product: items then holds that one product. When nothing matches, items is empty.
 
 - Site: bazzar.hr
 - Address: `reduck/bazzar.hr/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/bazzar.hr/search-products
 
 ### What does "Search Bazzar.hr products" do?
 
-Search the Croatian marketplace Bazzar.hr by free text, with its sort order and its category filter. Returns one page of 48 results: query, page, url, currency (EUR), total_results, has_next_page, the categories the site offers for this search (each with the id the category arg takes and its count), and items (id, name, url, brand, price, list_price with their text, discount label, other badges, sizes shown on the card, rating, review_count, images). A search card shows no stock or delivery line: availability, delivery, shipping_price and condition are null there, and Get Bazzar.hr product gives them. A query that is a product code opens that product: items then holds that one product. When nothing matches, items is empty. When Bazzar.hr refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Search the Croatian marketplace Bazzar.hr by free text, with its sort order and its category filter. Returns one page of 48 results: query, page, url, currency (EUR), total_results, has_next_page, the categories the site offers for this search (each with the id the category arg takes and its count), and items (id, name, url, brand, price, list_price with their text, discount label, other badges, sizes shown on the card, rating, review_count, images). A search card shows no stock or delivery line: availability, delivery, shipping_price and condition are null there, and Get Bazzar.hr product gives them. A query that is a product code opens that product: items then holds that one product. When nothing matches, items is empty.
 
 ### How do I automatically search Bazzar.hr products on bazzar.hr?
 

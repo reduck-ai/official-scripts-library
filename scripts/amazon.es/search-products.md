@@ -4,7 +4,7 @@ Automatically search Amazon.es products on amazon.es. Search Amazon.es and get o
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/search-products`
-- Updated: 2026-12-19 (v11)
+- Updated: 2026-12-20 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -24,6 +24,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order.
+- `country` (string, optional): A country code (FR) for delivery outside Spain, from the countries Amazon's "Deliver to" picker lists. zipCode is then not used.
 - `zipCode` (string, optional): Spanish postcode used to pin the store location (prices, availability).
 - `price_max` (number, optional): Maximum price, in euros: the store's own currency, even when the page displays another.
 - `price_min` (number, optional): Minimum price, in euros: the store's own currency, even when the page displays another.
@@ -44,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/search-products
 
 ### What does "Search Amazon.es products" do?
 
-Search Amazon.es by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats, availability, condition, delivery, shipping_price) with currency and has_next_page. delivery is the card's first delivery line as Amazon writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pinned to a Spanish postcode.
+Search Amazon.es by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, images, sponsored, deal, badges, formats, availability, condition, delivery, shipping_price, ships_to) with currency and has_next_page. delivery is the card's first delivery line as Amazon writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Pinned to a Spanish postcode unless zipCode gives another; country sets a delivery to another country that Amazon's "Deliver to" list offers (zip is then empty). ships_to is the delivery place as the page names it.
 
 ### How do I automatically search Amazon.es products on amazon.es?
 
@@ -56,7 +57,7 @@ You do not need one. "Search Amazon.es products" drives the real amazon.es pages
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, zipCode, price_max, price_min, department, refinements.
+Required: query. Optional: page, sort, country, zipCode, price_max, price_min, department, refinements.
 
 ### What does it return?
 

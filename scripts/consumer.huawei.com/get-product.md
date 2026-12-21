@@ -1,10 +1,10 @@
 # Get Huawei Mexico product
 
-Automatically get Huawei Mexico product on consumer.huawei.com. Reads one product of the Huawei Mexico online store (consumer.huawei.com/mx) from the link of its store page, as List Huawei Mexico store deals and Search Huawei Mexico products return it (a variant can be chosen with the productId and skuCode of the link). Returns the page's name, subtitle (the selected variant's full name), badge, price and crossed-out regular price in Mexican pesos with the saving line, the dispatch line when the page shows one, the selected options (size, colour), pictures, the rating and review count, and the reviews the page loads. Callers run it on a cloud browser that browses from the Americas.
+Automatically get Huawei Mexico product on consumer.huawei.com. Reads one product of the Huawei Mexico online store (consumer.huawei.com/mx) from the link of its store page, as List Huawei Mexico store deals and Search Huawei Mexico products return it (a variant can be chosen with the productId and skuCode of the link). Returns the page's name, subtitle (the selected variant's full name), badge, price and crossed-out regular price in Mexican pesos with the saving line, the dispatch line when the page shows one, the selected options (size, colour), pictures, the rating and review count, and the reviews the page loads.
 
 - Site: consumer.huawei.com
 - Address: `reduck/consumer.huawei.com/get-product`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -47,7 +47,7 @@ npx @reduck-ai/cli@latest run --script reduck/consumer.huawei.com/get-product
 
 ### What does "Get Huawei Mexico product" do?
 
-Reads one product of the Huawei Mexico online store (consumer.huawei.com/mx) from the link of its store page, as List Huawei Mexico store deals and Search Huawei Mexico products return it (a variant can be chosen with the productId and skuCode of the link). Returns the page's name, subtitle (the selected variant's full name), badge, price and crossed-out regular price in Mexican pesos with the saving line, the dispatch line when the page shows one, the selected options (size, colour), pictures, the rating and review count, and the reviews the page loads. Callers run it on a cloud browser that browses from the Americas.
+Reads one product of the Huawei Mexico online store (consumer.huawei.com/mx) from the link of its store page, as List Huawei Mexico store deals and Search Huawei Mexico products return it (a variant can be chosen with the productId and skuCode of the link). Returns the page's name, subtitle (the selected variant's full name), badge, price and crossed-out regular price in Mexican pesos with the saving line, the dispatch line when the page shows one, the selected options (size, colour), pictures, the rating and review count, and the reviews the page loads.
 
 ### How do I automatically get Huawei Mexico product on consumer.huawei.com?
 

@@ -1,10 +1,10 @@
 # List Books-A-Million deals
 
-Automatically list Books-A-Million deals on booksamillion.com. List the offers of Books-A-Million's deals page (booksamillion.com, Holiday Deals or the current sale): its sections in tabs (for example "30% off LEGO", "Buy 1, Get 1 50% off Puzzles"), each with its id, and the products of one section with their price, struck-through retail price and savings badge when the site shows them, picture, stock line, rating and rating count. Pass a tab id to read that section; without it, the first section. Some sections take the discount at checkout, so their products show no retail price. A section that opens a page with no product list fails with an error that names it. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Books-A-Million deals on booksamillion.com. List the offers of Books-A-Million's deals page (booksamillion.com, Holiday Deals or the current sale): its sections in tabs (for example "30% off LEGO", "Buy 1, Get 1 50% off Puzzles"), each with its id, and the products of one section with their price, struck-through retail price and savings badge when the site shows them, picture, stock line, rating and rating count. Pass a tab id to read that section; without it, the first section. Some sections take the discount at checkout, so their products show no retail price. A section that opens a page with no product list fails with an error that names it.
 
 - Site: booksamillion.com
 - Address: `reduck/booksamillion.com/list_deals`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/booksamillion.com/list_deals
 
 ### What does "List Books-A-Million deals" do?
 
-List the offers of Books-A-Million's deals page (booksamillion.com, Holiday Deals or the current sale): its sections in tabs (for example "30% off LEGO", "Buy 1, Get 1 50% off Puzzles"), each with its id, and the products of one section with their price, struck-through retail price and savings badge when the site shows them, picture, stock line, rating and rating count. Pass a tab id to read that section; without it, the first section. Some sections take the discount at checkout, so their products show no retail price. A section that opens a page with no product list fails with an error that names it. When the site refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the offers of Books-A-Million's deals page (booksamillion.com, Holiday Deals or the current sale): its sections in tabs (for example "30% off LEGO", "Buy 1, Get 1 50% off Puzzles"), each with its id, and the products of one section with their price, struck-through retail price and savings badge when the site shows them, picture, stock line, rating and rating count. Pass a tab id to read that section; without it, the first section. Some sections take the discount at checkout, so their products show no retail price. A section that opens a page with no product list fails with an error that names it.
 
 ### How do I automatically list Books-A-Million deals on booksamillion.com?
 

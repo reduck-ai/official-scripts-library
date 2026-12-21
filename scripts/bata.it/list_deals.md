@@ -1,10 +1,10 @@
 # List Bata Italy deals
 
-Automatically list Bata Italy deals on bata.it. The reduced products of the Italian Bata store (bata.it, served from bata.com/it), from its sale section, 24 a page: each with name, brand, url, price, list_price (struck-through price), discount, promotion, colors and images. tabs lists the sale sections the site's menu links to (all, donna, uomo, bambini), each with its id and its name: pass an id as tab to read that section only. Without tab, the whole sale section is read. When Bata refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Bata Italy deals on bata.it. The reduced products of the Italian Bata store (bata.it, served from bata.com/it), from its sale section, 24 a page: each with name, brand, url, price, list_price (struck-through price), discount, promotion, colors and images. tabs lists the sale sections the site's menu links to (all, donna, uomo, bambini), each with its id and its name: pass an id as tab to read that section only. Without tab, the whole sale section is read.
 
 - Site: bata.it
 - Address: `reduck/bata.it/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/bata.it/list_deals
 
 ### What does "List Bata Italy deals" do?
 
-The reduced products of the Italian Bata store (bata.it, served from bata.com/it), from its sale section, 24 a page: each with name, brand, url, price, list_price (struck-through price), discount, promotion, colors and images. tabs lists the sale sections the site's menu links to (all, donna, uomo, bambini), each with its id and its name: pass an id as tab to read that section only. Without tab, the whole sale section is read. When Bata refuses this browser, the run fails with cause "blocked": run it again on another browser.
+The reduced products of the Italian Bata store (bata.it, served from bata.com/it), from its sale section, 24 a page: each with name, brand, url, price, list_price (struck-through price), discount, promotion, colors and images. tabs lists the sale sections the site's menu links to (all, donna, uomo, bambini), each with its id and its name: pass an id as tab to read that section only. Without tab, the whole sale section is read.
 
 ### How do I automatically list Bata Italy deals on bata.it?
 

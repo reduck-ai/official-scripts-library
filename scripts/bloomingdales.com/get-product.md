@@ -1,10 +1,10 @@
 # Get Bloomingdale's product
 
-Automatically get Bloomingdale's product on bloomingdales.com. Read one Bloomingdales.com product by id or link: name, brand, description, bullet points, price and regular price in US dollars, the prices as Bloomingdale's writes them, percent off, when the sale ends, badges, rating, review count and rating distribution, the first reviews the page shows, the stock line and the shipping line of the color and size the page opens on, its standard shipping fee, shipping notes, the most per order, every picture of its gallery, and every variant (UPC id and number, color, size, in stock, stock line, ship message, seller, price). Bloomingdale's serves browsers in the United States: callers must run it there. An id that Bloomingdale's does not know fails with a message that says so. When Bloomingdale's refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically get Bloomingdale's product on bloomingdales.com. Read one Bloomingdales.com product by id or link: name, brand, description, bullet points, price and regular price in US dollars, the prices as Bloomingdale's writes them, percent off, when the sale ends, badges, rating, review count and rating distribution, the first reviews the page shows, the stock line and the shipping line of the color and size the page opens on, its standard shipping fee, shipping notes, the most per order, every picture of its gallery, and every variant (UPC id and number, color, size, in stock, stock line, ship message, seller, price). An id that Bloomingdale's does not know fails with a message that says so.
 
 - Site: bloomingdales.com
 - Address: `reduck/bloomingdales.com/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -55,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/bloomingdales.com/get-product
 
 ### What does "Get Bloomingdale's product" do?
 
-Read one Bloomingdales.com product by id or link: name, brand, description, bullet points, price and regular price in US dollars, the prices as Bloomingdale's writes them, percent off, when the sale ends, badges, rating, review count and rating distribution, the first reviews the page shows, the stock line and the shipping line of the color and size the page opens on, its standard shipping fee, shipping notes, the most per order, every picture of its gallery, and every variant (UPC id and number, color, size, in stock, stock line, ship message, seller, price). Bloomingdale's serves browsers in the United States: callers must run it there. An id that Bloomingdale's does not know fails with a message that says so. When Bloomingdale's refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Read one Bloomingdales.com product by id or link: name, brand, description, bullet points, price and regular price in US dollars, the prices as Bloomingdale's writes them, percent off, when the sale ends, badges, rating, review count and rating distribution, the first reviews the page shows, the stock line and the shipping line of the color and size the page opens on, its standard shipping fee, shipping notes, the most per order, every picture of its gallery, and every variant (UPC id and number, color, size, in stock, stock line, ship message, seller, price). An id that Bloomingdale's does not know fails with a message that says so.
 
 ### How do I automatically get Bloomingdale's product on bloomingdales.com?
 

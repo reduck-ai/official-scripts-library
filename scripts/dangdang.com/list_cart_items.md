@@ -4,7 +4,7 @@ Automatically list Dangdang cart items on dangdang.com. List the items in the Da
 
 - Site: dangdang.com
 - Address: `reduck/dangdang.com/list_cart_items`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,7 +34,7 @@ It takes no input.
 
 ### What does "List Dangdang cart items" do?
 
-List the items in the shopping cart of this browser on the Dangdang Chinese store (dangdang.com): the item count, the items total in yuan (delivery not included), the currency, and each line with its line id, product id, offer id (always null: Dangdang has one seller for each product), name, seller, quantity, unit price and line price. Works as a guest, with no account: the cart lives in the browser, so a new browser has an empty cart. An empty cart returns an empty list. Use a managed browser in China (country CN): other places can get a slide verification.
+List the items in the shopping cart of this browser on the Dangdang Chinese store (dangdang.com): the item count, the items total in yuan (delivery not included), the currency, and each line with its line id, product id, offer id (always null: Dangdang has one seller for each product), name, seller, quantity, unit price and line price. Works as a guest, with no account: the cart lives in the browser, so a new browser has an empty cart. An empty cart returns an empty list.
 
 ### How do I automatically list Dangdang cart items on dangdang.com?
 

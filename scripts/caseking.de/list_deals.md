@@ -1,10 +1,10 @@
 # List Caseking deals
 
-Automatically list Caseking deals on caseking.de. List the reduced products of caseking.de, the German PC hardware shop, from its SALE page, 40 a page. Returns deals (each with its id, name, url, price, list_price as the struck-through price, the discount badge such as "Spare 9%", availability, rating, review_count, images, brand) and tabs: the sections of the SALE page (Sale CPU, Sale Grafikkarten, the B-Ware sections...), each with its id and name. Pass a tab's id as tab to read only that section. Also returns total_results, has_next_page and url. When the sale holds no product, deals is empty. When Caseking refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Caseking deals on caseking.de. List the reduced products of caseking.de, the German PC hardware shop, from its SALE page, 40 a page. Returns deals (each with its id, name, url, price, list_price as the struck-through price, the discount badge such as "Spare 9%", availability, rating, review_count, images, brand) and tabs: the sections of the SALE page (Sale CPU, Sale Grafikkarten, the B-Ware sections...), each with its id and name. Pass a tab's id as tab to read only that section. Also returns total_results, has_next_page and url. When the sale holds no product, deals is empty.
 
 - Site: caseking.de
 - Address: `reduck/caseking.de/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/caseking.de/list_deals
 
 ### What does "List Caseking deals" do?
 
-List the reduced products of caseking.de, the German PC hardware shop, from its SALE page, 40 a page. Returns deals (each with its id, name, url, price, list_price as the struck-through price, the discount badge such as "Spare 9%", availability, rating, review_count, images, brand) and tabs: the sections of the SALE page (Sale CPU, Sale Grafikkarten, the B-Ware sections...), each with its id and name. Pass a tab's id as tab to read only that section. Also returns total_results, has_next_page and url. When the sale holds no product, deals is empty. When Caseking refuses the browser, the run fails with cause "blocked": run it again on another browser.
+List the reduced products of caseking.de, the German PC hardware shop, from its SALE page, 40 a page. Returns deals (each with its id, name, url, price, list_price as the struck-through price, the discount badge such as "Spare 9%", availability, rating, review_count, images, brand) and tabs: the sections of the SALE page (Sale CPU, Sale Grafikkarten, the B-Ware sections...), each with its id and name. Pass a tab's id as tab to read only that section. Also returns total_results, has_next_page and url. When the sale holds no product, deals is empty.
 
 ### How do I automatically list Caseking deals on caseking.de?
 

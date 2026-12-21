@@ -1,10 +1,10 @@
 # Get Boots product
 
-Automatically get Boots product on boots.com. Read one Boots (boots.com, UK) product page from its URL, as Search Boots products returns it: its name, item code, price in GBP, the struck-through price and its label ("Was" or "Worth"), the saving, size and unit price, the promotions the page lists, whether it is in stock, its standard delivery line, its picture, its average rating and review count, and the newest reviews the page shows (up to 8, with rating, title, text, date, author and whether the reviewer recommends it). Fails with a clear error when the page is not a product. Boots refuses many browsers outside the UK: run it on a cloud browser with a UK address.
+Automatically get Boots product on boots.com. Read one Boots (boots.com, UK) product page from its URL, as Search Boots products returns it: its name, item code, price in GBP, the struck-through price and its label ("Was" or "Worth"), the saving, size and unit price, the promotions the page lists, whether it is in stock, its standard delivery line, its picture, its average rating and review count, and the newest reviews the page shows (up to 8, with rating, title, text, date, author and whether the reviewer recommends it). Fails with a clear error when the page is not a product.
 
 - Site: boots.com
 - Address: `reduck/boots.com/get-product`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/boots.com/get-product
 
 ### What does "Get Boots product" do?
 
-Read one Boots (boots.com, UK) product page from its URL, as Search Boots products returns it: its name, item code, price in GBP, the struck-through price and its label ("Was" or "Worth"), the saving, size and unit price, the promotions the page lists, whether it is in stock, its standard delivery line, its picture, its average rating and review count, and the newest reviews the page shows (up to 8, with rating, title, text, date, author and whether the reviewer recommends it). Fails with a clear error when the page is not a product. Boots refuses many browsers outside the UK: run it on a cloud browser with a UK address.
+Read one Boots (boots.com, UK) product page from its URL, as Search Boots products returns it: its name, item code, price in GBP, the struck-through price and its label ("Was" or "Worth"), the saving, size and unit price, the promotions the page lists, whether it is in stock, its standard delivery line, its picture, its average rating and review count, and the newest reviews the page shows (up to 8, with rating, title, text, date, author and whether the reviewer recommends it). Fails with a clear error when the page is not a product.
 
 ### How do I automatically get Boots product on boots.com?
 

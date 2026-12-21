@@ -4,7 +4,7 @@ Automatically get Argos product on argos.co.uk. Get one Argos product with its p
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/get-product`
-- Updated: 2026-12-18 (v5)
+- Updated: 2026-12-20 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/get-product
 ## Input
 
 - `product` (string, required): Argos product number (the product_id of Search Argos products, the number after /product/ in a link), or the product link itself.
+- `zipCode` (string, optional): A UK postcode ("SW1A 1AA"), set as the page's "Check stock" box does: the page then shows stock, collection and delivery for it. Without it the page shows none.
 
 ## Output
 
@@ -31,13 +32,14 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5. Null when nobody rated the product.
 - `currency` (string, required): The currency of price, as a code: GBP.
-- `delivery` (string | null, required): Null: the product page shows no delivery line without a postcode.
+- `delivery` (string | null, required): With zipCode: the line of the Delivery option and its price line, as the page writes them ("Get it today. Delivery from £4.95 or free over £100"). Null without zipCode: the page shows no delivery line without a postcode.
+- `ships_to` (string | null, required): The postcode the delivery block names after zipCode is set ("M11AE"). Null without zipCode: the page then names no place.
 - `condition` (null, required): Always null: an Argos product page states no condition.
 - `requested` (string, required)
 - `product_id` (string, required)
-- `availability` (string | null, required): Null: without a postcode the product page shows no stock and no delivery or collection line (it asks for a postcode). out_of_stock, deliverable and collectable give what the site's data says.
+- `availability` (string | null, required): With zipCode: the first option the page offers for that postcode that the shopper can get, with its line ("Collection: Available now"), else the first option ("Collection: Not in stock"). Null without zipCode: the page then shows no stock and no delivery or collection line (it asks for a postcode); out_of_stock, deliverable and collectable give what the site's data says.
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): Null: the product page shows no delivery price without a postcode. delivery_cost gives the cost in the site's data; Search Argos products gives the delivery line of the product's card.
+- `shipping_price` (number | null, required): Always null: the page's delivery price depends on the slot and the basket ("Delivery from £4.95 or free over £100"), and without a postcode it shows none. delivery_cost gives the cost in the site's data.
 - `ean` (string | null, optional): EAN barcode.
 - `brand` (string | null, optional)
 - `seller` (string | null, optional): Argos, or the partner seller's name.
@@ -50,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/get-product
 - `deliverable` (boolean | null, optional): Argos can deliver it.
 - `description` (string | null, optional): Description and specifications as plain text, list items starting with "- ".
 - `out_of_stock` (boolean | null, optional): True when Argos shows it out of stock everywhere.
-- `delivery_cost` (number | null, optional): Delivery cost in pounds.
+- `delivery_cost` (number | null, optional): Delivery cost in pounds, from the site's data.
 - `free_delivery` (boolean | null, optional)
 
 ## FAQ
@@ -69,11 +71,11 @@ You do not need one. "Get Argos product" drives the real argos.co.uk pages in a 
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, images, rating, seller, currency, delivery, variants, condition, image_url, requested, breadcrumb, list_price, offer_text, product_id, collectable, deliverable, description, availability, out_of_stock, review_count, delivery_cost, free_delivery, shipping_price.
+It returns ean, url, name, brand, price, images, rating, seller, currency, delivery, ships_to, variants, condition, image_url, requested, breadcrumb, list_price, offer_text, product_id, collectable, deliverable, description, availability, out_of_stock, review_count, delivery_cost, free_delivery, shipping_price.
 
 ### Do I need to be logged in to argos.co.uk?
 

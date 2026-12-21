@@ -4,7 +4,7 @@ Automatically search AliExpress products on aliexpress.com. Search AliExpress pr
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/search-products`
-- Updated: 2026-12-18 (v10)
+- Updated: 2026-12-20 (v11)
 - Author: Reduck AI (reduck)
 
 ## About

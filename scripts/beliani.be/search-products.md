@@ -1,10 +1,10 @@
 # Search Beliani.be products
 
-Automatically search Beliani.be products on beliani.be. Search the Belgian Beliani shop (beliani.be, in Dutch) by free text. Returns the result count Beliani gives, the similar searches it suggests, and the products the results page draws first (about 12): name, URL, price in euros (the lowest size after "vanaf" when the card groups sizes), struck-through price, pictures, stars and review count, stock line, badge, colours and sizes. complete is false when Beliani counts more results than the page draws. A search that matches nothing returns an empty list with total 0: Beliani matches product and collection names (BLAGNAC, fluweel), and often nothing for a plain word such as "lamp". When Beliani refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Beliani.be products on beliani.be. Search the Belgian Beliani shop (beliani.be, in Dutch) by free text. Returns the result count Beliani gives, the similar searches it suggests, and the products the results page draws first (about 12): name, URL, price in euros (the lowest size after "vanaf" when the card groups sizes), struck-through price, pictures, stars and review count, stock line, badge, colours and sizes. complete is false when Beliani counts more results than the page draws. A search that matches nothing returns an empty list with total 0: Beliani matches product and collection names (BLAGNAC, fluweel), and often nothing for a plain word such as "lamp".
 
 - Site: beliani.be
 - Address: `reduck/beliani.be/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/beliani.be/search-products
 
 ### What does "Search Beliani.be products" do?
 
-Search the Belgian Beliani shop (beliani.be, in Dutch) by free text. Returns the result count Beliani gives, the similar searches it suggests, and the products the results page draws first (about 12): name, URL, price in euros (the lowest size after "vanaf" when the card groups sizes), struck-through price, pictures, stars and review count, stock line, badge, colours and sizes. complete is false when Beliani counts more results than the page draws. A search that matches nothing returns an empty list with total 0: Beliani matches product and collection names (BLAGNAC, fluweel), and often nothing for a plain word such as "lamp". When Beliani refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search the Belgian Beliani shop (beliani.be, in Dutch) by free text. Returns the result count Beliani gives, the similar searches it suggests, and the products the results page draws first (about 12): name, URL, price in euros (the lowest size after "vanaf" when the card groups sizes), struck-through price, pictures, stars and review count, stock line, badge, colours and sizes. complete is false when Beliani counts more results than the page draws. A search that matches nothing returns an empty list with total 0: Beliani matches product and collection names (BLAGNAC, fluweel), and often nothing for a plain word such as "lamp".
 
 ### How do I automatically search Beliani.be products on beliani.be?
 

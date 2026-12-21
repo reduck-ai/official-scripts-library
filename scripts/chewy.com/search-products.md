@@ -1,10 +1,10 @@
 # Search Chewy products
 
-Automatically search Chewy products on chewy.com. Search Chewy (chewy.com) by free-text query, one page of about 36 products at a time. Each result gives its id (which Get a Chewy product takes), name, URL, brand, pictures, price, the struck-through list price when the card shows one, the Autoship price, price per unit, rating, review count, the card's delivery and deal lines, its flag (Deal, New), the choice of variants it names (6 Sizes) and whether it is sponsored. For many common searches Chewy answers with a category page: url then gives that page and the results are its products. Returns the total count; has_next_page says when to stop. Prices are in US dollars. When Chewy refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Chewy products on chewy.com. Search Chewy (chewy.com) by free-text query, one page of about 36 products at a time. Each result gives its id (which Get a Chewy product takes), name, URL, brand, pictures, price, the struck-through list price when the card shows one, the Autoship price, price per unit, rating, review count, the card's delivery and deal lines, its flag (Deal, New), the choice of variants it names (6 Sizes) and whether it is sponsored. For many common searches Chewy answers with a category page: url then gives that page and the results are its products. Returns the total count; has_next_page says when to stop. Prices are in US dollars.
 
 - Site: chewy.com
 - Address: `reduck/chewy.com/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/chewy.com/search-products
 
 ### What does "Search Chewy products" do?
 
-Search Chewy (chewy.com) by free-text query, one page of about 36 products at a time. Each result gives its id (which Get a Chewy product takes), name, URL, brand, pictures, price, the struck-through list price when the card shows one, the Autoship price, price per unit, rating, review count, the card's delivery and deal lines, its flag (Deal, New), the choice of variants it names (6 Sizes) and whether it is sponsored. For many common searches Chewy answers with a category page: url then gives that page and the results are its products. Returns the total count; has_next_page says when to stop. Prices are in US dollars. When Chewy refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Search Chewy (chewy.com) by free-text query, one page of about 36 products at a time. Each result gives its id (which Get a Chewy product takes), name, URL, brand, pictures, price, the struck-through list price when the card shows one, the Autoship price, price per unit, rating, review count, the card's delivery and deal lines, its flag (Deal, New), the choice of variants it names (6 Sizes) and whether it is sponsored. For many common searches Chewy answers with a category page: url then gives that page and the results are its products. Returns the total count; has_next_page says when to stop. Prices are in US dollars.
 
 ### How do I automatically search Chewy products on chewy.com?
 

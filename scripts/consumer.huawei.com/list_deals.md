@@ -1,10 +1,10 @@
 # List Huawei Mexico store deals
 
-Automatically list Huawei Mexico store deals on consumer.huawei.com. Lists the products that the Huawei Mexico online store (consumer.huawei.com/mx/offer) shows below their regular price: each product's link, product id, SKU, name, subtitle, badge (for example "Nuevo"), price and crossed-out regular price in Mexican pesos, the installment line and the card picture. Without a tab it reads the store's home page; with a tab id from tabs (telefonos, wearables, tablets, audio, routers) it reads that category of the store. Callers run it on a cloud browser that browses from the Americas. deals is empty when the page shows no reduced product.
+Automatically list Huawei Mexico store deals on consumer.huawei.com. Lists the products that the Huawei Mexico online store (consumer.huawei.com/mx/offer) shows below their regular price: each product's link, product id, SKU, name, subtitle, badge (for example "Nuevo"), price and crossed-out regular price in Mexican pesos, the installment line and the card picture. Without a tab it reads the store's home page; with a tab id from tabs (telefonos, wearables, tablets, audio, routers) it reads that category of the store. deals is empty when the page shows no reduced product.
 
 - Site: consumer.huawei.com
 - Address: `reduck/consumer.huawei.com/list_deals`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/consumer.huawei.com/list_deals
 
 ### What does "List Huawei Mexico store deals" do?
 
-Lists the products that the Huawei Mexico online store (consumer.huawei.com/mx/offer) shows below their regular price: each product's link, product id, SKU, name, subtitle, badge (for example "Nuevo"), price and crossed-out regular price in Mexican pesos, the installment line and the card picture. Without a tab it reads the store's home page; with a tab id from tabs (telefonos, wearables, tablets, audio, routers) it reads that category of the store. Callers run it on a cloud browser that browses from the Americas. deals is empty when the page shows no reduced product.
+Lists the products that the Huawei Mexico online store (consumer.huawei.com/mx/offer) shows below their regular price: each product's link, product id, SKU, name, subtitle, badge (for example "Nuevo"), price and crossed-out regular price in Mexican pesos, the installment line and the card picture. Without a tab it reads the store's home page; with a tab id from tabs (telefonos, wearables, tablets, audio, routers) it reads that category of the store. deals is empty when the page shows no reduced product.
 
 ### How do I automatically list Huawei Mexico store deals on consumer.huawei.com?
 

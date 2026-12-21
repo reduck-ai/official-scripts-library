@@ -4,7 +4,7 @@ Automatically get YETI Germany product on de.yeti.com. Get one product of the YE
 
 - Site: de.yeti.com
 - Address: `reduck/de.yeti.com/get-product`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -56,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/de.yeti.com/get-product
 
 ### What does "Get YETI Germany product" do?
 
-Read one product of the YETI Germany store (de.yeti.com, prices in euros, texts in German) from its handle or product link: product id, title, series, name, subline, product type, price and struck-through price in euros, whether it can be bought, its color, its variants with SKU, barcode and availability, the other colors and sizes of the product (each its own product, with its handle and link), description, features, breadcrumb, images, and the rating, review count and rating distribution from its reviews, with the id Get YETI Germany product reviews takes. A handle the store does not know fails with an error that says so. Works on a managed browser without a proxy.
+Read one product of the YETI Germany store (de.yeti.com, prices in euros, texts in German) from its handle or product link: product id, title, series, name, subline, product type, price and struck-through price in euros, whether it can be bought, its color, its variants with SKU, barcode and availability, the other colors and sizes of the product (each its own product, with its handle and link), description, features, breadcrumb, images, and the rating, review count and rating distribution from its reviews, with the id Get YETI Germany product reviews takes. A handle the store does not know fails with an error that says so.
 
 ### How do I automatically get YETI Germany product on de.yeti.com?
 

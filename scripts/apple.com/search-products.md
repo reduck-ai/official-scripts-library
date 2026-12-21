@@ -4,7 +4,7 @@ Automatically search Apple Store products on apple.com. Search the US Apple Stor
 
 - Site: apple.com
 - Address: `reduck/apple.com/search-products`
-- Updated: 2026-12-12 (v7)
+- Updated: 2026-12-20 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/search-products
 - `page` (integer, optional): Results page number, starting at 1. The store shows up to 30 products per page.
 - `sort` (string, optional): Order of the results, as the store offers it: relevance, best sellers, newest, price low to high, price high to low.
 - `country` (string, optional): The Apple Store to search: us (English, US dollars), fr (French, euros) or de (German, euros).
+- `zipCode` (string, optional): A postcode of the store's country (for example 10001 in the US), set as the store's Delivery Options picker does. The search results show nothing that depends on it: the store keeps it for the product pages.
 
 ## Output
 
@@ -53,7 +54,7 @@ You do not need one. "Search Apple Store products" drives the real apple.com pag
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, country.
+Required: query. Optional: page, sort, country, zipCode.
 
 ### What does it return?
 

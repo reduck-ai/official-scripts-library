@@ -1,10 +1,10 @@
 # List brack.ch sale products
 
-Automatically list brack.ch sale products on brack.ch. List the products on sale at the Swiss shop brack.ch, one page of up to 48 at a time, from the sale products of one of its main departments (IT & Multimedia by default): each with its article number, link, name, brand, sale price and price before the discount in CHF, pictures, stock count, rating, review count and labels. Returns the departments as tabs: pass a tab's id to read that department. Pass next_page back as page; it is null on the last page. When brack.ch refuses the browser, the run fails with cause "blocked": run it on another browser.
+Automatically list brack.ch sale products on brack.ch. List the products on sale at the Swiss shop brack.ch, one page of up to 48 at a time, from the sale products of one of its main departments (IT & Multimedia by default): each with its article number, link, name, brand, sale price and price before the discount in CHF, pictures, stock count, rating, review count and labels. Returns the departments as tabs: pass a tab's id to read that department. Pass next_page back as page; it is null on the last page.
 
 - Site: brack.ch
 - Address: `reduck/brack.ch/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/brack.ch/list_deals
 
 ### What does "List brack.ch sale products" do?
 
-List the products on sale at the Swiss shop brack.ch, one page of up to 48 at a time, from the sale products of one of its main departments (IT & Multimedia by default): each with its article number, link, name, brand, sale price and price before the discount in CHF, pictures, stock count, rating, review count and labels. Returns the departments as tabs: pass a tab's id to read that department. Pass next_page back as page; it is null on the last page. When brack.ch refuses the browser, the run fails with cause "blocked": run it on another browser.
+List the products on sale at the Swiss shop brack.ch, one page of up to 48 at a time, from the sale products of one of its main departments (IT & Multimedia by default): each with its article number, link, name, brand, sale price and price before the discount in CHF, pictures, stock count, rating, review count and labels. Returns the departments as tabs: pass a tab's id to read that department. Pass next_page back as page; it is null on the last page.
 
 ### How do I automatically list brack.ch sale products on brack.ch?
 

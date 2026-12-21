@@ -1,10 +1,10 @@
 # Search Blue Nile jewelry
 
-Automatically search Blue Nile jewelry on bluenile.com. Search Blue Nile's jewelry by free text, as its site search does. Returns the total number of matches Blue Nile states and the first results it shows (up to 32): each item's id, name, URL, price paid now, price before the discount and the discount label when the item is reduced, picture, rating and review count. Prices are in US dollars. When Blue Nile finds nothing for the query it shows its whole jewelry gallery instead; the run then returns that gallery as Blue Nile does. When Blue Nile refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically search Blue Nile jewelry on bluenile.com. Search Blue Nile's jewelry by free text, as its site search does. Returns the total number of matches Blue Nile states and the first results it shows (up to 32): each item's id, name, URL, price paid now, price before the discount and the discount label when the item is reduced, picture, rating and review count. Prices are in US dollars. When Blue Nile finds nothing for the query it shows its whole jewelry gallery instead; the run then returns that gallery as Blue Nile does.
 
 - Site: bluenile.com
 - Address: `reduck/bluenile.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,7 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/bluenile.com/search-products
 
 ### What does "Search Blue Nile jewelry" do?
 
-Search Blue Nile's jewelry by free text, as its site search does. Returns the total number of matches Blue Nile states and the first results it shows (up to 32): each item's id, name, URL, price paid now, price before the discount and the discount label when the item is reduced, picture, rating and review count. Prices are in US dollars. When Blue Nile finds nothing for the query it shows its whole jewelry gallery instead; the run then returns that gallery as Blue Nile does. When Blue Nile refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Search Blue Nile's jewelry by free text, as its site search does. Returns the total number of matches Blue Nile states and the first results it shows (up to 32): each item's id, name, URL, price paid now, price before the discount and the discount label when the item is reduced, picture, rating and review count. Prices are in US dollars. When Blue Nile finds nothing for the query it shows its whole jewelry gallery instead; the run then returns that gallery as Blue Nile does.
 
 ### How do I automatically search Blue Nile jewelry on bluenile.com?
 

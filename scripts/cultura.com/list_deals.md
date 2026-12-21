@@ -1,10 +1,10 @@
 # List Cultura deals
 
-Automatically list Cultura deals on cultura.com. List the products of one section of cultura.com's promotions page (Jeux et jouets, Jeux de société, Jeux vidéo, DVD & Blu-ray…), as their cards show them: name, link, picture, price, struck-through price when the card shows one, flag (for example "LE 2ÈME À -50%" or "BAISSE DE PRIX"), stock line, rating and review count. Returns the sections of the page in tabs: pass one id back as tab to read that section; without tab, the first section is read. A section is either a list with pages of 60 (pass page) or one page of carousels. A deal can be a multi-buy offer with no struck price. On a cloud browser, run it from France (country "FR", or a French phone). When Cultura refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Cultura deals on cultura.com. List the products of one section of cultura.com's promotions page (Jeux et jouets, Jeux de société, Jeux vidéo, DVD & Blu-ray…), as their cards show them: name, link, picture, price, struck-through price when the card shows one, flag (for example "LE 2ÈME À -50%" or "BAISSE DE PRIX"), stock line, rating and review count. Returns the sections of the page in tabs: pass one id back as tab to read that section; without tab, the first section is read. A section is either a list with pages of 60 (pass page) or one page of carousels. A deal can be a multi-buy offer with no struck price.
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/list_deals`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/cultura.com/list_deals
 
 ### What does "List Cultura deals" do?
 
-List the products of one section of cultura.com's promotions page (Jeux et jouets, Jeux de société, Jeux vidéo, DVD & Blu-ray…), as their cards show them: name, link, picture, price, struck-through price when the card shows one, flag (for example "LE 2ÈME À -50%" or "BAISSE DE PRIX"), stock line, rating and review count. Returns the sections of the page in tabs: pass one id back as tab to read that section; without tab, the first section is read. A section is either a list with pages of 60 (pass page) or one page of carousels. A deal can be a multi-buy offer with no struck price. On a cloud browser, run it from France (country "FR", or a French phone). When Cultura refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products of one section of cultura.com's promotions page (Jeux et jouets, Jeux de société, Jeux vidéo, DVD & Blu-ray…), as their cards show them: name, link, picture, price, struck-through price when the card shows one, flag (for example "LE 2ÈME À -50%" or "BAISSE DE PRIX"), stock line, rating and review count. Returns the sections of the page in tabs: pass one id back as tab to read that section; without tab, the first section is read. A section is either a list with pages of 60 (pass page) or one page of carousels. A deal can be a multi-buy offer with no struck price.
 
 ### How do I automatically list Cultura deals on cultura.com?
 

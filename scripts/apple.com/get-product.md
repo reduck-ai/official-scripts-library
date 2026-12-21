@@ -4,7 +4,7 @@ Automatically get Apple Store product on apple.com. Get one Apple Store (US) pro
 
 - Site: apple.com
 - Address: `reduck/apple.com/get-product`
-- Updated: 2026-12-12 (v10)
+- Updated: 2026-12-20 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/get-product
 
 - `product` (string, required): Apple part number (for example MW493ZM/A, from Search Apple Store products) or an Apple Store product link: a product page such as https://www.apple.com/fr/shop/product/MW493ZM/A or a configuration page such as https://www.apple.com/de/shop/buy-iphone/iphone-17.
 - `country` (string, optional): The Apple Store to read a part number in: us (English, US dollars), fr (French, euros) or de (German, euros). A link is read in the store it belongs to.
+- `zipCode` (string, optional): A postcode of the store's country (for example 10001 in the US), set as the store's Delivery Options picker does: the delivery line, its cost and ships_to are then for it. Without it, the store uses the place it guesses from the browser's address.
 
 ## Output
 
@@ -40,6 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/get-product
 - `currency` (string | null, optional): ISO 4217 code of price, for example USD or EUR. Null when price is null.
 - `delivery` (string | null, optional): The page's delivery line, in its words, for example Free Shipping, or Di. 15 Dez. — Kostenlos. Null when the page shows none.
 - `sections` (array, optional): The product's detail sections as the page shows them, in their order. Empty on a configuration page.
+- `ships_to` (string | null, optional): The place the page's delivery line names, in its words: the zip code of "Delivers to 94103". Null when the page draws no delivery line, as on a configuration page.
 - `variants` (array, optional): Every choice the page offers (color, size, storage, chip…) with its price. Empty for a product with no options.
 - `available` (boolean | null, optional): True when the product page lets you add the product to the bag; null on a configuration page.
 - `condition` (string | null, optional): On a refurbished product, the title of the page's section about it, for example Apple Certified Refurbished Products. Null for a new product.
@@ -77,11 +79,11 @@ You do not need one. "Get Apple Store product" drives the real apple.com pages i
 
 ### What information do I need to provide?
 
-Required: product. Optional: country.
+Required: product. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, badges, images, rating, seller, country, currency, delivery, sections, variants, available, condition, exclusive, financing, image_url, page_type, breadcrumb, list_price, price_text, description, refurbished, return_days, availability, free_returns, review_count, compatibility, shipping_cost, shipping_price, offer_availability.
+It returns id, url, name, brand, color, price, badges, images, rating, seller, country, currency, delivery, sections, ships_to, variants, available, condition, exclusive, financing, image_url, page_type, breadcrumb, list_price, price_text, description, refurbished, return_days, availability, free_returns, review_count, compatibility, shipping_cost, shipping_price, offer_availability.
 
 ### Do I need to be logged in to apple.com?
 

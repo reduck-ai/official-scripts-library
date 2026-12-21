@@ -1,10 +1,10 @@
 # Add a phone to the Cricket Wireless cart
 
-Automatically add a phone to the Cricket Wireless cart on cricketwireless.com. Add a phone or device to the Cricket Wireless guest cart, from its product page URL (the capacity and color of that URL; get-product lists the URL of each option). Cricket adds each phone as a new line of a new-customer order, with the offer and the plan the page selects by default (a number brought to Cricket). Returns the new cart line (line id, SKU, name, color, capacity, device price, plan when the offer sets one), the order id, the number of lines in the cart and its subtotal and total. A product out of stock online, or a URL with no product, is refused. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): Cricket refuses a guest cart to other browsers. The guest cart lives in the browser that ran the script.
+Automatically add a phone to the Cricket Wireless cart on cricketwireless.com. Add a phone or device to the Cricket Wireless guest cart, from its product page URL (the capacity and color of that URL; get-product lists the URL of each option). Cricket adds each phone as a new line of a new-customer order, with the offer and the plan the page selects by default (a number brought to Cricket). Returns the new cart line (line id, SKU, name, color, capacity, device price, plan when the offer sets one), the order id, the number of lines in the cart and its subtotal and total. A product out of stock online, or a URL with no product, is refused. The guest cart lives in the browser that ran the script.
 
 - Site: cricketwireless.com
 - Address: `reduck/cricketwireless.com/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/cricketwireless.com/add_to_cart
 
 ### What does "Add a phone to the Cricket Wireless cart" do?
 
-Add a phone or device to the Cricket Wireless guest cart, from its product page URL (the capacity and color of that URL; get-product lists the URL of each option). Cricket adds each phone as a new line of a new-customer order, with the offer and the plan the page selects by default (a number brought to Cricket). Returns the new cart line (line id, SKU, name, color, capacity, device price, plan when the offer sets one), the order id, the number of lines in the cart and its subtotal and total. A product out of stock online, or a URL with no product, is refused. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): Cricket refuses a guest cart to other browsers. The guest cart lives in the browser that ran the script.
+Add a phone or device to the Cricket Wireless guest cart, from its product page URL (the capacity and color of that URL; get-product lists the URL of each option). Cricket adds each phone as a new line of a new-customer order, with the offer and the plan the page selects by default (a number brought to Cricket). Returns the new cart line (line id, SKU, name, color, capacity, device price, plan when the offer sets one), the order id, the number of lines in the cart and its subtotal and total. A product out of stock online, or a URL with no product, is refused. The guest cart lives in the browser that ran the script.
 
 ### How do I automatically add a phone to the Cricket Wireless cart on cricketwireless.com?
 

@@ -4,7 +4,7 @@ Automatically get ASOS product on asos.com. Get the details of one ASOS UK produ
 
 - Site: asos.com
 - Address: `reduck/asos.com/get-product`
-- Updated: 2026-12-12 (v5)
+- Updated: 2026-12-20 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/asos.com/get-product
 ## Input
 
 - `product` (string, required): ASOS product id (for example 210529423, the productId of Search ASOS products) or an asos.com product page link.
+- `country` (string, optional): Country to shop in and ship to, as a two-letter code (DE, FR, US), as the site's Shop in picker sets it: the store, language and currency of that country. Without it, the UK store.
 
 ## Output
 
@@ -41,6 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/asos.com/get-product
 - `careInfo` (string | null, optional)
 - `currency` (string | null, optional): Null when price is null.
 - `delivery` (string | null, optional): The delivery line of the page, as ASOS writes it, with its cost and conditions. Null for a product out of stock, and when a partner brand sells some sizes: the page then gives the line only for a selected size.
+- `ships_to` (string | null, optional): The country the page is for, as the flag of the site's country picker names it (United Kingdom, Germany). Null when the page shows no flag.
 - `variants` (array, optional): Every size of the product.
 - `condition` (string | null, optional): Null: the page states no condition.
 - `categories` (array, optional): Category path of the page, from the top.
@@ -79,11 +81,11 @@ You do not need one. "Get ASOS product" drives the real asos.com pages in a brow
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: country.
 
 ### What does it return?
 
-It returns fit, url, name, brand, price, colour, gender, images, rating, aboutMe, inStock, oneSize, careInfo, currency, delivery, variants, condition, productId, categories, sizeAndFit, description, productCode, productType, reviewCount, sellingFast, availability, discontinued, otherColours, review_count, previousPrice, shipping_price, brandDescription, discountPercentage, countryOfManufacture, percentageRecommended, recommendedRetailPrice, lowestPriceInLast30Days.
+It returns fit, url, name, brand, price, colour, gender, images, rating, aboutMe, inStock, oneSize, careInfo, currency, delivery, ships_to, variants, condition, productId, categories, sizeAndFit, description, productCode, productType, reviewCount, sellingFast, availability, discontinued, otherColours, review_count, previousPrice, shipping_price, brandDescription, discountPercentage, countryOfManufacture, percentageRecommended, recommendedRetailPrice, lowestPriceInLast30Days.
 
 ### Do I need to be logged in to asos.com?
 

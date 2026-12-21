@@ -1,10 +1,10 @@
 # List Belsimpel deals
 
-Automatically list Belsimpel deals on belsimpel.nl. List the deals of Belsimpel.nl's deals page (Prijsbrekers): phones with a subscription, Sim Only plans, phones alone, smartwatches, audio and gadgets. Each deal has its name, URL, id, picture, deal label as the page writes it (for example "Prijsbreker", "Toestel cadeau t.w.v. €339"), price in euros with its label, the struck-through price with its label when the card shows one (for example 1199 "adviesprijs Google"), every cost line of the card (a subscription card shows a monthly price and a one-time device price), stock line, rating out of 5 and review count when shown, and the section it is in. Returns the page's sections in tabs; pass a tab id to read one section only. When Belsimpel refuses this browser, the run fails with cause "blocked": run it again on another browser, from the Netherlands.
+Automatically list Belsimpel deals on belsimpel.nl. List the deals of Belsimpel.nl's deals page (Prijsbrekers): phones with a subscription, Sim Only plans, phones alone, smartwatches, audio and gadgets. Each deal has its name, URL, id, picture, deal label as the page writes it (for example "Prijsbreker", "Toestel cadeau t.w.v. €339"), price in euros with its label, the struck-through price with its label when the card shows one (for example 1199 "adviesprijs Google"), every cost line of the card (a subscription card shows a monthly price and a one-time device price), stock line, rating out of 5 and review count when shown, and the section it is in. Returns the page's sections in tabs; pass a tab id to read one section only.
 
 - Site: belsimpel.nl
 - Address: `reduck/belsimpel.nl/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/belsimpel.nl/list_deals
 
 ### What does "List Belsimpel deals" do?
 
-List the deals of Belsimpel.nl's deals page (Prijsbrekers): phones with a subscription, Sim Only plans, phones alone, smartwatches, audio and gadgets. Each deal has its name, URL, id, picture, deal label as the page writes it (for example "Prijsbreker", "Toestel cadeau t.w.v. €339"), price in euros with its label, the struck-through price with its label when the card shows one (for example 1199 "adviesprijs Google"), every cost line of the card (a subscription card shows a monthly price and a one-time device price), stock line, rating out of 5 and review count when shown, and the section it is in. Returns the page's sections in tabs; pass a tab id to read one section only. When Belsimpel refuses this browser, the run fails with cause "blocked": run it again on another browser, from the Netherlands.
+List the deals of Belsimpel.nl's deals page (Prijsbrekers): phones with a subscription, Sim Only plans, phones alone, smartwatches, audio and gadgets. Each deal has its name, URL, id, picture, deal label as the page writes it (for example "Prijsbreker", "Toestel cadeau t.w.v. €339"), price in euros with its label, the struck-through price with its label when the card shows one (for example 1199 "adviesprijs Google"), every cost line of the card (a subscription card shows a monthly price and a one-time device price), stock line, rating out of 5 and review count when shown, and the section it is in. Returns the page's sections in tabs; pass a tab id to read one section only.
 
 ### How do I automatically list Belsimpel deals on belsimpel.nl?
 

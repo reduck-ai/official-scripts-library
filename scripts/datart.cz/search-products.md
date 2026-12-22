@@ -4,7 +4,7 @@ Automatically search Datart products on datart.cz. Search datart.cz (Czech elect
 
 - Site: datart.cz
 - Address: `reduck/datart.cz/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-21 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

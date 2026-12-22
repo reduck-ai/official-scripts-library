@@ -1,10 +1,10 @@
 # List blinkit deals
 
-Automatically list blinkit deals on blinkit.com. List the products blinkit.com (India) sells below their MRP in one of its category listings, ten listed products at a time: each reduced product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture and stock. blinkit has no deals page, so the deals are read from its categories: pass a tab id from tabs (a subcategory such as Peanut Butter) to read that one; without it, Dairy, Bread & Eggs > Milk is read. Pass next_cursor back as cursor for the next ten products; it is null after the last. A page can hold no deal, then deals is empty and next_cursor goes on. Prices and stock are those of the store that serves the browser's area. When blinkit refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list blinkit deals on blinkit.com. List the products blinkit.com (India) sells below their MRP in one of its category listings, ten listed products at a time: each reduced product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture and stock. blinkit has no deals page, so the deals are read from its categories: pass a tab id from tabs (a subcategory such as Peanut Butter) to read that one; without it, Dairy, Bread & Eggs > Milk is read. Pass next_cursor back as cursor for the next ten products; it is null after the last. A page can hold no deal, then deals is empty and next_cursor goes on. Prices and stock are those of the store that serves the browser's area.
 
 - Site: blinkit.com
 - Address: `reduck/blinkit.com/list_deals`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-21 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/blinkit.com/list_deals
 
 ### What does "List blinkit deals" do?
 
-List the products blinkit.com (India) sells below their MRP in one of its category listings, ten listed products at a time: each reduced product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture and stock. blinkit has no deals page, so the deals are read from its categories: pass a tab id from tabs (a subcategory such as Peanut Butter) to read that one; without it, Dairy, Bread & Eggs > Milk is read. Pass next_cursor back as cursor for the next ten products; it is null after the last. A page can hold no deal, then deals is empty and next_cursor goes on. Prices and stock are those of the store that serves the browser's area. When blinkit refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products blinkit.com (India) sells below their MRP in one of its category listings, ten listed products at a time: each reduced product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture and stock. blinkit has no deals page, so the deals are read from its categories: pass a tab id from tabs (a subcategory such as Peanut Butter) to read that one; without it, Dairy, Bread & Eggs > Milk is read. Pass next_cursor back as cursor for the next ten products; it is null after the last. A page can hold no deal, then deals is empty and next_cursor goes on. Prices and stock are those of the store that serves the browser's area.
 
 ### How do I automatically list blinkit deals on blinkit.com?
 

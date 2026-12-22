@@ -4,7 +4,7 @@ Automatically get adidas product on adidas.com. Get one product of the adidas US
 
 - Site: adidas.com
 - Address: `reduck/adidas.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-21 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/adidas.com/get-product
 ## Input
 
 - `product` (string, required): adidas article number (for example B75807, the product_id of Search adidas products) or an adidas.com/us product link.
+- `zipCode` (string, optional): US ZIP code to deliver to (12345 or 12345-1234), as the product page's delivery picker takes it. Without it, the place adidas picks (10001).
 
 ## Output
 
@@ -29,11 +30,12 @@ npx @reduck-ai/cli@latest run --script reduck/adidas.com/get-product
 - `rating` (number | null, required): Average rating out of 5.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery line of the page, in its words. Null when the page shows none.
+- `ships_to` (string | null, required): The place the page names for its delivery, in its words, for example Delivery to 60614. Null when the page shows no delivery block.
 - `condition` (string | null, required): Null: adidas states no condition. It sells new items.
 - `product_id` (string, required)
 - `availability` (string | null, required): The delivery line the page shows, in its words. Null when the page shows none.
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): Null: the page shows no delivery price. Its free delivery depends on the size and color, or on adiClub membership.
+- `shipping_price` (number | null, required): Null: the page shows no delivery price. Its free delivery depends on the size and color, or on a Prime or adiClub membership.
 - `color_variations` (array, required)
 - `brand` (string | null, optional): adidas brand line, for example Originals or Performance.
 - `color` (string | null, optional)
@@ -68,11 +70,11 @@ You do not need one. "Get adidas product" drives the real adidas.com pages in a 
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, sizes, badges, gender, images, rating, sports, category, currency, delivery, subtitle, condition, highlights, list_price, product_id, breadcrumbs, description, availability, model_number, review_count, shipping_price, color_variations, discount_percent, max_order_quantity, availability_status, recommendation_percent.
+It returns url, name, brand, color, price, sizes, badges, gender, images, rating, sports, category, currency, delivery, ships_to, subtitle, condition, highlights, list_price, product_id, breadcrumbs, description, availability, model_number, review_count, shipping_price, color_variations, discount_percent, max_order_quantity, availability_status, recommendation_percent.
 
 ### Do I need to be logged in to adidas.com?
 

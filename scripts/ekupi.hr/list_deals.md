@@ -1,10 +1,10 @@
 # List eKupi.hr deals
 
-Automatically list eKupi.hr deals on ekupi.hr. List the reduced products of eKupi.hr, the Croatian online shop, from its outlet ("Kupkov Outlet"): one page of 25 products with their id, name, URL, price and the struck-through price before the discount in euros, picture, rating, delivery line and badges. Without tab it reads the whole outlet; tabs lists the outlet's sections (its categories and the damaged or unpacked goods categories) with the id to pass back as tab. Sort and paging as the site offers them. When eKupi refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list eKupi.hr deals on ekupi.hr. List the reduced products of eKupi.hr, the Croatian online shop, from its outlet ("Kupkov Outlet"): one page of 25 products with their id, name, URL, price and the struck-through price before the discount in euros, picture, rating, delivery line and badges. Without tab it reads the whole outlet; tabs lists the outlet's sections (its categories and the damaged or unpacked goods categories) with the id to pass back as tab. Sort and paging as the site offers them.
 
 - Site: ekupi.hr
 - Address: `reduck/ekupi.hr/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/ekupi.hr/list_deals
 
 ### What does "List eKupi.hr deals" do?
 
-List the reduced products of eKupi.hr, the Croatian online shop, from its outlet ("Kupkov Outlet"): one page of 25 products with their id, name, URL, price and the struck-through price before the discount in euros, picture, rating, delivery line and badges. Without tab it reads the whole outlet; tabs lists the outlet's sections (its categories and the damaged or unpacked goods categories) with the id to pass back as tab. Sort and paging as the site offers them. When eKupi refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the reduced products of eKupi.hr, the Croatian online shop, from its outlet ("Kupkov Outlet"): one page of 25 products with their id, name, URL, price and the struck-through price before the discount in euros, picture, rating, delivery line and badges. Without tab it reads the whole outlet; tabs lists the outlet's sections (its categories and the damaged or unpacked goods categories) with the id to pass back as tab. Sort and paging as the site offers them.
 
 ### How do I automatically list eKupi.hr deals on ekupi.hr?
 

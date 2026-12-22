@@ -4,7 +4,7 @@ Automatically get Cultura product on cultura.com. Get the details of one Cultura
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/get-product`
-- Updated: 2026-12-19 (v10)
+- Updated: 2026-12-21 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/cultura.com/get-product
 - `rating` (number | null, required): Average rating out of 5.
 - `currency` (string, required): The currency of the prices: EUR.
 - `delivery` (string | null, required): The home delivery line of the selected offer, in the page's words ("Livraison 4,00€ à domicile dès le 23/12/26"). Null when the page shows only a delivery to a store ("Livraison en magasin dès le …"), which is a pickup.
+- `ships_to` (string | null, required): The place the page names for its delivery line. Null: Cultura's product page names none, its delivery is one promise for France.
 - `condition` (string | null, required): The condition line of the selected offer, as the page writes it ("État : Neuf", "Occasion : Très Bon Etat"). Null when the page shows none (an ebook).
 - `availability` (string | null, required): The stock line of the selected offer, in the page's words ("en stock cultura", "en stock vendeur", "précommande - sortie le 31/12/27", "ebook").
 - `review_count` (integer | null, required)
@@ -67,7 +68,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, ean, url, name, price, images, rating, seller, category, currency, delivery, in_stock, condition, list_price, description, availability, review_count, shipping_price, author_or_brand, marketplace_offers, cheapest_marketplace_price.
+It returns id, ean, url, name, price, images, rating, seller, category, currency, delivery, in_stock, ships_to, condition, list_price, description, availability, review_count, shipping_price, author_or_brand, marketplace_offers, cheapest_marketplace_price.
 
 ### Do I need to be logged in to cultura.com?
 

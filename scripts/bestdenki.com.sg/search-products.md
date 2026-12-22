@@ -4,7 +4,7 @@ Automatically search Best Denki Singapore products on bestdenki.com.sg. Search t
 
 - Site: bestdenki.com.sg
 - Address: `reduck/bestdenki.com.sg/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -1,10 +1,10 @@
 # Get DSW product
 
-Automatically get DSW product on dsw.com. Read one DSW (dsw.com, US) product page from its URL or its product id (from Search DSW products): name, brand, price as shown, regular price and saving badge, promotion line, average rating and review count, the shipping line and the store pickup line, the pictures of the selected color, every color with its link, every size and width with whether it can be shipped or picked up, description and details. Prices are in US dollars. An unknown product fails with cause "not_found". When DSW refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get DSW product on dsw.com. Read one DSW (dsw.com, US) product page from its URL or its product id (from Search DSW products): name, brand, price as shown, regular price and saving badge, promotion line, average rating and review count, the shipping line and the store pickup line, the pictures of the selected color, every color with its link, every size and width with whether it can be shipped or picked up, description and details. Prices are in US dollars. An unknown product fails with cause "not_found".
 
 - Site: dsw.com
 - Address: `reduck/dsw.com/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -53,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/dsw.com/get-product
 
 ### What does "Get DSW product" do?
 
-Read one DSW (dsw.com, US) product page from its URL or its product id (from Search DSW products): name, brand, price as shown, regular price and saving badge, promotion line, average rating and review count, the shipping line and the store pickup line, the pictures of the selected color, every color with its link, every size and width with whether it can be shipped or picked up, description and details. Prices are in US dollars. An unknown product fails with cause "not_found". When DSW refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one DSW (dsw.com, US) product page from its URL or its product id (from Search DSW products): name, brand, price as shown, regular price and saving badge, promotion line, average rating and review count, the shipping line and the store pickup line, the pictures of the selected color, every color with its link, every size and width with whether it can be shipped or picked up, description and details. Prices are in US dollars. An unknown product fails with cause "not_found".
 
 ### How do I automatically get DSW product on dsw.com?
 

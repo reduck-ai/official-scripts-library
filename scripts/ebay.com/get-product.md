@@ -4,7 +4,7 @@ Automatically get eBay product on ebay.com. Get one eBay listing: title, price, 
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/get-product`
-- Updated: 2026-12-16 (v11)
+- Updated: 2026-12-20 (v16)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,8 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.com/get-product
 ## Input
 
 - `product` (string, required): eBay item id (e.g. 366835648867) or listing link (https://www.ebay.com/itm/...), as search-products returns it.
+- `country` (string, optional): The country to ship to, as an ISO code (NL), for delivery outside the United States. Default: US.
+- `zipCode` (string, optional): The postal code to ship to (a US ZIP such as 90210, or one of the country given). Default: 10001 (New York) when no country is given.
 
 ## Output
 
@@ -31,13 +33,16 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.com/get-product
 - `images` (array, required): Every picture of the listing's gallery, full size, main picture first.
 - `rating` (number | null, required): The catalog product's average stars out of 5. Null when nobody rated it.
 - `currency` (string | null, required): The code of the price's currency (USD on ebay.com), from the listing's data.
+- `delivery` (string | null, required): The shipping block's line and delivery estimate as shown for the place of ships_to, for example US $6.99 UPS Ground. Estimated between Mon, Dec 15 and Thu, Dec 18. Null when it shows neither.
 - `shipping` (object, required)
+- `ships_to` (string | null, required): The place the delivery estimate names, as the page writes it (to 90210). Null when it names none.
 - `variants` (array, required): Every variant of a multi-variation listing, one value per menu, with its own price and stock; empty otherwise.
 - `condition` (string | null, required): The condition the page shows, for example New, Open box, Pre-Owned. Null when it shows none.
 - `productId` (string, required): eBay item id.
 - `specifics` (array, required): The item specifics in page order, for example Brand, MPN, UPC, Model, Seller Notes.
 - `availability` (string | null, required): What the page shows about stock, in its words: the quantity line (3 available, Last one, Out of Stock), else the listing's status message (This listing sold on ...), else its delivery estimate (as in shipping.delivery). Null when it shows none of these. Never a buy button's words.
 - `review_count` (integer | null, required): The count of ratings that rating averages. Null when nobody rated the product.
+- `shipping_price` (number | null, required): What delivery to the place of ships_to adds to price, as the shipping block shows it: 0 when free, null when it shows no cost.
 - `mpn` (string | null, optional): The MPN of the item specifics, as the seller wrote it (it can name several).
 - `epid` (string | null, optional): eBay catalog product id when the listing is tied to one; pass it to get-product-offers.
 - `gtin` (string | null, optional): The UPC, EAN or ISBN of the item specifics.
@@ -73,11 +78,11 @@ You do not need one. "Get eBay product" drives the real ebay.com pages in a brow
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns mpn, url, epid, gtin, name, brand, price, coupon, images, rating, seller, auction, returns, signals, currency, location, shipping, variants, bestOffer, condition, listPrice, productId, specifics, variations, description, availability, quantitySold, review_count, offer_condition, quantityAvailable, offer_availability.
+It returns mpn, url, epid, gtin, name, brand, price, coupon, images, rating, seller, auction, returns, signals, currency, delivery, location, shipping, ships_to, variants, bestOffer, condition, listPrice, productId, specifics, variations, description, availability, quantitySold, review_count, shipping_price, offer_condition, quantityAvailable, offer_availability.
 
 ### Do I need to be logged in to ebay.com?
 

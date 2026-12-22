@@ -1,10 +1,10 @@
 # List PlayStation Direct cart items
 
-Automatically list PlayStation Direct cart items on direct.playstation.com. Lists the items in the PlayStation Direct (direct.playstation.com, US store) guest cart of this browser, as the site holds it: for each line its line id, product code, name, product page link, quantity, maximum order quantity, unit price and line price in USD, plus the number of units and the cart subtotal. No sign-in is needed. An empty cart, or a browser that has no cart yet, returns an empty list and a zero count. Run it on a device, like add_to_cart: the cart of a managed browser stays empty because the site refuses its adds.
+Automatically list PlayStation Direct cart items on direct.playstation.com. Lists the items in the PlayStation Direct (direct.playstation.com, US store) guest cart of this browser, as the site holds it: for each line its line id, product code, name, product page link, quantity, maximum order quantity, unit price and line price in USD, plus the number of units and the cart subtotal. No sign-in is needed. An empty cart, or a browser that has no cart yet, returns an empty list and a zero count. Run it in the same browser as add_to_cart.
 
 - Site: direct.playstation.com
 - Address: `reduck/direct.playstation.com/list_cart_items`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ It takes no input.
 
 ### What does "List PlayStation Direct cart items" do?
 
-Lists the items in the PlayStation Direct (direct.playstation.com, US store) guest cart of this browser, as the site holds it: for each line its line id, product code, name, product page link, quantity, maximum order quantity, unit price and line price in USD, plus the number of units and the cart subtotal. No sign-in is needed. An empty cart, or a browser that has no cart yet, returns an empty list and a zero count. Run it on a device, like add_to_cart: the cart of a managed browser stays empty because the site refuses its adds.
+Lists the items in the PlayStation Direct (direct.playstation.com, US store) guest cart of this browser, as the site holds it: for each line its line id, product code, name, product page link, quantity, maximum order quantity, unit price and line price in USD, plus the number of units and the cart subtotal. No sign-in is needed. An empty cart, or a browser that has no cart yet, returns an empty list and a zero count. Run it in the same browser as add_to_cart.
 
 ### How do I automatically list PlayStation Direct cart items on direct.playstation.com?
 

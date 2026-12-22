@@ -4,7 +4,7 @@ Automatically list Doctolib slots on doctolib.fr. See the free appointment slots
 
 - Site: doctolib.fr
 - Address: `reduck/doctolib.fr/list_slots`
-- Updated: 2026-11-30 (v12)
+- Updated: 2026-12-20 (v13)
 - Author: Reduck AI (reduck)
 
 ## About

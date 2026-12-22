@@ -4,7 +4,7 @@ Automatically get El Corte Inglés product on elcorteingles.es. Get the full dat
 
 - Site: elcorteingles.es
 - Address: `reduck/elcorteingles.es/get-product`
-- Updated: 2026-12-15 (v5)
+- Updated: 2026-12-20 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/elcorteingles.es/get-product
 ## Input
 
 - `product` (string, required): El Corte Inglés product id (the product_id of Search El Corte Inglés products, for example A54773733 or MP_0470146_8004399334601), or the product link itself.
+- `zipCode` (string, optional): A Spanish postcode (5 digits, e.g. 08001), set as the site's postcode picker does. Without it the site uses no postcode.
 
 ## Output
 
@@ -33,6 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/elcorteingles.es/get-product
 - `seller` (string | null, required): El Corte Inglés, or the name of the marketplace seller.
 - `currency` (string, required): The currency of price, as a code: EUR.
 - `delivery` (string | null, required): The first home-delivery option of the page's shipping panel, in Spanish, with its cost, for example "Entrega el jueves, 17 de diciembre - 5,90 €". Null when the page offers no home delivery.
+- `ships_to` (string | null, required): The place the shipping panel names, as it writes it ("en 08001", on its 2-hour delivery line once a postcode is set). Null when it names none: delivery is then the site's promise for Spain.
 - `variants` (array, required): Every colour and size of the product, each with its own reference. One entry when the product has a single version.
 - `condition` (string | null, required): Null: the product page states no condition.
 - `requested` (string, required): The product argument as given.
@@ -56,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/elcorteingles.es/get-product
 
 ### What does "Get El Corte Inglés product" do?
 
-Fetch one El Corte Inglés Spain (elcorteingles.es) product page by product id or product link. Returns name, link, brand, barcode number, price and struck-through price in euros, discount, main image and all images, the site's status code, seller (El Corte Inglés or a marketplace seller), category path, description, technical data, every colour and size with its own reference, price and status, the offers of the marketplace sellers when the page lists them, and the first home-delivery option of the page with its date and cost (delivery, shipping_price: 0 when free, null when the page shows no cost). Rating, review count and condition are null: the product page shows none. Texts are in Spanish. An unknown product id fails with an error that says so. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Fetch one El Corte Inglés Spain (elcorteingles.es) product page by product id or product link. Returns name, link, brand, barcode number, price and struck-through price in euros, discount, main image and all images, the site's status code, seller (El Corte Inglés or a marketplace seller), category path, description, technical data, every colour and size with its own reference, price and status, the offers of the marketplace sellers when the page lists them, and the first home-delivery option of the page with its date and cost (delivery, shipping_price: 0 when free, null when the page shows no cost). Optional zipCode: a Spanish postcode, set as the site's postcode picker does; ships_to then gives the place the shipping panel names ("en 08001"), null when it names none. Rating, review count and condition are null: the product page shows none. Texts are in Spanish. An unknown product id or a postcode the site refuses fails with an error that says so.
 
 ### How do I automatically get El Corte Inglés product on elcorteingles.es?
 
@@ -68,11 +70,11 @@ You do not need one. "Get El Corte Inglés product" drives the real elcorteingle
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, images, offers, rating, seller, status, currency, delivery, variants, condition, image_url, requested, breadcrumb, list_price, product_id, description, marketplace, availability, review_count, shipping_price, specifications, discount_percentage.
+It returns ean, url, name, brand, price, images, offers, rating, seller, status, currency, delivery, ships_to, variants, condition, image_url, requested, breadcrumb, list_price, product_id, description, marketplace, availability, review_count, shipping_price, specifications, discount_percentage.
 
 ### Do I need to be logged in to elcorteingles.es?
 

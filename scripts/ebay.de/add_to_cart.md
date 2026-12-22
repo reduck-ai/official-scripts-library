@@ -1,10 +1,10 @@
 # Add ebay.de item to cart
 
-Automatically add ebay.de item to cart on ebay.de. Add an ebay.de Buy It Now item to this browser's cart by item id or listing link, with an optional quantity, as a guest or signed in. For a listing with variations (size, color), pass variation_id. Returns the item's cart lines after the add (title, seller, quantity, unit price and line total in euros), the cart's item count and subtotal, and how many units this run added. An item that is already in the cart fails with a message that says so, because eBay's item page adds no more units to it. A listing that does not exist, has ended, or sells only by auction fails with a message that says so. Never checks out. Runs on a paired browser or on a cloud browser with country DE.
+Automatically add ebay.de item to cart on ebay.de. Add an ebay.de Buy It Now item to this browser's cart by item id or listing link, with an optional quantity, as a guest or signed in. For a listing with variations (size, color), pass variation_id. Returns the item's cart lines after the add (title, seller, quantity, unit price and line total in euros), the cart's item count and subtotal, and how many units this run added. An item that is already in the cart fails with a message that says so, because eBay's item page adds no more units to it. A listing that does not exist, has ended, or sells only by auction fails with a message that says so. Never checks out.
 
 - Site: ebay.de
 - Address: `reduck/ebay.de/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.de/add_to_cart
 
 ### What does "Add ebay.de item to cart" do?
 
-Add an ebay.de Buy It Now item to this browser's cart by item id or listing link, with an optional quantity, as a guest or signed in. For a listing with variations (size, color), pass variation_id. Returns the item's cart lines after the add (title, seller, quantity, unit price and line total in euros), the cart's item count and subtotal, and how many units this run added. An item that is already in the cart fails with a message that says so, because eBay's item page adds no more units to it. A listing that does not exist, has ended, or sells only by auction fails with a message that says so. Never checks out. Runs on a paired browser or on a cloud browser with country DE.
+Add an ebay.de Buy It Now item to this browser's cart by item id or listing link, with an optional quantity, as a guest or signed in. For a listing with variations (size, color), pass variation_id. Returns the item's cart lines after the add (title, seller, quantity, unit price and line total in euros), the cart's item count and subtotal, and how many units this run added. An item that is already in the cart fails with a message that says so, because eBay's item page adds no more units to it. A listing that does not exist, has ended, or sells only by auction fails with a message that says so. Never checks out.
 
 ### How do I automatically add ebay.de item to cart on ebay.de?
 

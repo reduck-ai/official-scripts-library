@@ -4,7 +4,7 @@ Automatically search DICK'S products on dickssportinggoods.com. Search DICK'S Sp
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/search-products`
-- Updated: 2026-12-17 (v8)
+- Updated: 2026-12-21 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/search-prod
 - `page` (integer, optional): Result page, from 1. has_next_page says when to stop.
 - `sort` (any, optional): The site's sort orders: relevance (Most Relevant), top_sellers, savings (Savings High to Low), price_low, price_high, newest (New Products), brand (Brand A-Z).
 - `filters` (array, optional): Filters to apply, each as <filter id>:<value>, taken from the filters a search returns (for example "5382:Tumblers" or "X_BRAND:YETI"). Values of one filter are alternatives; different filters all apply.
+- `zipCode` (string, optional): US ZIP code to ship to, as the site's delivery location takes it. The site delivers in the US only. Without it, ships_to is null.
 - `page_size` (any, optional): Products per page, as the site offers.
 
 ## Output
@@ -42,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/search-prod
 
 ### What does "Search DICK'S products" do?
 
-Search DICK'S Sporting Goods (US) by free-text query, with the site's sort orders, page sizes (48, 96 or 144) and its filters (brand, category, color, price band, rating and the product's own attributes). Returns one page of products in the site's order: product id, name, brand, link, price range and regular price in US dollars, discount, rating, review count, badge and colors, plus the total count, has_next_page and the filters the site offers for the search, each value with its count and the string to pass back. A query with one match, or a product id, returns that one product. The site sends some queries (a category word such as golf balls) to a category page: then items is empty and landing_page_url gives that page. A query with no match returns an empty list.
+Search DICK'S Sporting Goods (US) by free-text query, with the site's sort orders, page sizes (48, 96 or 144) and its filters (brand, category, color, price band, rating and the product's own attributes). Returns one page of products in the site's order: product id, name, brand, link, price range and regular price in US dollars, discount, rating, review count, badge and colors, plus the total count, has_next_page and the filters the site offers for the search, each value with its count and the string to pass back. With a US ZIP code, each product names that delivery place as the site does ("Ship to 10001"); the site delivers in the US only. A query with one match, or a product id, returns that one product. The site sends some queries (a category word such as golf balls) to a category page: then items is empty and landing_page_url gives that page. A query with no match returns an empty list.
 
 ### How do I automatically search DICK'S products on dickssportinggoods.com?
 
@@ -54,7 +55,7 @@ You do not need one. "Search DICK'S products" drives the real dickssportinggoods
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters, page_size.
+Required: query. Optional: page, sort, filters, zipCode, page_size.
 
 ### What does it return?
 

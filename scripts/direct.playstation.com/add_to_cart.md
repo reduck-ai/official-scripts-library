@@ -1,10 +1,10 @@
 # Add a product to the PlayStation Direct cart
 
-Automatically add a product to the PlayStation Direct cart on direct.playstation.com. Puts one product of PlayStation Direct (direct.playstation.com, US store) in the guest cart of the browser (no sign-in), from its product page URL or its product code, with a quantity. Returns the cart line that holds it (its id, quantity, unit price and total) and the cart's unit count and total in USD. Run it on a device: the site refuses the add from a managed browser. A quantity above what one order can hold fails with an error that says so.
+Automatically add a product to the PlayStation Direct cart on direct.playstation.com. Puts one product of PlayStation Direct (direct.playstation.com, US store) in the guest cart of the browser (no sign-in), from its product page URL or its product code, with a quantity. Returns the cart line that holds it (its id, quantity, unit price and total) and the cart's unit count and total in USD. A quantity above what one order can hold fails with an error that says so.
 
 - Site: direct.playstation.com
 - Address: `reduck/direct.playstation.com/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/direct.playstation.com/add_to_cart
 
 ### What does "Add a product to the PlayStation Direct cart" do?
 
-Puts one product of PlayStation Direct (direct.playstation.com, US store) in the guest cart of the browser (no sign-in), from its product page URL or its product code, with a quantity. Returns the cart line that holds it (its id, quantity, unit price and total) and the cart's unit count and total in USD. Run it on a device: the site refuses the add from a managed browser. A quantity above what one order can hold fails with an error that says so.
+Puts one product of PlayStation Direct (direct.playstation.com, US store) in the guest cart of the browser (no sign-in), from its product page URL or its product code, with a quantity. Returns the cart line that holds it (its id, quantity, unit price and total) and the cart's unit count and total in USD. A quantity above what one order can hold fails with an error that says so.
 
 ### How do I automatically add a product to the PlayStation Direct cart on direct.playstation.com?
 

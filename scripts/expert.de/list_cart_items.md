@@ -1,10 +1,10 @@
 # List the expert.de cart
 
-Automatically list the expert.de cart on expert.de. Lists the lines of the shopping cart of the browser on expert.de, the German electronics shop (no sign-in), as its cart page shows them: for each line its id, the product's webcode, article id, name and URL, the quantity, the unit price in EUR, the protection plan added with it, the availability and the delivery time; and the cart's item count and subtotal. An empty cart returns no lines. Run it on a managed browser in Germany (browser cloud, country DE), like add_to_cart.
+Automatically list the expert.de cart on expert.de. Lists the lines of the shopping cart of the browser on expert.de, the German electronics shop (no sign-in), as its cart page shows them: for each line its id, the product's webcode, article id, name and URL, the quantity, the unit price in EUR, the protection plan added with it, the availability and the delivery time; and the cart's item count and subtotal. An empty cart returns no lines. Run it in the same browser as add_to_cart.
 
 - Site: expert.de
 - Address: `reduck/expert.de/list_cart_items`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ It takes no input.
 
 ### What does "List the expert.de cart" do?
 
-Lists the lines of the shopping cart of the browser on expert.de, the German electronics shop (no sign-in), as its cart page shows them: for each line its id, the product's webcode, article id, name and URL, the quantity, the unit price in EUR, the protection plan added with it, the availability and the delivery time; and the cart's item count and subtotal. An empty cart returns no lines. Run it on a managed browser in Germany (browser cloud, country DE), like add_to_cart.
+Lists the lines of the shopping cart of the browser on expert.de, the German electronics shop (no sign-in), as its cart page shows them: for each line its id, the product's webcode, article id, name and URL, the quantity, the unit price in EUR, the protection plan added with it, the availability and the delivery time; and the cart's item count and subtotal. An empty cart returns no lines. Run it in the same browser as add_to_cart.
 
 ### How do I automatically list the expert.de cart on expert.de?
 

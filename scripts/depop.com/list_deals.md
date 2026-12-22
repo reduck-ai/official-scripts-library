@@ -1,10 +1,10 @@
 # List Depop deals
 
-Automatically list Depop deals on depop.com. List the reduced listings of Depop's US Sale pages: the first page (about 20 to 24, fewer with limit) of one tab of the Sale menu (women's sale, men's sale, their categories, under a price), each with its price, price before the discount and discount percentage, currency and whether the price includes Depop's marketplace fee, brand line, the seller's description, sizes, condition code, colours, location, likes, pictures, and the id, slug and URL Get Depop product takes. Without tab, reads the first tab of the menu (all women's sale today). Returns the menu's tabs, each with the id to pass back as tab, its label and section, as the site lists them today; they change with Depop's menu. A tab the menu does not list is refused. Depop refuses some datacenter addresses: run it on a cloud browser with a US address (browser "cloud", country "US"). When Depop refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Depop deals on depop.com. List the reduced listings of Depop's US Sale pages: the first page (about 20 to 24, fewer with limit) of one tab of the Sale menu (women's sale, men's sale, their categories, under a price), each with its price, price before the discount and discount percentage, currency and whether the price includes Depop's marketplace fee, brand line, the seller's description, sizes, condition code, colours, location, likes, pictures, and the id, slug and URL Get Depop product takes. Without tab, reads the first tab of the menu (all women's sale today). Returns the menu's tabs, each with the id to pass back as tab, its label and section, as the site lists them today; they change with Depop's menu. A tab the menu does not list is refused.
 
 - Site: depop.com
 - Address: `reduck/depop.com/list_deals`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/depop.com/list_deals
 
 ### What does "List Depop deals" do?
 
-List the reduced listings of Depop's US Sale pages: the first page (about 20 to 24, fewer with limit) of one tab of the Sale menu (women's sale, men's sale, their categories, under a price), each with its price, price before the discount and discount percentage, currency and whether the price includes Depop's marketplace fee, brand line, the seller's description, sizes, condition code, colours, location, likes, pictures, and the id, slug and URL Get Depop product takes. Without tab, reads the first tab of the menu (all women's sale today). Returns the menu's tabs, each with the id to pass back as tab, its label and section, as the site lists them today; they change with Depop's menu. A tab the menu does not list is refused. Depop refuses some datacenter addresses: run it on a cloud browser with a US address (browser "cloud", country "US"). When Depop refuses the browser, the run fails with cause "blocked": run it again on another browser.
+List the reduced listings of Depop's US Sale pages: the first page (about 20 to 24, fewer with limit) of one tab of the Sale menu (women's sale, men's sale, their categories, under a price), each with its price, price before the discount and discount percentage, currency and whether the price includes Depop's marketplace fee, brand line, the seller's description, sizes, condition code, colours, location, likes, pictures, and the id, slug and URL Get Depop product takes. Without tab, reads the first tab of the menu (all women's sale today). Returns the menu's tabs, each with the id to pass back as tab, its label and section, as the site lists them today; they change with Depop's menu. A tab the menu does not list is refused.
 
 ### How do I automatically list Depop deals on depop.com?
 

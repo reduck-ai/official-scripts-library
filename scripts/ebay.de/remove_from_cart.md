@@ -1,10 +1,10 @@
 # Remove ebay.de item from cart
 
-Automatically remove ebay.de item from cart on ebay.de. Remove an item from this browser's ebay.de cart (cart.ebay.de) by item id or listing link, as a guest or signed in. Every line of the item goes, whatever its quantity or variation. Returns what is left in the cart: its lines (title, seller, quantity, unit price and line total in euros), its item count and its subtotal. An item that is not in the cart is reported as not removed, and nothing changes. Runs on a paired browser or on a cloud browser with country DE.
+Automatically remove ebay.de item from cart on ebay.de. Remove an item from this browser's ebay.de cart (cart.ebay.de) by item id or listing link, as a guest or signed in. Every line of the item goes, whatever its quantity or variation. Returns what is left in the cart: its lines (title, seller, quantity, unit price and line total in euros), its item count and its subtotal. An item that is not in the cart is reported as not removed, and nothing changes.
 
 - Site: ebay.de
 - Address: `reduck/ebay.de/remove_from_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.de/remove_from_cart
 
 ### What does "Remove ebay.de item from cart" do?
 
-Remove an item from this browser's ebay.de cart (cart.ebay.de) by item id or listing link, as a guest or signed in. Every line of the item goes, whatever its quantity or variation. Returns what is left in the cart: its lines (title, seller, quantity, unit price and line total in euros), its item count and its subtotal. An item that is not in the cart is reported as not removed, and nothing changes. Runs on a paired browser or on a cloud browser with country DE.
+Remove an item from this browser's ebay.de cart (cart.ebay.de) by item id or listing link, as a guest or signed in. Every line of the item goes, whatever its quantity or variation. Returns what is left in the cart: its lines (title, seller, quantity, unit price and line total in euros), its item count and its subtotal. An item that is not in the cart is reported as not removed, and nothing changes.
 
 ### How do I automatically remove ebay.de item from cart on ebay.de?
 

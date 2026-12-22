@@ -4,7 +4,7 @@ Automatically get Alibaba.com product on alibaba.com. Get one Alibaba.com produc
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/get-product`
-- Updated: 2026-12-19 (v5)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,8 @@ npx @reduck-ai/cli@latest run --script reduck/alibaba.com/get-product
 ## Input
 
 - `product_id` (string, required): Alibaba.com product id, as Search Alibaba.com products gives it, or a product page link (www.alibaba.com/product-detail/..._<id>.html).
+- `country` (string, optional): The country to deliver to, as a two-letter code (CA, US, NL), as the site's Deliver to picker sets it: prices then come in the currency Alibaba.com uses for that country. Without it, the country Alibaba.com picks for this browser.
+- `zipCode` (string, optional): A postcode of the delivery country (country, or the country Alibaba.com picks for this browser), as the site's Deliver to picker takes it, for example 10001 or M5V 3L9.
 
 ## Output
 
@@ -39,6 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/alibaba.com/get-product
 - `rating` (number | null, optional)
 - `category` (array, optional)
 - `delivery` (string | null, optional): The fee line and the date line of the shipping option the page selects, in the page's words.
+- `ships_to` (string | null, optional): The place the header's Deliver to line names, in the page's words, for example "Deliver to: 10001, US": prices, currency and shipping are for this place.
 - `condition` (string | null, optional): Alibaba.com shows no condition: always null.
 - `price_max` (number | null, optional)
 - `sold_text` (string | null, optional)
@@ -67,11 +70,11 @@ You do not need one. "Get Alibaba.com product" drives the real alibaba.com pages
 
 ### What information do I need to provide?
 
-Required: product_id.
+Required: product_id. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns url, name, unit, price, images, rating, category, currency, delivery, shipping, supplier, variants, condition, price_max, sold_text, attributes, price_text, product_id, price_tiers, availability, review_count, shipping_price, can_add_to_cart, variant_attributes, minimum_order_quantity.
+It returns url, name, unit, price, images, rating, category, currency, delivery, shipping, ships_to, supplier, variants, condition, price_max, sold_text, attributes, price_text, product_id, price_tiers, availability, review_count, shipping_price, can_add_to_cart, variant_attributes, minimum_order_quantity.
 
 ### Do I need to be logged in to alibaba.com?
 

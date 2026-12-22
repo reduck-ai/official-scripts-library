@@ -4,7 +4,7 @@ Automatically list Carrefour deals on carrefour.fr. List the products of Carrefo
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/list_deals`
-- Updated: 2026-12-19 (v6)
+- Updated: 2026-12-21 (v7)
 - Author: Reduck AI (reduck)
 
 ## Run it

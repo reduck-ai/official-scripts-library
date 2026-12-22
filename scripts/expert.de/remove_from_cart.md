@@ -1,10 +1,10 @@
 # Remove a line from the expert.de cart
 
-Automatically remove a line from the expert.de cart on expert.de. Removes one line from the shopping cart of the browser on expert.de, the German electronics shop (no sign-in), by its cart line id as add_to_cart and list_cart_items return it, as the trash button of the cart page does. Returns the line removed and the cart after the removal: its lines, item count and subtotal in EUR. A line id that the cart does not hold fails with an error that lists the lines of the cart. Run it on the browser that holds the cart, a managed browser in Germany (browser cloud, country DE) like add_to_cart.
+Automatically remove a line from the expert.de cart on expert.de. Removes one line from the shopping cart of the browser on expert.de, the German electronics shop (no sign-in), by its cart line id as add_to_cart and list_cart_items return it, as the trash button of the cart page does. Returns the line removed and the cart after the removal: its lines, item count and subtotal in EUR. A line id that the cart does not hold fails with an error that lists the lines of the cart. Run it in the browser that holds the cart, like add_to_cart.
 
 - Site: expert.de
 - Address: `reduck/expert.de/remove_from_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/expert.de/remove_from_cart
 
 ### What does "Remove a line from the expert.de cart" do?
 
-Removes one line from the shopping cart of the browser on expert.de, the German electronics shop (no sign-in), by its cart line id as add_to_cart and list_cart_items return it, as the trash button of the cart page does. Returns the line removed and the cart after the removal: its lines, item count and subtotal in EUR. A line id that the cart does not hold fails with an error that lists the lines of the cart. Run it on the browser that holds the cart, a managed browser in Germany (browser cloud, country DE) like add_to_cart.
+Removes one line from the shopping cart of the browser on expert.de, the German electronics shop (no sign-in), by its cart line id as add_to_cart and list_cart_items return it, as the trash button of the cart page does. Returns the line removed and the cart after the removal: its lines, item count and subtotal in EUR. A line id that the cart does not hold fails with an error that lists the lines of the cart. Run it in the browser that holds the cart, like add_to_cart.
 
 ### How do I automatically remove a line from the expert.de cart on expert.de?
 

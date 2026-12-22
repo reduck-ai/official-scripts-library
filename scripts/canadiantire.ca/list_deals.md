@@ -4,7 +4,7 @@ Automatically list Canadian Tire deals on canadiantire.ca. List the reduced prod
 
 - Site: canadiantire.ca
 - Address: `reduck/canadiantire.ca/list_deals`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-21 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

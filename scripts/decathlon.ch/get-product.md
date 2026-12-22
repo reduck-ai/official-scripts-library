@@ -4,7 +4,7 @@ Automatically get Decathlon Switzerland product on decathlon.ch. Get the details
 
 - Site: decathlon.ch
 - Address: `reduck/decathlon.ch/get-product`
-- Updated: 2026-12-18 (v5)
+- Updated: 2026-12-19 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -49,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.ch/get-product
 
 ### What does "Get Decathlon Switzerland product" do?
 
-Fetch one Decathlon Switzerland (decathlon.ch) product page from its link (as returned by Search Decathlon Switzerland products). Returns the name, brand, description, rating and review count, the color the link opens, the price the page shows first (that of the first size) in Swiss francs (CHF), every picture of that color, and the sizes of that color: each with its sku id (the id Add Decathlon Switzerland product to cart takes), offer id, price and struck-through list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a decathlon.ch product page fails with an error that says so. Works on a cloud browser (region eu-central-1, no proxy) and in your own browser.
+Fetch one Decathlon Switzerland (decathlon.ch) product page from its link (as returned by Search Decathlon Switzerland products). Returns the name, brand, description, rating and review count, the color the link opens, the price the page shows first (that of the first size) in Swiss francs (CHF), every picture of that color, and the sizes of that color: each with its sku id (the id Add Decathlon Switzerland product to cart takes), offer id, price and struck-through list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a decathlon.ch product page fails with an error that says so.
 
 ### How do I automatically get Decathlon Switzerland product on decathlon.ch?
 

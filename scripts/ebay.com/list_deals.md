@@ -4,7 +4,7 @@ Automatically list eBay deals on ebay.com. List the products eBay (ebay.com) sel
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/list_deals`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-20 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

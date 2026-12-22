@@ -4,7 +4,7 @@ Automatically get Castorama product on castorama.fr. Get the full detail of one 
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/get-product`
-- Updated: 2026-12-18 (v6)
+- Updated: 2026-12-21 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/castorama.fr/get-product
 ## Input
 
 - `product` (string, required): A castorama.fr product link (ends with <id>_CAFR.prd) or the product id returned by Search Castorama products, for example 5063022700711.
+- `zipCode` (string, optional): A French postcode to deliver to, for example 13001, as the site's delivery postcode box takes it. Leave it out for the place the site picks for this browser; ships_to names it.
 
 ## Output
 
@@ -37,6 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/castorama.fr/get-product
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional): The home-delivery line when home delivery is available ("Livraison sous 3 à 5 jours ouvrés - Offerte"). Null otherwise.
 - `features` (array, optional)
+- `ships_to` (string | null, optional): The place the page names for its delivery, in its words: the home-delivery heading ("Livraison à domicile - 13001"), else the header's postcode ("Livrer à 13001"). Null when it names none.
 - `condition` (string | null, optional): Null: Castorama states no condition on its product pages.
 - `listPrice` (number | null, optional): Struck-through price in euros, when the product is discounted.
 - `breadcrumb` (array, optional)
@@ -66,11 +68,11 @@ You do not need one. "Get Castorama product" drives the real castorama.fr pages 
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, price, images, rating, seller, status, offerId, currency, delivery, features, condition, listPrice, productId, breadcrumb, fulfilment, sellerType, description, purchasable, reviewCount, availability, review_count, shipping_price, specifications.
+It returns url, name, price, images, rating, seller, status, offerId, currency, delivery, features, ships_to, condition, listPrice, productId, breadcrumb, fulfilment, sellerType, description, purchasable, reviewCount, availability, review_count, shipping_price, specifications.
 
 ### Do I need to be logged in to castorama.fr?
 

@@ -1,10 +1,10 @@
 # Search Depop products
 
-Automatically search Depop products on depop.com. Search Depop's US marketplace by free text, with its filters (price range, On sale, condition, colour, men's or women's) and sort (relevance, newly listed, price up or down). Returns the first page of results (about 20 to 24 listings, fewer with limit): id, slug and URL (which Get Depop product takes), the brand line the card shows, the seller's description, price with its currency and whether it includes Depop's marketplace fee (Depop includes it in some US states only), price before a discount and discount percentage when the seller reduced it, sizes, condition code, colours, location, likes and pictures. Also the count of results Depop states and whether more exist. A search with no match returns an empty list. Depop refuses some datacenter addresses: run it on a cloud browser with a US address (browser "cloud", country "US"). When Depop refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Depop products on depop.com. Search Depop's US marketplace by free text, with its filters (price range, On sale, condition, colour, men's or women's) and sort (relevance, newly listed, price up or down). Returns the first page of results (about 20 to 24 listings, fewer with limit): id, slug and URL (which Get Depop product takes), the brand line the card shows, the seller's description, price with its currency and whether it includes Depop's marketplace fee (Depop includes it in some US states only), price before a discount and discount percentage when the seller reduced it, sizes, condition code, colours, location, likes and pictures. Also the count of results Depop states and whether more exist. A search with no match returns an empty list.
 
 - Site: depop.com
 - Address: `reduck/depop.com/search-products`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/depop.com/search-products
 
 ### What does "Search Depop products" do?
 
-Search Depop's US marketplace by free text, with its filters (price range, On sale, condition, colour, men's or women's) and sort (relevance, newly listed, price up or down). Returns the first page of results (about 20 to 24 listings, fewer with limit): id, slug and URL (which Get Depop product takes), the brand line the card shows, the seller's description, price with its currency and whether it includes Depop's marketplace fee (Depop includes it in some US states only), price before a discount and discount percentage when the seller reduced it, sizes, condition code, colours, location, likes and pictures. Also the count of results Depop states and whether more exist. A search with no match returns an empty list. Depop refuses some datacenter addresses: run it on a cloud browser with a US address (browser "cloud", country "US"). When Depop refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Search Depop's US marketplace by free text, with its filters (price range, On sale, condition, colour, men's or women's) and sort (relevance, newly listed, price up or down). Returns the first page of results (about 20 to 24 listings, fewer with limit): id, slug and URL (which Get Depop product takes), the brand line the card shows, the seller's description, price with its currency and whether it includes Depop's marketplace fee (Depop includes it in some US states only), price before a discount and discount percentage when the seller reduced it, sizes, condition code, colours, location, likes and pictures. Also the count of results Depop states and whether more exist. A search with no match returns an empty list.
 
 ### How do I automatically search Depop products on depop.com?
 

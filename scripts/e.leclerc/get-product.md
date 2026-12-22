@@ -4,7 +4,7 @@ Automatically get E.Leclerc product on e.leclerc. Get the details of one E.Lecle
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/get-product`
-- Updated: 2026-12-18 (v6)
+- Updated: 2026-12-19 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -52,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/e.leclerc/get-product
 
 ### What does "Get E.Leclerc product" do?
 
-Read one e.leclerc product by its link or barcode number: price, struck price, seller, stock line, condition, rating and review count, the first delivery option with its price and dates, pictures, specs and description. A product sold in stores only has no seller, condition or delivery. When e.leclerc refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one e.leclerc product by its link or barcode number: price, struck price, seller, stock line, condition, rating and review count, the first delivery option with its price and dates, pictures, specs and description. A product sold in stores only has no seller, condition or delivery.
 
 ### How do I automatically get E.Leclerc product on e.leclerc?
 

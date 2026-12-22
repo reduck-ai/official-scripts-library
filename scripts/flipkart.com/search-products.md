@@ -4,7 +4,7 @@ Automatically search Flipkart products on flipkart.com. Search Flipkart India an
 
 - Site: flipkart.com
 - Address: `reduck/flipkart.com/search-products`
-- Updated: 2026-12-14 (v7)
+- Updated: 2026-12-20 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/flipkart.com/search-products
 - `page` (integer, optional): Result page. total_pages in the result says how far Flipkart goes.
 - `sort` (string, optional): Sort order: relevance (Flipkart's default), popularity, price_asc, price_desc, newest.
 - `brands` (array, optional): Brand names as Flipkart writes them, for example the brand of a Search Flipkart products result ("Apple", "Samsung"). Several brands are alternatives.
+- `zipCode` (string, optional): The delivery pincode (6 digits, for example 400001): the search is then the one Flipkart shows for it.
 - `price_max` (number, optional): Maximum price in rupees.
 - `price_min` (number, optional): Minimum price in rupees.
 
@@ -43,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/flipkart.com/search-products
 
 ### What does "Search Flipkart products" do?
 
-Search Flipkart India (flipkart.com) by free-text query, with Flipkart's sort order, a price range in rupees and a brand filter. Returns one page of results: query, searched_query, page, total_results, total_pages, has_next_page and items (product_id, name, brand, url, price, list_price, currency, rating, rating_count, review_count, images, availability, flipkart_assured, sponsored). Prices are in Indian rupees (INR); price is the selling price the card shows, list_price the struck-through maximum retail price. Sponsored results are included and marked. When Flipkart finds no match for the query, it searches for a corrected or shorter query instead: searched_query says which. Other Flipkart filters (category-specific attributes, rating, discount, Flipkart Assured) are not offered.
+Search Flipkart India (flipkart.com) by free-text query, with Flipkart's sort order, a price range in rupees, a brand filter and an optional delivery pincode (zipCode, 6 digits). Returns one page of results: query, searched_query, page, total_results, total_pages, has_next_page and items (product_id, name, brand, url, price, list_price, currency, rating, rating_count, review_count, images, availability, flipkart_assured, sponsored, ships_to). Prices are in Indian rupees (INR); price is the selling price the card shows, list_price the struck-through maximum retail price. With a pincode, the search is the one Flipkart shows for it (items it does not deliver there are NOT_SERVICEABLE) and ships_to names it; without one, ships_to is null. Flipkart delivers in India only. Sponsored results are included and marked. When Flipkart finds no match for the query, it searches for a corrected or shorter query instead: searched_query says which. Other Flipkart filters (category-specific attributes, rating, discount, Flipkart Assured) are not offered.
 
 ### How do I automatically search Flipkart products on flipkart.com?
 
@@ -55,7 +56,7 @@ You do not need one. "Search Flipkart products" drives the real flipkart.com pag
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, brands, price_max, price_min.
+Required: query. Optional: page, sort, brands, zipCode, price_max, price_min.
 
 ### What does it return?
 

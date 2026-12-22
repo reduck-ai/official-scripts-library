@@ -1,10 +1,10 @@
 # Get Depop product
 
-Automatically get Depop product on depop.com. Read one Depop listing from its URL or slug (as Search Depop products returns them): title, brand, category, the seller's description, price with its currency and whether it includes Depop's marketplace fee (Depop includes it in some US states only), price before a discount and the discount when the seller reduced it, sizes with their stock, condition, colours, location, likes, status, all pictures, and the seller (username, items sold, last active, usual shipping days, rating and review count) with the recent reviews the page shows. rating and review_count are the seller's: Depop rates sellers, not items. Depop shows the shipping price only at checkout, so shipping_price is null. A listing that does not exist fails with cause "not_found". Depop refuses some datacenter addresses: run it on a cloud browser with a US address (browser "cloud", country "US"). When Depop refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Depop product on depop.com. Read one Depop listing from its URL or slug (as Search Depop products returns them): title, brand, category, the seller's description, price with its currency and whether it includes Depop's marketplace fee (Depop includes it in some US states only), price before a discount and the discount when the seller reduced it, sizes with their stock, condition, colours, location, likes, status, all pictures, and the seller (username, items sold, last active, usual shipping days, rating and review count) with the recent reviews the page shows. rating and review_count are the seller's: Depop rates sellers, not items. Depop shows the shipping price only at checkout, so shipping_price is null. A listing that does not exist fails with cause "not_found".
 
 - Site: depop.com
 - Address: `reduck/depop.com/get-product`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -53,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/depop.com/get-product
 
 ### What does "Get Depop product" do?
 
-Read one Depop listing from its URL or slug (as Search Depop products returns them): title, brand, category, the seller's description, price with its currency and whether it includes Depop's marketplace fee (Depop includes it in some US states only), price before a discount and the discount when the seller reduced it, sizes with their stock, condition, colours, location, likes, status, all pictures, and the seller (username, items sold, last active, usual shipping days, rating and review count) with the recent reviews the page shows. rating and review_count are the seller's: Depop rates sellers, not items. Depop shows the shipping price only at checkout, so shipping_price is null. A listing that does not exist fails with cause "not_found". Depop refuses some datacenter addresses: run it on a cloud browser with a US address (browser "cloud", country "US"). When Depop refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Read one Depop listing from its URL or slug (as Search Depop products returns them): title, brand, category, the seller's description, price with its currency and whether it includes Depop's marketplace fee (Depop includes it in some US states only), price before a discount and the discount when the seller reduced it, sizes with their stock, condition, colours, location, likes, status, all pictures, and the seller (username, items sold, last active, usual shipping days, rating and review count) with the recent reviews the page shows. rating and review_count are the seller's: Depop rates sellers, not items. Depop shows the shipping price only at checkout, so shipping_price is null. A listing that does not exist fails with cause "not_found".
 
 ### How do I automatically get Depop product on depop.com?
 

@@ -1,10 +1,10 @@
 # List ebay.de cart items
 
-Automatically list ebay.de cart items on ebay.de. List the items in this browser's ebay.de cart (cart.ebay.de), as a guest or signed in: for each line its line id, item id, variation id, title, seller, quantity, unit price and line total in euros, plus the cart's item count and the subtotal eBay shows. An empty cart returns an empty list, a count of 0 and no subtotal. Saved-for-later items are not included. Runs on a paired browser or on a cloud browser with country DE.
+Automatically list ebay.de cart items on ebay.de. List the items in this browser's ebay.de cart (cart.ebay.de), as a guest or signed in: for each line its line id, item id, variation id, title, seller, quantity, unit price and line total in euros, plus the cart's item count and the subtotal eBay shows. An empty cart returns an empty list, a count of 0 and no subtotal. Saved-for-later items are not included.
 
 - Site: ebay.de
 - Address: `reduck/ebay.de/list_cart_items`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,7 +29,7 @@ It takes no input.
 
 ### What does "List ebay.de cart items" do?
 
-List the items in this browser's ebay.de cart (cart.ebay.de), as a guest or signed in: for each line its line id, item id, variation id, title, seller, quantity, unit price and line total in euros, plus the cart's item count and the subtotal eBay shows. An empty cart returns an empty list, a count of 0 and no subtotal. Saved-for-later items are not included. Runs on a paired browser or on a cloud browser with country DE.
+List the items in this browser's ebay.de cart (cart.ebay.de), as a guest or signed in: for each line its line id, item id, variation id, title, seller, quantity, unit price and line total in euros, plus the cart's item count and the subtotal eBay shows. An empty cart returns an empty list, a count of 0 and no subtotal. Saved-for-later items are not included.
 
 ### How do I automatically list ebay.de cart items on ebay.de?
 

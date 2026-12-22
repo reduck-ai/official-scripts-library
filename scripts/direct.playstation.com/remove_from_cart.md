@@ -1,10 +1,10 @@
 # Remove a product from the PlayStation Direct cart
 
-Automatically remove a product from the PlayStation Direct cart on direct.playstation.com. Removes a product from the PlayStation Direct (direct.playstation.com, US store) guest cart of this browser by its product code, whatever its quantity, as the Remove button of the cart does, and returns what is left in the cart: each line with its line id, product code, name, link, quantity, unit, list and line price in USD, plus the unit count and subtotal. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Run it on a device, like add_to_cart: the site refuses cart writes from a managed browser.
+Automatically remove a product from the PlayStation Direct cart on direct.playstation.com. Removes a product from the PlayStation Direct (direct.playstation.com, US store) guest cart of this browser by its product code, whatever its quantity, as the Remove button of the cart does, and returns what is left in the cart: each line with its line id, product code, name, link, quantity, unit, list and line price in USD, plus the unit count and subtotal. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Run it in the same browser as add_to_cart.
 
 - Site: direct.playstation.com
 - Address: `reduck/direct.playstation.com/remove_from_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/direct.playstation.com/remove_from
 
 ### What does "Remove a product from the PlayStation Direct cart" do?
 
-Removes a product from the PlayStation Direct (direct.playstation.com, US store) guest cart of this browser by its product code, whatever its quantity, as the Remove button of the cart does, and returns what is left in the cart: each line with its line id, product code, name, link, quantity, unit, list and line price in USD, plus the unit count and subtotal. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Run it on a device, like add_to_cart: the site refuses cart writes from a managed browser.
+Removes a product from the PlayStation Direct (direct.playstation.com, US store) guest cart of this browser by its product code, whatever its quantity, as the Remove button of the cart does, and returns what is left in the cart: each line with its line id, product code, name, link, quantity, unit, list and line price in USD, plus the unit count and subtotal. A product that is not in the cart is reported with removed false and the cart unchanged, not as a failure. Run it in the same browser as add_to_cart.
 
 ### How do I automatically remove a product from the PlayStation Direct cart on direct.playstation.com?
 

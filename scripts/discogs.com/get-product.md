@@ -1,10 +1,10 @@
 # Get Discogs marketplace item
 
-Automatically get Discogs marketplace item on discogs.com. Read one item for sale on the Discogs marketplace, from its URL or its id (as Search Discogs marketplace items returns them): release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating and where it ships from, deal mark, whether it accepts offers, seller notes, format, labels and catalog numbers, barcodes, release and master release, copies for sale, and pictures. An item that is sold or withdrawn says why in availability; an id with no item fails with cause "not_found". Run it from the United States: Discogs leaves its pages empty for some browsers. When Discogs refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Discogs marketplace item on discogs.com. Read one item for sale on the Discogs marketplace, from its URL or its id (as Search Discogs marketplace items returns them): release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating and where it ships from, deal mark, whether it accepts offers, seller notes, format, labels and catalog numbers, barcodes, release and master release, copies for sale, and pictures. An item that is sold or withdrawn says why in availability; an id with no item fails with cause "not_found".
 
 - Site: discogs.com
 - Address: `reduck/discogs.com/get-product`
-- Updated: 2026-12-17 (v1)
+- Updated: 2026-12-20 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/discogs.com/get-product
 - `rating` (number | null, required): Null: the item page rates the seller, not the item (see seller_rating).
 - `currency` (string | null, required): Currency of price, ISO 4217 (the seller's own).
 - `delivery` (string | null, required): Null: the page shows no delivery line, only the shipping price and where it ships from.
+- `ships_to` (string | null, required): The place the page names for its shipping. Null: Discogs names none to a signed-out shopper, and prices shipping for the browser's country.
 - `condition` (string | null, required): Media and sleeve grades as Discogs names them, e.g. "Media: Mint (M), Sleeve: Very Good Plus (VG+)".
 - `availability` (string | null, required): Why the item cannot be bought (sold, withdrawn), when the site says so; null for an item on sale: the page shows no stock line.
 - `review_count` (integer | null, required): Null: see seller_rating_count.
@@ -61,7 +62,7 @@ npx @reduck-ai/cli@latest run --script reduck/discogs.com/get-product
 
 ### What does "Get Discogs marketplace item" do?
 
-Read one item for sale on the Discogs marketplace, from its URL or its id (as Search Discogs marketplace items returns them): release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating and where it ships from, deal mark, whether it accepts offers, seller notes, format, labels and catalog numbers, barcodes, release and master release, copies for sale, and pictures. An item that is sold or withdrawn says why in availability; an id with no item fails with cause "not_found". Run it from the United States: Discogs leaves its pages empty for some browsers. When Discogs refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one item for sale on the Discogs marketplace, from its URL or its id (as Search Discogs marketplace items returns them): release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating and where it ships from, deal mark, whether it accepts offers, seller notes, format, labels and catalog numbers, barcodes, release and master release, copies for sale, and pictures. An item that is sold or withdrawn says why in availability; an id with no item fails with cause "not_found".
 
 ### How do I automatically get Discogs marketplace item on discogs.com?
 
@@ -77,7 +78,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, notes, price, format, images, labels, rating, seller, artists, is_deal, barcodes, currency, delivery, released, condition, master_id, release_id, ships_from, listed_date, release_url, availability, review_count, allows_offers, seller_rating, shipping_price, copies_for_sale, media_condition, release_country, sleeve_condition, shipping_currency, seller_rating_count, free_shipping_minimum.
+It returns id, url, name, notes, price, format, images, labels, rating, seller, artists, is_deal, barcodes, currency, delivery, released, ships_to, condition, master_id, release_id, ships_from, listed_date, release_url, availability, review_count, allows_offers, seller_rating, shipping_price, copies_for_sale, media_condition, release_country, sleeve_condition, shipping_currency, seller_rating_count, free_shipping_minimum.
 
 ### Do I need to be logged in to discogs.com?
 

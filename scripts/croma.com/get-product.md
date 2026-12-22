@@ -4,7 +4,7 @@ Automatically get Croma product on croma.com. Get one Croma product from its cod
 
 - Site: croma.com
 - Address: `reduck/croma.com/get-product`
-- Updated: 2026-12-18 (v6)
+- Updated: 2026-12-21 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/croma.com/get-product
 ## Input
 
 - `product` (string, required): The product's code (e.g. 318486, from Search Croma products) or a croma.com product link.
+- `zipCode` (string, optional): The shopper's pincode in India (6 digits, e.g. 110001), as Croma's location picker takes it. Omit for Croma's default.
 
 ## Output
 
@@ -36,6 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/croma.com/get-product
 - `rating` (number | null, optional)
 - `delivery` (string | null, optional): The first delivery option of the page's delivery card, label and date in its words ("Standard home delivery - Will be delivered by tomorrow").
 - `in_stock` (boolean | null, optional)
+- `ships_to` (string | null, optional): The title of the page's delivery card, which names the pincode it is for ("Delivery options for 110001"). Null when the page draws no delivery card.
 - `condition` (string | null, optional): Null: Croma's product page states no condition (it sells new items).
 - `categories` (array, optional)
 - `description` (string | null, optional)
@@ -59,11 +61,11 @@ You do not need one. "Get Croma product" drives the real croma.com pages in a br
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns sku, url, name, brand, model, price, images, rating, currency, delivery, in_stock, condition, categories, description, availability, review_count, shipping_price.
+It returns sku, url, name, brand, model, price, images, rating, currency, delivery, in_stock, ships_to, condition, categories, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to croma.com?
 

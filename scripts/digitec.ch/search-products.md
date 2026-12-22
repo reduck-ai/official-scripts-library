@@ -1,10 +1,10 @@
 # Search digitec.ch products
 
-Automatically search digitec.ch products on digitec.ch. Search digitec.ch by free text and get the first page of results (up to 60), in the site's relevance order: each product's id, name, brand, URL, price in CHF, the struck price the card shows (before a sale, or last price new for a used item) with its rebate, badges, offer type (sold by digitec, by a partner, or used), condition, promotion stock, volume price, rating, review count, category and pictures. Also returns the total count of matches and whether more pages exist. The card shows availability only as an icon, so availability is null here: Get digitec.ch product gives the stock and delivery lines. When digitec refuses this browser, the run fails with cause "blocked": run it again from another browser.
+Automatically search digitec.ch products on digitec.ch. Search digitec.ch by free text and get the first page of results (up to 60), in the site's relevance order: each product's id, name, brand, URL, price in CHF, the struck price the card shows (before a sale, or last price new for a used item) with its rebate, badges, offer type (sold by digitec, by a partner, or used), condition, promotion stock, volume price, rating, review count, category and pictures. Also returns the total count of matches and whether more pages exist. The card shows availability only as an icon, so availability is null here: Get digitec.ch product gives the stock and delivery lines.
 
 - Site: digitec.ch
 - Address: `reduck/digitec.ch/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,7 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/digitec.ch/search-products
 
 ### What does "Search digitec.ch products" do?
 
-Search digitec.ch by free text and get the first page of results (up to 60), in the site's relevance order: each product's id, name, brand, URL, price in CHF, the struck price the card shows (before a sale, or last price new for a used item) with its rebate, badges, offer type (sold by digitec, by a partner, or used), condition, promotion stock, volume price, rating, review count, category and pictures. Also returns the total count of matches and whether more pages exist. The card shows availability only as an icon, so availability is null here: Get digitec.ch product gives the stock and delivery lines. When digitec refuses this browser, the run fails with cause "blocked": run it again from another browser.
+Search digitec.ch by free text and get the first page of results (up to 60), in the site's relevance order: each product's id, name, brand, URL, price in CHF, the struck price the card shows (before a sale, or last price new for a used item) with its rebate, badges, offer type (sold by digitec, by a partner, or used), condition, promotion stock, volume price, rating, review count, category and pictures. Also returns the total count of matches and whether more pages exist. The card shows availability only as an icon, so availability is null here: Get digitec.ch product gives the stock and delivery lines.
 
 ### How do I automatically search digitec.ch products on digitec.ch?
 

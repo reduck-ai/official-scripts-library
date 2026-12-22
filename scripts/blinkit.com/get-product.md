@@ -1,10 +1,10 @@
 # Get blinkit product
 
-Automatically get blinkit product on blinkit.com. Read one product of blinkit.com (India) from its link or its id: name, brand, unit, price and MRP in rupees, discount, gallery pictures, stock, the delivery time blinkit shows, its pack sizes with their prices, its categories and the details its page lists (description, ingredients, shelf life…). Prices, stock and delivery time are those of the store that serves the browser's area. blinkit shows no ratings or reviews. A product that blinkit no longer has fails with a user error. When blinkit refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get blinkit product on blinkit.com. Read one product of blinkit.com (India) from its link or its id: name, brand, unit, price and MRP in rupees, discount, gallery pictures, stock, the delivery time blinkit shows, its pack sizes with their prices, its categories and the details its page lists (description, ingredients, shelf life…). Prices, stock and delivery time are those of the store that serves the browser's area. blinkit shows no ratings or reviews. A product that blinkit no longer has fails with a user error.
 
 - Site: blinkit.com
 - Address: `reduck/blinkit.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/blinkit.com/get-product
 ## Input
 
 - `url` (string, optional): The product's link, such as https://blinkit.com/prn/amul-salted-butter/prid/160, as search-products returns it.
+- `zipCode` (string, optional): An Indian pincode (6 digits, such as 560001) to deliver to: price, stock and delivery time are then those of the store that serves it. Omit for blinkit's default area.
 - `product_id` (string, optional): The product's id (the number after /prid/ in its link). Give this or url.
 
 ## Output
@@ -34,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/blinkit.com/get-product
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional)
 - `in_stock` (boolean, optional)
+- `ships_to` (string | null, optional): The delivery place blinkit's header names, such as Bengaluru, Karnataka 560001, India. Null when it names none (blinkit's default area).
 - `variants` (array, optional)
 - `condition` (string | null, optional)
 - `inventory` (integer | null, optional)
@@ -51,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/blinkit.com/get-product
 
 ### What does "Get blinkit product" do?
 
-Read one product of blinkit.com (India) from its link or its id: name, brand, unit, price and MRP in rupees, discount, gallery pictures, stock, the delivery time blinkit shows, its pack sizes with their prices, its categories and the details its page lists (description, ingredients, shelf life…). Prices, stock and delivery time are those of the store that serves the browser's area. blinkit shows no ratings or reviews. A product that blinkit no longer has fails with a user error. When blinkit refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of blinkit.com (India) from its link or its id: name, brand, unit, price and MRP in rupees, discount, gallery pictures, stock, the delivery time blinkit shows, its pack sizes with their prices, its categories and the details its page lists (description, ingredients, shelf life…). Prices, stock and delivery time are those of the store that serves the browser's area. blinkit shows no ratings or reviews. A product that blinkit no longer has fails with a user error.
 
 ### How do I automatically get blinkit product on blinkit.com?
 
@@ -63,11 +65,11 @@ You do not need one. "Get blinkit product" drives the real blinkit.com pages in 
 
 ### What information do I need to provide?
 
-Optional: url, product_id.
+Optional: url, zipCode, product_id.
 
 ### What does it return?
 
-It returns url, name, unit, brand, price, images, rating, details, currency, delivery, in_stock, variants, condition, inventory, categories, list_price, price_note, price_text, product_id, availability, review_count, discount_label, shipping_price, list_price_text.
+It returns url, name, unit, brand, price, images, rating, details, currency, delivery, in_stock, ships_to, variants, condition, inventory, categories, list_price, price_note, price_text, product_id, availability, review_count, discount_label, shipping_price, list_price_text.
 
 ### Do I need to be logged in to blinkit.com?
 

@@ -1,10 +1,10 @@
 # Get digitec.ch product
 
-Automatically get digitec.ch product on digitec.ch. Read one digitec.ch product page from its URL or its id: name, brand, properties, price in CHF, the struck price (before a sale, or last price new for a used item) with its rebate, promotion stock, volume price, offer type and seller, the condition and details of a used offer, the delivery and stock lines and the shipping line as the page writes them, rating, review count, category and all pictures. The id and URL returned are those of the page the browser ends on. Reviews themselves are not returned. When digitec refuses this browser, the run fails with cause "blocked": run it again from another browser.
+Automatically get digitec.ch product on digitec.ch. Read one digitec.ch product page from its URL or its id: name, brand, properties, price in CHF, the struck price (before a sale, or last price new for a used item) with its rebate, promotion stock, volume price, offer type and seller, the condition and details of a used offer, the delivery and stock lines and the shipping line as the page writes them, rating, review count, category and all pictures. The id and URL returned are those of the page the browser ends on. Reviews themselves are not returned.
 
 - Site: digitec.ch
 - Address: `reduck/digitec.ch/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -57,7 +57,7 @@ npx @reduck-ai/cli@latest run --script reduck/digitec.ch/get-product
 
 ### What does "Get digitec.ch product" do?
 
-Read one digitec.ch product page from its URL or its id: name, brand, properties, price in CHF, the struck price (before a sale, or last price new for a used item) with its rebate, promotion stock, volume price, offer type and seller, the condition and details of a used offer, the delivery and stock lines and the shipping line as the page writes them, rating, review count, category and all pictures. The id and URL returned are those of the page the browser ends on. Reviews themselves are not returned. When digitec refuses this browser, the run fails with cause "blocked": run it again from another browser.
+Read one digitec.ch product page from its URL or its id: name, brand, properties, price in CHF, the struck price (before a sale, or last price new for a used item) with its rebate, promotion stock, volume price, offer type and seller, the condition and details of a used offer, the delivery and stock lines and the shipping line as the page writes them, rating, review count, category and all pictures. The id and URL returned are those of the page the browser ends on. Reviews themselves are not returned.
 
 ### How do I automatically get digitec.ch product on digitec.ch?
 

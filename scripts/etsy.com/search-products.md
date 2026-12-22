@@ -4,7 +4,7 @@ Automatically search Etsy products on etsy.com. Search Etsy listings by keyword 
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/search-products`
-- Updated: 2026-12-17 (v12)
+- Updated: 2026-12-20 (v15)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/etsy.com/search-products
 
 - `query` (string, required): Search keywords, e.g. "ceramic mug".
 - `page` (integer, optional): Result page, 1-based. has_next_page says when to stop.
+- `country` (string, optional): ISO country code to ship to (NL), as Etsy's Ship to filter takes it. Without it, Etsy uses the shopper's own shipping country.
 
 ## Output
 
@@ -36,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/etsy.com/search-products
 
 ### What does "Search Etsy products" do?
 
-Search Etsy (etsy.com) listings by keyword, one results page (about 60 listings, ads included as Etsy shows them) at a time. Returns Etsy's match total, whether a next page exists, and for each listing its id (the productId other Etsy scripts take), name, link, price, original price when on sale, currency, shop, image, and free shipping when the card shows it (shipping_price 0 and its line in delivery; null when the card shows no delivery price). Digital downloads are excluded, as Etsy does by default. A query with no match returns an empty list; Etsy often shows near matches instead. A page past the last one returns an empty list. When Etsy refuses this browser, the run fails with cause blocked: run it again on another browser. On a managed browser, set the country to US, or run it on your paired browser: Etsy blocks the search from a datacenter address.
+Search Etsy (etsy.com) listings by keyword, one results page (about 60 listings, ads included as Etsy shows them) at a time. Returns Etsy's match total, whether a next page exists, and for each listing its id (the productId other Etsy scripts take), name, link, price, original price when on sale, currency, shop, image, free shipping when the card shows it (shipping_price 0 and its line in delivery; null when the card shows no delivery price), and ships_to, the country of Etsy's Ship to filter that these lines are for. Pass country (ISO code) to search for delivery to another country; without it Etsy uses the shopper's own. Digital downloads are excluded, as Etsy does by default. A query with no match returns an empty list; Etsy often shows near matches instead. A page past the last one returns an empty list.
 
 ### How do I automatically search Etsy products on etsy.com?
 
@@ -48,7 +49,7 @@ You do not need one. "Search Etsy products" drives the real etsy.com pages in a 
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, country.
 
 ### What does it return?
 

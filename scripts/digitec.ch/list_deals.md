@@ -1,10 +1,10 @@
 # List digitec.ch deals
 
-Automatically list digitec.ch deals on digitec.ch. List the products on digitec.ch's promotions page (Aktionen), 60 at a time in the site's order, or those of one promotion of that page: each product's id, name, brand, URL, price in CHF, the struck price and rebate when shown, badges, promotion stock, rating, review count, category and pictures. Also returns the promotions the page links to, in tabs: pass one id back as tab to read that promotion only. When digitec refuses this browser, the run fails with cause "blocked": run it again from another browser.
+Automatically list digitec.ch deals on digitec.ch. List the products on digitec.ch's promotions page (Aktionen), 60 at a time in the site's order, or those of one promotion of that page: each product's id, name, brand, URL, price in CHF, the struck price and rebate when shown, badges, promotion stock, rating, review count, category and pictures. Also returns the promotions the page links to, in tabs: pass one id back as tab to read that promotion only.
 
 - Site: digitec.ch
 - Address: `reduck/digitec.ch/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/digitec.ch/list_deals
 
 ### What does "List digitec.ch deals" do?
 
-List the products on digitec.ch's promotions page (Aktionen), 60 at a time in the site's order, or those of one promotion of that page: each product's id, name, brand, URL, price in CHF, the struck price and rebate when shown, badges, promotion stock, rating, review count, category and pictures. Also returns the promotions the page links to, in tabs: pass one id back as tab to read that promotion only. When digitec refuses this browser, the run fails with cause "blocked": run it again from another browser.
+List the products on digitec.ch's promotions page (Aktionen), 60 at a time in the site's order, or those of one promotion of that page: each product's id, name, brand, URL, price in CHF, the struck price and rebate when shown, badges, promotion stock, rating, review count, category and pictures. Also returns the promotions the page links to, in tabs: pass one id back as tab to read that promotion only.
 
 ### How do I automatically list digitec.ch deals on digitec.ch?
 

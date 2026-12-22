@@ -4,7 +4,7 @@ Automatically get emag.ro product on emag.ro. Get one eMAG Romania product with 
 
 - Site: emag.ro
 - Address: `reduck/emag.ro/get-product`
-- Updated: 2026-12-15 (v6)
+- Updated: 2026-12-20 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/emag.ro/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `offerId` (string | null, required)
+- `ships_to` (string | null, required): The place the delivery box names, as the site guesses it from a Romanian address (Arad). Null when the box shows the empty county and locality picker: its delivery is then one promise for Romania.
 - `productId` (string, required)
 - `mpn` (string | null, optional): Barcode or manufacturer number as the page gives it.
 - `brand` (string | null, optional)
@@ -38,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/emag.ro/get-product
 - `seller` (string | null, optional)
 - `category` (string | null, optional)
 - `currency` (string | null, optional)
-- `delivery` (string | null, optional): The delivery line of the featured offer in the other-offers panel, as written (Livrare standard: GRATUIT). Null when the panel does not list that offer.
+- `delivery` (string | null, optional): The delivery line of the featured offer in the other-offers panel, as written (Livrare standard: GRATUIT, or Ajunge: Începând cu 23 Dec 2026 12,99 Lei once the site knows a place). Null when the panel does not list that offer.
 - `condition` (string | null, optional): Null: the page states no condition for the featured offer.
 - `orderable` (boolean | null, optional)
 - `seller_id` (string | null, optional)
@@ -72,7 +73,7 @@ Required: product.
 
 ### What does it return?
 
-It returns mpn, pnk, url, name, brand, price, images, rating, seller, offerId, category, currency, delivery, condition, orderable, productId, seller_id, attributes, breadcrumb, list_price, description, availability, offers_count, review_count, seller_rating, shipping_price.
+It returns mpn, pnk, url, name, brand, price, images, rating, seller, offerId, category, currency, delivery, ships_to, condition, orderable, productId, seller_id, attributes, breadcrumb, list_price, description, availability, offers_count, review_count, seller_rating, shipping_price.
 
 ### Do I need to be logged in to emag.ro?
 

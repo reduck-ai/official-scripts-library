@@ -1,10 +1,10 @@
 # List Etsy deals
 
-Automatically list Etsy deals on etsy.com. List the Etsy (etsy.com) listings on sale in one category, with Etsy's On sale filter, one page (about 64 listings) at a time: each listing's id (the productId get-product takes), name, link, sale price, price before the discount, discount label (for example 50% off), currency, picture, shop, rating, review count, and free shipping when the card shows it. tab picks the category by its id from tabs (home-and-living by default; jewelry, clothing...), page goes further; has_next_page says when to stop. Returns Etsy's count of matching listings and the categories as tabs. A category Etsy does not have fails with cause not_found. When Etsy refuses this browser, the run fails with cause blocked: run it again on another browser. On a managed browser, set the country to US.
+Automatically list Etsy deals on etsy.com. List the Etsy (etsy.com) listings on sale in one category, with Etsy's On sale filter, one page (about 64 listings) at a time: each listing's id (the productId get-product takes), name, link, sale price, price before the discount, discount label (for example 50% off), currency, picture, shop, rating, review count, and free shipping when the card shows it. tab picks the category by its id from tabs (home-and-living by default; jewelry, clothing...), page goes further; has_next_page says when to stop. Returns Etsy's count of matching listings and the categories as tabs. A category Etsy does not have fails with cause not_found.
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/list_deals`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/etsy.com/list_deals
 
 ### What does "List Etsy deals" do?
 
-List the Etsy (etsy.com) listings on sale in one category, with Etsy's On sale filter, one page (about 64 listings) at a time: each listing's id (the productId get-product takes), name, link, sale price, price before the discount, discount label (for example 50% off), currency, picture, shop, rating, review count, and free shipping when the card shows it. tab picks the category by its id from tabs (home-and-living by default; jewelry, clothing...), page goes further; has_next_page says when to stop. Returns Etsy's count of matching listings and the categories as tabs. A category Etsy does not have fails with cause not_found. When Etsy refuses this browser, the run fails with cause blocked: run it again on another browser. On a managed browser, set the country to US.
+List the Etsy (etsy.com) listings on sale in one category, with Etsy's On sale filter, one page (about 64 listings) at a time: each listing's id (the productId get-product takes), name, link, sale price, price before the discount, discount label (for example 50% off), currency, picture, shop, rating, review count, and free shipping when the card shows it. tab picks the category by its id from tabs (home-and-living by default; jewelry, clothing...), page goes further; has_next_page says when to stop. Returns Etsy's count of matching listings and the categories as tabs. A category Etsy does not have fails with cause not_found.
 
 ### How do I automatically list Etsy deals on etsy.com?
 

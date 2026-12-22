@@ -1,10 +1,10 @@
 # Search dealnews deals
 
-Automatically search dealnews deals on dealnews.com. Searches the deals of dealnews (dealnews.com) by free-text query, one page at a time as the site pages them (20 a page), with its sort (featured, most recent, popularity, price low to high, best match) and one of its filters (a category, store, brand, offer type or facet such as Refurbished, by the id from refinements). Each item: deal id, title, store, price line as written, price and price before as numbers when the card shows them, shipping note, badges, verified time, image and dealnews link. Also returns the number of offers, the filters of this search with their counts, and next_cursor. A query with no match returns items empty. Callers must run it on a managed browser with a US proxy (browser: "cloud", country: "US"), because the site blocks other browsers.
+Automatically search dealnews deals on dealnews.com. Searches the deals of dealnews (dealnews.com) by free-text query, one page at a time as the site pages them (20 a page), with its sort (featured, most recent, popularity, price low to high, best match) and one of its filters (a category, store, brand, offer type or facet such as Refurbished, by the id from refinements). Each item: deal id, title, store, price line as written, price and price before as numbers when the card shows them, shipping note, badges, verified time, image and dealnews link. Also returns the number of offers, the filters of this search with their counts, and next_cursor. A query with no match returns items empty.
 
 - Site: dealnews.com
 - Address: `reduck/dealnews.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/dealnews.com/search-products
 
 ### What does "Search dealnews deals" do?
 
-Searches the deals of dealnews (dealnews.com) by free-text query, one page at a time as the site pages them (20 a page), with its sort (featured, most recent, popularity, price low to high, best match) and one of its filters (a category, store, brand, offer type or facet such as Refurbished, by the id from refinements). Each item: deal id, title, store, price line as written, price and price before as numbers when the card shows them, shipping note, badges, verified time, image and dealnews link. Also returns the number of offers, the filters of this search with their counts, and next_cursor. A query with no match returns items empty. Callers must run it on a managed browser with a US proxy (browser: "cloud", country: "US"), because the site blocks other browsers.
+Searches the deals of dealnews (dealnews.com) by free-text query, one page at a time as the site pages them (20 a page), with its sort (featured, most recent, popularity, price low to high, best match) and one of its filters (a category, store, brand, offer type or facet such as Refurbished, by the id from refinements). Each item: deal id, title, store, price line as written, price and price before as numbers when the card shows them, shipping note, badges, verified time, image and dealnews link. Also returns the number of offers, the filters of this search with their counts, and next_cursor. A query with no match returns items empty.
 
 ### How do I automatically search dealnews deals on dealnews.com?
 

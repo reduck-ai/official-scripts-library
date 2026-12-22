@@ -4,7 +4,7 @@ Automatically list Belk deals on belk.com. List the products Belk (belk.com, US)
 
 - Site: belk.com
 - Address: `reduck/belk.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

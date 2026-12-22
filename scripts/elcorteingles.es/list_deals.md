@@ -1,10 +1,10 @@
 # List El Corte Inglés deals
 
-Automatically list El Corte Inglés deals on elcorteingles.es. List the products of an El Corte Inglés Spain (elcorteingles.es) offers page, one page of about 12 at a time: each product's id for Get El Corte Inglés product, name, link, brand, picture, price and struck-through price in euros, discount and seller. The offers pages are the ones the site's menu links to today (for example its seasonal electronics offers, sports discounts, the offers of the month), returned in tabs with their id and title; pass an id as tab to read that page, or omit it for the first one. Optional: page, sort order, and filters taken from facets. A product of an offers page that shows no struck-through price has list_price null. The offers pages change with the site's campaigns: when the menu links to none, deals and tabs are empty. Texts are in Spanish. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically list El Corte Inglés deals on elcorteingles.es. List the products of an El Corte Inglés Spain (elcorteingles.es) offers page, one page of about 12 at a time: each product's id for Get El Corte Inglés product, name, link, brand, picture, price and struck-through price in euros, discount and seller. The offers pages are the ones the site's menu links to today (for example its seasonal electronics offers, sports discounts, the offers of the month), returned in tabs with their id and title; pass an id as tab to read that page, or omit it for the first one. Optional: page, sort order, and filters taken from facets. A product of an offers page that shows no struck-through price has list_price null. The offers pages change with the site's campaigns: when the menu links to none, deals and tabs are empty. Texts are in Spanish.
 
 - Site: elcorteingles.es
 - Address: `reduck/elcorteingles.es/list_deals`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/elcorteingles.es/list_deals
 
 ### What does "List El Corte Inglés deals" do?
 
-List the products of an El Corte Inglés Spain (elcorteingles.es) offers page, one page of about 12 at a time: each product's id for Get El Corte Inglés product, name, link, brand, picture, price and struck-through price in euros, discount and seller. The offers pages are the ones the site's menu links to today (for example its seasonal electronics offers, sports discounts, the offers of the month), returned in tabs with their id and title; pass an id as tab to read that page, or omit it for the first one. Optional: page, sort order, and filters taken from facets. A product of an offers page that shows no struck-through price has list_price null. The offers pages change with the site's campaigns: when the menu links to none, deals and tabs are empty. Texts are in Spanish. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+List the products of an El Corte Inglés Spain (elcorteingles.es) offers page, one page of about 12 at a time: each product's id for Get El Corte Inglés product, name, link, brand, picture, price and struck-through price in euros, discount and seller. The offers pages are the ones the site's menu links to today (for example its seasonal electronics offers, sports discounts, the offers of the month), returned in tabs with their id and title; pass an id as tab to read that page, or omit it for the first one. Optional: page, sort order, and filters taken from facets. A product of an offers page that shows no struck-through price has list_price null. The offers pages change with the site's campaigns: when the menu links to none, deals and tabs are empty. Texts are in Spanish.
 
 ### How do I automatically list El Corte Inglés deals on elcorteingles.es?
 

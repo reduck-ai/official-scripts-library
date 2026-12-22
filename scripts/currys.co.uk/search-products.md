@@ -4,7 +4,7 @@ Automatically search Currys products on currys.co.uk. Search Currys in the UK an
 
 - Site: currys.co.uk
 - Address: `reduck/currys.co.uk/search-products`
-- Updated: 2026-12-19 (v7)
+- Updated: 2026-12-21 (v8)
 - Author: Reduck AI (reduck)
 
 ## About

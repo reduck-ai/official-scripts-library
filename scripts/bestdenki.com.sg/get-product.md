@@ -4,7 +4,7 @@ Automatically get Best Denki Singapore product on bestdenki.com.sg. Read one pro
 
 - Site: bestdenki.com.sg
 - Address: `reduck/bestdenki.com.sg/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestdenki.com.sg/get-product
 - `rating` (number | null, required): Null: the site shows no ratings.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): Null: the product page shows no delivery line.
+- `ships_to` (null, required): Null: the page names no delivery place; Best Denki delivers within Singapore only and has no place picker.
 - `condition` (string | null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required): Null: the site shows no reviews.
@@ -64,7 +65,7 @@ Required: url.
 
 ### What does it return?
 
-It returns sku, url, name, price, stock, images, labels, rating, currency, delivery, overview, condition, full_name, brand_line, list_price, price_text, product_id, availability, review_count, shipping_price, specifications, list_price_text.
+It returns sku, url, name, price, stock, images, labels, rating, currency, delivery, overview, ships_to, condition, full_name, brand_line, list_price, price_text, product_id, availability, review_count, shipping_price, specifications, list_price_text.
 
 ### Do I need to be logged in to bestdenki.com.sg?
 

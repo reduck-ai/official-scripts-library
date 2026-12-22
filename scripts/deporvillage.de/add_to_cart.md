@@ -1,10 +1,10 @@
 # Add deporvillage.de product to cart
 
-Automatically add deporvillage.de product to cart on deporvillage.de. Put one deporvillage.de product in the guest cart, by its page URL, with its size and a quantity. Returns the cart line after the add (SKU, size, quantity, prices, delivery date) and the cart's item count and totals. Run it on a managed browser with a proxy in Germany (browser: "cloud", country: "DE"): a device keeps one guest cart across runs.
+Automatically add deporvillage.de product to cart on deporvillage.de. Put one deporvillage.de product in the guest cart, by its page URL, with its size and a quantity. Returns the cart line after the add (SKU, size, quantity, prices, delivery date) and the cart's item count and totals. A browser keeps its guest cart across runs: the cart can already hold items.
 
 - Site: deporvillage.de
 - Address: `reduck/deporvillage.de/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/deporvillage.de/add_to_cart
 
 ### What does "Add deporvillage.de product to cart" do?
 
-Put one deporvillage.de product in the guest cart, by its page URL, with its size and a quantity. Returns the cart line after the add (SKU, size, quantity, prices, delivery date) and the cart's item count and totals. Run it on a managed browser with a proxy in Germany (browser: "cloud", country: "DE"): a device keeps one guest cart across runs.
+Put one deporvillage.de product in the guest cart, by its page URL, with its size and a quantity. Returns the cart line after the add (SKU, size, quantity, prices, delivery date) and the cart's item count and totals. A browser keeps its guest cart across runs: the cart can already hold items.
 
 ### How do I automatically add deporvillage.de product to cart on deporvillage.de?
 

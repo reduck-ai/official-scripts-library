@@ -4,7 +4,7 @@ Automatically get AJ Madison product on ajmadison.com. Read one product of ajmad
 
 - Site: ajmadison.com
 - Address: `reduck/ajmadison.com/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-21 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/ajmadison.com/get-product
 
 - `sku` (string, optional): The model number, e.g. SHP78CM5N. Used when url is not given.
 - `url` (string, optional): The product page URL, e.g. https://www.ajmadison.com/cgi-bin/ajmadison/SHP78CM5N.html
+- `zipCode` (string, optional): A US ZIP code to deliver to, e.g. 10001: the delivery line is then the one the page shows for that place. Without it, the page shows the place it guesses from the browser's address, or none.
 
 ## Output
 
@@ -30,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/ajmadison.com/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery estimate, e.g. "Get it as soon as Mon, December 28th".
+- `ships_to` (string | null, required): The place the page names for its delivery line, e.g. "Shipping to New York, NY". Null when the page names no place.
 - `condition` (string | null, required)
 - `availability` (string | null, required): The stock badge, e.g. "In stock", else the delivery estimate.
 - `review_count` (integer | null, required)
@@ -58,11 +60,11 @@ You do not need one. "Get AJ Madison product" drives the real ajmadison.com page
 
 ### What information do I need to provide?
 
-Optional: sku, url.
+Optional: sku, url, zipCode.
 
 ### What does it return?
 
-It returns sku, upc, url, name, brand, color, price, images, rating, currency, delivery, variants, condition, list_price, description, availability, review_count, shipping_price, delivery_banner.
+It returns sku, upc, url, name, brand, color, price, images, rating, currency, delivery, ships_to, variants, condition, list_price, description, availability, review_count, shipping_price, delivery_banner.
 
 ### Do I need to be logged in to ajmadison.com?
 

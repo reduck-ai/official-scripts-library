@@ -4,7 +4,7 @@ Automatically list Cultura deals on cultura.com. List the products of one sectio
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/list_deals`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-21 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

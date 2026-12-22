@@ -4,7 +4,7 @@ Automatically search Croma products on croma.com. Search Croma (India) by keywor
 
 - Site: croma.com
 - Address: `reduck/croma.com/search-products`
-- Updated: 2026-12-18 (v6)
+- Updated: 2026-12-21 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/croma.com/search-products
 
 - `page` (integer, required): Result page, 1 for the first.
 - `query` (string, required): Keywords, e.g. earbuds.
+- `zipCode` (string, optional): The shopper's pincode in India (6 digits, e.g. 110001), as Croma's location picker takes it. Omit for Croma's default.
 
 ## Output
 
@@ -48,7 +49,7 @@ You do not need one. "Search Croma products" drives the real croma.com pages in 
 
 ### What information do I need to provide?
 
-Required: query, page.
+Required: query, page. Optional: zipCode.
 
 ### What does it return?
 

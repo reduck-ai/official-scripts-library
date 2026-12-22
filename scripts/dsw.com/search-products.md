@@ -1,10 +1,10 @@
 # Search DSW products
 
-Automatically search DSW products on dsw.com. Search DSW (dsw.com, US) by free text and return the first page of results (up to 60, sponsored products included, in page order): each product's id, URL, name as the card writes it, brand, price and the top of a price range, struck or original price when shown, the card's price text and promotion line, picture, colors, average rating and review count, and whether it is sponsored. Prices are in US dollars. Returns the total count of results and the page count; later pages are not read yet. A search with no match returns an empty list. When DSW refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search DSW products on dsw.com. Search DSW (dsw.com, US) by free text and return the first page of results (up to 60, sponsored products included, in page order): each product's id, URL, name as the card writes it, brand, price and the top of a price range, struck or original price when shown, the card's price text and promotion line, picture, colors, average rating and review count, and whether it is sponsored. Prices are in US dollars. Returns the total count of results and the page count; later pages are not read yet. A search with no match returns an empty list.
 
 - Site: dsw.com
 - Address: `reduck/dsw.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/dsw.com/search-products
 
 ### What does "Search DSW products" do?
 
-Search DSW (dsw.com, US) by free text and return the first page of results (up to 60, sponsored products included, in page order): each product's id, URL, name as the card writes it, brand, price and the top of a price range, struck or original price when shown, the card's price text and promotion line, picture, colors, average rating and review count, and whether it is sponsored. Prices are in US dollars. Returns the total count of results and the page count; later pages are not read yet. A search with no match returns an empty list. When DSW refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search DSW (dsw.com, US) by free text and return the first page of results (up to 60, sponsored products included, in page order): each product's id, URL, name as the card writes it, brand, price and the top of a price range, struck or original price when shown, the card's price text and promotion line, picture, colors, average rating and review count, and whether it is sponsored. Prices are in US dollars. Returns the total count of results and the page count; later pages are not read yet. A search with no match returns an empty list.
 
 ### How do I automatically search DSW products on dsw.com?
 

@@ -4,7 +4,7 @@ Automatically search AJ Madison products on ajmadison.com. Search ajmadison.com 
 
 - Site: ajmadison.com
 - Address: `reduck/ajmadison.com/search-products`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-21 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

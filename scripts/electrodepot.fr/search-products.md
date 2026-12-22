@@ -4,7 +4,7 @@ Automatically search Electro Dépôt products on electrodepot.fr. Search Electro
 
 - Site: electrodepot.fr
 - Address: `reduck/electrodepot.fr/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -31,13 +31,14 @@ npx @reduck-ai/cli@latest run --script reduck/electrodepot.fr/search-products
 - `items` (array, required)
 - `query` (string, required)
 - `category` (string | null, required): Name of the category page the site showed when the text matches a category; null on a plain search results page.
+- `currency` (string, required): The currency of every price, EUR.
 - `has_next_page` (boolean, required)
 
 ## FAQ
 
 ### What does "Search Electro Dépôt products" do?
 
-Search the Electro Dépôt French store (electrodepot.fr) by free text and return one page of results as the site shows them, in its own order. For each product: product id, reference, name, link, price and former price in euros (taxes included), eco-participation, brand, condition, rating, review count, tag, key features, categories, image and a last items flag. When the text matches one of its categories, the site shows that category page instead: the result then gives the category name and the page link. Stop paging when has_next_page is false; a page past the last one returns an empty list. A search with no match returns an empty list. Prices are those the site shows to a new guest. Pass a product id to Get Electro Dépôt product.
+Search the Electro Dépôt French store (electrodepot.fr) by free text and return one page of results as the site shows them, in its own order. For each product: product id, reference, name, link, price and struck-through former price in euros (taxes included) with its reduction label, eco-participation, brand, condition, rating, review count, the availability and home delivery lines of the card in the site's words, tag, key features, categories, image and a last items flag. The store in the availability line is the one the site picks from where the browser connects. When the text matches one of its categories, the site shows that category page instead: the result then gives the category name and the page link. Stop paging when has_next_page is false; a page past the last one returns an empty list. A search with no match returns an empty list. Pass a product id to Get Electro Dépôt product.
 
 ### How do I automatically search Electro Dépôt products on electrodepot.fr?
 
@@ -53,7 +54,7 @@ Required: query. Optional: page.
 
 ### What does it return?
 
-It returns url, page, items, query, category, has_next_page.
+It returns url, page, items, query, category, currency, has_next_page.
 
 ### Do I need to be logged in to electrodepot.fr?
 

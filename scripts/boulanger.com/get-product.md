@@ -4,7 +4,7 @@ Automatically get Boulanger product on boulanger.com. Get the details of one Bou
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/get-product`
-- Updated: 2026-12-19 (v12)
+- Updated: 2026-12-21 (v13)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 ## Input
 
 - `id` (string, required): Boulanger product reference as Search Boulanger products returns it, for example 1204873, or the link of its page, for example https://www.boulanger.com/ref/1204873.
+- `zipCode` (string, optional): A French postcode, for example 13001: the delivery and store lines are those for this place, as Boulanger's delivery picker sets it. Omit for Boulanger's default.
 
 ## Output
 
@@ -38,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 - `currency` (string, optional): The currency of price, as a code: EUR.
 - `delivery` (string | null, optional): The home delivery line, in French as the page writes it, with its cost when the page marks it as free: Livraison à domicile OFFERTE : Dès samedi 19 décembre, or Livraison à domicile : Indisponible. Null when the page shows none. Store pickup is in delivery_options.
 - `offer_id` (string | null, optional): The offer the page shows, the input of Add to cart. Null only for a product with no offer.
+- `ships_to` (string | null, optional): The place the page names for its delivery, as its delivery picker writes it (Marseille 13001), when zipCode set one. Null when the page names none: its lines are then Boulanger's default for France.
 - `condition` (string | null, optional): The condition the page shows for the offer, in French, for example Reconditionné. Null for a new product, which shows none.
 - `image_url` (string | null, optional)
 - `attributes` (array, optional): Technical characteristics, in page order, with the rows the page adds about its services.
@@ -68,11 +70,11 @@ You do not need one. "Get Boulanger product" drives the real boulanger.com pages
 
 ### What information do I need to provide?
 
-Required: id.
+Required: id. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, grade, price, images, rating, seller, currency, delivery, offer_id, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, shipping_price, delivery_options, product_condition, schema_availability.
+It returns id, ean, url, name, brand, grade, price, images, rating, seller, currency, delivery, offer_id, ships_to, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, shipping_price, delivery_options, product_condition, schema_availability.
 
 ### Do I need to be logged in to boulanger.com?
 

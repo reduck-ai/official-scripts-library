@@ -1,10 +1,10 @@
 # List DSW deals
 
-Automatically list DSW deals on dsw.com. List the products of DSW's Clearance page (dsw.com, US), the first 60 in page order: each product's id, URL, name, brand, clearance price and the top of its price range, original price when the card shows it, the card's price text and promotion line, picture, colors, rating and review count. Returns the total count and the deals pages found in the site's menu as tabs; pass a tab's id to read it. Prices are in US dollars. When DSW refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list DSW deals on dsw.com. List the products of DSW's Clearance page (dsw.com, US), the first 60 in page order: each product's id, URL, name, brand, clearance price and the top of its price range, original price when the card shows it, the card's price text and promotion line, picture, colors, rating and review count. Returns the total count and the deals pages found in the site's menu as tabs; pass a tab's id to read it. Prices are in US dollars.
 
 - Site: dsw.com
 - Address: `reduck/dsw.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/dsw.com/list_deals
 
 ### What does "List DSW deals" do?
 
-List the products of DSW's Clearance page (dsw.com, US), the first 60 in page order: each product's id, URL, name, brand, clearance price and the top of its price range, original price when the card shows it, the card's price text and promotion line, picture, colors, rating and review count. Returns the total count and the deals pages found in the site's menu as tabs; pass a tab's id to read it. Prices are in US dollars. When DSW refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products of DSW's Clearance page (dsw.com, US), the first 60 in page order: each product's id, URL, name, brand, clearance price and the top of its price range, original price when the card shows it, the card's price text and promotion line, picture, colors, rating and review count. Returns the total count and the deals pages found in the site's menu as tabs; pass a tab's id to read it. Prices are in US dollars.
 
 ### How do I automatically list DSW deals on dsw.com?
 

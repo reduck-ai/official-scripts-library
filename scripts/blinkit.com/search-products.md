@@ -1,10 +1,10 @@
 # Search blinkit products
 
-Automatically search blinkit products on blinkit.com. Search blinkit.com (India) for products and get the first page of results as blinkit shows them: each product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture, stock, and its other pack sizes. Prices and stock are those of the store that serves the browser's area. Returns the total count blinkit gives for the search. An empty list means blinkit found nothing. When blinkit refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search blinkit products on blinkit.com. Search blinkit.com (India) for products and get the first page of results as blinkit shows them: each product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture, stock, and its other pack sizes. Prices and stock are those of the store that serves the browser's area. Returns the total count blinkit gives for the search. An empty list means blinkit found nothing.
 
 - Site: blinkit.com
 - Address: `reduck/blinkit.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/blinkit.com/search-products
 ## Input
 
 - `query` (string, required): What to search for, as typed in blinkit's search box.
+- `zipCode` (string, optional): An Indian pincode (6 digits, such as 560001) to deliver to: prices and stock are then those of the store that serves it. Omit for blinkit's default area.
 
 ## Output
 
@@ -31,7 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/blinkit.com/search-products
 
 ### What does "Search blinkit products" do?
 
-Search blinkit.com (India) for products and get the first page of results as blinkit shows them: each product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture, stock, and its other pack sizes. Prices and stock are those of the store that serves the browser's area. Returns the total count blinkit gives for the search. An empty list means blinkit found nothing. When blinkit refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search blinkit.com (India) for products and get the first page of results as blinkit shows them: each product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture, stock, and its other pack sizes. Prices and stock are those of the store that serves the browser's area. Returns the total count blinkit gives for the search. An empty list means blinkit found nothing.
 
 ### How do I automatically search blinkit products on blinkit.com?
 
@@ -43,7 +44,7 @@ You do not need one. "Search blinkit products" drives the real blinkit.com pages
 
 ### What information do I need to provide?
 
-Required: query.
+Required: query. Optional: zipCode.
 
 ### What does it return?
 

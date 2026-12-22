@@ -1,10 +1,10 @@
 # List eBay.it deals
 
-Automatically list eBay.it deals on ebay.it. List the deals of ebay.it (eBay Imperdibili), 24 at a time: the trending deals (the default), the deals of one category (for example elettronica/smartphone), a top category such as elettronica (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge (for example Ricondizionato) and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know fails with an error that lists the tabs online. Texts are in Italian. Run it on a cloud browser with country IT, or on a paired device.
+Automatically list eBay.it deals on ebay.it. List the deals of ebay.it (eBay Imperdibili), 24 at a time: the trending deals (the default), the deals of one category (for example elettronica/smartphone), a top category such as elettronica (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge (for example Ricondizionato) and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know fails with an error that lists the tabs online. Texts are in Italian.
 
 - Site: ebay.it
 - Address: `reduck/ebay.it/list_deals`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/ebay.it/list_deals
 
 ### What does "List eBay.it deals" do?
 
-List the deals of ebay.it (eBay Imperdibili), 24 at a time: the trending deals (the default), the deals of one category (for example elettronica/smartphone), a top category such as elettronica (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge (for example Ricondizionato) and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know fails with an error that lists the tabs online. Texts are in Italian. Run it on a cloud browser with country IT, or on a paired device.
+List the deals of ebay.it (eBay Imperdibili), 24 at a time: the trending deals (the default), the deals of one category (for example elettronica/smartphone), a top category such as elettronica (its deals as drawn, with no next page), or a featured collection (featured/<name>). The ids of these places are in tabs, read from the deals menu of the site. Each deal gives its item id (the input of get-product), link, title, price in euros and the price text as shown (a range when the listing has variants), the struck-through previous price and the discount label as eBay writes them, the delivery line, the stock note, the badge (for example Ricondizionato) and picture, plus how many deals the list holds. Pass next_cursor back as cursor for the next 24; it is null after the last page. A tab that eBay does not know fails with an error that lists the tabs online. Texts are in Italian.
 
 ### How do I automatically list eBay.it deals on ebay.it?
 

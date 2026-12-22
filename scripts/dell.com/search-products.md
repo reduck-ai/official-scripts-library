@@ -4,7 +4,7 @@ Automatically search Dell products on dell.com. Search the Dell US store and get
 
 - Site: dell.com
 - Address: `reduck/dell.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-21 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/dell.com/search-products
 
 - `query` (string, required): Words to search for, e.g. "xps 13".
 - `page` (integer, optional): Results page, 1 for the first.
+- `zipCode` (string, optional): A US ZIP code the delivery lines are for, e.g. "10001". Without it, the store picks one from the visitor's address.
 
 ## Output
 
@@ -50,7 +51,7 @@ You do not need one. "Search Dell products" drives the real dell.com pages in a 
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

@@ -4,7 +4,7 @@ Automatically list Allegro deals on allegro.pl. List the offers of Allegro's dea
 
 - Site: allegro.pl
 - Address: `reduck/allegro.pl/list_deals`
-- Updated: 2026-12-19 (v5)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it

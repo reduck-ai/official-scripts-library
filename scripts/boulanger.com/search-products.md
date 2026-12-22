@@ -4,7 +4,7 @@ Automatically search Boulanger products on boulanger.com. Search Boulanger.com a
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/search-products`
-- Updated: 2026-12-19 (v17)
+- Updated: 2026-12-21 (v18)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/search-products
 - `page` (integer, optional): Result page, up to 40 results a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: relevance (the default), price_asc (lowest price first), price_desc (highest price first), rating (best rating first).
 - `filters` (array, optional): Filter ids from the filters of an earlier result for the same query, for example brand~jbl or brand~sony. Values of one filter are alternatives; different filters all apply.
+- `zipCode` (string, optional): A French postcode, for example 13001: each card's delivery and store lines are those for this place, as Boulanger's delivery picker sets it. Omit for Boulanger's default.
 - `price_max` (number, optional): Highest price in euros.
 - `price_min` (number, optional): Lowest price in euros.
 
@@ -56,7 +57,7 @@ You do not need one. "Search Boulanger products" drives the real boulanger.com p
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters, price_max, price_min.
+Required: query. Optional: page, sort, filters, zipCode, price_max, price_min.
 
 ### What does it return?
 

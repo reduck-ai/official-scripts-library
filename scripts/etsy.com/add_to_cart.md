@@ -4,7 +4,7 @@ Automatically add Etsy listing to cart on etsy.com. Add an Etsy listing to your 
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/add_to_cart`
-- Updated: 2026-11-30 (v1)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

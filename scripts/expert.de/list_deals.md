@@ -4,7 +4,7 @@ Automatically list expert.de deals on expert.de. Lists the reduced products of o
 
 - Site: expert.de
 - Address: `reduck/expert.de/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

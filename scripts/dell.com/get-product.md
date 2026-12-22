@@ -4,7 +4,7 @@ Automatically get a Dell product on dell.com. Get one product of the Dell US sto
 
 - Site: dell.com
 - Address: `reduck/dell.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,27 +22,33 @@ npx @reduck-ai/cli@latest run --script reduck/dell.com/get-product
 ## Input
 
 - `product` (string, required): Product id (e.g. "se2426h" or "dx13260_so_42") or the link of a Dell US product page.
+- `zipCode` (string, optional): A US ZIP code the delivery line is for, e.g. "10001". Without it, the store picks one from the visitor's address.
 
 ## Output
 
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string | null, required)
+- `price` (number | null, required): Dell price in USD.
+- `images` (array, required)
+- `rating` (number | null, required)
+- `currency` (string, required)
+- `delivery` (string | null, required): The product's delivery line, e.g. Get it free by Thursday, Dec 24.
+- `ships_to` (string | null, required): The ZIP code the store names for the delivery line.
+- `condition` (string | null, required): Null: the store sells new items and states no condition.
+- `availability` (string | null, required): The product's stock line, else its delivery line, in the store's words.
+- `review_count` (integer | null, required)
+- `shipping_price` (number | null, required): 0 when the delivery line says free.
 - `mpn` (string | null, optional)
 - `sku` (string | null, optional)
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
 - `model` (string | null, optional)
-- `price` (number | null, optional): Dell price in USD.
-- `images` (array, optional)
-- `rating` (number | null, optional)
 - `seller` (string | null, optional)
-- `currency` (string, optional)
 - `variants` (array, optional): Other configurations or colors of the same model, each with its own product id.
 - `list_price` (number | null, optional): Price before discount (estimated value) in USD.
 - `description` (string | null, optional)
-- `availability` (string | null, optional): Stock status as the page gives it, e.g. instock, or available / unavailable from its Add to Cart button.
-- `review_count` (integer | null, optional)
+- `stock_status` (string | null, optional): The stock status of the page's data, e.g. instock, or available / unavailable from its Add to Cart button.
 
 ## FAQ
 
@@ -60,11 +66,11 @@ You do not need one. "Get a Dell product" drives the real dell.com pages in a br
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, mpn, sku, url, gtin, name, brand, model, price, images, rating, seller, currency, variants, list_price, description, availability, review_count.
+It returns id, mpn, sku, url, gtin, name, brand, model, price, images, rating, seller, currency, delivery, ships_to, variants, condition, list_price, description, availability, review_count, stock_status, shipping_price.
 
 ### Do I need to be logged in to dell.com?
 

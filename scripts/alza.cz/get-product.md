@@ -4,7 +4,7 @@ Automatically get Alza.cz product on alza.cz. Get the name, brand, price in Czec
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/get-product`
-- Updated: 2026-12-19 (v9)
+- Updated: 2026-12-21 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/alza.cz/get-product
 ## Input
 
 - `url` (string, required): Link of an Alza.cz product page, as Search Alza.cz products gives it, for example https://www.alza.cz/gp-nabijecka-baterii-recyko-b423-4-aa-recyko-2100-mah-d13308667.htm.
+- `zipCode` (string, optional): A Czech postcode (PSČ), for example 602 00, to read the delivery date to that place as the page's delivery picker shows it. Omit it: the page then shows no delivery date.
 
 ## Output
 
@@ -33,13 +34,14 @@ npx @reduck-ai/cli@latest run --script reduck/alza.cz/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
-- `delivery` (string | null, required): Null: the page shows no delivery line to an address until the shopper gives one, only pickup promotions.
+- `delivery` (string | null, required): The line of delivery to the address of zipCode, in the page's words, for example Středa 23.12. u Vás (PSČ 602 00, Brno, Zábrdovice). Null without a zipCode: the page then shows no delivery date.
+- `ships_to` (string | null, required): The place the delivery line names, for example PSČ 602 00, Brno, Zábrdovice. Null without a zipCode: the page names no place.
 - `condition` (string | null, required): The selected condition option of the page, for example Nový or Použitý. Null when the page offers none.
 - `productId` (string, required)
 - `description` (string | null, required)
 - `availability` (string | null, required): The page's stock line, in its words, for example Skladem > 5 ks. Null when the site gave none.
 - `review_count` (integer | null, required): The number of ratings shown beside the stars.
-- `shipping_price` (number | null, required): Null: the page shows no price of delivery to an address until the shopper gives one.
+- `shipping_price` (number | null, required): Null: the page shows no price of delivery, only its date.
 - `stock_status` (string | null, optional): The stock status the page declares in its data, for example InStock.
 
 ## FAQ
@@ -58,11 +60,11 @@ You do not need one. "Get Alza.cz product" drives the real alza.cz pages in a br
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, code, name, brand, price, images, rating, currency, delivery, condition, productId, description, availability, review_count, stock_status, shipping_price.
+It returns url, code, name, brand, price, images, rating, currency, delivery, ships_to, condition, productId, description, availability, review_count, stock_status, shipping_price.
 
 ### Do I need to be logged in to alza.cz?
 

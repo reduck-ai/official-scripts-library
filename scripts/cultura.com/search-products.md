@@ -4,7 +4,7 @@ Automatically search Cultura products on cultura.com. Search the Cultura store b
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/search-products`
-- Updated: 2026-12-19 (v8)
+- Updated: 2026-12-21 (v9)
 - Author: Reduck AI (reduck)
 
 ## About

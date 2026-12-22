@@ -4,7 +4,7 @@ Automatically search Castorama products on castorama.fr. Search Castorama by key
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/search-products`
-- Updated: 2026-12-18 (v7)
+- Updated: 2026-12-21 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/castorama.fr/search-products
 - `page` (integer, optional): Result page, starting at 1. Stop when has_next_page is false.
 - `sort` (string | null, optional): A sort value from the sorts of a previous result, for example product.price for ascending price. Leave empty for the site's relevance order.
 - `filters` (array, optional): Filters to apply, each one exactly as the param of a filter value of a previous result (for example Vendu+par=Castorama). Several filters combine.
+- `zipCode` (string, optional): A French postcode to deliver to, for example 13001, as the site's delivery postcode box takes it. Leave it out for the place the site picks for this browser; ships_to names it.
 
 ## Output
 
@@ -54,7 +55,7 @@ You do not need one. "Search Castorama products" drives the real castorama.fr pa
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters.
+Required: query. Optional: page, sort, filters, zipCode.
 
 ### What does it return?
 

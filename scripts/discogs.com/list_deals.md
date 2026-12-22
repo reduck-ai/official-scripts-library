@@ -1,10 +1,10 @@
 # List Discogs marketplace Good Deals
 
-Automatically list Discogs marketplace Good Deals on discogs.com. List the items of the Discogs marketplace that Discogs marks as Good Deals (its Good Deals filter), newest listings first, optionally kept to a search text or one format such as Vinyl or CD. Returns one page of 25: id, URL, release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating, where it ships from, format, labels, release, notes and pictures, with the total count and the deals places found (tabs). Discogs shows no price before a discount on these cards, so list_price is null. Pass next_cursor back as cursor for the next page. Run it from the United States: Discogs leaves its pages empty for some browsers. When Discogs refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Discogs marketplace Good Deals on discogs.com. List the items of the Discogs marketplace that Discogs marks as Good Deals (its Good Deals filter), newest listings first, optionally kept to a search text or one format such as Vinyl or CD. Returns one page of 25: id, URL, release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating, where it ships from, format, labels, release, notes and pictures, with the total count and the deals places found (tabs). Discogs shows no price before a discount on these cards, so list_price is null. Pass next_cursor back as cursor for the next page.
 
 - Site: discogs.com
 - Address: `reduck/discogs.com/list_deals`
-- Updated: 2026-12-17 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/discogs.com/list_deals
 
 ### What does "List Discogs marketplace Good Deals" do?
 
-List the items of the Discogs marketplace that Discogs marks as Good Deals (its Good Deals filter), newest listings first, optionally kept to a search text or one format such as Vinyl or CD. Returns one page of 25: id, URL, release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating, where it ships from, format, labels, release, notes and pictures, with the total count and the deals places found (tabs). Discogs shows no price before a discount on these cards, so list_price is null. Pass next_cursor back as cursor for the next page. Run it from the United States: Discogs leaves its pages empty for some browsers. When Discogs refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the items of the Discogs marketplace that Discogs marks as Good Deals (its Good Deals filter), newest listings first, optionally kept to a search text or one format such as Vinyl or CD. Returns one page of 25: id, URL, release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating, where it ships from, format, labels, release, notes and pictures, with the total count and the deals places found (tabs). Discogs shows no price before a discount on these cards, so list_price is null. Pass next_cursor back as cursor for the next page.
 
 ### How do I automatically list Discogs marketplace Good Deals on discogs.com?
 

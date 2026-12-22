@@ -4,7 +4,7 @@ Automatically get Coppel product on coppel.com. Read one product of coppel.com (
 
 - Site: coppel.com
 - Address: `reduck/coppel.com/get-product`
-- Updated: 2026-12-19 (v4)
+- Updated: 2026-12-21 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/coppel.com/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery block in the page's words, e.g. "Envío gratis* · *Dependerá del domicilio de entrega · Recíbelo entre 2 y 7 días hábiles".
+- `ships_to` (string | null, required): The delivery city the page's header names. Null when none is picked (the header asks "Elige tu ciudad de entrega").
 - `condition` (string | null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
@@ -65,7 +66,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, sku, url, name, brand, price, specs, badges, images, rating, seller, currency, delivery, condition, breadcrumb, list_price, description, installment, availability, review_count, store_pickup, ships_to_home, shipping_price.
+It returns id, sku, url, name, brand, price, specs, badges, images, rating, seller, currency, delivery, ships_to, condition, breadcrumb, list_price, description, installment, availability, review_count, store_pickup, ships_to_home, shipping_price.
 
 ### Do I need to be logged in to coppel.com?
 

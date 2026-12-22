@@ -1,10 +1,10 @@
 # Search El Corte Inglés products
 
-Automatically search El Corte Inglés products on elcorteingles.es. Search El Corte Inglés Spain (elcorteingles.es) by free-text query, with the site's sort orders, a price range and the filters of its filter panel (brand, colour, discount, fast delivery, rating, product type, category). Returns one page of results: product id, name, link, brand, barcode number, picture, price and struck-through price in euros (currency EUR), discount, the site's status code, seller (El Corte Inglés or a marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. A page holds up to 12 slots; the slots the site keeps for sponsored products are not returned, so a page can return fewer than 12 products. El Corte Inglés sends some queries (a brand name) to a brand page: then redirect_url gives that page, the results are the products it lists with the same page and sort, and no filter values are returned, because that page takes no filters; filters or a price range on such a query give an error. A query with no match returns an empty list. Rating, review count, availability, condition and delivery are null: a result card shows none of them. Texts are in Spanish. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically search El Corte Inglés products on elcorteingles.es. Search El Corte Inglés Spain (elcorteingles.es) by free-text query, with the site's sort orders, a price range and the filters of its filter panel (brand, colour, discount, fast delivery, rating, product type, category). Optional zipCode: a Spanish postcode, set as the site's postcode picker does. Returns one page of results: product id, name, link, brand, barcode number, picture, price and struck-through price in euros (currency EUR), discount, the site's status code, seller (El Corte Inglés or a marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. A page holds up to 12 slots; the slots the site keeps for sponsored products are not returned, so a page can return fewer than 12 products. El Corte Inglés sends some queries (a brand name) to a brand page: then redirect_url gives that page, the results are the products it lists with the same page and sort, and no filter values are returned, because that page takes no filters; filters or a price range on such a query give an error. A query with no match returns an empty list. Rating, review count, availability, condition, delivery and ships_to are null: a result card shows none of them. Texts are in Spanish.
 
 - Site: elcorteingles.es
 - Address: `reduck/elcorteingles.es/search-products`
-- Updated: 2026-12-15 (v2)
+- Updated: 2026-12-20 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,6 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/elcorteingles.es/search-products
 - `page` (integer, optional): Result page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: relevance (the default), price_asc, price_desc, rating (best rated), bestseller, newest, availability, discount (largest first), name_asc, name_desc.
 - `filters` (array, optional): Filters from the site's filter panel, each exactly as the filter of a value in facets gives it, for example "brand::De'Longhi", "colors::Negro", "discount::0.2->0.3" or "category::electrodomesticos". Values of one field are alternatives; different fields all apply. At most one category.
+- `zipCode` (string, optional): A Spanish postcode (5 digits, e.g. 08001), set as the site's postcode picker does.
 - `price_max` (number, optional): Maximum price in euros.
 - `price_min` (number, optional): Minimum price in euros.
 
@@ -41,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/elcorteingles.es/search-products
 
 ### What does "Search El Corte Inglés products" do?
 
-Search El Corte Inglés Spain (elcorteingles.es) by free-text query, with the site's sort orders, a price range and the filters of its filter panel (brand, colour, discount, fast delivery, rating, product type, category). Returns one page of results: product id, name, link, brand, barcode number, picture, price and struck-through price in euros (currency EUR), discount, the site's status code, seller (El Corte Inglés or a marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. A page holds up to 12 slots; the slots the site keeps for sponsored products are not returned, so a page can return fewer than 12 products. El Corte Inglés sends some queries (a brand name) to a brand page: then redirect_url gives that page, the results are the products it lists with the same page and sort, and no filter values are returned, because that page takes no filters; filters or a price range on such a query give an error. A query with no match returns an empty list. Rating, review count, availability, condition and delivery are null: a result card shows none of them. Texts are in Spanish. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Search El Corte Inglés Spain (elcorteingles.es) by free-text query, with the site's sort orders, a price range and the filters of its filter panel (brand, colour, discount, fast delivery, rating, product type, category). Optional zipCode: a Spanish postcode, set as the site's postcode picker does. Returns one page of results: product id, name, link, brand, barcode number, picture, price and struck-through price in euros (currency EUR), discount, the site's status code, seller (El Corte Inglés or a marketplace seller), plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. A page holds up to 12 slots; the slots the site keeps for sponsored products are not returned, so a page can return fewer than 12 products. El Corte Inglés sends some queries (a brand name) to a brand page: then redirect_url gives that page, the results are the products it lists with the same page and sort, and no filter values are returned, because that page takes no filters; filters or a price range on such a query give an error. A query with no match returns an empty list. Rating, review count, availability, condition, delivery and ships_to are null: a result card shows none of them. Texts are in Spanish.
 
 ### How do I automatically search El Corte Inglés products on elcorteingles.es?
 
@@ -53,7 +54,7 @@ You do not need one. "Search El Corte Inglés products" drives the real elcortei
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters, price_max, price_min.
+Required: query. Optional: page, sort, filters, zipCode, price_max, price_min.
 
 ### What does it return?
 

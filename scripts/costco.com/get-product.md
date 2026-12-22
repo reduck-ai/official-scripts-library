@@ -4,7 +4,7 @@ Automatically get Costco product on costco.com. Get the details of one Costco pr
 
 - Site: costco.com
 - Address: `reduck/costco.com/get-product`
-- Updated: 2026-12-19 (v7)
+- Updated: 2026-12-21 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/costco.com/get-product
 ## Input
 
 - `product` (string, optional): The product id (the digits at the end of a costco.com/p/... link, e.g. 4000410259) or the product page link itself.
+- `zipCode` (string, optional): A US ZIP code to deliver to (e.g. 10001), set as the page's How To Get It ZIP picker does: price, stock and delivery are then for it. Without it, the ZIP code Costco gives the browser; ships_to says which.
 - `product_id` (string, optional): Older form of the same input: the product id only. Pass `product` instead.
 
 ## Output
@@ -34,8 +35,9 @@ npx @reduck-ai/cli@latest run --script reduck/costco.com/get-product
 - `images` (array, optional)
 - `rating` (number | null, optional): Average rating as the page shows it, on a scale of 5.
 - `currency` (string | null, optional)
-- `delivery` (string | null, optional): The Delivery option of How To Get It, in the page's words, e.g. "Delivery Earliest Fri, Dec 18", or the delivery statement under the selected option, e.g. "2-Day Delivery: $3.00". Null when the page offers no delivery to the default ZIP code or could not tell.
+- `delivery` (string | null, optional): The Delivery option of How To Get It, in the page's words, e.g. "Delivery Earliest Fri, Dec 18", or the delivery statement under the selected option, e.g. "2-Day Delivery: $3.00". Null when the page offers no delivery to the ZIP code or could not tell.
 - `features` (array, optional)
+- `ships_to` (string | null, optional): The ZIP code How To Get It names for its delivery and stock lines, e.g. "10001". Null when the page names none.
 - `condition` (string | null, optional): Costco shows no condition on its products: always null.
 - `breadcrumb` (array, optional)
 - `list_price` (number | null, optional): The was price the page shows beside an instant saving. Null without one.
@@ -63,11 +65,11 @@ You do not need one. "Get Costco product" drives the real costco.com pages in a 
 
 ### What information do I need to provide?
 
-Optional: product, product_id.
+Optional: product, zipCode, product_id.
 
 ### What does it return?
 
-It returns url, name, brand, price, images, rating, currency, delivery, features, condition, breadcrumb, list_price, product_id, description, item_number, availability, members_only, rating_count, review_count, shipping_price.
+It returns url, name, brand, price, images, rating, currency, delivery, features, ships_to, condition, breadcrumb, list_price, product_id, description, item_number, availability, members_only, rating_count, review_count, shipping_price.
 
 ### Do I need to be logged in to costco.com?
 

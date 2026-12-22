@@ -4,7 +4,7 @@ Automatically search Ace Hardware products on acehardware.com. Search acehardwar
 
 - Site: acehardware.com
 - Address: `reduck/acehardware.com/search-products`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-21 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,6 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/acehardware.com/search-products
 - `page` (integer, optional): Result page, 30 results a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: price asc (Price: Low to High), price desc, productName asc (A-Z), productName desc, createDate desc (most recent first), createDate asc. Omit for the site's default (Recommended).
 - `filters` (array, optional): Filters of the left column, each as the value field of filters in an earlier result, e.g. "tenant~promotional-code:sale" (Sale), "tenant~brand-name-attribute:craftsman", "price:[25 TO 50]", "tenant~rating:[4 TO *]". Values of different groups all apply.
+- `zipCode` (string, optional): A US ZIP code: the results are read for the nearest Ace store to it, as the site's store picker sets it. Omit for the store the site picks from the browser's location.
 
 ## Output
 
@@ -50,7 +51,7 @@ You do not need one. "Search Ace Hardware products" drives the real acehardware.
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters.
+Required: query. Optional: page, sort, filters, zipCode.
 
 ### What does it return?
 

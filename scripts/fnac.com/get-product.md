@@ -4,7 +4,7 @@ Automatically get Fnac product on fnac.com. Get one fnac.com product: price, lis
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/get-product`
-- Updated: 2026-12-17 (v11)
+- Updated: 2026-12-19 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -57,7 +57,7 @@ npx @reduck-ai/cli@latest run --script reduck/fnac.com/get-product
 
 ### What does "Get Fnac product" do?
 
-Read one fnac.com product from its Fnac id or product page link: name, price, list price, the first delivery line and its price (shipping_price, null when the delivery is free only under a condition), availability as the page shows it (the stock line of an offer Fnac sells, else the first delivery line), the condition the page shows for a used or refurbished offer, rating, review count, brand, every picture of its gallery, seller and the offers of other sellers. An id that does not exist fails with an error that says so. When Fnac refuses the browser, the run fails at once with the cause blocked: run it again from another browser.
+Read one fnac.com product from its Fnac id or product page link: name, price, list price, the first delivery line and its price (shipping_price, null when the delivery is free only under a condition), availability as the page shows it (the stock line of an offer Fnac sells, else the first delivery line), the condition the page shows for a used or refurbished offer, rating, review count, brand, every picture of its gallery, seller and the offers of other sellers. An id that does not exist fails with an error that says so.
 
 ### How do I automatically get Fnac product on fnac.com?
 

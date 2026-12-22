@@ -4,7 +4,7 @@ Automatically search Alibaba.com products on alibaba.com. Search Alibaba.com pro
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/search-products`
-- Updated: 2026-12-19 (v7)
+- Updated: 2026-12-21 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,8 @@ npx @reduck-ai/cli@latest run --script reduck/alibaba.com/search-products
 
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page, about 60 products a page. has_next_page says when to stop.
+- `country` (string, optional): The country to deliver to, as a two-letter code (CA, US, NL), as the site's Deliver to picker sets it: prices then come in the currency Alibaba.com uses for that country. Without it, the country Alibaba.com picks for this browser.
+- `zipCode` (string, optional): A postcode of the delivery country (country, or the country Alibaba.com picks for this browser), as the site's Deliver to picker takes it, for example 10001 or M5V 3L9.
 - `price_max` (number, optional): Highest price, in the display currency of the result.
 - `price_min` (number, optional): Lowest price, in the display currency of the result.
 - `category_id` (string, optional): Only this category, by the id the categoryList filter of a result gives.
@@ -63,7 +65,7 @@ You do not need one. "Search Alibaba.com products" drives the real alibaba.com p
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, price_max, price_min, category_id, refinements, instant_order, trade_assurance, max_minimum_order, verified_supplier, supplier_countries, min_supplier_rating.
+Required: query. Optional: page, country, zipCode, price_max, price_min, category_id, refinements, instant_order, trade_assurance, max_minimum_order, verified_supplier, supplier_countries, min_supplier_rating.
 
 ### What does it return?
 

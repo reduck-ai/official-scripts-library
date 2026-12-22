@@ -4,7 +4,7 @@ Automatically get Datart product on datart.cz. Read one product of datart.cz (Cz
 
 - Site: datart.cz
 - Address: `reduck/datart.cz/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,7 +28,8 @@ npx @reduck-ai/cli@latest run --script reduck/datart.cz/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
-- `condition` (string | null, required)
+- `ships_to` (string | null, required): Null: Datart names no place for its delivery line, which is one promise for Czechia.
+- `condition` (string | null, required): The condition flag of a second-hand (bazar) item, as the page writes it ("Zánovní", "Rozbaleno"). Null for a new item.
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): Null: the price of delivery shows only in the delivery options dialog.
@@ -39,12 +40,12 @@ npx @reduck-ai/cli@latest run --script reduck/datart.cz/get-product
 - `flags` (array, optional)
 - `category` (string | null, optional)
 - `code_price` (number | null, optional)
-- `list_price` (number | null, optional)
+- `list_price` (number | null, optional): The lowest price of the last 30 days, or for a second-hand item the price of the item new.
 - `price_text` (string | null, optional)
 - `properties` (array, optional)
 - `description` (string | null, optional)
 - `discount_text` (string | null, optional)
-- `list_price_label` (string | null, optional)
+- `list_price_label` (string | null, optional): What the struck-through price is, in the site's words ("Nejnižší cena za posledních 30 dní.", or "Prodejní cena nového produktu." for a second-hand item).
 - `store_availability` (string | null, optional)
 
 ## FAQ
@@ -67,7 +68,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, sku, url, gtin, name, brand, flags, price, images, rating, category, currency, delivery, condition, code_price, list_price, price_text, properties, description, availability, review_count, discount_text, shipping_price, list_price_label, store_availability.
+It returns id, sku, url, gtin, name, brand, flags, price, images, rating, category, currency, delivery, ships_to, condition, code_price, list_price, price_text, properties, description, availability, review_count, discount_text, shipping_price, list_price_label, store_availability.
 
 ### Do I need to be logged in to datart.cz?
 

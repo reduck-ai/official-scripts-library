@@ -4,7 +4,7 @@ Automatically search adidas products on adidas.com. Search the adidas US store (
 
 - Site: adidas.com
 - Address: `reduck/adidas.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

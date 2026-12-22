@@ -4,7 +4,7 @@ Automatically search used cars on CarGurus UK on cargurus.co.uk. Searches the us
 
 - Site: cargurus.co.uk
 - Address: `reduck/cargurus.co.uk/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,10 +17,11 @@ npx @reduck-ai/cli@latest run --script reduck/cargurus.co.uk/search-products
 
 ## Input
 
-- `zip` (string, optional): UK postcode to search around, such as SW1A 1AA. Without it, CarGurus picks the place.
+- `zip` (string, optional): Same as zipCode, kept for earlier callers.
 - `page` (integer, optional): Page of 24 results, from 1.
 - `colors` (array, optional): Exterior colours: WHITE, GRAY, BLACK, BLUE, RED, SILVER, GOLD…
 - `endYear` (integer, optional): Newest model year.
+- `zipCode` (string, optional): UK postcode where the shopper is, such as M1 1AE: the search is around it. Without it, CarGurus picks the place.
 - `distance` (integer, optional): Radius in miles around the postcode: 10, 25, 50, 75, 100, 150, 200, 500, or 50000 for nationwide.
 - `maxPrice` (integer, optional): Highest price in pounds.
 - `minPrice` (integer, optional): Lowest price in pounds.
@@ -62,7 +63,7 @@ You do not need one. "Search used cars on CarGurus UK" drives the real cargurus.
 
 ### What information do I need to provide?
 
-Optional: zip, page, colors, endYear, distance, maxPrice, minPrice, sortType, fuelTypes, startYear, maxMileage, minMileage, dealRatings, sortDirection, priceDropsOnly, bodyTypeGroupIds, transmissionTypes, makeModelTrimPaths.
+Optional: zip, page, colors, endYear, zipCode, distance, maxPrice, minPrice, sortType, fuelTypes, startYear, maxMileage, minMileage, dealRatings, sortDirection, priceDropsOnly, bodyTypeGroupIds, transmissionTypes, makeModelTrimPaths.
 
 ### What does it return?
 

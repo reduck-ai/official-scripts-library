@@ -4,7 +4,7 @@ Get an Etsy shop's rating, sales, years active, location and featured items.
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/get_shop`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-19 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/etsy.com/get_shop
 - `reviewCount` (integer | null, optional)
 - `yearsOnEtsy` (string | null, optional)
 - `listingCount` (integer | null, optional)
-- `featuredListings` (array, optional)
+- `featuredListings` (array, optional): The shop's "Featured items" row, in the order the page shows it. Empty when the shop features no item.
 
 ## FAQ
 

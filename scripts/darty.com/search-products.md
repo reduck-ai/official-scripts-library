@@ -4,7 +4,7 @@ Automatically search Darty products on darty.com. Search Darty and get up to 30 
 
 - Site: darty.com
 - Address: `reduck/darty.com/search-products`
-- Updated: 2026-12-19 (v12)
+- Updated: 2026-12-21 (v13)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/search-products
 - `page` (integer, optional): Result page, 30 results a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: relevance (the default), price_asc (lowest price first), price_desc (highest price first), rating (best rating first), newest.
 - `filters` (array, optional): Filter ids from the filters of an earlier result for the same query, for example m=JBL (a brand) or c=368296 (a characteristic). Values with the same key are alternatives; different keys all apply.
+- `zipCode` (string, optional): A French postcode to deliver to (for example 13001). The cards then show their delivery lines and stock for that place. Without it, the site's default place.
 
 ## Output
 
@@ -54,7 +55,7 @@ You do not need one. "Search Darty products" drives the real darty.com pages in 
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters.
+Required: query. Optional: page, sort, filters, zipCode.
 
 ### What does it return?
 

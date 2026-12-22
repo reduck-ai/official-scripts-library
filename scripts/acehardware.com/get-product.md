@@ -4,7 +4,7 @@ Automatically get Ace Hardware product on acehardware.com. Read one product of a
 
 - Site: acehardware.com
 - Address: `reduck/acehardware.com/get-product`
-- Updated: 2026-12-19 (v5)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/acehardware.com/get-product
 
 - `id` (string, optional): Ace Hardware item number, the id of Search Ace Hardware products (for example 2020832).
 - `url` (string, optional): The product page URL on acehardware.com. Give id or url.
+- `zipCode` (string, optional): A US ZIP code: the page is read for the nearest Ace store to it, as the site's store picker sets it. Omit for the store the site picks from the browser's location.
 
 ## Output
 
@@ -30,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/acehardware.com/get-product
 - `rating` (number | null, required): Average stars out of 5; null when nobody rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The Ship or Delivery tile's lines, for example "Ship: Usually ships next day".
+- `ships_to` (string | null, required): The store the page is shown for, as the header names it (for example New York - 8th Ave): its prices, stock, pickup and delivery lines are that store's.
 - `condition` (string | null, required): Null: the page states no condition.
 - `availability` (string | null, required): The first tile the shopper can get, with its lines, for example "Ships to Store for Pickup: Get it Sat, Dec 19, FREE, 75 available".
 - `review_count` (integer | null, required)
@@ -65,11 +67,11 @@ You do not need one. "Get Ace Hardware product" drives the real acehardware.com 
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, upc, url, name, brand, price, store, badges, images, rating, saving, options, currency, delivery, features, condition, list_price, breadcrumbs, description, fulfillment, price_label, availability, review_count, shipping_price, specifications, mfr_part_number.
+It returns id, upc, url, name, brand, price, store, badges, images, rating, saving, options, currency, delivery, features, ships_to, condition, list_price, breadcrumbs, description, fulfillment, price_label, availability, review_count, shipping_price, specifications, mfr_part_number.
 
 ### Do I need to be logged in to acehardware.com?
 

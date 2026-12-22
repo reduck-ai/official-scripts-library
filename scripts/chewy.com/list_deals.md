@@ -4,7 +4,7 @@ Automatically list Chewy deals on chewy.com. List the products on Chewy's (chewy
 
 - Site: chewy.com
 - Address: `reduck/chewy.com/list_deals`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-21 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

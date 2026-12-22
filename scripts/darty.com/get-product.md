@@ -4,7 +4,7 @@ Automatically get Darty product on darty.com. Get one Darty.com product with its
 
 - Site: darty.com
 - Address: `reduck/darty.com/get-product`
-- Updated: 2026-12-19 (v9)
+- Updated: 2026-12-21 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product
 ## Input
 
 - `id` (string, required): Darty product code as Search Darty products returns it: digits for a Darty product (for example 8194050), MC and digits for a marketplace product (for example MC351136810).
+- `zipCode` (string, optional): A French postcode to deliver to (for example 13001). Darty then shows its delivery lines, stock and prices for that place. Without it, the site's default place.
 
 ## Output
 
@@ -32,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
 - `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
+- `ships_to` (string | null, required): The place the page delivers to, as its header writes it, for example Livré à Marseille (13001). Every field is as the page shows it for that place. Null when the page names none.
 - `condition` (string | null, required): The state the page shows for the offer of price, in French, for example Neuf or Reconditionné - Parfait. Null when it shows none, as for most offers Darty sells itself. The states of the other sellers' offers are not its condition.
 - `attributes` (array, required): Technical characteristics, in page order. Several values of one characteristic are joined with commas.
 - `breadcrumb` (array, required)
@@ -68,11 +70,11 @@ You do not need one. "Get Darty product" drives the real darty.com pages in a br
 
 ### What information do I need to provide?
 
-Required: id.
+Required: id. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, rating, seller, category, currency, delivery, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, seller_count, shipping_price, delivery_options, product_condition, schema_availability.
+It returns id, ean, url, name, brand, price, images, rating, seller, category, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, seller_count, shipping_price, delivery_options, product_condition, schema_availability.
 
 ### Do I need to be logged in to darty.com?
 

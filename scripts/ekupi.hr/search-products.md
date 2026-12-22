@@ -1,10 +1,10 @@
 # Search eKupi.hr products
 
-Automatically search eKupi.hr products on ekupi.hr. Search eKupi.hr, the Croatian online shop, by free text, with its sort and paging. Returns one page of 25 results: each product's id, name, URL, price and the struck-through price before a discount, in euros, its picture, its rating, the delivery line of its card, its badges (for example "Isporuka odmah") and its card-payment offer. eKupi can answer a search with a category page filtered on the query (an "iphone" search opens the Apple phones); the products of that page are returned and url gives where the browser ended. A search with no match returns an empty list. When eKupi refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search eKupi.hr products on ekupi.hr. Search eKupi.hr, the Croatian online shop, by free text, with its sort and paging. Returns one page of 25 results: each product's id, name, URL, price and the struck-through price before a discount, in euros, its picture, its rating, the delivery line of its card, its badges (for example "Isporuka odmah") and its card-payment offer. eKupi can answer a search with a category page filtered on the query (an "iphone" search opens the Apple phones); the products of that page are returned and url gives where the browser ended. A search with no match returns an empty list.
 
 - Site: ekupi.hr
 - Address: `reduck/ekupi.hr/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/ekupi.hr/search-products
 
 ### What does "Search eKupi.hr products" do?
 
-Search eKupi.hr, the Croatian online shop, by free text, with its sort and paging. Returns one page of 25 results: each product's id, name, URL, price and the struck-through price before a discount, in euros, its picture, its rating, the delivery line of its card, its badges (for example "Isporuka odmah") and its card-payment offer. eKupi can answer a search with a category page filtered on the query (an "iphone" search opens the Apple phones); the products of that page are returned and url gives where the browser ended. A search with no match returns an empty list. When eKupi refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search eKupi.hr, the Croatian online shop, by free text, with its sort and paging. Returns one page of 25 results: each product's id, name, URL, price and the struck-through price before a discount, in euros, its picture, its rating, the delivery line of its card, its badges (for example "Isporuka odmah") and its card-payment offer. eKupi can answer a search with a category page filtered on the query (an "iphone" search opens the Apple phones); the products of that page are returned and url gives where the browser ended. A search with no match returns an empty list.
 
 ### How do I automatically search eKupi.hr products on ekupi.hr?
 

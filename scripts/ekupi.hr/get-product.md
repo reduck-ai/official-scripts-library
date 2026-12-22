@@ -1,10 +1,10 @@
 # Get eKupi.hr product
 
-Automatically get eKupi.hr product on ekupi.hr. Read one product of eKupi.hr, the Croatian online shop, from its URL or its product code (EK…): name, code, price in euros, the lowest price of the previous 30 days that the page strikes through, the card-payment offer, its pictures, rating and review count, the delivery line, warranty and return lines, its short description, its stickers and its breadcrumb. The reviews themselves load on a tab of their own and are not returned. A code that matches no product fails with cause "not_found". When eKupi refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get eKupi.hr product on ekupi.hr. Read one product of eKupi.hr, the Croatian online shop, from its URL or its product code (EK…): name, code, price in euros, the lowest price of the previous 30 days that the page strikes through, the card-payment offer, its pictures, rating and review count, the delivery line, warranty and return lines, its short description, its stickers and its breadcrumb. The reviews themselves load on a tab of their own and are not returned. A code that matches no product fails with cause "not_found".
 
 - Site: ekupi.hr
 - Address: `reduck/ekupi.hr/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -49,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/ekupi.hr/get-product
 
 ### What does "Get eKupi.hr product" do?
 
-Read one product of eKupi.hr, the Croatian online shop, from its URL or its product code (EK…): name, code, price in euros, the lowest price of the previous 30 days that the page strikes through, the card-payment offer, its pictures, rating and review count, the delivery line, warranty and return lines, its short description, its stickers and its breadcrumb. The reviews themselves load on a tab of their own and are not returned. A code that matches no product fails with cause "not_found". When eKupi refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of eKupi.hr, the Croatian online shop, from its URL or its product code (EK…): name, code, price in euros, the lowest price of the previous 30 days that the page strikes through, the card-payment offer, its pictures, rating and review count, the delivery line, warranty and return lines, its short description, its stickers and its breadcrumb. The reviews themselves load on a tab of their own and are not returned. A code that matches no product fails with cause "not_found".
 
 ### How do I automatically get eKupi.hr product on ekupi.hr?
 

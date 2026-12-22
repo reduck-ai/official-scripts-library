@@ -1,10 +1,10 @@
 # Search Discogs marketplace items
 
-Automatically search Discogs marketplace items on discogs.com. Search the Discogs marketplace (records, CDs, cassettes for sale by its sellers) by free text, optionally kept to one format such as Vinyl or CD, newest listings first. Returns one page of 25 items: id, URL, release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating, where it ships from, deal mark, format, labels, release, notes and pictures, with the total count. Pass next_cursor back as cursor for the next page. Run it from the United States: Discogs leaves its pages empty for some browsers. When Discogs refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Discogs marketplace items on discogs.com. Search the Discogs marketplace (records, CDs, cassettes for sale by its sellers) by free text, optionally kept to one format such as Vinyl or CD, newest listings first. Returns one page of 25 items: id, URL, release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating, where it ships from, deal mark, format, labels, release, notes and pictures, with the total count. Pass next_cursor back as cursor for the next page.
 
 - Site: discogs.com
 - Address: `reduck/discogs.com/search-products`
-- Updated: 2026-12-17 (v1)
+- Updated: 2026-12-20 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/discogs.com/search-products
 
 ### What does "Search Discogs marketplace items" do?
 
-Search the Discogs marketplace (records, CDs, cassettes for sale by its sellers) by free text, optionally kept to one format such as Vinyl or CD, newest listings first. Returns one page of 25 items: id, URL, release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating, where it ships from, deal mark, format, labels, release, notes and pictures, with the total count. Pass next_cursor back as cursor for the next page. Run it from the United States: Discogs leaves its pages empty for some browsers. When Discogs refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search the Discogs marketplace (records, CDs, cassettes for sale by its sellers) by free text, optionally kept to one format such as Vinyl or CD, newest listings first. Returns one page of 25 items: id, URL, release title, artists, the price in the seller's currency, shipping price to the browser's country, media and sleeve condition, seller with feedback rating, where it ships from, deal mark, format, labels, release, notes and pictures, with the total count. Pass next_cursor back as cursor for the next page.
 
 ### How do I automatically search Discogs marketplace items on discogs.com?
 

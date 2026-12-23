@@ -4,7 +4,7 @@ Automatically get Holland & Barrett product on hollandandbarrett.com. Get one Ho
 
 - Site: hollandandbarrett.com
 - Address: `reduck/hollandandbarrett.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-20 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -4,7 +4,7 @@ Automatically get Instacart product on instacart.com. Get the details of one Ins
 
 - Site: instacart.com
 - Address: `reduck/instacart.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -31,19 +31,29 @@ npx @reduck-ai/cli@latest run --script reduck/instacart.com/get-product
 - `productId` (string, required)
 - `size` (string | null, optional)
 - `brand` (string | null, optional)
-- `price` (number | null, optional)
+- `price` (number | null, optional): The buy box price of the store Instacart picks for this area, else the "Starting at" price.
+- `store` (string | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional)
+- `seller` (string | null, optional): The store of the buy box.
 - `details` (array, optional)
 - `category` (string | null, optional)
+- `delivery` (string | null, optional)
+- `ships_to` (string | null, optional): The delivery postal code the page's header names ("90001"): the place of the buy box, its price and its delivery line.
+- `condition` (string | null, optional): Always null: Instacart shows no item condition.
+- `price_text` (string | null, optional)
 - `description` (string | null, optional)
+- `availability` (string | null, optional): The buy box's delivery line ("Delivery by 7:15am"), or "Currently unavailable".
 - `rating_count` (integer | null, optional)
+- `review_count` (integer | null, optional)
+- `regular_price` (number | null, optional)
+- `shipping_price` (number | null, optional): Null: the page shows no delivery fee for the item, only a first-orders promotion.
 
 ## FAQ
 
 ### What does "Get Instacart product" do?
 
-Read one Instacart.com product by product id or product link, across stores: name, brand, size, category, description and detail sections, the lowest price Instacart states for it, rating out of 5, rating count and images. For each store's price, use Get Instacart product offers.
+Read one Instacart.com product by product id or product link, across stores: name, brand, size, category, description and detail sections, the buy box's store, its price and delivery line ("Delivery by 7:15am"), or "Currently unavailable" and the "Starting at" price when no nearby store sells it, rating out of 5, review count and images. For each store's price, use Get Instacart product offers.
 
 ### How do I automatically get Instacart product on instacart.com?
 
@@ -59,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, size, brand, price, images, rating, details, category, currency, productId, description, rating_count.
+It returns url, name, size, brand, price, store, images, rating, seller, details, category, currency, delivery, ships_to, condition, productId, price_text, description, availability, rating_count, review_count, regular_price, shipping_price.
 
 ### Do I need to be logged in to instacart.com?
 

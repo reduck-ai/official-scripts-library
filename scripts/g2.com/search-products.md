@@ -4,7 +4,7 @@ Automatically search G2 software products on g2.com. Search G2's software direct
 
 - Site: g2.com
 - Address: `reduck/g2.com/search-products`
-- Updated: 2026-12-05 (v12)
+- Updated: 2026-12-20 (v13)
 - Author: Reduck AI (reduck)
 
 ## About

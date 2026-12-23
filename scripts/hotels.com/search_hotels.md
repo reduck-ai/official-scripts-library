@@ -4,7 +4,7 @@ Automatically search Hotels.com stays on hotels.com. Search Hotels.com stays for
 
 - Site: hotels.com
 - Address: `reduck/hotels.com/search_hotels`
-- Updated: 2026-11-30 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -45,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/hotels.com/search_hotels
 
 ### What does "Search Hotels.com stays" do?
 
-Search stays on Hotels.com (US site) for a destination and a stay: a fixed check-in date or a number of days after today (for searches that run on a schedule), the nights, the adults, the children's ages and the site's sort order. Returns the destination Hotels.com searched and its id, the number of stays it can book for the dates, and up to 100 stays from offset, in the site's order: the property id, name, area, link, whether the site can book it on the dates, whether it is a paid placement, guest score out of 10 with its label and review count, badges, photos, and the price as the site shows it (per night before taxes and fees, the total with them, the struck-out total before a discount, and each price line as written). The site lists the stays it can book first, then stays it cannot book on those dates, with no price. Prices are in US dollars. For the next stays, pass nextOffset as offset with the same search; null when there are no more. A destination Hotels.com does not know, and dates it does not take, fail with a message that names the problem. On a cloud browser, run it in the eu-central-1 region: Hotels.com refuses cloud browsers in us-east-1.
+Search stays on Hotels.com (US site) for a destination and a stay: a fixed check-in date or a number of days after today (for searches that run on a schedule), the nights, the adults, the children's ages and the site's sort order. Returns the destination Hotels.com searched and its id, the number of stays it can book for the dates, and up to 100 stays from offset, in the site's order: the property id, name, area, link, whether the site can book it on the dates, whether it is a paid placement, guest score out of 10 with its label and review count, badges, photos, and the price as the site shows it (per night before taxes and fees, the total with them, the struck-out total before a discount, and each price line as written). The site lists the stays it can book first, then stays it cannot book on those dates, with no price. Prices are in US dollars. For the next stays, pass nextOffset as offset with the same search; null when there are no more. A destination Hotels.com does not know, and dates it does not take, fail with a message that names the problem.
 
 ### How do I automatically search Hotels.com stays on hotels.com?
 

@@ -4,7 +4,7 @@ Automatically find Discord member ID by name on discord.com. Get the numeric use
 
 - Site: discord.com
 - Address: `reduck/discord.com/find_member_id`
-- Updated: 2026-10-22 (v16)
+- Updated: 2026-12-22 (v17)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -69,7 +69,7 @@ It returns userId, matches.
 
 ### Do I need to be logged in to discord.com?
 
-Yes. It acts as you on discord.com: on your own Chrome it reuses your session, and on a Reduck-hosted browser it loads the discord.com cookies saved by the Reduck extension.
+Yes. It acts as you on discord.com: in your browser it reuses your session, and on a cloud browser it loads your Auth session cookies for discord.com.
 
 ### Does it change anything on discord.com, or only read data?
 
@@ -81,7 +81,7 @@ Ask an AI agent connected to Reduck to run reduck/discord.com/find_member_id, or
 
 ### Who maintains it?
 
-It is part of Reduck's official curated catalogue.
+It is one of Reduck's official scripts.
 
 ### Can I look up a Discord profile from a user ID?
 

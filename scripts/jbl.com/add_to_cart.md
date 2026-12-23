@@ -1,10 +1,10 @@
 # Add JBL US product to cart
 
-Automatically add JBL US product to cart on jbl.com. Put one product of JBL's US store (www.jbl.com) in the cart of the browser, without signing in: from its URL or its variant SKU (e.g. JBLT530BTWHTAM; pick the color with the variant_id that get-product lists), with a quantity. Returns the store's message, the cart line of the product after the add (SKU, name, quantity, unit price, color), the number of items in the cart and its subtotal. A product the store does not offer to order (sold out), or a quantity it refuses, fails with a user error that gives the store's words. The cart lives in that browser only. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): other browsers are sent to another country's JBL store.
+Automatically add JBL US product to cart on jbl.com. Put one product of JBL's US store (www.jbl.com) in the cart of the browser, without signing in: from its URL or its variant SKU (e.g. JBLT530BTWHTAM; pick the color with the variant_id that get-product lists), with a quantity. Returns the store's message, the cart line of the product after the add (SKU, name, quantity, unit price, color), the number of items in the cart and its subtotal. A product the store does not offer to order (sold out), or a quantity it refuses, fails with a user error that gives the store's words. The cart lives in that browser only.
 
 - Site: jbl.com
 - Address: `reduck/jbl.com/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/jbl.com/add_to_cart
 
 ### What does "Add JBL US product to cart" do?
 
-Put one product of JBL's US store (www.jbl.com) in the cart of the browser, without signing in: from its URL or its variant SKU (e.g. JBLT530BTWHTAM; pick the color with the variant_id that get-product lists), with a quantity. Returns the store's message, the cart line of the product after the add (SKU, name, quantity, unit price, color), the number of items in the cart and its subtotal. A product the store does not offer to order (sold out), or a quantity it refuses, fails with a user error that gives the store's words. The cart lives in that browser only. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): other browsers are sent to another country's JBL store.
+Put one product of JBL's US store (www.jbl.com) in the cart of the browser, without signing in: from its URL or its variant SKU (e.g. JBLT530BTWHTAM; pick the color with the variant_id that get-product lists), with a quantity. Returns the store's message, the cart line of the product after the add (SKU, name, quantity, unit price, color), the number of items in the cart and its subtotal. A product the store does not offer to order (sold out), or a quantity it refuses, fails with a user error that gives the store's words. The cart lives in that browser only.
 
 ### How do I automatically add JBL US product to cart on jbl.com?
 

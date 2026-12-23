@@ -4,7 +4,7 @@ Automatically search HP products on hp.com. Search the HP US store and get 24 pr
 
 - Site: hp.com
 - Address: `reduck/hp.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/hp.com/search-products
 - `items` (array, required)
 - `query` (string, required)
 - `has_next_page` (boolean, required)
-- `url` (string, optional): The HP search page of the query.
+- `url` (string, optional)
 - `sort` (string | null, optional)
 - `page_count` (integer | null, optional)
 - `total_count` (integer | null, optional): Number of products HP finds for the query.

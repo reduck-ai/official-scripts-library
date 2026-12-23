@@ -4,7 +4,7 @@ Automatically search Harbor Freight products on harborfreight.com. Search the Ha
 
 - Site: harborfreight.com
 - Address: `reduck/harborfreight.com/search-products`
-- Updated: 2026-12-17 (v9)
+- Updated: 2026-12-21 (v11)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -4,7 +4,7 @@ Automatically search Gap products on gap.com. Search the Gap US store and get on
 
 - Site: gap.com
 - Address: `reduck/gap.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-18 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

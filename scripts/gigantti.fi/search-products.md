@@ -1,10 +1,10 @@
 # Search Gigantti products
 
-Automatically search Gigantti products on gigantti.fi. Search gigantti.fi (Finland) by free text, with its sort orders. Returns one page of up to 48 products in items, each with its id (which Get Gigantti product takes), url, name, brand, seller, price and the price before a discount in euros, the savings label, picture, stock line, rating and review count, plus has_next_page. items is empty when nothing matches. Gigantti refuses many addresses outside Finland: callers run it on a cloud browser from a Nordic or nearby European address.
+Automatically search Gigantti products on gigantti.fi. Search gigantti.fi (Finland) by free text, with its sort orders. Returns one page of up to 48 products in items, each with its id (which Get Gigantti product takes), url, name, brand, seller, price and the price before a discount in euros, the savings label, picture, stock line, rating and review count, plus has_next_page. items is empty when nothing matches.
 
 - Site: gigantti.fi
 - Address: `reduck/gigantti.fi/search-products`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/gigantti.fi/search-products
 
 ### What does "Search Gigantti products" do?
 
-Search gigantti.fi (Finland) by free text, with its sort orders. Returns one page of up to 48 products in items, each with its id (which Get Gigantti product takes), url, name, brand, seller, price and the price before a discount in euros, the savings label, picture, stock line, rating and review count, plus has_next_page. items is empty when nothing matches. Gigantti refuses many addresses outside Finland: callers run it on a cloud browser from a Nordic or nearby European address.
+Search gigantti.fi (Finland) by free text, with its sort orders. Returns one page of up to 48 products in items, each with its id (which Get Gigantti product takes), url, name, brand, seller, price and the price before a discount in euros, the savings label, picture, stock line, rating and review count, plus has_next_page. items is empty when nothing matches.
 
 ### How do I automatically search Gigantti products on gigantti.fi?
 

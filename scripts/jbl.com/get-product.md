@@ -1,10 +1,10 @@
 # Get JBL US product
 
-Automatically get JBL US product on jbl.com. Read one product of JBL's US store (www.jbl.com) from its URL or its id (the product id such as TUNE530BT, or a variant SKU such as JBLT530BTWHTAM, as search-products returns them). Returns every field of its page: name, product and variant ids, description, brand, price and price before the discount in USD, deal label (e.g. "Save 50%"), availability and in_stock, rating, review count and the reviews the page shows, pictures, breadcrumb, the color picker with each value's variant SKU and state, the spec rows, and the return window. A set (two products sold together) has no product id and one color picker per product of the set. An id or URL that is not a product of the store fails with a user error. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): other browsers are sent to another country's JBL store.
+Automatically get JBL US product on jbl.com. Read one product of JBL's US store (www.jbl.com) from its URL or its id (the product id such as TUNE530BT, or a variant SKU such as JBLT530BTWHTAM, as search-products returns them). Returns every field of its page: name, product and variant ids, description, brand, price and price before the discount in USD, deal label (e.g. "Save 50%"), availability and in_stock, rating, review count and the reviews the page shows, pictures, breadcrumb, the color picker with each value's variant SKU and state, the spec rows, and the return window. A set (two products sold together) has no product id and one color picker per product of the set. An id or URL that is not a product of the store fails with a user error.
 
 - Site: jbl.com
 - Address: `reduck/jbl.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -51,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/jbl.com/get-product
 
 ### What does "Get JBL US product" do?
 
-Read one product of JBL's US store (www.jbl.com) from its URL or its id (the product id such as TUNE530BT, or a variant SKU such as JBLT530BTWHTAM, as search-products returns them). Returns every field of its page: name, product and variant ids, description, brand, price and price before the discount in USD, deal label (e.g. "Save 50%"), availability and in_stock, rating, review count and the reviews the page shows, pictures, breadcrumb, the color picker with each value's variant SKU and state, the spec rows, and the return window. A set (two products sold together) has no product id and one color picker per product of the set. An id or URL that is not a product of the store fails with a user error. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): other browsers are sent to another country's JBL store.
+Read one product of JBL's US store (www.jbl.com) from its URL or its id (the product id such as TUNE530BT, or a variant SKU such as JBLT530BTWHTAM, as search-products returns them). Returns every field of its page: name, product and variant ids, description, brand, price and price before the discount in USD, deal label (e.g. "Save 50%"), availability and in_stock, rating, review count and the reviews the page shows, pictures, breadcrumb, the color picker with each value's variant SKU and state, the spec rows, and the return window. A set (two products sold together) has no product id and one color picker per product of the set. An id or URL that is not a product of the store fails with a user error.
 
 ### How do I automatically get JBL US product on jbl.com?
 

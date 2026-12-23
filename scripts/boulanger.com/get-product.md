@@ -4,7 +4,7 @@ Automatically get Boulanger product on boulanger.com. Get the details of one Bou
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/get-product`
-- Updated: 2026-12-21 (v13)
+- Updated: 2026-12-22 (v14)
 - Author: Reduck AI (reduck)
 
 ## About

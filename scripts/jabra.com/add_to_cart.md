@@ -1,10 +1,10 @@
 # Add Jabra US product to cart
 
-Automatically add Jabra US product to cart on jabra.com. Put a product of Jabra's US store (www.jabra.com) in the browser's guest cart, from its product or buy page URL (as Get Jabra US product, Search Jabra US products and List Jabra US deals return it), with the SKU of the version to add (from Get Jabra US product; the page's default version when omitted) and a quantity. No sign-in is needed. Returns the version's cart line after the add (SKU, name, quantity, unit price, the line total before and after its discounts, and the discounts) and the cart's item count, subtotal and total in US dollars. A SKU the product does not have, or a quantity the store refuses, fails with a user error. Jabra sends browsers outside the US to another country's store: run it on a managed browser with a US proxy (browser: "cloud", country: "US").
+Automatically add Jabra US product to cart on jabra.com. Put a product of Jabra's US store (www.jabra.com) in the browser's guest cart, from its product or buy page URL (as Get Jabra US product, Search Jabra US products and List Jabra US deals return it), with the SKU of the version to add (from Get Jabra US product; the page's default version when omitted) and a quantity. No sign-in is needed. Returns the version's cart line after the add (SKU, name, quantity, unit price, the line total before and after its discounts, and the discounts) and the cart's item count, subtotal and total in US dollars. A SKU the product does not have, or a quantity the store refuses, fails with a user error.
 
 - Site: jabra.com
 - Address: `reduck/jabra.com/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/jabra.com/add_to_cart
 
 ### What does "Add Jabra US product to cart" do?
 
-Put a product of Jabra's US store (www.jabra.com) in the browser's guest cart, from its product or buy page URL (as Get Jabra US product, Search Jabra US products and List Jabra US deals return it), with the SKU of the version to add (from Get Jabra US product; the page's default version when omitted) and a quantity. No sign-in is needed. Returns the version's cart line after the add (SKU, name, quantity, unit price, the line total before and after its discounts, and the discounts) and the cart's item count, subtotal and total in US dollars. A SKU the product does not have, or a quantity the store refuses, fails with a user error. Jabra sends browsers outside the US to another country's store: run it on a managed browser with a US proxy (browser: "cloud", country: "US").
+Put a product of Jabra's US store (www.jabra.com) in the browser's guest cart, from its product or buy page URL (as Get Jabra US product, Search Jabra US products and List Jabra US deals return it), with the SKU of the version to add (from Get Jabra US product; the page's default version when omitted) and a quantity. No sign-in is needed. Returns the version's cart line after the add (SKU, name, quantity, unit price, the line total before and after its discounts, and the discounts) and the cart's item count, subtotal and total in US dollars. A SKU the product does not have, or a quantity the store refuses, fails with a user error.
 
 ### How do I automatically add Jabra US product to cart on jabra.com?
 

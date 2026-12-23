@@ -1,10 +1,10 @@
 # Search Jabra US products
 
-Automatically search Jabra US products on jabra.com. Search the products of Jabra's US store (www.jabra.com) by free text, as its search page does, one page of 5 results at a time in the site's order. Returns the number of products the site counts, whether a next page exists, and for each result its type (a product family, a group or a single product), its family id, name, selling point, summary, features, pictures, product page URL and support page URL. The search page shows no prices and offers no filter or sort: List Jabra US deals gives the prices of the families on sale. Nothing found: items empty and total 0. Jabra sends browsers outside the US to another country's store: run it on a managed browser with a US proxy (browser: "cloud", country: "US").
+Automatically search Jabra US products on jabra.com. Search the products of Jabra's US store (www.jabra.com) by free text, as its search page does, one page of 5 results at a time in the site's order. Returns the number of products the site counts, whether a next page exists, and for each result its type (a product family, a group or a single product), its family id, name, selling point, summary, features, pictures, product page URL and support page URL. The search page shows no prices and offers no filter or sort: List Jabra US deals gives the prices of the families on sale. Nothing found: items empty and total 0.
 
 - Site: jabra.com
 - Address: `reduck/jabra.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/jabra.com/search-products
 
 ### What does "Search Jabra US products" do?
 
-Search the products of Jabra's US store (www.jabra.com) by free text, as its search page does, one page of 5 results at a time in the site's order. Returns the number of products the site counts, whether a next page exists, and for each result its type (a product family, a group or a single product), its family id, name, selling point, summary, features, pictures, product page URL and support page URL. The search page shows no prices and offers no filter or sort: List Jabra US deals gives the prices of the families on sale. Nothing found: items empty and total 0. Jabra sends browsers outside the US to another country's store: run it on a managed browser with a US proxy (browser: "cloud", country: "US").
+Search the products of Jabra's US store (www.jabra.com) by free text, as its search page does, one page of 5 results at a time in the site's order. Returns the number of products the site counts, whether a next page exists, and for each result its type (a product family, a group or a single product), its family id, name, selling point, summary, features, pictures, product page URL and support page URL. The search page shows no prices and offers no filter or sort: List Jabra US deals gives the prices of the families on sale. Nothing found: items empty and total 0.
 
 ### How do I automatically search Jabra US products on jabra.com?
 

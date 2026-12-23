@@ -1,10 +1,10 @@
 # Add to HSN bag
 
-Automatically add to HSN bag on hsn.com. Add an HSN product to this browser's guest bag, from its product id or URL, in the variant (color, size) given by its variant_id and a quantity from 1 to 10, as the product page's Add To Bag button does (no protection plan). Returns what HSN added: product, variant, SKU, title, brand, quantity, price in USD, the bag line id, and the number of items in the bag afterwards. A product with options needs variant_id (Get HSN product lists the variants); an unknown product, an unknown variant, or a quantity above what HSN allows fails with an error that says so, and nothing is added. Run it on a managed browser in the US (browser "cloud", country "US"): HSN refuses adds from other browsers. Nothing is ordered.
+Automatically add to HSN bag on hsn.com. Add an HSN product to this browser's guest bag, from its product id or URL, in the variant (color, size) given by its variant_id and a quantity from 1 to 10, as the product page's Add To Bag button does (no protection plan). Returns what HSN added: product, variant, SKU, title, brand, quantity, price in USD, the bag line id, and the number of items in the bag afterwards. A product with options needs variant_id (Get HSN product lists the variants); an unknown product, an unknown variant, or a quantity above what HSN allows fails with an error that says so, and nothing is added. Nothing is ordered.
 
 - Site: hsn.com
 - Address: `reduck/hsn.com/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -42,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/hsn.com/add_to_cart
 
 ### What does "Add to HSN bag" do?
 
-Add an HSN product to this browser's guest bag, from its product id or URL, in the variant (color, size) given by its variant_id and a quantity from 1 to 10, as the product page's Add To Bag button does (no protection plan). Returns what HSN added: product, variant, SKU, title, brand, quantity, price in USD, the bag line id, and the number of items in the bag afterwards. A product with options needs variant_id (Get HSN product lists the variants); an unknown product, an unknown variant, or a quantity above what HSN allows fails with an error that says so, and nothing is added. Run it on a managed browser in the US (browser "cloud", country "US"): HSN refuses adds from other browsers. Nothing is ordered.
+Add an HSN product to this browser's guest bag, from its product id or URL, in the variant (color, size) given by its variant_id and a quantity from 1 to 10, as the product page's Add To Bag button does (no protection plan). Returns what HSN added: product, variant, SKU, title, brand, quantity, price in USD, the bag line id, and the number of items in the bag afterwards. A product with options needs variant_id (Get HSN product lists the variants); an unknown product, an unknown variant, or a quantity above what HSN allows fails with an error that says so, and nothing is added. Nothing is ordered.
 
 ### How do I automatically add to HSN bag on hsn.com?
 

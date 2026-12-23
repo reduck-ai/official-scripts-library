@@ -1,10 +1,10 @@
 # Remove item from JBL US cart
 
-Automatically remove item from JBL US cart on jbl.com. Remove one line from the cart of the browser on JBL's US store (www.jbl.com), without signing in: the line of a variant SKU (e.g. JBLT530BTWHTAM) or of a line id, as add_to_cart and list_cart_items return them, through the cart page's remove button and its confirm dialog. Returns the store's message and the cart after the removal (its lines, item count and subtotal). A SKU or line id the cart does not hold fails with a user error. The cart lives in the browser that filled it: run it in the same browser as add_to_cart. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): other browsers are sent to another country's JBL store.
+Automatically remove item from JBL US cart on jbl.com. Remove one line from the cart of the browser on JBL's US store (www.jbl.com), without signing in: the line of a variant SKU (e.g. JBLT530BTWHTAM) or of a line id, as add_to_cart and list_cart_items return them, through the cart page's remove button and its confirm dialog. Returns the store's message and the cart after the removal (its lines, item count and subtotal). A SKU or line id the cart does not hold fails with a user error. The cart lives in the browser that filled it: run it in the same browser as add_to_cart.
 
 - Site: jbl.com
 - Address: `reduck/jbl.com/remove_from_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/jbl.com/remove_from_cart
 
 ### What does "Remove item from JBL US cart" do?
 
-Remove one line from the cart of the browser on JBL's US store (www.jbl.com), without signing in: the line of a variant SKU (e.g. JBLT530BTWHTAM) or of a line id, as add_to_cart and list_cart_items return them, through the cart page's remove button and its confirm dialog. Returns the store's message and the cart after the removal (its lines, item count and subtotal). A SKU or line id the cart does not hold fails with a user error. The cart lives in the browser that filled it: run it in the same browser as add_to_cart. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): other browsers are sent to another country's JBL store.
+Remove one line from the cart of the browser on JBL's US store (www.jbl.com), without signing in: the line of a variant SKU (e.g. JBLT530BTWHTAM) or of a line id, as add_to_cart and list_cart_items return them, through the cart page's remove button and its confirm dialog. Returns the store's message and the cart after the removal (its lines, item count and subtotal). A SKU or line id the cart does not hold fails with a user error. The cart lives in the browser that filled it: run it in the same browser as add_to_cart.
 
 ### How do I automatically remove item from JBL US cart on jbl.com?
 

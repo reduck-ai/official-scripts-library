@@ -4,7 +4,7 @@ Automatically get Google AI Overview on google.com. See the AI Overview Google s
 
 - Site: google.com
 - Address: `reduck/google.com/get_ai_overview`
-- Updated: 2026-12-03 (v9)
+- Updated: 2026-12-22 (v10)
 - Author: Reduck AI (reduck)
 
 ## About

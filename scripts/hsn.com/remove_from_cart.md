@@ -1,10 +1,10 @@
 # Remove from HSN bag
 
-Automatically remove from HSN bag on hsn.com. Remove one line from this browser's HSN guest bag, by its line id (the bag_item_id Add to HSN bag returns, or a line_id of List HSN bag items), with the bag's own Remove button. Returns the line removed (product id and title) and the number of items left in the bag. A line id that is not in the bag fails with an error that lists the bag's line ids, and nothing is removed. The bag belongs to the browser: run it in the same managed US browser session (browser "cloud", country "US") as Add to HSN bag.
+Automatically remove from HSN bag on hsn.com. Remove one line from this browser's HSN guest bag, by its line id (the bag_item_id Add to HSN bag returns, or a line_id of List HSN bag items), with the bag's own Remove button. Returns the line removed (product id and title) and the number of items left in the bag. A line id that is not in the bag fails with an error that lists the bag's line ids, and nothing is removed. The bag belongs to the browser: run it in the same browser as Add to HSN bag.
 
 - Site: hsn.com
 - Address: `reduck/hsn.com/remove_from_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,7 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/hsn.com/remove_from_cart
 
 ### What does "Remove from HSN bag" do?
 
-Remove one line from this browser's HSN guest bag, by its line id (the bag_item_id Add to HSN bag returns, or a line_id of List HSN bag items), with the bag's own Remove button. Returns the line removed (product id and title) and the number of items left in the bag. A line id that is not in the bag fails with an error that lists the bag's line ids, and nothing is removed. The bag belongs to the browser: run it in the same managed US browser session (browser "cloud", country "US") as Add to HSN bag.
+Remove one line from this browser's HSN guest bag, by its line id (the bag_item_id Add to HSN bag returns, or a line_id of List HSN bag items), with the bag's own Remove button. Returns the line removed (product id and title) and the number of items left in the bag. A line id that is not in the bag fails with an error that lists the bag's line ids, and nothing is removed. The bag belongs to the browser: run it in the same browser as Add to HSN bag.
 
 ### How do I automatically remove from HSN bag on hsn.com?
 

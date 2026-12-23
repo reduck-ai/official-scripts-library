@@ -4,7 +4,7 @@ Automatically get J.Crew product on jcrew.com. Get one J.Crew product with its p
 
 - Site: jcrew.com
 - Address: `reduck/jcrew.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-19 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -51,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/jcrew.com/get-product
 
 ### What does "Get J.Crew product" do?
 
-Get one J.Crew (jcrew.com, US) product from its code or its product page link: code, link, name, the price in US dollars and every picture of the color the page shows (the color_name of the link, else the default color, given in selected_color_code), brand, gender, description and detail lines, list price, rating out of 5 and review count, whether it is a preorder or sold out, the most units one order can hold, category path, every color with its code, name and price, the sizes, and every offer (one color in one size) with its offerId (the sku), color code, color, size, list price, price and stock. Sold-out offers are listed with in_stock false. An unknown code or a link that is not a J.Crew product page fails with a message that says so. Runs on a cloud browser without a proxy.
+Get one J.Crew (jcrew.com, US) product from its code or its product page link: code, link, name, the price in US dollars and every picture of the color the page shows (the color_name of the link, else the default color, given in selected_color_code), brand, gender, description and detail lines, list price, rating out of 5 and review count, whether it is a preorder or sold out, the most units one order can hold, category path, every color with its code, name and price, the sizes, and every offer (one color in one size) with its offerId (the sku), color code, color, size, list price, price and stock. Sold-out offers are listed with in_stock false. An unknown code or a link that is not a J.Crew product page fails with a message that says so.
 
 ### How do I automatically get J.Crew product on jcrew.com?
 

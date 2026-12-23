@@ -4,7 +4,7 @@ Automatically search YETI France products on fr.yeti.com. Search the YETI France
 
 - Site: fr.yeti.com
 - Address: `reduck/fr.yeti.com/search-products`
-- Updated: 2026-12-05 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/fr.yeti.com/search-products
 
 ### What does "Search YETI France products" do?
 
-Search the YETI France store (fr.yeti.com, prices in euros, texts in French) by free-text query, with the site's sort orders and its filters (category, color, collection, size, features, material, lid type, price range). Returns one page of 24 products in the site's order: product id, handle (the id Get YETI France product takes), link, series, name, subline, full title, product type, SKU, price and struck-through price in euros, image and the number of colors, plus the total count, page count, has_next_page and the filters the site offers, each value with the string to pass back. Each color of a product is its own result. A search with no match returns an empty list. Works on a managed browser without a proxy.
+Search the YETI France store (fr.yeti.com, prices in euros, texts in French) by free-text query, with the site's sort orders and its filters (category, color, collection, size, features, material, lid type, price range). Returns one page of 24 products in the site's order: product id, handle (the id Get YETI France product takes), link, series, name, subline, full title, product type, SKU, price and struck-through price in euros, image and the number of colors, plus the total count, page count, has_next_page and the filters the site offers, each value with the string to pass back. Each color of a product is its own result. A search with no match returns an empty list.
 
 ### How do I automatically search YETI France products on fr.yeti.com?
 

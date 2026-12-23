@@ -1,10 +1,10 @@
 # List IKEA France deals
 
-Automatically list IKEA France deals on ikea.com. List the products IKEA France (ikea.com/fr/fr, prices in euros) sells below their earlier price, from one of its deals pages: limited-time offers (the default), IKEA Family offers, lowered prices and last chance items. Returns one page of 24 at a time: the total, whether another page exists, the deals pages as tabs, and for each product its article number, name, type, size, link, picture, price and the earlier price with the site's labels, the discount, the deal label, the dates the price holds, rating and colors. A Family price is the member price: a guest pays the earlier price. Pass a tab id from tabs to read another deals page, and page for the next page. When IKEA refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list IKEA France deals on ikea.com. List the products IKEA France (ikea.com/fr/fr, prices in euros) sells below their earlier price, from one of its deals pages: limited-time offers (the default), IKEA Family offers, lowered prices and last chance items. Returns one page of 24 at a time: the total, whether another page exists, the deals pages as tabs, and for each product its article number, name, type, size, link, picture, price and the earlier price with the site's labels, the discount, the deal label, the dates the price holds, rating and colors. A Family price is the member price: a guest pays the earlier price. Pass a tab id from tabs to read another deals page, and page for the next page.
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/list_deals`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/ikea.com/list_deals
 
 ### What does "List IKEA France deals" do?
 
-List the products IKEA France (ikea.com/fr/fr, prices in euros) sells below their earlier price, from one of its deals pages: limited-time offers (the default), IKEA Family offers, lowered prices and last chance items. Returns one page of 24 at a time: the total, whether another page exists, the deals pages as tabs, and for each product its article number, name, type, size, link, picture, price and the earlier price with the site's labels, the discount, the deal label, the dates the price holds, rating and colors. A Family price is the member price: a guest pays the earlier price. Pass a tab id from tabs to read another deals page, and page for the next page. When IKEA refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products IKEA France (ikea.com/fr/fr, prices in euros) sells below their earlier price, from one of its deals pages: limited-time offers (the default), IKEA Family offers, lowered prices and last chance items. Returns one page of 24 at a time: the total, whether another page exists, the deals pages as tabs, and for each product its article number, name, type, size, link, picture, price and the earlier price with the site's labels, the discount, the deal label, the dates the price holds, rating and colors. A Family price is the member price: a guest pays the earlier price. Pass a tab id from tabs to read another deals page, and page for the next page.
 
 ### How do I automatically list IKEA France deals on ikea.com?
 

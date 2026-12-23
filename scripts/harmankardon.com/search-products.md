@@ -1,10 +1,10 @@
 # Search Harman Kardon US products
 
-Automatically search Harman Kardon US products on harmankardon.com. Search Harman Kardon's US store (www.harmankardon.com) by free-text query, with the store's sort orders and its filters. Returns one page of results: the total the store counts, has_next_page, the sort orders the page offers (pass one id back as sort), the filters it offers (name and value to pass back in refinements), and the products in page order up to limit, each with name, product id, variant id, category, URL, price and price before the discount in USD, deal label (e.g. "Save 80%"), badges and picture. Nothing found, or a page past the last one: items empty and has_next_page false. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), like the other Harman stores.
+Automatically search Harman Kardon US products on harmankardon.com. Search Harman Kardon's US store (www.harmankardon.com) by free-text query, with the store's sort orders and its filters. Returns one page of results: the total the store counts, has_next_page, the sort orders the page offers (pass one id back as sort), the filters it offers (name and value to pass back in refinements), and the products in page order up to limit, each with name, product id, variant id, category, URL, price and price before the discount in USD, deal label (e.g. "Save 80%"), badges and picture. Nothing found, or a page past the last one: items empty and has_next_page false.
 
 - Site: harmankardon.com
 - Address: `reduck/harmankardon.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/harmankardon.com/search-products
 
 ### What does "Search Harman Kardon US products" do?
 
-Search Harman Kardon's US store (www.harmankardon.com) by free-text query, with the store's sort orders and its filters. Returns one page of results: the total the store counts, has_next_page, the sort orders the page offers (pass one id back as sort), the filters it offers (name and value to pass back in refinements), and the products in page order up to limit, each with name, product id, variant id, category, URL, price and price before the discount in USD, deal label (e.g. "Save 80%"), badges and picture. Nothing found, or a page past the last one: items empty and has_next_page false. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), like the other Harman stores.
+Search Harman Kardon's US store (www.harmankardon.com) by free-text query, with the store's sort orders and its filters. Returns one page of results: the total the store counts, has_next_page, the sort orders the page offers (pass one id back as sort), the filters it offers (name and value to pass back in refinements), and the products in page order up to limit, each with name, product id, variant id, category, URL, price and price before the discount in USD, deal label (e.g. "Save 80%"), badges and picture. Nothing found, or a page past the last one: items empty and has_next_page false.
 
 ### How do I automatically search Harman Kardon US products on harmankardon.com?
 

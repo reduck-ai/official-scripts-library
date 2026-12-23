@@ -1,10 +1,10 @@
 # Get Jabra US product
 
-Automatically get Jabra US product on jabra.com. Read one product of Jabra's US store (www.jabra.com) from its product page or buy page URL, as List Jabra US deals and Search Jabra US products return them, optionally with the SKU of one version. Returns the product family (id, name, selling point, features, warranty, support page), the option pickers of its buy page (for example Connectivity, Optimized for, Include charging stand) and every version (SKU) with its name, model, options, pictures, price and price before the discount in US dollars, discount, the store's callout and availability state, plus the selected version (the SKU asked, else the page's default) and its price. Customer reviews are returned when the store has some for the product. A product without a buy page fails with a user error. Jabra sends browsers outside the US to another country's store: run it on a managed browser with a US proxy (browser: "cloud", country: "US").
+Automatically get Jabra US product on jabra.com. Read one product of Jabra's US store (www.jabra.com) from its product page or buy page URL, as List Jabra US deals and Search Jabra US products return them, optionally with the SKU of one version. Returns the product family (id, name, selling point, features, warranty, support page), the option pickers of its buy page (for example Connectivity, Optimized for, Include charging stand) and every version (SKU) with its name, model, options, pictures, price and price before the discount in US dollars, discount, the store's callout and availability state, plus the selected version (the SKU asked, else the page's default) and its price. Customer reviews are returned when the store has some for the product. A product without a buy page fails with a user error.
 
 - Site: jabra.com
 - Address: `reduck/jabra.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -47,7 +47,7 @@ npx @reduck-ai/cli@latest run --script reduck/jabra.com/get-product
 
 ### What does "Get Jabra US product" do?
 
-Read one product of Jabra's US store (www.jabra.com) from its product page or buy page URL, as List Jabra US deals and Search Jabra US products return them, optionally with the SKU of one version. Returns the product family (id, name, selling point, features, warranty, support page), the option pickers of its buy page (for example Connectivity, Optimized for, Include charging stand) and every version (SKU) with its name, model, options, pictures, price and price before the discount in US dollars, discount, the store's callout and availability state, plus the selected version (the SKU asked, else the page's default) and its price. Customer reviews are returned when the store has some for the product. A product without a buy page fails with a user error. Jabra sends browsers outside the US to another country's store: run it on a managed browser with a US proxy (browser: "cloud", country: "US").
+Read one product of Jabra's US store (www.jabra.com) from its product page or buy page URL, as List Jabra US deals and Search Jabra US products return them, optionally with the SKU of one version. Returns the product family (id, name, selling point, features, warranty, support page), the option pickers of its buy page (for example Connectivity, Optimized for, Include charging stand) and every version (SKU) with its name, model, options, pictures, price and price before the discount in US dollars, discount, the store's callout and availability state, plus the selected version (the SKU asked, else the page's default) and its price. Customer reviews are returned when the store has some for the product. A product without a buy page fails with a user error.
 
 ### How do I automatically get Jabra US product on jabra.com?
 

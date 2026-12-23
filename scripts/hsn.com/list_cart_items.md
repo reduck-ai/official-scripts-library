@@ -1,10 +1,10 @@
 # List HSN bag items
 
-Automatically list HSN bag items on hsn.com. List the items in this browser's HSN guest bag: each line with its line id, product id and link, item number, title, the option chosen (color, size), price in USD, quantity, picture, shipping note and whether it is sold out, plus the bag's item count, subtotal, shipping and handling, and order total before tax. HSN puts each unit added on a line of its own. An empty bag returns no items. The bag belongs to the browser: run it in the same managed US browser session (browser "cloud", country "US") as Add to HSN bag to see what it added.
+Automatically list HSN bag items on hsn.com. List the items in this browser's HSN guest bag: each line with its line id, product id and link, item number, title, the option chosen (color, size), price in USD, quantity, picture, shipping note and whether it is sold out, plus the bag's item count, subtotal, shipping and handling, and order total before tax. HSN puts each unit added on a line of its own. An empty bag returns no items. The bag belongs to the browser: run it in the same browser as Add to HSN bag to see what it added.
 
 - Site: hsn.com
 - Address: `reduck/hsn.com/list_cart_items`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,7 +32,7 @@ It takes no input.
 
 ### What does "List HSN bag items" do?
 
-List the items in this browser's HSN guest bag: each line with its line id, product id and link, item number, title, the option chosen (color, size), price in USD, quantity, picture, shipping note and whether it is sold out, plus the bag's item count, subtotal, shipping and handling, and order total before tax. HSN puts each unit added on a line of its own. An empty bag returns no items. The bag belongs to the browser: run it in the same managed US browser session (browser "cloud", country "US") as Add to HSN bag to see what it added.
+List the items in this browser's HSN guest bag: each line with its line id, product id and link, item number, title, the option chosen (color, size), price in USD, quantity, picture, shipping note and whether it is sold out, plus the bag's item count, subtotal, shipping and handling, and order total before tax. HSN puts each unit added on a line of its own. An empty bag returns no items. The bag belongs to the browser: run it in the same browser as Add to HSN bag to see what it added.
 
 ### How do I automatically list HSN bag items on hsn.com?
 

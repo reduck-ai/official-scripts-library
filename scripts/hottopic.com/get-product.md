@@ -4,7 +4,7 @@ Automatically get Hot Topic product on hottopic.com. Get the details of one Hot 
 
 - Site: hottopic.com
 - Address: `reduck/hottopic.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,11 +34,17 @@ npx @reduck-ai/cli@latest run --script reduck/hottopic.com/get-product
 - `rating` (number | null, required): Average customer rating out of 5.
 - `license` (string | null, required): The franchise or brand line the page links to, for example Sanrio.
 - `currency` (string, required): The currency of price, as a code: USD.
+- `delivery` (string | null, required): The first shipping method the page lists, in its words, for example Standard: Typically 3-8 business days. Free delivery over $75, exclusions apply.
+- `ships_to` (string | null, required): Null: Hot Topic names no delivery place. Its prices and delivery are one promise for the United States.
 - `variants` (array, required)
+- `condition` (string | null, required): Null: Hot Topic sells new items and shows no condition.
 - `list_price` (number | null, required): Price before the discount, in US dollars, when the page shows one.
 - `breadcrumbs` (array, required): Category path of the product.
 - `description` (string | null, required)
+- `availability` (string | null, required): The stock line of Ship to Me, for example In Stock. Null while a product with sizes has no size picked: the page shows none then (see the availability of each variant).
+- `review_count` (integer | null, required): The number of reviews shown beside the stars. Null when the product has no rating.
 - `price_is_from` (boolean, required): True when the page shows the price as a starting price.
+- `shipping_price` (number | null, required): Null: the page gives free delivery only over an order total.
 
 ## FAQ
 
@@ -60,7 +66,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, license, currency, variants, list_price, breadcrumbs, description, price_is_from.
+It returns id, url, name, brand, price, images, rating, license, currency, delivery, ships_to, variants, condition, list_price, breadcrumbs, description, availability, review_count, price_is_from, shipping_price.
 
 ### Do I need to be logged in to hottopic.com?
 

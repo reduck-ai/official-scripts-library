@@ -1,10 +1,10 @@
 # Remove item from Framework US bag
 
-Automatically remove item from Framework US bag on frame.work. Remove one line from the bag of the Framework US store, without signing in, by its line id (from list_cart_items or add_to_cart). The whole line goes, whatever its quantity. Returns the line removed and the bag after the removal: its remaining lines, item count, subtotal and total. Fails with a UserError when the bag has no line with that id, naming the ids it has. The bag lives in the browser's cookies: run it in the same browser as add_to_cart. Callers must run it on a managed browser with a proxy in the United States (browser "cloud", country "US"): from other countries frame.work serves another store.
+Automatically remove item from Framework US bag on frame.work. Remove one line from the bag of the Framework US store, without signing in, by its line id (from list_cart_items or add_to_cart). The whole line goes, whatever its quantity. Returns the line removed and the bag after the removal: its remaining lines, item count, subtotal and total. Fails with a UserError when the bag has no line with that id, naming the ids it has. The bag lives in the browser's cookies: run it in the same browser as add_to_cart.
 
 - Site: frame.work
 - Address: `reduck/frame.work/remove_from_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,7 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/frame.work/remove_from_cart
 
 ### What does "Remove item from Framework US bag" do?
 
-Remove one line from the bag of the Framework US store, without signing in, by its line id (from list_cart_items or add_to_cart). The whole line goes, whatever its quantity. Returns the line removed and the bag after the removal: its remaining lines, item count, subtotal and total. Fails with a UserError when the bag has no line with that id, naming the ids it has. The bag lives in the browser's cookies: run it in the same browser as add_to_cart. Callers must run it on a managed browser with a proxy in the United States (browser "cloud", country "US"): from other countries frame.work serves another store.
+Remove one line from the bag of the Framework US store, without signing in, by its line id (from list_cart_items or add_to_cart). The whole line goes, whatever its quantity. Returns the line removed and the bag after the removal: its remaining lines, item count, subtotal and total. Fails with a UserError when the bag has no line with that id, naming the ids it has. The bag lives in the browser's cookies: run it in the same browser as add_to_cart.
 
 ### How do I automatically remove item from Framework US bag on frame.work?
 

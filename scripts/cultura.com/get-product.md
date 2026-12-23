@@ -4,7 +4,7 @@ Automatically get Cultura product on cultura.com. Get the details of one Cultura
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/get-product`
-- Updated: 2026-12-21 (v12)
+- Updated: 2026-12-22 (v13)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -4,7 +4,7 @@ Automatically search Intersport products on intersport.fr. Get the Intersport Fr
 
 - Site: intersport.fr
 - Address: `reduck/intersport.fr/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-19 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/intersport.fr/search-products
 
 ### What does "Search Intersport products" do?
 
-Search intersport.fr by keyword.
+Search intersport.fr by keyword, 40 products a page: each product's code, link, name, brand, colour, price, crossed-out price, stock flag, picture, rating and review count.
 
 ### How do I automatically search Intersport products on intersport.fr?
 

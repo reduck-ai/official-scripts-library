@@ -4,7 +4,7 @@ Automatically search J.Crew products on jcrew.com. Get the J.Crew products that 
 
 - Site: jcrew.com
 - Address: `reduck/jcrew.com/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-19 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/jcrew.com/search-products
 
 ### What does "Search J.Crew products" do?
 
-Search J.Crew (jcrew.com, US) products by keywords, 60 a page: code, name, link, the price to pay that its card shows first and the card's picture, list price, lowest and highest sale price of its colors in US dollars, largest discount in percent, fit, badge, rating, review count and colors of each, plus the total count and the number of pages. A search with no match gives an empty list and a zero total, and a page past the last one gives an empty list. When J.Crew sends the keywords to another page instead of search results, redirected_to gives that page. Runs on a cloud browser without a proxy.
+Search J.Crew (jcrew.com, US) products by keywords, 60 a page: code, name, link, the price to pay that its card shows first and the card's picture, list price, lowest and highest sale price of its colors in US dollars, largest discount in percent, fit, badge, rating, review count and colors of each, plus the total count and the number of pages. A search with no match gives an empty list and a zero total, and a page past the last one gives an empty list. When J.Crew sends the keywords to another page instead of search results, redirected_to gives that page.
 
 ### How do I automatically search J.Crew products on jcrew.com?
 

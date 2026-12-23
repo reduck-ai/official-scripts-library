@@ -1,10 +1,10 @@
 # Get JBL US product reviews
 
-Automatically get JBL US product reviews on jbl.com. Read the customer reviews of one product of JBL's US store (www.jbl.com), from its URL or its id (product id such as TUNE530BT or variant SKU, as search-products and get-product return them), one page of 30 at a time, in the sort orders of the store's reviews panel (highest rating first by default, lowest first, most recent). Returns the total number of reviews, has_next_page, the average rating, the count per star, and each review with id, title, text, stars, nickname, location, date, recommended, helpful and not-helpful votes, the site it was syndicated from, and its photos. A product without reviews returns total 0 and no reviews. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): other browsers are sent to another country's JBL store.
+Automatically get JBL US product reviews on jbl.com. Read the customer reviews of one product of JBL's US store (www.jbl.com), from its URL or its id (product id such as TUNE530BT or variant SKU, as search-products and get-product return them), one page of 30 at a time, in the sort orders of the store's reviews panel (highest rating first by default, lowest first, most recent). Returns the total number of reviews, has_next_page, the average rating, the count per star, and each review with id, title, text, stars, nickname, location, date, recommended, helpful and not-helpful votes, the site it was syndicated from, and its photos. A product without reviews returns total 0 and no reviews.
 
 - Site: jbl.com
 - Address: `reduck/jbl.com/get-product-reviews`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/jbl.com/get-product-reviews
 
 ### What does "Get JBL US product reviews" do?
 
-Read the customer reviews of one product of JBL's US store (www.jbl.com), from its URL or its id (product id such as TUNE530BT or variant SKU, as search-products and get-product return them), one page of 30 at a time, in the sort orders of the store's reviews panel (highest rating first by default, lowest first, most recent). Returns the total number of reviews, has_next_page, the average rating, the count per star, and each review with id, title, text, stars, nickname, location, date, recommended, helpful and not-helpful votes, the site it was syndicated from, and its photos. A product without reviews returns total 0 and no reviews. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): other browsers are sent to another country's JBL store.
+Read the customer reviews of one product of JBL's US store (www.jbl.com), from its URL or its id (product id such as TUNE530BT or variant SKU, as search-products and get-product return them), one page of 30 at a time, in the sort orders of the store's reviews panel (highest rating first by default, lowest first, most recent). Returns the total number of reviews, has_next_page, the average rating, the count per star, and each review with id, title, text, stars, nickname, location, date, recommended, helpful and not-helpful votes, the site it was syndicated from, and its photos. A product without reviews returns total 0 and no reviews.
 
 ### How do I automatically get JBL US product reviews on jbl.com?
 

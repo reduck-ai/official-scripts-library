@@ -1,10 +1,10 @@
 # List Harman Kardon US cart items
 
-Automatically list Harman Kardon US cart items on harmankardon.com. List the items in the cart of the browser on Harman Kardon's US store (www.harmankardon.com), without signing in, as the cart page shows them: SKU, name, URL, attributes (color, brand), quantity, unit price and price before the discount in USD, deal label, line total and picture, with the cart subtotal and item count. An empty cart returns no items. The cart lives in the browser that filled it: run it in the same browser as add_to_cart. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), like the other Harman stores.
+Automatically list Harman Kardon US cart items on harmankardon.com. List the items in the cart of the browser on Harman Kardon's US store (www.harmankardon.com), without signing in, as the cart page shows them: SKU, name, URL, attributes (color, brand), quantity, unit price and price before the discount in USD, deal label, line total and picture, with the cart subtotal and item count. An empty cart returns no items. The cart lives in the browser that filled it: run it in the same browser as add_to_cart.
 
 - Site: harmankardon.com
 - Address: `reduck/harmankardon.com/list_cart_items`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,7 +31,7 @@ It takes no input.
 
 ### What does "List Harman Kardon US cart items" do?
 
-List the items in the cart of the browser on Harman Kardon's US store (www.harmankardon.com), without signing in, as the cart page shows them: SKU, name, URL, attributes (color, brand), quantity, unit price and price before the discount in USD, deal label, line total and picture, with the cart subtotal and item count. An empty cart returns no items. The cart lives in the browser that filled it: run it in the same browser as add_to_cart. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), like the other Harman stores.
+List the items in the cart of the browser on Harman Kardon's US store (www.harmankardon.com), without signing in, as the cart page shows them: SKU, name, URL, attributes (color, brand), quantity, unit price and price before the discount in USD, deal label, line total and picture, with the cart subtotal and item count. An empty cart returns no items. The cart lives in the browser that filled it: run it in the same browser as add_to_cart.
 
 ### How do I automatically list Harman Kardon US cart items on harmankardon.com?
 

@@ -4,7 +4,7 @@ Automatically get JouéClub product on joueclub.fr. Reads one product of the Jou
 
 - Site: joueclub.fr
 - Address: `reduck/joueclub.fr/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,9 @@ npx @reduck-ai/cli@latest run --script reduck/joueclub.fr/get-product
 - `rating` (number | null, required): Average stars out of 5 (Avis Vérifiés). Null without reviews.
 - `reviews` (array, required): The reviews the page shows (the most recent, up to 5).
 - `currency` (string | null, required): ISO 4217 code, EUR. Null when the page shows no price.
+- `delivery` (string | null, required): The delivery line: the Livraison offerte offer as the page writes it (Livraison offerte sur la marque LEGO), else the row of the product's parcel type, for example Colis Normal : 6,99 € - 2 à 4 jours ouvrés. Null when the page gives none.
 - `mentions` (array, required): The warnings of the page, for example Attention : À utiliser sous la surveillance d'un adulte.
+- `condition` (null, required): Always null: JouéClub sells new products and its page shows no condition.
 - `image_url` (string | null, required): The main picture, at its original size.
 - `breadcrumb` (array, required): The category path of the page.
 - `list_price` (number | null, required): The struck-through price, with VAT. Null when there is no discount.
@@ -42,6 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/joueclub.fr/get-product
 - `availability` (string | null, required): The online stock status as the site writes it, for example En stock.
 - `review_count` (integer, required): The number of reviews that rating is the average of.
 - `dimensions_cm` (object | null, required): Length, width and height of the product in cm. Null when the page gives none.
+- `shipping_price` (number | null, required): The price in EUR of delivery in 2 to 4 working days for the product's parcel type, from the table of Voir toutes les options de livraison (Colis Normal 6,99). Null with a Livraison offerte offer (it holds conditions, see delivery), with a supplier's direct delivery, or with no price.
 - `available_online` (boolean, required): True when the site can deliver the product.
 - `type` (string | null, optional): simple for one product, another value for a product with variants.
 - `discount_label` (string | null, optional): For example -30%. Null without a discount.
@@ -66,7 +69,7 @@ Optional: url, product_id.
 
 ### What does it return?
 
-It returns age, ref, url, name, type, brand, deals, price, images, rating, reviews, currency, mentions, image_url, breadcrumb, list_price, product_id, description, availability, review_count, dimensions_cm, discount_label, available_online.
+It returns age, ref, url, name, type, brand, deals, price, images, rating, reviews, currency, delivery, mentions, condition, image_url, breadcrumb, list_price, product_id, description, availability, review_count, dimensions_cm, discount_label, shipping_price, available_online.
 
 ### Do I need to be logged in to joueclub.fr?
 

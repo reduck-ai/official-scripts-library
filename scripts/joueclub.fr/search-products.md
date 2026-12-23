@@ -4,7 +4,7 @@ Automatically search JouéClub products on joueclub.fr. Searches the JouéClub (
 
 - Site: joueclub.fr
 - Address: `reduck/joueclub.fr/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

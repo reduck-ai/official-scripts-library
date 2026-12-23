@@ -1,10 +1,10 @@
 # List JBL US deals
 
-Automatically list JBL US deals on jbl.com. List the products on sale in JBL's US store (www.jbl.com): the sale pages its menu links (Sale, Holiday Sale, Pro Audio sale, refurbished speakers and headphones). Returns the deals pages in tabs (pass one id back as tab; without it the main Sale page is read), the total the page counts, and one page of products (15, as the store pages them; pass page for the next) with name, product id, variant id, category, URL, price and price before the discount in USD, the deal label (e.g. "Save 33%"), badges and picture. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): other browsers are sent to another country's JBL store.
+Automatically list JBL US deals on jbl.com. List the products on sale in JBL's US store (www.jbl.com): the sale pages its menu links (Sale, Holiday Sale, Pro Audio sale, refurbished speakers and headphones). Returns the deals pages in tabs (pass one id back as tab; without it the main Sale page is read), the total the page counts, and one page of products (15, as the store pages them; pass page for the next) with name, product id, variant id, category, URL, price and price before the discount in USD, the deal label (e.g. "Save 33%"), badges and picture.
 
 - Site: jbl.com
 - Address: `reduck/jbl.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/jbl.com/list_deals
 
 ### What does "List JBL US deals" do?
 
-List the products on sale in JBL's US store (www.jbl.com): the sale pages its menu links (Sale, Holiday Sale, Pro Audio sale, refurbished speakers and headphones). Returns the deals pages in tabs (pass one id back as tab; without it the main Sale page is read), the total the page counts, and one page of products (15, as the store pages them; pass page for the next) with name, product id, variant id, category, URL, price and price before the discount in USD, the deal label (e.g. "Save 33%"), badges and picture. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"): other browsers are sent to another country's JBL store.
+List the products on sale in JBL's US store (www.jbl.com): the sale pages its menu links (Sale, Holiday Sale, Pro Audio sale, refurbished speakers and headphones). Returns the deals pages in tabs (pass one id back as tab; without it the main Sale page is read), the total the page counts, and one page of products (15, as the store pages them; pass page for the next) with name, product id, variant id, category, URL, price and price before the discount in USD, the deal label (e.g. "Save 33%"), badges and picture.
 
 ### How do I automatically list JBL US deals on jbl.com?
 

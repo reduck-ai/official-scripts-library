@@ -4,7 +4,7 @@ Automatically search Gifi products on gifi.fr. Get the Gifi products that match 
 
 - Site: gifi.fr
 - Address: `reduck/gifi.fr/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-19 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

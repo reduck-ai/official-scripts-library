@@ -4,7 +4,7 @@ Automatically get Galaxus France product on galaxus.fr. Fetch one Galaxus France
 
 - Site: galaxus.fr
 - Address: `reduck/galaxus.fr/get-product`
-- Updated: 2026-12-10 (v2)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,8 +36,10 @@ npx @reduck-ai/cli@latest run --script reduck/galaxus.fr/get-product
 - `rating` (number | null, optional): Average customer rating out of 5. Null when nobody rated the product.
 - `summary` (array, optional): The page's key points.
 - `category` (string | null, optional): The product type, in French.
+- `delivery` (string | null, optional): The delivery line of the page, in French. Null when the page shows none.
 - `offer_id` (string | null, optional): The id of the featured offer.
 - `variants` (array, optional): The versions of the product the page offers (color, size), this one included, each a product of its own. Empty when there are none.
+- `condition` (string | null, optional): The condition of a used item, in the page's words. Null for a new item.
 - `incentive` (string | null, optional): A short promotional text, when there is one.
 - `breadcrumb` (array, optional): Category path, in French.
 - `list_price` (number | null, optional): The struck-through comparison price in euros. Null when the page shows none.
@@ -48,16 +50,17 @@ npx @reduck-ai/cli@latest run --script reduck/galaxus.fr/get-product
 - `delivery_to` (string | null, optional): Last day of the delivery window, ISO 8601 in UTC.
 - `description` (string | null, optional): Product description as plain text, in French.
 - `launches_at` (string | null, optional): Release date of a product not yet on sale.
-- `availability` (string | null, optional): The availability icon as the site codes it, for example TICK or FULL. delivery_text and stock_text say it in words.
+- `availability` (string | null, optional): The stock line of the page in its words, else its delivery line. Null when the page shows neither.
 - `review_count` (integer, optional)
 - `delivery_date` (string | null, optional): The delivery date the page shows when it gives one day, ISO 8601 in UTC (midnight in France).
 - `delivery_from` (string | null, optional): First day of the delivery window, ISO 8601 in UTC. Same as delivery_date when the page gives one day.
-- `delivery_text` (string | null, optional): The delivery line of the page, in French.
+- `delivery_text` (string | null, optional): The same line as delivery.
 - `price_history` (object | null, optional): The summary of the page's price chart.
 - `return_policy` (string | null, optional)
 - `shipping_text` (string | null, optional): The shipping line under the cart button, in French.
 - `price_excl_vat` (number | null, optional)
 - `seller_country` (string | null, optional): Country of the marketplace seller, as a code. Null for Galaxus.
+- `shipping_price` (number | null, optional): What delivery adds to price, in euros: 0 when the page says that shipping is free. Null when the page sets a condition or shows no shipping line.
 - `specifications` (array, optional): Every specification of the page, in French, with its group.
 - `stock_location` (string | null, optional): Where the stock is, as the site codes it, for example OnCentralWarehouseStock or OnThirdPartySupplierStock.
 - `stock_quantity` (integer | null, optional): Units in stock as the site counts them.
@@ -65,6 +68,7 @@ npx @reduck-ai/cli@latest run --script reduck/galaxus.fr/get-product
 - `list_price_type` (string | null, optional): What the struck-through price is, as the site codes it, for example SALES_PRICE_BEFORE or NEW (the price new, for a used item).
 - `warranty_months` (integer | null, optional): Statutory warranty in months.
 - `minimum_quantity` (integer | null, optional)
+- `availability_icon` (string | null, optional): The availability icon as the site codes it, for example TICK or FULL.
 - `delivery_zip_code` (string | null, optional): The postcode the delivery estimate is for. Without a delivery place set, Galaxus estimates one.
 - `important_remarks` (array, optional)
 - `test_report_count` (integer, optional): Number of external test reports.
@@ -93,7 +97,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, images, labels, offers, rating, seller, summary, category, currency, offer_id, variants, incentive, requested, breadcrumb, list_price, offer_type, product_id, properties, seller_url, stock_text, delivery_to, description, launches_at, availability, review_count, delivery_date, delivery_from, delivery_text, price_history, return_policy, shipping_text, price_excl_vat, seller_country, specifications, stock_location, stock_quantity, can_add_to_cart, list_price_type, warranty_months, minimum_quantity, delivery_zip_code, important_remarks, test_report_count, test_report_grade, key_specifications, discount_percentage, manufacturer_number.
+It returns ean, url, name, brand, price, images, labels, offers, rating, seller, summary, category, currency, delivery, offer_id, variants, condition, incentive, requested, breadcrumb, list_price, offer_type, product_id, properties, seller_url, stock_text, delivery_to, description, launches_at, availability, review_count, delivery_date, delivery_from, delivery_text, price_history, return_policy, shipping_text, price_excl_vat, seller_country, shipping_price, specifications, stock_location, stock_quantity, can_add_to_cart, list_price_type, warranty_months, minimum_quantity, availability_icon, delivery_zip_code, important_remarks, test_report_count, test_report_grade, key_specifications, discount_percentage, manufacturer_number.
 
 ### Do I need to be logged in to galaxus.fr?
 

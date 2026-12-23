@@ -4,7 +4,7 @@ Automatically search Carrefour products on carrefour.fr. Search Carrefour.fr pro
 
 - Site: carrefour.fr
 - Address: `reduck/carrefour.fr/search-products`
-- Updated: 2026-12-21 (v11)
+- Updated: 2026-12-22 (v12)
 - Author: Reduck AI (reduck)
 
 ## About

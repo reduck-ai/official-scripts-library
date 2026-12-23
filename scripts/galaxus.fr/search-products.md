@@ -4,7 +4,7 @@ Automatically search Galaxus France products on galaxus.fr. Search Galaxus Franc
 
 - Site: galaxus.fr
 - Address: `reduck/galaxus.fr/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

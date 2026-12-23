@@ -4,7 +4,7 @@ Automatically list the items in the Gap cart on gap.com. Get the lines of the Ga
 
 - Site: gap.com
 - Address: `reduck/gap.com/list_cart_items`
-- Updated: 2026-11-30 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,9 +25,9 @@ It takes no input.
 
 ## Output
 
-- `count` (integer, required)
+- `count` (integer, required): Number of units in the bag.
 - `lines` (array, required)
-- `total` (number | null, required)
+- `total` (number | null, required): Estimated total in US dollars, before tax and shipping.
 
 ## FAQ
 

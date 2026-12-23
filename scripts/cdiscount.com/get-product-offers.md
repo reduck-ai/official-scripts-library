@@ -4,7 +4,7 @@ Automatically get Cdiscount product offers on cdiscount.com. List every seller's
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/get-product-offers`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-22 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

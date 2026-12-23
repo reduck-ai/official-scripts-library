@@ -1,10 +1,10 @@
 # Get Harman Kardon US product
 
-Automatically get Harman Kardon US product on harmankardon.com. Read one product of Harman Kardon's US store (www.harmankardon.com) from its URL or its id (the product id such as ONYX-STUDIO-8-, or a variant SKU such as HKOS8CPNAM, as search-products returns them). Returns every field of its page: name, product and variant ids, description, brand, price and price before the discount in USD, deal label (e.g. "Save 80%"), availability and in_stock, rating, review count and the reviews the page shows, pictures, breadcrumb, the color picker with each value's variant SKU and state, the spec rows, and the return window. An id or URL that is not a product of the store fails with a user error. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), like the other Harman stores.
+Automatically get Harman Kardon US product on harmankardon.com. Read one product of Harman Kardon's US store (www.harmankardon.com) from its URL or its id (the product id such as ONYX-STUDIO-8-, or a variant SKU such as HKOS8CPNAM, as search-products returns them). Returns every field of its page: name, product and variant ids, description, brand, price and price before the discount in USD, deal label (e.g. "Save 80%"), availability and in_stock, rating, review count and the reviews the page shows, pictures, breadcrumb, the color picker with each value's variant SKU and state, the spec rows, and the return window. An id or URL that is not a product of the store fails with a user error.
 
 - Site: harmankardon.com
 - Address: `reduck/harmankardon.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -51,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/harmankardon.com/get-product
 
 ### What does "Get Harman Kardon US product" do?
 
-Read one product of Harman Kardon's US store (www.harmankardon.com) from its URL or its id (the product id such as ONYX-STUDIO-8-, or a variant SKU such as HKOS8CPNAM, as search-products returns them). Returns every field of its page: name, product and variant ids, description, brand, price and price before the discount in USD, deal label (e.g. "Save 80%"), availability and in_stock, rating, review count and the reviews the page shows, pictures, breadcrumb, the color picker with each value's variant SKU and state, the spec rows, and the return window. An id or URL that is not a product of the store fails with a user error. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), like the other Harman stores.
+Read one product of Harman Kardon's US store (www.harmankardon.com) from its URL or its id (the product id such as ONYX-STUDIO-8-, or a variant SKU such as HKOS8CPNAM, as search-products returns them). Returns every field of its page: name, product and variant ids, description, brand, price and price before the discount in USD, deal label (e.g. "Save 80%"), availability and in_stock, rating, review count and the reviews the page shows, pictures, breadcrumb, the color picker with each value's variant SKU and state, the spec rows, and the return window. An id or URL that is not a product of the store fails with a user error.
 
 ### How do I automatically get Harman Kardon US product on harmankardon.com?
 

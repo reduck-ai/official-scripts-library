@@ -1,10 +1,10 @@
 # List Harman Kardon US deals
 
-Automatically list Harman Kardon US deals on harmankardon.com. List the products on sale in Harman Kardon's US store (www.harmankardon.com): the deals pages its menu links (its Sale page, which points to the current sales event such as Black Friday, and refurbished speakers). Returns the deals pages in tabs (pass one id back as tab; without it the Sale page is read), the total the page counts, and one page of products (pass page for the next) with name, product id, variant id, category, URL, price and price before the discount in USD, the deal label (e.g. "Save 80%"), badges and picture. A deals page with no product returns deals empty. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), like the other Harman stores.
+Automatically list Harman Kardon US deals on harmankardon.com. List the products on sale in Harman Kardon's US store (www.harmankardon.com): the deals pages its menu links (its Sale page, which points to the current sales event such as Black Friday, and refurbished speakers). Returns the deals pages in tabs (pass one id back as tab; without it the Sale page is read), the total the page counts, and one page of products (pass page for the next) with name, product id, variant id, category, URL, price and price before the discount in USD, the deal label (e.g. "Save 80%"), badges and picture. A deals page with no product returns deals empty.
 
 - Site: harmankardon.com
 - Address: `reduck/harmankardon.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/harmankardon.com/list_deals
 
 ### What does "List Harman Kardon US deals" do?
 
-List the products on sale in Harman Kardon's US store (www.harmankardon.com): the deals pages its menu links (its Sale page, which points to the current sales event such as Black Friday, and refurbished speakers). Returns the deals pages in tabs (pass one id back as tab; without it the Sale page is read), the total the page counts, and one page of products (pass page for the next) with name, product id, variant id, category, URL, price and price before the discount in USD, the deal label (e.g. "Save 80%"), badges and picture. A deals page with no product returns deals empty. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), like the other Harman stores.
+List the products on sale in Harman Kardon's US store (www.harmankardon.com): the deals pages its menu links (its Sale page, which points to the current sales event such as Black Friday, and refurbished speakers). Returns the deals pages in tabs (pass one id back as tab; without it the Sale page is read), the total the page counts, and one page of products (pass page for the next) with name, product id, variant id, category, URL, price and price before the discount in USD, the deal label (e.g. "Save 80%"), badges and picture. A deals page with no product returns deals empty.
 
 ### How do I automatically list Harman Kardon US deals on harmankardon.com?
 

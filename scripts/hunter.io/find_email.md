@@ -4,7 +4,7 @@ Automatically find Email (Hunter) on hunter.io. Find a person's professional ema
 
 - Site: hunter.io
 - Address: `reduck/hunter.io/find_email`
-- Updated: 2026-11-30 (v16)
+- Updated: 2026-12-22 (v17)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/hunter.io/find_email
 - `full_name` (string, required)
 - `linkedin_url` (string | null, required)
 - `confidence_score` (integer | null, required)
-- `reason` (any, optional): Why no email was returned: not_found (Hunter has none), opted_out (Hunter was asked not to process this person). null when found.
+- `reason` (string | null, optional): Why no email was returned: not_found (Hunter has none), opted_out (Hunter was asked not to process this person). null when found.
 
 ## FAQ
 

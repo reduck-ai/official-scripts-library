@@ -1,10 +1,10 @@
 # Search JCPenney products
 
-Automatically search JCPenney products on jcpenney.com. Search jcpenney.com by free-text query, with the site's sort orders, one page of up to 48 results at a time. Each result gives its id, name, URL, brand, price as the card shows it first (the price with code when a coupon applies), the highest price of its range, the price before the discount, the price type ("SALE PRICE"), the coupon code, the marketing label ("GOTTA HAVE IT PRICE!"), badges, rating, review count, colours and pictures. Returns total_results and has_next_page; an empty items list when nothing matches. Prices are in US dollars. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically search JCPenney products on jcpenney.com. Search jcpenney.com by free-text query, with the site's sort orders, one page of up to 48 results at a time. Each result gives its id, name, URL, brand, price as the card shows it first (the price with code when a coupon applies), the highest price of its range, the price before the discount, the price type ("SALE PRICE"), the coupon code, the marketing label ("GOTTA HAVE IT PRICE!"), badges, rating, review count, colours and pictures. Returns total_results and has_next_page; an empty items list when nothing matches. Prices are in US dollars.
 
 - Site: jcpenney.com
 - Address: `reduck/jcpenney.com/search-products`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-20 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/jcpenney.com/search-products
 
 ### What does "Search JCPenney products" do?
 
-Search jcpenney.com by free-text query, with the site's sort orders, one page of up to 48 results at a time. Each result gives its id, name, URL, brand, price as the card shows it first (the price with code when a coupon applies), the highest price of its range, the price before the discount, the price type ("SALE PRICE"), the coupon code, the marketing label ("GOTTA HAVE IT PRICE!"), badges, rating, review count, colours and pictures. Returns total_results and has_next_page; an empty items list when nothing matches. Prices are in US dollars. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Search jcpenney.com by free-text query, with the site's sort orders, one page of up to 48 results at a time. Each result gives its id, name, URL, brand, price as the card shows it first (the price with code when a coupon applies), the highest price of its range, the price before the discount, the price type ("SALE PRICE"), the coupon code, the marketing label ("GOTTA HAVE IT PRICE!"), badges, rating, review count, colours and pictures. Returns total_results and has_next_page; an empty items list when nothing matches. Prices are in US dollars.
 
 ### How do I automatically search JCPenney products on jcpenney.com?
 

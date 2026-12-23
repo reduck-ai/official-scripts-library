@@ -4,7 +4,7 @@ Automatically list JouéClub deals on joueclub.fr. Lists the products of the Jou
 
 - Site: joueclub.fr
 - Address: `reduck/joueclub.fr/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

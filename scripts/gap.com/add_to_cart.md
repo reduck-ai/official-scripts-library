@@ -4,7 +4,7 @@ Automatically add a product to the Gap cart on gap.com. Add a size of a Gap US p
 
 - Site: gap.com
 - Address: `reduck/gap.com/add_to_cart`
-- Updated: 2026-12-01 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,10 +1,10 @@
 # List JCPenney deals
 
-Automatically list JCPenney deals on jcpenney.com. List the products of jcpenney.com's Sale page, 48 at a time: each deal's id, name, URL, brand, price as the card shows it first (the price with code when a coupon applies), the highest price of its range, the price before the discount, the price type, the coupon code, the deal label ("HOLIDAY HOT DEALS!", "FLASH SALE!"), badges, rating, review count, colours and pictures. tabs lists the deal kinds the page offers (Sale, Clearance, Flash Sale, Buy 1 Get 1…) with their product count; pass a tab's id as tab to read that kind only. Without tab it reads Sale. Pass page for the next 48; has_next_page says when to stop. Prices are in US dollars. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically list JCPenney deals on jcpenney.com. List the products of jcpenney.com's Sale page, 48 at a time: each deal's id, name, URL, brand, price as the card shows it first (the price with code when a coupon applies), the highest price of its range, the price before the discount, the price type, the coupon code, the deal label ("HOLIDAY HOT DEALS!", "FLASH SALE!"), badges, rating, review count, colours and pictures. tabs lists the deal kinds the page offers (Sale, Clearance, Flash Sale, Buy 1 Get 1…) with their product count; pass a tab's id as tab to read that kind only. Without tab it reads Sale. Pass page for the next 48; has_next_page says when to stop. Prices are in US dollars.
 
 - Site: jcpenney.com
 - Address: `reduck/jcpenney.com/list_deals`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/jcpenney.com/list_deals
 
 ### What does "List JCPenney deals" do?
 
-List the products of jcpenney.com's Sale page, 48 at a time: each deal's id, name, URL, brand, price as the card shows it first (the price with code when a coupon applies), the highest price of its range, the price before the discount, the price type, the coupon code, the deal label ("HOLIDAY HOT DEALS!", "FLASH SALE!"), badges, rating, review count, colours and pictures. tabs lists the deal kinds the page offers (Sale, Clearance, Flash Sale, Buy 1 Get 1…) with their product count; pass a tab's id as tab to read that kind only. Without tab it reads Sale. Pass page for the next 48; has_next_page says when to stop. Prices are in US dollars. When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+List the products of jcpenney.com's Sale page, 48 at a time: each deal's id, name, URL, brand, price as the card shows it first (the price with code when a coupon applies), the highest price of its range, the price before the discount, the price type, the coupon code, the deal label ("HOLIDAY HOT DEALS!", "FLASH SALE!"), badges, rating, review count, colours and pictures. tabs lists the deal kinds the page offers (Sale, Clearance, Flash Sale, Buy 1 Get 1…) with their product count; pass a tab's id as tab to read that kind only. Without tab it reads Sale. Pass page for the next 48; has_next_page says when to stop. Prices are in US dollars.
 
 ### How do I automatically list JCPenney deals on jcpenney.com?
 

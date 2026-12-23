@@ -4,7 +4,7 @@ Automatically search Garmin products on garmin.com. Search the Garmin US store a
 
 - Site: garmin.com
 - Address: `reduck/garmin.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-19 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

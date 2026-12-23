@@ -4,7 +4,7 @@ Automatically get E.Leclerc product on e.leclerc. Get the details of one E.Lecle
 
 - Site: e.leclerc
 - Address: `reduck/e.leclerc/get-product`
-- Updated: 2026-12-19 (v6)
+- Updated: 2026-12-22 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/e.leclerc/get-product
 - `rating` (number | null, required): The product's average rating out of 5, unrounded (the page rounds it to one decimal). Null when nobody rated it.
 - `currency` (string, required)
 - `delivery` (string | null, required): The line of that delivery option, in the page's words, with its price and dates ("Livraison standard OFFERTE - Prévue le 23/12/26"). Null when the page lists none, as for a product sold in stores only.
+- `ships_to` (string | null, required): The place the page names for its delivery line. Always null: e.leclerc names none, and gives one delivery promise for France whatever store is chosen.
 - `condition` (string | null, required): The condition of the offer of price ("Neuf"). Null when the page sells no offer online, as for a product sold in stores only.
 - `availability` (string | null, required): The stock line of the buy box, in the page's words ("En stock", "Disponible en magasin"). Null when it shows none.
 - `review_count` (integer | null, required): The number of reviews shown beside the rating. Null when there is none.
@@ -68,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, specs, images, rating, seller, category, currency, delivery, in_stock, offer_id, condition, image_urls, list_price, description, availability, offers_count, review_count, shipping_price.
+It returns id, url, name, brand, price, specs, images, rating, seller, category, currency, delivery, in_stock, offer_id, ships_to, condition, image_urls, list_price, description, availability, offers_count, review_count, shipping_price.
 
 ### Do I need to be logged in to e.leclerc?
 

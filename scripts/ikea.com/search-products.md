@@ -4,7 +4,7 @@ Automatically search IKEA France products on ikea.com. Search the IKEA France sh
 
 - Site: ikea.com
 - Address: `reduck/ikea.com/search-products`
-- Updated: 2026-12-16 (v8)
+- Updated: 2026-12-20 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -24,6 +24,7 @@ npx @reduck-ai/cli@latest run --script reduck/ikea.com/search-products
 - `query` (string, required): Free-text search, in French, for example "bougie" or "étagère blanche".
 - `page` (integer, optional): Page of results, 24 products per page, starting at 1.
 - `sort` (string, optional): Sort order of the site.
+- `zipCode` (string, optional): A French postcode, for example 69001: the site then names it as the place it delivers to.
 
 ## Output
 
@@ -38,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/ikea.com/search-products
 
 ### What does "Search IKEA France products" do?
 
-Search the IKEA France shop (ikea.com/fr/fr, prices in euros) by free text, with the site's own sort order. Returns one page of 24 results: the total number of products, whether another page exists, and for each product its article number, name, type, size, link, price, rating, colors, number of other variants and whether it can be bought online. Delivery and its price stay empty: the result cards show neither. Stop paging when has_next_page is false. A search with no match returns an empty list. Pass the article number to Get IKEA France product. When IKEA refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search the IKEA France shop (ikea.com/fr/fr, prices in euros) by free text, with the site's own sort order. Returns one page of 24 results: the total number of products, whether another page exists, and for each product its article number, name, type, size, link, price, rating, colors, number of other variants and whether it can be bought online. Give a French postcode to have the site deliver there: each product then names it. Delivery and its price stay empty: the result cards show neither. Stop paging when has_next_page is false. A search with no match returns an empty list. Pass the article number to Get IKEA France product.
 
 ### How do I automatically search IKEA France products on ikea.com?
 
@@ -50,7 +51,7 @@ You do not need one. "Search IKEA France products" drives the real ikea.com page
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort.
+Required: query. Optional: page, sort, zipCode.
 
 ### What does it return?
 

@@ -1,10 +1,10 @@
 # Add Harman Kardon US product to cart
 
-Automatically add Harman Kardon US product to cart on harmankardon.com. Put one product of Harman Kardon's US store (www.harmankardon.com) in the cart of the browser, without signing in: from its URL or its variant SKU (e.g. HKOS8BLKAM; pick the color with the variant_id that get-product lists), with a quantity. Returns the store's message, the cart line of the product after the add (SKU, name, quantity, unit price, color), the number of items in the cart and its subtotal. A product the store does not offer to order, or a quantity it refuses, fails with a user error that gives the store's words. The cart lives in that browser only. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), like the other Harman stores.
+Automatically add Harman Kardon US product to cart on harmankardon.com. Put one product of Harman Kardon's US store (www.harmankardon.com) in the cart of the browser, without signing in: from its URL or its variant SKU (e.g. HKOS8BLKAM; pick the color with the variant_id that get-product lists), with a quantity. Returns the store's message, the cart line of the product after the add (SKU, name, quantity, unit price, color), the number of items in the cart and its subtotal. A product the store does not offer to order, or a quantity it refuses, fails with a user error that gives the store's words. The cart lives in that browser only.
 
 - Site: harmankardon.com
 - Address: `reduck/harmankardon.com/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/harmankardon.com/add_to_cart
 
 ### What does "Add Harman Kardon US product to cart" do?
 
-Put one product of Harman Kardon's US store (www.harmankardon.com) in the cart of the browser, without signing in: from its URL or its variant SKU (e.g. HKOS8BLKAM; pick the color with the variant_id that get-product lists), with a quantity. Returns the store's message, the cart line of the product after the add (SKU, name, quantity, unit price, color), the number of items in the cart and its subtotal. A product the store does not offer to order, or a quantity it refuses, fails with a user error that gives the store's words. The cart lives in that browser only. Run it on a managed browser with a US proxy (browser: "cloud", country: "US"), like the other Harman stores.
+Put one product of Harman Kardon's US store (www.harmankardon.com) in the cart of the browser, without signing in: from its URL or its variant SKU (e.g. HKOS8BLKAM; pick the color with the variant_id that get-product lists), with a quantity. Returns the store's message, the cart line of the product after the add (SKU, name, quantity, unit price, color), the number of items in the cart and its subtotal. A product the store does not offer to order, or a quantity it refuses, fails with a user error that gives the store's words. The cart lives in that browser only.
 
 ### How do I automatically add Harman Kardon US product to cart on harmankardon.com?
 

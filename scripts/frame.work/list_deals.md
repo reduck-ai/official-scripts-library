@@ -1,10 +1,10 @@
 # List Framework US outlet deals
 
-Automatically list Framework US outlet deals on frame.work. List the products of the Framework US Outlet (marketplace filtered to refurbished, factory seconds and last-gen items): each product with SKU, name, link, picture, price in USD as the page shows it, price before discount when the card shows one, stock status and the outlet type. Optional tab: one outlet type from tabs. Callers must run it on a managed browser with a proxy in the United States (browser "cloud", country "US"): from other countries the site serves another store.
+Automatically list Framework US outlet deals on frame.work. List the products of the Framework US Outlet (marketplace filtered to refurbished, factory seconds and last-gen items): each product with SKU, name, link, picture, price in USD as the page shows it, price before discount when the card shows one, stock status and the outlet type. Optional tab: one outlet type from tabs.
 
 - Site: frame.work
 - Address: `reduck/frame.work/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/frame.work/list_deals
 
 ### What does "List Framework US outlet deals" do?
 
-List the products of the Framework US Outlet (marketplace filtered to refurbished, factory seconds and last-gen items): each product with SKU, name, link, picture, price in USD as the page shows it, price before discount when the card shows one, stock status and the outlet type. Optional tab: one outlet type from tabs. Callers must run it on a managed browser with a proxy in the United States (browser "cloud", country "US"): from other countries the site serves another store.
+List the products of the Framework US Outlet (marketplace filtered to refurbished, factory seconds and last-gen items): each product with SKU, name, link, picture, price in USD as the page shows it, price before discount when the card shows one, stock status and the outlet type. Optional tab: one outlet type from tabs.
 
 ### How do I automatically list Framework US outlet deals on frame.work?
 

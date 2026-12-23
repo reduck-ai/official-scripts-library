@@ -4,7 +4,7 @@ Automatically search Foot Locker France products on footlocker.fr. Searches Foot
 
 - Site: footlocker.fr
 - Address: `reduck/footlocker.fr/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

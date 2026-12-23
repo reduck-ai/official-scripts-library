@@ -4,7 +4,7 @@ Automatically list Jomashop deals on jomashop.com. List the products of a Jomash
 
 - Site: jomashop.com
 - Address: `reduck/jomashop.com/list_deals`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

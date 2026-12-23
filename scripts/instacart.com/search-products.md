@@ -4,7 +4,7 @@ Automatically search Instacart store products on instacart.com. Search one store
 
 - Site: instacart.com
 - Address: `reduck/instacart.com/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-21 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/instacart.com/search-products
 
 ### What does "Search Instacart store products" do?
 
-Search one store on Instacart.com (by its store slug, such as "wegmans" or "costco") for a free-text query, 40 results a page, at the delivery area Instacart has for this browser. Returns the total result count, the store's shop id and the postal code used, and for each product its item id, product id, link, name, brand, size, price in US dollars, regular price when on sale, unit price text, stock level and image. A query with no match, or a page past the last, returns an empty list.
+Search one store on Instacart.com (by its store slug, such as "wegmans" or "costco") for a free-text query, 40 results a page, at the delivery area Instacart has for this browser. Returns the total result count, the store's shop id and the postal code used, and for each product its item id, product id, link, name, brand, size, price in US dollars, regular price when on sale (also a loyalty-card "reg." price), the stock line ("Many in stock"), unit price text and image. A query with no match, or a page past the last, returns an empty list.
 
 ### How do I automatically search Instacart store products on instacart.com?
 

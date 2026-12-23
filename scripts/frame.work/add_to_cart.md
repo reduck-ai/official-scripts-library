@@ -1,10 +1,10 @@
 # Add Framework US product to bag
 
-Automatically add Framework US product to bag on frame.work. Put one product of the Framework US store (frame.work) in the bag, without signing in: the variant named by ?v=<SKU> in its URL (as search-products and get-product return it), with a quantity. Returns the bag line of that item after the add (name, link, quantity, line total) and the bag's item count, subtotal, estimated tax and total. Fails with a UserError when the product cannot be added now (out of stock, register interest), when the quantity is above what the page allows (9 at most), or when the URL is not a product of the store. Adding a variant that is already in the bag raises the quantity of its line. Callers must run it on a managed browser with a proxy in the United States (browser "cloud", country "US"): from other countries frame.work serves another store. The bag lives in the browser's cookies, so the cart scripts must run in the same browser to see it.
+Automatically add Framework US product to bag on frame.work. Put one product of the Framework US store (frame.work) in the bag, without signing in: the variant named by ?v=<SKU> in its URL (as search-products and get-product return it), with a quantity. Returns the bag line of that item after the add (name, link, quantity, line total) and the bag's item count, subtotal, estimated tax and total. Fails with a UserError when the product cannot be added now (out of stock, register interest), when the quantity is above what the page allows (9 at most), or when the URL is not a product of the store. Adding a variant that is already in the bag raises the quantity of its line. The bag lives in the browser's cookies, so the cart scripts must run in the same browser to see it.
 
 - Site: frame.work
 - Address: `reduck/frame.work/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/frame.work/add_to_cart
 
 ### What does "Add Framework US product to bag" do?
 
-Put one product of the Framework US store (frame.work) in the bag, without signing in: the variant named by ?v=<SKU> in its URL (as search-products and get-product return it), with a quantity. Returns the bag line of that item after the add (name, link, quantity, line total) and the bag's item count, subtotal, estimated tax and total. Fails with a UserError when the product cannot be added now (out of stock, register interest), when the quantity is above what the page allows (9 at most), or when the URL is not a product of the store. Adding a variant that is already in the bag raises the quantity of its line. Callers must run it on a managed browser with a proxy in the United States (browser "cloud", country "US"): from other countries frame.work serves another store. The bag lives in the browser's cookies, so the cart scripts must run in the same browser to see it.
+Put one product of the Framework US store (frame.work) in the bag, without signing in: the variant named by ?v=<SKU> in its URL (as search-products and get-product return it), with a quantity. Returns the bag line of that item after the add (name, link, quantity, line total) and the bag's item count, subtotal, estimated tax and total. Fails with a UserError when the product cannot be added now (out of stock, register interest), when the quantity is above what the page allows (9 at most), or when the URL is not a product of the store. Adding a variant that is already in the bag raises the quantity of its line. The bag lives in the browser's cookies, so the cart scripts must run in the same browser to see it.
 
 ### How do I automatically add Framework US product to bag on frame.work?
 

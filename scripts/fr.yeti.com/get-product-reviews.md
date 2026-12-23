@@ -4,7 +4,7 @@ Automatically get YETI France product reviews on fr.yeti.com. Read the customer 
 
 - Site: fr.yeti.com
 - Address: `reduck/fr.yeti.com/get-product-reviews`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/fr.yeti.com/get-product-reviews
 
 ### What does "Get YETI France product reviews" do?
 
-Read one page of the customer reviews of a YETI France product (fr.yeti.com), 8 at a time as the site loads them, sorted most helpful, newest, oldest, highest or lowest rated, optionally only one star rating or only reviews with photos or videos. Each review gives its rating, title, text, pros, cons, author, location, date, language, recommendation, helpful votes, badges, photos, videos and the YETI site it was first posted on (reviews from other YETI stores are shown too, in their own language). Also the product's average rating and rating distribution for the filters, total count and page count. A product id the store has no reviews product for fails with an error that says so. Works on a managed browser without a proxy.
+Read one page of the customer reviews of a YETI France product (fr.yeti.com), 8 at a time as the site loads them, sorted most helpful, newest, oldest, highest or lowest rated, optionally only one star rating or only reviews with photos or videos. Each review gives its rating, title, text, pros, cons, author, location, date, language, recommendation, helpful votes, badges, photos, videos and the YETI site it was first posted on (reviews from other YETI stores are shown too, in their own language). Also the product's average rating and rating distribution for the filters, total count and page count. A product id the store has no reviews product for fails with an error that says so.
 
 ### How do I automatically get YETI France product reviews on fr.yeti.com?
 

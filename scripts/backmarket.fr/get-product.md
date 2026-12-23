@@ -4,7 +4,7 @@ Automatically get Back Market France product on backmarket.fr. Get a Back Market
 
 - Site: backmarket.fr
 - Address: `reduck/backmarket.fr/get-product`
-- Updated: 2026-12-19 (v6)
+- Updated: 2026-12-22 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

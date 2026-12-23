@@ -4,7 +4,7 @@ Automatically search Hot Topic products on hottopic.com. Search Hot Topic produc
 
 - Site: hottopic.com
 - Address: `reduck/hottopic.com/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-21 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

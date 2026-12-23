@@ -4,7 +4,7 @@ Automatically get Intersport product on intersport.fr. Get one colour of an Inte
 
 - Site: intersport.fr
 - Address: `reduck/intersport.fr/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-19 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,11 +30,17 @@ npx @reduck-ai/cli@latest run --script reduck/intersport.fr/get-product
 - `name` (string | null, required)
 - `price` (number | null, required)
 - `sizes` (array, required)
+- `images` (array, required)
+- `rating` (number | null, required): Average rating out of 5, as the page's review summary shows it. Null when nobody rated it.
 - `currency` (string, required)
+- `delivery` (string | null, required): Null: the page shows its delivery lines only once a size is chosen.
+- `condition` (string | null, required): Null: the page states no condition.
+- `availability` (string | null, required): The stock line of the page when the product cannot be ordered online ("PRODUIT ÉPUISÉ EN LIGNE"). Null when it can: the page shows its delivery lines only once a size is chosen, and sizes gives the stock of each. Also null when the site did not let this run read the product page.
+- `review_count` (integer | null, required): The review count beside the rating ("2 avis" is 2). Null when the page shows none.
+- `shipping_price` (number | null, required): Null: the page shows no delivery price for the product.
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
 - `gender` (string | null, optional)
-- `images` (array, optional)
 - `category` (string | null, optional)
 - `in_stock` (boolean, optional)
 - `promotion` (string | null, optional)
@@ -47,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/intersport.fr/get-product
 
 ### What does "Get Intersport product" do?
 
-Read one intersport.fr product colour by its link or code, with its sizes and their stock.
+Read one intersport.fr product colour by its link or code: price, crossed-out price, pictures, sizes and their stock, rating and review count, and the out-of-stock line when it cannot be ordered online.
 
 ### How do I automatically get Intersport product on intersport.fr?
 
@@ -63,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, gender, images, category, currency, in_stock, promotion, list_price, description, other_colors, discount_percent.
+It returns id, url, name, brand, color, price, sizes, gender, images, rating, category, currency, delivery, in_stock, condition, promotion, list_price, description, availability, other_colors, review_count, shipping_price, discount_percent.
 
 ### Do I need to be logged in to intersport.fr?
 

@@ -4,7 +4,7 @@ Automatically search John Lewis products on johnlewis.com. Search the John Lewis
 
 - Site: johnlewis.com
 - Address: `reduck/johnlewis.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

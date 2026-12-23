@@ -4,7 +4,7 @@ Automatically get a Harbor Freight product on harborfreight.com. Get the price, 
 
 - Site: harborfreight.com
 - Address: `reduck/harborfreight.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-21 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -35,11 +35,15 @@ npx @reduck-ai/cli@latest run --script reduck/harborfreight.com/get-product
 - `price` (number | null, optional)
 - `rating` (number | null, optional)
 - `currency` (string | null, optional)
+- `delivery` (string | null, optional): Always null: the product page shows no delivery line.
+- `ships_to` (string | null, optional): Always null: the product page names no delivery place.
+- `condition` (string | null, optional): Always null: Harbor Freight shows no condition.
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
 - `retail_only` (boolean | null, optional): Sold in stores only, not online.
 - `availability` (string | null, optional): Stock status as the site states it, for example IN_STOCK or OUT_OF_STOCK.
 - `review_count` (integer | null, optional)
+- `shipping_price` (number | null, optional): Always null: the product page shows no delivery price.
 
 ## FAQ
 
@@ -61,7 +65,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, options, currency, list_price, description, retail_only, availability, review_count, specifications.
+It returns id, url, name, brand, price, images, rating, options, currency, delivery, ships_to, condition, list_price, description, retail_only, availability, review_count, shipping_price, specifications.
 
 ### Do I need to be logged in to harborfreight.com?
 

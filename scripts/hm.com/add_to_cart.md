@@ -4,7 +4,7 @@ Automatically add H&M product to cart on hm.com. Add an H&M product to this brow
 
 - Site: hm.com
 - Address: `reduck/hm.com/add_to_cart`
-- Updated: 2026-11-30 (v3)
+- Updated: 2026-12-19 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -41,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/hm.com/add_to_cart
 
 ### What does "Add H&M product to cart" do?
 
-Add a product of an H&M shop (France, United States or Germany, chosen with market; each shop has its own cart) to the guest cart of this browser, with a quantity from 1 to 10, and return the cart as the shop holds it afterwards: the item count, the items total after discounts, its currency and each line with its product id, variant id (offerId, which names the size), name, seller, quantity, unit price and line price. Pass a variant id, or a product id or link with a size label. A product with one size needs no size label. A size that is out of stock, a size the product does not have, or a link that is not a product fails with an error. On a new cloud browser the add can take up to about a minute. Nothing is paid or ordered.
+Add a product of an H&M shop (France, United States or Germany, chosen with market; each shop has its own cart) to the guest cart of this browser, with a quantity from 1 to 10, and return the cart as the shop holds it afterwards: the item count, the items total after discounts, its currency and each line with its product id, variant id (offerId, which names the size), name, seller, quantity, unit price and line price. Pass a variant id, or a product id or link with a size label. A product with one size needs no size label. A size that is out of stock, a size the product does not have, or a link that is not a product fails with an error. Nothing is paid or ordered.
 
 ### How do I automatically add H&M product to cart on hm.com?
 

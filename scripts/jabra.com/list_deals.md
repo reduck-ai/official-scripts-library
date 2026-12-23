@@ -1,10 +1,10 @@
 # List Jabra US deals
 
-Automatically list Jabra US deals on jabra.com. List the products on Jabra's US deals page (www.jabra.com/deals), section by section: each product family's name, page URL, buy page URL, picture, colors, the "from" price and the price before the discount in US dollars, the discount percent and the store's callout, as the page shows them. A product the page lists without a discount has no price before discount. tabs lists the sections of the deals page; pass a tab id to read one section only. When the store runs no deal, the page can be gone or list nothing: deals is then empty. Jabra sends browsers outside the US to another country's store: run it on a managed browser with a US proxy (browser: "cloud", country: "US").
+Automatically list Jabra US deals on jabra.com. List the products on Jabra's US deals page (www.jabra.com/deals), section by section: each product family's name, page URL, buy page URL, picture, colors, the "from" price and the price before the discount in US dollars, the discount percent and the store's callout, as the page shows them. A product the page lists without a discount has no price before discount. tabs lists the sections of the deals page; pass a tab id to read one section only. When the store runs no deal, the page can be gone or list nothing: deals is then empty.
 
 - Site: jabra.com
 - Address: `reduck/jabra.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/jabra.com/list_deals
 
 ### What does "List Jabra US deals" do?
 
-List the products on Jabra's US deals page (www.jabra.com/deals), section by section: each product family's name, page URL, buy page URL, picture, colors, the "from" price and the price before the discount in US dollars, the discount percent and the store's callout, as the page shows them. A product the page lists without a discount has no price before discount. tabs lists the sections of the deals page; pass a tab id to read one section only. When the store runs no deal, the page can be gone or list nothing: deals is then empty. Jabra sends browsers outside the US to another country's store: run it on a managed browser with a US proxy (browser: "cloud", country: "US").
+List the products on Jabra's US deals page (www.jabra.com/deals), section by section: each product family's name, page URL, buy page URL, picture, colors, the "from" price and the price before the discount in US dollars, the discount percent and the store's callout, as the page shows them. A product the page lists without a discount has no price before discount. tabs lists the sections of the deals page; pass a tab id to read one section only. When the store runs no deal, the page can be gone or list nothing: deals is then empty.
 
 ### How do I automatically list Jabra US deals on jabra.com?
 

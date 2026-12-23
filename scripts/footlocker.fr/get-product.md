@@ -4,7 +4,7 @@ Automatically get Foot Locker France product on footlocker.fr. Gets one product 
 
 - Site: footlocker.fr
 - Address: `reduck/footlocker.fr/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,11 +26,15 @@ npx @reduck-ai/cli@latest run --script reduck/footlocker.fr/get-product
 - `name` (string, required)
 - `price` (number | null, required): The price now.
 - `sizes` (array, required): Each size of the colour shown.
-- `images` (array, required)
+- `images` (array, required): The pictures of the page's gallery, main one first.
 - `rating` (number | null, required): Average stars out of 5. Null when nobody reviewed the product.
 - `currency` (string, required): The currency code (EUR).
+- `delivery` (string | null, required): The delivery line of the page, in its words (Livraison standard gratuite pour les membres FLX).
 - `variants` (array, required): Each colour and size of the model.
+- `condition` (string | null, required): Null: the page names no condition.
+- `availability` (string | null, required): The stock line of the delivery card, in the page's words (Disponible). The page shows it only once a size is chosen: null while the shopper still has a size to choose.
 - `review_count` (integer | null, required): The count of reviews that rating averages. Null when nobody reviewed the product.
+- `shipping_price` (number | null, required): Null: the page shows no delivery price, only free standard delivery for FLX members.
 - `brand` (string | null, optional)
 - `color` (string | null, optional): The colourway, as the site names it (White-White).
 - `genders` (array, optional)
@@ -70,7 +74,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, images, rating, genders, on_sale, currency, model_id, variants, available, categories, list_price, price_text, style_code, description, launch_date, new_product, review_count, free_shipping, primary_color, list_price_text, discount_percent, lowest_price_30_days.
+It returns id, url, name, brand, color, price, sizes, images, rating, genders, on_sale, currency, delivery, model_id, variants, available, condition, categories, list_price, price_text, style_code, description, launch_date, new_product, availability, review_count, free_shipping, primary_color, shipping_price, list_price_text, discount_percent, lowest_price_30_days.
 
 ### Do I need to be logged in to footlocker.fr?
 

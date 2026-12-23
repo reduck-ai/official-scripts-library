@@ -4,7 +4,7 @@ Automatically search Intertoys products on intertoys.nl. Search the products of 
 
 - Site: intertoys.nl
 - Address: `reduck/intertoys.nl/search-products`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

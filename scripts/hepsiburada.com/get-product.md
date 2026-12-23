@@ -4,7 +4,7 @@ Automatically get Hepsiburada product on hepsiburada.com. Get the details of one
 
 - Site: hepsiburada.com
 - Address: `reduck/hepsiburada.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-19 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,13 +34,18 @@ npx @reduck-ai/cli@latest run --script reduck/hepsiburada.com/get-product
 - `rating` (number | null, optional): Average rating out of 5.
 - `seller` (object | null, optional)
 - `currency` (string, optional)
+- `delivery` (string | null, optional): The first line of the page's delivery options, in Turkish, without the order countdown (for example "bugün kargoda"). Null when the page shows none.
+- `in_stock` (boolean, optional)
 - `variants` (array, optional)
+- `condition` (string | null, optional): Null: the page states no condition apart from the name.
 - `image_url` (string | null, optional)
 - `brand_code` (string | null, optional): The code Search Hepsiburada products takes in brands.
 - `list_price` (number | null, optional): Struck-through price in Turkish lira, null when none.
-- `availability` (string, optional)
+- `availability` (string | null, optional): The page's first delivery line, in Turkish (for example "bugün kargoda"); the page shows no stock line. Null when it shows none.
 - `review_count` (integer | null, optional)
 - `category_path` (array, optional)
+- `delivery_label` (string | null, optional): The badge of that delivery option, for example "Bugün kargoda".
+- `shipping_price` (number | null, optional): 0 when the offer ships free; null when the page shows no delivery fee or only a conditional free delivery (over a basket amount).
 - `specifications` (array, optional)
 - `product_group_id` (string | null, optional): The id (HBC…) that groups the variants of the product.
 
@@ -48,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/hepsiburada.com/get-product
 
 ### What does "Get Hepsiburada product" do?
 
-Fetch one Hepsiburada (hepsiburada.com) product by its id (the product_id of Search Hepsiburada products) or by its hepsiburada.com product link. Returns title, brand, brand_code, url, price, list_price, currency, rating, review_count, availability, seller (name, id, rating out of 10, rating count), category_path, image_url, images, specifications and variants (each with its product_id, name and options, for example its color). Prices are in Turkish lira from the offer the page shows first; list_price is the struck-through price. Text is in Turkish. Offers from other sellers are not included. An unknown id fails with an error that says so.
+Fetch one Hepsiburada (hepsiburada.com) product by its id (the product_id of Search Hepsiburada products) or by its hepsiburada.com product link. Returns name, brand, brand_code, url, price, list_price, currency, rating, review_count, in_stock, availability, condition, shipping_price, delivery and delivery_label, seller (name, id, rating out of 10, rating count), category_path, image_url, images, specifications and variants (each with its product_id, name and options, for example its color). Prices are in Turkish lira from the offer the page shows first; list_price is the struck-through price. delivery is the first line of the page's delivery options without its order countdown (for example "bugün kargoda"); shipping_price is 0 when the offer ships free and null when the page shows only a conditional free delivery. Text is in Turkish. Offers from other sellers are not included. An unknown id fails with an error that says so.
 
 ### How do I automatically get Hepsiburada product on hepsiburada.com?
 
@@ -64,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, brand, price, images, rating, seller, currency, variants, image_url, brand_code, list_price, product_id, availability, review_count, category_path, specifications, product_group_id.
+It returns url, name, brand, price, images, rating, seller, currency, delivery, in_stock, variants, condition, image_url, brand_code, list_price, product_id, availability, review_count, category_path, delivery_label, shipping_price, specifications, product_group_id.
 
 ### Do I need to be logged in to hepsiburada.com?
 

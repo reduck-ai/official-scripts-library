@@ -1,10 +1,10 @@
 # Search Framework US marketplace products
 
-Automatically search Framework US marketplace products on frame.work. Search the products of the Framework US store (frame.work marketplace) by free-text query, with the marketplace's own filters (outlet type, compatibility, brand, availability, pre-order, price range) and sort. Returns the result count the site shows and up to `limit` products in page order, each with SKU, name, link, picture, USD price, price before discount when the card strikes one, stock status and the card's badges. complete is true when every result was read. A query with no match returns an empty items list and total_results 0. Callers must run it on a managed browser with a proxy in the United States (browser "cloud", country "US"): from other countries frame.work serves another store.
+Automatically search Framework US marketplace products on frame.work. Search the products of the Framework US store (frame.work marketplace) by free-text query, with the marketplace's own filters (outlet type, compatibility, brand, availability, pre-order, price range) and sort. Returns the result count the site shows and up to `limit` products in page order, each with SKU, name, link, picture, USD price, price before discount when the card strikes one, stock status and the card's badges. complete is true when every result was read. A query with no match returns an empty items list and total_results 0.
 
 - Site: frame.work
 - Address: `reduck/frame.work/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -41,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/frame.work/search-products
 
 ### What does "Search Framework US marketplace products" do?
 
-Search the products of the Framework US store (frame.work marketplace) by free-text query, with the marketplace's own filters (outlet type, compatibility, brand, availability, pre-order, price range) and sort. Returns the result count the site shows and up to `limit` products in page order, each with SKU, name, link, picture, USD price, price before discount when the card strikes one, stock status and the card's badges. complete is true when every result was read. A query with no match returns an empty items list and total_results 0. Callers must run it on a managed browser with a proxy in the United States (browser "cloud", country "US"): from other countries frame.work serves another store.
+Search the products of the Framework US store (frame.work marketplace) by free-text query, with the marketplace's own filters (outlet type, compatibility, brand, availability, pre-order, price range) and sort. Returns the result count the site shows and up to `limit` products in page order, each with SKU, name, link, picture, USD price, price before discount when the card strikes one, stock status and the card's badges. complete is true when every result was read. A query with no match returns an empty items list and total_results 0.
 
 ### How do I automatically search Framework US marketplace products on frame.work?
 

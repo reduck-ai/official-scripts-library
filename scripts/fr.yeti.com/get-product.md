@@ -4,7 +4,7 @@ Automatically get YETI France product on fr.yeti.com. Get the full details of a 
 
 - Site: fr.yeti.com
 - Address: `reduck/fr.yeti.com/get-product`
-- Updated: 2026-12-02 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -56,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/fr.yeti.com/get-product
 
 ### What does "Get YETI France product" do?
 
-Read one product of the YETI France store (fr.yeti.com, prices in euros, texts in French) from its handle or product link: product id, title, series, name, subline, product type, price and struck-through price in euros, whether it can be bought, its color, its variants with SKU, barcode and availability, the other colors and sizes of the product (each its own product, with its handle and link), description, features, breadcrumb, images, and the rating, review count and rating distribution from its reviews, with the id Get YETI France product reviews takes. A handle the store does not know fails with an error that says so. Works on a managed browser without a proxy.
+Read one product of the YETI France store (fr.yeti.com, prices in euros, texts in French) from its handle or product link: product id, title, series, name, subline, product type, price and struck-through price in euros, whether it can be bought, its color, its variants with SKU, barcode and availability, the other colors and sizes of the product (each its own product, with its handle and link), description, features, breadcrumb, images, and the rating, review count and rating distribution from its reviews, with the id Get YETI France product reviews takes. A handle the store does not know fails with an error that says so.
 
 ### How do I automatically get YETI France product on fr.yeti.com?
 

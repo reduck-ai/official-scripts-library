@@ -4,7 +4,7 @@ Automatically get Gifi product on gifi.fr. Get one Gifi.fr product with its pric
 
 - Site: gifi.fr
 - Address: `reduck/gifi.fr/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-19 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,9 +34,11 @@ npx @reduck-ai/cli@latest run --script reduck/gifi.fr/get-product
 - `price` (number | null, optional)
 - `rating` (number | null, optional)
 - `currency` (string | null, optional)
+- `delivery` (string | null, optional): Null: Gifi sells for pickup in store and Click & Collect only; pickup is not delivery.
 - `condition` (string | null, optional)
 - `availability` (string | null, optional)
 - `review_count` (integer | null, optional)
+- `shipping_price` (number | null, optional): Null: Gifi sells for pickup in store and Click & Collect only, with no delivery price.
 - `in_store_stock_label` (string | null, optional)
 
 ## FAQ
@@ -59,7 +61,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, price, images, rating, currency, condition, breadcrumb, availability, review_count, add_to_cart_enabled, in_store_stock_label.
+It returns id, url, name, price, images, rating, currency, delivery, condition, breadcrumb, availability, review_count, shipping_price, add_to_cart_enabled, in_store_stock_label.
 
 ### Do I need to be logged in to gifi.fr?
 

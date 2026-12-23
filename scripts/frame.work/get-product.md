@@ -1,10 +1,10 @@
 # Get Framework US product
 
-Automatically get Framework US product on frame.work. Read one product of the Framework US store (frame.work) from its page URL, as search-products and list_deals return it (with ?v=<SKU> for a variant). Returns the SKU of the variant shown, name, brand, description, price in USD as the page shows it, stock status and the page's shipping or stock message, pictures, breadcrumb, the variant picker (each value with its SKU, price and stock), the Specs lines and the page's other information sections. Framework product pages show no ratings or reviews. Fails with a UserError when the URL is not a product of the store or names a SKU the product does not have. Callers must run it on a managed browser with a proxy in the United States (browser "cloud", country "US"): from other countries frame.work serves another store.
+Automatically get Framework US product on frame.work. Read one product of the Framework US store (frame.work) from its page URL, as search-products and list_deals return it (with ?v=<SKU> for a variant). Returns the SKU of the variant shown, name, brand, description, price in USD as the page shows it, stock status and the page's shipping or stock message, pictures, breadcrumb, the variant picker (each value with its SKU, price and stock), the Specs lines and the page's other information sections. Framework product pages show no ratings or reviews. Fails with a UserError when the URL is not a product of the store or names a SKU the product does not have.
 
 - Site: frame.work
 - Address: `reduck/frame.work/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/frame.work/get-product
 
 ### What does "Get Framework US product" do?
 
-Read one product of the Framework US store (frame.work) from its page URL, as search-products and list_deals return it (with ?v=<SKU> for a variant). Returns the SKU of the variant shown, name, brand, description, price in USD as the page shows it, stock status and the page's shipping or stock message, pictures, breadcrumb, the variant picker (each value with its SKU, price and stock), the Specs lines and the page's other information sections. Framework product pages show no ratings or reviews. Fails with a UserError when the URL is not a product of the store or names a SKU the product does not have. Callers must run it on a managed browser with a proxy in the United States (browser "cloud", country "US"): from other countries frame.work serves another store.
+Read one product of the Framework US store (frame.work) from its page URL, as search-products and list_deals return it (with ?v=<SKU> for a variant). Returns the SKU of the variant shown, name, brand, description, price in USD as the page shows it, stock status and the page's shipping or stock message, pictures, breadcrumb, the variant picker (each value with its SKU, price and stock), the Specs lines and the page's other information sections. Framework product pages show no ratings or reviews. Fails with a UserError when the URL is not a product of the store or names a SKU the product does not have.
 
 ### How do I automatically get Framework US product on frame.work?
 

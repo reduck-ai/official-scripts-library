@@ -4,7 +4,7 @@ Automatically get John Lewis product on johnlewis.com. Get a John Lewis product:
 
 - Site: johnlewis.com
 - Address: `reduck/johnlewis.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,13 +32,18 @@ npx @reduck-ai/cli@latest run --script reduck/johnlewis.com/get-product
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string, required)
+- `delivery` (string | null, required): The standard delivery line the page shows, for example "Free standard delivery over £50, otherwise from £4.50".
 - `messages` (array, required)
+- `ships_to` (string | null, required): Null: John Lewis names no delivery place; it delivers in the UK only, with one promise for the whole country.
 - `variants` (array, required)
+- `condition` (string | null, required): Null: John Lewis states no condition on its products.
 - `price_max` (number | null, required): Highest price of the variants, in pounds sterling.
 - `categories` (array, required)
 - `product_id` (string, required)
 - `description` (string | null, required): Product description as plain text.
+- `availability` (string | null, required): The stock line of the selected variant, in the site's words, for example "Currently in stock online".
 - `review_count` (integer | null, required)
+- `shipping_price` (number | null, required): Price of Standard Delivery, the first delivery option the page lists, in pounds sterling; 0 when free.
 - `specifications` (array, required)
 - `delivery_options` (array, required)
 
@@ -62,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, brand, price, images, rating, currency, messages, variants, price_max, categories, product_id, description, review_count, specifications, delivery_options.
+It returns url, name, brand, price, images, rating, currency, delivery, messages, ships_to, variants, condition, price_max, categories, product_id, description, availability, review_count, shipping_price, specifications, delivery_options.
 
 ### Do I need to be logged in to johnlewis.com?
 

@@ -4,7 +4,7 @@ Automatically get Google Maps place details on google.com. Get one Google Maps p
 
 - Site: google.com
 - Address: `reduck/google.com/get_place`
-- Updated: 2026-12-08 (v13)
+- Updated: 2026-12-18 (v14)
 - Author: Reduck AI (reduck)
 
 ## About

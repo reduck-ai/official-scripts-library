@@ -4,7 +4,7 @@ Automatically get Home Depot product on homedepot.com. Get the details of one Ho
 
 - Site: homedepot.com
 - Address: `reduck/homedepot.com/get-product`
-- Updated: 2026-12-15 (v9)
+- Updated: 2026-12-20 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.com/get-product
 ## Input
 
 - `product` (string, required): The itemId (e.g. "342705642") or a product link from Search Home Depot products.
+- `zipCode` (string, optional): A US ZIP code to deliver to, e.g. "10001". Without it, Home Depot picks one from the shopper's address.
 
 ## Output
 
@@ -36,11 +37,14 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.com/get-product
 - `rating` (number | null, optional)
 - `buyable` (boolean | null, optional)
 - `inStock` (boolean | null, optional)
+- `delivery` (string | null, optional): The delivery option of the page, in Home Depot's words, for example "Delivery | Today | 1,149 available | FREE" or "Delivery | Unavailable". Null when the page shows none, or when the run could not read the page.
+- `ships_to` (string | null, optional): The delivery ZIP code the page shows, e.g. "10001": the delivery fields are for it.
 - `condition` (null, optional): Always null: Home Depot sells new items and shows no condition.
 - `returnable` (string | null, optional)
 - `backordered` (boolean | null, optional)
 - `description` (string | null, optional)
 - `modelNumber` (string | null, optional)
+- `availability` (string | null, optional): Whether and when the product can be had, in Home Depot's words: "Out of Stock", else the first pickup or delivery option of the page that the shopper can get, for example "Pickup | Today | 47 in stock | FREE". When they can get none, the first option. Null when the page shows none, or when the run could not read the page.
 - `discontinued` (boolean | null, optional)
 - `review_count` (number | null, optional)
 - `originalPrice` (number | null, optional)
@@ -60,7 +64,7 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.com/get-product
 
 ### What does "Get Home Depot product" do?
 
-Reads one homedepot.com product from its itemId (Internet number) or product link: name, brand, model, price, rating, review count, description, images, ship-to-home price, delivery and pickup dates and stock, and the per-order quantity limit. An unknown id is refused with a clear message. Run it on a managed browser in us-west-2 with no proxy, or through a US phone: Home Depot refuses a US residential proxy (cause "blocked").
+Reads one homedepot.com product from its itemId (Internet number) or product link: name, brand, model, price, rating, review count, description, images, the pickup and delivery options its page shows, ship-to-home price, delivery and pickup dates and stock, and the per-order quantity limit. An unknown id is refused with a clear message. On a browser that Home Depot serves no product page to, the pickup and delivery options are null.
 
 ### How do I automatically get Home Depot product on homedepot.com?
 
@@ -72,11 +76,11 @@ You do not need one. "Get Home Depot product" drives the real homedepot.com page
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns upc, url, name, brand, price, images, itemId, rating, buyable, inStock, currency, condition, returnable, backordered, description, modelNumber, discontinued, review_count, originalPrice, pickupInStock, pickupService, quantityLimit, stockQuantity, shipping_price, storeSkuNumber, deliveryEndDate, deliveryService, pickupStartDate, availabilityType, deliveryStartDate.
+It returns upc, url, name, brand, price, images, itemId, rating, buyable, inStock, currency, delivery, ships_to, condition, returnable, backordered, description, modelNumber, availability, discontinued, review_count, originalPrice, pickupInStock, pickupService, quantityLimit, stockQuantity, shipping_price, storeSkuNumber, deliveryEndDate, deliveryService, pickupStartDate, availabilityType, deliveryStartDate.
 
 ### Do I need to be logged in to homedepot.com?
 

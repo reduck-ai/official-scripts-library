@@ -4,7 +4,7 @@ Automatically get Garmin product on garmin.com. Get one product of the Garmin US
 
 - Site: garmin.com
 - Address: `reduck/garmin.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-19 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,14 +29,21 @@ npx @reduck-ai/cli@latest run --script reduck/garmin.com/get-product
 - `name` (string | null, required)
 - `variants` (array, required)
 - `part_number` (string, required)
+- `badge` (string | null, optional)
 - `price` (number | null, optional)
 - `images` (array, optional)
+- `rating` (number | null, optional)
 - `currency` (string, optional)
+- `delivery` (string | null, optional)
 - `shipping` (string | null, optional)
+- `condition` (string | null, optional)
 - `variation` (string | null, optional)
 - `list_price` (number | null, optional)
 - `product_id` (string | null, optional)
 - `breadcrumbs` (array, optional)
+- `availability` (string | null, optional)
+- `review_count` (integer | null, optional)
+- `shipping_price` (number | null, optional)
 - `can_add_to_cart` (boolean, optional)
 
 ## FAQ
@@ -59,7 +66,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, price, images, currency, shipping, variants, variation, list_price, product_id, breadcrumbs, part_number, can_add_to_cart.
+It returns url, name, badge, price, images, rating, currency, delivery, shipping, variants, condition, variation, list_price, product_id, breadcrumbs, part_number, availability, review_count, shipping_price, can_add_to_cart.
 
 ### Do I need to be logged in to garmin.com?
 

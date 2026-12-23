@@ -1,10 +1,10 @@
 # Add a JouéClub product to the cart
 
-Automatically add a JouéClub product to the cart on joueclub.fr. Puts a product of the JouéClub (joueclub.fr) toy shop in the cart of a browser that is not signed in, for delivery (En livraison), from its link or its EAN, with a quantity. Returns the cart line of the product after the add (line key, EAN, name, quantity, unit price with VAT and the price before a discount, line price), the item count, line count, subtotal, total and savings of the cart. A product the shop cannot deliver now (out of online stock, store only) fails with an error that says so. Run it on a managed browser in France (browser cloud, country FR) so that each run starts from an empty cart.
+Automatically add a JouéClub product to the cart on joueclub.fr. Puts a product of the JouéClub (joueclub.fr) toy shop in the cart of a browser that is not signed in, for delivery (En livraison), from its link or its EAN, with a quantity. Returns the cart line of the product after the add (line key, EAN, name, quantity, unit price with VAT and the price before a discount, line price), the item count, line count, subtotal, total and savings of the cart. A product the shop cannot deliver now (out of online stock, store only) fails with an error that says so. A browser keeps its guest cart across runs: the cart can already hold items.
 
 - Site: joueclub.fr
 - Address: `reduck/joueclub.fr/add_to_cart`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/joueclub.fr/add_to_cart
 
 ### What does "Add a JouéClub product to the cart" do?
 
-Puts a product of the JouéClub (joueclub.fr) toy shop in the cart of a browser that is not signed in, for delivery (En livraison), from its link or its EAN, with a quantity. Returns the cart line of the product after the add (line key, EAN, name, quantity, unit price with VAT and the price before a discount, line price), the item count, line count, subtotal, total and savings of the cart. A product the shop cannot deliver now (out of online stock, store only) fails with an error that says so. Run it on a managed browser in France (browser cloud, country FR) so that each run starts from an empty cart.
+Puts a product of the JouéClub (joueclub.fr) toy shop in the cart of a browser that is not signed in, for delivery (En livraison), from its link or its EAN, with a quantity. Returns the cart line of the product after the add (line key, EAN, name, quantity, unit price with VAT and the price before a discount, line price), the item count, line count, subtotal, total and savings of the cart. A product the shop cannot deliver now (out of online stock, store only) fails with an error that says so. A browser keeps its guest cart across runs: the cart can already hold items.
 
 ### How do I automatically add a JouéClub product to the cart on joueclub.fr?
 

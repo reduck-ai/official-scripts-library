@@ -1,10 +1,10 @@
 # Get JCPenney product
 
-Automatically get JCPenney product on jcpenney.com. Read one jcpenney.com product page from its URL or its product id (ppr…, ppm…): name, brand, price of the selected item as the page shows it, price before the discount, percent off, price with a coupon code and that code, marketing label, rating and review count, pictures, the ship-to-home delivery line and stock line, breadcrumb, description, its spec bullets and each option (colour, size) with its values. Marketplace items are read the same way. Prices are in US dollars. A product that no longer exists fails with cause "not_found". When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Automatically get JCPenney product on jcpenney.com. Read one jcpenney.com product page from its URL or its product id (ppr…, ppm…): name, brand, price of the selected item as the page shows it, price before the discount, percent off, price with a coupon code and that code, marketing label, rating and review count, pictures, the ship-to-home delivery line and stock line, breadcrumb, description, its spec bullets and each option (colour, size) with its values. Marketplace items are read the same way. Prices are in US dollars. A product that no longer exists fails with cause "not_found".
 
 - Site: jcpenney.com
 - Address: `reduck/jcpenney.com/get-product`
-- Updated: 2026-12-17 (v3)
+- Updated: 2026-12-20 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/jcpenney.com/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The ship-to-home option and its date, in the page's words, for example "Ship to Home Get it Saturday, Dec 19th - Thursday, Dec 24th".
+- `ships_to` (string | null, required): Null: the page names no place for its ship-to-home line, which is one promise for the United States.
 - `condition` (string | null, required): Null: the page states no condition.
 - `availability` (string | null, required): The stock line of the page ("Hurry, 1 left!"), else its delivery line.
 - `review_count` (integer | null, required)
@@ -52,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/jcpenney.com/get-product
 
 ### What does "Get JCPenney product" do?
 
-Read one jcpenney.com product page from its URL or its product id (ppr…, ppm…): name, brand, price of the selected item as the page shows it, price before the discount, percent off, price with a coupon code and that code, marketing label, rating and review count, pictures, the ship-to-home delivery line and stock line, breadcrumb, description, its spec bullets and each option (colour, size) with its values. Marketplace items are read the same way. Prices are in US dollars. A product that no longer exists fails with cause "not_found". When the site refuses this browser, the run fails with cause "blocked": run it again on a different browser.
+Read one jcpenney.com product page from its URL or its product id (ppr…, ppm…): name, brand, price of the selected item as the page shows it, price before the discount, percent off, price with a coupon code and that code, marketing label, rating and review count, pictures, the ship-to-home delivery line and stock line, breadcrumb, description, its spec bullets and each option (colour, size) with its values. Marketplace items are read the same way. Prices are in US dollars. A product that no longer exists fails with cause "not_found".
 
 ### How do I automatically get JCPenney product on jcpenney.com?
 
@@ -68,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, web_id, options, currency, delivery, features, condition, breadcrumb, list_price, price_type, coupon_code, description, marketplace, percent_off, availability, coupon_price, review_count, question_count, shipping_price, marketing_label.
+It returns id, url, name, brand, price, images, rating, web_id, options, currency, delivery, features, ships_to, condition, breadcrumb, list_price, price_type, coupon_code, description, marketplace, percent_off, availability, coupon_price, review_count, question_count, shipping_price, marketing_label.
 
 ### Do I need to be logged in to jcpenney.com?
 

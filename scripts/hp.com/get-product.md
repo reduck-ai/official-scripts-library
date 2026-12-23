@@ -4,7 +4,7 @@ Automatically get an HP product on hp.com. Get one product of the HP US store: p
 
 - Site: hp.com
 - Address: `reduck/hp.com/get-product`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-21 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,7 +28,12 @@ npx @reduck-ai/cli@latest run --script reduck/hp.com/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
+- `delivery` (string | null, required): The page's delivery line, for example "Estimated arrival date: Thu, Dec 24 - Tue, Dec 29". Null when the page shows none, as on a model you customize.
+- `ships_to` (null, required): Null: HP's product page names no place for its delivery line; it is one promise for the United States.
+- `condition` (string | null, required): Null: the HP product page states no condition (HP sells its products new).
 - `product_id` (string, required): HP part number.
+- `availability` (string | null, required): Availability as HP gives it, for example InStock or OutOfStock.
+- `shipping_price` (number | null, required): 0 when the page's promo offers say shipping is free ("FREE Storewide Shipping"); null when the page shows no delivery price.
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional): Price in US dollars, after the instant savings HP shows.
@@ -38,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/hp.com/get-product
 - `catalog_id` (string | null, optional): HP's internal catalog entry id of the product.
 - `categories` (array, optional): Category path of the product page.
 - `list_price` (number | null, optional): HP's suggested retail price (MSRP) in US dollars.
-- `availability` (string | null, optional): Availability as HP gives it, for example InStock or OutOfStock.
+- `promo_offers` (array, optional): The page's "Other offers available with the product", in HP's words.
 - `review_count` (integer | null, optional)
 - `product_class` (string | null, optional): STO for a fixed model, CTO for a model you can customize.
 - `savings_message` (string | null, optional): The savings text HP shows, for example "Save $250 instantly".
@@ -63,7 +68,7 @@ Optional: url, product_id.
 
 ### What does it return?
 
-It returns url, gtin, name, brand, price, images, rating, currency, catalog_id, categories, list_price, product_id, availability, review_count, product_class, savings_message.
+It returns url, gtin, name, brand, price, images, rating, currency, delivery, ships_to, condition, catalog_id, categories, list_price, product_id, availability, promo_offers, review_count, product_class, shipping_price, savings_message.
 
 ### Do I need to be logged in to hp.com?
 

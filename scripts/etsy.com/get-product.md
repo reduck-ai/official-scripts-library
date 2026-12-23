@@ -4,7 +4,7 @@ Automatically get Etsy product on etsy.com. Get one Etsy listing: title, descrip
 
 - Site: etsy.com
 - Address: `reduck/etsy.com/get-product`
-- Updated: 2026-12-20 (v13)
+- Updated: 2026-12-22 (v16)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -4,7 +4,7 @@ Automatically get Gap product on gap.com. Get a Gap US product's colors, fits an
 
 - Site: gap.com
 - Address: `reduck/gap.com/get-product`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-18 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -39,9 +39,14 @@ npx @reduck-ai/cli@latest run --script reduck/gap.com/get-product
 - `brand` (string | null, optional)
 - `rating` (number | null, optional)
 - `details` (array, optional)
+- `delivery` (string | null, optional): The shipping line of the page, in its words, such as "Free shipping on $50+ for Encore Members".
+- `condition` (string | null, optional): Null: Gap shows no condition, it sells new items.
 - `sizeLabels` (array, optional)
 - `description` (string | null, optional)
 - `reviewCount` (integer | null, optional)
+- `availability` (string | null, optional): The stock line of the shipping option as the page shows it, else its delivery line, else the pickup line.
+- `review_count` (integer | null, optional): The count of ratings shown beside the rating. Null when the page shows none.
+- `shipping_price` (number | null, optional): Null: Gap's product page shows free shipping only under a condition (a minimum basket for members) and no shipping fee.
 
 ## FAQ
 
@@ -63,7 +68,7 @@ Optional: url, productId.
 
 ### What does it return?
 
-It returns url, fits, name, brand, price, colors, images, rating, details, currency, variants, productId, sizeLabels, description, reviewCount, selectedColorId.
+It returns url, fits, name, brand, price, colors, images, rating, details, currency, delivery, variants, condition, productId, sizeLabels, description, reviewCount, availability, review_count, shipping_price, selectedColorId.
 
 ### Do I need to be logged in to gap.com?
 

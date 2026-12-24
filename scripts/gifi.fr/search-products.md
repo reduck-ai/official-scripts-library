@@ -4,7 +4,7 @@ Automatically search Gifi products on gifi.fr. Get the Gifi products that match 
 
 - Site: gifi.fr
 - Address: `reduck/gifi.fr/search-products`
-- Updated: 2026-12-19 (v6)
+- Updated: 2026-12-23 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/gifi.fr/search-products
 
 - `query` (string, required): Free-text search, in French, e.g. bougie parfumée.
 - `page` (integer, optional): Page number, starting at 1.
+- `zipCode` (string, optional): A French postcode, e.g. 69001: prices and stock are those of the nearest Gifi store to it, as the site's store picker lists them. Without it, the site's default, with no store.
 
 ## Output
 
@@ -37,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/gifi.fr/search-products
 
 ### What does "Search Gifi products" do?
 
-Search Gifi.fr (home, decoration, toys) by free text and return one page of results of about 48 items: id, name, link, price in euros, availability label, category path, image and seller, plus the total number of results, the page number and whether another page follows. Stop paging when has_next_page is false. A search with no match returns an empty list. Pass an item's url to Get Gifi product.
+Search Gifi.fr (home, decoration, toys) by free text and return one page of results of about 48 items: id, name, link, price in euros, availability label, category path, image and seller, plus the total number of results, the page number and whether another page follows. Gifi sells for pickup in its stores: pass a French postcode as zipCode to get the prices and stock of the nearest store the site lists for it, named in each item's ships_to; without it, ships_to is null and the site shows its default. Stop paging when has_next_page is false. A search with no match returns an empty list. Pass an item's url to Get Gifi product.
 
 ### How do I automatically search Gifi products on gifi.fr?
 
@@ -49,7 +50,7 @@ You do not need one. "Search Gifi products" drives the real gifi.fr pages in a b
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

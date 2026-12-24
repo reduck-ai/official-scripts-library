@@ -4,7 +4,7 @@ Automatically search Druni products on druni.es. Search druni.es (Spanish perfum
 
 - Site: druni.es
 - Address: `reduck/druni.es/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

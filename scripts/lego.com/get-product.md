@@ -1,10 +1,10 @@
 # Get LEGO.com product
 
-Automatically get LEGO.com product on lego.com. Read one product page of the official LEGO.com US shop from its URL (as Search LEGO.com products returns it). Returns product code, SKU, name, theme, price and the struck-through price with the sale percentage and its note when on sale, currency, every picture of the gallery (main one first), availability text ("Available now", "Will ship by December 26, 2026", "Temporarily out of stock"), the rating out of 5 and the review count the page shows, the delivery line of the page ("FREE Shipping with orders over $35!*"), badges (Exclusives, Retiring soon), age range, piece count, minifigure count, dimensions, headline, description, Insiders points and the order limit. shipping_price is null: the page gives delivery only under a condition. Reviews themselves are not included. A product link that LEGO.com no longer knows fails with cause "not_found". When LEGO.com refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get LEGO.com product on lego.com. Read one product page of the official LEGO.com shop from its URL (as Search LEGO.com products returns it), in the US store or, with a country, in the store LEGO.com's location picker gives for that delivery destination (in English when that store offers it). Returns product code, SKU, name, theme, price and the struck-through price with the sale percentage and its note when on sale, currency, every picture of the gallery (main one first), availability text ("Available now", "Will ship by December 26, 2026", "Sold out"), the rating out of 5 and the review count the page shows, the delivery line of the page ("FREE Shipping with orders over $35!*"), the delivery destination the page names in ships_to ("United States"), badges (Exclusives, Retiring soon), age range, piece count, minifigure count, dimensions, headline, description, Insiders points and the order limit. shipping_price is null: the page gives delivery only under a condition. Reviews themselves are not included. A product link that LEGO.com no longer knows, also in the chosen country's store, fails with cause "not_found"; a country the picker does not offer fails with cause "unknown_country".
 
 - Site: lego.com
 - Address: `reduck/lego.com/get-product`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-20 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/lego.com/get-product
 ## Input
 
 - `url` (string, required): The product's page on lego.com, e.g. https://www.lego.com/en-us/product/flower-arrangement-10345 (url of Search LEGO.com products).
+- `country` (string, optional): A country code (NL) of LEGO.com's location picker: the product as the store that delivers there shows it, in its currency, in English when that store offers it. Without it, the store of the link.
 
 ## Output
 
@@ -28,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/lego.com/get-product
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
+- `ships_to` (string | null, required): The delivery destination the page's location button names, e.g. "United States".
 - `condition` (string | null, required): Null: the page states no condition (LEGO sells new products).
 - `availability` (string | null, required)
 - `product_code` (string, required)
@@ -53,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/lego.com/get-product
 
 ### What does "Get LEGO.com product" do?
 
-Read one product page of the official LEGO.com US shop from its URL (as Search LEGO.com products returns it). Returns product code, SKU, name, theme, price and the struck-through price with the sale percentage and its note when on sale, currency, every picture of the gallery (main one first), availability text ("Available now", "Will ship by December 26, 2026", "Temporarily out of stock"), the rating out of 5 and the review count the page shows, the delivery line of the page ("FREE Shipping with orders over $35!*"), badges (Exclusives, Retiring soon), age range, piece count, minifigure count, dimensions, headline, description, Insiders points and the order limit. shipping_price is null: the page gives delivery only under a condition. Reviews themselves are not included. A product link that LEGO.com no longer knows fails with cause "not_found". When LEGO.com refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Read one product page of the official LEGO.com shop from its URL (as Search LEGO.com products returns it), in the US store or, with a country, in the store LEGO.com's location picker gives for that delivery destination (in English when that store offers it). Returns product code, SKU, name, theme, price and the struck-through price with the sale percentage and its note when on sale, currency, every picture of the gallery (main one first), availability text ("Available now", "Will ship by December 26, 2026", "Sold out"), the rating out of 5 and the review count the page shows, the delivery line of the page ("FREE Shipping with orders over $35!*"), the delivery destination the page names in ships_to ("United States"), badges (Exclusives, Retiring soon), age range, piece count, minifigure count, dimensions, headline, description, Insiders points and the order limit. shipping_price is null: the page gives delivery only under a condition. Reviews themselves are not included. A product link that LEGO.com no longer knows, also in the chosen country's store, fails with cause "not_found"; a country the picker does not offer fails with cause "unknown_country".
 
 ### How do I automatically get LEGO.com product on lego.com?
 
@@ -65,11 +67,11 @@ You do not need one. "Get LEGO.com product" drives the real lego.com pages in a 
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: country.
 
 ### What does it return?
 
-It returns sku, url, name, price, theme, badges, images, rating, currency, delivery, headline, age_range, condition, list_price, price_note, price_text, description, piece_count, availability, product_code, review_count, dimensions_cm, shipping_price, insiders_points, sale_percentage, minifigure_count, max_order_quantity.
+It returns sku, url, name, price, theme, badges, images, rating, currency, delivery, headline, ships_to, age_range, condition, list_price, price_note, price_text, description, piece_count, availability, product_code, review_count, dimensions_cm, shipping_price, insiders_points, sale_percentage, minifigure_count, max_order_quantity.
 
 ### Do I need to be logged in to lego.com?
 

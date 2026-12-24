@@ -1,10 +1,10 @@
 # Search Abercrombie & Fitch products
 
-Automatically search Abercrombie & Fitch products on abercrombie.com. Search abercrombie.com (US store) by free-text query, with the site's sort order and paging. Returns one page of results (48 a page by default): each product's id, URL, name, price and price before a discount in US dollars, the site's price line ("Was $90, now $76.50"), badges ("Top Rated"), short descriptor, colours, department and pictures, plus the total count, the page count and the sort options the site offers. A search with no match returns an empty list.
+Automatically search Abercrombie & Fitch products on abercrombie.com. Search abercrombie.com by free-text query, with the site's sort order, its filters (gender, size, colour, category and the others it offers for the search) and paging. Returns one page of up to 48 results: each product's id, URL, name, price and price before a discount, the site's price line ("Was $90, now $76.50"), badges ("Top Rated"), short descriptor, colours, department and pictures, plus the total count, the page count, the sort options and the filters to pass back in refinements. country sets the delivery country among those the site lists: products, prices and currency are then those of the store that serves it, and ships_to names it. Default: the US store, in US dollars. A search with no match returns an empty list. A search that the site answers with a page that lists no product (gift card) fails with that page's address.
 
 - Site: abercrombie.com
 - Address: `reduck/abercrombie.com/search-products`
-- Updated: 2026-12-20 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,9 +18,11 @@ npx @reduck-ai/cli@latest run --script reduck/abercrombie.com/search-products
 ## Input
 
 - `query` (string, required): Free-text search query.
-- `page` (integer, optional): Result page. total_pages says when to stop.
+- `page` (integer, optional): Result page, of 48 results. total_pages says when to stop.
 - `sort` (string, optional): Sort order: bestmatch (Featured, the default), newest, pricelow2high, pricehigh2low, avgrating (Customer Ratings), metricorderedunits (Best Selling).
-- `limit` (integer, optional): Results a page, as the site's rows (48 on the site).
+- `limit` (integer, optional): The most results to return from the page, which holds 48.
+- `country` (string, optional): A country code (NL) for delivery outside the US, from the countries the site's Regional Preferences list. Products, prices and currency are then those of the store that serves it. Default: the United States.
+- `refinements` (array, optional): The site's filters, each as group:value, for example "gender:Women's", "colorFamily:Blue", "sizes:M" or "productCategories:Jeans". Take them from filters in the output of the same search. Values of one group are alternatives; different groups all apply.
 
 ## Output
 
@@ -28,7 +30,9 @@ npx @reduck-ai/cli@latest run --script reduck/abercrombie.com/search-products
 - `page` (integer, required)
 - `items` (array, required)
 - `query` (string, required)
+- `filters` (array, required): The filters the site offers for this search. Pass the id of a value in refinements.
 - `currency` (string, required)
+- `ships_to` (string | null, required): The country the site names for delivery.
 - `total_pages` (integer | null, required)
 - `has_next_page` (boolean, required)
 - `total_results` (integer | null, required)
@@ -39,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/abercrombie.com/search-products
 
 ### What does "Search Abercrombie & Fitch products" do?
 
-Search abercrombie.com (US store) by free-text query, with the site's sort order and paging. Returns one page of results (48 a page by default): each product's id, URL, name, price and price before a discount in US dollars, the site's price line ("Was $90, now $76.50"), badges ("Top Rated"), short descriptor, colours, department and pictures, plus the total count, the page count and the sort options the site offers. A search with no match returns an empty list.
+Search abercrombie.com by free-text query, with the site's sort order, its filters (gender, size, colour, category and the others it offers for the search) and paging. Returns one page of up to 48 results: each product's id, URL, name, price and price before a discount, the site's price line ("Was $90, now $76.50"), badges ("Top Rated"), short descriptor, colours, department and pictures, plus the total count, the page count, the sort options and the filters to pass back in refinements. country sets the delivery country among those the site lists: products, prices and currency are then those of the store that serves it, and ships_to names it. Default: the US store, in US dollars. A search with no match returns an empty list. A search that the site answers with a page that lists no product (gift card) fails with that page's address.
 
 ### How do I automatically search Abercrombie & Fitch products on abercrombie.com?
 
@@ -51,11 +55,11 @@ You do not need one. "Search Abercrombie & Fitch products" drives the real aberc
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, limit.
+Required: query. Optional: page, sort, limit, country, refinements.
 
 ### What does it return?
 
-It returns url, page, items, query, currency, total_pages, sort_options, has_next_page, total_results, suggested_query.
+It returns url, page, items, query, filters, currency, ships_to, total_pages, sort_options, has_next_page, total_results, suggested_query.
 
 ### Do I need to be logged in to abercrombie.com?
 

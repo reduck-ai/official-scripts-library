@@ -4,7 +4,7 @@ Automatically get King Jouet product on king-jouet.com. Get one King Jouet produ
 
 - Site: king-jouet.com
 - Address: `reduck/king-jouet.com/get-product`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-19 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,21 +25,29 @@ npx @reduck-ai/cli@latest run --script reduck/king-jouet.com/get-product
 
 ## Output
 
-- `ref` (string, required)
-- `url` (string, required): The page of the product read.
+- `ref` (string, required): King Jouet product reference.
+- `url` (string, required): The page of the product, as King Jouet links it.
 - `name` (string | null, required)
 - `price` (number | null, required): Price in euros, taxes included.
-- `images` (array, required): Empty: the script does not read the pictures.
-- `currency` (string, required): The currency of price, as a code: EUR.
-- `availability` (string | null, required): The availability the page declares, as a schema.org address such as https://schema.org/InStock.
-- `can_add_to_cart` (boolean, required): Whether the page shows a button that adds the product to the cart or pre-orders it.
+- `images` (array, required): The product's pictures, main one first.
+- `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
+- `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
+- `condition` (null, required): Always null: King Jouet sells new products and shows no condition.
+- `availability` (string | null, required): What the page's store and delivery box says, in the site's words: its stock line, such as "En stock", else its first delivery line. Null when the page could not be read (the site refused it and the product was read from the site's search).
+- `review_count` (integer | null, required): Number of votes the rating is the average of. Null when nobody rated it.
+- `can_add_to_cart` (boolean | null, required): Whether the page shows a button that adds the product to the cart or pre-orders it. Null when the page could not be read.
+- `offer_availability` (string | null, required): The availability the page's product data declares, as a schema.org address such as https://schema.org/InStock. Null when the page could not be read.
 - `brand` (string | null, optional)
+- `discount` (string | null, optional): Discount as the site writes it, for example 15%.
+- `pre_order` (boolean | null, optional)
+- `list_price` (number | null, optional): Price before the discount, when the product is on sale.
+- `available_online` (boolean | null, optional): Whether the web site sells it, as the site's search says. Null when the product page was read.
 
 ## FAQ
 
 ### What does "Get King Jouet product" do?
 
-Read one King Jouet product page from its link: reference, name, brand, price in euros, the availability the page declares, and whether the page offers a button to add it to the cart or to pre-order it. Use it to check one product before adding it with King Jouet add to cart. A link that is not a King Jouet product page fails with an error; a page without a price returns a null price. On a managed browser, the site can block the run. Use your own browser (a paired device) for reliable runs.
+Read one King Jouet product from its link: reference, name, brand, price in euros, price before a discount and the discount, rating and vote count, pictures, whether the web site sells it and whether it is a pre-order. When the product page itself loads, also the stock line of its store and delivery box and whether it offers a button to add it to the cart; when the site refuses the product page, the product is read from the site's search and those two fields are null. A link that is not a King Jouet product page fails with an error.
 
 ### How do I automatically get King Jouet product on king-jouet.com?
 
@@ -55,7 +63,7 @@ Required: url.
 
 ### What does it return?
 
-It returns ref, url, name, brand, price, images, currency, availability, can_add_to_cart.
+It returns ref, url, name, brand, price, images, rating, currency, discount, condition, pre_order, list_price, availability, review_count, can_add_to_cart, available_online, offer_availability.
 
 ### Do I need to be logged in to king-jouet.com?
 

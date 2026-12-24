@@ -4,7 +4,7 @@ Automatically list Lazada Singapore flash sale deals on lazada.sg. List the deal
 
 - Site: lazada.sg
 - Address: `reduck/lazada.sg/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-18 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

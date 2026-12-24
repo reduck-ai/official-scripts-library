@@ -1,10 +1,10 @@
 # Search Lidl France products
 
-Automatically search Lidl France products on lidl.fr. Search the Lidl France online shop (lidl.fr) by free-text query, with the page's sort orders and filters (brand, price range, category, rating, availability and the others the search offers). Returns one page of 48 results: each product's id, URL, name, brand, price in euros, price before discount when the card shows one (earlier, recommended or bundle price), discount, pictures, stock badge, rating and review count, and badges; plus the total count, has_next_page, the sort orders and the filters with their values to pass back. Lidl answers a query it does not know with loosely related products; filters that match nothing give an empty list. When Lidl refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically search Lidl France products on lidl.fr. Search the Lidl France online shop (lidl.fr) by free-text query, with the page's sort orders and filters (brand, price range, category, rating, availability and the others the search offers). Returns one page of 48 results: each product's id, URL, name, brand, price in euros, price before discount when the card shows one (earlier, recommended or bundle price), discount, pictures, stock badge, rating and review count, and badges; plus the total count, has_next_page, the sort orders and the filters with their values to pass back. Lidl answers a query it does not know with loosely related products; filters that match nothing give an empty list.
 
 - Site: lidl.fr
 - Address: `reduck/lidl.fr/search-products`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/lidl.fr/search-products
 
 ### What does "Search Lidl France products" do?
 
-Search the Lidl France online shop (lidl.fr) by free-text query, with the page's sort orders and filters (brand, price range, category, rating, availability and the others the search offers). Returns one page of 48 results: each product's id, URL, name, brand, price in euros, price before discount when the card shows one (earlier, recommended or bundle price), discount, pictures, stock badge, rating and review count, and badges; plus the total count, has_next_page, the sort orders and the filters with their values to pass back. Lidl answers a query it does not know with loosely related products; filters that match nothing give an empty list. When Lidl refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Search the Lidl France online shop (lidl.fr) by free-text query, with the page's sort orders and filters (brand, price range, category, rating, availability and the others the search offers). Returns one page of 48 results: each product's id, URL, name, brand, price in euros, price before discount when the card shows one (earlier, recommended or bundle price), discount, pictures, stock badge, rating and review count, and badges; plus the total count, has_next_page, the sort orders and the filters with their values to pass back. Lidl answers a query it does not know with loosely related products; filters that match nothing give an empty list.
 
 ### How do I automatically search Lidl France products on lidl.fr?
 

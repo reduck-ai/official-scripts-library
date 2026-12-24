@@ -4,7 +4,7 @@ Automatically search AO.com products on ao.com. Search AO.com (UK electricals) b
 
 - Site: ao.com
 - Address: `reduck/ao.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

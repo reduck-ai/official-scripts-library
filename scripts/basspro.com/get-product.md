@@ -1,10 +1,10 @@
 # Get Bass Pro Shops product
 
-Automatically get Bass Pro Shops product on basspro.com. Read one basspro.com product page from its URL or its URL keyword (as search-products returns it): name, brand, SKU, price and currency (US dollars), the price before a discount when the page shows one, pictures, rating and review count, the online stock status, the delivery line ("Order by 4pm E.T. for Dec 23 delivery"), the store availability line of the default store, breadcrumb, description, and the variants with their own SKU, name, price and stock. The variant read is the one the page selects first. A link that no longer leads to a product page fails with an error that says where it led.
+Automatically get Bass Pro Shops product on basspro.com. Read one basspro.com product page from its URL or its URL keyword (as search-products returns it): name, brand, SKU, price and currency (US dollars), the price before a discount when the page shows one, pictures, rating and review count, the online stock status, the delivery line ("Order by 4pm E.T. for Dec 23 delivery"), the store availability line of the default store, breadcrumb, description, and the variants with their own SKU, name, price and stock. The variant read is the one the page selects first. Bass Pro Shops delivers in the US only, with one delivery promise for the whole country: ships_to is null, as the page names no delivery place. A link that no longer leads to a product page fails with an error that says where it led.
 
 - Site: basspro.com
 - Address: `reduck/basspro.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,6 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/basspro.com/get-product
 - `savings` (string | null, optional)
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional)
+- `ships_to` (string | null, optional)
 - `variants` (array, optional)
 - `condition` (string | null, optional)
 - `breadcrumb` (array, optional)
@@ -50,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/basspro.com/get-product
 
 ### What does "Get Bass Pro Shops product" do?
 
-Read one basspro.com product page from its URL or its URL keyword (as search-products returns it): name, brand, SKU, price and currency (US dollars), the price before a discount when the page shows one, pictures, rating and review count, the online stock status, the delivery line ("Order by 4pm E.T. for Dec 23 delivery"), the store availability line of the default store, breadcrumb, description, and the variants with their own SKU, name, price and stock. The variant read is the one the page selects first. A link that no longer leads to a product page fails with an error that says where it led.
+Read one basspro.com product page from its URL or its URL keyword (as search-products returns it): name, brand, SKU, price and currency (US dollars), the price before a discount when the page shows one, pictures, rating and review count, the online stock status, the delivery line ("Order by 4pm E.T. for Dec 23 delivery"), the store availability line of the default store, breadcrumb, description, and the variants with their own SKU, name, price and stock. The variant read is the one the page selects first. Bass Pro Shops delivers in the US only, with one delivery promise for the whole country: ships_to is null, as the page names no delivery place. A link that no longer leads to a product page fails with an error that says where it led.
 
 ### How do I automatically get Bass Pro Shops product on basspro.com?
 
@@ -66,7 +67,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, sku, url, deal, name, brand, price, images, rating, web_id, savings, currency, delivery, variants, condition, breadcrumb, list_price, price_text, description, availability, review_count, stock_status, shipping_price, store_availability.
+It returns id, sku, url, deal, name, brand, price, images, rating, web_id, savings, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, price_text, description, availability, review_count, stock_status, shipping_price, store_availability.
 
 ### Do I need to be logged in to basspro.com?
 

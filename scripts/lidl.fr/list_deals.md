@@ -1,10 +1,10 @@
 # List Lidl France deals
 
-Automatically list Lidl France deals on lidl.fr. List the products of the Lidl France online shop's promotions page (lidl.fr, "Nos promotions"), 48 a page: each product's id, URL, name, brand, price in euros, price before discount (earlier, recommended or bundle price), discount percent or label, pictures, stock badge, rating and review count, and badges. Optional: a section of the page by its id from tabs (its categories, for example Cuisine & Ménage), a sort order (biggest discount first among them) and the page's filters by code:value from filters. Returns the tabs, sorts and filters available, the total count and has_next_page. When the page has no promotion, deals is empty. When Lidl refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list Lidl France deals on lidl.fr. List the products of the Lidl France online shop's promotions page (lidl.fr, "Nos promotions"), 48 a page: each product's id, URL, name, brand, price in euros, price before discount (earlier, recommended or bundle price), discount percent or label, pictures, stock badge, rating and review count, and badges. Optional: a section of the page by its id from tabs (its categories, for example Cuisine & Ménage), a sort order (biggest discount first among them) and the page's filters by code:value from filters. Returns the tabs, sorts and filters available, the total count and has_next_page. When the page has no promotion, deals is empty.
 
 - Site: lidl.fr
 - Address: `reduck/lidl.fr/list_deals`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/lidl.fr/list_deals
 
 ### What does "List Lidl France deals" do?
 
-List the products of the Lidl France online shop's promotions page (lidl.fr, "Nos promotions"), 48 a page: each product's id, URL, name, brand, price in euros, price before discount (earlier, recommended or bundle price), discount percent or label, pictures, stock badge, rating and review count, and badges. Optional: a section of the page by its id from tabs (its categories, for example Cuisine & Ménage), a sort order (biggest discount first among them) and the page's filters by code:value from filters. Returns the tabs, sorts and filters available, the total count and has_next_page. When the page has no promotion, deals is empty. When Lidl refuses this browser, the run fails with cause "blocked": run it again on another browser.
+List the products of the Lidl France online shop's promotions page (lidl.fr, "Nos promotions"), 48 a page: each product's id, URL, name, brand, price in euros, price before discount (earlier, recommended or bundle price), discount percent or label, pictures, stock badge, rating and review count, and badges. Optional: a section of the page by its id from tabs (its categories, for example Cuisine & Ménage), a sort order (biggest discount first among them) and the page's filters by code:value from filters. Returns the tabs, sorts and filters available, the total count and has_next_page. When the page has no promotion, deals is empty.
 
 ### How do I automatically list Lidl France deals on lidl.fr?
 

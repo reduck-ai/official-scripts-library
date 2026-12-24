@@ -4,7 +4,7 @@ Automatically search Costco products on costco.com. Search Costco.com by free-te
 
 - Site: costco.com
 - Address: `reduck/costco.com/search-products`
-- Updated: 2026-12-20 (v4)
+- Updated: 2026-12-23 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -1,10 +1,10 @@
 # Search Clas Ohlson products
 
-Automatically search Clas Ohlson products on clasohlson.com. Search the Swedish Clas Ohlson store (clasohlson.com/se) by free-text query, one page of results at a time (18 a page), in one of the site's sort orders. Each result gives its article number, name, URL, brand, category, price in SEK and the struck-through price before a discount, the discount and campaign labels the card shows, the Club Clas price when there is one, its picture, whether it is in stock online, its star rating and review count. Returns the total count of matches and has_next_page. A query with no match returns an empty list.
+Automatically search Clas Ohlson products on clasohlson.com. Search Clas Ohlson (clasohlson.com) by free-text query, one page of results at a time (18 a page), in one of the site's sort orders. country chooses the store that delivers: Sweden (SE, the default), Norway (NO) or Finland (FI), each with its own language, prices and currency (SEK, NOK, EUR); another country fails with an error. Each result gives its article number, name, URL, brand, category, price and the struck-through price before a discount, the discount and campaign labels the card shows, the Club Clas price when there is one, its picture, whether it is in stock online, its star rating and review count, and ships_to, the country the page names. Returns the total count of matches and has_next_page. A query with no match returns an empty list.
 
 - Site: clasohlson.com
 - Address: `reduck/clasohlson.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,10 +17,11 @@ npx @reduck-ai/cli@latest run --script reduck/clasohlson.com/search-products
 
 ## Input
 
-- `query` (string, required): Free-text search query, as typed in the site's search box (Swedish words match best).
+- `query` (string, required): Free-text search query, as typed in the site's search box. Words in the store's language match best: Swedish, or Norwegian and Finnish with country.
 - `page` (integer, optional): Result page, from 1. has_next_page says when to stop.
 - `sort` (string, optional): Sort order of the site: popular (Mest populär, the default), rating (Kundomdömen), newest (Senast inkommet), price_desc (Högsta pris), price_asc (Lägsta pris).
 - `limit` (integer, optional): Keep only the first results of the page.
+- `country` (string, optional): The country to deliver to, among those of the site's country picker: SE (Sweden, the default), NO (Norway) or FI (Finland). The search runs in that country's store, in its language and currency.
 
 ## Output
 
@@ -37,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/clasohlson.com/search-products
 
 ### What does "Search Clas Ohlson products" do?
 
-Search the Swedish Clas Ohlson store (clasohlson.com/se) by free-text query, one page of results at a time (18 a page), in one of the site's sort orders. Each result gives its article number, name, URL, brand, category, price in SEK and the struck-through price before a discount, the discount and campaign labels the card shows, the Club Clas price when there is one, its picture, whether it is in stock online, its star rating and review count. Returns the total count of matches and has_next_page. A query with no match returns an empty list.
+Search Clas Ohlson (clasohlson.com) by free-text query, one page of results at a time (18 a page), in one of the site's sort orders. country chooses the store that delivers: Sweden (SE, the default), Norway (NO) or Finland (FI), each with its own language, prices and currency (SEK, NOK, EUR); another country fails with an error. Each result gives its article number, name, URL, brand, category, price and the struck-through price before a discount, the discount and campaign labels the card shows, the Club Clas price when there is one, its picture, whether it is in stock online, its star rating and review count, and ships_to, the country the page names. Returns the total count of matches and has_next_page. A query with no match returns an empty list.
 
 ### How do I automatically search Clas Ohlson products on clasohlson.com?
 
@@ -49,7 +50,7 @@ You do not need one. "Search Clas Ohlson products" drives the real clasohlson.co
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, limit.
+Required: query. Optional: page, sort, limit, country.
 
 ### What does it return?
 

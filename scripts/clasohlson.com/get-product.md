@@ -1,10 +1,10 @@
 # Get Clas Ohlson product
 
-Automatically get Clas Ohlson product on clasohlson.com. Read one product of the Swedish Clas Ohlson store (clasohlson.com/se) from its URL or its article number (for example 31-2193): name, brand, category path, description, pictures, price in SEK, the struck-through price before a discount and the discount badge, the online stock line as the page writes it (for example "I lager (63)") with its quantity, and the star rating and review count the page shows. A product that does not exist fails with an error.
+Automatically get Clas Ohlson product on clasohlson.com. Read one product of Clas Ohlson (clasohlson.com) from its URL or its article number (for example 31-2193): name, brand, category path, description, pictures, price, the struck-through price before a discount and the discount badge, the online stock line as the page writes it (for example "I lager (63)") with its quantity, the delivery line, and the star rating and review count the page shows. country chooses the store that delivers: Sweden (SE, the default), Norway (NO) or Finland (FI), each with its own language, prices and currency (SEK, NOK, EUR). zipCode is a Norwegian postcode: the Norwegian store shows the stock near it for a product its central warehouse lacks, and no stock line without it; the other two stores have one stock for the whole country. ships_to is the place the page is for. A product or a country the shop does not have fails with an error.
 
 - Site: clasohlson.com
 - Address: `reduck/clasohlson.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,7 +18,9 @@ npx @reduck-ai/cli@latest run --script reduck/clasohlson.com/get-product
 ## Input
 
 - `id` (string, optional): The article number, e.g. 31-2193. Give url or id.
-- `url` (string, optional): The product's URL on clasohlson.com/se, as Search Clas Ohlson products returns it.
+- `url` (string, optional): The product's URL on clasohlson.com, as Search Clas Ohlson products returns it.
+- `country` (string, optional): The country to deliver to, among those of the site's country picker: SE (Sweden), NO (Norway) or FI (Finland). The product is then read in that country's store, in its language and currency. Without it, the store of url, else Sweden.
+- `zipCode` (string, optional): A Norwegian postcode of 4 digits, e.g. 0150. Only the Norwegian store asks for one: it shows the online stock near that postcode for a product its central warehouse lacks. The Swedish and Finnish stores show one stock for the whole country, so it changes nothing there: ships_to says which place the page is for.
 
 ## Output
 
@@ -26,14 +28,15 @@ npx @reduck-ai/cli@latest run --script reduck/clasohlson.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
-- `images` (array, required)
+- `images` (array, required): Every picture of the page's gallery, main one first.
 - `rating` (number | null, required): The average the page shows, out of 5. Null when no one rated it.
-- `currency` (string | null, required)
-- `delivery` (string | null, required): Null: the product page shows no delivery line.
+- `currency` (string | null, required): SEK, NOK or EUR, by store.
+- `delivery` (string | null, required): The delivery line of the page, in its words, with its condition, e.g. Fri frakt Från 599 kr*. Null when the page shows none.
+- `ships_to` (string | null, required): The place the page is for, in its words: the country its header names (Sweden, Norway, Finland), followed by the postcode when the stock shown is for one (Norway, 0150).
 - `condition` (string | null, required): Null: the page states no condition.
-- `availability` (string | null, required): The online stock line, as the page writes it, e.g. I lager (63).
+- `availability` (string | null, required): The online stock line, as the page writes it, e.g. I lager (63). Null when the page shows none: the Norwegian store asks for a postcode (zipCode) for a product its central warehouse lacks.
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): Null: the product page shows no delivery price.
+- `shipping_price` (number | null, required): Null: the page shows delivery free from a minimum basket, or from a starting price, never one for this product.
 - `brand` (string | null, optional)
 - `categories` (array, optional)
 - `list_price` (number | null, optional): The struck-through price of the page. Null when it shows none.
@@ -46,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/clasohlson.com/get-product
 
 ### What does "Get Clas Ohlson product" do?
 
-Read one product of the Swedish Clas Ohlson store (clasohlson.com/se) from its URL or its article number (for example 31-2193): name, brand, category path, description, pictures, price in SEK, the struck-through price before a discount and the discount badge, the online stock line as the page writes it (for example "I lager (63)") with its quantity, and the star rating and review count the page shows. A product that does not exist fails with an error.
+Read one product of Clas Ohlson (clasohlson.com) from its URL or its article number (for example 31-2193): name, brand, category path, description, pictures, price, the struck-through price before a discount and the discount badge, the online stock line as the page writes it (for example "I lager (63)") with its quantity, the delivery line, and the star rating and review count the page shows. country chooses the store that delivers: Sweden (SE, the default), Norway (NO) or Finland (FI), each with its own language, prices and currency (SEK, NOK, EUR). zipCode is a Norwegian postcode: the Norwegian store shows the stock near it for a product its central warehouse lacks, and no stock line without it; the other two stores have one stock for the whole country. ships_to is the place the page is for. A product or a country the shop does not have fails with an error.
 
 ### How do I automatically get Clas Ohlson product on clasohlson.com?
 
@@ -58,11 +61,11 @@ You do not need one. "Get Clas Ohlson product" drives the real clasohlson.com pa
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, country, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, currency, delivery, condition, categories, list_price, description, availability, review_count, discount_label, shipping_price, stock_quantity, list_price_text.
+It returns id, url, name, brand, price, images, rating, currency, delivery, ships_to, condition, categories, list_price, description, availability, review_count, discount_label, shipping_price, stock_quantity, list_price_text.
 
 ### Do I need to be logged in to clasohlson.com?
 

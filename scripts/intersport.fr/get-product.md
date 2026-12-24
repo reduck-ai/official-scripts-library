@@ -4,7 +4,7 @@ Automatically get Intersport product on intersport.fr. Get one colour of an Inte
 
 - Site: intersport.fr
 - Address: `reduck/intersport.fr/get-product`
-- Updated: 2026-12-19 (v6)
+- Updated: 2026-12-23 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/intersport.fr/get-product
 ## Input
 
 - `product` (string, required): An intersport.fr product link (https://www.intersport.fr/...-p-<code>/) or a code from search-products.
+- `zipCode` (string, optional): A French postcode (69002). Adds the Intersport stores near it, and whether each holds the product. It does not change the price: home delivery is the same everywhere in France.
 
 ## Output
 
@@ -32,8 +33,10 @@ npx @reduck-ai/cli@latest run --script reduck/intersport.fr/get-product
 - `sizes` (array, required)
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5, as the page's review summary shows it. Null when nobody rated it.
+- `stores` (array | null, required): The Intersport stores the site lists near zipCode, nearest first. Null without zipCode, and when the site did not let this run read them.
 - `currency` (string, required)
 - `delivery` (string | null, required): Null: the page shows its delivery lines only once a size is chosen.
+- `ships_to` (string | null, required): The place the store picker is set to: postcode and town ("69002 Lyon"). Null without zipCode, as the page then names no place, and when the site did not let this run read its stores.
 - `condition` (string | null, required): Null: the page states no condition.
 - `availability` (string | null, required): The stock line of the page when the product cannot be ordered online ("PRODUIT ÉPUISÉ EN LIGNE"). Null when it can: the page shows its delivery lines only once a size is chosen, and sizes gives the stock of each. Also null when the site did not let this run read the product page.
 - `review_count` (integer | null, required): The review count beside the rating ("2 avis" is 2). Null when the page shows none.
@@ -53,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/intersport.fr/get-product
 
 ### What does "Get Intersport product" do?
 
-Read one intersport.fr product colour by its link or code: price, crossed-out price, pictures, sizes and their stock, rating and review count, and the out-of-stock line when it cannot be ordered online.
+Read one intersport.fr product colour by its link or code: price, crossed-out price, pictures, sizes and their stock, rating and review count, and the out-of-stock line when it cannot be ordered online. With a French postcode, also the Intersport stores near it and whether each holds the product in one size at least.
 
 ### How do I automatically get Intersport product on intersport.fr?
 
@@ -65,11 +68,11 @@ You do not need one. "Get Intersport product" drives the real intersport.fr page
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, gender, images, rating, category, currency, delivery, in_stock, condition, promotion, list_price, description, availability, other_colors, review_count, shipping_price, discount_percent.
+It returns id, url, name, brand, color, price, sizes, gender, images, rating, stores, category, currency, delivery, in_stock, ships_to, condition, promotion, list_price, description, availability, other_colors, review_count, shipping_price, discount_percent.
 
 ### Do I need to be logged in to intersport.fr?
 

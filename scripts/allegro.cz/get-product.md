@@ -1,10 +1,10 @@
 # Get Allegro.cz product
 
-Automatically get Allegro.cz product on allegro.cz. Fetch one Allegro Czechia (allegro.cz) offer by its offer number (the product_id of Search Allegro.cz products) or by its allegro.cz link. Returns name, price, list_price, currency, rating, rating_count, review_count, availability, condition, stock_status, available_quantity, brand, gtin, seller (login, id, super seller, positive feedback), catalog_product_id, category_path, images, parameters, description, delivery (the delivery line beside the price, in Czech, with its date, cost and condition) and shipping_price (the delivery cost that line gives first, 0 when free). Prices are in Czech koruna (CZK); list_price is the struck-through reference price Allegro shows next to a discount. Text is in Czech. An unknown or ended offer fails with an error that says so. Allegro.cz shows a slider captcha to browsers outside Czechia: run it from Czechia. When Allegro refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Allegro.cz product on allegro.cz. Fetch one Allegro Czechia (allegro.cz) offer by its offer number (the product_id of Search Allegro.cz products) or by its allegro.cz link. Returns name, price, list_price, currency, rating, rating_count, review_count, availability, condition, stock_status, available_quantity, brand, gtin, seller (login, id, super seller, positive feedback), catalog_product_id, category_path, images, parameters, description, delivery (the delivery line beside the price, in Czech, with its date, cost and condition), shipping_price (the delivery cost that line gives first, 0 when free) and ships_to (the delivery country: Allegro.cz delivers to Czechia only). Prices are in Czech koruna (CZK); list_price is the struck-through reference price Allegro shows next to a discount. Text is in Czech. An unknown or ended offer fails with an error that says so.
 
 - Site: allegro.cz
 - Address: `reduck/allegro.cz/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,6 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/allegro.cz/get-product
 - `seller` (object | null, optional)
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional): The page's delivery line beside the price, in Czech.
+- `ships_to` (string | null, optional): The delivery country the page's delivery panel names, in Czech (Česko).
 - `condition` (string | null, optional): The condition the page shows (Stav), e.g. nové.
 - `list_price` (number | null, optional): Struck-through reference price, null when none.
 - `parameters` (array, optional)
@@ -49,7 +50,7 @@ npx @reduck-ai/cli@latest run --script reduck/allegro.cz/get-product
 
 ### What does "Get Allegro.cz product" do?
 
-Fetch one Allegro Czechia (allegro.cz) offer by its offer number (the product_id of Search Allegro.cz products) or by its allegro.cz link. Returns name, price, list_price, currency, rating, rating_count, review_count, availability, condition, stock_status, available_quantity, brand, gtin, seller (login, id, super seller, positive feedback), catalog_product_id, category_path, images, parameters, description, delivery (the delivery line beside the price, in Czech, with its date, cost and condition) and shipping_price (the delivery cost that line gives first, 0 when free). Prices are in Czech koruna (CZK); list_price is the struck-through reference price Allegro shows next to a discount. Text is in Czech. An unknown or ended offer fails with an error that says so. Allegro.cz shows a slider captcha to browsers outside Czechia: run it from Czechia. When Allegro refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Fetch one Allegro Czechia (allegro.cz) offer by its offer number (the product_id of Search Allegro.cz products) or by its allegro.cz link. Returns name, price, list_price, currency, rating, rating_count, review_count, availability, condition, stock_status, available_quantity, brand, gtin, seller (login, id, super seller, positive feedback), catalog_product_id, category_path, images, parameters, description, delivery (the delivery line beside the price, in Czech, with its date, cost and condition), shipping_price (the delivery cost that line gives first, 0 when free) and ships_to (the delivery country: Allegro.cz delivers to Czechia only). Prices are in Czech koruna (CZK); list_price is the struck-through reference price Allegro shows next to a discount. Text is in Czech. An unknown or ended offer fails with an error that says so.
 
 ### How do I automatically get Allegro.cz product on allegro.cz?
 
@@ -65,7 +66,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, gtin, name, brand, price, images, rating, seller, currency, delivery, condition, list_price, parameters, product_id, description, availability, rating_count, review_count, stock_status, category_path, shipping_price, available_quantity, catalog_product_id.
+It returns url, gtin, name, brand, price, images, rating, seller, currency, delivery, ships_to, condition, list_price, parameters, product_id, description, availability, rating_count, review_count, stock_status, category_path, shipping_price, available_quantity, catalog_product_id.
 
 ### Do I need to be logged in to allegro.cz?
 

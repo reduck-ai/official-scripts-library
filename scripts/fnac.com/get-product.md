@@ -4,7 +4,7 @@ Automatically get Fnac product on fnac.com. Get one fnac.com product: price, lis
 
 - Site: fnac.com
 - Address: `reduck/fnac.com/get-product`
-- Updated: 2026-12-19 (v11)
+- Updated: 2026-12-23 (v13)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,6 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/fnac.com/get-product
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
 - `seller` (object | null, required)
 - `currency` (string, required): The currency of price, as a code: EUR.
+- `ships_to` (null, required): The place the page names for its delivery line. Always null: Fnac names none, its home delivery is one promise for metropolitan France.
 - `condition` (string | null, required): The condition the page shows for the offer shown, in French, for example Reconditionné - État : Parfait. Null when the page shows none, as for a new offer.
 - `attributes` (array, required): Technical characteristics, in page order. Several values of one characteristic are joined with commas.
 - `breadcrumb` (array, required)
@@ -73,7 +74,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, ean, mpn, url, name, brand, price, images, offers, rating, seller, category, currency, delivery, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, condition_code, shipping_price, availability_text, schema_availability.
+It returns id, ean, mpn, url, name, brand, price, images, offers, rating, seller, category, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, condition_code, shipping_price, availability_text, schema_availability.
 
 ### Do I need to be logged in to fnac.com?
 

@@ -1,10 +1,10 @@
 # Search Home Depot Canada products
 
-Automatically search Home Depot Canada products on homedepot.ca. Search homedepot.ca by free-text query, 40 products a page, with the site's sort orders. Each product has its SKU, name, brand, model number, price and the price before a discount in CAD, picture, rating, review count, its delivery and store lines as the card writes them, promotion stripe and badges. A query that Home Depot sends to a category page (drill goes to Drills) returns that category's products, with the category in category. A query with no match returns an empty list. has_next_page is false on the last page.
+Automatically search Home Depot Canada products on homedepot.ca. Search homedepot.ca by free-text query, 40 products a page, with the site's sort orders, optionally for a Canadian delivery postal code. Each product has its SKU, name, brand, model number, price and the price before a discount in CAD, picture, rating, review count, its delivery and store lines as the card writes them, the postal code they ship to, promotion stripe and badges. A query that Home Depot sends to a category page (drill goes to Drills) returns that category's products, with the category in category. A query with no match returns an empty list. has_next_page is false on the last page. Home Depot delivers only in Canada.
 
 - Site: homedepot.ca
 - Address: `reduck/homedepot.ca/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.ca/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page, 40 products a page.
 - `sort` (string, optional): relevance (Recommended, the default), price-asc, price-desc, reviewAvgRating (Highest Rated).
+- `zipCode` (string, optional): A Canadian postal code to deliver to, such as V6B 1A1. Without it, the postal code the site picks for this browser.
 
 ## Output
 
@@ -36,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.ca/search-products
 
 ### What does "Search Home Depot Canada products" do?
 
-Search homedepot.ca by free-text query, 40 products a page, with the site's sort orders. Each product has its SKU, name, brand, model number, price and the price before a discount in CAD, picture, rating, review count, its delivery and store lines as the card writes them, promotion stripe and badges. A query that Home Depot sends to a category page (drill goes to Drills) returns that category's products, with the category in category. A query with no match returns an empty list. has_next_page is false on the last page.
+Search homedepot.ca by free-text query, 40 products a page, with the site's sort orders, optionally for a Canadian delivery postal code. Each product has its SKU, name, brand, model number, price and the price before a discount in CAD, picture, rating, review count, its delivery and store lines as the card writes them, the postal code they ship to, promotion stripe and badges. A query that Home Depot sends to a category page (drill goes to Drills) returns that category's products, with the category in category. A query with no match returns an empty list. has_next_page is false on the last page. Home Depot delivers only in Canada.
 
 ### How do I automatically search Home Depot Canada products on homedepot.ca?
 
@@ -48,7 +49,7 @@ You do not need one. "Search Home Depot Canada products" drives the real homedep
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort.
+Required: query. Optional: page, sort, zipCode.
 
 ### What does it return?
 

@@ -1,10 +1,10 @@
 # Search Americanas products
 
-Automatically search Americanas products on americanas.com.br. Search Americanas (americanas.com.br) by free text, with the store's sort orders and its filters (department, category, brand, seller, price). Returns one page of results (12 a page) with the total count, the filters available for this search with their values, and for each product its SKU id, name, URL, brand, price (the first price the card shows, the Pix price when there is one), list price, discount, currency, images, stock, rating and review count, and whether it is sponsored. Prices are in Brazilian reais. Delivery is not shown on result cards without a postcode, so delivery and shipping_price are null. When the store answers a search with a category page (for example "fone de ouvido"), the products of that category are returned and redirect gives its path. A search with no match returns an empty list.
+Automatically search Americanas products on americanas.com.br. Search Americanas (americanas.com.br) by free text, with the store's sort orders and its filters (department, category, brand, seller, price), for a Brazilian postcode (CEP) when zipCode gives one. Returns one page of results (12, or 24 in some categories) with the total count, the filters available for this search with their values, and for each product its SKU id, name, URL, brand, price (the first price the card shows, the Pix price when there is one, null when it is sold out), list price, discount, currency, images, stock, rating and review count, condition label, tags, and whether it is sponsored. With zipCode, the results are those of that place: ships_to names the postcode, and availability and delivery give the pickup and delivery tags of the card. Cards give no delivery price for a place, so shipping_price is null: get-product gives it. Prices are in Brazilian reais. When the store answers a search with a category or a landing page (for example "fone de ouvido"), the products of that page are returned and redirect gives its path. A search with no match returns an empty list. A postcode the store does not know is refused.
 
 - Site: americanas.com.br
 - Address: `reduck/americanas.com.br/search-products`
-- Updated: 2026-12-19 (v6)
+- Updated: 2026-12-23 (v9)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,6 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/americanas.com.br/search-products
 - `page` (integer, optional): Result page, 12 products a page.
 - `sort` (string, optional): Sort order: score_desc (most relevant, the default), orders_desc (best sellers), price_asc, price_desc, release_desc (newest), discount_desc (biggest discount), name_asc, name_desc.
 - `filters` (array, optional): Filters as key:value, from the filters of an earlier result, for example "brand:jbl", "sellername:jbl-oficial" or "category-2:fone-de-ouvido".
+- `zipCode` (string, optional): A Brazilian postcode (CEP), for example 01310-100: the results, their price, stock and delivery tags are then those for that place. Without it the page names no place.
 
 ## Output
 
@@ -38,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/americanas.com.br/search-products
 
 ### What does "Search Americanas products" do?
 
-Search Americanas (americanas.com.br) by free text, with the store's sort orders and its filters (department, category, brand, seller, price). Returns one page of results (12 a page) with the total count, the filters available for this search with their values, and for each product its SKU id, name, URL, brand, price (the first price the card shows, the Pix price when there is one), list price, discount, currency, images, stock, rating and review count, and whether it is sponsored. Prices are in Brazilian reais. Delivery is not shown on result cards without a postcode, so delivery and shipping_price are null. When the store answers a search with a category page (for example "fone de ouvido"), the products of that category are returned and redirect gives its path. A search with no match returns an empty list.
+Search Americanas (americanas.com.br) by free text, with the store's sort orders and its filters (department, category, brand, seller, price), for a Brazilian postcode (CEP) when zipCode gives one. Returns one page of results (12, or 24 in some categories) with the total count, the filters available for this search with their values, and for each product its SKU id, name, URL, brand, price (the first price the card shows, the Pix price when there is one, null when it is sold out), list price, discount, currency, images, stock, rating and review count, condition label, tags, and whether it is sponsored. With zipCode, the results are those of that place: ships_to names the postcode, and availability and delivery give the pickup and delivery tags of the card. Cards give no delivery price for a place, so shipping_price is null: get-product gives it. Prices are in Brazilian reais. When the store answers a search with a category or a landing page (for example "fone de ouvido"), the products of that page are returned and redirect gives its path. A search with no match returns an empty list. A postcode the store does not know is refused.
 
 ### How do I automatically search Americanas products on americanas.com.br?
 
@@ -50,7 +51,7 @@ You do not need one. "Search Americanas products" drives the real americanas.com
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters.
+Required: query. Optional: page, sort, filters, zipCode.
 
 ### What does it return?
 

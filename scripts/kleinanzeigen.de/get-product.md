@@ -1,10 +1,10 @@
 # Get Kleinanzeigen ad
 
-Automatically get Kleinanzeigen ad on kleinanzeigen.de. Get one Kleinanzeigen ad from its link or numeric id (as search-products returns them): name, price as a number and as shown (e.g. "900 € VB", VB meaning negotiable), the earlier price when the seller lowered it, the shipping line and its price when the seller ships ("Versand ab 2,49 €"), the ad's state when the site marks it reserved or deleted, condition, all photos, full description, location, posting date, the site's attributes and features, and the seller: private or business (businesses are named, with their shop link) and a link to the seller's other ads. Ads have no product rating: rating and review_count are null. An ad that was removed fails with cause "not_found". When Kleinanzeigen refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Kleinanzeigen ad on kleinanzeigen.de. Get one Kleinanzeigen ad from its link or numeric id (as search-products returns them): name, price as a number and as shown (e.g. "900 € VB", VB meaning negotiable), the earlier price when the seller lowered it, the shipping line and its price when the seller ships ("Versand ab 2,49 €"), the ad's state when the site marks it reserved or deleted, condition, all photos, full description, location, posting date, the site's attributes and features, and the seller: private or business (businesses are named, with their shop link) and a link to the seller's other ads. Ads have no product rating: rating and review_count are null. An ad that was removed fails with cause "not_found".
 
 - Site: kleinanzeigen.de
 - Address: `reduck/kleinanzeigen.de/get-product`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-20 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/kleinanzeigen.de/get-product
 - `rating` (null, required): Always null: the site shows no numeric seller rating on an ad.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The shipping line with its price, as shown ("Versand ab 2,49 €"). Null when the ad shows no shipping price.
+- `ships_to` (string | null, required): Always null: the shipping line names no place; it holds for Germany.
 - `condition` (string | null, required): The ad's Zustand attribute as shown, e.g. "Sehr Gut". Null when the ad has none.
 - `availability` (string | null, required): The ad's state when the site marks it ("Reserviert", "Gelöscht"), else its shipping line ("Versand ab 2,49 €", "Nur Abholung"). Null when it shows neither.
 - `review_count` (null, required): Always null.
@@ -47,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/kleinanzeigen.de/get-product
 
 ### What does "Get Kleinanzeigen ad" do?
 
-Get one Kleinanzeigen ad from its link or numeric id (as search-products returns them): name, price as a number and as shown (e.g. "900 € VB", VB meaning negotiable), the earlier price when the seller lowered it, the shipping line and its price when the seller ships ("Versand ab 2,49 €"), the ad's state when the site marks it reserved or deleted, condition, all photos, full description, location, posting date, the site's attributes and features, and the seller: private or business (businesses are named, with their shop link) and a link to the seller's other ads. Ads have no product rating: rating and review_count are null. An ad that was removed fails with cause "not_found". When Kleinanzeigen refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Get one Kleinanzeigen ad from its link or numeric id (as search-products returns them): name, price as a number and as shown (e.g. "900 € VB", VB meaning negotiable), the earlier price when the seller lowered it, the shipping line and its price when the seller ships ("Versand ab 2,49 €"), the ad's state when the site marks it reserved or deleted, condition, all photos, full description, location, posting date, the site's attributes and features, and the seller: private or business (businesses are named, with their shop link) and a link to the seller's other ads. Ads have no product rating: rating and review_count are null. An ad that was removed fails with cause "not_found".
 
 ### How do I automatically get Kleinanzeigen ad on kleinanzeigen.de?
 
@@ -63,7 +64,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, price, images, posted, rating, seller, currency, delivery, features, location, shipping, condition, attributes, list_price, price_text, description, availability, review_count, shipping_price.
+It returns id, url, name, price, images, posted, rating, seller, currency, delivery, features, location, shipping, ships_to, condition, attributes, list_price, price_text, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to kleinanzeigen.de?
 

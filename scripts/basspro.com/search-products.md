@@ -1,10 +1,10 @@
 # Search Bass Pro Shops products
 
-Automatically search Bass Pro Shops products on basspro.com. Search basspro.com by free-text query, with the site's sort orders, its filters (brand, category, subcategory, availability and the other facets of the results page) and a price range, one page of 36, 72 or 108 results at a time. Returns the total count, whether there is a next page, and each product's URL, id, name, brand, price (the lowest price of its variants, with the highest when the card shows a range), the price before a discount when the card shows one, currency (US dollars), picture, rating and review count, category, number of colours and its flags (in store only, new). When the query matches a category, the site answers with that category's products, named in listing_page. An empty list means the site found no product.
+Automatically search Bass Pro Shops products on basspro.com. Search basspro.com by free-text query, with the site's sort orders, its filters (brand, category, subcategory, availability and the other facets of the results page) and a price range, one page of 36, 72 or 108 results at a time. Returns the total count, whether there is a next page, and each product's URL, id, name, brand, price (the lowest price of its variants, with the highest when the card shows a range), the price before a discount when the card shows one, currency (US dollars), picture, rating and review count, category, number of colours and its flags (in store only, new). The cards name no delivery place, so ships_to is null. When the query matches a category, the site answers with that category's products, named in listing_page. An empty list means the site found no product.
 
 - Site: basspro.com
 - Address: `reduck/basspro.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/basspro.com/search-products
 
 ### What does "Search Bass Pro Shops products" do?
 
-Search basspro.com by free-text query, with the site's sort orders, its filters (brand, category, subcategory, availability and the other facets of the results page) and a price range, one page of 36, 72 or 108 results at a time. Returns the total count, whether there is a next page, and each product's URL, id, name, brand, price (the lowest price of its variants, with the highest when the card shows a range), the price before a discount when the card shows one, currency (US dollars), picture, rating and review count, category, number of colours and its flags (in store only, new). When the query matches a category, the site answers with that category's products, named in listing_page. An empty list means the site found no product.
+Search basspro.com by free-text query, with the site's sort orders, its filters (brand, category, subcategory, availability and the other facets of the results page) and a price range, one page of 36, 72 or 108 results at a time. Returns the total count, whether there is a next page, and each product's URL, id, name, brand, price (the lowest price of its variants, with the highest when the card shows a range), the price before a discount when the card shows one, currency (US dollars), picture, rating and review count, category, number of colours and its flags (in store only, new). The cards name no delivery place, so ships_to is null. When the query matches a category, the site answers with that category's products, named in listing_page. An empty list means the site found no product.
 
 ### How do I automatically search Bass Pro Shops products on basspro.com?
 

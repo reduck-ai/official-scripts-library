@@ -1,10 +1,10 @@
 # Get HORNBACH Germany product
 
-Automatically get HORNBACH Germany product on hornbach.de. Read one product of hornbach.de from its URL or its article number: name, brand, price in euros with its sales unit and the price per base unit (per litre, per m²), price before a discount when the page shows one, pictures, rating and review count, the reviews the page shows, the home delivery line and its cost, the pickup line and stock of the shopper's store (the store the site picks for the visitor), seller, badges, variants (size, colour) with their links, specifications, description, breadcrumb and data sheets. An unknown article number fails with a not_found error.
+Automatically get HORNBACH Germany product on hornbach.de. Read one product of hornbach.de from its URL or its article number: name, brand, price in euros with its sales unit and the price per base unit (per litre, per m²), price before a discount when the page shows one, pictures, rating and review count, the reviews the page shows, the home delivery line and its cost, the pickup line and stock of the shopper's store, seller, badges, variants (size, colour) with their links, specifications, description, breadcrumb and data sheets. zipCode, a German postcode, reads the page for the HORNBACH store nearest to it; without it, the site picks the store. ships_to names that store. An unknown article number, or a postcode that does not exist, fails with a not_found error.
 
 - Site: hornbach.de
 - Address: `reduck/hornbach.de/get-product`
-- Updated: 2026-12-19 (v4)
+- Updated: 2026-12-23 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/hornbach.de/get-product
 
 - `id` (string, optional): The article number (Art.-Nr.), e.g. 10328563. Used when url is not given.
 - `url` (string, optional): The product page, https://www.hornbach.de/p/<name>/<article number>/, as search-products returns it.
+- `zipCode` (string, optional): A German postcode, e.g. 80331: the page is read for the HORNBACH store nearest to it, named in ships_to. Without it, the site picks the store.
 
 ## Output
 
@@ -30,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/hornbach.de/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The home delivery cost line and its time line, as the page writes them.
+- `ships_to` (string | null, required): The HORNBACH store that the page is for, as its header names it ("München-Fröttmaning"): the price, stock and pickup are those of this store. The site names no other place.
 - `condition` (string | null, required): Null: the page states no condition.
 - `availability` (string | null, required): The delivery line of home delivery when it can be ordered online, else the stock line of pickup in the store, in the page's words.
 - `review_count` (integer | null, required)
@@ -56,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/hornbach.de/get-product
 
 ### What does "Get HORNBACH Germany product" do?
 
-Read one product of hornbach.de from its URL or its article number: name, brand, price in euros with its sales unit and the price per base unit (per litre, per m²), price before a discount when the page shows one, pictures, rating and review count, the reviews the page shows, the home delivery line and its cost, the pickup line and stock of the shopper's store (the store the site picks for the visitor), seller, badges, variants (size, colour) with their links, specifications, description, breadcrumb and data sheets. An unknown article number fails with a not_found error.
+Read one product of hornbach.de from its URL or its article number: name, brand, price in euros with its sales unit and the price per base unit (per litre, per m²), price before a discount when the page shows one, pictures, rating and review count, the reviews the page shows, the home delivery line and its cost, the pickup line and stock of the shopper's store, seller, badges, variants (size, colour) with their links, specifications, description, breadcrumb and data sheets. zipCode, a German postcode, reads the page for the HORNBACH store nearest to it; without it, the site picks the store. ships_to names that store. An unknown article number, or a postcode that does not exist, fails with a not_found error.
 
 ### How do I automatically get HORNBACH Germany product on hornbach.de?
 
@@ -68,11 +70,11 @@ You do not need one. "Get HORNBACH Germany product" drives the real hornbach.de 
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, url, eans, name, brand, price, badges, images, pickup, rating, seller, options, reviews, currency, delivery, condition, attributes, base_price, breadcrumb, datasheets, list_price, price_unit, description, availability, online_order, requested_id, review_count, shipping_price, base_price_unit.
+It returns id, url, eans, name, brand, price, badges, images, pickup, rating, seller, options, reviews, currency, delivery, ships_to, condition, attributes, base_price, breadcrumb, datasheets, list_price, price_unit, description, availability, online_order, requested_id, review_count, shipping_price, base_price_unit.
 
 ### Do I need to be logged in to hornbach.de?
 

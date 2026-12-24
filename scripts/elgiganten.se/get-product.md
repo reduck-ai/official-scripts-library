@@ -4,7 +4,7 @@ Automatically get Elgiganten product on elgiganten.se. Read one product of elgig
 
 - Site: elgiganten.se
 - Address: `reduck/elgiganten.se/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

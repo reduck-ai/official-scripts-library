@@ -1,10 +1,10 @@
 # Get Kijiji ad
 
-Automatically get Kijiji ad on kijiji.ca. Read one Kijiji.ca classified ad from its link or its ad id: title, price in Canadian dollars (null when the ad asks to be contacted, is free or is a swap) and its price type, the earlier price when the seller lowered it, all pictures, full description, the ad's attributes as Kijiji labels them (condition, brand, size, transaction options such as shipping or payment), condition, category path, place and address, posting and update dates, view count, ad status, and the seller: name, type, verified badge, member since, and the seller's rating and review count as the ad shows them. An ad that was removed or never existed fails with an error that says so.
+Automatically get Kijiji ad on kijiji.ca. Read one Kijiji.ca classified ad from its link or its ad id, optionally with a Canadian postal code set as Kijiji's location picker sets it: title, price in Canadian dollars (null when the ad asks to be contacted, is free or is a swap) and its price type, the earlier price when the seller lowered it, all pictures, full description, the ad's attributes as Kijiji labels them (condition, brand, size, transaction options such as shipping or payment), condition, category path, place and address, posting and update dates, view count, ad status, the place the page is set to, and the seller: name, type, verified badge, member since, and the seller's rating and review count as the ad shows them. An ad that was removed or never existed fails with an error that says so.
 
 - Site: kijiji.ca
 - Address: `reduck/kijiji.ca/get-product`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/kijiji.ca/get-product
 
 - `id` (string, optional): The ad's id, instead of its link.
 - `url` (string, optional): The ad's link on kijiji.ca, as search-products returns it.
+- `zipCode` (string, optional): A Canadian postal code ("M5V 2T6"), set as Kijiji's location picker sets it.
 
 ## Output
 
@@ -36,6 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/kijiji.ca/get-product
 - `currency` (string | null, optional)
 - `delivery` (null, optional)
 - `location` (string | null, optional)
+- `ships_to` (string | null, optional)
 - `condition` (string | null, optional)
 - `posted_at` (string | null, optional)
 - `attributes` (array, optional)
@@ -54,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/kijiji.ca/get-product
 
 ### What does "Get Kijiji ad" do?
 
-Read one Kijiji.ca classified ad from its link or its ad id: title, price in Canadian dollars (null when the ad asks to be contacted, is free or is a swap) and its price type, the earlier price when the seller lowered it, all pictures, full description, the ad's attributes as Kijiji labels them (condition, brand, size, transaction options such as shipping or payment), condition, category path, place and address, posting and update dates, view count, ad status, and the seller: name, type, verified badge, member since, and the seller's rating and review count as the ad shows them. An ad that was removed or never existed fails with an error that says so.
+Read one Kijiji.ca classified ad from its link or its ad id, optionally with a Canadian postal code set as Kijiji's location picker sets it: title, price in Canadian dollars (null when the ad asks to be contacted, is free or is a swap) and its price type, the earlier price when the seller lowered it, all pictures, full description, the ad's attributes as Kijiji labels them (condition, brand, size, transaction options such as shipping or payment), condition, category path, place and address, posting and update dates, view count, ad status, the place the page is set to, and the seller: name, type, verified badge, member since, and the seller's rating and review count as the ad shows them. An ad that was removed or never existed fails with an error that says so.
 
 ### How do I automatically get Kijiji ad on kijiji.ca?
 
@@ -66,11 +68,11 @@ You do not need one. "Get Kijiji ad" drives the real kijiji.ca pages in a browse
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, price, views, images, rating, seller, status, ad_type, address, currency, delivery, location, condition, posted_at, attributes, list_price, price_drop, price_type, category_id, description, availability, review_count, category_path, shipping_price, first_posted_at.
+It returns id, url, name, price, views, images, rating, seller, status, ad_type, address, currency, delivery, location, ships_to, condition, posted_at, attributes, list_price, price_drop, price_type, category_id, description, availability, review_count, category_path, shipping_price, first_posted_at.
 
 ### Do I need to be logged in to kijiji.ca?
 

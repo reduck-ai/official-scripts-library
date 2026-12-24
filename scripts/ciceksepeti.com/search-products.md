@@ -4,7 +4,7 @@ Automatically search Çiçeksepeti products on ciceksepeti.com. Search Çiçekse
 
 - Site: ciceksepeti.com
 - Address: `reduck/ciceksepeti.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/ciceksepeti.com/search-products
 - `query` (string, required): Free-text search query, e.g. "gül".
 - `page` (integer, optional): Result page, about 30 results a page.
 - `sort` (string, optional): Sort order: 1 recommended (default), 2 price high to low, 3 price low to high, 7 most favourited, 8 most reviewed, 9 newest, 10 best selling.
+- `zipCode` (string, optional): A postcode of Türkiye to deliver to, e.g. "34710": the site picks the first neighbourhood of it. Omit for the site's default, which names no place.
 - `price_max` (number, optional): Maximum price in Turkish lira.
 - `price_min` (number, optional): Minimum price in Turkish lira. Give price_max with it.
 - `discounted` (boolean, optional): Only products on discount (the site's İndirimli Ürünler filter).
@@ -52,7 +53,7 @@ You do not need one. "Search Çiçeksepeti products" drives the real ciceksepeti
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, price_max, price_min, discounted, personalized.
+Required: query. Optional: page, sort, zipCode, price_max, price_min, discounted, personalized.
 
 ### What does it return?
 

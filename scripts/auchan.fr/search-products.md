@@ -4,7 +4,7 @@ Automatically search Auchan products on auchan.fr. Search Auchan France by keywo
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/search-products`
-- Updated: 2026-12-19 (v7)
+- Updated: 2026-12-23 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,7 +23,8 @@ npx @reduck-ai/cli@latest run --script reduck/auchan.fr/search-products
 
 - `query` (string, required): Words to search for, as typed in the site's search box (for example "lait").
 - `page` (integer, optional): Results page, from 1.
-- `postcode` (string, optional): French postcode (5 digits). When given, the script chooses the nearest drive or Click & Collect store Auchan lists for it, and the prices are that store's.
+- `zipCode` (string, optional): French postcode (5 digits). The script chooses the nearest drive or Click & Collect store Auchan lists for it, and the prices are that store's.
+- `postcode` (string, optional): The old name of zipCode: the same postcode.
 
 ## Output
 
@@ -51,7 +52,7 @@ You do not need one. "Search Auchan products" drives the real auchan.fr pages in
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, postcode.
+Required: query. Optional: page, zipCode, postcode.
 
 ### What does it return?
 

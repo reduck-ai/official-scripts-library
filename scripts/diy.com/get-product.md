@@ -1,10 +1,10 @@
 # Get B&Q (diy.com) product
 
-Automatically get B&Q (diy.com) product on diy.com. Read one product of B&Q's diy.com, from its URL or its id (for example 5035048723593_BQ, or the 13-digit EAN). Returns its name, brand, EAN, category, description, price and the price before a discount with the saving, the badge (for example "Offer"), the seller, pictures, rating and review count, the home delivery line with its price, the Click + Collect and in-store stock lines, the key features and the specifications. Delivery and stock lines are for the postcode and store the site picks for the browser's location. A product that no longer exists fails with an error.
+Automatically get B&Q (diy.com) product on diy.com. Read one product of B&Q's diy.com, from its URL or its id (for example 5035048723593_BQ, or the 13-digit EAN). Returns its name, brand, EAN, category, description, price and the price before a discount with the saving, the badge (for example "Offer"), the seller, pictures, rating and review count, the home delivery line with its price, the Click + Collect and in-store stock lines, the key features and the specifications. zipCode sets the postcode to deliver to: the site takes full UK postcodes only. ships_to is the postcode the page names for delivery: without zipCode, it is the one B&Q gives the browser, or null, and then the page can show a stock line and no delivery line. The store of the collection and stock lines is the one the site picks for the browser's location. A product that no longer exists fails with an error.
 
 - Site: diy.com
 - Address: `reduck/diy.com/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/diy.com/get-product
 
 - `id` (string, optional): The product's id, as id in Search B&Q products (for example 5035048723593_BQ), or its 13-digit EAN. Give this or url.
 - `url` (string, optional): The product's page on diy.com, ending in .prd. Give this or id.
+- `zipCode` (string, optional): A full UK postcode to deliver to (for example SO30 4HW). Without it, the place is the one B&Q gives the browser, or none.
 
 ## Output
 
@@ -38,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/diy.com/get-product
 - `delivery` (string | null, optional)
 - `features` (array, optional)
 - `in_store` (string | null, optional)
+- `ships_to` (string | null, optional): The postcode the page names for delivery, for example "M1 1AE": every field is as the page shows it for that place. Null when the page names none.
 - `condition` (string | null, optional)
 - `list_price` (number | null, optional)
 - `price_text` (string | null, optional)
@@ -54,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/diy.com/get-product
 
 ### What does "Get B&Q (diy.com) product" do?
 
-Read one product of B&Q's diy.com, from its URL or its id (for example 5035048723593_BQ, or the 13-digit EAN). Returns its name, brand, EAN, category, description, price and the price before a discount with the saving, the badge (for example "Offer"), the seller, pictures, rating and review count, the home delivery line with its price, the Click + Collect and in-store stock lines, the key features and the specifications. Delivery and stock lines are for the postcode and store the site picks for the browser's location. A product that no longer exists fails with an error.
+Read one product of B&Q's diy.com, from its URL or its id (for example 5035048723593_BQ, or the 13-digit EAN). Returns its name, brand, EAN, category, description, price and the price before a discount with the saving, the badge (for example "Offer"), the seller, pictures, rating and review count, the home delivery line with its price, the Click + Collect and in-store stock lines, the key features and the specifications. zipCode sets the postcode to deliver to: the site takes full UK postcodes only. ships_to is the postcode the page names for delivery: without zipCode, it is the one B&Q gives the browser, or null, and then the page can show a stock line and no delivery line. The store of the collection and stock lines is the one the site picks for the browser's location. A product that no longer exists fails with an error.
 
 ### How do I automatically get B&Q (diy.com) product on diy.com?
 
@@ -66,11 +68,11 @@ You do not need one. "Get B&Q (diy.com) product" drives the real diy.com pages i
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, url, gtin, name, badge, brand, price, images, rating, seller, savings, category, currency, delivery, features, in_store, condition, list_price, price_text, stock_line, description, availability, review_count, shipping_price, specifications, list_price_text, click_and_collect.
+It returns id, url, gtin, name, badge, brand, price, images, rating, seller, savings, category, currency, delivery, features, in_store, ships_to, condition, list_price, price_text, stock_line, description, availability, review_count, shipping_price, specifications, list_price_text, click_and_collect.
 
 ### Do I need to be logged in to diy.com?
 

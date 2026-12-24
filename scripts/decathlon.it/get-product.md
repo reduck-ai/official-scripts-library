@@ -1,10 +1,10 @@
 # Get Decathlon Italy product
 
-Automatically get Decathlon Italy product on decathlon.it. Fetch one Decathlon Italy (decathlon.it) product page from its link (as returned by Search Decathlon Italy products). Returns the name, brand, description, rating and review count, the color the link opens, the price the page shows first (that of the first size) and the struck-through price before a discount in euros, every picture of that color, the delivery and pickup lines of the page, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a decathlon.it product page fails with an error that says so. Texts are in Italian.
+Automatically get Decathlon Italy product on decathlon.it. Fetch one Decathlon Italy (decathlon.it) product page from its link (as returned by Search Decathlon Italy products), optionally for an Italian postcode. Returns the name, brand, description, rating and review count, the color the link opens, the price the page shows first (that of the first size) and the struck-through price before a discount in euros, every picture of that color, the delivery and pickup lines of the page with the postcode they are for, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a decathlon.it product page, or a postcode the site does not know, fails with an error that says so. The site delivers only in Italy. Texts are in Italian.
 
 - Site: decathlon.it
 - Address: `reduck/decathlon.it/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.it/get-product
 ## Input
 
 - `url` (string, required): Link of the product page (https://www.decathlon.it/p/...), as returned by Search Decathlon Italy products.
+- `zipCode` (string, optional): An Italian postcode (CAP), for example "20121": the delivery and pickup lines are then for that place, as the page's postcode picker sets it. Without it, the page's lines for no postcode.
 
 ## Output
 
@@ -28,11 +29,12 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.it/get-product
 - `rating` (number | null, required): Average stars out of 5. Null when no one rated it.
 - `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
 - `delivery` (string | null, required): The home delivery line, as written. Null when the page shows none.
+- `ships_to` (string | null, required): The postcode the home delivery line names, as the page writes it (00184), once one is set: every delivery and pickup line is then for that place. Null when none is set: the lines are then the page's for no postcode.
 - `variants` (array, required): The sizes of the color the link opens, in the page's order.
 - `condition` (string | null, required): Decathlon's code for the condition of the offer of price when it is not new (for example SECOND_HAND_LIKE_NEW). Null for a new product, as the page then shows none.
 - `availability` (string | null, required): The first delivery or pickup line of an option the shopper can get, mode and status as written, else the first line shown. Null when the page shows none.
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): Always null: the page shows no delivery price before a postal code is given.
+- `shipping_price` (number | null, required): Always null: the page shows no delivery price, with or without a postcode.
 - `rrp` (number | null, optional): The recommended price the page writes under the price of that same size, in euros. Null when it shows none.
 - `brand` (string | null, optional)
 - `color` (string | null, optional): The color the link opens.
@@ -48,7 +50,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.it/get-product
 
 ### What does "Get Decathlon Italy product" do?
 
-Fetch one Decathlon Italy (decathlon.it) product page from its link (as returned by Search Decathlon Italy products). Returns the name, brand, description, rating and review count, the color the link opens, the price the page shows first (that of the first size) and the struck-through price before a discount in euros, every picture of that color, the delivery and pickup lines of the page, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a decathlon.it product page fails with an error that says so. Texts are in Italian.
+Fetch one Decathlon Italy (decathlon.it) product page from its link (as returned by Search Decathlon Italy products), optionally for an Italian postcode. Returns the name, brand, description, rating and review count, the color the link opens, the price the page shows first (that of the first size) and the struck-through price before a discount in euros, every picture of that color, the delivery and pickup lines of the page with the postcode they are for, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a decathlon.it product page, or a postcode the site does not know, fails with an error that says so. The site delivers only in Italy. Texts are in Italian.
 
 ### How do I automatically get Decathlon Italy product on decathlon.it?
 
@@ -60,11 +62,11 @@ You do not need one. "Get Decathlon Italy product" drives the real decathlon.it 
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns rrp, url, name, brand, color, price, images, rating, seller, currency, delivery, model_id, variants, condition, fulfilment, list_price, description, availability, other_colors, review_count, item_group_id, shipping_price.
+It returns rrp, url, name, brand, color, price, images, rating, seller, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, availability, other_colors, review_count, item_group_id, shipping_price.
 
 ### Do I need to be logged in to decathlon.it?
 

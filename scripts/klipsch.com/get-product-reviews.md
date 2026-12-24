@@ -1,10 +1,10 @@
 # Get Klipsch product reviews
 
-Automatically get Klipsch product reviews on klipsch.com. Read the customer reviews of one product of Klipsch.com's US store, one page of 8 at a time, as the product page's reviews panel shows them. Give the product's URL or id (from get-product or list_deals), a page number and a sort. Each review has its id, rating, title, text, the reviewer's nickname and location, date, whether the reviewer recommends the product, helpful and not helpful votes, pros, cons, badges, photos, syndication source and Klipsch's responses. total_results is the number of written reviews; has_next_page says when to stop. A product with no review returns an empty list. A product that does not exist fails with a user error. Run it on a managed browser with a US proxy (browser cloud, country US): Klipsch sends other countries to a local site without a shop.
+Automatically get Klipsch product reviews on klipsch.com. Read the customer reviews of one product of Klipsch.com's US store, one page of 8 at a time, as the product page's reviews panel shows them. Give the product's URL or id (from get-product or list_deals), a page number and a sort. Each review has its id, rating, title, text, the reviewer's nickname and location, date, whether the reviewer recommends the product, helpful and not helpful votes, pros, cons, badges, photos, syndication source and Klipsch's responses. total_results is the number of written reviews; has_next_page says when to stop. A product with no review returns an empty list. A product that does not exist fails with a user error.
 
 - Site: klipsch.com
 - Address: `reduck/klipsch.com/get-product-reviews`
-- Updated: 2026-12-08 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/klipsch.com/get-product-reviews
 
 ### What does "Get Klipsch product reviews" do?
 
-Read the customer reviews of one product of Klipsch.com's US store, one page of 8 at a time, as the product page's reviews panel shows them. Give the product's URL or id (from get-product or list_deals), a page number and a sort. Each review has its id, rating, title, text, the reviewer's nickname and location, date, whether the reviewer recommends the product, helpful and not helpful votes, pros, cons, badges, photos, syndication source and Klipsch's responses. total_results is the number of written reviews; has_next_page says when to stop. A product with no review returns an empty list. A product that does not exist fails with a user error. Run it on a managed browser with a US proxy (browser cloud, country US): Klipsch sends other countries to a local site without a shop.
+Read the customer reviews of one product of Klipsch.com's US store, one page of 8 at a time, as the product page's reviews panel shows them. Give the product's URL or id (from get-product or list_deals), a page number and a sort. Each review has its id, rating, title, text, the reviewer's nickname and location, date, whether the reviewer recommends the product, helpful and not helpful votes, pros, cons, badges, photos, syndication source and Klipsch's responses. total_results is the number of written reviews; has_next_page says when to stop. A product with no review returns an empty list. A product that does not exist fails with a user error.
 
 ### How do I automatically get Klipsch product reviews on klipsch.com?
 

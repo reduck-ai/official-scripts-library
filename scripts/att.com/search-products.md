@@ -4,7 +4,7 @@ Automatically search AT&T products on att.com. Search the Shop results of AT&T's
 
 - Site: att.com
 - Address: `reduck/att.com/search-products`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-23 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/att.com/search-products
 
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page, 15 results each. AT&T shows at most 4 pages; has_next_page says when to stop.
+- `zipCode` (string, optional): A US ZIP code, as AT&T's location picker takes it. The search page names no place and shows no delivery, so ships_to stays null: get-product gives the delivery for the ZIP.
 
 ## Output
 
@@ -45,7 +46,7 @@ You do not need one. "Search AT&T products" drives the real att.com pages in a b
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

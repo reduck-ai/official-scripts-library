@@ -1,10 +1,10 @@
 # Search FirstCry products
 
-Automatically search FirstCry products on firstcry.com. Search FirstCry India by free text and return the first page of results (about 20 products) as the site shows them: name, link and id (for Get FirstCry product), price and MRP in rupees, discount, Club price, rating and rating count, badges and picture, plus the result count the site gives. FirstCry can answer a search with a category page (diapers goes to Baby Diapers): the products of that page are returned, with its URL. FirstCry never answers "no results": a query that matches nothing still lists popular products. Delivery and stock need a pincode, so they come back null.
+Automatically search FirstCry products on firstcry.com. Search FirstCry India by free text and return the first results (about 20 products, sometimes more) as the site shows them: name, link and id (for Get FirstCry product), price and MRP in rupees, discount, Club price, rating and rating count, badges, pictures, stock line and delivery line, plus the result count the site gives. Give an Indian pincode for what FirstCry delivers there and when; without one, FirstCry can show the dates of a pincode of its own, which each product names. FirstCry can answer a search with a category page (diapers goes to Baby Diapers): the products of that page are returned, with its URL. A query that matches nothing still lists popular products; a pincode FirstCry does not deliver to gives an empty list.
 
 - Site: firstcry.com
 - Address: `reduck/firstcry.com/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/firstcry.com/search-products
 ## Input
 
 - `query` (string, required): Free-text search query, e.g. "lego car".
+- `zipCode` (string, optional): The Indian pincode to deliver to, e.g. "560001". The list then holds what FirstCry delivers there, with its delivery dates.
 
 ## Output
 
@@ -33,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/firstcry.com/search-products
 
 ### What does "Search FirstCry products" do?
 
-Search FirstCry India by free text and return the first page of results (about 20 products) as the site shows them: name, link and id (for Get FirstCry product), price and MRP in rupees, discount, Club price, rating and rating count, badges and picture, plus the result count the site gives. FirstCry can answer a search with a category page (diapers goes to Baby Diapers): the products of that page are returned, with its URL. FirstCry never answers "no results": a query that matches nothing still lists popular products. Delivery and stock need a pincode, so they come back null.
+Search FirstCry India by free text and return the first results (about 20 products, sometimes more) as the site shows them: name, link and id (for Get FirstCry product), price and MRP in rupees, discount, Club price, rating and rating count, badges, pictures, stock line and delivery line, plus the result count the site gives. Give an Indian pincode for what FirstCry delivers there and when; without one, FirstCry can show the dates of a pincode of its own, which each product names. FirstCry can answer a search with a category page (diapers goes to Baby Diapers): the products of that page are returned, with its URL. A query that matches nothing still lists popular products; a pincode FirstCry does not deliver to gives an empty list.
 
 ### How do I automatically search FirstCry products on firstcry.com?
 
@@ -45,7 +46,7 @@ You do not need one. "Search FirstCry products" drives the real firstcry.com pag
 
 ### What information do I need to provide?
 
-Required: query.
+Required: query. Optional: zipCode.
 
 ### What does it return?
 

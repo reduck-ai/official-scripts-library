@@ -4,7 +4,7 @@ Automatically search Bash products on bash.com. Search bash.com (South Africa) b
 
 - Site: bash.com
 - Address: `reduck/bash.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically search Electro Dépôt products on electrodepot.fr. Search Electro
 
 - Site: electrodepot.fr
 - Address: `reduck/electrodepot.fr/search-products`
-- Updated: 2026-12-21 (v6)
+- Updated: 2026-12-23 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,10 +1,10 @@
 # List LEGO.com deals
 
-Automatically list LEGO.com deals on lego.com. List the products of the LEGO® Sale page of the official LEGO.com US shop, one page at a time (about 17 to 24 products a page), with its sort orders. Each deal has product code, name, theme, url, price, the struck-through price and the sale percentage ("30% OFF"), images, availability text, rating out of 5 as the card shows it, badges, age range, piece count and Insiders points. Returns the page title, total, has_next_page, the sort options, and tabs: the other sale and offer pages the site links to, whose id can be passed back as tab. A card shows no review count and no delivery line, so review_count, shipping_price and delivery are null: Get LEGO.com product gives them. When the sale has no product, deals is empty. When LEGO.com refuses the browser, the run fails with cause "blocked": run it again on another browser.
+Automatically list LEGO.com deals on lego.com. List the products of the LEGO® Sale page of the official LEGO.com US shop, one page at a time (about 17 to 24 products a page), with its sort orders. Each deal has product code, name, theme, url, price, the struck-through price and the sale percentage ("30% OFF"), images, availability text, rating out of 5 as the card shows it, badges, age range, piece count and Insiders points. Returns the page title, total, has_next_page, the sort options, and tabs: the other sale and offer pages the site links to, whose id can be passed back as tab. A card shows no review count and no delivery line, so review_count, shipping_price and delivery are null: Get LEGO.com product gives them. When the sale has no product, deals is empty.
 
 - Site: lego.com
 - Address: `reduck/lego.com/list_deals`
-- Updated: 2026-12-15 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/lego.com/list_deals
 
 ### What does "List LEGO.com deals" do?
 
-List the products of the LEGO® Sale page of the official LEGO.com US shop, one page at a time (about 17 to 24 products a page), with its sort orders. Each deal has product code, name, theme, url, price, the struck-through price and the sale percentage ("30% OFF"), images, availability text, rating out of 5 as the card shows it, badges, age range, piece count and Insiders points. Returns the page title, total, has_next_page, the sort options, and tabs: the other sale and offer pages the site links to, whose id can be passed back as tab. A card shows no review count and no delivery line, so review_count, shipping_price and delivery are null: Get LEGO.com product gives them. When the sale has no product, deals is empty. When LEGO.com refuses the browser, the run fails with cause "blocked": run it again on another browser.
+List the products of the LEGO® Sale page of the official LEGO.com US shop, one page at a time (about 17 to 24 products a page), with its sort orders. Each deal has product code, name, theme, url, price, the struck-through price and the sale percentage ("30% OFF"), images, availability text, rating out of 5 as the card shows it, badges, age range, piece count and Insiders points. Returns the page title, total, has_next_page, the sort options, and tabs: the other sale and offer pages the site links to, whose id can be passed back as tab. A card shows no review count and no delivery line, so review_count, shipping_price and delivery are null: Get LEGO.com product gives them. When the sale has no product, deals is empty.
 
 ### How do I automatically list LEGO.com deals on lego.com?
 

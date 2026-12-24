@@ -4,7 +4,7 @@ Automatically search LinkedIn posts on linkedin.com. Search LinkedIn posts by ke
 
 - Site: linkedin.com
 - Address: `reduck/linkedin.com/search_posts`
-- Updated: 2026-12-08 (v23)
+- Updated: 2026-12-19 (v23)
 - Author: Reduck AI (reduck)
 
 ## About

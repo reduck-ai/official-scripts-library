@@ -4,7 +4,7 @@ Automatically search G2A products on g2a.com. Search the G2A.COM marketplace (ga
 
 - Site: g2a.com
 - Address: `reduck/g2a.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

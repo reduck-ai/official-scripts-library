@@ -1,10 +1,10 @@
 # List Klipsch cart items
 
-Automatically list Klipsch cart items on klipsch.com. List the items in the cart of the browser on Klipsch.com's US store (no sign-in needed), as its cart page shows them: for each line its SKU, name, product URL and id, picture, options such as the finish when the page shows them, unit price, quantity and line subtotal in USD; plus the cart subtotal and order total. An empty cart returns an empty list. Run it on a managed browser with a US proxy (browser cloud, country US), in the browser where add_to_cart ran: Klipsch sends other countries to a local site without a shop.
+Automatically list Klipsch cart items on klipsch.com. List the items in the cart of the browser on Klipsch.com's US store (no sign-in needed), as its cart page shows them: for each line its SKU, name, product URL and id, picture, options such as the finish when the page shows them, unit price, quantity and line subtotal in USD; plus the cart subtotal and order total. An empty cart returns an empty list. Run it in the browser where add_to_cart ran.
 
 - Site: klipsch.com
 - Address: `reduck/klipsch.com/list_cart_items`
-- Updated: 2026-12-08 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ It takes no input.
 
 ### What does "List Klipsch cart items" do?
 
-List the items in the cart of the browser on Klipsch.com's US store (no sign-in needed), as its cart page shows them: for each line its SKU, name, product URL and id, picture, options such as the finish when the page shows them, unit price, quantity and line subtotal in USD; plus the cart subtotal and order total. An empty cart returns an empty list. Run it on a managed browser with a US proxy (browser cloud, country US), in the browser where add_to_cart ran: Klipsch sends other countries to a local site without a shop.
+List the items in the cart of the browser on Klipsch.com's US store (no sign-in needed), as its cart page shows them: for each line its SKU, name, product URL and id, picture, options such as the finish when the page shows them, unit price, quantity and line subtotal in USD; plus the cart subtotal and order total. An empty cart returns an empty list. Run it in the browser where add_to_cart ran.
 
 ### How do I automatically list Klipsch cart items on klipsch.com?
 

@@ -4,7 +4,7 @@ Automatically list Kaufland deals on kaufland.de. List the products of a deals p
 
 - Site: kaufland.de
 - Address: `reduck/kaufland.de/list_deals`
-- Updated: 2026-12-12 (v1)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

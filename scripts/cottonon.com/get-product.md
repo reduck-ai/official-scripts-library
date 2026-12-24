@@ -1,10 +1,10 @@
 # Get Cotton On product
 
-Automatically get Cotton On product on cottonon.com. Read one product of Cotton On's US store (cottonon.com/US) from its URL or its id (style and colour, as Search Cotton On products returns it): name, brand, price, price before discount and the saving shown, promotion line, pictures of the gallery, rating and review count, colour shown and the other colours, each size with whether it can be bought online, and the delivery line. Prices are in US dollars. A product that no longer exists fails with an error.
+Automatically get Cotton On product on cottonon.com. Read one Cotton On product (cottonon.com) from its URL or its id (style and colour, as Search Cotton On products returns it): name, brand, price, price before discount and the saving shown, promotion line, pictures of the gallery, rating and review count, colour shown and the other colours, each size with whether it can be bought online, stock line and delivery line. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own price and stock. zipCode adds the five stores nearest a postcode with their stock of one size (size, else the first sold online); the site refuses this store search to some browsers, and stores is then null while the product is complete. ships_to is the place the page names: the postcode once its stores were found, else the country. A product the store no longer sells fails with an error.
 
 - Site: cottonon.com
 - Address: `reduck/cottonon.com/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,7 +18,10 @@ npx @reduck-ai/cli@latest run --script reduck/cottonon.com/get-product
 ## Input
 
 - `id` (string, optional): The product's id, e.g. 2060787-19 (from Search Cotton On products). Give url or id.
-- `url` (string, optional): The product's page on cottonon.com/US, e.g. https://cottonon.com/US/low-rise-wide-jean/2060787-19.html.
+- `url` (string, optional): The product's page on cottonon.com, e.g. https://cottonon.com/US/low-rise-wide-jean/2060787-19.html. Its store is read unless country names another.
+- `size` (string, optional): With zipCode: the size to look for in stores, as sizes names it. Default: the first size that can be bought online.
+- `country` (string, optional): The country to deliver to, among those of the site's country picker: its store's price, stock and delivery are returned. Default: the store of url, else US.
+- `zipCode` (string, optional): A postcode of the country: returns in stores the stock of the stores near it, for one size. Delivery and price are the same in the whole country. The stores of GB and BR take no postcode: stores is then null.
 
 ## Output
 
@@ -28,12 +31,14 @@ npx @reduck-ai/cli@latest run --script reduck/cottonon.com/get-product
 - `price` (number | null, required)
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
+- `stores` (array | null, required): The stores near zipCode, nearest first, with their stock of stores_size. Empty when the site finds none. Null without zipCode, in a country whose store takes no postcode, or when the site did not answer.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery line under the add-to-bag button, as written.
+- `ships_to` (string | null, required): The place the page names: the postcode in its location box once stores near it were found, else the country of its header (United States). The delivery line is the same in the whole country.
 - `condition` (string | null, required): Null: the page states no condition (new items only).
-- `availability` (string | null, required): The delivery line when at least one size can be bought online; null when every size is sold out online.
+- `availability` (string | null, required): The online stock line when the page shows one (a product with one size), else the delivery line when at least one size can be bought online; null when every size is sold out online.
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): 0 when the page says delivery is free with no condition; null when it depends on the order (Free delivery on orders $75+).
+- `shipping_price` (number | null, required): Null: delivery is free only from a minimum order (Free delivery on orders $75+), and the page gives no other price.
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
 - `sizes` (array, optional)
@@ -41,12 +46,13 @@ npx @reduck-ai/cli@latest run --script reduck/cottonon.com/get-product
 - `saving` (string | null, optional): The saving the page shows beside the price, as written (for example -44%).
 - `promotion` (string | null, optional)
 - `list_price` (number | null, optional)
+- `stores_size` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get Cotton On product" do?
 
-Read one product of Cotton On's US store (cottonon.com/US) from its URL or its id (style and colour, as Search Cotton On products returns it): name, brand, price, price before discount and the saving shown, promotion line, pictures of the gallery, rating and review count, colour shown and the other colours, each size with whether it can be bought online, and the delivery line. Prices are in US dollars. A product that no longer exists fails with an error.
+Read one Cotton On product (cottonon.com) from its URL or its id (style and colour, as Search Cotton On products returns it): name, brand, price, price before discount and the saving shown, promotion line, pictures of the gallery, rating and review count, colour shown and the other colours, each size with whether it can be bought online, stock line and delivery line. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own price and stock. zipCode adds the five stores nearest a postcode with their stock of one size (size, else the first sold online); the site refuses this store search to some browsers, and stores is then null while the product is complete. ships_to is the place the page names: the postcode once its stores were found, else the country. A product the store no longer sells fails with an error.
 
 ### How do I automatically get Cotton On product on cottonon.com?
 
@@ -58,11 +64,11 @@ You do not need one. "Get Cotton On product" drives the real cottonon.com pages 
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, size, country, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, colors, images, rating, saving, currency, delivery, condition, promotion, list_price, availability, review_count, shipping_price.
+It returns id, url, name, brand, color, price, sizes, colors, images, rating, saving, stores, currency, delivery, ships_to, condition, promotion, list_price, stores_size, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to cottonon.com?
 

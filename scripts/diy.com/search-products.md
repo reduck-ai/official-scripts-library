@@ -1,10 +1,10 @@
 # Search B&Q (diy.com) products
 
-Automatically search B&Q (diy.com) products on diy.com. Search B&Q's diy.com by free text, with its sort orders, one page of results at a time. Returns the URL the search ended on, the product count the page states, whether a next page exists, and items: each product's id, URL, name, price (the lowest one, with the price text, for a product whose options have a price range), the price before a discount and the saving, the badge (for example "Offer" or "Price nailed"), whether it is sponsored, its picture, rating and review count, and its delivery and collection lines with the delivery price. B&Q can answer a search with a category page, which the script reads the same way, or with one product's page, which it returns as the only item. B&Q shows near matches for a query it does not know, so a search rarely comes back empty.
+Automatically search B&Q (diy.com) products on diy.com. Search B&Q's diy.com by free text, with its sort orders, one page of results at a time. Returns the URL the search ended on, the product count the page states, whether a next page exists, and items: each product's id, URL, name, price (the lowest one, with the price text, for a product whose options have a price range), the price before a discount and the saving, the badge (for example "Offer" or "Price nailed"), whether it is sponsored, its picture, rating and review count, and its delivery and collection lines with the delivery price. zipCode sets the postcode to deliver to: the site takes full UK postcodes only. ships_to is the postcode the page names for delivery, null when it names none. B&Q can answer a search with a category page, which the script reads the same way, or with one product's page, which it returns as the only item. B&Q shows near matches for a query it does not know, so a search rarely comes back empty.
 
 - Site: diy.com
 - Address: `reduck/diy.com/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/diy.com/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page, about 50 products each. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: -product.relevance (the default), product.price (price low to high), -product.price (price high to low), -product.reviews (rating high to low), product.newness (new arrivals).
+- `zipCode` (string, optional): A full UK postcode to deliver to (for example SO30 4HW). Without it, the place is the one B&Q gives the browser, or none.
 
 ## Output
 
@@ -35,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/diy.com/search-products
 
 ### What does "Search B&Q (diy.com) products" do?
 
-Search B&Q's diy.com by free text, with its sort orders, one page of results at a time. Returns the URL the search ended on, the product count the page states, whether a next page exists, and items: each product's id, URL, name, price (the lowest one, with the price text, for a product whose options have a price range), the price before a discount and the saving, the badge (for example "Offer" or "Price nailed"), whether it is sponsored, its picture, rating and review count, and its delivery and collection lines with the delivery price. B&Q can answer a search with a category page, which the script reads the same way, or with one product's page, which it returns as the only item. B&Q shows near matches for a query it does not know, so a search rarely comes back empty.
+Search B&Q's diy.com by free text, with its sort orders, one page of results at a time. Returns the URL the search ended on, the product count the page states, whether a next page exists, and items: each product's id, URL, name, price (the lowest one, with the price text, for a product whose options have a price range), the price before a discount and the saving, the badge (for example "Offer" or "Price nailed"), whether it is sponsored, its picture, rating and review count, and its delivery and collection lines with the delivery price. zipCode sets the postcode to deliver to: the site takes full UK postcodes only. ships_to is the postcode the page names for delivery, null when it names none. B&Q can answer a search with a category page, which the script reads the same way, or with one product's page, which it returns as the only item. B&Q shows near matches for a query it does not know, so a search rarely comes back empty.
 
 ### How do I automatically search B&Q (diy.com) products on diy.com?
 
@@ -47,7 +48,7 @@ You do not need one. "Search B&Q (diy.com) products" drives the real diy.com pag
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort.
+Required: query. Optional: page, sort, zipCode.
 
 ### What does it return?
 

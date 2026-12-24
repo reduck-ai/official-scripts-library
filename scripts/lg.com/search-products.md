@@ -1,10 +1,10 @@
 # Search LG US products
 
-Automatically search LG US products on lg.com. Search the products of the LG US store (lg.com/us) by free-text query, with the store's own filters (category, color, price range, minimum rating) and sort orders (best match, customer rating, new arrivals, price low to high, price high to low). Returns up to limit items with model, product id, name, URL, image, price, price before a discount when the store shows one, rating, review count, stock and the promotions the product belongs to, plus total_results and the filter values the store offers for this search (pass them back as category or color). A query with no match returns items empty. The store returns at most 300 products for one search: has_more says when it holds more than were returned.
+Automatically search LG US products on lg.com. Search the products of the LG US store (lg.com/us) by free-text query, with the store's own filters (category, color, price range, minimum rating) and sort orders (best match, customer rating, new arrivals, price low to high, price high to low). zipCode sets the US ZIP code to deliver to: the order of the results, the stock and the delivery lines are for that place, which ships_to names; a ZIP code the store does not know is refused. Returns up to limit items with model, product id, name, URL, image, price, price before a discount when the store shows one, rating, review count, stock, delivery and the promotions the product belongs to, plus total_results and the filter values the store offers for this search (pass them back as category or color). A query with no match returns items empty. The store returns at most 300 products for one search: has_more says when it holds more than were returned.
 
 - Site: lg.com
 - Address: `reduck/lg.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,6 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/lg.com/search-products
 - `sort` (string, optional): best_match (default), rating (customer rating), newest (new arrivals), price_asc (low to high), price_desc (high to low).
 - `color` (array, optional): Color values from filters (id ec_color) of an earlier call. Several values are alternatives.
 - `limit` (integer, optional): Maximum number of items to return, up to 300.
+- `zipCode` (string, optional): US ZIP code to deliver to, for example 10001. Stock and delivery are for this place. Default: the one the store picks from the browser's location.
 - `category` (array, optional): Category values from filters (id ec_category) of an earlier call, for example OLED TVs. Several values are alternatives.
 - `price_max` (number, optional): Maximum price in US dollars (excluded).
 - `price_min` (number, optional): Minimum price in US dollars.
@@ -40,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/lg.com/search-products
 
 ### What does "Search LG US products" do?
 
-Search the products of the LG US store (lg.com/us) by free-text query, with the store's own filters (category, color, price range, minimum rating) and sort orders (best match, customer rating, new arrivals, price low to high, price high to low). Returns up to limit items with model, product id, name, URL, image, price, price before a discount when the store shows one, rating, review count, stock and the promotions the product belongs to, plus total_results and the filter values the store offers for this search (pass them back as category or color). A query with no match returns items empty. The store returns at most 300 products for one search: has_more says when it holds more than were returned.
+Search the products of the LG US store (lg.com/us) by free-text query, with the store's own filters (category, color, price range, minimum rating) and sort orders (best match, customer rating, new arrivals, price low to high, price high to low). zipCode sets the US ZIP code to deliver to: the order of the results, the stock and the delivery lines are for that place, which ships_to names; a ZIP code the store does not know is refused. Returns up to limit items with model, product id, name, URL, image, price, price before a discount when the store shows one, rating, review count, stock, delivery and the promotions the product belongs to, plus total_results and the filter values the store offers for this search (pass them back as category or color). A query with no match returns items empty. The store returns at most 300 products for one search: has_more says when it holds more than were returned.
 
 ### How do I automatically search LG US products on lg.com?
 
@@ -52,7 +53,7 @@ You do not need one. "Search LG US products" drives the real lg.com pages in a b
 
 ### What information do I need to provide?
 
-Required: query. Optional: sort, color, limit, category, price_max, price_min, min_rating.
+Required: query. Optional: sort, color, limit, zipCode, category, price_max, price_min, min_rating.
 
 ### What does it return?
 

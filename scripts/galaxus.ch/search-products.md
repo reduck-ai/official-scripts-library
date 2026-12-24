@@ -4,7 +4,7 @@ Automatically search Galaxus Switzerland products on galaxus.ch. Search Galaxus 
 
 - Site: galaxus.ch
 - Address: `reduck/galaxus.ch/search-products`
-- Updated: 2026-12-19 (v4)
+- Updated: 2026-12-24 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get Druni product on druni.es. Read one product of druni.es from i
 
 - Site: druni.es
 - Address: `reduck/druni.es/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,7 +28,8 @@ npx @reduck-ai/cli@latest run --script reduck/druni.es/get-product
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
-- `delivery` (string | null, required)
+- `delivery` (string | null, required): The delivery line at the top of the page, with the basket it takes for free delivery.
+- `ships_to` (string | null, required): The region the page names, e.g. "España (Península y Baleares)".
 - `condition` (string | null, required)
 - `availability` (string | null, required): Null: not read yet from the page's words; in_stock gives the stock.
 - `review_count` (integer | null, required)
@@ -61,7 +62,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, reviews, category, currency, delivery, in_stock, variants, condition, list_price, description, availability, review_count, shipping_price.
+It returns id, url, name, brand, price, images, rating, reviews, category, currency, delivery, in_stock, ships_to, variants, condition, list_price, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to druni.es?
 

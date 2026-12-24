@@ -4,7 +4,7 @@ Automatically get an Auchan product on auchan.fr. Get an Auchan France product w
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/get-product`
-- Updated: 2026-12-19 (v4)
+- Updated: 2026-12-23 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,7 +22,8 @@ npx @reduck-ai/cli@latest run --script reduck/auchan.fr/get-product
 ## Input
 
 - `product` (string, required): The product id or reference from Search Auchan products (for example "C1178046"), or an auchan.fr product link.
-- `postcode` (string, optional): French postcode (5 digits). When given, the script chooses the nearest drive or Click & Collect store Auchan lists for it, and the price is that store's.
+- `zipCode` (string, optional): French postcode (5 digits). The script chooses the nearest drive or Click & Collect store Auchan lists for it, and the price is that store's.
+- `postcode` (string, optional): The old name of zipCode: the same postcode.
 
 ## Output
 
@@ -33,6 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/auchan.fr/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The home delivery option of the page, in French as it writes it: its name, estimated date and price ("Livraison à domicile - Estimée le 23/12/2026 - 7,00€"). Null when the product cannot be delivered home.
+- `ships_to` (string | null, required): The place the site names for the shopper, as its header writes it ("Retrait: Auchan Click&Collect Supermarché Tolbiac-Paris"). Null when no store is chosen: the site then names no place.
 - `condition` (string | null, required): Null: Auchan states no condition beside the offer (a refurbished product says it in its name).
 - `productId` (string, required)
 - `reference` (string | null, required)
@@ -72,11 +74,11 @@ You do not need one. "Get an Auchan product" drives the real auchan.fr pages in 
 
 ### What information do I need to provide?
 
-Required: product. Optional: postcode.
+Required: product. Optional: zipCode, postcode.
 
 ### What does it return?
 
-It returns url, name, brand, price, stock, store, images, rating, seller, offerId, currency, delivery, sellerId, condition, packaging, productId, reference, breadcrumb, list_price, offerCount, sellerType, description, reviewCount, availability, canAddToCart, pricePerUnit, review_count, shipping_price, deliveryChannel.
+It returns url, name, brand, price, stock, store, images, rating, seller, offerId, currency, delivery, sellerId, ships_to, condition, packaging, productId, reference, breadcrumb, list_price, offerCount, sellerType, description, reviewCount, availability, canAddToCart, pricePerUnit, review_count, shipping_price, deliveryChannel.
 
 ### Do I need to be logged in to auchan.fr?
 

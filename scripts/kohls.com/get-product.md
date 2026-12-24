@@ -4,7 +4,7 @@ Automatically get Kohl's product on kohls.com. Get the details of a Kohl's produ
 
 - Site: kohls.com
 - Address: `reduck/kohls.com/get-product`
-- Updated: 2026-12-14 (v7)
+- Updated: 2026-12-20 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,6 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/kohls.com/get-product
 - `rating` (number | null, optional)
 - `status` (string | null, optional): Product status as Kohl's states it, e.g. In Stock.
 - `delivery` (string | null, optional): The Shipping box's line, e.g. Arrives Thu, Dec 17 - Mon, Dec 21, Free With a $49 Total Purchase. Null when the item is not in stock.
+- `ships_to` (string | null, optional): Always null: the Shipping box names no place, its estimate is one promise for the United States.
 - `condition` (string | null, optional): Always null: Kohl's shows no condition (it sells new items).
 - `your_price` (number | null, optional): The lower price Kohl's shows after its automatic offer, when it shows one.
 - `availability` (string | null, optional): The stock of the preselected variant when it is not in stock (e.g. Out of Stock), else the delivery estimate of the page's Shipping box (e.g. Arrives Thu, Dec 17 - Mon, Dec 21).
@@ -66,7 +67,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, skus, brand, price, images, rating, status, currency, delivery, condition, your_price, availability, review_count, selected_sku, regular_price, return_policy, shipping_price, description_html.
+It returns id, url, name, skus, brand, price, images, rating, status, currency, delivery, ships_to, condition, your_price, availability, review_count, selected_sku, regular_price, return_policy, shipping_price, description_html.
 
 ### Do I need to be logged in to kohls.com?
 

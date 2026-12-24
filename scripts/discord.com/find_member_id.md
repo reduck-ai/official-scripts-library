@@ -4,7 +4,7 @@ Automatically find Discord member ID by name on discord.com. Get the numeric use
 
 - Site: discord.com
 - Address: `reduck/discord.com/find_member_id`
-- Updated: 2026-12-22 (v17)
+- Updated: 2026-12-23 (v18)
 - Author: Reduck AI (reduck)
 
 ## About

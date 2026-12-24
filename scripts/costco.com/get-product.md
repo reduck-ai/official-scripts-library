@@ -4,7 +4,7 @@ Automatically get Costco product on costco.com. Get the details of one Costco pr
 
 - Site: costco.com
 - Address: `reduck/costco.com/get-product`
-- Updated: 2026-12-21 (v10)
+- Updated: 2026-12-23 (v11)
 - Author: Reduck AI (reduck)
 
 ## About

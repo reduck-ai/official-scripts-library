@@ -4,7 +4,7 @@ Automatically search BUT.fr products on but.fr. Search BUT.fr for furniture, mat
 
 - Site: but.fr
 - Address: `reduck/but.fr/search-products`
-- Updated: 2026-12-18 (v10)
+- Updated: 2026-12-23 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,8 @@ npx @reduck-ai/cli@latest run --script reduck/but.fr/search-products
 
 - `query` (string, required): Free-text search, for example table basse noire.
 - `page` (integer, optional): Page of results, starting at 1. Stop when has_next_page is false.
+- `country` (string, optional): Code of the country to deliver to: FR (default), BE, CH, DE, ES, IT, LI, LU or NL. Another country than FR needs zipCode too, as on the site.
+- `zipCode` (string, optional): Postcode to deliver to: a French one (69003), or one of the country given in country. When several towns share it, the first one BUT.fr lists is used.
 
 ## Output
 
@@ -37,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/but.fr/search-products
 
 ### What does "Search BUT.fr products" do?
 
-Search BUT.fr (furniture, mattresses, home appliances, TV and hi-fi) by free-text query and return one page of 40 results, in euros: the total result and page counts, has_next_page, and for each product its id, name, link, brand, price, struck-through list price, discount, rating, review count, image and seller. Pass page to read further. A very generic query that BUT.fr treats as a product category (for example a plain product type) is refused with an error that asks for a more specific query. Pass the id or link to Get BUT product.
+Search BUT.fr (furniture, mattresses, home appliances, TV and hi-fi) by free-text query and return one page of 40 results, in euros: the total result and page counts, has_next_page, and for each product its id, name, link, brand, price, struck-through list price, discount, rating, review count, image, seller and the place it ships to. Pass zipCode to set the delivery place, with country for one of the eight other countries BUT.fr lists. Pass page to read further. A very generic query that BUT.fr treats as a product category (for example a plain product type) is refused with an error that asks for a more specific query. Pass the id or link to Get BUT product, which gives stock and delivery.
 
 ### How do I automatically search BUT.fr products on but.fr?
 
@@ -49,7 +51,7 @@ You do not need one. "Search BUT.fr products" drives the real but.fr pages in a 
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, country, zipCode.
 
 ### What does it return?
 

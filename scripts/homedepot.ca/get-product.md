@@ -1,10 +1,10 @@
 # Get a Home Depot Canada product
 
-Automatically get a Home Depot Canada product on homedepot.ca. Read one homedepot.ca product from its SKU or its product link: name, brand, model number, price and the price before a discount in CAD for the shopper's store, pictures, rating, review count, the reviews its page shows, description, bullet features, specifications, variant options, online and store stock, delivery line and delivery time. An unknown SKU is refused with a clear message.
+Automatically get a Home Depot Canada product on homedepot.ca. Read one homedepot.ca product from its SKU or its product link, optionally for a Canadian delivery postal code: name, brand, model number, price and the price before a discount in CAD for the shopper's store, pictures, rating, review count, the reviews its page shows, description, bullet features, specifications, variant options, online and store stock, delivery line, delivery time and the postal code it ships to. An unknown SKU is refused with a clear message. Home Depot delivers only in Canada.
 
 - Site: homedepot.ca
 - Address: `reduck/homedepot.ca/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.ca/get-product
 ## Input
 
 - `product` (string, required): The product's SKU (10 digits, the id of search-products) or its homedepot.ca product link.
+- `zipCode` (string, optional): A Canadian postal code to deliver to, such as V6B 1A1. Without it, the postal code the site picks for this browser.
 
 ## Output
 
@@ -29,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.ca/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
+- `ships_to` (string | null, required): The postal code the page names for delivery, for example V6B 1A1.
 - `condition` (string | null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
@@ -59,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/homedepot.ca/get-product
 
 ### What does "Get a Home Depot Canada product" do?
 
-Read one homedepot.ca product from its SKU or its product link: name, brand, model number, price and the price before a discount in CAD for the shopper's store, pictures, rating, review count, the reviews its page shows, description, bullet features, specifications, variant options, online and store stock, delivery line and delivery time. An unknown SKU is refused with a clear message.
+Read one homedepot.ca product from its SKU or its product link, optionally for a Canadian delivery postal code: name, brand, model number, price and the price before a discount in CAD for the shopper's store, pictures, rating, review count, the reviews its page shows, description, bullet features, specifications, variant options, online and store stock, delivery line, delivery time and the postal code it ships to. An unknown SKU is refused with a clear message. Home Depot delivers only in Canada.
 
 ### How do I automatically get a Home Depot Canada product on homedepot.ca?
 
@@ -71,11 +73,11 @@ You do not need one. "Get a Home Depot Canada product" drives the real homedepot
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, unit, brand, price, store, images, rating, reviews, savings, currency, delivery, features, variants, condition, promotion, list_price, price_text, breadcrumbs, description, availability, model_number, review_count, delivery_time, percent_saving, shipping_price, specifications, pickup_in_store, store_stock_level, online_stock_level, store_stock_status, online_stock_status.
+It returns id, url, name, unit, brand, price, store, images, rating, reviews, savings, currency, delivery, features, ships_to, variants, condition, promotion, list_price, price_text, breadcrumbs, description, availability, model_number, review_count, delivery_time, percent_saving, shipping_price, specifications, pickup_in_store, store_stock_level, online_stock_level, store_stock_status, online_stock_status.
 
 ### Do I need to be logged in to homedepot.ca?
 

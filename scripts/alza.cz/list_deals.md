@@ -4,7 +4,7 @@ Automatically list Alza.cz deals on alza.cz. List the products Alza.cz sells at 
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/list_deals`
-- Updated: 2026-12-21 (v3)
+- Updated: 2026-12-23 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

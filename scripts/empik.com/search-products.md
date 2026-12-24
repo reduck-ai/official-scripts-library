@@ -4,7 +4,7 @@ Automatically search Empik products on empik.com. Search empik.com (Poland) by f
 
 - Site: empik.com
 - Address: `reduck/empik.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

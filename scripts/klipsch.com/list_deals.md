@@ -1,10 +1,10 @@
 # List Klipsch deals
 
-Automatically list Klipsch deals on klipsch.com. List the products on Klipsch.com's US deals pages: Specials (Sales) by default, or another deals tab by its id from tabs (specials/outlet for the Outlet, refurbished for Certified Refurbished). Returns every card of the page: its SKU, title, URL, image, price and price before the discount as numbers in USD with the page's text, the unit the price is for (Each, Per Pair), the discount badge (for example "53% Off") or another card label (for example "Certified Refurbished"), finishes and the stock line when the card shows one. Rating and review count are given when the site's Bazaarvoice widget has drawn them on the card, else null; get-product gives them for one product. Returns the deals tabs found on the site. Refurbished items show no price before a discount, so their list_price is null. Run it on a managed browser with a US proxy (browser cloud, country US): Klipsch sends other countries to a local site without a shop.
+Automatically list Klipsch deals on klipsch.com. List the products on Klipsch.com's US deals pages: Specials (Sales) by default, or another deals tab by its id from tabs (specials/outlet for the Outlet, refurbished for Certified Refurbished). Returns every card of the page: its SKU, title, URL, image, price and price before the discount as numbers in USD with the page's text, the unit the price is for (Each, Per Pair), the discount badge (for example "53% Off") or another card label (for example "Certified Refurbished"), finishes and the stock line when the card shows one. Rating and review count are given when the site's Bazaarvoice widget has drawn them on the card, else null; get-product gives them for one product. Returns the deals tabs found on the site. Refurbished items show no price before a discount, so their list_price is null.
 
 - Site: klipsch.com
 - Address: `reduck/klipsch.com/list_deals`
-- Updated: 2026-12-08 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/klipsch.com/list_deals
 
 ### What does "List Klipsch deals" do?
 
-List the products on Klipsch.com's US deals pages: Specials (Sales) by default, or another deals tab by its id from tabs (specials/outlet for the Outlet, refurbished for Certified Refurbished). Returns every card of the page: its SKU, title, URL, image, price and price before the discount as numbers in USD with the page's text, the unit the price is for (Each, Per Pair), the discount badge (for example "53% Off") or another card label (for example "Certified Refurbished"), finishes and the stock line when the card shows one. Rating and review count are given when the site's Bazaarvoice widget has drawn them on the card, else null; get-product gives them for one product. Returns the deals tabs found on the site. Refurbished items show no price before a discount, so their list_price is null. Run it on a managed browser with a US proxy (browser cloud, country US): Klipsch sends other countries to a local site without a shop.
+List the products on Klipsch.com's US deals pages: Specials (Sales) by default, or another deals tab by its id from tabs (specials/outlet for the Outlet, refurbished for Certified Refurbished). Returns every card of the page: its SKU, title, URL, image, price and price before the discount as numbers in USD with the page's text, the unit the price is for (Each, Per Pair), the discount badge (for example "53% Off") or another card label (for example "Certified Refurbished"), finishes and the stock line when the card shows one. Rating and review count are given when the site's Bazaarvoice widget has drawn them on the card, else null; get-product gives them for one product. Returns the deals tabs found on the site. Refurbished items show no price before a discount, so their list_price is null.
 
 ### How do I automatically list Klipsch deals on klipsch.com?
 

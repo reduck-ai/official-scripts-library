@@ -4,7 +4,7 @@ Automatically search AJIO products on ajio.com. Search AJIO products by keywords
 
 - Site: ajio.com
 - Address: `reduck/ajio.com/search-products`
-- Updated: 2026-12-19 (v4)
+- Updated: 2026-12-23 (v5)
 - Author: Reduck AI (reduck)
 
 ## About

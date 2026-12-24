@@ -1,10 +1,10 @@
 # Remove an item from the Klipsch cart
 
-Automatically remove an item from the Klipsch cart on klipsch.com. Remove one line from the cart of the browser on Klipsch.com's US store (no sign-in needed), with the cart page's Remove link. Give the line's item_id (from list_cart_items or add_to_cart) or the product's SKU. Returns the line removed and the lines left in the cart. A line that is not in the cart fails with a user error that lists the lines of the cart. Run it on a managed browser with a US proxy (browser cloud, country US), in the browser where add_to_cart ran: Klipsch sends other countries to a local site without a shop.
+Automatically remove an item from the Klipsch cart on klipsch.com. Remove one line from the cart of the browser on Klipsch.com's US store (no sign-in needed), with the cart page's Remove link. Give the line's item_id (from list_cart_items or add_to_cart) or the product's SKU. Returns the line removed and the lines left in the cart. A line that is not in the cart fails with a user error that lists the lines of the cart. Run it in the browser where add_to_cart ran.
 
 - Site: klipsch.com
 - Address: `reduck/klipsch.com/remove_from_cart`
-- Updated: 2026-12-08 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/klipsch.com/remove_from_cart
 
 ### What does "Remove an item from the Klipsch cart" do?
 
-Remove one line from the cart of the browser on Klipsch.com's US store (no sign-in needed), with the cart page's Remove link. Give the line's item_id (from list_cart_items or add_to_cart) or the product's SKU. Returns the line removed and the lines left in the cart. A line that is not in the cart fails with a user error that lists the lines of the cart. Run it on a managed browser with a US proxy (browser cloud, country US), in the browser where add_to_cart ran: Klipsch sends other countries to a local site without a shop.
+Remove one line from the cart of the browser on Klipsch.com's US store (no sign-in needed), with the cart page's Remove link. Give the line's item_id (from list_cart_items or add_to_cart) or the product's SKU. Returns the line removed and the lines left in the cart. A line that is not in the cart fails with a user error that lists the lines of the cart. Run it in the browser where add_to_cart ran.
 
 ### How do I automatically remove an item from the Klipsch cart on klipsch.com?
 

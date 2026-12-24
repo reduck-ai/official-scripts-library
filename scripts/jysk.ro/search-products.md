@@ -1,10 +1,10 @@
 # Search JYSK Romania products
 
-Automatically search JYSK Romania products on jysk.ro. Search jysk.ro by free text, 36 results a page in the site's order, with the total count JYSK gives: each product's id, name, URL, price and price before the discount in lei, discount percent, offer dates, labels, rating, pictures, brand, series and the stock lines its card shows (delivery and stores). An empty list when JYSK finds nothing.
+Automatically search JYSK Romania products on jysk.ro. Search jysk.ro by free text, 36 results a page in the site's order, with the total count JYSK gives: each product's id, name, URL, price and price before the discount in lei, discount percent, offer dates, labels, rating, pictures, brand, series and the stock lines its card shows (delivery and stores). Pass zipCode (a Romanian postcode, six digits) to read the store line of the JYSK store nearest to it, which ships_to names; without it, ships_to is null and the store line counts the stores that have the product. Prices and home delivery are the same in the whole country. A postcode the site's store picker does not know fails with a not_found error. An empty list when JYSK finds nothing.
 
 - Site: jysk.ro
 - Address: `reduck/jysk.ro/search-products`
-- Updated: 2026-12-20 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/jysk.ro/search-products
 
 - `query` (string, required): Free-text search query, in Romanian (for example perna).
 - `page` (integer, optional): Result page, 36 results a page. has_next_page says when to stop.
+- `zipCode` (string, optional): A Romanian postcode, six digits (for example 400001). The store lines are then those of the JYSK store nearest to it, as the site's store picker finds it. Prices and home delivery are the same in the whole country.
 
 ## Output
 
@@ -34,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/jysk.ro/search-products
 
 ### What does "Search JYSK Romania products" do?
 
-Search jysk.ro by free text, 36 results a page in the site's order, with the total count JYSK gives: each product's id, name, URL, price and price before the discount in lei, discount percent, offer dates, labels, rating, pictures, brand, series and the stock lines its card shows (delivery and stores). An empty list when JYSK finds nothing.
+Search jysk.ro by free text, 36 results a page in the site's order, with the total count JYSK gives: each product's id, name, URL, price and price before the discount in lei, discount percent, offer dates, labels, rating, pictures, brand, series and the stock lines its card shows (delivery and stores). Pass zipCode (a Romanian postcode, six digits) to read the store line of the JYSK store nearest to it, which ships_to names; without it, ships_to is null and the store line counts the stores that have the product. Prices and home delivery are the same in the whole country. A postcode the site's store picker does not know fails with a not_found error. An empty list when JYSK finds nothing.
 
 ### How do I automatically search JYSK Romania products on jysk.ro?
 
@@ -46,7 +47,7 @@ You do not need one. "Search JYSK Romania products" drives the real jysk.ro page
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

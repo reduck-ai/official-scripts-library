@@ -4,7 +4,7 @@ Automatically get Leboncoin product (ad) on leboncoin.fr. Read one classified ad
 
 - Site: leboncoin.fr
 - Address: `reduck/leboncoin.fr/get-product`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-20 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/leboncoin.fr/get-product
 - `currency` (string | null, optional): EUR when the ad has a price.
 - `delivery` (string | null, optional): The delivery line of the page, for example "Livraison dès 2,49 €". Null when the ad has no delivery.
 - `donation` (boolean, optional): True for an item given for free ("Don").
+- `ships_to` (string | null, optional): The place the page names for its delivery. Always null on leboncoin: the ad page lists each carrier at one price for the whole of France and names no place.
 - `buyer_fee` (number | null, optional): The buyer protection fee leboncoin adds to an online purchase, in euros, as the ad page gives it ("dès 101,99 €" is price plus this fee). Null when the ad cannot be bought online.
 - `condition` (string | null, optional): As the ad states it, for example "Très bon état". Null when the category has none.
 - `favorites` (integer | null, optional): How many people saved the ad, as the heart button shows.
@@ -77,7 +78,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, city, name, price, images, rating, region, seller, urgent, ad_type, zipcode, currency, delivery, donation, buyer_fee, condition, favorites, listed_at, requested, shippable, attributes, department, list_price, category_id, description, seller_name, seller_type, availability, published_at, review_count, category_name, delivery_from, shipping_price, delivery_options.
+It returns id, url, city, name, price, images, rating, region, seller, urgent, ad_type, zipcode, currency, delivery, donation, ships_to, buyer_fee, condition, favorites, listed_at, requested, shippable, attributes, department, list_price, category_id, description, seller_name, seller_type, availability, published_at, review_count, category_name, delivery_from, shipping_price, delivery_options.
 
 ### Do I need to be logged in to leboncoin.fr?
 

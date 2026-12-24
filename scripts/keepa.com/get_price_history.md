@@ -4,7 +4,7 @@ Automatically get Keepa Amazon price history on keepa.com. Get the Amazon price 
 
 - Site: keepa.com
 - Address: `reduck/keepa.com/get_price_history`
-- Updated: 2026-12-01 (v2)
+- Updated: 2026-12-22 (v3)
 - Author: Reduck AI (reduck)
 
 ## About

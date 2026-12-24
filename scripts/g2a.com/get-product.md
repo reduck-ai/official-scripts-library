@@ -4,7 +4,7 @@ Automatically get G2A product on g2a.com. Read one product of the G2A.COM market
 
 - Site: g2a.com
 - Address: `reduck/g2a.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/g2a.com/get-product
 - `reviews` (array, optional)
 - `currency` (string | null, optional)
 - `delivery` (null, optional)
+- `ships_to` (string | null, optional)
 - `condition` (null, optional)
 - `low_price` (number | null, optional)
 - `recommend` (string | null, optional)
@@ -69,7 +70,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, price, images, offers, rating, seller, details, reviews, currency, delivery, condition, low_price, recommend, breadcrumb, high_price, plus_label, plus_price, price_text, description, offer_count, availability, review_count, seller_orders, shipping_price, seller_positive_feedback.
+It returns id, url, name, price, images, offers, rating, seller, details, reviews, currency, delivery, ships_to, condition, low_price, recommend, breadcrumb, high_price, plus_label, plus_price, price_text, description, offer_count, availability, review_count, seller_orders, shipping_price, seller_positive_feedback.
 
 ### Do I need to be logged in to g2a.com?
 

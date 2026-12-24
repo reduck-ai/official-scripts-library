@@ -4,7 +4,7 @@ Automatically get La Redoute product on laredoute.fr. Get one La Redoute product
 
 - Site: laredoute.fr
 - Address: `reduck/laredoute.fr/get-product`
-- Updated: 2026-12-17 (v6)
+- Updated: 2026-12-23 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/laredoute.fr/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
+- `ships_to` (null, required): Always null: the page names no place for its delivery lines, which are one promise for France.
 - `variants` (array, required)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
@@ -65,7 +66,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, currency, delivery, variants, condition, old_price, description, return_days, availability, review_count, shipping_fee, shipping_price, discount_percent.
+It returns id, url, name, brand, price, images, rating, currency, delivery, ships_to, variants, condition, old_price, description, return_days, availability, review_count, shipping_fee, shipping_price, discount_percent.
 
 ### Do I need to be logged in to laredoute.fr?
 

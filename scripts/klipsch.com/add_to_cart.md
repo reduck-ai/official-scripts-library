@@ -1,10 +1,10 @@
 # Add Klipsch product to cart
 
-Automatically add Klipsch product to cart on klipsch.com. Put one product of Klipsch.com's US store in the cart of the browser (no sign-in needed), from its URL or id (from get-product or list_deals), in a finish of the page when it offers several. The product page adds one unit per add. Returns the cart line of the item added (its SKU, name, quantity, unit price in USD) and every line of the cart with the total number of units. A product or finish the store does not sell online fails with a user error that gives the site's reason. Run it on a managed browser with a US proxy (browser cloud, country US): Klipsch sends other countries to a local site without a shop.
+Automatically add Klipsch product to cart on klipsch.com. Put one product of Klipsch.com's US store in the cart of the browser (no sign-in needed), from its URL or id (from get-product or list_deals), in a finish of the page when it offers several. The product page adds one unit per add. Returns the cart line of the item added (its SKU, name, quantity, unit price in USD) and every line of the cart with the total number of units. A product or finish the store does not sell online fails with a user error that gives the site's reason.
 
 - Site: klipsch.com
 - Address: `reduck/klipsch.com/add_to_cart`
-- Updated: 2026-12-08 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/klipsch.com/add_to_cart
 
 ### What does "Add Klipsch product to cart" do?
 
-Put one product of Klipsch.com's US store in the cart of the browser (no sign-in needed), from its URL or id (from get-product or list_deals), in a finish of the page when it offers several. The product page adds one unit per add. Returns the cart line of the item added (its SKU, name, quantity, unit price in USD) and every line of the cart with the total number of units. A product or finish the store does not sell online fails with a user error that gives the site's reason. Run it on a managed browser with a US proxy (browser cloud, country US): Klipsch sends other countries to a local site without a shop.
+Put one product of Klipsch.com's US store in the cart of the browser (no sign-in needed), from its URL or id (from get-product or list_deals), in a finish of the page when it offers several. The product page adds one unit per add. Returns the cart line of the item added (its SKU, name, quantity, unit price in USD) and every line of the cart with the total number of units. A product or finish the store does not sell online fails with a user error that gives the site's reason.
 
 ### How do I automatically add Klipsch product to cart on klipsch.com?
 

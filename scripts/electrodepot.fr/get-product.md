@@ -4,7 +4,7 @@ Automatically get Electro Dépôt product on electrodepot.fr. Get one Electro D�
 
 - Site: electrodepot.fr
 - Address: `reduck/electrodepot.fr/get-product`
-- Updated: 2026-12-19 (v4)
+- Updated: 2026-12-23 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/electrodepot.fr/get-product
 ## Input
 
 - `product` (string, required): Product id from Search Electro Dépôt products (for example 36453), or a product page link such as https://www.electrodepot.fr/casque-bluetooth-edenwood-supra-b01.html.
+- `zipCode` (string, optional): A French postcode, for example 69001: the delivery options and their price are then those the page lists for that place.
 
 ## Output
 
@@ -32,7 +33,8 @@ npx @reduck-ai/cli@latest run --script reduck/electrodepot.fr/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5 that the page shows under the name. Null when no one rated it.
 - `currency` (string, required)
-- `delivery` (string | null, required): The home delivery line, in the site's words, with its price when the page shows one (for example Disponible en livraison - dès 3€90).
+- `delivery` (string | null, required): Without zipCode, the home delivery line, in the site's words, with its price when the page shows one (for example Disponible en livraison - dès 3€90). With zipCode, the first option the delivery panel lists for that place, in its words (for example Livraison en point relais - COLISSIMO - Retrait à partir du 28 décembre 2026 - 2€90).
+- `ships_to` (string | null, required): The place the delivery panel names after zipCode is set (for example Lyon (69001), Rhône, France). Null without zipCode: the page's delivery line names no place.
 - `condition` (string | null, required): Condition as the site gives it, for example neuf.
 - `productId` (string, required)
 - `reference` (string | null, required): The product reference the site shows.
@@ -42,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/electrodepot.fr/get-product
 - `formerPrice` (number | null, required): The struck-through price in euros that the page shows above the price. Null when it shows none.
 - `availability` (string | null, required): The first availability line of an option the shopper can get, in the site's words (for example Disponible en drive sous 1h à Fleury-Mérogis), else the first line. The store is the one the site picks from where the browser connects.
 - `review_count` (integer | null, required): The count of reviews shown beside the rating. Null when the page shows none.
-- `shipping_price` (number | null, required): 0 when the delivery line says delivery is free. Null otherwise: the page gives only the price the options start from, as the price depends on the address.
+- `shipping_price` (number | null, required): With zipCode, the price of the first option the delivery panel lists for that place. Without it, 0 when the delivery line says delivery is free, else null: the line gives only the price the options start from.
 - `specifications` (array, required)
 - `ecoParticipation` (number | null, required): Eco-participation in euros, included in the price.
 - `availability_details` (object | null, required): The store and delivery availability the site's data gives: home delivery, the delivery estimate, and pickup at the store the site chose from where the browser connects. Null when the site did not answer.
@@ -51,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/electrodepot.fr/get-product
 
 ### What does "Get Electro Dépôt product" do?
 
-Read one product of the Electro Dépôt French store (electrodepot.fr) from its product id or its product page link: reference, name, link, brand, price and the struck-through former price in euros (taxes included) with its label, eco-participation, condition, rating and review count, categories, images, description text, the specification table, the availability line and the home delivery line in the site's words, the delivery price when the page says delivery is free, and availability details (home delivery, delivery estimate, pickup at the store the site chose for this browser). The site picks that store from where the browser connects. A product id or link that the site does not know fails with an error that says so. Get product ids from Search Electro Dépôt products.
+Read one product of the Electro Dépôt French store (electrodepot.fr) from its product id or its product page link: reference, name, link, brand, price and the struck-through former price in euros (taxes included) with its label, eco-participation, condition, rating and review count, categories, images, description text, the specification table, the availability line and the home delivery line in the site's words, and availability details (home delivery, delivery estimate, pickup at the store the site chose for this browser). The site picks that store from where the browser connects. Give a French postcode (zipCode) to get the delivery options the page lists for that place: delivery and shipping_price are then the first option it lists, and ships_to names the place; without it, ships_to is null and the delivery price is known only when delivery is free. A postcode the site knows no place for fails with an error that says so, as does a product id or link that the site does not know. Get product ids from Search Electro Dépôt products.
 
 ### How do I automatically get Electro Dépôt product on electrodepot.fr?
 
@@ -63,11 +65,11 @@ You do not need one. "Get Electro Dépôt product" drives the real electrodepot.
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, price, images, rating, currency, delivery, condition, productId, reference, categories, deal_label, description, formerPrice, availability, review_count, shipping_price, specifications, ecoParticipation, availability_details.
+It returns url, name, brand, price, images, rating, currency, delivery, ships_to, condition, productId, reference, categories, deal_label, description, formerPrice, availability, review_count, shipping_price, specifications, ecoParticipation, availability_details.
 
 ### Do I need to be logged in to electrodepot.fr?
 

@@ -1,10 +1,10 @@
 # Get Americanas product
 
-Automatically get Americanas product on americanas.com.br. Fetch one Americanas (americanas.com.br) product page by its URL, as search-products returns it: SKU id, product id, name, brand, price (the first price the page shows, the Pix price when there is one), list price, discount, currency, images, stock, rating and review count, seller, condition, GTIN, breadcrumb, description, specifications, the variants (colour, size) with the selected one and the link of each, and the extended warranty options. Prices are in Brazilian reais. Delivery needs a postcode on this page, so delivery and shipping_price are null. A link to a product the store no longer has fails with a not-found error.
+Automatically get Americanas product on americanas.com.br. Fetch one Americanas (americanas.com.br) product page by its URL, as search-products returns it, for a Brazilian postcode (CEP) when zipCode gives one: SKU id, product id, name, brand, price (the first price the page shows, the Pix price when there is one, null when it is out of stock), list price, discount, currency, images, stock, rating and review count, seller, condition, GTIN, breadcrumb, description, specifications, the variants (colour, size) with the selected one and the link of each, and the extended warranty options. With zipCode, the price and the stock are those of that place, and it also returns ships_to (the place the page names), the delivery line, the delivery price and the availability line. Without it the page gives no delivery, so these are null. Prices are in Brazilian reais. A link to a product the store no longer has fails with a not-found error, and a postcode the store does not know is refused.
 
 - Site: americanas.com.br
 - Address: `reduck/americanas.com.br/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,19 +18,21 @@ npx @reduck-ai/cli@latest run --script reduck/americanas.com.br/get-product
 ## Input
 
 - `url` (string, required): The product page link, for example https://www.americanas.com.br/headphone-bluetooth-hb200-bege-pulse---ph443-8870362/p (the url of a search-products item).
+- `zipCode` (string, optional): A Brazilian postcode (CEP), for example 01310-100: the price, the stock and the delivery are then those for that place. Without it the page names no place and gives no delivery line.
 
 ## Output
 
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The first price the page shows: the Pix price when the store gives one.
+- `price` (number | null, required): The first price the page shows: the Pix price when the store gives one. Null when the product is out of stock: the page then shows no price.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
-- `delivery` (string | null, required)
+- `delivery` (string | null, required): The delivery line for the postcode, with its cost. Null without zipCode.
+- `ships_to` (string | null, required): The place the page names for its delivery, for example "Bela Vista, São Paulo - SP", or the postcode when the product is out of stock there. Null without zipCode: the page then names none.
 - `condition` (string | null, required)
-- `availability` (string | null, required)
+- `availability` (string | null, required): The out-of-stock line, else the first delivery or pickup line for the postcode. Null when the page shows neither.
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required)
 - `gtin` (string | null, optional)
@@ -50,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/americanas.com.br/get-product
 
 ### What does "Get Americanas product" do?
 
-Fetch one Americanas (americanas.com.br) product page by its URL, as search-products returns it: SKU id, product id, name, brand, price (the first price the page shows, the Pix price when there is one), list price, discount, currency, images, stock, rating and review count, seller, condition, GTIN, breadcrumb, description, specifications, the variants (colour, size) with the selected one and the link of each, and the extended warranty options. Prices are in Brazilian reais. Delivery needs a postcode on this page, so delivery and shipping_price are null. A link to a product the store no longer has fails with a not-found error.
+Fetch one Americanas (americanas.com.br) product page by its URL, as search-products returns it, for a Brazilian postcode (CEP) when zipCode gives one: SKU id, product id, name, brand, price (the first price the page shows, the Pix price when there is one, null when it is out of stock), list price, discount, currency, images, stock, rating and review count, seller, condition, GTIN, breadcrumb, description, specifications, the variants (colour, size) with the selected one and the link of each, and the extended warranty options. With zipCode, the price and the stock are those of that place, and it also returns ships_to (the place the page names), the delivery line, the delivery price and the availability line. Without it the page gives no delivery, so these are null. Prices are in Brazilian reais. A link to a product the store no longer has fails with a not-found error, and a postcode the store does not know is refused.
 
 ### How do I automatically get Americanas product on americanas.com.br?
 
@@ -62,11 +64,11 @@ You do not need one. "Get Americanas product" drives the real americanas.com.br 
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, images, rating, seller, currency, delivery, in_stock, variants, condition, breadcrumb, list_price, product_id, description, availability, review_count, shipping_price, specifications, discount_percent, warranty_options.
+It returns id, url, gtin, name, brand, price, images, rating, seller, currency, delivery, in_stock, ships_to, variants, condition, breadcrumb, list_price, product_id, description, availability, review_count, shipping_price, specifications, discount_percent, warranty_options.
 
 ### Do I need to be logged in to americanas.com.br?
 

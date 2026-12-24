@@ -1,10 +1,10 @@
 # Search Cotton On products
 
-Automatically search Cotton On products on cottonon.com. Search Cotton On's US store (cottonon.com/US) by free text, with the site's sort orders, its filter bar (brand, size, colour as name:value) and a price range. Returns one page of 60 results: each product's id, URL, name, price, price before discount, picture, rating and review count, promotion line and colour count, the total count and whether a next page exists. Prices are in US dollars. A search with no match returns an empty list.
+Automatically search Cotton On products on cottonon.com. Search Cotton On (cottonon.com) by free text, with the site's sort orders, its filter bar (brand, size, colour as name:value) and a price range. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own products and prices. Returns one page of 60 results: each product's id, URL, name, price, price before discount, picture, rating and review count, promotion line and colour count, the total count and whether a next page exists. Prices are in currency, that of the country. ships_to is the country the page names. A search with no match returns an empty list.
 
 - Site: cottonon.com
 - Address: `reduck/cottonon.com/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,8 +20,9 @@ npx @reduck-ai/cli@latest run --script reduck/cottonon.com/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page, 60 results a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: New In filter (newest), Most popular, price_high_to_low, price_low_to_high. Omit for the site's relevance order.
-- `price_max` (number, optional): Maximum price in US dollars.
-- `price_min` (number, optional): Minimum price in US dollars.
+- `country` (string, optional): The country to deliver to, among those of the site's country picker: its store's products and prices are returned.
+- `price_max` (number, optional): Maximum price, in the currency of the country's store.
+- `price_min` (number, optional): Minimum price, in the currency of the country's store.
 - `refinements` (array, optional): Filters of the site's filter bar, each as name:value, e.g. "brand:Cotton On Women", "size:M".
 
 ## Output
@@ -38,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/cottonon.com/search-products
 
 ### What does "Search Cotton On products" do?
 
-Search Cotton On's US store (cottonon.com/US) by free text, with the site's sort orders, its filter bar (brand, size, colour as name:value) and a price range. Returns one page of 60 results: each product's id, URL, name, price, price before discount, picture, rating and review count, promotion line and colour count, the total count and whether a next page exists. Prices are in US dollars. A search with no match returns an empty list.
+Search Cotton On (cottonon.com) by free text, with the site's sort orders, its filter bar (brand, size, colour as name:value) and a price range. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own products and prices. Returns one page of 60 results: each product's id, URL, name, price, price before discount, picture, rating and review count, promotion line and colour count, the total count and whether a next page exists. Prices are in currency, that of the country. ships_to is the country the page names. A search with no match returns an empty list.
 
 ### How do I automatically search Cotton On products on cottonon.com?
 
@@ -50,7 +51,7 @@ You do not need one. "Search Cotton On products" drives the real cottonon.com pa
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, price_max, price_min, refinements.
+Required: query. Optional: page, sort, country, price_max, price_min, refinements.
 
 ### What does it return?
 

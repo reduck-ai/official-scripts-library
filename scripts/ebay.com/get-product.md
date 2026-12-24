@@ -4,7 +4,7 @@ Automatically get eBay product on ebay.com. Get one eBay listing: title, price, 
 
 - Site: ebay.com
 - Address: `reduck/ebay.com/get-product`
-- Updated: 2026-12-20 (v16)
+- Updated: 2026-12-23 (v19)
 - Author: Reduck AI (reduck)
 
 ## About

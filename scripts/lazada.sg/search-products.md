@@ -4,7 +4,7 @@ Automatically search Lazada Singapore products on lazada.sg. Search Lazada Singa
 
 - Site: lazada.sg
 - Address: `reduck/lazada.sg/search-products`
-- Updated: 2026-12-15 (v2)
+- Updated: 2026-12-18 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

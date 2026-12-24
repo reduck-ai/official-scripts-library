@@ -4,7 +4,7 @@ Automatically get Gifi product on gifi.fr. Get one Gifi.fr product with its pric
 
 - Site: gifi.fr
 - Address: `reduck/gifi.fr/get-product`
-- Updated: 2026-12-19 (v4)
+- Updated: 2026-12-23 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -21,7 +21,8 @@ npx @reduck-ai/cli@latest run --script reduck/gifi.fr/get-product
 
 ## Input
 
-- `url` (string, required): Product page link on gifi.fr, as returned by Search Gifi products.
+- `url` (string, required): Product page link on gifi.fr, as returned by Search Gifi products, or a product id.
+- `zipCode` (string, optional): A French postcode, e.g. 69001: the price and stock are those of the nearest Gifi store to it, as the site's store picker lists them. Without it, the site's default, with no store.
 
 ## Output
 
@@ -35,6 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/gifi.fr/get-product
 - `rating` (number | null, optional)
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional): Null: Gifi sells for pickup in store and Click & Collect only; pickup is not delivery.
+- `ships_to` (string | null, optional): The store the page's pickup lines name, e.g. GIFI VILLEURBANNE (69): price and stock are for it. Null when no store is chosen.
 - `condition` (string | null, optional)
 - `availability` (string | null, optional)
 - `review_count` (integer | null, optional)
@@ -45,7 +47,7 @@ npx @reduck-ai/cli@latest run --script reduck/gifi.fr/get-product
 
 ### What does "Get Gifi product" do?
 
-Fetch one Gifi.fr product page from its product id (e.g. 577264) or its link (the url that Search Gifi products returns), both passed as url: id, name, price in euros, availability and condition as the site declares them, rating and review count, images, breadcrumb, whether the add button is enabled and the stock label shown. Gifi availability depends on the store chosen in the browser, so a product can read as unavailable until a store is selected. A page that does not exist fails with an error that says so; a link that is not a Gifi product page fails with an error.
+Fetch one Gifi.fr product page from its product id (e.g. 577264) or its link (the url that Search Gifi products returns), both passed as url: id, name, price in euros, availability and condition as the site declares them, rating and review count, images, breadcrumb, whether the add button is enabled and the stock label shown. Gifi sells for pickup in its stores, and price and stock depend on the store: pass a French postcode as zipCode to get those of the nearest store the site lists for it, named in ships_to; without it, ships_to is null and the product can read as unavailable. A page that does not exist fails with an error that says so; a link that is not a Gifi product page fails with an error.
 
 ### How do I automatically get Gifi product on gifi.fr?
 
@@ -57,11 +59,11 @@ You do not need one. "Get Gifi product" drives the real gifi.fr pages in a brows
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, price, images, rating, currency, delivery, condition, breadcrumb, availability, review_count, shipping_price, add_to_cart_enabled, in_store_stock_label.
+It returns id, url, name, price, images, rating, currency, delivery, ships_to, condition, breadcrumb, availability, review_count, shipping_price, add_to_cart_enabled, in_store_stock_label.
 
 ### Do I need to be logged in to gifi.fr?
 

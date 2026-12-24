@@ -4,7 +4,7 @@ Automatically get PlayStation Direct product on direct.playstation.com. Read one
 
 - Site: direct.playstation.com
 - Address: `reduck/direct.playstation.com/get-product`
-- Updated: 2026-12-12 (v3)
+- Updated: 2026-12-24 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/direct.playstation.com/get-product
 - `currency` (string | null, optional): ISO 4217 code of price and list_price (USD).
 - `delivery` (string | null, optional): Null: the product page shows no delivery line for the product.
 - `sections` (array, optional): The bulleted sections of the page below the product, in the page order, for example Features and What's in the Box. Empty when the page has none.
+- `ships_to` (string | null, optional): Null: the product page names no place of delivery. It is the US store, and has no place picker.
 - `condition` (string | null, optional): The condition that the name of the product states, for example Certified Refurbished. Null when it states none, as for a new product.
 - `image_url` (string | null, optional): The first picture of the gallery.
 - `low_stock` (boolean | null, optional): True when the buy box shows Low stock. Null when the page has no buy box.
@@ -74,7 +75,7 @@ Required: url.
 
 ### What does it return?
 
-It returns url, deal, name, badge, price, images, rating, options, category, currency, delivery, sections, condition, image_url, low_stock, pre_order, breadcrumb, list_price, description, purchasable, availability, button_label, product_code, release_date, review_count, stock_status, compatibility, requested_url, login_required, shipping_price, legal_disclosure, max_order_quantity.
+It returns url, deal, name, badge, price, images, rating, options, category, currency, delivery, sections, ships_to, condition, image_url, low_stock, pre_order, breadcrumb, list_price, description, purchasable, availability, button_label, product_code, release_date, review_count, stock_status, compatibility, requested_url, login_required, shipping_price, legal_disclosure, max_order_quantity.
 
 ### Do I need to be logged in to direct.playstation.com?
 

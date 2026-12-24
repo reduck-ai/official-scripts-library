@@ -4,7 +4,7 @@ Automatically get Coolblue product on coolblue.nl. Get the full details of one C
 
 - Site: coolblue.nl
 - Address: `reduck/coolblue.nl/get-product`
-- Updated: 2026-12-12 (v7)
+- Updated: 2026-12-23 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.nl/get-product
 - `name` (string | null, required)
 - `rating` (number | null, required): Average review score out of rating_max (10), as Coolblue gives it. Null when the product has no review.
 - `delivery` (string | null, required): The delivery line the page shows under the order button, in Dutch, for example Gratis bezorgd wanneer het jou uitkomt. Null when the product cannot be ordered.
+- `ships_to` (string | null, required): The place the page names for its delivery line. Null: Coolblue's product page names none, its delivery is one promise for the Netherlands.
 - `condition` (string | null, required): The condition the page shows for the offer of price. Null: Coolblue's product page shows none for its new offer; the second-chance offer is second_chance_price.
 - `requested` (string, required): The product number or link as the caller gave it.
 - `product_id` (string, required)
@@ -80,7 +81,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, cons, name, pros, brand, price, images, rating, currency, delivery, condition, requested, breadcrumb, highlights, list_price, manual_url, product_id, rating_max, description, availability, product_type, review_count, aspect_ratings, shipping_price, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, pre_order_promise, availability_state, rating_distribution, second_chance_price, expected_release_date.
+It returns url, cons, name, pros, brand, price, images, rating, currency, delivery, ships_to, condition, requested, breadcrumb, highlights, list_price, manual_url, product_id, rating_max, description, availability, product_type, review_count, aspect_ratings, shipping_price, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, pre_order_promise, availability_state, rating_distribution, second_chance_price, expected_release_date.
 
 ### Do I need to be logged in to coolblue.nl?
 

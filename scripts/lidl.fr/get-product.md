@@ -1,10 +1,10 @@
 # Get Lidl France product
 
-Automatically get Lidl France product on lidl.fr. Read one product of the Lidl France online shop (lidl.fr) from its URL or its product number: name, brand, category, price in euros, price before discount (earlier, recommended or bundle price) and discount, pictures, stock line, delivery line and home delivery charge, rating and review count with the first reviews the page shows, its options (colour, size) with the product number of each, GTINs, description and badges. A product number that Lidl does not know fails with cause "not_found". When Lidl refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Automatically get Lidl France product on lidl.fr. Read one product of the Lidl France online shop (lidl.fr) from its URL or its product number: name, brand, category, price in euros, price before discount (earlier, recommended or bundle price) and discount, pictures, stock line, delivery line and home delivery charge, rating and review count with the first reviews the page shows, its options (colour, size) with the product number of each, GTINs, description and badges. A product number that Lidl does not know fails with cause "not_found".
 
 - Site: lidl.fr
 - Address: `reduck/lidl.fr/get-product`
-- Updated: 2026-12-16 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/lidl.fr/get-product
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery line of the page, for example "Livraison au plus tard le lun. 21.12.2026". Null when the page shows none.
+- `ships_to` (null, required): Null: the page names no place for its delivery line, which is one promise for France.
 - `condition` (string | null, required): Null: Lidl's page states no condition for a new product.
 - `availability` (string | null, required): The stock line of the page, for example "Disponible à la livraison".
 - `review_count` (integer | null, required)
@@ -52,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/lidl.fr/get-product
 
 ### What does "Get Lidl France product" do?
 
-Read one product of the Lidl France online shop (lidl.fr) from its URL or its product number: name, brand, category, price in euros, price before discount (earlier, recommended or bundle price) and discount, pictures, stock line, delivery line and home delivery charge, rating and review count with the first reviews the page shows, its options (colour, size) with the product number of each, GTINs, description and badges. A product number that Lidl does not know fails with cause "not_found". When Lidl refuses this browser, the run fails with cause "blocked": run it again on another browser.
+Read one product of the Lidl France online shop (lidl.fr) from its URL or its product number: name, brand, category, price in euros, price before discount (earlier, recommended or bundle price) and discount, pictures, stock line, delivery line and home delivery charge, rating and review count with the first reviews the page shows, its options (colour, size) with the product number of each, GTINs, description and badges. A product number that Lidl does not know fails with cause "not_found".
 
 ### How do I automatically get Lidl France product on lidl.fr?
 
@@ -68,7 +69,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, gtins, price, badges, images, rating, reviews, category, currency, delivery, variants, condition, full_name, list_price, price_from, description, availability, review_count, discount_text, shipping_price, discount_percent, list_price_is_recommended.
+It returns id, url, name, brand, gtins, price, badges, images, rating, reviews, category, currency, delivery, ships_to, variants, condition, full_name, list_price, price_from, description, availability, review_count, discount_text, shipping_price, discount_percent, list_price_is_recommended.
 
 ### Do I need to be logged in to lidl.fr?
 

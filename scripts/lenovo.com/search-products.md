@@ -4,7 +4,7 @@ Automatically search Lenovo products on lenovo.com. Search the Lenovo US store a
 
 - Site: lenovo.com
 - Address: `reduck/lenovo.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-21 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/lenovo.com/search-products
 
 - `query` (string, required): Free-text search, for example "thinkpad x1 carbon".
 - `page` (integer, optional): Results page, 20 products per page. Stop when has_next_page is false.
+- `zipCode` (string, optional): A US ZIP code to deliver to, for example 10001. Without it, the store picks one.
 
 ## Output
 
@@ -37,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/lenovo.com/search-products
 
 ### What does "Search Lenovo products" do?
 
-Search the Lenovo US store (lenovo.com/us/en) by free text and get one page of products, 20 per page, in the order of Lenovo's default sort (recommended). For each product: the product code (pass it to Get a Lenovo product), name, model name, link, price, list price and saving in US dollars, rating, review count, sales status, stock flag, shipping message, outlet flag and image. Also gives the total number of products, the number of pages and whether a next page exists. Lenovo can answer a query it does not understand with loosely related products. A page after the last page gives an empty list. When Lenovo shows its "Access Denied" page, the run fails and says so.
+Search the Lenovo US store (lenovo.com/us/en) by free text and get one page of products, 20 per page, in the order of Lenovo's default sort (recommended). Takes an optional US ZIP code to deliver to; without it the store picks one. For each product: the product code (pass it to Get a Lenovo product), name, model name, link, price, list price and saving in US dollars, rating, review count, sales status, stock flag, shipping message, the delivery line its card shows (first page only) with its price, the ZIP code that line is for, outlet flag and image. Also gives the total number of products, the number of pages and whether a next page exists. Lenovo can answer a query it does not understand with loosely related products. A page after the last page gives an empty list.
 
 ### How do I automatically search Lenovo products on lenovo.com?
 
@@ -49,7 +50,7 @@ You do not need one. "Search Lenovo products" drives the real lenovo.com pages i
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

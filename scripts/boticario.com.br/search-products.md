@@ -1,10 +1,10 @@
 # Search O Boticário products
 
-Automatically search O Boticário products on boticario.com.br. Search boticario.com.br (O Boticário's store in Brazil) by free text, with the site's sort orders and its pages of 36 results. Returns query, page, url, currency (BRL), total_results, has_next_page and items: each product's sku, url, name, brand, price, list price (struck-through), discount label, badges (for example "MENOR PREÇO DO MÊS"), installments line, picture, rating and review count, and the card's free-delivery line. A search with no match returns an empty list (the site then shows recommendations, which are left out). When the site answers a search with a category page, its products are returned.
+Automatically search O Boticário products on boticario.com.br. Search boticario.com.br (O Boticário's store in Brazil) by free text, with the site's sort orders and its pages of 36 results. Give zipCode, a Brazilian postal code (CEP), to see what can be had there: stores near it ship products that are out of stock online. Returns query, page, url, currency (BRL), total_results, has_next_page and items: each product's sku, url, name, brand, price, list price (struck-through), discount label, badges (for example "MENOR PREÇO DO MÊS"), installments line, picture, rating and review count, availability ("Indisponível" when out of stock), the card's free-delivery line and the postal code it is for (ships_to). A search with no match returns an empty list (the site then shows recommendations, which are left out). A postal code that does not exist ends the run with an error that says so. When the site answers a search with a category page, its products are returned.
 
 - Site: boticario.com.br
 - Address: `reduck/boticario.com.br/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/boticario.com.br/search-products
 - `query` (string, required): Free-text search, e.g. "perfume".
 - `page` (integer, optional): Result page, 36 results a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: lowest price, highest price, biggest discounts, best rated, best sellers, newest. Omit for relevance, the site's default.
+- `zipCode` (string, optional): Brazilian postal code (CEP) to deliver to, e.g. "01310-100". It decides which products are available, as stores near it ship too. Omit for no place, the site's default.
 
 ## Output
 
@@ -35,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/boticario.com.br/search-products
 
 ### What does "Search O Boticário products" do?
 
-Search boticario.com.br (O Boticário's store in Brazil) by free text, with the site's sort orders and its pages of 36 results. Returns query, page, url, currency (BRL), total_results, has_next_page and items: each product's sku, url, name, brand, price, list price (struck-through), discount label, badges (for example "MENOR PREÇO DO MÊS"), installments line, picture, rating and review count, and the card's free-delivery line. A search with no match returns an empty list (the site then shows recommendations, which are left out). When the site answers a search with a category page, its products are returned.
+Search boticario.com.br (O Boticário's store in Brazil) by free text, with the site's sort orders and its pages of 36 results. Give zipCode, a Brazilian postal code (CEP), to see what can be had there: stores near it ship products that are out of stock online. Returns query, page, url, currency (BRL), total_results, has_next_page and items: each product's sku, url, name, brand, price, list price (struck-through), discount label, badges (for example "MENOR PREÇO DO MÊS"), installments line, picture, rating and review count, availability ("Indisponível" when out of stock), the card's free-delivery line and the postal code it is for (ships_to). A search with no match returns an empty list (the site then shows recommendations, which are left out). A postal code that does not exist ends the run with an error that says so. When the site answers a search with a category page, its products are returned.
 
 ### How do I automatically search O Boticário products on boticario.com.br?
 
@@ -47,7 +48,7 @@ You do not need one. "Search O Boticário products" drives the real boticario.co
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort.
+Required: query. Optional: page, sort, zipCode.
 
 ### What does it return?
 

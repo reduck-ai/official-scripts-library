@@ -4,7 +4,7 @@ Automatically search PlayStation Direct products on direct.playstation.com. Sear
 
 - Site: direct.playstation.com
 - Address: `reduck/direct.playstation.com/search-products`
-- Updated: 2026-12-12 (v4)
+- Updated: 2026-12-24 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get Croma product on croma.com. Get one Croma product from its cod
 
 - Site: croma.com
 - Address: `reduck/croma.com/get-product`
-- Updated: 2026-12-21 (v7)
+- Updated: 2026-12-23 (v8)
 - Author: Reduck AI (reduck)
 
 ## About

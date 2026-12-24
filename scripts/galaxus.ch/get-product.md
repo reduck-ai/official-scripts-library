@@ -4,7 +4,7 @@ Automatically get Galaxus Switzerland product on galaxus.ch. Fetch one Galaxus S
 
 - Site: galaxus.ch
 - Address: `reduck/galaxus.ch/get-product`
-- Updated: 2026-12-20 (v3)
+- Updated: 2026-12-24 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,7 +29,8 @@ npx @reduck-ai/cli@latest run --script reduck/galaxus.ch/get-product
 - `rating` (number | null, required): Average customer rating out of 5. Null when nobody rated the product.
 - `seller` (string | null, required): Seller of the featured offer: Galaxus, or the name of the marketplace seller.
 - `currency` (string | null, required): The currency of price, as a code: CHF. Null when price is null.
-- `delivery` (string | null, required): The delivery line of the page, in its words, for example "Delivered between Wed, 23.12. and Thu, 31.12.". Null when the page shows none.
+- `delivery` (string | null, required): The delivery line of the page, in its words, for example "Delivered between Wed, 23.12. and Thu, 31.12.", or "Contact by shipping company, Earliest delivery on Wed, 30.12." for a bulky item. Null when the page shows none.
+- `ships_to` (string | null, required): The place the page names for its delivery line. Null when it names none, as the Swiss shop does: its delivery line is one promise for its whole area, Switzerland and Liechtenstein.
 - `condition` (string | null, required): The condition of a used item a person sells, in the seller's words, for example "As good as new". Null for a new item.
 - `requested` (string, required): The product argument as given.
 - `product_id` (string, required): Galaxus product number.
@@ -55,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/galaxus.ch/get-product
 - `launches_at` (string | null, optional): Release date of a product not yet on sale.
 - `sale_ends_at` (string | null, optional): When the sale of a used item a person sells ends, ISO 8601. Null for other offers.
 - `delivery_date` (string | null, optional): The delivery date the page shows when it gives one day, ISO 8601 in UTC (midnight in Switzerland, so 23:00 Z of the day before).
-- `delivery_from` (string | null, optional): First day of the delivery window, ISO 8601 in UTC (midnight in Switzerland). Same as delivery_date when the page gives one day.
+- `delivery_from` (string | null, optional): First day of the delivery window, ISO 8601 in UTC (midnight in Switzerland). Same as delivery_date when the page gives one day; the earliest day for an item a shipping company brings.
 - `price_history` (object | null, optional): The summary of the page's price chart.
 - `return_policy` (string | null, optional)
 - `shipping_text` (string | null, optional): The shipping line under the cart button, in English, for example "Free shipping" or "Free shipping on orders over 50.–".
@@ -97,7 +98,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, images, labels, offers, rating, seller, summary, category, currency, delivery, offer_id, variants, condition, incentive, requested, breadcrumb, list_price, offer_type, product_id, properties, seller_url, stock_text, delivery_to, description, launches_at, availability, review_count, sale_ends_at, delivery_date, delivery_from, price_history, return_policy, shipping_text, price_excl_vat, seller_country, shipping_price, specifications, stock_location, stock_quantity, can_add_to_cart, list_price_type, warranty_months, minimum_quantity, availability_icon, delivery_zip_code, important_remarks, test_report_count, test_report_grade, key_specifications, discount_percentage, manufacturer_number.
+It returns ean, url, name, brand, price, images, labels, offers, rating, seller, summary, category, currency, delivery, offer_id, ships_to, variants, condition, incentive, requested, breadcrumb, list_price, offer_type, product_id, properties, seller_url, stock_text, delivery_to, description, launches_at, availability, review_count, sale_ends_at, delivery_date, delivery_from, price_history, return_policy, shipping_text, price_excl_vat, seller_country, shipping_price, specifications, stock_location, stock_quantity, can_add_to_cart, list_price_type, warranty_months, minimum_quantity, availability_icon, delivery_zip_code, important_remarks, test_report_count, test_report_grade, key_specifications, discount_percentage, manufacturer_number.
 
 ### Do I need to be logged in to galaxus.ch?
 

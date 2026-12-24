@@ -1,10 +1,10 @@
 # Get Klipsch product
 
-Automatically get Klipsch product on klipsch.com. Read one product of Klipsch.com's US store from its URL or its id (the part after /products/ in its URL, as list_deals returns it). Returns its name and subtitle, SKU, price and price before the discount as numbers in USD with the page's text, the unit the price is for (Each, Per Pair), the discount text (for example "(51% OFF)"), the stock line (for example "Temporarily Out of Stock. Available for Backorder."), whether the page offers Add to Cart, the selected finish and every finish, the gallery pictures, rating and review count, description, key features, store perks, documents and breadcrumb. The rating is the one the page's review widget draws, or the page's structured data when the widget does not draw it. A product that does not exist fails with a user error. Run it on a managed browser with a US proxy (browser cloud, country US): Klipsch sends other countries to a local site without a shop.
+Automatically get Klipsch product on klipsch.com. Read one product of Klipsch.com's US store from its URL or its id (the part after /products/ in its URL, as list_deals returns it). Returns its name and subtitle, SKU, price and price before the discount as numbers in USD with the page's text, the unit the price is for (Each, Per Pair), the discount text (for example "(51% OFF)"), the stock line (for example "Temporarily Out of Stock. Available for Backorder."), whether the page offers Add to Cart, the selected finish and every finish, the gallery pictures, rating and review count, description, key features, store perks, documents and breadcrumb. The rating is the one the page's review widget draws, or the page's structured data when the widget does not draw it. A product that does not exist fails with a user error.
 
 - Site: klipsch.com
 - Address: `reduck/klipsch.com/get-product`
-- Updated: 2026-12-08 (v1)
+- Updated: 2026-12-19 (v1)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -54,7 +54,7 @@ npx @reduck-ai/cli@latest run --script reduck/klipsch.com/get-product
 
 ### What does "Get Klipsch product" do?
 
-Read one product of Klipsch.com's US store from its URL or its id (the part after /products/ in its URL, as list_deals returns it). Returns its name and subtitle, SKU, price and price before the discount as numbers in USD with the page's text, the unit the price is for (Each, Per Pair), the discount text (for example "(51% OFF)"), the stock line (for example "Temporarily Out of Stock. Available for Backorder."), whether the page offers Add to Cart, the selected finish and every finish, the gallery pictures, rating and review count, description, key features, store perks, documents and breadcrumb. The rating is the one the page's review widget draws, or the page's structured data when the widget does not draw it. A product that does not exist fails with a user error. Run it on a managed browser with a US proxy (browser cloud, country US): Klipsch sends other countries to a local site without a shop.
+Read one product of Klipsch.com's US store from its URL or its id (the part after /products/ in its URL, as list_deals returns it). Returns its name and subtitle, SKU, price and price before the discount as numbers in USD with the page's text, the unit the price is for (Each, Per Pair), the discount text (for example "(51% OFF)"), the stock line (for example "Temporarily Out of Stock. Available for Backorder."), whether the page offers Add to Cart, the selected finish and every finish, the gallery pictures, rating and review count, description, key features, store perks, documents and breadcrumb. The rating is the one the page's review widget draws, or the page's structured data when the widget does not draw it. A product that does not exist fails with a user error.
 
 ### How do I automatically get Klipsch product on klipsch.com?
 

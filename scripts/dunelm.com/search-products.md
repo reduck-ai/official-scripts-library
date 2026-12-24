@@ -4,7 +4,7 @@ Automatically search Dunelm products on dunelm.com. Search dunelm.com (UK) by fr
 
 - Site: dunelm.com
 - Address: `reduck/dunelm.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

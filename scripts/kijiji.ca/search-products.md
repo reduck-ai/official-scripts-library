@@ -1,10 +1,10 @@
 # Search Kijiji ads
 
-Automatically search Kijiji ads on kijiji.ca. Search Kijiji.ca classified ads by keywords, with Kijiji's own filters: category and location (by their Kijiji ids, 0 for all of Canada), sort order, price range, price type (free or contact) and offering or wanted ads. Returns one page of 40 ads plus the sponsored ads Kijiji shows above them: each ad's id, link, title, price in Canadian dollars (null when the ad asks to be contacted, is free or is a swap), its earlier price when the seller lowered it, price type, pictures, description excerpt, place, address, posting date, whether it is sponsored and whether its seller is verified. Also returns the total count and whether a next page exists. A search with no match returns an empty list.
+Automatically search Kijiji ads on kijiji.ca. Search Kijiji.ca classified ads by keywords, with Kijiji's own filters: category and location (by their Kijiji ids, 0 for all of Canada) or a Canadian postal code (the ads within 50 km of it, as Kijiji's location picker sets it), sort order, price range, price type (free or contact) and offering or wanted ads. Returns one page of 40 ads plus the sponsored ads Kijiji shows above them: each ad's id, link, title, price in Canadian dollars (null when the ad asks to be contacted, is free or is a swap), its earlier price when the seller lowered it, price type, pictures, description excerpt, place, address, posting date, whether it is sponsored and whether its seller is verified, and the place the search is set to. Also returns the total count and whether a next page exists. A search with no match returns an empty list.
 
 - Site: kijiji.ca
 - Address: `reduck/kijiji.ca/search-products`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-21 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,6 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/kijiji.ca/search-products
 - `sort` (string, optional)
 - `query` (string, optional): Words to search for. Empty lists every ad of the category and location.
 - `ad_type` (string, optional)
+- `zipCode` (string, optional): A Canadian postal code ("M5V 2T6"): the search covers the ads within 50 km of it, as Kijiji's location picker sets it. Leave location_id at 0 with it.
 - `max_price` (number, optional)
 - `min_price` (number, optional)
 - `price_type` (string, optional): Only free ads, or only ads that ask to be contacted for the price.
@@ -42,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/kijiji.ca/search-products
 
 ### What does "Search Kijiji ads" do?
 
-Search Kijiji.ca classified ads by keywords, with Kijiji's own filters: category and location (by their Kijiji ids, 0 for all of Canada), sort order, price range, price type (free or contact) and offering or wanted ads. Returns one page of 40 ads plus the sponsored ads Kijiji shows above them: each ad's id, link, title, price in Canadian dollars (null when the ad asks to be contacted, is free or is a swap), its earlier price when the seller lowered it, price type, pictures, description excerpt, place, address, posting date, whether it is sponsored and whether its seller is verified. Also returns the total count and whether a next page exists. A search with no match returns an empty list.
+Search Kijiji.ca classified ads by keywords, with Kijiji's own filters: category and location (by their Kijiji ids, 0 for all of Canada) or a Canadian postal code (the ads within 50 km of it, as Kijiji's location picker sets it), sort order, price range, price type (free or contact) and offering or wanted ads. Returns one page of 40 ads plus the sponsored ads Kijiji shows above them: each ad's id, link, title, price in Canadian dollars (null when the ad asks to be contacted, is free or is a swap), its earlier price when the seller lowered it, price type, pictures, description excerpt, place, address, posting date, whether it is sponsored and whether its seller is verified, and the place the search is set to. Also returns the total count and whether a next page exists. A search with no match returns an empty list.
 
 ### How do I automatically search Kijiji ads on kijiji.ca?
 
@@ -54,7 +55,7 @@ You do not need one. "Search Kijiji ads" drives the real kijiji.ca pages in a br
 
 ### What information do I need to provide?
 
-Optional: page, sort, query, ad_type, max_price, min_price, price_type, category_id, location_id.
+Optional: page, sort, query, ad_type, zipCode, max_price, min_price, price_type, category_id, location_id.
 
 ### What does it return?
 

@@ -4,7 +4,7 @@ Automatically get a Çiçeksepeti product on ciceksepeti.com. Read one Çiçekse
 
 - Site: ciceksepeti.com
 - Address: `reduck/ciceksepeti.com/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/ciceksepeti.com/get-product
 ## Input
 
 - `url` (string, required): The product page, e.g. https://www.ciceksepeti.com/prd-yesil-cizgili-polimer-vazoda-kokina-ve-beyaz-gul-at6754, or its path.
+- `zipCode` (string, optional): A postcode of Türkiye to deliver to, e.g. "34710": the site picks the first neighbourhood of it. Omit for the site's default, which names no place.
 
 ## Output
 
@@ -31,6 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/ciceksepeti.com/get-product
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional)
 - `discount` (string | null, optional)
+- `ships_to` (string | null, optional): The delivery place the page names, e.g. "Caferağa, 34710 Kadıköy/İstanbul, Türkiye". Null when no place is chosen.
 - `variants` (array, optional): The options the page lists for this product, each its own product code and price; selected is the one the page shows.
 - `condition` (string | null, optional)
 - `breadcrumb` (array, optional)
@@ -56,11 +58,11 @@ You do not need one. "Get a Çiçeksepeti product" drives the real ciceksepeti.c
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, price, images, rating, seller, reviews, currency, delivery, discount, variants, condition, breadcrumb, list_price, availability, product_code, review_count, shipping_price.
+It returns url, name, price, images, rating, seller, reviews, currency, delivery, discount, ships_to, variants, condition, breadcrumb, list_price, availability, product_code, review_count, shipping_price.
 
 ### Do I need to be logged in to ciceksepeti.com?
 

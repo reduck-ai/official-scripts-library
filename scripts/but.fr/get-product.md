@@ -4,7 +4,7 @@ Automatically get BUT.fr product on but.fr. Get the details of a BUT.fr product:
 
 - Site: but.fr
 - Address: `reduck/but.fr/get-product`
-- Updated: 2026-12-18 (v6)
+- Updated: 2026-12-23 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,8 @@ npx @reduck-ai/cli@latest run --script reduck/but.fr/get-product
 ## Input
 
 - `product` (string, required): Link of a BUT.fr product page or its product id (4894223246194), as Search BUT products gives it.
+- `country` (string, optional): Code of the country to deliver to: FR (default), BE, CH, DE, ES, IT, LI, LU or NL. Another country than FR needs zipCode too, as on the site.
+- `zipCode` (string, optional): Postcode to deliver to: a French one (69003), or one of the country given in country. When several towns share it, the first one BUT.fr lists is used.
 
 ## Output
 
@@ -36,6 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/but.fr/get-product
 - `seller` (string | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The home delivery line of the page, in its words, with its date and cost. Null when the page shows none.
+- `ships_to` (string | null, required): The place BUT.fr names for delivery, as its page writes it (69003 LYON, BE - 1000 Bruxelles). Null when no zipCode is given: the page then names none.
 - `condition` (string | null, required): Null: a BUT.fr product page states no condition for a new offer.
 - `breadcrumb` (array, required)
 - `list_price` (number | null, required): Struck-through price in euros. Null when the page shows none.
@@ -49,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/but.fr/get-product
 
 ### What does "Get BUT.fr product" do?
 
-Fetch one BUT.fr product page by its product id or link (the id that Search BUT products returns, for example 4894223246194). Returns title, brand, EAN, price and struck-through list price in euros with the discount, rating and review count, the seller, a short description, the images, the breadcrumb, and the availability (whether it can be bought online, the stock and the fastest home delivery with its cost). An unknown product fails with an error that says so.
+Fetch one BUT.fr product page by its product id or link (the id that Search BUT products returns, for example 4894223246194). Returns name, brand, EAN, price and struck-through list price in euros with the discount, rating and review count, the seller, a short description, the images, the breadcrumb, the availability, and the home delivery with its date, its cost and the place it ships to. Pass zipCode to get the delivery for a place, with country for one of the eight other countries BUT.fr lists; without it, the delivery is the general one for France. An unknown product or postcode fails with an error that says so.
 
 ### How do I automatically get BUT.fr product on but.fr?
 
@@ -61,11 +64,11 @@ You do not need one. "Get BUT.fr product" drives the real but.fr pages in a brow
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, rating, seller, currency, delivery, condition, breadcrumb, list_price, description, availability, review_count, shipping_price, discount_percent.
+It returns id, ean, url, name, brand, price, images, rating, seller, currency, delivery, ships_to, condition, breadcrumb, list_price, description, availability, review_count, shipping_price, discount_percent.
 
 ### Do I need to be logged in to but.fr?
 

@@ -1,10 +1,10 @@
 # Get O Boticário product
 
-Automatically get O Boticário product on boticario.com.br. Read one product of boticario.com.br (O Boticário's store in Brazil) from its page URL, as Search O Boticário products returns it: sku, GTIN, name, brand, price, list price (struck-through) and discount label, installments line, badges, gallery pictures, stock, rating and review count with the reviews the page shows, and the seller. The page gives delivery only after a postal code is entered, so delivery and shipping_price are null. A link that leads to another page than a product page, or to a product that is gone, ends the run with an error that names the page.
+Automatically get O Boticário product on boticario.com.br. Read one product of boticario.com.br (O Boticário's store in Brazil) from its page URL, as Search O Boticário products returns it: sku, GTIN, name, brand, price, list price (struck-through) and discount label, installments line, badges, gallery pictures, stock, its other colours or sizes, rating and review count with the reviews the page shows, and the seller. Give zipCode, a Brazilian postal code (CEP), to get the delivery and store pickup options there, with their time and cost: without it, the page shows none, and delivery and shipping_price are null. A product out of stock is returned with its price and "Produto indisponível" as its availability. A postal code that does not exist, a link that leads to another page than a product page, or a product that is gone ends the run with an error that says so.
 
 - Site: boticario.com.br
 - Address: `reduck/boticario.com.br/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/boticario.com.br/get-product
 ## Input
 
 - `url` (string, required): The product page, e.g. https://www.boticario.com.br/produto/body-splash-desodorante-colonia-nativa-spa-jasmim-sambac-200ml/ (the url of a search result).
+- `zipCode` (string, optional): Brazilian postal code (CEP) to deliver to, e.g. "01310-100". Give it to get delivery, shipping_price and availability: the page shows them for a postal code only.
 
 ## Output
 
@@ -28,27 +29,30 @@ npx @reduck-ai/cli@latest run --script reduck/boticario.com.br/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5. Null when no one rated it.
 - `currency` (string | null, required)
-- `delivery` (string | null, required): Null: the page shows delivery only for a postal code.
+- `delivery` (string | null, required): The first home delivery option for zipCode, with its time and cost, e.g. "Normal até 2 dias úteis R$ 11,90". Null without zipCode, or when none is offered.
+- `ships_to` (string | null, required): The postal code the page names as the delivery place, e.g. "01310-100". Null when zipCode is omitted: the page then names none.
 - `condition` (string | null, required): Null: the page states no condition.
-- `availability` (string | null, required): Null: the page shows no stock or delivery line before a postal code is entered.
+- `availability` (string | null, required): "Produto indisponível" when the product is out of stock, else the first pickup or delivery line for zipCode, e.g. "Retire em até 3 horas". Null when the product is on sale and zipCode is omitted: the page then shows no such line.
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): Null: the page shows delivery only for a postal code.
+- `shipping_price` (number | null, required): The cost of the option in delivery, 0 when it is free. Null without zipCode, or when no delivery is offered.
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
 - `badges` (array, optional)
 - `seller` (string | null, optional)
 - `reviews` (array, optional)
-- `in_stock` (boolean | null, optional): Whether the page's data marks the product in stock.
+- `in_stock` (boolean | null, optional): False when the page says the product is unavailable, true when it can be bought, for zipCode when it is given.
+- `variants` (array, optional): The colours or sizes of the product, the one of this page included, each with its own page. Empty when there is only one.
 - `list_price` (number | null, optional): The struck-through price before the discount. Null when the page shows none.
 - `description` (string | null, optional)
 - `installments` (string | null, optional): e.g. "4x R$ 21,98".
 - `discount_label` (string | null, optional): e.g. "-20%".
+- `delivery_options` (array, optional): Every delivery and store pickup option the page lists for zipCode.
 
 ## FAQ
 
 ### What does "Get O Boticário product" do?
 
-Read one product of boticario.com.br (O Boticário's store in Brazil) from its page URL, as Search O Boticário products returns it: sku, GTIN, name, brand, price, list price (struck-through) and discount label, installments line, badges, gallery pictures, stock, rating and review count with the reviews the page shows, and the seller. The page gives delivery only after a postal code is entered, so delivery and shipping_price are null. A link that leads to another page than a product page, or to a product that is gone, ends the run with an error that names the page.
+Read one product of boticario.com.br (O Boticário's store in Brazil) from its page URL, as Search O Boticário products returns it: sku, GTIN, name, brand, price, list price (struck-through) and discount label, installments line, badges, gallery pictures, stock, its other colours or sizes, rating and review count with the reviews the page shows, and the seller. Give zipCode, a Brazilian postal code (CEP), to get the delivery and store pickup options there, with their time and cost: without it, the page shows none, and delivery and shipping_price are null. A product out of stock is returned with its price and "Produto indisponível" as its availability. A postal code that does not exist, a link that leads to another page than a product page, or a product that is gone ends the run with an error that says so.
 
 ### How do I automatically get O Boticário product on boticario.com.br?
 
@@ -60,11 +64,11 @@ You do not need one. "Get O Boticário product" drives the real boticario.com.br
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns sku, url, gtin, name, brand, price, badges, images, rating, seller, reviews, currency, delivery, in_stock, condition, list_price, description, availability, installments, review_count, discount_label, shipping_price.
+It returns sku, url, gtin, name, brand, price, badges, images, rating, seller, reviews, currency, delivery, in_stock, ships_to, variants, condition, list_price, description, availability, installments, review_count, discount_label, shipping_price, delivery_options.
 
 ### Do I need to be logged in to boticario.com.br?
 

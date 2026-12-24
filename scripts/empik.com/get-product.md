@@ -4,7 +4,7 @@ Automatically get Empik product on empik.com. Read one product of empik.com (Pol
 
 - Site: empik.com
 - Address: `reduck/empik.com/get-product`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-23 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/empik.com/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
+- `ships_to` (string | null, required): Null: Empik names no place for its delivery, which is one promise for Poland.
 - `condition` (string | null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
@@ -67,7 +68,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, badges, images, pickup, rating, seller, authors, currency, delivery, condition, publisher, categories, list_price, description, availability, review_count, other_sellers, shipping_price, list_price_label, lowest_price_30_days.
+It returns id, url, name, brand, price, badges, images, pickup, rating, seller, authors, currency, delivery, ships_to, condition, publisher, categories, list_price, description, availability, review_count, other_sellers, shipping_price, list_price_label, lowest_price_30_days.
 
 ### Do I need to be logged in to empik.com?
 

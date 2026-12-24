@@ -4,7 +4,7 @@ Automatically get Joom product on joom.com. Get one joom.com product from its UR
 
 - Site: joom.com
 - Address: `reduck/joom.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/joom.com/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
+- `ships_to` (string | null, required): The place the page names for its delivery line, in its words, e.g. Lieferung nach Deutschland. Joom takes the country of the connection.
 - `condition` (string | null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
@@ -64,7 +65,7 @@ Optional: id, url, language.
 
 ### What does it return?
 
-It returns id, url, name, price, badges, images, rating, seller, currency, delivery, in_stock, variants, condition, max_price, list_price, price_from, description, availability, review_count, shipping_price.
+It returns id, url, name, price, badges, images, rating, seller, currency, delivery, in_stock, ships_to, variants, condition, max_price, list_price, price_from, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to joom.com?
 

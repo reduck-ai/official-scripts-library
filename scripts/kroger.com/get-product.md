@@ -4,7 +4,7 @@ Automatically get Kroger product on kroger.com. Get the details of a Kroger prod
 
 - Site: kroger.com
 - Address: `reduck/kroger.com/get-product`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-19 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -4,7 +4,7 @@ Automatically search Kohl's products on kohls.com. Search Kohls.com and get up t
 
 - Site: kohls.com
 - Address: `reduck/kohls.com/search-products`
-- Updated: 2026-12-14 (v7)
+- Updated: 2026-12-20 (v8)
 - Author: Reduck AI (reduck)
 
 ## About

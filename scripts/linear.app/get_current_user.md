@@ -4,7 +4,7 @@ Automatically get current Linear user on linear.app. Check which Linear account 
 
 - Site: linear.app
 - Address: `reduck/linear.app/get_current_user`
-- Updated: 2026-11-30 (v7)
+- Updated: 2026-12-19 (v8)
 - Author: Reduck AI (reduck)
 
 ## About

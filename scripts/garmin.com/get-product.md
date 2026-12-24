@@ -4,7 +4,7 @@ Automatically get Garmin product on garmin.com. Get one product of the Garmin US
 
 - Site: garmin.com
 - Address: `reduck/garmin.com/get-product`
-- Updated: 2026-12-19 (v4)
+- Updated: 2026-12-23 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/garmin.com/get-product
 ## Input
 
 - `product` (string, required): A Garmin part number (e.g. 010-04337-00, the part_number of Search Garmin products), a product id (e.g. 1953453) or a garmin.com product link.
+- `country` (string, optional): Country code of the Garmin store to read (e.g. CH, DE, GB): name, price and currency are that store's. When left out, the store of the link, else the United States. Part numbers can differ from one country to another: search with the same country first. A country with no store on garmin.com is refused with the list of those that have one.
 
 ## Output
 
@@ -33,9 +34,10 @@ npx @reduck-ai/cli@latest run --script reduck/garmin.com/get-product
 - `price` (number | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional)
-- `currency` (string, optional)
+- `currency` (string | null, optional)
 - `delivery` (string | null, optional)
 - `shipping` (string | null, optional)
+- `ships_to` (string | null, optional): The location of the store, as the page names it.
 - `condition` (string | null, optional)
 - `variation` (string | null, optional)
 - `list_price` (number | null, optional)
@@ -50,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/garmin.com/get-product
 
 ### What does "Get Garmin product" do?
 
-Get one product of the Garmin US store (garmin.com/en-US) by its part number, product id or product link: name, the selected part number and its variation, link, current price and struck-through price in US dollars, whether it can be added to the cart, the shipping note, the images, the category path, and every variation of the product (part number, variation name, price, whether it can be added) so another can be picked. An unknown part number or product id fails with an error that says so.
+Get one product of the Garmin store (garmin.com) of a country by its part number, product id or product link: name, the selected part number and its variation, link, current price and struck-through price in the store's currency, whether it can be added to the cart, the shipping note, the location the store is for, the images, the category path, and every variation of the product (part number, variation name, price, whether it can be added) so another can be picked. The store is the country given, else that of the link, else the United States. Part numbers can differ between countries: one that the store does not have, or an unknown product id, fails with an error that says so.
 
 ### How do I automatically get Garmin product on garmin.com?
 
@@ -62,11 +64,11 @@ You do not need one. "Get Garmin product" drives the real garmin.com pages in a 
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: country.
 
 ### What does it return?
 
-It returns url, name, badge, price, images, rating, currency, delivery, shipping, variants, condition, variation, list_price, product_id, breadcrumbs, part_number, availability, review_count, shipping_price, can_add_to_cart.
+It returns url, name, badge, price, images, rating, currency, delivery, shipping, ships_to, variants, condition, variation, list_price, product_id, breadcrumbs, part_number, availability, review_count, shipping_price, can_add_to_cart.
 
 ### Do I need to be logged in to garmin.com?
 

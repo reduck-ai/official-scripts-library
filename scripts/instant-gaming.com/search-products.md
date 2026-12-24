@@ -1,10 +1,10 @@
 # Search Instant Gaming products
 
-Automatically search Instant Gaming products on instant-gaming.com. Search Instant Gaming's German store (game keys, DLC, gift cards) by free text, with the site's sort, platform filter and price range, one page of up to 60 results at a time. Returns total_results, page, total_pages, currency and items (id, url, name, price, discount, images, platform, dlc, availability and the other product fields, null where a result card does not show them). Prices are in euros. A search with no match returns an empty list. Pass page to read the next page; a page past the last one returns an empty list.
+Automatically search Instant Gaming products on instant-gaming.com. Search Instant Gaming's German store (game keys, DLC, gift cards) by free text, with the site's sort, platform filter and price range, one page of up to 60 results at a time. Pass country to see what the site sells to a shopper of that country: keys differ by region. Returns total_results, page, total_pages, currency and items (id, url, name, price, discount, images, platform, dlc, ships_to and the other product fields, null where a result card does not show them). ships_to is the country the page names. Prices are in the currency the site shows to the browser's address: euros from Germany, dollars from the United States. A search with no match returns an empty list. Pass page to read the next page; a page past the last one returns an empty list.
 
 - Site: instant-gaming.com
 - Address: `reduck/instant-gaming.com/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/instant-gaming.com/search-products
 - `query` (string, required)
 - `page` (integer, optional)
 - `sort` (string, optional): The site's sort orders: best sellers, highest discount, price low to high, price high to low, newest release, oldest release, best reviews, worst reviews. Omit for the site's relevance order.
+- `country` (string, optional): The shopper's country, as a two-letter code (DE, NL, GB, US): the site then lists the products it sells there. Omit for the country the site finds from the browser's address.
 - `max_price` (number, optional)
 - `min_price` (number, optional)
 - `platforms` (array, optional): The site's system filter, by id: 1 is PC, 2 is Mac. Several ids keep products of any of them.
@@ -39,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/instant-gaming.com/search-products
 
 ### What does "Search Instant Gaming products" do?
 
-Search Instant Gaming's German store (game keys, DLC, gift cards) by free text, with the site's sort, platform filter and price range, one page of up to 60 results at a time. Returns total_results, page, total_pages, currency and items (id, url, name, price, discount, images, platform, dlc, availability and the other product fields, null where a result card does not show them). Prices are in euros. A search with no match returns an empty list. Pass page to read the next page; a page past the last one returns an empty list.
+Search Instant Gaming's German store (game keys, DLC, gift cards) by free text, with the site's sort, platform filter and price range, one page of up to 60 results at a time. Pass country to see what the site sells to a shopper of that country: keys differ by region. Returns total_results, page, total_pages, currency and items (id, url, name, price, discount, images, platform, dlc, ships_to and the other product fields, null where a result card does not show them). ships_to is the country the page names. Prices are in the currency the site shows to the browser's address: euros from Germany, dollars from the United States. A search with no match returns an empty list. Pass page to read the next page; a page past the last one returns an empty list.
 
 ### How do I automatically search Instant Gaming products on instant-gaming.com?
 
@@ -51,7 +52,7 @@ You do not need one. "Search Instant Gaming products" drives the real instant-ga
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, max_price, min_price, platforms.
+Required: query. Optional: page, sort, country, max_price, min_price, platforms.
 
 ### What does it return?
 

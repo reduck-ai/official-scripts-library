@@ -1,10 +1,10 @@
 # Search Best Buy Canada products
 
-Automatically search Best Buy Canada products on bestbuy.ca. Search Best Buy Canada (bestbuy.ca) by free-text query, in English or French, with its sort order and its left-column filters (Current Offers such as On Sale or Open Box, brand, condition, price band, seller and the product's own attributes), passed as the filter path that facets returns. Returns one page of 24 results: total_results, page, total_pages, has_next_page, currency (CAD), the facets Best Buy offers for this search with each value's count and path, and per product its SKU, name, link, image, price, regular price, sale end date, rating, review count, category, seller (a Marketplace seller's name, or null when Best Buy sells it), whether it is a Marketplace offer, sponsored, on clearance, online only or in store only. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false.
+Automatically search Best Buy Canada products on bestbuy.ca. Search Best Buy Canada (bestbuy.ca) by free-text query, in English or French, with its sort order and its left-column filters (Current Offers such as On Sale or Open Box, brand, condition, price band, seller and the product's own attributes), passed as the filter path that facets returns. zipCode sets the Canadian postal code to shop from, and ships_to names the one used (Toronto by default); Best Buy Canada delivers in Canada only. Returns one page of 24 results: total_results, page, total_pages, has_next_page, currency (CAD), the facets Best Buy offers for this search with each value's count and path, and per product its SKU, name, link, image, price, regular price, environmental handling fee (included in the price in Quebec and New Brunswick, as on the site), sale end date, availability and store pickup in Best Buy's words, rating, review count, category, seller (a Marketplace seller's name, or null when Best Buy sells it), whether it is a Marketplace offer, sponsored, on clearance, online only or in store only. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false. A postal code that Best Buy does not know fails with an error that says so.
 
 - Site: bestbuy.ca
 - Address: `reduck/bestbuy.ca/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -22,7 +22,8 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.ca/search-products
 - `page` (integer, optional): Result page, 24 results a page. has_next_page says when to stop.
 - `path` (string, optional): Filters, as the path of one facet value from facets of an earlier call for the same query, e.g. "currentoffers0enrchstring:On Sale". A value's path already holds the filters selected in that call, so pass the path of the last value picked. Omit for no filter.
 - `sort` (string, optional): Sort order: relevance (Best Match, the default), price-asc (price low to high), price-desc (price high to low).
-- `region` (string, optional): Canadian province code that prices are shown for (ON, QC, BC, AB...). Best Buy's default is ON.
+- `region` (string, optional): Canadian province code (ON, QC, BC, AB...) to shop from when zipCode is not given. Not used with zipCode, whose province applies.
+- `zipCode` (string, optional): Canadian postal code to shop from, e.g. "V6B 1A1": availability and prices are for that place. Default: Best Buy's own postal code for region (M5G 2C3, Toronto, for ON).
 
 ## Output
 
@@ -40,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.ca/search-products
 
 ### What does "Search Best Buy Canada products" do?
 
-Search Best Buy Canada (bestbuy.ca) by free-text query, in English or French, with its sort order and its left-column filters (Current Offers such as On Sale or Open Box, brand, condition, price band, seller and the product's own attributes), passed as the filter path that facets returns. Returns one page of 24 results: total_results, page, total_pages, has_next_page, currency (CAD), the facets Best Buy offers for this search with each value's count and path, and per product its SKU, name, link, image, price, regular price, sale end date, rating, review count, category, seller (a Marketplace seller's name, or null when Best Buy sells it), whether it is a Marketplace offer, sponsored, on clearance, online only or in store only. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false.
+Search Best Buy Canada (bestbuy.ca) by free-text query, in English or French, with its sort order and its left-column filters (Current Offers such as On Sale or Open Box, brand, condition, price band, seller and the product's own attributes), passed as the filter path that facets returns. zipCode sets the Canadian postal code to shop from, and ships_to names the one used (Toronto by default); Best Buy Canada delivers in Canada only. Returns one page of 24 results: total_results, page, total_pages, has_next_page, currency (CAD), the facets Best Buy offers for this search with each value's count and path, and per product its SKU, name, link, image, price, regular price, environmental handling fee (included in the price in Quebec and New Brunswick, as on the site), sale end date, availability and store pickup in Best Buy's words, rating, review count, category, seller (a Marketplace seller's name, or null when Best Buy sells it), whether it is a Marketplace offer, sponsored, on clearance, online only or in store only. A query with no match returns an empty list; a page past the last one returns an empty list with has_next_page false. A postal code that Best Buy does not know fails with an error that says so.
 
 ### How do I automatically search Best Buy Canada products on bestbuy.ca?
 
@@ -52,7 +53,7 @@ You do not need one. "Search Best Buy Canada products" drives the real bestbuy.c
 
 ### What information do I need to provide?
 
-Required: query. Optional: lang, page, path, sort, region.
+Required: query. Optional: lang, page, path, sort, region, zipCode.
 
 ### What does it return?
 

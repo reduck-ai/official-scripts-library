@@ -1,10 +1,10 @@
 # List Leroy Merlin deals
 
-Automatically list Leroy Merlin deals on leroymerlin.fr. List the products of a deals page of Leroy Merlin (leroymerlin.fr), one page at a time, in the site's order. The default is Bonnes affaires, the shop's permanent deals page. tabs lists the deals pages it links to now (for example clearance, lowered prices, second-hand or the promotions of the month), and tab reads one of them by its id. Each deal has its reference and link (Get Leroy Merlin product takes the link), title, picture, price and struck-through price in euros, discount and deal labels, the dates or conditions of the price, seller, rating, review count, condition, delivery line and shipping price (0 when the card says delivery is free). Pass next_cursor back as cursor for the next page; it is null on the last page. An unknown tab is refused with the list of the ones online. Fails with cause "blocked" when Leroy Merlin refuses the browser. On a managed browser, set the country to FR. Texts are in French.
+Automatically list Leroy Merlin deals on leroymerlin.fr. List the products of a deals page of Leroy Merlin (leroymerlin.fr), one page at a time, in the site's order. The default is Bonnes affaires, the shop's permanent deals page. tabs lists the deals pages it links to now (for example clearance, lowered prices, second-hand or the promotions of the month), and tab reads one of them by its id. Each deal has its reference and link (Get Leroy Merlin product takes the link), title, picture, price and struck-through price in euros, discount and deal labels, the dates or conditions of the price, seller, rating, review count, condition, delivery line and shipping price (0 when the card says delivery is free). Pass next_cursor back as cursor for the next page; it is null on the last page. An unknown tab is refused with the list of the ones online. Texts are in French.
 
 - Site: leroymerlin.fr
 - Address: `reduck/leroymerlin.fr/list_deals`
-- Updated: 2026-12-17 (v2)
+- Updated: 2026-12-19 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/leroymerlin.fr/list_deals
 
 ### What does "List Leroy Merlin deals" do?
 
-List the products of a deals page of Leroy Merlin (leroymerlin.fr), one page at a time, in the site's order. The default is Bonnes affaires, the shop's permanent deals page. tabs lists the deals pages it links to now (for example clearance, lowered prices, second-hand or the promotions of the month), and tab reads one of them by its id. Each deal has its reference and link (Get Leroy Merlin product takes the link), title, picture, price and struck-through price in euros, discount and deal labels, the dates or conditions of the price, seller, rating, review count, condition, delivery line and shipping price (0 when the card says delivery is free). Pass next_cursor back as cursor for the next page; it is null on the last page. An unknown tab is refused with the list of the ones online. Fails with cause "blocked" when Leroy Merlin refuses the browser. On a managed browser, set the country to FR. Texts are in French.
+List the products of a deals page of Leroy Merlin (leroymerlin.fr), one page at a time, in the site's order. The default is Bonnes affaires, the shop's permanent deals page. tabs lists the deals pages it links to now (for example clearance, lowered prices, second-hand or the promotions of the month), and tab reads one of them by its id. Each deal has its reference and link (Get Leroy Merlin product takes the link), title, picture, price and struck-through price in euros, discount and deal labels, the dates or conditions of the price, seller, rating, review count, condition, delivery line and shipping price (0 when the card says delivery is free). Pass next_cursor back as cursor for the next page; it is null on the last page. An unknown tab is refused with the list of the ones online. Texts are in French.
 
 ### How do I automatically list Leroy Merlin deals on leroymerlin.fr?
 

@@ -4,7 +4,7 @@ Automatically get Cdiscount product reviews on cdiscount.com. Read the customer 
 
 - Site: cdiscount.com
 - Address: `reduck/cdiscount.com/get-product-reviews`
-- Updated: 2026-12-02 (v3)
+- Updated: 2026-12-23 (v4)
 - Author: Reduck AI (reduck)
 
 ## About

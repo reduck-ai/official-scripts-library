@@ -4,7 +4,7 @@ Automatically search El Palacio de Hierro products on elpalaciodehierro.com. Sea
 
 - Site: elpalaciodehierro.com
 - Address: `reduck/elpalaciodehierro.com/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

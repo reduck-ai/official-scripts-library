@@ -1,10 +1,10 @@
 # Search Decathlon India products
 
-Automatically search Decathlon India products on decathlon.in. Search Decathlon India (decathlon.in, prices in Indian rupees) by free-text query, with the site's own sort orders and filters, 20 results a page. Returns the total number of results, the page count and has_next_page, then for each product card its id and link (Get Decathlon India product takes either), name, brand, price, MRP and discount in INR, badges such as clearance, rating, review count, picture, whether it is in stock and the other colours of the same model. Also returns the filters the page offers (price, gender, category, size, sport, brand and more), each value with its count, and the sort options: pass their ids back in filters and sort. The site lists only products in stock unless the inStock filter is given. A query the site sends to a category page returns that category's products, with its link in category_url. A query with no match gives an empty list.
+Automatically search Decathlon India products on decathlon.in. Search Decathlon India (decathlon.in, prices in Indian rupees) by free-text query, with the site's own sort orders and filters, 20 results a page. Returns the total number of results, the page count and has_next_page, then for each product card its id and link (Get Decathlon India product takes either), name, brand, price, MRP and discount in INR, badges such as clearance, rating, review count, picture, whether it is in stock and the other colours of the same model. Pass zipCode (an Indian pincode) to set the delivery place as the site's pincode picker does: ships_to names the place, Bangalore 560001 without it. A pincode the site does not know fails with an error that says so. Also returns the filters the page offers (price, gender, category, size, sport, brand and more), each value with its count, and the sort options: pass their ids back in filters and sort. The site lists only products in stock unless the inStock filter is given. A query the site sends to a category page returns that category's products, with its link in category_url. A query with no match gives an empty list.
 
 - Site: decathlon.in
 - Address: `reduck/decathlon.in/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,6 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.in/search-products
 - `page` (integer, optional): Page of 20 results, from 1.
 - `sort` (string, optional): A sort id from sort_options, such as dsi_pim_migration_price_asc.
 - `filters` (object, optional): Filter id to the value ids to keep, from filters (for example {"gender_id_en": ["MEN"], "indian_size": ["8"]}). The site keeps only products in stock (inStock 1) unless inStock is given.
+- `zipCode` (string, optional): An Indian pincode of 6 digits (110001), the place to deliver to. Without it, the site's default: Bangalore 560001.
 
 ## Output
 
@@ -39,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.in/search-products
 
 ### What does "Search Decathlon India products" do?
 
-Search Decathlon India (decathlon.in, prices in Indian rupees) by free-text query, with the site's own sort orders and filters, 20 results a page. Returns the total number of results, the page count and has_next_page, then for each product card its id and link (Get Decathlon India product takes either), name, brand, price, MRP and discount in INR, badges such as clearance, rating, review count, picture, whether it is in stock and the other colours of the same model. Also returns the filters the page offers (price, gender, category, size, sport, brand and more), each value with its count, and the sort options: pass their ids back in filters and sort. The site lists only products in stock unless the inStock filter is given. A query the site sends to a category page returns that category's products, with its link in category_url. A query with no match gives an empty list.
+Search Decathlon India (decathlon.in, prices in Indian rupees) by free-text query, with the site's own sort orders and filters, 20 results a page. Returns the total number of results, the page count and has_next_page, then for each product card its id and link (Get Decathlon India product takes either), name, brand, price, MRP and discount in INR, badges such as clearance, rating, review count, picture, whether it is in stock and the other colours of the same model. Pass zipCode (an Indian pincode) to set the delivery place as the site's pincode picker does: ships_to names the place, Bangalore 560001 without it. A pincode the site does not know fails with an error that says so. Also returns the filters the page offers (price, gender, category, size, sport, brand and more), each value with its count, and the sort options: pass their ids back in filters and sort. The site lists only products in stock unless the inStock filter is given. A query the site sends to a category page returns that category's products, with its link in category_url. A query with no match gives an empty list.
 
 ### How do I automatically search Decathlon India products on decathlon.in?
 
@@ -51,7 +52,7 @@ You do not need one. "Search Decathlon India products" drives the real decathlon
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters.
+Required: query. Optional: page, sort, filters, zipCode.
 
 ### What does it return?
 

@@ -4,7 +4,7 @@ Automatically search Crutchfield products on crutchfield.com. Search Crutchfield
 
 - Site: crutchfield.com
 - Address: `reduck/crutchfield.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-23 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

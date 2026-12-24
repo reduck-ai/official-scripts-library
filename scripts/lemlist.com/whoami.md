@@ -4,7 +4,7 @@ Check which lemlist account this browser is signed in to: user id and email.
 
 - Site: lemlist.com
 - Address: `reduck/lemlist.com/whoami`
-- Updated: 2026-11-30 (v10)
+- Updated: 2026-12-18 (v11)
 - Author: Reduck AI (reduck)
 
 ## About

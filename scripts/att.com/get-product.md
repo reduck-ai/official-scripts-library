@@ -4,7 +4,7 @@ Automatically get AT&T product on att.com. Read one product of AT&T's online sto
 
 - Site: att.com
 - Address: `reduck/att.com/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/att.com/get-product
 ## Input
 
 - `url` (string, required): The product page on www.att.com/buy/, as search-products or list_deals return it, for example https://www.att.com/buy/phones/samsung-galaxy-s26-ultra.html.
+- `zipCode` (string, optional): A US ZIP code to read delivery and pickup for, as AT&T's location picker takes it. Without it, AT&T picks the place from the visitor's address; ships_to says which.
 
 ## Output
 
@@ -38,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/att.com/get-product
 - `delivery` (string | null, optional): The first shipping line of the page, in its words (Free shipping: As soon as Dec 24), without the location. Null when the page shows none.
 - `features` (array, optional): Key features the page lists.
 - `in_stock` (boolean | null, optional): False when AT&T marks the variant out of stock.
+- `ships_to` (string | null, optional): The place the page's delivery line names, in its words (El Segundo, CA 90245). Null when the page names none.
 - `condition` (string | null, optional): Condition badge of the variant (AT&T Certified Pre-Owned). Null on a new product, which shows none.
 - `breadcrumb` (array, optional): Category path of the page.
 - `list_price` (number | null, optional): Regular full price the page strikes through, when higher than price.
@@ -64,11 +66,11 @@ You do not need one. "Get AT&T product" drives the real att.com pages in a brows
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, kind, name, brand, color, model, price, images, rating, sku_id, capacity, currency, delivery, features, in_stock, condition, breadcrumb, list_price, product_id, variations, description, availability, review_count, price_options, shipping_price, delivery_options.
+It returns url, kind, name, brand, color, model, price, images, rating, sku_id, capacity, currency, delivery, features, in_stock, ships_to, condition, breadcrumb, list_price, product_id, variations, description, availability, review_count, price_options, shipping_price, delivery_options.
 
 ### Do I need to be logged in to att.com?
 

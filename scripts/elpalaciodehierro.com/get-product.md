@@ -4,7 +4,7 @@ Automatically get El Palacio de Hierro product on elpalaciodehierro.com. Read on
 
 - Site: elpalaciodehierro.com
 - Address: `reduck/elpalaciodehierro.com/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-23 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,6 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/elpalaciodehierro.com/get-product
 - `options` (array, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery line under the button, as written ("Envío gratis en compras superiores a $399.00 M.N.").
+- `ships_to` (string | null, required): Null: the page names no place for its delivery line, which holds for all of Mexico.
 - `condition` (string | null, required)
 - `list_price` (number | null, required)
 - `availability` (string | null, required): The stock message of the page, as written. Null when it shows none.
@@ -68,7 +69,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, sku, url, name, badge, brand, model, price, images, rating, options, currency, delivery, condition, requested, breadcrumb, list_price, price_text, description, availability, review_count, discount_label, shipping_price, specifications, list_price_text.
+It returns id, sku, url, name, badge, brand, model, price, images, rating, options, currency, delivery, ships_to, condition, requested, breadcrumb, list_price, price_text, description, availability, review_count, discount_label, shipping_price, specifications, list_price_text.
 
 ### Do I need to be logged in to elpalaciodehierro.com?
 

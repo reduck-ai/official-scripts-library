@@ -4,7 +4,7 @@ Automatically list AbeBooks seller sale deals on abebooks.com. List the deals of
 
 - Site: abebooks.com
 - Address: `reduck/abebooks.com/list_deals`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-24 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

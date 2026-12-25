@@ -4,7 +4,7 @@ Automatically search AutoZone products on autozone.com. Search AutoZone by keywo
 
 - Site: autozone.com
 - Address: `reduck/autozone.com/search-products`
-- Updated: 2026-12-05 (v9)
+- Updated: 2026-12-24 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/autozone.com/search-products
 
 - `query` (string, required): Search text: keywords ("oil filter") or a part number ("S16XL").
 - `page` (integer, optional): Result page, 24 products per page.
+- `zipCode` (string, optional): A US ZIP code: the store the site's store finder lists first for it becomes the store for pickup, price and delivery. Without it, the store the site picks for the browser.
 
 ## Output
 
@@ -51,7 +52,7 @@ You do not need one. "Search AutoZone products" drives the real autozone.com pag
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

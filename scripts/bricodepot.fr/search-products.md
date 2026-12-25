@@ -4,7 +4,7 @@ Automatically search Brico Depot products on bricodepot.fr. Search the Brico Dep
 
 - Site: bricodepot.fr
 - Address: `reduck/bricodepot.fr/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-24 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -24,6 +24,7 @@ npx @reduck-ai/cli@latest run --script reduck/bricodepot.fr/search-products
 - `query` (string, required): Free-text search, for example "ruban adhésif".
 - `page` (integer, optional): Result page, 24 products per page. Stop when has_next_page is false.
 - `sort` (string, optional): Sort order of the results.
+- `zipCode` (string, optional): A French postcode: the depot that serves it gives the prices, stock and delivery lines, as the site's depot picker sets it. A depot_id, when given too, chooses the depot.
 - `category` (string, optional): Category id to restrict the search to, taken from the categories of a result (for example ODk5MA== for Adhésif).
 - `depot_id` (integer, optional): Depot whose price and stock to show, the depot_id returned by Search Brico Depot depots. Without it the site's default prices apply and stock is not reported.
 
@@ -53,7 +54,7 @@ You do not need one. "Search Brico Depot products" drives the real bricodepot.fr
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, category, depot_id.
+Required: query. Optional: page, sort, zipCode, category, depot_id.
 
 ### What does it return?
 

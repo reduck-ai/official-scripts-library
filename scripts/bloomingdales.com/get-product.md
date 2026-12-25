@@ -1,10 +1,10 @@
 # Get Bloomingdale's product
 
-Automatically get Bloomingdale's product on bloomingdales.com. Read one Bloomingdales.com product by id or link: name, brand, description, bullet points, price and regular price in US dollars, the prices as Bloomingdale's writes them, percent off, when the sale ends, badges, rating, review count and rating distribution, the first reviews the page shows, the stock line and the shipping line of the color and size the page opens on, its standard shipping fee, shipping notes, the most per order, every picture of its gallery, and every variant (UPC id and number, color, size, in stock, stock line, ship message, seller, price). An id that Bloomingdale's does not know fails with a message that says so.
+Automatically get Bloomingdale's product on bloomingdales.com. Read one Bloomingdales.com product by id or link, for a US ZIP code you can give: name, brand, description, bullet points, price and regular price in US dollars, the prices as Bloomingdale's writes them, percent off, when the sale ends, badges, rating, review count and rating distribution, the first reviews the page shows, the delivery line for that ZIP and the ZIP it ships to, the stock line of the color and size the page opens on (the delivery line when it states none), its standard shipping fee (null when shipping is free only with a minimum purchase), shipping notes, the most per order, every picture of its gallery, and every variant (UPC id and number, color, size, in stock, stock line, ship message, delivery line and arrival date, seller, price). Without a ZIP, the one the browser holds, else 10001. An id that Bloomingdale's does not know fails with a message that says so.
 
 - Site: bloomingdales.com
 - Address: `reduck/bloomingdales.com/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-24 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/bloomingdales.com/get-product
 ## Input
 
 - `product` (string, required): A Bloomingdale's product id (e.g. "631292") or a product link with ?ID=, as returned by Search Bloomingdale's products.
+- `zipCode` (string, optional): The US ZIP code to deliver to, e.g. "99501". Without it, the one the browser holds, else 10001.
 
 ## Output
 
@@ -28,12 +29,13 @@ npx @reduck-ai/cli@latest run --script reduck/bloomingdales.com/get-product
 - `images` (array, required): Every picture of the product's gallery, main one first.
 - `rating` (number | null, required): Average rating out of 5. Null when no one rated it.
 - `currency` (string | null, required): ISO 4217 code of the currency of price (USD).
-- `delivery` (string | null, required): The shipping line of the color and size the page opens on, e.g. "Usually leaves the facility within 2 business days.".
+- `delivery` (string | null, required): The delivery line of the color and size the page opens on, for the ZIP of ships_to, e.g. "Expected to arrive in 3–6 business days"; else its shipping line, e.g. "Usually leaves the facility within 2 business days.".
+- `ships_to` (string | null, required): The US ZIP code the delivery lines are for, e.g. "10001". Null when Bloomingdale's gave no delivery answer for it.
 - `variants` (array, required)
 - `condition` (string | null, required): Null: Bloomingdale's states no condition on its products.
 - `availability` (string | null, required): The stock line of the color and size the page opens on, e.g. "In Stock". Null when it states none.
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): The standard shipping fee of the color and size the page opens on, in US dollars (0 when standard shipping is free). Null when it states none.
+- `shipping_price` (number | null, required): The standard shipping fee of the color and size the page opens on, in US dollars (0 when standard shipping is free). Null when it states none, or when shipping is free only with a minimum purchase (see shipping_notes).
 - `brand` (string | null, optional)
 - `badges` (array, optional)
 - `bullets` (array, optional)
@@ -55,7 +57,7 @@ npx @reduck-ai/cli@latest run --script reduck/bloomingdales.com/get-product
 
 ### What does "Get Bloomingdale's product" do?
 
-Read one Bloomingdales.com product by id or link: name, brand, description, bullet points, price and regular price in US dollars, the prices as Bloomingdale's writes them, percent off, when the sale ends, badges, rating, review count and rating distribution, the first reviews the page shows, the stock line and the shipping line of the color and size the page opens on, its standard shipping fee, shipping notes, the most per order, every picture of its gallery, and every variant (UPC id and number, color, size, in stock, stock line, ship message, seller, price). An id that Bloomingdale's does not know fails with a message that says so.
+Read one Bloomingdales.com product by id or link, for a US ZIP code you can give: name, brand, description, bullet points, price and regular price in US dollars, the prices as Bloomingdale's writes them, percent off, when the sale ends, badges, rating, review count and rating distribution, the first reviews the page shows, the delivery line for that ZIP and the ZIP it ships to, the stock line of the color and size the page opens on (the delivery line when it states none), its standard shipping fee (null when shipping is free only with a minimum purchase), shipping notes, the most per order, every picture of its gallery, and every variant (UPC id and number, color, size, in stock, stock line, ship message, delivery line and arrival date, seller, price). Without a ZIP, the one the browser holds, else 10001. An id that Bloomingdale's does not know fails with a message that says so.
 
 ### How do I automatically get Bloomingdale's product on bloomingdales.com?
 
@@ -67,11 +69,11 @@ You do not need one. "Get Bloomingdale's product" drives the real bloomingdales.
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, badges, images, rating, bullets, reviews, currency, delivery, discount, variants, condition, sale_ends, list_price, price_text, description, availability, max_quantity, review_count, selected_size, review_summary, selected_color, shipping_notes, shipping_price, rating_distribution, recommended_percent.
+It returns id, url, name, brand, price, badges, images, rating, bullets, reviews, currency, delivery, discount, ships_to, variants, condition, sale_ends, list_price, price_text, description, availability, max_quantity, review_count, selected_size, review_summary, selected_color, shipping_notes, shipping_price, rating_distribution, recommended_percent.
 
 ### Do I need to be logged in to bloomingdales.com?
 

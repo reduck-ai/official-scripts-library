@@ -4,7 +4,7 @@ Automatically list Cricket Wireless phone deals on cricketwireless.com. List the
 
 - Site: cricketwireless.com
 - Address: `reduck/cricketwireless.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-24 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -1,10 +1,10 @@
 # Get AbeBooks listing
 
-Automatically get AbeBooks listing on abebooks.com. Read one AbeBooks.com listing (one copy offered by one seller) from its id or URL, as search-products returns them. Returns its name, author, publisher, language, ISBN, series, price in US dollars and, when the seller is on sale, the original price and discount, condition, quantity available, shipping price and line, ships-from line and delivery time for the chosen destination (U.S.A. by default), the seller (name, URL, location, rating, seller since), the seller's description and inventory number, the title's Goodreads rating and rating count as the page shows them, the synopsis, the bibliographic details, the new and used offers of the title, and the pictures the gallery strip shows first (small size; image_url is the main picture at full size). A listing that is sold or withdrawn fails with cause not_found.
+Automatically get AbeBooks listing on abebooks.com. Read one AbeBooks.com listing (one copy offered by one seller) from its id or URL, as search-products returns them. Returns its name, author, publisher, language, ISBN, series, price in US dollars and, when the seller is on sale, the original price and discount, condition, quantity available, shipping price and line, ships-from line, destination and delivery time for the chosen country (U.S.A. by default), the seller (name, URL, location, rating, seller since), the seller's description and inventory number, the title's Goodreads rating and rating count as the page shows them, the synopsis, the bibliographic details, the new and used offers of the title when the page shows them, and the first pictures of its gallery, main one first. A listing that does not ship to the country says so in delivery, with no shipping price. A sold listing returns with an availability that says it is no longer available while its page is up; once its page is gone, it fails with cause not_found.
 
 - Site: abebooks.com
 - Address: `reduck/abebooks.com/get-product`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-24 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,7 +19,8 @@ npx @reduck-ai/cli@latest run --script reduck/abebooks.com/get-product
 
 - `id` (string, optional): The listing id, as search-products returns it.
 - `url` (string, optional): The listing URL, ending in /<id>/bd. Used when id is not given.
-- `ship_to` (string, optional): Shipping destination of the site's preferences, as a three-letter country code (USA, CAN, GBR).
+- `country` (string, optional): Shipping destination, as a two-letter country code (US, NL, GB): the shipping price and ships_to are for it. Omit for the U.S.A.
+- `ship_to` (string, optional): The same destination as the site's own three-letter code (USA, CAN, GBR). Used when country is not given.
 
 ## Output
 
@@ -30,17 +31,18 @@ npx @reduck-ai/cli@latest run --script reduck/abebooks.com/get-product
 - `images` (array, required): The pictures of the gallery, main one first.
 - `rating` (number | null, required): The title's average rating out of 5, from the source the page names (Goodreads). Null when the page shows none.
 - `currency` (string | null, required)
-- `delivery` (string | null, required): The shipping line of the buy box, for example "US$ 10.79 shipping".
+- `delivery` (string | null, required): The shipping line of the buy box, for example "US$ 10.79 shipping", or "This item doesn't ship to Netherlands".
+- `ships_to` (string | null, required): The destination the shipping line names, for example "U.S.A." or "Netherlands". Null on a sold listing, which shows no shipping.
 - `condition` (string | null, required)
-- `availability` (string | null, required): The quantity line, for example "Quantity: 8 available".
+- `availability` (string | null, required): The quantity line, for example "Quantity: 8 available", or "This specific item is no longer available." on a sold listing.
 - `requested_id` (string, required)
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): The first-item shipping price to the destination, as the page's offer gives it.
+- `shipping_price` (number | null, required): The shipping price to the destination, 0 when the page says it is free. Null when the listing does not ship there.
 - `isbn` (string | null, optional): The ISBN line, for example "ISBN 10 / ISBN 13: 0441013597 / 9780441013593".
 - `author` (string | null, optional)
 - `seller` (object, optional)
 - `series` (string | null, optional)
-- `ship_to` (string, optional)
+- `ship_to` (string, optional): The site's code of the destination that was set.
 - `discount` (string | null, optional): For example "50% off".
 - `language` (string | null, optional)
 - `synopsis` (string | null, optional)
@@ -52,7 +54,7 @@ npx @reduck-ai/cli@latest run --script reduck/abebooks.com/get-product
 - `list_price` (number | null, optional): The price before the seller's sale, when the page shows one.
 - `new_offers` (string | null, optional): For example "New offers (33) from US$ 13.52".
 - `price_text` (string | null, optional)
-- `ships_from` (string | null, optional)
+- `ships_from` (string | null, optional): For example "Ships from Germany to U.S.A.". Null when the listing does not ship to the destination.
 - `description` (string | null, optional)
 - `used_offers` (string | null, optional)
 - `delivery_time` (string | null, optional): The delivery time of the first shipping option, for example "10 to 20 business days".
@@ -64,7 +66,7 @@ npx @reduck-ai/cli@latest run --script reduck/abebooks.com/get-product
 
 ### What does "Get AbeBooks listing" do?
 
-Read one AbeBooks.com listing (one copy offered by one seller) from its id or URL, as search-products returns them. Returns its name, author, publisher, language, ISBN, series, price in US dollars and, when the seller is on sale, the original price and discount, condition, quantity available, shipping price and line, ships-from line and delivery time for the chosen destination (U.S.A. by default), the seller (name, URL, location, rating, seller since), the seller's description and inventory number, the title's Goodreads rating and rating count as the page shows them, the synopsis, the bibliographic details, the new and used offers of the title, and the pictures the gallery strip shows first (small size; image_url is the main picture at full size). A listing that is sold or withdrawn fails with cause not_found.
+Read one AbeBooks.com listing (one copy offered by one seller) from its id or URL, as search-products returns them. Returns its name, author, publisher, language, ISBN, series, price in US dollars and, when the seller is on sale, the original price and discount, condition, quantity available, shipping price and line, ships-from line, destination and delivery time for the chosen country (U.S.A. by default), the seller (name, URL, location, rating, seller since), the seller's description and inventory number, the title's Goodreads rating and rating count as the page shows them, the synopsis, the bibliographic details, the new and used offers of the title when the page shows them, and the first pictures of its gallery, main one first. A listing that does not ship to the country says so in delivery, with no shipping price. A sold listing returns with an availability that says it is no longer available while its page is up; once its page is gone, it fails with cause not_found.
 
 ### How do I automatically get AbeBooks listing on abebooks.com?
 
@@ -76,11 +78,11 @@ You do not need one. "Get AbeBooks listing" drives the real abebooks.com pages i
 
 ### What information do I need to provide?
 
-Optional: id, url, ship_to.
+Optional: id, url, country, ship_to.
 
 ### What does it return?
 
-It returns id, url, isbn, name, price, author, images, rating, seller, series, ship_to, currency, delivery, discount, language, synopsis, condition, image_url, publisher, attributes, breadcrumb, image_type, list_price, new_offers, price_text, ships_from, description, used_offers, availability, requested_id, review_count, delivery_time, rating_source, shipping_price, list_price_text, seller_inventory.
+It returns id, url, isbn, name, price, author, images, rating, seller, series, ship_to, currency, delivery, discount, language, ships_to, synopsis, condition, image_url, publisher, attributes, breadcrumb, image_type, list_price, new_offers, price_text, ships_from, description, used_offers, availability, requested_id, review_count, delivery_time, rating_source, shipping_price, list_price_text, seller_inventory.
 
 ### Do I need to be logged in to abebooks.com?
 

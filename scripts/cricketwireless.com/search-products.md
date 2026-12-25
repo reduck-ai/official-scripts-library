@@ -1,10 +1,10 @@
 # Search Cricket Wireless phones
 
-Automatically search Cricket Wireless phones on cricketwireless.com. Search the phones and devices of Cricket Wireless by free-text query, as the Phones tab of Cricket's site search shows them, 20 a page: each result's name, product page URL, picture, description, storage capacity and product type, with Cricket's id. Cricket's search shows no price, no filter and no sort, so price and currency are null: the product page gives the price. Returns total_results and has_next_page; pass page for the next page. One phone can appear once per color or storage, each with its own URL. When nothing matches, items is empty and no_match is true (the site then shows its whole phone list instead).
+Automatically search Cricket Wireless phones on cricketwireless.com. Search the phones and devices of Cricket Wireless by free-text query, as the Phones tab of Cricket's site search shows them, 20 a page: each result's name, product page URL, picture, description, storage capacity, product type and, for a pre-owned phone, the condition its name gives, with Cricket's id. Cricket's search shows no price, stock, delivery, rating, filter or sort, so those fields are null: the product page gives the price, the stock and the delivery. Returns total_results and has_next_page; pass page for the next page. One phone can appear once per color or storage, each with its own URL. When nothing matches, items is empty and no_match is true (the site then shows its whole phone list instead).
 
 - Site: cricketwireless.com
 - Address: `reduck/cricketwireless.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-24 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/cricketwireless.com/search-product
 
 ### What does "Search Cricket Wireless phones" do?
 
-Search the phones and devices of Cricket Wireless by free-text query, as the Phones tab of Cricket's site search shows them, 20 a page: each result's name, product page URL, picture, description, storage capacity and product type, with Cricket's id. Cricket's search shows no price, no filter and no sort, so price and currency are null: the product page gives the price. Returns total_results and has_next_page; pass page for the next page. One phone can appear once per color or storage, each with its own URL. When nothing matches, items is empty and no_match is true (the site then shows its whole phone list instead).
+Search the phones and devices of Cricket Wireless by free-text query, as the Phones tab of Cricket's site search shows them, 20 a page: each result's name, product page URL, picture, description, storage capacity, product type and, for a pre-owned phone, the condition its name gives, with Cricket's id. Cricket's search shows no price, stock, delivery, rating, filter or sort, so those fields are null: the product page gives the price, the stock and the delivery. Returns total_results and has_next_page; pass page for the next page. One phone can appear once per color or storage, each with its own URL. When nothing matches, items is empty and no_match is true (the site then shows its whole phone list instead).
 
 ### How do I automatically search Cricket Wireless phones on cricketwireless.com?
 

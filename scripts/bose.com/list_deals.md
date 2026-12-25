@@ -4,7 +4,7 @@ Automatically list Bose US deals on bose.com. List the products on the deals pag
 
 - Site: bose.com
 - Address: `reduck/bose.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-24 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

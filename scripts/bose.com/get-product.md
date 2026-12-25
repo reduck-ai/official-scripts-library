@@ -1,10 +1,10 @@
 # Get Bose US product
 
-Automatically get Bose US product on bose.com. Read one product of Bose's US store (bose.com) from its URL or its product id (e.g. QCUH2-HEADPHONEARN, or a SET-... bundle). Returns name, product and variant ids, URL, the price and price before the discount in USD, the deal label, stock, rating and review count, breadcrumb, pictures, color options, description, the specification table, and the reviews the page shows (Bazaarvoice; the rest have pages of their own).
+Automatically get Bose US product on bose.com. Read one product of Bose's US store (bose.com) from its URL or its product id (e.g. QCUH2-HEADPHONEARN, or a SET-... bundle). Returns name, product and variant ids, URL, the price and price before the discount in USD, the deal label, stock, condition (Refurbished), shipping price, rating and review count, breadcrumb, pictures, color options, description, the specification table, and the reviews the page shows (the rest have pages of their own). With a US ZIP code, also the delivery date to it. An unknown id, or a link that lands on another product, is refused.
 
 - Site: bose.com
 - Address: `reduck/bose.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-24 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/bose.com/get-product
 ## Input
 
 - `url` (string, optional): Product page on www.bose.com, e.g. a url from search-products or list_deals (it can carry a color).
+- `zipCode` (string, optional): US ZIP code to deliver to. The store gives a delivery date only for a ZIP code.
 - `product_id` (string, optional): Bose product id, e.g. QCUH2-HEADPHONEARN or SET-QCH-CUSHIONKIT. Give url or product_id.
 
 ## Output
@@ -37,17 +38,22 @@ npx @reduck-ai/cli@latest run --script reduck/bose.com/get-product
 - `product_id` (string | null, required): Bose product id of the page.
 - `variant_id` (string | null, required): Id of the variant the page shows.
 - `review_count` (integer | null, required)
+- `delivery` (string | null, optional): The delivery line, in the page's words: the date for the zipCode given, else the shipping line. Null when the page shows none.
+- `ships_to` (string | null, optional): The ZIP code the page names for its delivery date. Null when it names none.
+- `condition` (string | null, optional): Refurbished, in the page's word. Null when it shows none.
 - `breadcrumb` (array, optional): Category path of the page.
 - `deal_label` (string | null, optional): The deal message next to the price, e.g. "Save $100". Null when none.
 - `price_text` (string | null, optional): Current price as the page writes it.
 - `description` (string | null, optional)
+- `availability` (string | null, optional): The stock line of the variant shown ("Out of Stock"), else the delivery date line. Null when the page shows neither: see in_stock.
+- `shipping_price` (number | null, optional): 0 when the page says shipping is complimentary for this price. Null when it shows no shipping price.
 - `list_price_text` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get Bose US product" do?
 
-Read one product of Bose's US store (bose.com) from its URL or its product id (e.g. QCUH2-HEADPHONEARN, or a SET-... bundle). Returns name, product and variant ids, URL, the price and price before the discount in USD, the deal label, stock, rating and review count, breadcrumb, pictures, color options, description, the specification table, and the reviews the page shows (Bazaarvoice; the rest have pages of their own).
+Read one product of Bose's US store (bose.com) from its URL or its product id (e.g. QCUH2-HEADPHONEARN, or a SET-... bundle). Returns name, product and variant ids, URL, the price and price before the discount in USD, the deal label, stock, condition (Refurbished), shipping price, rating and review count, breadcrumb, pictures, color options, description, the specification table, and the reviews the page shows (the rest have pages of their own). With a US ZIP code, also the delivery date to it. An unknown id, or a link that lands on another product, is refused.
 
 ### How do I automatically get Bose US product on bose.com?
 
@@ -59,11 +65,11 @@ You do not need one. "Get Bose US product" drives the real bose.com pages in a b
 
 ### What information do I need to provide?
 
-Optional: url, product_id.
+Optional: url, zipCode, product_id.
 
 ### What does it return?
 
-It returns url, name, price, images, rating, options, reviews, currency, in_stock, requested, attributes, breadcrumb, deal_label, list_price, price_text, product_id, variant_id, description, review_count, list_price_text.
+It returns url, name, price, images, rating, options, reviews, currency, delivery, in_stock, ships_to, condition, requested, attributes, breadcrumb, deal_label, list_price, price_text, product_id, variant_id, description, availability, review_count, shipping_price, list_price_text.
 
 ### Do I need to be logged in to bose.com?
 

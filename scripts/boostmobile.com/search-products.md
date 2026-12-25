@@ -1,10 +1,10 @@
 # Browse Boost Mobile phones and devices
 
-Automatically browse Boost Mobile phones and devices on boostmobile.com. List the products of Boost Mobile's shop with the filters it offers, 12 a page: each product's name, brand, URL, picture, price, the price before a deal when the card strikes one, and its badges. Boost has no text search: products are found by category (phones, tablets, watches) and filters given as group:value, such as manufacturer:apple, os-type:android or deals:free-phones. Results come in the shop's featured order. Returns total_results and has_next_page; pass page for the next page.
+Automatically browse Boost Mobile phones and devices on boostmobile.com. List the products of Boost Mobile's shop with the filters it offers, 12 a page: each product's name, brand, URL, picture, price, the price before a deal when the card strikes one, condition (Renewed for used phones), delivery label and badges. Boost has no text search: products are found by category (phones, tablets, watches) and filters given as group:value, such as manufacturer:apple, os-type:android or deals:free-phones. A phone filter the shop does not know fails with an error. The cards show no rating, delivery price or place, so these are null. Results come in the shop's featured order. Returns total_results and has_next_page; pass page for the next page. An empty list means the shop has no match.
 
 - Site: boostmobile.com
 - Address: `reduck/boostmobile.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-24 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/boostmobile.com/search-products
 
 ### What does "Browse Boost Mobile phones and devices" do?
 
-List the products of Boost Mobile's shop with the filters it offers, 12 a page: each product's name, brand, URL, picture, price, the price before a deal when the card strikes one, and its badges. Boost has no text search: products are found by category (phones, tablets, watches) and filters given as group:value, such as manufacturer:apple, os-type:android or deals:free-phones. Results come in the shop's featured order. Returns total_results and has_next_page; pass page for the next page.
+List the products of Boost Mobile's shop with the filters it offers, 12 a page: each product's name, brand, URL, picture, price, the price before a deal when the card strikes one, condition (Renewed for used phones), delivery label and badges. Boost has no text search: products are found by category (phones, tablets, watches) and filters given as group:value, such as manufacturer:apple, os-type:android or deals:free-phones. A phone filter the shop does not know fails with an error. The cards show no rating, delivery price or place, so these are null. Results come in the shop's featured order. Returns total_results and has_next_page; pass page for the next page. An empty list means the shop has no match.
 
 ### How do I automatically browse Boost Mobile phones and devices on boostmobile.com?
 

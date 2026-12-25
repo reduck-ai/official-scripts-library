@@ -4,7 +4,7 @@ Automatically list Darty deals on darty.com. List the products of a deals page o
 
 - Site: darty.com
 - Address: `reduck/darty.com/list_deals`
-- Updated: 2026-12-16 (v2)
+- Updated: 2026-12-24 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

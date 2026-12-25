@@ -4,7 +4,7 @@ Automatically get Brico Depot product on bricodepot.fr. Get one Brico Depot prod
 
 - Site: bricodepot.fr
 - Address: `reduck/bricodepot.fr/get-product`
-- Updated: 2026-12-02 (v4)
+- Updated: 2026-12-24 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/bricodepot.fr/get-product
 ## Input
 
 - `product` (string, required): Sku from Search Brico Depot products (for example 5063022538369), or a product page link such as https://www.bricodepot.fr/p/5063022538369/ruban-adhesif-d-emballage-66-m-marron.
+- `zipCode` (string, optional): A French postcode: the depot that serves it gives the price, stock and delivery line, as the site's depot picker sets it. A depot_id, when given too, chooses the depot.
 - `depot_id` (integer, optional): Depot whose price and stock to show, the depot_id returned by Search Brico Depot depots. Without it the site's default prices apply and stock is not reported.
 
 ## Output
@@ -36,15 +37,20 @@ npx @reduck-ai/cli@latest run --script reduck/bricodepot.fr/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average customer rating out of 5; null when the product has no review.
 - `currency` (string, required)
+- `delivery` (string | null, required): The home delivery line of the page, null without a depot or when the depot does not deliver it.
 - `depot_id` (integer | null, required)
+- `ships_to` (string | null, required): The depot the page names for its stock and delivery; null without a depot.
+- `condition` (string | null, required): Always null: the site names no condition.
 - `attributes` (array, required)
 - `categories` (array, required)
 - `list_price` (number | null, required): Struck-through regular price when the product is discounted.
-- `description` (string | null, required): Product description of the page, as plain text with list items on their own lines. Null when the site has none.
+- `description` (string | null, required)
+- `availability` (string | null, required): The depot's stock line, else the home delivery line; null without a depot.
 - `review_count` (integer, required): Number of customer reviews.
 - `stock_status` (string | null, required)
 - `measure_price` (object | null, required)
 - `price_excl_tax` (number | null, required)
+- `shipping_price` (number | null, required): Null: the product page shows no delivery price.
 - `stock_quantity` (integer | null, required): Units in the depot; null when no depot was given.
 - `available_at_depot` (boolean | null, required): Whether the depot offers it for order; null when no depot was given.
 
@@ -64,11 +70,11 @@ You do not need one. "Get Brico Depot product" drives the real bricodepot.fr pag
 
 ### What information do I need to provide?
 
-Required: product. Optional: depot_id.
+Required: product. Optional: zipCode, depot_id.
 
 ### What does it return?
 
-It returns ean, sku, url, name, unit, brand, price, images, rating, currency, depot_id, attributes, categories, list_price, description, review_count, stock_status, measure_price, price_excl_tax, stock_quantity, available_at_depot.
+It returns ean, sku, url, name, unit, brand, price, images, rating, currency, delivery, depot_id, ships_to, condition, attributes, categories, list_price, description, availability, review_count, stock_status, measure_price, price_excl_tax, shipping_price, stock_quantity, available_at_depot.
 
 ### Do I need to be logged in to bricodepot.fr?
 

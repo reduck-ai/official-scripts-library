@@ -4,7 +4,7 @@ Automatically get ASDA Groceries product on asda.com. Read one product of ASDA G
 
 - Site: asda.com
 - Address: `reduck/asda.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-24 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,15 +30,16 @@ npx @reduck-ai/cli@latest run --script reduck/asda.com/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
+- `ships_to` (string | null, required): Null: ASDA names no delivery place to a shopper who is not signed in. The price and stock are those of its default store.
 - `condition` (string | null, required)
-- `availability` (string | null, required): Null: the page of a product that can be ordered shows no stock line. See in_stock.
+- `availability` (string | null, required): The stock tag of the page, for example Out of stock. Null when the product can be added: the page then shows no stock line.
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required)
 - `ean` (string | null, optional)
 - `size` (string | null, optional)
 - `brand` (string | null, optional)
 - `offer` (string | null, optional): The offer badge, for example Any 2 for £4. Null when none.
-- `in_stock` (boolean | null, optional): Whether ASDA's data says the product can be ordered.
+- `in_stock` (boolean | null, optional): Whether the product can be ordered from ASDA's default store.
 - `was_price` (number | null, optional): The struck-through price the page shows, null when none.
 - `categories` (array, optional): The breadcrumb, from the top category to the shelf.
 - `price_type` (string | null, optional): ASDA's kind of price: List, Rollback, Dropped...
@@ -65,7 +66,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, ean, url, name, size, brand, offer, price, images, rating, currency, delivery, in_stock, condition, was_price, categories, price_type, availability, max_quantity, review_count, price_per_unit, shipping_price.
+It returns id, ean, url, name, size, brand, offer, price, images, rating, currency, delivery, in_stock, ships_to, condition, was_price, categories, price_type, availability, max_quantity, review_count, price_per_unit, shipping_price.
 
 ### Do I need to be logged in to asda.com?
 

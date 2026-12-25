@@ -4,7 +4,7 @@ Automatically search ASDA Groceries products on asda.com. Search ASDA Groceries 
 
 - Site: asda.com
 - Address: `reduck/asda.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-24 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

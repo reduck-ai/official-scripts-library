@@ -4,7 +4,7 @@ Automatically get Bershka product on bershka.com. Get a Bershka France product w
 
 - Site: bershka.com
 - Address: `reduck/bershka.com/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-24 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,24 +22,34 @@ npx @reduck-ai/cli@latest run --script reduck/bershka.com/get-product
 ## Input
 
 - `product` (string, required): Product id (such as the productId of Search Bershka products) or the link of a Bershka product page.
+- `country` (string, optional): Country to shop from and deliver to, as a two-letter code such as FR, ES, GB or TN: the store of that country, with its prices and currency. Default: the store of the link, else France.
 
 ## Output
 
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required): Price in euros of the colour the page shows first: the colour of the link (its colorId), else the product's own colour.
+- `price` (number | null, required): Price of the colour the page shows first: the colour of the link (its colorId), else the product's own colour.
 - `colors` (array, required): Every colour of the product, each with every size.
 - `images` (array, required): Every picture of the colour the page shows first, in the order of the page, main picture first.
-- `currency` (string, required): Currency of the prices, as an ISO code (euro).
+- `rating` (number | null, required): Null: Bershka shows no rating.
+- `currency` (string, required): Currency of the prices, as an ISO code.
+- `delivery` (string | null, required): The home delivery line of the page, in its words, such as free delivery from a minimum basket. Null when the page shows none.
+- `ships_to` (string | null, required): Country the page names, which it sells and delivers to.
+- `condition` (string | null, required): Null: Bershka states no condition.
 - `productId` (string, required)
 - `description` (string | null, required)
+- `availability` (string | null, required): The stock line of the colour the page shows first (sold out, coming soon), else the first pickup or delivery line, in the page's words.
+- `review_count` (integer | null, required): Null: Bershka shows no reviews.
+- `shipping_price` (number | null, required): Null: the price of home delivery depends on a minimum basket, which the delivery line gives.
 - `displayReference` (string | null, required): Reference the page shows.
+- `benefits` (array, optional): Every line the page shows under the product on store pickup, home delivery and returns, in its words.
+- `oldPrice` (number | null, optional): Price before the reduction of the colour the page shows first, or null.
 
 ## FAQ
 
 ### What does "Get Bershka product" do?
 
-Get one product of the Bershka France store (bershka.com/fr) from its product id or its link: name, description, reference, and every colour with its price and old price in euros, link, and every size once for each length it comes in (short, regular, long), with its offerId (the id that Add Bershka product to cart takes), price and stock state. A product id that Bershka does not know gives an error that tells you to search again.
+Get one Bershka (bershka.com) product from its product id or its link, in the store of the country you give, with its prices and currency; the default is the store of the link, else France. Gives the name, description, reference, pictures, price and price before a reduction, the stock line, the home delivery line and the other pickup and returns lines of the page, and every colour with its price, link, and every size once for each length it comes in (short, regular, long), with its offerId (the id that Add Bershka product to cart takes, for the store of France), price and stock state. Bershka shows no rating, review or condition. A product id that the store does not know gives an error that tells you to search again, and so does a country where Bershka does not sell online.
 
 ### How do I automatically get Bershka product on bershka.com?
 
@@ -51,11 +61,11 @@ You do not need one. "Get Bershka product" drives the real bershka.com pages in 
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: country.
 
 ### What does it return?
 
-It returns url, name, price, colors, images, currency, productId, description, displayReference.
+It returns url, name, price, colors, images, rating, benefits, currency, delivery, oldPrice, ships_to, condition, productId, description, availability, review_count, shipping_price, displayReference.
 
 ### Do I need to be logged in to bershka.com?
 

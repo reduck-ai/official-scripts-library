@@ -4,7 +4,7 @@ Automatically search Coolblue Belgium products on coolblue.be. Search Coolblue B
 
 - Site: coolblue.be
 - Address: `reduck/coolblue.be/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-24 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

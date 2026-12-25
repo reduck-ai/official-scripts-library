@@ -4,7 +4,7 @@ Automatically list Boost Mobile phone deals on boostmobile.com. List the phones 
 
 - Site: boostmobile.com
 - Address: `reduck/boostmobile.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-24 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically list Denon deals on denon.com. List the reduced products of the De
 
 - Site: denon.com
 - Address: `reduck/denon.com/list_deals`
-- Updated: 2026-12-08 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

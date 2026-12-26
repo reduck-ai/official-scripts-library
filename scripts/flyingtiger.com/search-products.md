@@ -4,7 +4,7 @@ Automatically search Flying Tiger products on flyingtiger.com. Search Flying Tig
 
 - Site: flyingtiger.com
 - Address: `reduck/flyingtiger.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-24 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -21,8 +21,9 @@ npx @reduck-ai/cli@latest run --script reduck/flyingtiger.com/search-products
 
 ## Input
 
-- `query` (string, required): The words to search for, as typed in the site's search box, e.g. "mug".
+- `query` (string, required): The words to search for, as typed in the site's search box, e.g. "mug". Each country's store searches in its own language, e.g. "tazza" for Italy.
 - `page` (integer, optional): The results page to return, from 1. Each page has 48 products.
+- `country` (string, optional): The country to deliver to, as a two-letter code (IT, DE, GB): the results, names, prices and currency are those of its store. One of AT, BE, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HU, IE, IT, LT, LV, NL, NO, PL, PT, SE, SK. Omit for the site's default store, in English and in euros for Ireland.
 
 ## Output
 
@@ -37,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/flyingtiger.com/search-products
 
 ### What does "Search Flying Tiger products" do?
 
-Search Flying Tiger Copenhagen (flyingtiger.com) products by keyword, one results page of 48 products at a time. Gives each product's id, handle, name, link, brand, price and regular price, currency and image, with the total number of results and pages. Prices are in the currency of the store for the country of the browser. A page after the last one gives an empty items list. Words that match nothing exactly still give close matches. The site can change the total between pages.
+Search Flying Tiger Copenhagen (flyingtiger.com) products by keyword, one results page of 48 products at a time. Gives each product's id, handle, name, link, brand, price and regular price, currency, image and stock, with the total number of results and pages. Optional: the country to deliver to, for the results, language, prices and currency of its store; without it, the site's default store, in English and in euros for Ireland. A page after the last one gives an empty items list. Words that match nothing exactly still give close matches. The site can change the total between pages. The site shows no ratings, and its results show no delivery line: get-product gives the delivery of a product.
 
 ### How do I automatically search Flying Tiger products on flyingtiger.com?
 
@@ -49,7 +50,7 @@ You do not need one. "Search Flying Tiger products" drives the real flyingtiger.
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, country.
 
 ### What does it return?
 

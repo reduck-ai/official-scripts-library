@@ -4,7 +4,7 @@ Automatically get Backcountry product on backcountry.com. Read one product page 
 
 - Site: backcountry.com
 - Address: `reduck/backcountry.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/backcountry.com/get-product
 - `rating` (number | null, required): Average stars out of 5, to one decimal as the page shows it. Null when nobody rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): Null in this version.
+- `ships_to` (string | null, required): Null: Backcountry names no delivery place; it delivers in the US only.
 - `condition` (string | null, required): Null: Backcountry states no condition.
 - `availability` (string | null, required): Null: the page draws no stock line; out-of-stock sizes are crossed out (see variants and in_stock).
 - `review_count` (integer | null, required)
@@ -67,7 +68,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, promo, sizes, specs, colors, images, rating, currency, delivery, in_stock, variants, condition, price_max, categories, highlights, list_price, description, availability, review_count, shipping_price, max_discount_percent.
+It returns id, url, name, brand, price, promo, sizes, specs, colors, images, rating, currency, delivery, in_stock, ships_to, variants, condition, price_max, categories, highlights, list_price, description, availability, review_count, shipping_price, max_discount_percent.
 
 ### Do I need to be logged in to backcountry.com?
 

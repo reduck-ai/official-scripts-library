@@ -4,7 +4,7 @@ Automatically get Foot Locker product on footlocker.com. Get a Foot Locker US pr
 
 - Site: footlocker.com
 - Address: `reduck/footlocker.com/get-product`
-- Updated: 2026-12-09 (v8)
+- Updated: 2026-12-25 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/footlocker.com/get-product
 ## Input
 
 - `product` (string, required): Product id (the code at the end of a product link, for example D1391100) or a footlocker.com product link, of one color or of a model.
+- `zipCode` (string, optional): A US zip code to ship to (Puerto Rico's too, for example 00901), as the page's zip picker takes it. Without it, the page's default zip.
 
 ## Output
 
@@ -33,10 +34,13 @@ npx @reduck-ai/cli@latest run --script reduck/footlocker.com/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5. Null when nobody reviewed the product.
 - `currency` (string, required)
+- `delivery` (string | null, required): The delivery line of the page, in its words, for example Free standard delivery.
+- `ships_to` (string | null, required): The zip code the page ships to.
 - `variants` (array, required): Each color and size of the model.
 - `condition` (null, required): Always null: the page shows no condition.
 - `availability` (null, required): Always null: until a size is chosen, the page draws no stock line and no delivery date. Stock per size is in sizes. Never a button's words.
 - `review_count` (integer | null, required): The count of reviews that rating averages. Null when nobody reviewed the product.
+- `shipping_price` (number | null, required): 0 when the page says standard delivery is free. Null when it shows no delivery price.
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
 - `genders` (array, optional)
@@ -65,11 +69,11 @@ You do not need one. "Get Foot Locker product" drives the real footlocker.com pa
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, images, rating, genders, on_sale, currency, model_id, variants, available, condition, categories, list_price, description, launch_date, availability, review_count, available_to_ship.
+It returns id, url, name, brand, color, price, sizes, images, rating, genders, on_sale, currency, delivery, model_id, ships_to, variants, available, condition, categories, list_price, description, launch_date, availability, review_count, shipping_price, available_to_ship.
 
 ### Do I need to be logged in to footlocker.com?
 

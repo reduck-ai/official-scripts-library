@@ -4,7 +4,7 @@ Automatically get Foot Locker France product on footlocker.fr. Gets one product 
 
 - Site: footlocker.fr
 - Address: `reduck/footlocker.fr/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-25 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/footlocker.fr/get-product
 - `rating` (number | null, required): Average stars out of 5. Null when nobody reviewed the product.
 - `currency` (string, required): The currency code (EUR).
 - `delivery` (string | null, required): The delivery line of the page, in its words (Livraison standard gratuite pour les membres FLX).
+- `ships_to` (string | null, required): Null: the page names no delivery place, and the shop delivers in France.
 - `variants` (array, required): Each colour and size of the model.
 - `condition` (string | null, required): Null: the page names no condition.
 - `availability` (string | null, required): The stock line of the delivery card, in the page's words (Disponible). The page shows it only once a size is chosen: null while the shopper still has a size to choose.
@@ -74,7 +75,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, images, rating, genders, on_sale, currency, delivery, model_id, variants, available, condition, categories, list_price, price_text, style_code, description, launch_date, new_product, availability, review_count, free_shipping, primary_color, shipping_price, list_price_text, discount_percent, lowest_price_30_days.
+It returns id, url, name, brand, color, price, sizes, images, rating, genders, on_sale, currency, delivery, model_id, ships_to, variants, available, condition, categories, list_price, price_text, style_code, description, launch_date, new_product, availability, review_count, free_shipping, primary_color, shipping_price, list_price_text, discount_percent, lowest_price_30_days.
 
 ### Do I need to be logged in to footlocker.fr?
 

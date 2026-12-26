@@ -4,7 +4,7 @@ Automatically search flights on Google Flights on google.com. Find flights on Go
 
 - Site: google.com
 - Address: `reduck/google.com/search_flights`
-- Updated: 2026-12-19 (v35)
+- Updated: 2026-12-25 (v36)
 - Author: Reduck AI (reduck)
 
 ## About

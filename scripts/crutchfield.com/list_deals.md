@@ -4,7 +4,7 @@ Automatically list Crutchfield deals on crutchfield.com. List the deals and spec
 
 - Site: crutchfield.com
 - Address: `reduck/crutchfield.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

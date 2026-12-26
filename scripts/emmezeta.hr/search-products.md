@@ -4,7 +4,7 @@ Automatically search Emmezeta products on emmezeta.hr. Search the Emmezeta (emme
 
 - Site: emmezeta.hr
 - Address: `reduck/emmezeta.hr/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

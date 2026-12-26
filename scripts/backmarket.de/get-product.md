@@ -4,7 +4,7 @@ Automatically get a Back Market Germany product on backmarket.de. Reads one prod
 
 - Site: backmarket.de
 - Address: `reduck/backmarket.de/get-product`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-25 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,6 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/backmarket.de/get-product
 - `delivery` (string | null, optional): The standard delivery line of the offer, in the page's words, with its cost and dates (Kostenlose Lieferung: 24 bis 28. Dez.). Null when the page shows none.
 - `fullName` (string | null, optional): The name with storage, colour and contract, as the page title gives it.
 - `inTheBox` (array, optional)
+- `ships_to` (null, optional): Always null: the page names no delivery place, its delivery is one promise for Germany.
 - `subtitle` (string | null, optional): Colour, storage and SIM, as the page shows them under the name.
 - `condition` (string | null, optional): The grade of the offer of price, in the site's words (Premium, Hervorragend, Sehr gut, Gut). Null when out of stock.
 - `description` (string | null, optional)
@@ -79,7 +80,7 @@ Required: link.
 
 ### What does it return?
 
-It returns url, name, brand, color, model, offer, price, images, rating, scores, choices, reviews, category, currency, delivery, fullName, inTheBox, subtitle, condition, dealTypes, productId, description, productType, reviewCount, availability, discountCode, isOutOfStock, priceWhenNew, review_count, ratingDetails, shipping_price, specifications, discountPercent, lastLowestPrice, checkoutDiscount, reviewsNextCursor, priceAfterCheckoutDiscount.
+It returns url, name, brand, color, model, offer, price, images, rating, scores, choices, reviews, category, currency, delivery, fullName, inTheBox, ships_to, subtitle, condition, dealTypes, productId, description, productType, reviewCount, availability, discountCode, isOutOfStock, priceWhenNew, review_count, ratingDetails, shipping_price, specifications, discountPercent, lastLowestPrice, checkoutDiscount, reviewsNextCursor, priceAfterCheckoutDiscount.
 
 ### Do I need to be logged in to backmarket.de?
 

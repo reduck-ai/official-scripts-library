@@ -4,7 +4,7 @@ Automatically search brack.ch products on brack.ch. Search the Swiss shop brack.
 
 - Site: brack.ch
 - Address: `reduck/brack.ch/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

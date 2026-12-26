@@ -1,10 +1,10 @@
 # List GEMO deals
 
-Automatically list GEMO deals on gemo.fr. List the products of a deals page of GEMO (gemo.fr, French shoe and clothing store), 30 at a time: by default the first offer of its "Bonnes Affaires" page (today -30% on a selection of sports brands), or another offer by its id from tabs (for example derniere-chance, collection-de-noel). Each product has its GEMO reference, link, name, brand, price in euros and the struck-through price before the discount with the discount badge as the card writes it (for example "-30%"), colours, badges, rating, review count and picture. An offer such as "-50% on the second item" is taken off in the cart, so its products come with list_price null. Also returns the offers of the deals page (tabs) and the number of products of the list. Pass next_page back as page for the next 30; it is null on the last page, and a page past the last one returns an empty list. An unknown tab is refused with the list of the offers. Texts are in French.
+Automatically list GEMO deals on gemo.fr. List the products of a deals page of GEMO (gemo.fr, French shoe and clothing store), 30 at a time: by default the first offer of its "Bonnes Affaires" page, or another offer by its id from tabs (for example derniere-chance). The offers change with the store's campaigns. Each product has its GEMO reference, link, name, brand, price in euros and the struck-through price before the discount with the discount badge as the card writes it (for example "-30%"), colours, badges, rating, review count and picture. An offer such as "-50% on the second item" is taken off in the cart, so its products come with list_price null. Also returns the offers of the deals page (tabs) and the number of products of the list. Pass next_page back as page for the next 30; it is null on the last page, and a page past the last one returns an empty list. An unknown tab is refused with the list of the offers. Texts are in French.
 
 - Site: gemo.fr
 - Address: `reduck/gemo.fr/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-24 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/gemo.fr/list_deals
 
 ### What does "List GEMO deals" do?
 
-List the products of a deals page of GEMO (gemo.fr, French shoe and clothing store), 30 at a time: by default the first offer of its "Bonnes Affaires" page (today -30% on a selection of sports brands), or another offer by its id from tabs (for example derniere-chance, collection-de-noel). Each product has its GEMO reference, link, name, brand, price in euros and the struck-through price before the discount with the discount badge as the card writes it (for example "-30%"), colours, badges, rating, review count and picture. An offer such as "-50% on the second item" is taken off in the cart, so its products come with list_price null. Also returns the offers of the deals page (tabs) and the number of products of the list. Pass next_page back as page for the next 30; it is null on the last page, and a page past the last one returns an empty list. An unknown tab is refused with the list of the offers. Texts are in French.
+List the products of a deals page of GEMO (gemo.fr, French shoe and clothing store), 30 at a time: by default the first offer of its "Bonnes Affaires" page, or another offer by its id from tabs (for example derniere-chance). The offers change with the store's campaigns. Each product has its GEMO reference, link, name, brand, price in euros and the struck-through price before the discount with the discount badge as the card writes it (for example "-30%"), colours, badges, rating, review count and picture. An offer such as "-50% on the second item" is taken off in the cart, so its products come with list_price null. Also returns the offers of the deals page (tabs) and the number of products of the list. Pass next_page back as page for the next 30; it is null on the last page, and a page past the last one returns an empty list. An unknown tab is refused with the list of the offers. Texts are in French.
 
 ### How do I automatically list GEMO deals on gemo.fr?
 

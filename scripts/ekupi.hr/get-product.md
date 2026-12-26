@@ -4,7 +4,7 @@ Automatically get eKupi.hr product on ekupi.hr. Read one product of eKupi.hr, th
 
 - Site: ekupi.hr
 - Address: `reduck/ekupi.hr/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-25 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/ekupi.hr/get-product
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The page's delivery line ("Dostavljamo već od 21.12.2026").
+- `ships_to` (string | null, required): Null: eKupi names no place for its delivery line.
 - `condition` (string | null, required): Null: the page states no condition.
 - `availability` (string | null, required): The page's delivery line ("Dostavljamo već od 21.12.2026"). Null when it shows none.
 - `review_count` (integer | null, required): The count beside the stars ("(3)"). Null when the page shows none.
@@ -65,7 +66,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, price, badges, images, rating, returns, currency, delivery, warranty, condition, breadcrumb, card_price, list_price, description, availability, review_count, shipping_price, card_price_label, list_price_label, lowest_price_note.
+It returns id, url, name, price, badges, images, rating, returns, currency, delivery, ships_to, warranty, condition, breadcrumb, card_price, list_price, description, availability, review_count, shipping_price, card_price_label, list_price_label, lowest_price_note.
 
 ### Do I need to be logged in to ekupi.hr?
 

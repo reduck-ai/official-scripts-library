@@ -1,10 +1,10 @@
 # Get digitec.ch product
 
-Automatically get digitec.ch product on digitec.ch. Read one digitec.ch product page from its URL or its id: name, brand, properties, price in CHF, the struck price (before a sale, or last price new for a used item) with its rebate, promotion stock, volume price, offer type and seller, the condition and details of a used offer, the delivery and stock lines and the shipping line as the page writes them, rating, review count, category and all pictures. The id and URL returned are those of the page the browser ends on. Reviews themselves are not returned.
+Automatically get digitec.ch product on digitec.ch. Read one digitec.ch product page from its URL or its id: name, brand, properties, barcode, description, price in CHF, the struck price (before a sale, or last price new for a used item) with its rebate, promotion stock, volume price, offer type and seller, the condition and details of a used offer, the delivery and stock lines and the shipping line as the page writes them, the shipping price (0 when shipping is free, null when it is free only from a minimum order), rating, review count, category and all pictures. digitec delivers under one promise for its whole area, with no postcode or country to choose, so ships_to is null. A product digitec no longer has returns with no price and the page's own line as availability. The id and URL returned are those of the page the browser ends on, which is on galaxus.ch for a product only that sister shop sells. An unknown product number fails with an error that says so. Reviews themselves are not returned.
 
 - Site: digitec.ch
 - Address: `reduck/digitec.ch/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,10 +30,11 @@ npx @reduck-ai/cli@latest run --script reduck/digitec.ch/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
+- `ships_to` (string | null, required): The place the page names for its delivery line. Null: digitec names none, its delivery line is one promise for its whole delivery area.
 - `condition` (string | null, required)
-- `availability` (string | null, required)
+- `availability` (string | null, required): The stock line, else the delivery line.
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): Null: the page gives shipping only as a text line, in shipping.
+- `shipping_price` (number | null, required): 0 when the page says shipping is free. Null when it is free only from a minimum order (see shipping), or when the page shows no shipping line.
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
 - `labels` (array, optional)
@@ -57,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/digitec.ch/get-product
 
 ### What does "Get digitec.ch product" do?
 
-Read one digitec.ch product page from its URL or its id: name, brand, properties, price in CHF, the struck price (before a sale, or last price new for a used item) with its rebate, promotion stock, volume price, offer type and seller, the condition and details of a used offer, the delivery and stock lines and the shipping line as the page writes them, rating, review count, category and all pictures. The id and URL returned are those of the page the browser ends on. Reviews themselves are not returned.
+Read one digitec.ch product page from its URL or its id: name, brand, properties, barcode, description, price in CHF, the struck price (before a sale, or last price new for a used item) with its rebate, promotion stock, volume price, offer type and seller, the condition and details of a used offer, the delivery and stock lines and the shipping line as the page writes them, the shipping price (0 when shipping is free, null when it is free only from a minimum order), rating, review count, category and all pictures. digitec delivers under one promise for its whole area, with no postcode or country to choose, so ships_to is null. A product digitec no longer has returns with no price and the page's own line as availability. The id and URL returned are those of the page the browser ends on, which is on galaxus.ch for a product only that sister shop sells. An unknown product number fails with an error that says so. Reviews themselves are not returned.
 
 ### How do I automatically get digitec.ch product on digitec.ch?
 
@@ -73,7 +74,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, images, labels, rating, seller, category, currency, delivery, shipping, condition, list_price, offer_type, properties, description, availability, review_count, volume_price, rebate_percent, resale_details, shipping_price, list_price_kind, promotion_items, availability_class, volume_min_quantity, promotion_items_sold.
+It returns id, url, gtin, name, brand, price, images, labels, rating, seller, category, currency, delivery, shipping, ships_to, condition, list_price, offer_type, properties, description, availability, review_count, volume_price, rebate_percent, resale_details, shipping_price, list_price_kind, promotion_items, availability_class, volume_min_quantity, promotion_items_sold.
 
 ### Do I need to be logged in to digitec.ch?
 

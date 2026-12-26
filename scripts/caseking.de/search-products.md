@@ -1,10 +1,10 @@
 # Search Caseking products
 
-Automatically search Caseking products on caseking.de. Search caseking.de, the German PC hardware shop, by free text, with its sort orders and its pages of 40 results. Returns the query, page, url, currency (EUR), total_results, has_next_page and items: each with its id (the Caseking article number that Get Caseking product takes), name, url, price, list_price (the struck-through price of a reduced item), availability as the card writes it (Auf Lager, Vorbestellung with its date), rating, review_count, images, badges (Spare 9%, Neu, Topseller), brand and short description. When a query names a category (rtx 5080), Caseking opens that category page instead of results: the items are then that page's products and url is its address. A query with no match returns an empty list.
+Automatically search Caseking products on caseking.de. Search caseking.de, the German PC hardware shop, by free text, with its sort orders and its pages of 40 results. Returns the query, page, url, currency (EUR), total_results, has_next_page and items: each with its id (the Caseking article number that Get Caseking product takes), name, url, price, list_price (the struck-through price of a reduced item), availability as the card writes it (Auf Lager, Vorbestellung with its date), rating, review_count, images, badges (Spare 9%, Neu, Topseller), brand and short description. country sets the delivery country, from those Caseking delivers to: prices then hold that country's VAT. Caseking takes a country only with an item in the cart, so the run puts one in, then takes it out again. ships_to names the country the prices are for, Germany by default. When a query names a category (rtx 5080), Caseking opens that category page instead of results: the items are then that page's products and url is its address. A query with no match returns an empty list.
 
 - Site: caseking.de
 - Address: `reduck/caseking.de/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/caseking.de/search-products
 - `query` (string, required): Free-text search query, as typed in Caseking's search box.
 - `page` (integer, optional): Result page, 40 results a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: Best Results (Beste Ergebnisse, the default), Price Ascending, Price Descending, Availability, New items (Neuheiten), TopSellers, name-az, name-za.
+- `country` (string, optional): The country to deliver to, as a code (NL, AT, FR), from the list of delivery countries (Lieferland) in Caseking's cart. Prices then hold that country's VAT. Default: the country Caseking sets, Germany. A country it does not deliver to fails with the list of those it does.
 
 ## Output
 
@@ -35,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/caseking.de/search-products
 
 ### What does "Search Caseking products" do?
 
-Search caseking.de, the German PC hardware shop, by free text, with its sort orders and its pages of 40 results. Returns the query, page, url, currency (EUR), total_results, has_next_page and items: each with its id (the Caseking article number that Get Caseking product takes), name, url, price, list_price (the struck-through price of a reduced item), availability as the card writes it (Auf Lager, Vorbestellung with its date), rating, review_count, images, badges (Spare 9%, Neu, Topseller), brand and short description. When a query names a category (rtx 5080), Caseking opens that category page instead of results: the items are then that page's products and url is its address. A query with no match returns an empty list.
+Search caseking.de, the German PC hardware shop, by free text, with its sort orders and its pages of 40 results. Returns the query, page, url, currency (EUR), total_results, has_next_page and items: each with its id (the Caseking article number that Get Caseking product takes), name, url, price, list_price (the struck-through price of a reduced item), availability as the card writes it (Auf Lager, Vorbestellung with its date), rating, review_count, images, badges (Spare 9%, Neu, Topseller), brand and short description. country sets the delivery country, from those Caseking delivers to: prices then hold that country's VAT. Caseking takes a country only with an item in the cart, so the run puts one in, then takes it out again. ships_to names the country the prices are for, Germany by default. When a query names a category (rtx 5080), Caseking opens that category page instead of results: the items are then that page's products and url is its address. A query with no match returns an empty list.
 
 ### How do I automatically search Caseking products on caseking.de?
 
@@ -47,7 +48,7 @@ You do not need one. "Search Caseking products" drives the real caseking.de page
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort.
+Required: query. Optional: page, sort, country.
 
 ### What does it return?
 

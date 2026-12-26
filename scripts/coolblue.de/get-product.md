@@ -4,7 +4,7 @@ Automatically get Coolblue Germany product on coolblue.de. Get the full details 
 
 - Site: coolblue.de
 - Address: `reduck/coolblue.de/get-product`
-- Updated: 2026-12-12 (v6)
+- Updated: 2026-12-25 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.de/get-product
 ## Input
 
 - `product` (string, required): Coolblue product number (the product_id of Search Coolblue Germany products) or a coolblue.de product link, e.g. https://www.coolblue.de/produkt/920184/bluebuilt-hdmi-2-1-kabel-1-5-meter-90-adapter.html.
+- `zipCode` (string, optional): A German postcode (Postleitzahl), e.g. 10115: delivery, stock and cost are then those the page shows for it. Without it, the page's default promise for Germany.
 
 ## Output
 
@@ -40,6 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.de/get-product
 - `images` (array, optional)
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional): The delivery line the page shows above the order button, in German, for example Geliefert am Montag. Null when the product cannot be ordered.
+- `ships_to` (string | null, optional): The postcode the page names beside its delivery line, e.g. 18055. Null when it names none: the delivery line is then Coolblue's default promise for Germany.
 - `breadcrumb` (array, optional)
 - `highlights` (array, optional)
 - `list_price` (number | null, optional)
@@ -64,7 +66,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.de/get-product
 
 ### What does "Get Coolblue Germany product" do?
 
-Get one product of Coolblue Germany (coolblue.de) by its product number or product link. Returns the title, brand, price and the reference price before the reduction in euros, availability, the review score out of 10 as Coolblue gives it, the review count, the count of reviews for each number of stars and the score for each aspect, the images, the description, pros and cons, highlights, what is in the box, the specifications in their groups, the manufacturer code, the category path, the price of the second-chance offer, Coolblue's choice and the manual link. Texts are in German. An unknown product number fails with an error that says so.
+Get one product of Coolblue Germany (coolblue.de) by its product number or product link, with an optional German postcode for the delivery line. Returns the title, brand, price and the reference price before the reduction in euros, availability, the delivery line and cost and the postcode they are for, the review score out of 10 as Coolblue gives it, the review count, the count of reviews for each number of stars and the score for each aspect, the images, the description, pros and cons, highlights, what is in the box, the specifications in their groups, the manufacturer code, the category path, the price of the second-chance offer, Coolblue's choice and the manual link. Texts are in German. An unknown product number fails with an error that says so.
 
 ### How do I automatically get Coolblue Germany product on coolblue.de?
 
@@ -76,11 +78,11 @@ You do not need one. "Get Coolblue Germany product" drives the real coolblue.de 
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, cons, name, pros, brand, price, images, rating, currency, delivery, condition, requested, breadcrumb, highlights, list_price, manual_url, product_id, rating_max, description, availability, product_type, review_count, aspect_ratings, shipping_price, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, pre_order_promise, availability_state, rating_distribution, second_chance_price, expected_release_date.
+It returns url, cons, name, pros, brand, price, images, rating, currency, delivery, ships_to, condition, requested, breadcrumb, highlights, list_price, manual_url, product_id, rating_max, description, availability, product_type, review_count, aspect_ratings, shipping_price, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, pre_order_promise, availability_state, rating_distribution, second_chance_price, expected_release_date.
 
 ### Do I need to be logged in to coolblue.de?
 

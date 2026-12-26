@@ -4,7 +4,7 @@ Automatically get About You product on aboutyou.de. Get the details of one About
 
 - Site: aboutyou.de
 - Address: `reduck/aboutyou.de/get-product`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-25 (v5)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,19 +28,31 @@ npx @reduck-ai/cli@latest run --script reduck/aboutyou.de/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `brand` (string | null, required)
-- `price` (number | null, required): Null: the page shows no price for the product as a whole.
-- `images` (array, required): Empty: the script does not read the pictures.
+- `price` (number | null, required): The price the page shows before a size is chosen. When sizes differ in price it is the lowest one (price_text then starts with "Ab"); variants gives the price of each size.
+- `badges` (array, required): The labels on the pictures and beside the price, for example "DEAL", "SALE", "Fast ausverkauft".
+- `images` (array, required): The pictures of the page's gallery, main one first.
+- `rating` (number | null, required): Null: About You shows no rating on its products.
 - `category` (string | null, required)
-- `currency` (string | null, required): Currency of the prices, as a code (euro).
+- `currency` (string | null, required): Currency of the prices, as a code (EUR).
+- `delivery` (string | null, required): The delivery cost and time as the page writes them, for example "Kostenloser Versand - Ab 2 - 3 Werktage".
+- `ships_to` (string | null, required): Null: the page names no place. Delivery is one promise for Germany.
+- `sold_out` (boolean | null, required): True when no size can be bought.
 - `variants` (array, required)
+- `condition` (string | null, required): Null: the page states no condition.
 - `productId` (string, required)
+- `list_price` (number | null, required): The price before the discount: the original price ("Ursprünglich"), else the struck-through one. Null when the page shows none.
+- `price_text` (string | null, required): The price as the page writes it, for example "Ab 104,93€".
 - `description` (string | null, required)
+- `availability` (string | null, required): The page's stock line ("Fast ausverkauft"), else its delivery time ("Ab 2 - 3 Werktage"). Null when the product is sold out. variants gives the stock of each size.
+- `review_count` (integer | null, required): Null: About You shows no reviews on its products.
+- `shipping_price` (number | null, required): 0 when the page says delivery of this product is free. Null when free delivery depends on the value of the basket ("Kostenloser Versand ab 34,90€").
+- `lowest_price_30_days` (number | null, required): The lowest price of the 30 days before the discount, when the page shows it.
 
 ## FAQ
 
 ### What does "Get About You product" do?
 
-Get one product of the About You Germany store (aboutyou.de) from its product id or its link: name, brand, category, description, and every variant (one colour in one size) with its variant id, price and old price in euros, stock state, seller, barcode and image. A product id or link that About You does not know gives an error that tells you to check it.
+Get one product of the About You Germany store (aboutyou.de) from its product id or its link: name, brand, category, description, price and price before the discount in euros, lowest price of the last 30 days, labels, pictures, stock line, delivery cost and time, and every variant (one colour in one size) with its own price, stock state, seller, barcode and image. About You shows no ratings or reviews, so those fields are null. A product id or link that About You does not know gives an error that tells you to check it.
 
 ### How do I automatically get About You product on aboutyou.de?
 
@@ -56,7 +68,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, brand, price, images, category, currency, variants, productId, description.
+It returns url, name, brand, price, badges, images, rating, category, currency, delivery, ships_to, sold_out, variants, condition, productId, list_price, price_text, description, availability, review_count, shipping_price, lowest_price_30_days.
 
 ### Do I need to be logged in to aboutyou.de?
 

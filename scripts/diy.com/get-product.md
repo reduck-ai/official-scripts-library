@@ -4,7 +4,7 @@ Automatically get B&Q (diy.com) product on diy.com. Read one product of B&Q's di
 
 - Site: diy.com
 - Address: `reduck/diy.com/get-product`
-- Updated: 2026-12-23 (v3)
+- Updated: 2026-12-25 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

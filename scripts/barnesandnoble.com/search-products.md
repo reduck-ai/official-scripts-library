@@ -4,7 +4,7 @@ Automatically search Barnes & Noble products on barnesandnoble.com. Search the B
 
 - Site: barnesandnoble.com
 - Address: `reduck/barnesandnoble.com/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-25 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically search escarpe.it products on escarpe.it. Search escarpe.it, the I
 
 - Site: escarpe.it
 - Address: `reduck/escarpe.it/search-products`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-25 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

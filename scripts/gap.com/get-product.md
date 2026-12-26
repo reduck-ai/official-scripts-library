@@ -4,7 +4,7 @@ Automatically get Gap product on gap.com. Get a Gap US product's colors, fits an
 
 - Site: gap.com
 - Address: `reduck/gap.com/get-product`
-- Updated: 2026-12-18 (v7)
+- Updated: 2026-12-24 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,7 @@ npx @reduck-ai/cli@latest run --script reduck/gap.com/get-product
 ## Input
 
 - `url` (string, optional): Link of a Gap product page, for example https://www.gap.com/browse/product.do?pid=403540002. Give productId or url.
+- `zipCode` (string, optional): US zip code of the shopper, 5 digits, for example "10001". It sets the pickup store, as the store picker of the page does: pickup gives the nearest Gap store, and pickupStatus of each variant its stock there. Shipping, prices and online stock are the same for the whole US.
 - `productId` (string, optional): Gap product id (for example "403540"), color id (for example "403540002") or sku (offerId), as returned by Search Gap products or Get Gap product. Give productId or url.
 
 ## Output
@@ -37,9 +38,11 @@ npx @reduck-ai/cli@latest run --script reduck/gap.com/get-product
 - `selectedColorId` (string | null, required)
 - `fits` (array, optional)
 - `brand` (string | null, optional)
+- `pickup` (object | null, optional): The Gap store nearest to zipCode that offers pickup. Null without zipCode, or when Gap gave no store.
 - `rating` (number | null, optional)
 - `details` (array, optional)
 - `delivery` (string | null, optional): The shipping line of the page, in its words, such as "Free shipping on $50+ for Encore Members".
+- `ships_to` (string | null, optional): Null: Gap's shipping line names no place, it is the same for the whole US. zipCode changes the pickup store only, given in pickup.
 - `condition` (string | null, optional): Null: Gap shows no condition, it sells new items.
 - `sizeLabels` (array, optional)
 - `description` (string | null, optional)
@@ -52,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/gap.com/get-product
 
 ### What does "Get Gap product" do?
 
-Get one product of the Gap US store (gap.com) from its id or its product page link: the product id, name, brand, description and detail lines, rating and rating count, the fits (for example Regular, Tall, Petite) and size labels, every color with its id, name, price, regular price, stock status and image, and every size variant with its offerId (the sku), color, fit, size, price, regular price in US dollars and stock. Pass offerId and productId to Add a product to the Gap cart. A product page can hold several colors that Gap names differently: name is the name of the color the page shows (selectedColorId), and each color has its own title. An id or link that Gap does not know fails with a message that says so.
+Get one product of the Gap US store (gap.com) from its id or its product page link: the product id, name, brand, description and detail lines, rating and rating count, the fits (for example Regular, Tall, Petite) and size labels, every color with its id, name, price, regular price, stock status and image, and every size variant with its offerId (the sku), color, fit, size, price, regular price in US dollars and stock. With a US zipCode, it also returns the nearest Gap store that offers pickup and the stock of each size there; shipping is the same for the whole US and names no place. Pass offerId and productId to Add a product to the Gap cart. A product page can hold several colors that Gap names differently: name is the name of the color the page shows (selectedColorId), and each color has its own title. An id or link that Gap does not know fails with a message that says so.
 
 ### How do I automatically get Gap product on gap.com?
 
@@ -64,11 +67,11 @@ You do not need one. "Get Gap product" drives the real gap.com pages in a browse
 
 ### What information do I need to provide?
 
-Optional: url, productId.
+Optional: url, zipCode, productId.
 
 ### What does it return?
 
-It returns url, fits, name, brand, price, colors, images, rating, details, currency, delivery, variants, condition, productId, sizeLabels, description, reviewCount, availability, review_count, shipping_price, selectedColorId.
+It returns url, fits, name, brand, price, colors, images, pickup, rating, details, currency, delivery, ships_to, variants, condition, productId, sizeLabels, description, reviewCount, availability, review_count, shipping_price, selectedColorId.
 
 ### Do I need to be logged in to gap.com?
 

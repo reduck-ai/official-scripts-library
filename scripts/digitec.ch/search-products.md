@@ -1,10 +1,10 @@
 # Search digitec.ch products
 
-Automatically search digitec.ch products on digitec.ch. Search digitec.ch by free text and get the first page of results (up to 60), in the site's relevance order: each product's id, name, brand, URL, price in CHF, the struck price the card shows (before a sale, or last price new for a used item) with its rebate, badges, offer type (sold by digitec, by a partner, or used), condition, promotion stock, volume price, rating, review count, category and pictures. Also returns the total count of matches and whether more pages exist. The card shows availability only as an icon, so availability is null here: Get digitec.ch product gives the stock and delivery lines.
+Automatically search digitec.ch products on digitec.ch. Search digitec.ch by free text and get the first page of results (up to 60), in the site's relevance order: each product's id, name, brand, URL, price in CHF, the struck price the card shows (before a sale, or last price new for a used item) with its rebate, badges, offer type (sold by digitec, by a partner, or used), condition, promotion stock, volume price, rating, review count, category and pictures. Also returns the total count of matches and whether more pages exist. digitec sends some queries (a category word, a brand, a product number) to a category, brand or product page: the results are then what that page sells, and url gives that page. A query with no exact match can still return products the site finds close to it. The card shows availability only as an icon and names no delivery, so availability, delivery and shipping_price are null here: Get digitec.ch product gives them. digitec delivers under one promise for its whole area, with no postcode or country to choose, so ships_to is null.
 
 - Site: digitec.ch
 - Address: `reduck/digitec.ch/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-25 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,7 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/digitec.ch/search-products
 
 ## Output
 
-- `url` (string, required)
+- `url` (string, required): The page the browser ended on: the search, or the category, brand or product page digitec sent the query to.
 - `items` (array, required)
 - `query` (string, required)
 - `currency` (string, required)
@@ -32,7 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/digitec.ch/search-products
 
 ### What does "Search digitec.ch products" do?
 
-Search digitec.ch by free text and get the first page of results (up to 60), in the site's relevance order: each product's id, name, brand, URL, price in CHF, the struck price the card shows (before a sale, or last price new for a used item) with its rebate, badges, offer type (sold by digitec, by a partner, or used), condition, promotion stock, volume price, rating, review count, category and pictures. Also returns the total count of matches and whether more pages exist. The card shows availability only as an icon, so availability is null here: Get digitec.ch product gives the stock and delivery lines.
+Search digitec.ch by free text and get the first page of results (up to 60), in the site's relevance order: each product's id, name, brand, URL, price in CHF, the struck price the card shows (before a sale, or last price new for a used item) with its rebate, badges, offer type (sold by digitec, by a partner, or used), condition, promotion stock, volume price, rating, review count, category and pictures. Also returns the total count of matches and whether more pages exist. digitec sends some queries (a category word, a brand, a product number) to a category, brand or product page: the results are then what that page sells, and url gives that page. A query with no exact match can still return products the site finds close to it. The card shows availability only as an icon and names no delivery, so availability, delivery and shipping_price are null here: Get digitec.ch product gives them. digitec delivers under one promise for its whole area, with no postcode or country to choose, so ships_to is null.
 
 ### How do I automatically search digitec.ch products on digitec.ch?
 

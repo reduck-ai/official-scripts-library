@@ -1,10 +1,10 @@
 # Get David Jones product
 
-Automatically get David Jones product on davidjones.com. Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, colours and sizes with what is available, pictures, description, the stock or delivery-only line, the delivery line the page shows, and the average rating with its review count.
+Automatically get David Jones product on davidjones.com. Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, colours and sizes with what is available, pictures, description, the stock or delivery-only line, and the average rating with its review count. zipCode, an Australian postcode, sets the place as the page's Delivery panel does: ships_to names it ("Melbourne VIC 3000, Australia"), delivery is the first delivery option and delivery_options holds them all with their price, for the first size in stock. shipping_price is null when that option depends on an order total ("FREE for orders over $100"). Without zipCode, the page names no place and delivery is its general line, when it shows one. A postcode the site does not know is refused, and a product that is gone fails with cause not_found.
 
 - Site: davidjones.com
 - Address: `reduck/davidjones.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/get-product
 ## Input
 
 - `url` (string, required): The product's link (https://www.davidjones.com/product/...-28888771) or its id (28888771), as Search David Jones products gives them.
+- `zipCode` (string, optional): An Australian postcode (3000) to deliver to, as the page's Delivery panel takes it. Without it, the page names no place.
 
 ## Output
 
@@ -28,11 +29,12 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
-- `delivery` (string | null, required): The delivery line the page shows under the price, for example "Free Standard Delivery on orders over $100*". Null when it shows none.
-- `condition` (string | null, required)
-- `availability` (string | null, required): The page's out-of-stock line, else its line saying the item is only for delivery or only for Click & Collect. Null when the page shows neither.
+- `delivery` (string | null, required): With zipCode, the first option of the page's Delivery panel, with its price and condition, for example "Standard 2-7 Business Days - FREE - FREE for orders over $100". Without it, the delivery line under the price, for example "Free Standard Delivery on orders over $100*". Null when the page shows none.
+- `ships_to` (string | null, required): The place the page names for delivery, for example "Melbourne VIC 3000, Australia". Null without zipCode: the page then names none.
+- `condition` (string | null, required): Null: the page states no condition.
+- `availability` (string | null, required): The page's out-of-stock line, else its line saying the item is only for delivery or only for Click & Collect, else the first delivery option for zipCode. Null when the page shows none.
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): Null: the page gives delivery prices only under a condition (an order total) or in its delivery panel.
+- `shipping_price` (number | null, required): The price of the first delivery option for zipCode, 0 when free. Null when that price depends on an order total ("FREE for orders over $100"), and without zipCode.
 - `badge` (string | null, optional)
 - `brand` (string | null, optional)
 - `sizes` (array, optional): The sizes of the selected colour.
@@ -46,13 +48,14 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/get-product
 - `description` (string | null, optional)
 - `discount_label` (string | null, optional)
 - `list_price_text` (string | null, optional)
+- `delivery_options` (array, optional): Every option of the page's Delivery panel for zipCode, for the first size in stock. Empty without zipCode, for a product not delivered or out of stock, or when the site does not give them.
 - `can_click_collect` (boolean | null, optional)
 
 ## FAQ
 
 ### What does "Get David Jones product" do?
 
-Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, colours and sizes with what is available, pictures, description, the stock or delivery-only line, the delivery line the page shows, and the average rating with its review count.
+Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, colours and sizes with what is available, pictures, description, the stock or delivery-only line, and the average rating with its review count. zipCode, an Australian postcode, sets the place as the page's Delivery panel does: ships_to names it ("Melbourne VIC 3000, Australia"), delivery is the first delivery option and delivery_options holds them all with their price, for the first size in stock. shipping_price is null when that option depends on an order total ("FREE for orders over $100"). Without zipCode, the page names no place and delivery is its general line, when it shows one. A postcode the site does not know is refused, and a product that is gone fails with cause not_found.
 
 ### How do I automatically get David Jones product on davidjones.com?
 
@@ -64,11 +67,11 @@ You do not need one. "Get David Jones product" drives the real davidjones.com pa
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, badge, brand, price, sizes, colour, images, rating, colours, currency, delivery, in_stock, condition, list_price, price_text, price_type, can_deliver, description, availability, review_count, discount_label, shipping_price, list_price_text, can_click_collect.
+It returns id, url, name, badge, brand, price, sizes, colour, images, rating, colours, currency, delivery, in_stock, ships_to, condition, list_price, price_text, price_type, can_deliver, description, availability, review_count, discount_label, shipping_price, list_price_text, delivery_options, can_click_collect.
 
 ### Do I need to be logged in to davidjones.com?
 

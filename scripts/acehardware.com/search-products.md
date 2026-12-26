@@ -4,7 +4,7 @@ Automatically search Ace Hardware products on acehardware.com. Search acehardwar
 
 - Site: acehardware.com
 - Address: `reduck/acehardware.com/search-products`
-- Updated: 2026-12-22 (v5)
+- Updated: 2026-12-25 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it

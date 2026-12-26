@@ -4,7 +4,7 @@ Automatically get an Emmezeta product on emmezeta.hr. Read one product of the Em
 
 - Site: emmezeta.hr
 - Address: `reduck/emmezeta.hr/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-25 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/emmezeta.hr/get-product
 - `rating` (number | null, required): Emmezeta shows no ratings: always null.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery line of the page, e.g. the expected delivery dates.
+- `ships_to` (string | null, required): The place the page names for its delivery line. Emmezeta names none, as it delivers across Croatia with one promise: always null.
 - `condition` (string | null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required): Emmezeta shows no reviews: always null.
@@ -67,7 +68,7 @@ Optional: sku, url.
 
 ### What does it return?
 
-It returns sku, url, deal, name, brand, price, badges, images, offers, rating, barcode, currency, delivery, condition, categories, list_price, description, availability, review_count, buyable_online, shipping_price, specifications, lowest_price_before, lowest_price_before_date.
+It returns sku, url, deal, name, brand, price, badges, images, offers, rating, barcode, currency, delivery, ships_to, condition, categories, list_price, description, availability, review_count, buyable_online, shipping_price, specifications, lowest_price_before, lowest_price_before_date.
 
 ### Do I need to be logged in to emmezeta.hr?
 

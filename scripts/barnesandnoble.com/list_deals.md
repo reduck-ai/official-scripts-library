@@ -1,10 +1,10 @@
 # List Barnes & Noble deals
 
-Automatically list Barnes & Noble deals on barnesandnoble.com. List the deals of Barnes & Noble (barnesandnoble.com, US): the products of one deals page, as its sections show them. Without tab, it reads 50% Off Select Hardcovers (books/50off); music/music-deals is the music deals page. Each deal has its EAN, title, author or artist, format, URL, image, price and price before the discount (null when the card shows none), with the price text as shown, and the heading of its section, which names the offer (for example "30% Off Thousands of CDs"). Also returns tabs: the deals pages the site's menu links to, always with the page read. Pass a tab id back as tab to read that page. An unknown tab is refused. The deals pages change with the offers of the shop.
+Automatically list Barnes & Noble deals on barnesandnoble.com. List the deals of Barnes & Noble (barnesandnoble.com, US): the products of one deals page, as its sections show them. Without tab, it reads Coupons & Deals (pages/coupons-deals), the shop's main deals page, with its offers on books, toys and music; books/50off is the 50% off books page and music/music-deals the music deals page. Each deal has its EAN, title, author or artist, format, URL, image, price and price before the discount (null when the card shows none), with the price text as shown, and the heading of its section, which names the offer (for example "30% Off Thousands of CDs"). A product can be in several sections. Also returns tabs: the deals pages the site's menu and footer link to, always with the page read. Pass a tab id back as tab to read that page. An unknown tab is refused. The deals pages change with the offers of the shop.
 
 - Site: barnesandnoble.com
 - Address: `reduck/barnesandnoble.com/list_deals`
-- Updated: 2026-12-14 (v2)
+- Updated: 2026-12-25 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,7 +17,7 @@ npx @reduck-ai/cli@latest run --script reduck/barnesandnoble.com/list_deals
 
 ## Input
 
-- `tab` (string, optional): A deals page, by its id from tabs of an earlier call (for example books/50off or music/music-deals). Omit for books/50off.
+- `tab` (string, optional): A deals page, by its id from tabs of an earlier call (for example pages/coupons-deals, books/50off or music/music-deals). Omit for pages/coupons-deals.
 
 ## Output
 
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/barnesandnoble.com/list_deals
 
 ### What does "List Barnes & Noble deals" do?
 
-List the deals of Barnes & Noble (barnesandnoble.com, US): the products of one deals page, as its sections show them. Without tab, it reads 50% Off Select Hardcovers (books/50off); music/music-deals is the music deals page. Each deal has its EAN, title, author or artist, format, URL, image, price and price before the discount (null when the card shows none), with the price text as shown, and the heading of its section, which names the offer (for example "30% Off Thousands of CDs"). Also returns tabs: the deals pages the site's menu links to, always with the page read. Pass a tab id back as tab to read that page. An unknown tab is refused. The deals pages change with the offers of the shop.
+List the deals of Barnes & Noble (barnesandnoble.com, US): the products of one deals page, as its sections show them. Without tab, it reads Coupons & Deals (pages/coupons-deals), the shop's main deals page, with its offers on books, toys and music; books/50off is the 50% off books page and music/music-deals the music deals page. Each deal has its EAN, title, author or artist, format, URL, image, price and price before the discount (null when the card shows none), with the price text as shown, and the heading of its section, which names the offer (for example "30% Off Thousands of CDs"). A product can be in several sections. Also returns tabs: the deals pages the site's menu and footer link to, always with the page read. Pass a tab id back as tab to read that page. An unknown tab is refused. The deals pages change with the offers of the shop.
 
 ### How do I automatically list Barnes & Noble deals on barnesandnoble.com?
 

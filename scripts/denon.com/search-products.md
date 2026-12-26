@@ -1,10 +1,10 @@
 # Search Denon products
 
-Automatically search Denon products on denon.com. Search the products of the Denon US store (denon.com/en-us) by free-text query, 18 at a time, with the store's own filters (product type, channels, power, streaming, price range and the others its search page shows) and its sort orders. Each item has its product id, name, tagline, URL, image, price, the MSRP it is reduced from when it is on sale, and its badge ("Sale", "New", "Refurbished"). Returns the filters and sorts the search offers, with their values, to pass back. Pass next_cursor back as cursor for the next products; it is null on the last page. A query with no match returns no items.
+Automatically search Denon products on denon.com. Search the products of Denon (denon.com) by free-text query, 18 at a time, with the store's own filters (product type, channels, power, streaming, price range and the others its search page shows) and its sort orders. country picks the store, as Denon's country picker does: US by default; CA, GB, DE, AT, FR, NL and BE also sell online, each with its own products, prices and currency, and other countries list products with no price. Each item has its product id, name, tagline, URL, images, price and currency, the MSRP it is reduced from when the page shows one, its badge ("Sale", "New", "Refurbished", "Archived"), its condition when it is refurbished, and ships_to, the country the page names. Denon's search shows no stock, rating or delivery on a product, so these are null: Get Denon product gives them. Returns the filters and sorts the search offers, with their values, to pass back. Pass next_cursor back as cursor for the next products; it is null on the last page. For some words, Denon opens a category page: its products are returned. A query with no match returns no items.
 
 - Site: denon.com
 - Address: `reduck/denon.com/search-products`
-- Updated: 2026-12-08 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,11 +20,12 @@ npx @reduck-ai/cli@latest run --script reduck/denon.com/search-products
 - `query` (string, required): Free-text search query, for example "receiver" or "AVR-X3800H".
 - `sort` (string, optional): A sort order by its id from sorts: Featured (default), top-sellers, price-low-to-high, price-high-to-low, product-name-ascending, product-name-descending.
 - `cursor` (integer, optional): next_cursor of the previous call, for the next 18 products; 0 for the first.
-- `refinements` (array, optional): Filters of the search page, each as group:value, with the group id and a value from filters of an earlier call, for example "product-type:AV Receivers" or "price:$500 - $999.99". Values of one group are alternatives; different groups all apply. Case is ignored.
+- `country` (string, optional): The country to deliver to, as a two-letter code, as Denon's country picker sets it. Default US. Denon sells online in US, CA, GB, DE, AT, FR, NL and BE, each with its own products, prices and currency. AU, CN, HK and JP have a site that shows no price, and any other country gets Denon's Global site, which shows no price either.
+- `refinements` (array, optional): Filters of the search page, each as group:value, with the group id and a value from filters of an earlier call in the same country, for example "product-type:AV Receivers" or "price:$500 - $999.99". Values of one group are alternatives; different groups all apply. Case is ignored.
 
 ## Output
 
-- `url` (string, required): The search page.
+- `url` (string, required): The page Denon shows for the search: its search page, or the category it opens for some words.
 - `items` (array, required)
 - `query` (string, required)
 - `sorts` (array, required)
@@ -38,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/denon.com/search-products
 
 ### What does "Search Denon products" do?
 
-Search the products of the Denon US store (denon.com/en-us) by free-text query, 18 at a time, with the store's own filters (product type, channels, power, streaming, price range and the others its search page shows) and its sort orders. Each item has its product id, name, tagline, URL, image, price, the MSRP it is reduced from when it is on sale, and its badge ("Sale", "New", "Refurbished"). Returns the filters and sorts the search offers, with their values, to pass back. Pass next_cursor back as cursor for the next products; it is null on the last page. A query with no match returns no items.
+Search the products of Denon (denon.com) by free-text query, 18 at a time, with the store's own filters (product type, channels, power, streaming, price range and the others its search page shows) and its sort orders. country picks the store, as Denon's country picker does: US by default; CA, GB, DE, AT, FR, NL and BE also sell online, each with its own products, prices and currency, and other countries list products with no price. Each item has its product id, name, tagline, URL, images, price and currency, the MSRP it is reduced from when the page shows one, its badge ("Sale", "New", "Refurbished", "Archived"), its condition when it is refurbished, and ships_to, the country the page names. Denon's search shows no stock, rating or delivery on a product, so these are null: Get Denon product gives them. Returns the filters and sorts the search offers, with their values, to pass back. Pass next_cursor back as cursor for the next products; it is null on the last page. For some words, Denon opens a category page: its products are returned. A query with no match returns no items.
 
 ### How do I automatically search Denon products on denon.com?
 
@@ -50,7 +51,7 @@ You do not need one. "Search Denon products" drives the real denon.com pages in 
 
 ### What information do I need to provide?
 
-Required: query. Optional: sort, cursor, refinements.
+Required: query. Optional: sort, cursor, country, refinements.
 
 ### What does it return?
 

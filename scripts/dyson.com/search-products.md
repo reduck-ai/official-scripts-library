@@ -4,7 +4,7 @@ Automatically search Dyson products (US) on dyson.com. Search the Dyson US store
 
 - Site: dyson.com
 - Address: `reduck/dyson.com/search-products`
-- Updated: 2026-12-05 (v3)
+- Updated: 2026-12-25 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -45,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/dyson.com/search-products
 
 ### What does "Search Dyson products (US)" do?
 
-Search the Dyson US store (dyson.com) with keywords, 24 results a page, in any of the store's orders and with its filters (type, category, color, compatibility...). Returns the total, the page count, whether a next page exists, the orders and filters the search offers for this query (each filter value with the refinement to pass back) and, for each result, its product code, name, link, image, type (machine, accessory, spare part), category, price, price before discount, saving and currency, badge, stock status, rating, review count and rating breakdown, highlights, description and warranty. A query Dyson sends to a page of its own also gives that page as redirect_url. A query with no match and a page after the last one return an empty list.
+Search the Dyson US store (dyson.com) with keywords, 24 results a page, in any of the store's orders and with its filters (type, category, color, compatibility...). Returns the total, the page count, whether a next page exists, the orders and filters the search offers for this query (each filter value with the refinement to pass back) and, for each result, its product code, name, link, image, type (machine, accessory, spare part), category, price, price before discount, saving and currency, badge, stock line, condition (refurbished), rating, review count and rating breakdown, highlights, description and warranty. The store's search also gives products it no longer sells: they have no link and no stock line. A query Dyson sends to a page of its own also gives that page as redirect_url. A query with no match and a page after the last one return an empty list.
 
 ### How do I automatically search Dyson products (US) on dyson.com?
 

@@ -4,7 +4,7 @@ Automatically get Altitude Sports product on altitude-sports.com. Read one produ
 
 - Site: altitude-sports.com
 - Address: `reduck/altitude-sports.com/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-25 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,6 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/altitude-sports.com/get-product
 - `reviews` (array, optional)
 - `delivery` (string | null, optional)
 - `in_stock` (boolean, optional)
+- `ships_to` (string | null, optional): Null: the store ships within Canada only and its delivery line names no place.
 - `condition` (string | null, optional): Null: the store sells new items and states no condition.
 - `list_price` (number | null, optional)
 - `breadcrumbs` (array, optional)
@@ -65,7 +66,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, badge, brand, price, sizes, colour, images, rating, colours, reviews, currency, delivery, in_stock, condition, list_price, breadcrumbs, description, availability, review_count, discount_label, shipping_price.
+It returns id, url, name, badge, brand, price, sizes, colour, images, rating, colours, reviews, currency, delivery, in_stock, ships_to, condition, list_price, breadcrumbs, description, availability, review_count, discount_label, shipping_price.
 
 ### Do I need to be logged in to altitude-sports.com?
 

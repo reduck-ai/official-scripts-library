@@ -4,7 +4,7 @@ Automatically search B&H products on bhphotovideo.com. Get the B&H Photo Video p
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/search-products`
-- Updated: 2026-12-20 (v13)
+- Updated: 2026-12-25 (v15)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/bhphotovideo.com/search-products
 
 - `query` (string, required): Search keywords, for example "sd card".
 - `page` (integer, optional): Results page number, starting at 1.
+- `zipCode` (string, optional): A US ZIP code to deliver to, for a browser in the US: B&H's results show no delivery place to a visitor from another country, and ships_to is then null. They do not take Puerto Rico's ZIP codes either, and keep the place that ships_to names; get-product takes them. Without it, B&H picks a place from the browser's address.
 
 ## Output
 
@@ -38,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/bhphotovideo.com/search-products
 
 ### What does "Search B&H products" do?
 
-Search B&H Photo Video for products with a keyword, one results page at a time. Returns the total number of results, the page count and, for each product, its B&H item id, name, link, price, price before discount, star rating, review count, image, stock status, delivery line and delivery price, returns line, and B&H and maker part numbers.
+Search B&H Photo Video for products with a keyword, one results page at a time. Returns the total number of results, the page count and, for each product, its B&H item id, name, link, price, price before discount, star rating, review count, image, stock status, delivery line and delivery price, returns line, and B&H and maker part numbers. zipCode sets a US delivery place, and ships_to is the place the results page names. For a delivery to Puerto Rico or outside the US, use get-product on an item.
 
 ### How do I automatically search B&H products on bhphotovideo.com?
 
@@ -50,7 +51,7 @@ You do not need one. "Search B&H products" drives the real bhphotovideo.com page
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

@@ -1,10 +1,10 @@
 # Get CompraGamer product
 
-Automatically get CompraGamer product on compragamer.com. Read one CompraGamer (Argentina) product from its URL or its id: name, brand, category path, SKU, its best price in Argentine pesos (paid by bank deposit or transfer) with the struck-through price when the page shows a discount, the price with other payment methods, the price without national taxes, the stock line, the warranty, all its pictures and its specifications by section. CompraGamer shows no ratings or reviews, and gives a delivery date only once a postal code is entered, so delivery is null. A product that CompraGamer no longer sells fails with an error.
+Automatically get CompraGamer product on compragamer.com. Read one CompraGamer (Argentina) product from its URL or its id: name, brand, category path, SKU, its best price in Argentine pesos (paid by bank deposit or transfer) with the struck-through price when the page shows a discount, the price with other payment methods, the price without national taxes, the stock line, if it can be added to the cart, the warranty, all its pictures and its specifications by section. zipCode sets the delivery place, by an Argentine postal code of 4 digits: delivery is then the page's delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. CompraGamer shows no ratings, reviews or delivery price. A product that CompraGamer no longer sells, or a postal code it does not know, fails with an error.
 
 - Site: compragamer.com
 - Address: `reduck/compragamer.com/get-product`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/compragamer.com/get-product
 
 - `id` (integer, optional): CompraGamer's product id (the id of search-products), e.g. 7738. Give url or id.
 - `url` (string, optional): The product page, e.g. https://compragamer.com/producto/Mouse_Logitech_G305_Wireless_2_4Ghz_Lightspeed_Hero_Black_99g_250Hs_7738 (the url of search-products).
+- `zipCode` (string, optional): Delivery postal code in Argentina, in 4 digits, e.g. "5000" (Córdoba) or "1414" (CABA). Omit it and CompraGamer names no delivery place and gives no delivery date.
 
 ## Output
 
@@ -29,17 +30,19 @@ npx @reduck-ai/cli@latest run --script reduck/compragamer.com/get-product
 - `images` (array, required)
 - `rating` (number | null, required): Null: CompraGamer shows no ratings.
 - `currency` (string | null, required)
-- `delivery` (string | null, required): Null: the page shows delivery only for a postal code.
-- `condition` (string | null, required)
-- `availability` (string | null, required): The stock line of the page, e.g. "Stock disponible".
+- `delivery` (string | null, required): The delivery line of the page for the place of ships_to, e.g. "Llega entre el 30 de dic. y el 4 de ene.". Null when the page only asks for a postal code.
+- `ships_to` (string | null, required): The delivery place as CompraGamer's header names it, e.g. "5000 - Cordoba". Null without zipCode: the site then names none.
+- `condition` (string | null, required): A string or null. Always null today: the page shows no condition line.
+- `availability` (string | null, required): The stock line of the page, e.g. "Stock disponible". Null when the page shows none: can_add_to_cart then says if the product can be bought.
 - `review_count` (integer | null, required): Null: CompraGamer shows no reviews.
-- `shipping_price` (number | null, required): Null: the page shows delivery only for a postal code.
+- `shipping_price` (number | null, required): Null: the page shows a delivery date, never a delivery price.
 - `sku` (string | null, optional)
 - `brand` (string | null, optional)
 - `warranty` (string | null, optional): The warranty line, e.g. "Garantía - 12 meses".
 - `categories` (array, optional): The category path of the page, e.g. ["Periféricos", "Mouses"].
 - `list_price` (number | null, optional): The struck-through price above the best price, when the page shows one.
 - `specifications` (array, optional)
+- `can_add_to_cart` (boolean | null, optional): False when the page's cart button is disabled: CompraGamer cannot sell the product now.
 - `other_payment_price` (number | null, optional): Otros medios de pago: the price paid by card or in instalments.
 - `price_without_taxes` (number | null, optional): Precio s/imp. nac.: the best price without national taxes.
 
@@ -47,7 +50,7 @@ npx @reduck-ai/cli@latest run --script reduck/compragamer.com/get-product
 
 ### What does "Get CompraGamer product" do?
 
-Read one CompraGamer (Argentina) product from its URL or its id: name, brand, category path, SKU, its best price in Argentine pesos (paid by bank deposit or transfer) with the struck-through price when the page shows a discount, the price with other payment methods, the price without national taxes, the stock line, the warranty, all its pictures and its specifications by section. CompraGamer shows no ratings or reviews, and gives a delivery date only once a postal code is entered, so delivery is null. A product that CompraGamer no longer sells fails with an error.
+Read one CompraGamer (Argentina) product from its URL or its id: name, brand, category path, SKU, its best price in Argentine pesos (paid by bank deposit or transfer) with the struck-through price when the page shows a discount, the price with other payment methods, the price without national taxes, the stock line, if it can be added to the cart, the warranty, all its pictures and its specifications by section. zipCode sets the delivery place, by an Argentine postal code of 4 digits: delivery is then the page's delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. CompraGamer shows no ratings, reviews or delivery price. A product that CompraGamer no longer sells, or a postal code it does not know, fails with an error.
 
 ### How do I automatically get CompraGamer product on compragamer.com?
 
@@ -59,11 +62,11 @@ You do not need one. "Get CompraGamer product" drives the real compragamer.com p
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, sku, url, name, brand, price, images, rating, currency, delivery, warranty, condition, categories, list_price, availability, review_count, shipping_price, specifications, other_payment_price, price_without_taxes.
+It returns id, sku, url, name, brand, price, images, rating, currency, delivery, ships_to, warranty, condition, categories, list_price, availability, review_count, shipping_price, specifications, can_add_to_cart, other_payment_price, price_without_taxes.
 
 ### Do I need to be logged in to compragamer.com?
 

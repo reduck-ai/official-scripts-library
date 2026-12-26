@@ -1,10 +1,10 @@
 # Get Canada Computers product
 
-Automatically get Canada Computers product on canadacomputers.com. Read one product of canadacomputers.com from its URL or its product id (from Search Canada Computers products): name, brand, part number, item code, UPC, price in CAD, the saving the page states, the open-box offer beside it, pictures, the delivery line and the store pickup line (for the store the site picks from the browser's location), free shipping, rating, review count and the first page of reviews (5 a page). An unknown product fails with cause not_found.
+Automatically get Canada Computers product on canadacomputers.com. Read one product of canadacomputers.com from its URL or its product id (from Search Canada Computers products), optionally for a Canadian postal code to deliver to (the store delivers in Canada only): name, brand, part number, item code, UPC, price in CAD, the saving the page states, the open-box offer beside it, pictures, the delivery line (with its earliest date and postal code when one is given), the store pickup line (for the store the site picks from the browser's location), free shipping, rating, review count and the first page of reviews (5 a page). An unknown product fails with cause not_found; a postal code the store does not know, with cause unknown_place.
 
 - Site: canadacomputers.com
 - Address: `reduck/canadacomputers.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/get-product
 
 - `id` (string, optional): The product id, as search results give it. Give url or id.
 - `url` (string, optional): The product page URL, as search results give it.
+- `zipCode` (string, optional): A Canadian postal code to deliver to (A1A 1A1), set as the site's place picker does. The store delivers in Canada only.
 
 ## Output
 
@@ -30,7 +31,8 @@ npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/get-product
 - `rating` (number | null, required): Average stars out of 5, null when nobody rated it.
 - `reviews` (array, required)
 - `currency` (string, required)
-- `delivery` (string | null, required)
+- `delivery` (string | null, required): The delivery box's dated line with its postal code when the page shows one ("Delivered as early as Mon, Dec 28 to H2X 1Y4"), else Free Shipping when the page shows it, else null.
+- `ships_to` (string | null, required): The postal code the delivery box names. Null when it names none, as without zipCode.
 - `condition` (string | null, required)
 - `availability` (string | null, required): The delivery line when the item ships, else the pickup line when it can be picked up, else the delivery line.
 - `review_count` (integer | null, required)
@@ -50,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/get-product
 
 ### What does "Get Canada Computers product" do?
 
-Read one product of canadacomputers.com from its URL or its product id (from Search Canada Computers products): name, brand, part number, item code, UPC, price in CAD, the saving the page states, the open-box offer beside it, pictures, the delivery line and the store pickup line (for the store the site picks from the browser's location), free shipping, rating, review count and the first page of reviews (5 a page). An unknown product fails with cause not_found.
+Read one product of canadacomputers.com from its URL or its product id (from Search Canada Computers products), optionally for a Canadian postal code to deliver to (the store delivers in Canada only): name, brand, part number, item code, UPC, price in CAD, the saving the page states, the open-box offer beside it, pictures, the delivery line (with its earliest date and postal code when one is given), the store pickup line (for the store the site picks from the browser's location), free shipping, rating, review count and the first page of reviews (5 a page). An unknown product fails with cause not_found; a postal code the store does not know, with cause unknown_place.
 
 ### How do I automatically get Canada Computers product on canadacomputers.com?
 
@@ -62,11 +64,11 @@ You do not need one. "Get Canada Computers product" drives the real canadacomput
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, upc, url, name, brand, price, images, rating, reviews, category, currency, delivery, open_box, condition, item_code, price_text, part_number, availability, review_count, savings_text, shipping_price, pickup_availability, delivery_availability.
+It returns id, upc, url, name, brand, price, images, rating, reviews, category, currency, delivery, open_box, ships_to, condition, item_code, price_text, part_number, availability, review_count, savings_text, shipping_price, pickup_availability, delivery_availability.
 
 ### Do I need to be logged in to canadacomputers.com?
 

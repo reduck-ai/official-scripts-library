@@ -4,7 +4,7 @@ Automatically search Back Market Germany products on backmarket.de. Searches the
 
 - Site: backmarket.de
 - Address: `reduck/backmarket.de/search-products`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-25 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

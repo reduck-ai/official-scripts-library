@@ -1,10 +1,10 @@
 # Get Belsimpel product
 
-Automatically get Belsimpel product on belsimpel.nl. Read one product of Belsimpel.nl (Dutch phone and accessories shop) from its URL or its id (the path Search Belsimpel products returns, for example apple-iphone-16/128gb-zwart). Returns its name, price in euros (the device alone, without a subscription), pictures, online stock line and delivery line as the page writes them (for example "Op voorraad: Voor 23:59 uur besteld, morgen in huis"), shipping price (0 when the page says delivery is free), rating on Belsimpel's scale of 10 with the review count, brand, SKU and EAN, and the outlet offer the page links to when it shows one. Fails with cause "not_found" when the page does not exist.
+Automatically get Belsimpel product on belsimpel.nl. Read one product of Belsimpel.nl (Dutch phone and accessories shop) from its URL or its id (the path Search Belsimpel products returns, for example apple-iphone-16/128gb-zwart). Returns its name, price in euros (the device alone, without a subscription), advice price, pictures, online stock line and delivery line as the page writes them (for example "Op voorraad: Voor 23:59 uur besteld, morgen in huis"), shipping price (0 when the page says delivery is free), rating on Belsimpel's scale of 10 with the review count, brand, SKU and EAN when the page gives them, and the outlet offer when it shows one. Pass country to get the price, the delivery line and the shipping price for one of the 30 European countries Belsimpel delivers to; ships_to names the country the page is for, the Netherlands by default. A sold-out product has no delivery line, and can have no price. Fails with cause "not_found" when the page does not exist, and "country_not_served" for a country Belsimpel does not deliver to.
 
 - Site: belsimpel.nl
 - Address: `reduck/belsimpel.nl/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/belsimpel.nl/get-product
 ## Input
 
 - `url` (string, required): The product's URL on www.belsimpel.nl, or its id from Search Belsimpel products (for example apple-iphone-16/128gb-zwart).
+- `country` (string, optional): The country to deliver to, as a two-letter code (for example NL, BE, DE, FR, GB). The price follows its VAT, the delivery line and price are for it. Belsimpel delivers to 30 European countries; another one is refused. The Netherlands when omitted.
 
 ## Output
 
@@ -28,11 +29,12 @@ npx @reduck-ai/cli@latest run --script reduck/belsimpel.nl/get-product
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
-- `delivery` (string | null, required)
+- `delivery` (string | null, required): The delivery line as the page writes it, followed by the delivery cost it gives for the country when it gives one, for example "Voor 23:59 uur besteld, maandag in huis - Verzending naar Duitsland kost € 1,95". Null when the product cannot be delivered now.
+- `ships_to` (string | null, required): The delivery country the page names, in its words, for example "Nederland" or "Duitsland".
 - `condition` (string | null, required): Null: the page states no condition apart from the name (for example "Refurbished" in it).
-- `availability` (string | null, required): The online stock line as the page writes it, for example "Op voorraad: Voor 23:59 uur besteld, morgen in huis".
+- `availability` (string | null, required): The online stock line as the page writes it, for example "Op voorraad: Voor 23:59 uur besteld, morgen in huis" or "Tijdelijk uitverkocht".
 - `review_count` (integer | null, required)
-- `shipping_price` (number | null, required)
+- `shipping_price` (number | null, required): What delivery to that country adds to the price, 0 when the page says it is free. Null when the page gives none.
 - `sku` (string | null, optional)
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
@@ -47,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/belsimpel.nl/get-product
 
 ### What does "Get Belsimpel product" do?
 
-Read one product of Belsimpel.nl (Dutch phone and accessories shop) from its URL or its id (the path Search Belsimpel products returns, for example apple-iphone-16/128gb-zwart). Returns its name, price in euros (the device alone, without a subscription), pictures, online stock line and delivery line as the page writes them (for example "Op voorraad: Voor 23:59 uur besteld, morgen in huis"), shipping price (0 when the page says delivery is free), rating on Belsimpel's scale of 10 with the review count, brand, SKU and EAN, and the outlet offer the page links to when it shows one. Fails with cause "not_found" when the page does not exist.
+Read one product of Belsimpel.nl (Dutch phone and accessories shop) from its URL or its id (the path Search Belsimpel products returns, for example apple-iphone-16/128gb-zwart). Returns its name, price in euros (the device alone, without a subscription), advice price, pictures, online stock line and delivery line as the page writes them (for example "Op voorraad: Voor 23:59 uur besteld, morgen in huis"), shipping price (0 when the page says delivery is free), rating on Belsimpel's scale of 10 with the review count, brand, SKU and EAN when the page gives them, and the outlet offer when it shows one. Pass country to get the price, the delivery line and the shipping price for one of the 30 European countries Belsimpel delivers to; ships_to names the country the page is for, the Netherlands by default. A sold-out product has no delivery line, and can have no price. Fails with cause "not_found" when the page does not exist, and "country_not_served" for a country Belsimpel does not deliver to.
 
 ### How do I automatically get Belsimpel product on belsimpel.nl?
 
@@ -59,11 +61,11 @@ You do not need one. "Get Belsimpel product" drives the real belsimpel.nl pages 
 
 ### What information do I need to provide?
 
-Required: url.
+Required: url. Optional: country.
 
 ### What does it return?
 
-It returns id, sku, url, gtin, name, brand, price, images, rating, currency, delivery, condition, list_price, price_text, rating_max, availability, outlet_offer, review_count, shipping_price, list_price_label, store_availability.
+It returns id, sku, url, gtin, name, brand, price, images, rating, currency, delivery, ships_to, condition, list_price, price_text, rating_max, availability, outlet_offer, review_count, shipping_price, list_price_label, store_availability.
 
 ### Do I need to be logged in to belsimpel.nl?
 

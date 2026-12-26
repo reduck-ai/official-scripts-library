@@ -4,7 +4,7 @@ Automatically search Geizhals products on geizhals.de. Search the Geizhals.de pr
 
 - Site: geizhals.de
 - Address: `reduck/geizhals.de/search-products`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-24 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/geizhals.de/search-products
 
 ## Output
 
-- `url` (string, required): The result page on Geizhals.
+- `url` (string, required): The page the search opened on Geizhals.
 - `page` (integer, required)
 - `items` (array, required)
 - `query` (string, required)
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/geizhals.de/search-products
 
 ### What does "Search Geizhals products" do?
 
-Search the Geizhals.de price comparison by free text, with the site's filters: category, manufacturers, price range and sort order (relevance, lowest price first, highest price first). Returns one page of 30 results, with the offers of merchants in Germany and Austria (the site's default for geizhals.de). For each result: whether it is one product or a group of variants, the product id (the input of Get Geizhals price history; null for a group of variants), name, link, image, lowest price in euros, the price 30 days ago and the change in percent when the site shows them, whether the site marks the price as the lowest so far, availability, number of offers, user rating and review count, and the main specifications. The answer also gives the last page number and the categories and manufacturers the site offers as filters, with their ids. A search with no match, or a page past the last one, returns an empty list.
+Search the Geizhals.de price comparison by free text or EAN, with the site's filters: category, manufacturers, price range and sort order (relevance, lowest price first, highest price first). Geizhals sells nothing itself: each result is a product that shops in Germany and Austria sell, and Get Geizhals.de offers gives those shops. Returns one page of 30 results. For each result: whether it is one product or a group of variants, the product id (the input of Get Geizhals.de offers; null for a group of variants), name, link, image, lowest price in euros, the price 30 days ago and the change in percent when the site shows them, whether the site marks the price as the lowest so far, availability, number of offers, user rating and review count, and the main specifications. A result shows no condition, shipping or delivery place: those fields are null. The answer also gives the last page number and the categories and manufacturers the site offers as filters, with their ids. A search with no match, or a page past the last one, returns an empty list.
 
 ### How do I automatically search Geizhals products on geizhals.de?
 

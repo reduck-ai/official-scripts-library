@@ -1,10 +1,10 @@
 # Search Canada Computers products
 
-Automatically search Canada Computers products on canadacomputers.com. Search canadacomputers.com by free-text query, with the store's sort orders and its filters (brand, current offers such as On Sale or Open Box, availability by store, customer reviews and product attributes), whose ids and values each result returns in filters. Returns one page of 12 results: total_results, has_next_page, currency (CAD) and items, each with its id, item code, url, name, price, list price when the card shows a discount, the extra saving members get, rating, review count, picture, online and in-store availability, and free shipping. An empty items list means the store found nothing for the query.
+Automatically search Canada Computers products on canadacomputers.com. Search canadacomputers.com by free-text query, with the store's sort orders and its filters (brand, current offers such as On Sale or Open Box, availability by store, customer reviews and product attributes), whose ids and values each result returns in filters, and optionally a Canadian postal code to deliver to (the store delivers in Canada only). Returns one page of 12 results: total_results, has_next_page, currency (CAD) and items, each with its id, item code, url, name, price, list price when the card shows a discount, the extra saving members get, rating, review count, picture, online and in-store availability, free shipping, and the postal code delivered to. An empty items list means the store found nothing for the query; a postal code the store does not know fails with cause unknown_place.
 
 - Site: canadacomputers.com
 - Address: `reduck/canadacomputers.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,6 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/search-product
 - `page` (integer, optional): Result page, 12 results a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: product.position.asc (Best Match, the default), product.sales.desc (Best Selling), product.grade.desc (Best Rating), product.price.asc (Lowest Price), product.price.desc (Highest Price), product.reviews.desc (Most Reviews).
 - `filters` (array, optional): Filters as facet:value, one value per facet, from filters of an earlier search, e.g. "brand_uFilter:ASUS" or "currentOffers_uFilter:On Sale".
+- `zipCode` (string, optional): A Canadian postal code to deliver to (A1A 1A1), set as the site's place picker does. The store delivers in Canada only.
 
 ## Output
 
@@ -38,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadacomputers.com/search-product
 
 ### What does "Search Canada Computers products" do?
 
-Search canadacomputers.com by free-text query, with the store's sort orders and its filters (brand, current offers such as On Sale or Open Box, availability by store, customer reviews and product attributes), whose ids and values each result returns in filters. Returns one page of 12 results: total_results, has_next_page, currency (CAD) and items, each with its id, item code, url, name, price, list price when the card shows a discount, the extra saving members get, rating, review count, picture, online and in-store availability, and free shipping. An empty items list means the store found nothing for the query.
+Search canadacomputers.com by free-text query, with the store's sort orders and its filters (brand, current offers such as On Sale or Open Box, availability by store, customer reviews and product attributes), whose ids and values each result returns in filters, and optionally a Canadian postal code to deliver to (the store delivers in Canada only). Returns one page of 12 results: total_results, has_next_page, currency (CAD) and items, each with its id, item code, url, name, price, list price when the card shows a discount, the extra saving members get, rating, review count, picture, online and in-store availability, free shipping, and the postal code delivered to. An empty items list means the store found nothing for the query; a postal code the store does not know fails with cause unknown_place.
 
 ### How do I automatically search Canada Computers products on canadacomputers.com?
 
@@ -50,7 +51,7 @@ You do not need one. "Search Canada Computers products" drives the real canadaco
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters.
+Required: query. Optional: page, sort, filters, zipCode.
 
 ### What does it return?
 

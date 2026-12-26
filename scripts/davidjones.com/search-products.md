@@ -1,10 +1,10 @@
 # Search David Jones products
 
-Automatically search David Jones products on davidjones.com. Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), the card's badge (for example "Bestseller"), pictures and average rating. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item.
+Automatically search David Jones products on davidjones.com. Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), the card's badge (for example "Bestseller"), pictures and average rating. zipCode, an Australian postcode, is looked up in the site's delivery picker, and ships_to names the place it gives ("Melbourne VIC 3000, Australia"); results and prices are the same for every place, and a postcode the site does not know is refused. The cards show no stock or delivery line: Get David Jones product gives them. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item.
 
 - Site: davidjones.com
 - Address: `reduck/davidjones.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/search-products
 - `query` (string, required): Free-text search, as typed in the site's search box.
 - `page` (integer, optional): Result page, 24 products a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: FAVOURITES (Our Favourites, the default), POPULAR (Most Popular), NEW (New In), LOW_TO_HIGH and HIGH_TO_LOW (price), A_Z, Z_A.
+- `zipCode` (string, optional): An Australian postcode (3000) to deliver to, as the site's delivery picker takes it. It changes no result and no price here: Get David Jones product gives the delivery options for it.
 
 ## Output
 
@@ -31,12 +32,13 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/search-products
 - `has_next_page` (boolean, required)
 - `total_results` (integer, required)
 - `sort` (string | null, optional)
+- `ships_to` (string | null, optional): The place the site's delivery picker names for zipCode, for example "Melbourne VIC 3000, Australia". Null without zipCode.
 
 ## FAQ
 
 ### What does "Search David Jones products" do?
 
-Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), the card's badge (for example "Bestseller"), pictures and average rating. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item.
+Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), the card's badge (for example "Bestseller"), pictures and average rating. zipCode, an Australian postcode, is looked up in the site's delivery picker, and ships_to names the place it gives ("Melbourne VIC 3000, Australia"); results and prices are the same for every place, and a postcode the site does not know is refused. The cards show no stock or delivery line: Get David Jones product gives them. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item.
 
 ### How do I automatically search David Jones products on davidjones.com?
 
@@ -48,11 +50,11 @@ You do not need one. "Search David Jones products" drives the real davidjones.co
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort.
+Required: query. Optional: page, sort, zipCode.
 
 ### What does it return?
 
-It returns url, page, sort, items, query, currency, has_next_page, total_results.
+It returns url, page, sort, items, query, currency, ships_to, has_next_page, total_results.
 
 ### Do I need to be logged in to davidjones.com?
 

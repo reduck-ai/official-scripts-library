@@ -1,10 +1,10 @@
 # Search Euronics Germany products
 
-Automatically search Euronics Germany products on euronics.de. Search EURONICS Germany (euronics.de) by free-text query, with the site's sort orders (best results, lowest price, highest price) and a price range in euros. Returns one page of up to 24 products: article number (the id Get Euronics Germany product takes), link, name, brand, barcode number, price and the struck-through price with its label (UVP) and saving, rating as the stars of the card, picture and shipping cost, plus the total count, page count and has_next_page. Euronics sends some queries (a category word) to a category page: redirect_url then gives it, and the results are the products it lists. A query with no match returns an empty list. Texts are in German.
+Automatically search Euronics Germany products on euronics.de. Search EURONICS Germany (euronics.de) by free-text query, with the site's sort orders (best results, lowest price, highest price), a price range in euros and the German postcode to shop for: prices, offers and shipping costs change with the place, which ships_to names. Returns one page of up to 24 products: article number (the id Get Euronics Germany product takes), link, name, brand, barcode number, price and the struck-through price with its label (UVP) and saving, rating as the stars of the card, picture and shipping cost, plus the total count, page count and has_next_page. Euronics sends some queries (a category word) to a category page: redirect_url then gives it, and the results are the products it lists. A query with no match returns an empty list. A postcode the shop does not know fails with an error that says so. Texts are in German.
 
 - Site: euronics.de
 - Address: `reduck/euronics.de/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/euronics.de/search-products
 - `query` (string, required): Search terms, for example iphone 17 or waschmaschine.
 - `page` (integer, optional): Results page, from 1.
 - `sort` (string, optional): relevance (Beste Ergebnisse), price_asc (Niedrigster Preis) or price_desc (Höchster Preis).
+- `zipCode` (string, optional): German postcode the prices and shipping costs are for, for example 80331. Without it, the site picks a place from the visitor's address: ships_to says which.
 - `max_price` (number, optional): Highest price in euros.
 - `min_price` (number, optional): Lowest price in euros.
 
@@ -39,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/euronics.de/search-products
 
 ### What does "Search Euronics Germany products" do?
 
-Search EURONICS Germany (euronics.de) by free-text query, with the site's sort orders (best results, lowest price, highest price) and a price range in euros. Returns one page of up to 24 products: article number (the id Get Euronics Germany product takes), link, name, brand, barcode number, price and the struck-through price with its label (UVP) and saving, rating as the stars of the card, picture and shipping cost, plus the total count, page count and has_next_page. Euronics sends some queries (a category word) to a category page: redirect_url then gives it, and the results are the products it lists. A query with no match returns an empty list. Texts are in German.
+Search EURONICS Germany (euronics.de) by free-text query, with the site's sort orders (best results, lowest price, highest price), a price range in euros and the German postcode to shop for: prices, offers and shipping costs change with the place, which ships_to names. Returns one page of up to 24 products: article number (the id Get Euronics Germany product takes), link, name, brand, barcode number, price and the struck-through price with its label (UVP) and saving, rating as the stars of the card, picture and shipping cost, plus the total count, page count and has_next_page. Euronics sends some queries (a category word) to a category page: redirect_url then gives it, and the results are the products it lists. A query with no match returns an empty list. A postcode the shop does not know fails with an error that says so. Texts are in German.
 
 ### How do I automatically search Euronics Germany products on euronics.de?
 
@@ -51,7 +52,7 @@ You do not need one. "Search Euronics Germany products" drives the real euronics
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, max_price, min_price.
+Required: query. Optional: page, sort, zipCode, max_price, min_price.
 
 ### What does it return?
 

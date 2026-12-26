@@ -4,7 +4,7 @@ Automatically get B&H product on bhphotovideo.com. Get one B&H Photo Video produ
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/get-product`
-- Updated: 2026-12-18 (v8)
+- Updated: 2026-12-25 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -22,6 +22,8 @@ npx @reduck-ai/cli@latest run --script reduck/bhphotovideo.com/get-product
 ## Input
 
 - `product` (string, required): B&H item id (for example 1948568, with or without its suffix) or a product page link.
+- `country` (string, optional): A country code (NL) for delivery outside the US, from the countries B&H's shipping calculator lists. zipCode is then not used. For Puerto Rico, give its zipCode.
+- `zipCode` (string, optional): A US ZIP code to deliver to, Puerto Rico's included (00901). Without it, B&H picks a place from the browser's address.
 
 ## Output
 
@@ -35,7 +37,8 @@ npx @reduck-ai/cli@latest run --script reduck/bhphotovideo.com/get-product
 - `rating` (number | null, optional)
 - `seller` (string, optional)
 - `currency` (string | null, optional): The currency of price, as a code: USD. Null when price is null.
-- `delivery` (string | null, optional): The delivery line of the page, as B&H writes it, with its date, place and condition. Null when it shows none.
+- `delivery` (string | null, optional): The delivery line of the page, as B&H writes it, with its date, place and condition. For another country, or a ZIP code only the shipping calculator takes, its first option with its time and cost (DHL Global Mail 8-10 Business Days $16.00). Null when it shows none.
+- `ships_to` (string | null, optional): The place B&H names for the delivery, in its words, for example State College, PA, GERMANY or zip code 00901. Null when the page names none, as for a visitor outside the US who gives no place.
 - `variants` (array, optional)
 - `available` (boolean | null, optional)
 - `bh_number` (string | null, optional)
@@ -45,13 +48,13 @@ npx @reduck-ai/cli@latest run --script reduck/bhphotovideo.com/get-product
 - `availability` (string | null, optional): The stock line of the page, for example In Stock or Special Order, else its delivery line. Null when it shows neither.
 - `review_count` (integer | null, optional)
 - `stock_status` (string | null, optional)
-- `shipping_price` (number | null, optional): 0 when B&H delivers the item free with no condition. Null when the page gives no delivery price, or free delivery only from a minimum order.
+- `shipping_price` (number | null, optional): What the delivery of the delivery line adds to price, in US dollars. 0 when B&H delivers the item free with no condition. Null when the page gives no delivery price, or free delivery only from a minimum order.
 
 ## FAQ
 
 ### What does "Get B&H product" do?
 
-Read one B&H Photo Video product page from its B&H item id or link: name, price, availability, condition, delivery, rating, brand, images and the options (capacity, color, kit) with their item ids. The price is null when B&H does not show it on the page.
+Read one B&H Photo Video product page from its B&H item id or link: name, price, availability, condition, delivery, rating, brand, images and the options (capacity, color, kit) with their item ids. The price is null when B&H does not show it on the page. zipCode sets a US delivery place, Puerto Rico included; country sets a delivery outside the US, with its first shipping option and cost. ships_to is the delivery place as B&H names it.
 
 ### How do I automatically get B&H product on bhphotovideo.com?
 
@@ -63,11 +66,11 @@ You do not need one. "Get B&H product" drives the real bhphotovideo.com pages in
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, images, rating, seller, currency, delivery, variants, available, bh_number, condition, list_price, mfr_number, availability, review_count, stock_status, shipping_price.
+It returns id, url, gtin, name, brand, price, images, rating, seller, currency, delivery, ships_to, variants, available, bh_number, condition, list_price, mfr_number, availability, review_count, stock_status, shipping_price.
 
 ### Do I need to be logged in to bhphotovideo.com?
 

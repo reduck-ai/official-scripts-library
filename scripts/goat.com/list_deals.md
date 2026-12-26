@@ -4,7 +4,7 @@ Automatically list GOAT deals on goat.com. Lists the products GOAT (goat.com, US
 
 - Site: goat.com
 - Address: `reduck/goat.com/list_deals`
-- Updated: 2026-12-10 (v2)
+- Updated: 2026-12-25 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

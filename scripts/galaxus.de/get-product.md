@@ -4,7 +4,7 @@ Automatically get Galaxus Germany product on galaxus.de. Fetch one Galaxus Germa
 
 - Site: galaxus.de
 - Address: `reduck/galaxus.de/get-product`
-- Updated: 2026-12-12 (v2)
+- Updated: 2026-12-24 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get escarpe.it product on escarpe.it. Read one product of escarpe.
 
 - Site: escarpe.it
 - Address: `reduck/escarpe.it/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/escarpe.it/get-product
 - `rating` (number | null, required): Average stars out of 5, to one decimal as the page shows it. Null when no one rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
+- `ships_to` (null, required): Null: the page names no delivery place. The shop delivers in Italy.
 - `condition` (null, required): Null: the shop sells new items and states no condition.
 - `availability` (string | null, required): The delivery line of the page; null when the page shows none (a product out of stock).
 - `review_count` (integer | null, required)
@@ -72,7 +73,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, model, price, sizes, badges, images, rating, reviews, category, currency, delivery, material, condition, full_name, promotion, price_text, availability, out_of_stock, review_count, delivery_cost, regular_price, return_policy, shipping_price, regular_discount, lowest_price_30_days, lowest_price_discount.
+It returns id, url, name, brand, color, model, price, sizes, badges, images, rating, reviews, category, currency, delivery, material, ships_to, condition, full_name, promotion, price_text, availability, out_of_stock, review_count, delivery_cost, regular_price, return_policy, shipping_price, regular_discount, lowest_price_30_days, lowest_price_discount.
 
 ### Do I need to be logged in to escarpe.it?
 

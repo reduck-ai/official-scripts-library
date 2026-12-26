@@ -4,7 +4,7 @@ Automatically get Galeries Lafayette product on galerieslafayette.com. Get the d
 
 - Site: galerieslafayette.com
 - Address: `reduck/galerieslafayette.com/get-product`
-- Updated: 2026-12-12 (v10)
+- Updated: 2026-12-25 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -37,6 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/galerieslafayette.com/get-product
 - `seller` (string | null, optional)
 - `currency` (string | null, optional): The currency of price. Null when price is null.
 - `delivery` (string | null, optional): The home delivery line for the offer of price, in French, for example "Livraison à domicile : Offert à partir de 150,00 € ou 4,90 € - entre 1 et 3 jours". Null when the product is out of stock or has no home delivery.
+- `ships_to` (string | null, optional): The place the page's delivery options are for: "France Métropolitaine", the only one the site offers. Null when delivery is null.
 - `condition` (string | null, optional): Null: the site shows no condition.
 - `categories` (array, optional)
 - `list_price` (number | null, optional)
@@ -68,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, images, rating, seller, currency, delivery, variants, condition, categories, list_price, description, marketplace, availability, offers_count, review_count, shipping_price, discount_percent.
+It returns id, url, name, brand, color, price, images, rating, seller, currency, delivery, ships_to, variants, condition, categories, list_price, description, marketplace, availability, offers_count, review_count, shipping_price, discount_percent.
 
 ### Do I need to be logged in to galerieslafayette.com?
 

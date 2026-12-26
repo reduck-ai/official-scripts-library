@@ -4,7 +4,7 @@ Automatically search eKupi.hr products on ekupi.hr. Search eKupi.hr, the Croatia
 
 - Site: ekupi.hr
 - Address: `reduck/ekupi.hr/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

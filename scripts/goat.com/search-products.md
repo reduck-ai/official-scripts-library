@@ -1,10 +1,10 @@
 # Search GOAT products
 
-Automatically search GOAT products on goat.com. Searches GOAT (goat.com, US store) by free text, with the site's sort (popular, newest, oldest, price low to high, high to low) and its filters: brands, colors, genders, conditions (new, new with defects, used), sizes, Sale, Instant and Available Now. Returns one page of 36 results in the site's order. Each result has its name, the page its card links to (the url get-product takes), its slug, its picture, its release date, the price the card shows in USD and the product's retail price. Also returns the total, next_page (null after the last page) and the values each filter offers, with their counts. The price is the lowest ask of a seller over all sizes, so without a size filter it is often the ask for a small women's or kids' size. Give sizes (for example US_sneakers_men_11.5) to get the price in the size the shopper wears. GOAT shows no rating, review, stock line or delivery price on its cards, so these fields are null. GOAT's search matches words loosely, so other models can be in the results. Prices are asks of sellers and change often.
+Automatically search GOAT products on goat.com. Searches GOAT (goat.com) by free text, with the site's sort (popular, newest, oldest, price low to high, high to low) and its filters: brands, colors, genders, conditions (new, new with defects, used), sizes, Sale, Instant and Available Now. Returns one page of 36 results in the site's order. Each result has its name, the page its card links to (the url get-product takes), its slug, its picture, its release date, the price the card shows and the product's retail price. Give country (for example NL) for the prices of the country to ship to; ships_to names the country the prices are for. GOAT takes no postcode. A country it does not ship to gives an error. Also returns the total, next_page (null after the last page) and the values each filter offers, with their counts. The price is the lowest ask of a seller over all sizes, so without a size filter it is often the ask for a small women's or kids' size. Give sizes (for example US_sneakers_men_11.5) to get the price in the size the shopper wears. GOAT shows no rating, review, stock line or delivery price on its cards, so these fields are null. GOAT's search matches words loosely, so other models can be in the results. Prices are asks of sellers and change often.
 
 - Site: goat.com
 - Address: `reduck/goat.com/search-products`
-- Updated: 2026-12-10 (v5)
+- Updated: 2026-12-25 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/goat.com/search-products
 - `conditions` (array, required): new_no_defects, new_with_defects or used. Several are alternatives. The price of each result is then the lowest ask in these conditions.
 - `page` (integer, optional): The page of 36 results: next_page of the previous call.
 - `sizes` (array, optional): The site's Size filter, in its own form: US_sneakers_<men|women|youth|infant>_<US size> for shoes (e.g. "US_sneakers_men_11.5", "US_sneakers_women_8"), US_tops_men_<S|M|L|XL|XXL> for tops. Several are alternatives. The price of each result is then the lowest ask in these sizes. Without it, the price is the lowest ask in any size.
+- `country` (string, optional): The country to ship to, as an ISO 3166-1 alpha-2 code (e.g. "NL"), as set in GOAT's location picker: it changes the prices. Without it, GOAT takes the country the browser is in. A country GOAT does not ship to gives an error.
 
 ## Output
 
@@ -43,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/goat.com/search-products
 
 ### What does "Search GOAT products" do?
 
-Searches GOAT (goat.com, US store) by free text, with the site's sort (popular, newest, oldest, price low to high, high to low) and its filters: brands, colors, genders, conditions (new, new with defects, used), sizes, Sale, Instant and Available Now. Returns one page of 36 results in the site's order. Each result has its name, the page its card links to (the url get-product takes), its slug, its picture, its release date, the price the card shows in USD and the product's retail price. Also returns the total, next_page (null after the last page) and the values each filter offers, with their counts. The price is the lowest ask of a seller over all sizes, so without a size filter it is often the ask for a small women's or kids' size. Give sizes (for example US_sneakers_men_11.5) to get the price in the size the shopper wears. GOAT shows no rating, review, stock line or delivery price on its cards, so these fields are null. GOAT's search matches words loosely, so other models can be in the results. Prices are asks of sellers and change often.
+Searches GOAT (goat.com) by free text, with the site's sort (popular, newest, oldest, price low to high, high to low) and its filters: brands, colors, genders, conditions (new, new with defects, used), sizes, Sale, Instant and Available Now. Returns one page of 36 results in the site's order. Each result has its name, the page its card links to (the url get-product takes), its slug, its picture, its release date, the price the card shows and the product's retail price. Give country (for example NL) for the prices of the country to ship to; ships_to names the country the prices are for. GOAT takes no postcode. A country it does not ship to gives an error. Also returns the total, next_page (null after the last page) and the values each filter offers, with their counts. The price is the lowest ask of a seller over all sizes, so without a size filter it is often the ask for a small women's or kids' size. Give sizes (for example US_sneakers_men_11.5) to get the price in the size the shopper wears. GOAT shows no rating, review, stock line or delivery price on its cards, so these fields are null. GOAT's search matches words loosely, so other models can be in the results. Prices are asks of sellers and change often.
 
 ### How do I automatically search GOAT products on goat.com?
 
@@ -55,7 +56,7 @@ You do not need one. "Search GOAT products" drives the real goat.com pages in a 
 
 ### What information do I need to provide?
 
-Required: query, sort, brands, colors, genders, conditions, sale, instant, in_stock. Optional: page, sizes.
+Required: query, sort, brands, colors, genders, conditions, sale, instant, in_stock. Optional: page, sizes, country.
 
 ### What does it return?
 

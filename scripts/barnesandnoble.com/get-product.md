@@ -4,7 +4,7 @@ Automatically get Barnes & Noble product on barnesandnoble.com. Get one Barnes &
 
 - Site: barnesandnoble.com
 - Address: `reduck/barnesandnoble.com/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-25 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -41,6 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/barnesandnoble.com/get-product
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional): The shipping lines of the buy box, for example Ships in 1-2 days. Free standard shipping on orders over $60.
 - `language` (string | null, optional)
+- `ships_to` (null, optional): Always null: the page names no place for its delivery line, which holds for the whole United States.
 - `available` (boolean | null, optional)
 - `condition` (null, optional): Always null: the page shows no condition (the shop sells new items).
 - `image_url` (string | null, optional)
@@ -74,7 +75,7 @@ Optional: ean, url.
 
 ### What does it return?
 
-It returns ean, url, name, badge, pages, price, title, format, images, rating, edition, formats, imprint, reviews, work_id, currency, delivery, language, available, condition, image_url, publisher, list_price, promotions, description, availability, contributors, review_count, shipping_price, publication_date, rating_distribution.
+It returns ean, url, name, badge, pages, price, title, format, images, rating, edition, formats, imprint, reviews, work_id, currency, delivery, language, ships_to, available, condition, image_url, publisher, list_price, promotions, description, availability, contributors, review_count, shipping_price, publication_date, rating_distribution.
 
 ### Do I need to be logged in to barnesandnoble.com?
 

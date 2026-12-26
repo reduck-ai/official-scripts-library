@@ -4,7 +4,7 @@ Automatically search Altitude Sports products on altitude-sports.com. Search the
 
 - Site: altitude-sports.com
 - Address: `reduck/altitude-sports.com/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-25 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

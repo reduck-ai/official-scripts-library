@@ -1,10 +1,10 @@
 # Search CompraGamer products
 
-Automatically search CompraGamer products on compragamer.com. Search CompraGamer (Argentina) by free text, with the site's sort (featured, higher or lower price). Returns the results in page order, up to limit: each product's id, url, name, brand, price in Argentine pesos (the best price, paid by bank deposit or transfer), the struck-through price and the discount label when the card shows a discount, its sale logo and its picture. When nothing matches, CompraGamer says so and shows other products: the script then returns no items and no_results true. complete is true when the list ended before limit.
+Automatically search CompraGamer products on compragamer.com. Search CompraGamer (Argentina) by free text, with the site's sort (featured, higher or lower price). Returns the results in page order, up to limit: each product's id, url, name, brand, price in Argentine pesos (the best price, paid by bank deposit or transfer), the struck-through price and the discount label when the card shows a discount, its sale logo and its picture. zipCode sets the delivery place, by an Argentine postal code of 4 digits: each product then has its delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. A postal code that CompraGamer does not know fails with an error. When nothing matches, CompraGamer says so and shows other products: the script then returns no items and no_results true. complete is true when the list ended before limit.
 
 - Site: compragamer.com
 - Address: `reduck/compragamer.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/compragamer.com/search-products
 - `query` (string, required): Free-text search query, e.g. "rtx 5060".
 - `sort` (string, optional): Sort order of the site: featured (Destacados), higher_price (Mayor precio), lower_price (Menor precio). Omit for the site's relevance order.
 - `limit` (integer, optional): Maximum number of results. The page shows 20 and loads more as it scrolls.
+- `zipCode` (string, optional): Delivery postal code in Argentina, in 4 digits, e.g. "5000" (Córdoba) or "1414" (CABA). Omit it and CompraGamer names no delivery place and gives no delivery date.
 
 ## Output
 
@@ -34,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/compragamer.com/search-products
 
 ### What does "Search CompraGamer products" do?
 
-Search CompraGamer (Argentina) by free text, with the site's sort (featured, higher or lower price). Returns the results in page order, up to limit: each product's id, url, name, brand, price in Argentine pesos (the best price, paid by bank deposit or transfer), the struck-through price and the discount label when the card shows a discount, its sale logo and its picture. When nothing matches, CompraGamer says so and shows other products: the script then returns no items and no_results true. complete is true when the list ended before limit.
+Search CompraGamer (Argentina) by free text, with the site's sort (featured, higher or lower price). Returns the results in page order, up to limit: each product's id, url, name, brand, price in Argentine pesos (the best price, paid by bank deposit or transfer), the struck-through price and the discount label when the card shows a discount, its sale logo and its picture. zipCode sets the delivery place, by an Argentine postal code of 4 digits: each product then has its delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. A postal code that CompraGamer does not know fails with an error. When nothing matches, CompraGamer says so and shows other products: the script then returns no items and no_results true. complete is true when the list ended before limit.
 
 ### How do I automatically search CompraGamer products on compragamer.com?
 
@@ -46,7 +47,7 @@ You do not need one. "Search CompraGamer products" drives the real compragamer.c
 
 ### What information do I need to provide?
 
-Required: query. Optional: sort, limit.
+Required: query. Optional: sort, limit, zipCode.
 
 ### What does it return?
 

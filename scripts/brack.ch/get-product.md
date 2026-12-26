@@ -4,7 +4,7 @@ Automatically get a brack.ch product on brack.ch. Read one product of the Swiss 
 
 - Site: brack.ch
 - Address: `reduck/brack.ch/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-25 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/brack.ch/get-product
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
+- `ships_to` (string | null, required): The delivery place the page names. Null: brack.ch names none, its delivery is the same for all of Switzerland and Liechtenstein.
 - `condition` (string | null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
@@ -69,7 +70,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, intro, price, stock, images, labels, rating, restock, currency, delivery, shipping, subtitle, variants, condition, key_points, list_price, breadcrumbs, availability, review_count, shipping_price, warranty_months, manufacturer_number.
+It returns id, ean, url, name, brand, intro, price, stock, images, labels, rating, restock, currency, delivery, shipping, ships_to, subtitle, variants, condition, key_points, list_price, breadcrumbs, availability, review_count, shipping_price, warranty_months, manufacturer_number.
 
 ### Do I need to be logged in to brack.ch?
 

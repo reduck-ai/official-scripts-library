@@ -1,10 +1,10 @@
 # Search Belsimpel products
 
-Automatically search Belsimpel products on belsimpel.nl. Search Belsimpel.nl (Dutch phone and accessories shop) by free text. Returns every product the search page lists, in page order, with its name, URL, id for Get Belsimpel product, price in euros (the phone alone, without a subscription), picture, stock line as the page writes it (for example "Op voorraad", "Tijdelijk niet leverbaar") and the result group it is in (telefoons, accessoires_cases…). Also returns the result groups with their counts; pass a group id as category to keep only that group, as the site's own category links do, and limit to cut the list. When nothing matches, items is empty and similar_items holds the products the page suggests with a similar name.
+Automatically search Belsimpel products on belsimpel.nl. Search Belsimpel.nl (Dutch phone and accessories shop) by free text. Returns every product the search page lists, in page order, with its name, URL, id for Get Belsimpel product, price in euros (the phone alone, without a subscription), picture, stock line as the page writes it (for example "Op voorraad", "Tijdelijk niet leverbaar") and the result group it is in (telefoons, accessoires_cases…). Pass country to get the prices for one of the 30 European countries Belsimpel delivers to; ships_to names the country the page is for, the Netherlands by default. Also returns the result groups with their counts; pass a group id as category to keep only that group, as the site's own category links do, and limit to cut the list. When nothing matches, items is empty and similar_items holds the products the page suggests with a similar name. Fails with cause "country_not_served" for a country Belsimpel does not deliver to.
 
 - Site: belsimpel.nl
 - Address: `reduck/belsimpel.nl/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-25 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/belsimpel.nl/search-products
 
 - `query` (string, required): Free-text search query, for example "iphone 16".
 - `limit` (integer, optional): Return at most this many items. Omit for all the page lists.
+- `country` (string, optional): The country to deliver to, as a two-letter code (for example NL, BE, DE, FR, GB). Prices follow its VAT. Belsimpel delivers to 30 European countries; another one is refused. The Netherlands when omitted.
 - `category` (string, optional): A result group id from groups of an earlier call (for example telefoons, accessoires, accessoires_cases, accessoires_screenprotectors). Omit for all groups.
 
 ## Output
@@ -36,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/belsimpel.nl/search-products
 
 ### What does "Search Belsimpel products" do?
 
-Search Belsimpel.nl (Dutch phone and accessories shop) by free text. Returns every product the search page lists, in page order, with its name, URL, id for Get Belsimpel product, price in euros (the phone alone, without a subscription), picture, stock line as the page writes it (for example "Op voorraad", "Tijdelijk niet leverbaar") and the result group it is in (telefoons, accessoires_cases…). Also returns the result groups with their counts; pass a group id as category to keep only that group, as the site's own category links do, and limit to cut the list. When nothing matches, items is empty and similar_items holds the products the page suggests with a similar name.
+Search Belsimpel.nl (Dutch phone and accessories shop) by free text. Returns every product the search page lists, in page order, with its name, URL, id for Get Belsimpel product, price in euros (the phone alone, without a subscription), picture, stock line as the page writes it (for example "Op voorraad", "Tijdelijk niet leverbaar") and the result group it is in (telefoons, accessoires_cases…). Pass country to get the prices for one of the 30 European countries Belsimpel delivers to; ships_to names the country the page is for, the Netherlands by default. Also returns the result groups with their counts; pass a group id as category to keep only that group, as the site's own category links do, and limit to cut the list. When nothing matches, items is empty and similar_items holds the products the page suggests with a similar name. Fails with cause "country_not_served" for a country Belsimpel does not deliver to.
 
 ### How do I automatically search Belsimpel products on belsimpel.nl?
 
@@ -48,7 +49,7 @@ You do not need one. "Search Belsimpel products" drives the real belsimpel.nl pa
 
 ### What information do I need to provide?
 
-Required: query. Optional: limit, category.
+Required: query. Optional: limit, country, category.
 
 ### What does it return?
 

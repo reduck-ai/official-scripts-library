@@ -4,7 +4,7 @@ Automatically search APEC jobs on apec.fr. Search APEC executive and manager job
 
 - Site: apec.fr
 - Address: `reduck/apec.fr/search_jobs`
-- Updated: 2026-12-01 (v7)
+- Updated: 2026-12-26 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/apec.fr/search_jobs
 
 ### What does "Search APEC jobs" do?
 
-Search APEC (French executive/manager job board) listings by keyword, optional free-text location, and page (20 offers/page). Returns total and jobs (jobId, title, company, url, location, salary, snippet, confidential, datePublication). Location is free text resolved to a commune/department/region code (same as picking the first suggestion in the UI) — an unrecognized location throws instead of silently searching nationwide. Only executive/manager-track roles are listed (APEC's own site scope, not a script-added restriction). Company and salary are null for offers the poster chose not to disclose (frequent for confidential searches).
+Search APEC (French executive/manager job board) listings by keyword, optional free-text location, and page (20 offers/page). Returns total and jobs (jobId, title, company, url, location, salary, snippet, confidential, datePublication). Location is free text resolved to a commune/department/region code (same as picking the first suggestion in the UI) — an unrecognized location throws instead of silently searching nationwide. Only executive/manager-track roles are listed (APEC's own site scope, not a script-added restriction). Company and salary are null for offers the poster chose not to disclose (frequent for confidential searches). On a cloud browser, set country FR: APEC's anti-bot check blocks cloud datacenter addresses; the paired browser needs nothing.
 
 ### How do I automatically search APEC jobs on apec.fr?
 

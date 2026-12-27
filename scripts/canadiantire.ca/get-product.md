@@ -4,7 +4,7 @@ Automatically get Canadian Tire product on canadiantire.ca. Read one canadiantir
 
 - Site: canadiantire.ca
 - Address: `reduck/canadiantire.ca/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-26 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

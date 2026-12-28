@@ -1,10 +1,10 @@
 # Search deporvillage.com products
 
-Automatically search deporvillage.com products on deporvillage.com. Searches the deporvillage.com (Spain) catalogue by words, with the site's filters (brand, gender, category, size, color), a price range and a price sort, one page at a time. An optional country sets where to deliver, as the site's country picker does (the site takes no postcode): prices then show in that country's currency, and each product's ships_to names the place the page shows. Each product has its name, brand, price and recommended price, pictures, sizes and stock, and the URL that Get deporvillage.com product takes. A search card shows no rating and no delivery line: those fields are null. A search with no match returns an empty list.
+Automatically search deporvillage.com products on deporvillage.com. Searches the deporvillage.com (Spain) catalogue by words, with the site's filters (brand, gender, category, size, color), a price range and a price sort, one page at a time. An optional country sets where to deliver, as the site's country picker does (the site takes no postcode): prices then show in that country's currency, and each product's ships_to names the place the page shows. Each product has its name, brand, price and recommended price, pictures, sizes and stock, and the URL that Get deporvillage.com product takes. A search card shows no coupon, no rating and no delivery line: those fields are null. A search with no match returns an empty list.
 
 - Site: deporvillage.com
 - Address: `reduck/deporvillage.com/search-products`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -41,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/deporvillage.com/search-products
 
 ### What does "Search deporvillage.com products" do?
 
-Searches the deporvillage.com (Spain) catalogue by words, with the site's filters (brand, gender, category, size, color), a price range and a price sort, one page at a time. An optional country sets where to deliver, as the site's country picker does (the site takes no postcode): prices then show in that country's currency, and each product's ships_to names the place the page shows. Each product has its name, brand, price and recommended price, pictures, sizes and stock, and the URL that Get deporvillage.com product takes. A search card shows no rating and no delivery line: those fields are null. A search with no match returns an empty list.
+Searches the deporvillage.com (Spain) catalogue by words, with the site's filters (brand, gender, category, size, color), a price range and a price sort, one page at a time. An optional country sets where to deliver, as the site's country picker does (the site takes no postcode): prices then show in that country's currency, and each product's ships_to names the place the page shows. Each product has its name, brand, price and recommended price, pictures, sizes and stock, and the URL that Get deporvillage.com product takes. A search card shows no coupon, no rating and no delivery line: those fields are null. A search with no match returns an empty list.
 
 ### How do I automatically search deporvillage.com products on deporvillage.com?
 

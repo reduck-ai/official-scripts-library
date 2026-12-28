@@ -1,10 +1,10 @@
 # Get Best Buy Canada product
 
-Automatically get Best Buy Canada product on bestbuy.ca. Fetch one Best Buy Canada (bestbuy.ca) product by its SKU or its page URL, in English or French: name, link, all images, brand, model, UPC, category, descriptions, price, regular price and sale end date (CAD), environmental handling fee (included in the price in Quebec and New Brunswick, as on the site), condition, seller (Best Buy or the Marketplace seller), availability, store pickup and delivery in Best Buy's words, whether a Marketplace seller ships free, specifications, what is in the box, warranties offered, rating, review count, star breakdown and the first page of reviews (up to 10, most relevant first). zipCode sets the Canadian postal code to deliver to, and ships_to names the one used (Toronto by default); Best Buy Canada delivers in Canada only. An unknown SKU, or a postal code that Best Buy does not know, fails with an error that says so.
+Automatically get Best Buy Canada product on bestbuy.ca. Fetch one Best Buy Canada (bestbuy.ca) product by its SKU or its page URL, in English or French: name, link, all images, brand, model, UPC, category, descriptions, price, regular price and sale end date (CAD), environmental handling fee (included in the price in Quebec and New Brunswick, as on the site), the special offers the page lists (savings with the purchase of other items, financing credits) and its Best Buy Membership line when it shows one, condition, seller (Best Buy or the Marketplace seller), availability, store pickup and delivery in Best Buy's words, whether a Marketplace seller ships free, specifications, what is in the box, warranties offered, rating, review count, star breakdown and the first page of reviews (up to 10, most relevant first). zipCode sets the Canadian postal code to deliver to, and ships_to names the one used (Toronto by default); Best Buy Canada delivers in Canada only. An unknown SKU, or a postal code that Best Buy does not know, fails with an error that says so.
 
 - Site: bestbuy.ca
 - Address: `reduck/bestbuy.ca/get-product`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-27 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.ca/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price to pay, in CAD, as the page shows it: in Quebec and New Brunswick it includes the environmental handling fee.
+- `coupon` (string | null, required): What the shopper can do to pay less, in the page's words, one a line: each special offer the page lists ("Save $40 on Microsoft 365 Personal & Family with purchase of eligible laptops..."), and the Best Buy Membership line when the page shows it ("Sign in to unlock your exclusive offer on this product."). price never includes them. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5; null when no one rated it.
 - `currency` (string, required)
@@ -64,7 +65,7 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.ca/get-product
 
 ### What does "Get Best Buy Canada product" do?
 
-Fetch one Best Buy Canada (bestbuy.ca) product by its SKU or its page URL, in English or French: name, link, all images, brand, model, UPC, category, descriptions, price, regular price and sale end date (CAD), environmental handling fee (included in the price in Quebec and New Brunswick, as on the site), condition, seller (Best Buy or the Marketplace seller), availability, store pickup and delivery in Best Buy's words, whether a Marketplace seller ships free, specifications, what is in the box, warranties offered, rating, review count, star breakdown and the first page of reviews (up to 10, most relevant first). zipCode sets the Canadian postal code to deliver to, and ships_to names the one used (Toronto by default); Best Buy Canada delivers in Canada only. An unknown SKU, or a postal code that Best Buy does not know, fails with an error that says so.
+Fetch one Best Buy Canada (bestbuy.ca) product by its SKU or its page URL, in English or French: name, link, all images, brand, model, UPC, category, descriptions, price, regular price and sale end date (CAD), environmental handling fee (included in the price in Quebec and New Brunswick, as on the site), the special offers the page lists (savings with the purchase of other items, financing credits) and its Best Buy Membership line when it shows one, condition, seller (Best Buy or the Marketplace seller), availability, store pickup and delivery in Best Buy's words, whether a Marketplace seller ships free, specifications, what is in the box, warranties offered, rating, review count, star breakdown and the first page of reviews (up to 10, most relevant first). zipCode sets the Canadian postal code to deliver to, and ships_to names the one used (Toronto by default); Best Buy Canada delivers in Canada only. An unknown SKU, or a postal code that Best Buy does not know, fails with an error that says so.
 
 ### How do I automatically get Best Buy Canada product on bestbuy.ca?
 
@@ -80,7 +81,7 @@ Required: product. Optional: lang, region, zipCode.
 
 ### What does it return?
 
-It returns ehf, sku, upc, url, name, brand, model, price, specs, images, rating, seller, reviews, category, currency, delivery, ships_to, condition, list_price, warranties, description, online_only, purchasable, availability, on_clearance, review_count, sale_ends_at, in_store_only, is_marketplace, shipping_price, rating_breakdown, whats_in_the_box, short_description, online_stock_count, in_store_availability.
+It returns ehf, sku, upc, url, name, brand, model, price, specs, coupon, images, rating, seller, reviews, category, currency, delivery, ships_to, condition, list_price, warranties, description, online_only, purchasable, availability, on_clearance, review_count, sale_ends_at, in_store_only, is_marketplace, shipping_price, rating_breakdown, whats_in_the_box, short_description, online_stock_count, in_store_availability.
 
 ### Do I need to be logged in to bestbuy.ca?
 

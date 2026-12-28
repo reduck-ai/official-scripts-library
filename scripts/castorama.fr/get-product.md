@@ -4,7 +4,7 @@ Automatically get Castorama product on castorama.fr. Get the full detail of one 
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/get-product`
-- Updated: 2026-12-21 (v7)
+- Updated: 2026-12-28 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/castorama.fr/get-product
 - `name` (string | null, required)
 - `productId` (string, required)
 - `price` (number | null, optional): Current price in euros, taxes included.
+- `coupon` (string | null, optional): The offer the shopper must claim or act on to pay less than the price, in the page's words with its condition: a cashback ("50€ remboursés: jusqu'à 200€ remboursés pour l'achat de 1 ou 2 outils AEG. Voir conditions en bas de la fiche produit. Offre valable du 01/11/2026 au 31/12/2026."), a free item or a basket discount. Null when the page shows none, or only a price cut already in the price.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string | null, optional)
@@ -72,7 +73,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, price, images, rating, seller, status, offerId, currency, delivery, features, ships_to, condition, listPrice, productId, breadcrumb, fulfilment, sellerType, description, purchasable, reviewCount, availability, review_count, shipping_price, specifications.
+It returns url, name, price, coupon, images, rating, seller, status, offerId, currency, delivery, features, ships_to, condition, listPrice, productId, breadcrumb, fulfilment, sellerType, description, purchasable, reviewCount, availability, review_count, shipping_price, specifications.
 
 ### Do I need to be logged in to castorama.fr?
 

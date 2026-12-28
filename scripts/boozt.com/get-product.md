@@ -1,10 +1,10 @@
 # Get Boozt product
 
-Automatically get Boozt product on boozt.com. Read one product of Boozt from its URL or its id (the number at the end of its URL, which Search Boozt products returns), in the store of its URL, else the Swiss one (CHF), or, with country, in the store that delivers to that country: name, brand, price and struck-through price as the page shows them, the place it ships to, the deal line and badges, pictures, the selected colour and the other colours, each size with its stock, the delivery line, the description, the product details, the breadcrumb, and the rating, rating count and written reviews the page shows (null when nobody rated it). Prices shown are those with Boozt's deal switch on, its default; in Switzerland the deal applies from 2 items for CHF 69 in total. A product that no longer exists fails with cause "not_found", a country Boozt does not deliver to with cause "no_delivery".
+Automatically get Boozt product on boozt.com. Read one product of Boozt from its URL or its id (the number at the end of its URL, which Search Boozt products returns), in the store of its URL, else the Swiss one (CHF), or, with country, in the store that delivers to that country: name, brand, the place it ships to, badges, pictures, the selected colour and the other colours, each size with its price and stock, the delivery line, the description, the product details, the breadcrumb, and the rating, rating count and written reviews the page shows (null when nobody rated it). price is what one item costs bought alone. Most products also have a deal that applies only when buying several items for a minimum total: coupon gives it with its condition ("CHF 106.60 mit Deal - Shoppen Sie mindestens 2 Artikel für total CHF 69 oder mehr!") and deal_price its price, the one the page draws in red. A product that no longer exists fails with cause "not_found", a country Boozt does not deliver to with cause "no_delivery".
 
 - Site: boozt.com
 - Address: `reduck/boozt.com/get-product`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-27 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,7 +26,8 @@ npx @reduck-ai/cli@latest run --script reduck/boozt.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The price the page shows first, for the size it selects.
+- `price` (number | null, required): What the item costs bought alone, for the size the page selects, without the coupon.
+- `coupon` (string | null, required): The deal and what the shopper must do to get it, in the page's words, for example "CHF 106.60 mit Deal - Shoppen Sie mindestens 2 Artikel für total CHF 69 oder mehr!". The deal alone when the site does not give its condition. Null when the product has no deal.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5. Null when nobody rated the product.
 - `currency` (string | null, required)
@@ -37,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/boozt.com/get-product
 - `review_count` (integer | null, required): The number of ratings shown beside the rating ("9 Bewertungen").
 - `shipping_price` (number | null, required): The delivery price the page gives for Iceland ("from 1.590 kr"). Null for every other country: the page only says from which order delivery is free.
 - `sku` (string | null, optional)
-- `deal` (string | null, optional): The discount beside the price, in the page's words, for example "-20% Deal".
+- `deal` (string | null, optional): The discount beside the price, in the page's words, for example "-20% Deal". coupon gives its condition.
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
 - `sizes` (array, optional)
@@ -47,8 +48,9 @@ npx @reduck-ai/cli@latest run --script reduck/boozt.com/get-product
 - `reviews` (array, optional)
 - `in_stock` (boolean | null, optional)
 - `breadcrumb` (array, optional)
-- `list_price` (number | null, optional)
-- `price_text` (string | null, optional): The price line as the page writes it, for example "CHF 95.40 CHF 159 -40% Deal".
+- `deal_price` (number | null, optional): The price of the item once the condition of coupon is met. Null when the product has no deal.
+- `list_price` (number | null, optional): The struck-through price, when price itself is reduced. Null when only the deal reduces it: the page then strikes price through.
+- `price_text` (string | null, optional): The price line as the page writes it, the price with the deal first, for example "CHF 95.40 CHF 159 -40% Deal".
 - `description` (string | null, optional)
 - `reviews_total` (integer | null, optional)
 - `rating_distribution` (object | null, optional): Ratings per star, keyed "1" to "5".
@@ -57,7 +59,7 @@ npx @reduck-ai/cli@latest run --script reduck/boozt.com/get-product
 
 ### What does "Get Boozt product" do?
 
-Read one product of Boozt from its URL or its id (the number at the end of its URL, which Search Boozt products returns), in the store of its URL, else the Swiss one (CHF), or, with country, in the store that delivers to that country: name, brand, price and struck-through price as the page shows them, the place it ships to, the deal line and badges, pictures, the selected colour and the other colours, each size with its stock, the delivery line, the description, the product details, the breadcrumb, and the rating, rating count and written reviews the page shows (null when nobody rated it). Prices shown are those with Boozt's deal switch on, its default; in Switzerland the deal applies from 2 items for CHF 69 in total. A product that no longer exists fails with cause "not_found", a country Boozt does not deliver to with cause "no_delivery".
+Read one product of Boozt from its URL or its id (the number at the end of its URL, which Search Boozt products returns), in the store of its URL, else the Swiss one (CHF), or, with country, in the store that delivers to that country: name, brand, the place it ships to, badges, pictures, the selected colour and the other colours, each size with its price and stock, the delivery line, the description, the product details, the breadcrumb, and the rating, rating count and written reviews the page shows (null when nobody rated it). price is what one item costs bought alone. Most products also have a deal that applies only when buying several items for a minimum total: coupon gives it with its condition ("CHF 106.60 mit Deal - Shoppen Sie mindestens 2 Artikel für total CHF 69 oder mehr!") and deal_price its price, the one the page draws in red. A product that no longer exists fails with cause "not_found", a country Boozt does not deliver to with cause "no_delivery".
 
 ### How do I automatically get Boozt product on boozt.com?
 
@@ -73,7 +75,7 @@ Optional: id, url, country.
 
 ### What does it return?
 
-It returns id, sku, url, deal, name, brand, color, price, sizes, badges, colors, images, rating, details, reviews, currency, delivery, in_stock, ships_to, condition, breadcrumb, list_price, price_text, description, availability, review_count, reviews_total, shipping_price, rating_distribution.
+It returns id, sku, url, deal, name, brand, color, price, sizes, badges, colors, coupon, images, rating, details, reviews, currency, delivery, in_stock, ships_to, condition, breadcrumb, deal_price, list_price, price_text, description, availability, review_count, reviews_total, shipping_price, rating_distribution.
 
 ### Do I need to be logged in to boozt.com?
 

@@ -1,10 +1,10 @@
 # Get adidas product
 
-Automatically get adidas product on adidas.com. Get one product of the adidas US store (adidas.com/us) by its article number or product link: name, brand line, category, color, gender, sports, price and original price in US dollars, description and highlights, breadcrumbs, badges, rating, review count, images, the delivery line of the page, the stock status, each size with its SKU, GTIN, stock status and stock count, and the other colors with their prices. The stock fields are null when adidas did not load the stock of the product. An unknown article number is refused with an error.
+Automatically get adidas product on adidas.com. Get one product of the adidas US store (adidas.com/us) by its article number or product link, with an optional US ZIP code to deliver to: name, brand line, category, color, gender, sports, price and original price in US dollars, the promotion notes shown under the price and the coupon they offer (null when none), description and highlights, breadcrumbs, badges, rating, review count, images, the delivery line and the place it names, the stock status, each size with its SKU, GTIN, stock status and stock count, and the other colors with their prices. The stock fields are null when adidas did not load the stock of the product. An unknown article number is refused with an error.
 
 - Site: adidas.com
 - Address: `reduck/adidas.com/get-product`
-- Updated: 2026-12-21 (v4)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/adidas.com/get-product
 - `name` (string, required)
 - `price` (number | null, required): Current price.
 - `sizes` (array, required)
+- `coupon` (string | null, required): The offer the page's promotion callouts make to pay less than the price, in their words. Null when the page shows none, as when its only callout says the item is excluded from promotions.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5.
 - `currency` (string | null, required)
@@ -42,6 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/adidas.com/get-product
 - `badges` (array, optional)
 - `gender` (string | null, optional): adidas gender code: M, W, U (unisex) or K (kids).
 - `sports` (array, optional)
+- `callouts` (array, optional): The promotion notes the page shows under the price, in its words, for example This item is excluded from most promotions.
 - `category` (string | null, optional)
 - `subtitle` (string | null, optional)
 - `highlights` (array, optional)
@@ -58,7 +60,7 @@ npx @reduck-ai/cli@latest run --script reduck/adidas.com/get-product
 
 ### What does "Get adidas product" do?
 
-Get one product of the adidas US store (adidas.com/us) by its article number or product link: name, brand line, category, color, gender, sports, price and original price in US dollars, description and highlights, breadcrumbs, badges, rating, review count, images, the delivery line of the page, the stock status, each size with its SKU, GTIN, stock status and stock count, and the other colors with their prices. The stock fields are null when adidas did not load the stock of the product. An unknown article number is refused with an error.
+Get one product of the adidas US store (adidas.com/us) by its article number or product link, with an optional US ZIP code to deliver to: name, brand line, category, color, gender, sports, price and original price in US dollars, the promotion notes shown under the price and the coupon they offer (null when none), description and highlights, breadcrumbs, badges, rating, review count, images, the delivery line and the place it names, the stock status, each size with its SKU, GTIN, stock status and stock count, and the other colors with their prices. The stock fields are null when adidas did not load the stock of the product. An unknown article number is refused with an error.
 
 ### How do I automatically get adidas product on adidas.com?
 
@@ -74,7 +76,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, sizes, badges, gender, images, rating, sports, category, currency, delivery, ships_to, subtitle, condition, highlights, list_price, product_id, breadcrumbs, description, availability, model_number, review_count, shipping_price, color_variations, discount_percent, max_order_quantity, availability_status, recommendation_percent.
+It returns url, name, brand, color, price, sizes, badges, coupon, gender, images, rating, sports, callouts, category, currency, delivery, ships_to, subtitle, condition, highlights, list_price, product_id, breadcrumbs, description, availability, model_number, review_count, shipping_price, color_variations, discount_percent, max_order_quantity, availability_status, recommendation_percent.
 
 ### Do I need to be logged in to adidas.com?
 

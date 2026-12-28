@@ -4,7 +4,7 @@ Automatically list Bricomarche deals on bricomarche.pl. List the products of the
 
 - Site: bricomarche.pl
 - Address: `reduck/bricomarche.pl/list_deals`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-27 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

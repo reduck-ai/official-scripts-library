@@ -1,10 +1,10 @@
 # Search Bash products
 
-Automatically search Bash products on bash.com. Search bash.com (South Africa) by free text, with the site's sort and its filters (department, category, brand, size, colour, store and the others its filter column shows). Returns one page of up to 43 results: query, page, pages, total, currency (ZAR), the filters the page offers with their values, and items with name, brand, URL, price, price before the discount, discount percentage, the card's badges (such as SALE or a promotion) and picture. A search card shows no rating, stock or delivery line: those fields are null, Get Bash product gives them. An empty list means the site found nothing.
+Automatically search Bash products on bash.com. Search bash.com (South Africa) by free text, with the site's sort and its filters (department, category, brand, size, colour, store and the others its filter column shows). Returns one page of up to 43 results: query, page, pages, total, currency (ZAR), the filters the page offers with their values, and items with name, brand, URL, price, coupon (the card's promotion to pay less, such as BUY 2 GET 20% OFF), price before the discount, discount percentage, the card's badges and picture. A search card shows no rating, stock or delivery line: those fields are null, Get Bash product gives them. An empty list means the site found nothing.
 
 - Site: bash.com
 - Address: `reduck/bash.com/search-products`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-27 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/bash.com/search-products
 
 ### What does "Search Bash products" do?
 
-Search bash.com (South Africa) by free text, with the site's sort and its filters (department, category, brand, size, colour, store and the others its filter column shows). Returns one page of up to 43 results: query, page, pages, total, currency (ZAR), the filters the page offers with their values, and items with name, brand, URL, price, price before the discount, discount percentage, the card's badges (such as SALE or a promotion) and picture. A search card shows no rating, stock or delivery line: those fields are null, Get Bash product gives them. An empty list means the site found nothing.
+Search bash.com (South Africa) by free text, with the site's sort and its filters (department, category, brand, size, colour, store and the others its filter column shows). Returns one page of up to 43 results: query, page, pages, total, currency (ZAR), the filters the page offers with their values, and items with name, brand, URL, price, coupon (the card's promotion to pay less, such as BUY 2 GET 20% OFF), price before the discount, discount percentage, the card's badges and picture. A search card shows no rating, stock or delivery line: those fields are null, Get Bash product gives them. An empty list means the site found nothing.
 
 ### How do I automatically search Bash products on bash.com?
 

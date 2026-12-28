@@ -4,7 +4,7 @@ Automatically search Castorama products on castorama.fr. Search Castorama by key
 
 - Site: castorama.fr
 - Address: `reduck/castorama.fr/search-products`
-- Updated: 2026-12-21 (v9)
+- Updated: 2026-12-28 (v10)
 - Author: Reduck AI (reduck)
 
 ## About

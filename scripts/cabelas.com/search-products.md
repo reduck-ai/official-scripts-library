@@ -1,10 +1,10 @@
 # Search Cabela's products
 
-Automatically search Cabela's products on cabelas.com. Search cabelas.com by free-text query, with the site's sort orders, its filters (brand, category, subcategory, availability and the other facets of the results page) and a price range, one page of 36, 72 or 108 results at a time. Returns the total count, whether there is a next page, and each product's URL, id, name, brand, price (the lowest price of its variants, with the highest when the card shows a range), the price before a discount when the card shows one, currency (US dollars), picture, rating and review count, its offer labels (Clearance, CLUB Member Savings...), category, number of colours and its flags (in store only, new). When the query matches a category, the site answers with that category's products, named in listing_page. An empty list means the site found no product.
+Automatically search Cabela's products on cabelas.com. Search cabelas.com by free-text query, with the site's sort orders, its filters (brand, category, subcategory, availability and the other facets of the results page) and a price range, one page of 36, 72 or 108 results at a time. Returns the total count, whether there is a next page, and each product's URL, id, name, brand, price (the lowest price of its variants, with the highest when the card shows a range), the price before a discount when the card shows one, the CLUB member line the card shows (in coupon, e.g. "CLUB Members Save $25.01"), currency (US dollars), picture, rating and review count, its offer labels (Clearance, CLUB Member Savings...), category, number of colours and its flags (in store only, new). When the query matches a category, the site answers with that category's products, named in listing_page. An empty list means the site found no product.
 
 - Site: cabelas.com
 - Address: `reduck/cabelas.com/search-products`
-- Updated: 2026-12-20 (v1)
+- Updated: 2026-12-27 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/cabelas.com/search-products
 
 ### What does "Search Cabela's products" do?
 
-Search cabelas.com by free-text query, with the site's sort orders, its filters (brand, category, subcategory, availability and the other facets of the results page) and a price range, one page of 36, 72 or 108 results at a time. Returns the total count, whether there is a next page, and each product's URL, id, name, brand, price (the lowest price of its variants, with the highest when the card shows a range), the price before a discount when the card shows one, currency (US dollars), picture, rating and review count, its offer labels (Clearance, CLUB Member Savings...), category, number of colours and its flags (in store only, new). When the query matches a category, the site answers with that category's products, named in listing_page. An empty list means the site found no product.
+Search cabelas.com by free-text query, with the site's sort orders, its filters (brand, category, subcategory, availability and the other facets of the results page) and a price range, one page of 36, 72 or 108 results at a time. Returns the total count, whether there is a next page, and each product's URL, id, name, brand, price (the lowest price of its variants, with the highest when the card shows a range), the price before a discount when the card shows one, the CLUB member line the card shows (in coupon, e.g. "CLUB Members Save $25.01"), currency (US dollars), picture, rating and review count, its offer labels (Clearance, CLUB Member Savings...), category, number of colours and its flags (in store only, new). When the query matches a category, the site answers with that category's products, named in listing_page. An empty list means the site found no product.
 
 ### How do I automatically search Cabela's products on cabelas.com?
 

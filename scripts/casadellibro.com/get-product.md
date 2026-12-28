@@ -4,7 +4,7 @@ Automatically get a Casa del Libro product on casadellibro.com. Read one product
 
 - Site: casadellibro.com
 - Address: `reduck/casadellibro.com/get-product`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-27 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/casadellibro.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price to pay, in euros. Null when the page shows none.
+- `coupon` (string | null, required): What to do to pay less than price. Null: the product page shows no coupon.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -36,17 +37,20 @@ npx @reduck-ai/cli@latest run --script reduck/casadellibro.com/get-product
 - `shipping_price` (number | null, required): What delivery adds: another seller's shipping price, 0 when the page says delivery is free, else null (the site's free delivery depends on the basket).
 - `isbn` (string | null, optional)
 - `pages` (integer | null, optional)
-- `badges` (array, optional): The labels the page shows on the product, e.g. ¡Últimas unidades!, and the discount as -5%.
+- `badges` (array, optional): The labels the page shows on the product, e.g. Premiado, Preventa, ¡Últimas unidades!, and the discount as -5%.
 - `format` (string | null, optional): The selected format, as its button names it (Tapa dura, Tapa blanda, eBook…). Null when the page shows no format buttons.
 - `pickup` (string | null, optional): The pickup in a bookshop line, e.g. "O recógelo en librería gratis en 59 minutos."
 - `seller` (string | null, optional): The seller of the offer of price: Casa del Libro, or another seller when only other sellers offer it.
 - `authors` (array, optional)
 - `formats` (array, optional): The other formats and editions of the same book that the page offers, with their prices.
 - `subtitle` (string | null, optional)
+- `promotion` (string | null, optional): The gift that comes with the product, in the page's words. Null when the page shows none.
 - `publisher` (string | null, optional)
 - `list_price` (number | null, optional): The struck-through price before the discount. Null when none.
 - `description` (string | null, optional)
+- `bono_cultural` (string | null, optional): The page's line that says the product can be paid with the Bono Cultural. Null when the page shows none.
 - `date_published` (string | null, optional)
+- `other_sellers_from` (number | null, optional): The lowest price of other sellers (new and used), as the page's "Otros vendedores desde" link gives it, beside Casa del Libro's own price. Null when none.
 
 ## FAQ
 
@@ -68,7 +72,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, isbn, name, pages, price, badges, format, images, pickup, rating, seller, authors, formats, currency, delivery, ships_to, subtitle, condition, publisher, list_price, description, availability, review_count, date_published, shipping_price.
+It returns id, url, isbn, name, pages, price, badges, coupon, format, images, pickup, rating, seller, authors, formats, currency, delivery, ships_to, subtitle, condition, promotion, publisher, list_price, description, availability, review_count, bono_cultural, date_published, shipping_price, other_sellers_from.
 
 ### Do I need to be logged in to casadellibro.com?
 

@@ -4,7 +4,7 @@ Automatically get Clas Ohlson product on clasohlson.com. Read one product of Cla
 
 - Site: clasohlson.com
 - Address: `reduck/clasohlson.com/get-product`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-27 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,7 +27,8 @@ npx @reduck-ai/cli@latest run --script reduck/clasohlson.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
+- `price` (number | null, required): What a shopper who is not a Club Clas member pays.
+- `coupon` (string | null, required): What the shopper can do to pay less than price, in the page's words, several separated by |: the Club Clas member price (Klubbpris 299,00 (Club Clas)), and the code offer of the page's campaign banner with its condition (Mellandagserbjudande! Köp 2 få 15% på nästan allt* Erbjudandet gäller enbart online t.o.m. 30/12 2026 med koden SALE15). Null when the page shows none.
 - `images` (array, required): Every picture of the page's gallery, main one first.
 - `rating` (number | null, required): The average the page shows, out of 5. Null when no one rated it.
 - `currency` (string | null, required): SEK, NOK or EUR, by store.
@@ -39,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/clasohlson.com/get-product
 - `shipping_price` (number | null, required): Null: the page shows delivery free from a minimum basket, or from a starting price, never one for this product.
 - `brand` (string | null, optional)
 - `categories` (array, optional)
-- `list_price` (number | null, optional): The struck-through price of the page. Null when it shows none.
+- `list_price` (number | null, optional): The struck-through price of the page. Null when it shows none, or when it is only the price above a Klubbpris (then equal to price).
 - `description` (string | null, optional)
 - `discount_label` (string | null, optional): The badge on the picture, e.g. -44%.
 - `stock_quantity` (integer | null, optional)
@@ -65,7 +66,7 @@ Optional: id, url, country, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, currency, delivery, ships_to, condition, categories, list_price, description, availability, review_count, discount_label, shipping_price, stock_quantity, list_price_text.
+It returns id, url, name, brand, price, coupon, images, rating, currency, delivery, ships_to, condition, categories, list_price, description, availability, review_count, discount_label, shipping_price, stock_quantity, list_price_text.
 
 ### Do I need to be logged in to clasohlson.com?
 

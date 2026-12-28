@@ -1,10 +1,10 @@
 # Get Cotton On product
 
-Automatically get Cotton On product on cottonon.com. Read one Cotton On product (cottonon.com) from its URL or its id (style and colour, as Search Cotton On products returns it): name, brand, price, price before discount and the saving shown, promotion line, pictures of the gallery, rating and review count, colour shown and the other colours, each size with whether it can be bought online, stock line and delivery line. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own price and stock. zipCode adds the five stores nearest a postcode with their stock of one size (size, else the first sold online); the site refuses this store search to some browsers, and stores is then null while the product is complete. ships_to is the place the page names: the postcode once its stores were found, else the country. A product the store no longer sells fails with an error.
+Automatically get Cotton On product on cottonon.com. Read one Cotton On product (cottonon.com) from its URL or its id (style and colour, as Search Cotton On products returns it): name, brand, price, price before discount and the saving shown, coupon, promotion line with its terms, pictures of the gallery, rating and review count, colour shown and the other colours, each size with whether it can be bought online, stock line and delivery line. coupon is what the shopper must do to pay less than price: buy several, or type the code the page gives for sale items; it is null when the promotion is already in price. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own price and stock. zipCode adds the five stores nearest a postcode with their stock of one size (size, else the first sold online); the site refuses this store search to some browsers, and stores is then null while the product is complete. ships_to is the place the page names: the postcode once its stores were found, else the country. A product the store no longer sells fails with an error.
 
 - Site: cottonon.com
 - Address: `reduck/cottonon.com/get-product`
-- Updated: 2026-12-23 (v3)
+- Updated: 2026-12-27 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,7 +28,8 @@ npx @reduck-ai/cli@latest run --script reduck/cottonon.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
+- `price` (number | null, required): The price to pay without the coupon.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words: buy several ("2 FOR $25"), or, on a reduced item, type the code that the page's banner gives for sale items ("take an extra 20% off sale with code: extra20 Online exclusive. T&Cs apply."). Null when the page shows none, or when the promotion is already in price.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
 - `stores` (array | null, required): The stores near zipCode, nearest first, with their stock of stores_size. Empty when the site finds none. Null without zipCode, in a country whose store takes no postcode, or when the site did not answer.
@@ -44,15 +45,17 @@ npx @reduck-ai/cli@latest run --script reduck/cottonon.com/get-product
 - `sizes` (array, optional)
 - `colors` (array, optional)
 - `saving` (string | null, optional): The saving the page shows beside the price, as written (for example -44%).
-- `promotion` (string | null, optional)
+- `promotion` (string | null, optional): The promotion lines beside the price, as written, also when price already includes them.
 - `list_price` (number | null, optional)
 - `stores_size` (string | null, optional)
+- `sign_up_offer` (string | null, optional): The offer the page makes to a shopper who subscribes, as written ("Join for 20% Off"). The page does not say whether it covers this product. Null when it shows none.
+- `promotion_terms` (string | null, optional): The terms of the promotion, as written: what it covers, and what it cannot be combined with. Null when the page gives none.
 
 ## FAQ
 
 ### What does "Get Cotton On product" do?
 
-Read one Cotton On product (cottonon.com) from its URL or its id (style and colour, as Search Cotton On products returns it): name, brand, price, price before discount and the saving shown, promotion line, pictures of the gallery, rating and review count, colour shown and the other colours, each size with whether it can be bought online, stock line and delivery line. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own price and stock. zipCode adds the five stores nearest a postcode with their stock of one size (size, else the first sold online); the site refuses this store search to some browsers, and stores is then null while the product is complete. ships_to is the place the page names: the postcode once its stores were found, else the country. A product the store no longer sells fails with an error.
+Read one Cotton On product (cottonon.com) from its URL or its id (style and colour, as Search Cotton On products returns it): name, brand, price, price before discount and the saving shown, coupon, promotion line with its terms, pictures of the gallery, rating and review count, colour shown and the other colours, each size with whether it can be bought online, stock line and delivery line. coupon is what the shopper must do to pay less than price: buy several, or type the code the page gives for sale items; it is null when the promotion is already in price. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own price and stock. zipCode adds the five stores nearest a postcode with their stock of one size (size, else the first sold online); the site refuses this store search to some browsers, and stores is then null while the product is complete. ships_to is the place the page names: the postcode once its stores were found, else the country. A product the store no longer sells fails with an error.
 
 ### How do I automatically get Cotton On product on cottonon.com?
 
@@ -68,7 +71,7 @@ Optional: id, url, size, country, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, colors, images, rating, saving, stores, currency, delivery, ships_to, condition, promotion, list_price, stores_size, availability, review_count, shipping_price.
+It returns id, url, name, brand, color, price, sizes, colors, coupon, images, rating, saving, stores, currency, delivery, ships_to, condition, promotion, list_price, stores_size, availability, review_count, sign_up_offer, shipping_price, promotion_terms.
 
 ### Do I need to be logged in to cottonon.com?
 

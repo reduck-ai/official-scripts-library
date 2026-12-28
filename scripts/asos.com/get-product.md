@@ -4,7 +4,7 @@ Automatically get ASOS product on asos.com. Get the details of one ASOS UK produ
 
 - Site: asos.com
 - Address: `reduck/asos.com/get-product`
-- Updated: 2026-12-25 (v7)
+- Updated: 2026-12-27 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/asos.com/get-product
 - `brand` (string | null, optional)
 - `price` (number | null, optional): Price now, in the currency of the store (GBP on the UK store). When sizes have different prices, the lowest, which the page shows first; variants gives the price of each size. Never a price with a promo code.
 - `colour` (string | null, optional)
+- `coupon` (string | null, optional): The promo code offers the page shows beside the price, in its words (for example Hol dir 15% Rabatt! Mit dem Code: FIRSTSHOP), several separated by |. Null when the page shows none.
 - `gender` (string | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional): Average rating out of 5.
@@ -85,7 +86,7 @@ Required: product. Optional: country.
 
 ### What does it return?
 
-It returns fit, url, name, brand, price, colour, gender, images, rating, aboutMe, inStock, oneSize, careInfo, currency, delivery, ships_to, variants, condition, productId, categories, sizeAndFit, description, productCode, productType, reviewCount, sellingFast, availability, discontinued, otherColours, review_count, previousPrice, shipping_price, brandDescription, discountPercentage, countryOfManufacture, percentageRecommended, recommendedRetailPrice, lowestPriceInLast30Days.
+It returns fit, url, name, brand, price, colour, coupon, gender, images, rating, aboutMe, inStock, oneSize, careInfo, currency, delivery, ships_to, variants, condition, productId, categories, sizeAndFit, description, productCode, productType, reviewCount, sellingFast, availability, discontinued, otherColours, review_count, previousPrice, shipping_price, brandDescription, discountPercentage, countryOfManufacture, percentageRecommended, recommendedRetailPrice, lowestPriceInLast30Days.
 
 ### Do I need to be logged in to asos.com?
 

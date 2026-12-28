@@ -4,7 +4,7 @@ Automatically search BoxLunch products on boxlunch.com. Search BoxLunch (boxlunc
 
 - Site: boxlunch.com
 - Address: `reduck/boxlunch.com/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

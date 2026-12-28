@@ -1,10 +1,10 @@
 # Get Amazon.com.be product
 
-Automatically get Amazon.com.be product on amazon.com.be. Fetch one Amazon.com.be (Belgium) product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition or when the line has no date (an out-of-stock page shows only "FREE delivery", which delivery_estimate gives). availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title. Amazon.com.be takes no postcode and no country from a signed-out visitor, so the delivery estimate is for the location Amazon infers from the browser's address and zip is empty. ships_to is the delivery place as the page names it. The returned asin can differ from the requested one when Amazon resolves a variant.
+Automatically get Amazon.com.be product on amazon.com.be. Fetch one Amazon.com.be (Belgium) product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, coupon, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition or when the line has no date (an out-of-stock page shows only "FREE delivery", which delivery_estimate gives). availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title. Amazon.com.be takes no postcode and no country from a signed-out visitor, so the delivery estimate is for the location Amazon infers from the browser's address and zip is empty. ships_to is the delivery place as the page names it. The returned asin can differ from the requested one when Amazon resolves a variant.
 
 - Site: amazon.com.be
 - Address: `reduck/amazon.com.be/get-product`
-- Updated: 2026-12-20 (v3)
+- Updated: 2026-12-27 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -52,12 +52,13 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.be/get-product
 - `feature_bullets` (array, required): "About this item" bullets; empty when not rendered (e.g. books).
 - `rating_breakdown` (object | null, required): Percentage of ratings per star bucket, e.g. {"5_star":"73%"}. Null when not rendered.
 - `delivery_estimate` (string | null, required): Delivery date message, when shown.
+- `coupon` (string | null, optional): What the shopper must do to pay less than price, in the page's words, with its condition, for example "Apply 300€ voucher". price never includes it. Null when the page shows none.
 
 ## FAQ
 
 ### What does "Get Amazon.com.be product" do?
 
-Fetch one Amazon.com.be (Belgium) product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition or when the line has no date (an out-of-stock page shows only "FREE delivery", which delivery_estimate gives). availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title. Amazon.com.be takes no postcode and no country from a signed-out visitor, so the delivery estimate is for the location Amazon infers from the browser's address and zip is empty. ships_to is the delivery place as the page names it. The returned asin can differ from the requested one when Amazon resolves a variant.
+Fetch one Amazon.com.be (Belgium) product page by ASIN: name, byline, brand, price and its currency, list price, delivery and shipping_price, rating, review count, rating breakdown, availability, condition, breadcrumb, images, feature bullets, description, attributes, variants, coupon, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition or when the line has no date (an out-of-stock page shows only "FREE delivery", which delivery_estimate gives). availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title. Amazon.com.be takes no postcode and no country from a signed-out visitor, so the delivery estimate is for the location Amazon infers from the browser's address and zip is empty. ships_to is the delivery place as the page names it. The returned asin can differ from the requested one when Amazon resolves a variant.
 
 ### How do I automatically get Amazon.com.be product on amazon.com.be?
 
@@ -73,7 +74,7 @@ Required: asin.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, coupon, images, rating, seller, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.com.be?
 

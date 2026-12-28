@@ -4,7 +4,7 @@ Automatically get a Çiçeksepeti product on ciceksepeti.com. Read one Çiçekse
 
 - Site: ciceksepeti.com
 - Address: `reduck/ciceksepeti.com/get-product`
-- Updated: 2026-12-23 (v3)
+- Updated: 2026-12-27 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/ciceksepeti.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, optional)
+- `coupon` (string | null, optional): What the shopper must do to pay less than the price, in the page's words: its campaigns with a condition ("2 Adet ve Üzeri %50 İndirim") and its vouchers with their dates and minimum basket. Several are separated by " | ". Null when the page shows none.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string | null, optional)
@@ -36,11 +37,12 @@ npx @reduck-ai/cli@latest run --script reduck/ciceksepeti.com/get-product
 - `variants` (array, optional): The options the page lists for this product, each its own product code and price; selected is the one the page shows.
 - `condition` (string | null, optional)
 - `breadcrumb` (array, optional)
+- `deal_label` (string | null, optional): The deal text beside the price, e.g. "Sepette %38 İndirim". The price already holds this discount.
 - `list_price` (number | null, optional)
 - `availability` (string | null, optional)
 - `product_code` (string | null, optional)
 - `review_count` (integer | null, optional)
-- `shipping_price` (number | null, optional)
+- `shipping_price` (number | null, optional): 0 when the delivery line says delivery is free. Null otherwise: the page gives no other delivery price.
 
 ## FAQ
 
@@ -62,7 +64,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, price, images, rating, seller, reviews, currency, delivery, discount, ships_to, variants, condition, breadcrumb, list_price, availability, product_code, review_count, shipping_price.
+It returns url, name, price, coupon, images, rating, seller, reviews, currency, delivery, discount, ships_to, variants, condition, breadcrumb, deal_label, list_price, availability, product_code, review_count, shipping_price.
 
 ### Do I need to be logged in to ciceksepeti.com?
 

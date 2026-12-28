@@ -1,10 +1,10 @@
 # Get Desigual product
 
-Automatically get Desigual product on desigual.com. Read one product of the online store of Desigual (desigual.com) from its link or its id, as Search Desigual products returns them. Returns name, price and currency, price before the discount, discount, lowest price of the last 30 days when the store gives it, sale label, pictures, colour, every size with whether it can be bought, the other colours with their links, description, composition, model's height and size, category, and the delivery and returns lines of the page. availability is the page's stock line when the product is sold out; otherwise the page shows no stock line and it is the delivery line. The store gives free delivery from a minimum order, so shipping_price is null. The store shows no ratings and no reviews. country reads the product in the store of another country in Desigual's country picker, with its price, currency and language; without it, the store of the link is used, or Spain. A product the store does not have fails with cause not_found, and so does a link that the store sends to another product.
+Automatically get Desigual product on desigual.com. Read one product of the online store of Desigual (desigual.com) from its link or its id, as Search Desigual products returns them. Returns name, price and currency, price before the discount, discount, lowest price of the last 30 days when the store gives it, sale label, pictures, colour, every size with whether it can be bought, the other colours with their links, description, composition, model's height and size, category, and the delivery and returns lines of the page. coupon is the lower price that members get, when the page shows one, as during the private sales. availability is the page's stock line when the product is sold out; otherwise the page shows no stock line and it is the delivery line. The store gives free delivery from a minimum order, so shipping_price is null. The store shows no ratings and no reviews. country reads the product in the store of another country in Desigual's country picker, with its price, currency and language; without it, the store of the link is used, or Spain. A product the store does not have fails with cause not_found, and so does a link that the store sends to another product.
 
 - Site: desigual.com
 - Address: `reduck/desigual.com/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,12 +26,13 @@ npx @reduck-ai/cli@latest run --script reduck/desigual.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
+- `price` (number | null, required): The price without an account.
 - `images` (array, required)
 - `currency` (string | null, required)
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
 - `label` (string | null, optional): The label above the name, for example Special Prices or Outlet.
+- `coupon` (string | null, optional): The lower price that members of the store get, in the words of the page, for example 69,96 € Para miembros: the shopper registers or signs in to pay it. Null when the page shows none.
 - `rating` (number | null, optional): Null: the store shows no ratings.
 - `options` (array, optional): The colour and size pickers of the page.
 - `returns` (string | null, optional)
@@ -40,14 +41,14 @@ npx @reduck-ai/cli@latest run --script reduck/desigual.com/get-product
 - `ships_to` (string | null, optional): The country selected in the store's country picker, in its words.
 - `condition` (string | null, optional): Null: the page states no condition.
 - `master_id` (string | null, optional): The code all colours of the product share.
-- `list_price` (number | null, optional): The struck-through price. Null when the product is not reduced.
+- `list_price` (number | null, optional): The original price, before the discount. Null when the product is not reduced.
 - `model_size` (string | null, optional)
 - `composition` (object, optional)
 - `description` (string | null, optional)
 - `availability` (string | null, optional): The page's stock line when the product is sold out, else its delivery line.
 - `model_height` (string | null, optional)
 - `review_count` (integer | null, optional): Null: the store shows no reviews.
-- `discount_label` (string | null, optional): The discount beside the price, for example -30%.
+- `discount_label` (string | null, optional): The discount from the original price, for example -30%.
 - `shipping_price` (number | null, optional): Null: the page gives free delivery from a minimum order, and no delivery price.
 - `lowest_price_30_days` (number | null, optional): The figure the store gives beside the discount, when it gives one.
 
@@ -55,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/desigual.com/get-product
 
 ### What does "Get Desigual product" do?
 
-Read one product of the online store of Desigual (desigual.com) from its link or its id, as Search Desigual products returns them. Returns name, price and currency, price before the discount, discount, lowest price of the last 30 days when the store gives it, sale label, pictures, colour, every size with whether it can be bought, the other colours with their links, description, composition, model's height and size, category, and the delivery and returns lines of the page. availability is the page's stock line when the product is sold out; otherwise the page shows no stock line and it is the delivery line. The store gives free delivery from a minimum order, so shipping_price is null. The store shows no ratings and no reviews. country reads the product in the store of another country in Desigual's country picker, with its price, currency and language; without it, the store of the link is used, or Spain. A product the store does not have fails with cause not_found, and so does a link that the store sends to another product.
+Read one product of the online store of Desigual (desigual.com) from its link or its id, as Search Desigual products returns them. Returns name, price and currency, price before the discount, discount, lowest price of the last 30 days when the store gives it, sale label, pictures, colour, every size with whether it can be bought, the other colours with their links, description, composition, model's height and size, category, and the delivery and returns lines of the page. coupon is the lower price that members get, when the page shows one, as during the private sales. availability is the page's stock line when the product is sold out; otherwise the page shows no stock line and it is the delivery line. The store gives free delivery from a minimum order, so shipping_price is null. The store shows no ratings and no reviews. country reads the product in the store of another country in Desigual's country picker, with its price, currency and language; without it, the store of the link is used, or Spain. A product the store does not have fails with cause not_found, and so does a link that the store sends to another product.
 
 ### How do I automatically get Desigual product on desigual.com?
 
@@ -71,7 +72,7 @@ Optional: id, url, country.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, label, price, images, rating, options, returns, category, currency, delivery, ships_to, condition, master_id, list_price, model_size, composition, description, availability, model_height, review_count, discount_label, shipping_price, lowest_price_30_days.
+It returns id, url, name, brand, color, label, price, coupon, images, rating, options, returns, category, currency, delivery, ships_to, condition, master_id, list_price, model_size, composition, description, availability, model_height, review_count, discount_label, shipping_price, lowest_price_30_days.
 
 ### Do I need to be logged in to desigual.com?
 

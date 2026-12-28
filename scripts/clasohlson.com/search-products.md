@@ -4,7 +4,7 @@ Automatically search Clas Ohlson products on clasohlson.com. Search Clas Ohlson 
 
 - Site: clasohlson.com
 - Address: `reduck/clasohlson.com/search-products`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-27 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,9 +18,8 @@ npx @reduck-ai/cli@latest run --script reduck/clasohlson.com/search-products
 ## Input
 
 - `query` (string, required): Free-text search query, as typed in the site's search box. Words in the store's language match best: Swedish, or Norwegian and Finnish with country.
-- `page` (integer, optional): Result page, from 1. has_next_page says when to stop.
+- `page` (integer, optional): Result page, from 1 (18 results a page: the site has no other page size). has_next_page says when to stop.
 - `sort` (string, optional): Sort order of the site: popular (Mest populär, the default), rating (Kundomdömen), newest (Senast inkommet), price_desc (Högsta pris), price_asc (Lägsta pris).
-- `limit` (integer, optional): Keep only the first results of the page.
 - `country` (string, optional): The country to deliver to, among those of the site's country picker: SE (Sweden, the default), NO (Norway) or FI (Finland). The search runs in that country's store, in its language and currency.
 
 ## Output
@@ -50,7 +49,7 @@ You do not need one. "Search Clas Ohlson products" drives the real clasohlson.co
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, limit, country.
+Required: query. Optional: page, sort, country.
 
 ### What does it return?
 

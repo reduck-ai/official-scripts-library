@@ -4,7 +4,7 @@ Automatically search DICK'S products on dickssportinggoods.com. Search DICK'S Sp
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/search-products`
-- Updated: 2026-12-21 (v9)
+- Updated: 2026-12-27 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/search-prod
 
 ### What does "Search DICK'S products" do?
 
-Search DICK'S Sporting Goods (US) by free-text query, with the site's sort orders, page sizes (48, 96 or 144) and its filters (brand, category, color, price band, rating and the product's own attributes). Returns one page of products in the site's order: product id, name, brand, link, price range and regular price in US dollars, discount, rating, review count, badge and colors, plus the total count, has_next_page and the filters the site offers for the search, each value with its count and the string to pass back. With a US ZIP code, each product names that delivery place as the site does ("Ship to 10001"); the site delivers in the US only. A query with one match, or a product id, returns that one product. The site sends some queries (a category word such as golf balls) to a category page: then items is empty and landing_page_url gives that page. A query with no match returns an empty list.
+Search DICK'S Sporting Goods (US) by free-text query, with the site's sort orders, page sizes (48, 96 or 144) and its filters (brand, category, color, price band, rating and the product's own attributes). Returns one page of products in the site's order: product id, name, brand, link, price range and regular price in US dollars, discount, the coupon (what to do to pay less, such as "Buy 2 for $40") and the promotion line of the card, rating, review count, badge and colors, plus the total count, has_next_page and the filters the site offers for the search, each value with its count and the string to pass back. With a US ZIP code, each product names that delivery place as the site does ("Ship to 10001"); the site delivers in the US only. A query with one match, or a product id, returns that one product. The site sends some queries (a category word such as golf balls) to a category page: then items is empty and landing_page_url gives that page. A query with no match returns an empty list.
 
 ### How do I automatically search DICK'S products on dickssportinggoods.com?
 

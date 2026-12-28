@@ -4,7 +4,7 @@ Automatically get ASUS store product on asus.com. Read one product page of an AS
 
 - Site: asus.com
 - Address: `reduck/asus.com/get-product`
-- Updated: 2026-12-23 (v5)
+- Updated: 2026-12-27 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/asus.com/get-product
 - `name` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional): ASUS Store price (starting at), null when the store shows none. On a ROG page, the price of part_number.
+- `coupon` (string | null, optional): What the shopper must do to pay less than price. The product pages show none, so it is null: the saving in discount_label is already in price.
 - `rating` (number | null, optional)
 - `buy_url` (string | null, optional)
 - `currency` (string | null, optional)
@@ -77,7 +78,7 @@ Required: url. Optional: country, part_number.
 
 ### What does it return?
 
-It returns url, name, tabs, brand, price, colors, images, rating, buy_url, country, currency, delivery, ships_to, condition, buy_status, list_price, model_name, price_text, product_id, breadcrumbs, description, part_number, availability, lowest_price, review_count, stock_status, price_wording, configurations, discount_label, shipping_price, list_price_text, awards_and_reviews, lowest_price_label.
+It returns url, name, tabs, brand, price, colors, coupon, images, rating, buy_url, country, currency, delivery, ships_to, condition, buy_status, list_price, model_name, price_text, product_id, breadcrumbs, description, part_number, availability, lowest_price, review_count, stock_status, price_wording, configurations, discount_label, shipping_price, list_price_text, awards_and_reviews, lowest_price_label.
 
 ### Do I need to be logged in to asus.com?
 

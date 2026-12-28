@@ -4,7 +4,7 @@ Automatically search Blancheporte products on blancheporte.fr. Search Blanchepor
 
 - Site: blancheporte.fr
 - Address: `reduck/blancheporte.fr/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-27 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

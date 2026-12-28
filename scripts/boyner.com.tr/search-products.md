@@ -4,7 +4,7 @@ Automatically search Boyner products on boyner.com.tr. Search products on boyner
 
 - Site: boyner.com.tr
 - Address: `reduck/boyner.com.tr/search-products`
-- Updated: 2026-12-25 (v1)
+- Updated: 2026-12-27 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get AliExpress product on aliexpress.com. Get the details of one A
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/get-product`
-- Updated: 2026-12-25 (v19)
+- Updated: 2026-12-27 (v21)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,7 +29,8 @@ npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required): Price of the selected variant: the one the page selects (often its cheapest, which can be another option than the one you want), or sku_id. variants gives the price of each one.
+- `price` (number | null, required): Price of the selected variant: the one the page selects (often its cheapest, which can be another option than the one you want), or sku_id. variants gives the price of each one. The coupon is not taken off it.
+- `coupon` (string | null, required): What the page says the shopper must do to pay less than price, in its words: use a coupon ("$3.00 off over $80.00"), buy several ("$11.69 each, ≥ 10 pieces") or pay with AliExpress coins ("Extra 5% off with coins"). Several are separated by "; ". An offer of a payment service (Klarna) is in payment_offer. Null when the page shows none.
 - `currency` (string | null, required)
 - `ships_to` (string | null, required): The Ship to country the page's delivery is for, as AliExpress's Ship to picker names it, e.g. "United States" or "France": every field is as the page shows it for that country. Null when the page names none.
 - `variants` (array, required)
@@ -40,9 +41,10 @@ npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product
 - `rating` (number | null, optional)
 - `seller` (object, optional)
 - `sku_id` (string | null, optional): The selected variant; Add AliExpress product to cart adds it when no sku_id is given.
-- `coupons` (array, optional): The coupons and conditional discounts the page shows under the price, each in its words, e.g. "15,00€ Rabatt auf 139,00€". They are not taken off price.
+- `coupons` (array, optional): The store and platform coupons the page shows under the price, each in its words, e.g. "15,00€ Rabatt auf 139,00€". They are in coupon too, and not taken off price.
 - `returns` (string | null, optional): The returns line, e.g. "Rückgabe bis 90 Tage kostenlos". Null when the page shows none.
 - `delivery` (string | null, optional): The delivery date line of that option, in the page's words, e.g. "Zustellung: Um Dez 18 - 26". Null when the page shows none, as when it cannot deliver to the browser's address.
+- `discount` (string | null, optional): The percent off beside the price, in the page's words, e.g. "50% off". Null when the page shows none.
 - `tax_note` (string | null, optional): The line under the price about VAT and import duties, e.g. "Preis inkl. MwSt. | Zölle werden an der Kasse berechnet". Null when the page shows none.
 - `condition` (string | null, optional): Null: AliExpress product pages show no condition.
 - `sold_text` (string | null, optional)
@@ -53,13 +55,14 @@ npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product
 - `review_count` (integer | null, optional)
 - `payment_offer` (string | null, optional): The payment offer line under the price, e.g. "Genießen Sie bis zu 33 € Rabatt beim Checkout mit Klarna".
 - `shipping_text` (string | null, optional): The shipping line of the selected delivery option, in the page's words, e.g. "Standard: Kostenloser Versand", "Standard: 5,47€" or "Kostenloser Versand · Versand von Germany". When the page cannot deliver the product to the browser's address, its words for that: "Dieses Produkt kann nicht an Ihre Adresse versendet werden. Wählen Sie ein anderes Produkt oder eine andere Adresse aus."
+- `original_price` (number | null, optional): The struck-through price beside the price, in currency. Null when the page shows none, as is usual in the EU.
 - `shipping_price` (number | null, optional): What delivery of the selected variant adds to price, in currency: 0 when the page says shipping is free. Null when the page shows no amount in that currency, or no delivery (a sold-out sku_id, or an address the page cannot deliver to).
 
 ## FAQ
 
 ### What does "Get AliExpress product" do?
 
-Fetch one AliExpress product from its id or its product page link (as returned by Search AliExpress products), optionally on one variant (sku_id). Returns the title; the price and currency of the selected variant (the one the page selects, often its cheapest, or the sku_id asked; variants gives each variant's price); its shipping cost and shipping line, its delivery line and where it ships from (ships_from, as the page writes it), the returns line and the tax line under the price, store coupons and payment offers in the page's words (never taken off the price); availability, rating, review count, sold-count text, images, category, badges; the seller (store name, store id, seller id, positive feedback rate, followers, country); and every variant with its sku id, options, price, stock line and whether it can be bought. When the page says the product cannot be shipped to the browser's address, shipping_text holds that line, shipping_price and delivery are null and available is false: a search card's "local shipping" banner does not prove delivery. A sold-out variant asked by sku_id comes back with available false, and no shipping or delivery. Prices and texts follow the AliExpress site and currency of the browser. An unknown product, a sku_id the product does not have, a product AliExpress does not sell in the browser's region, or a link that is not a product page fails with an error that says so.
+Fetch one AliExpress product from its id or its product page link (as returned by Search AliExpress products), optionally on one variant (sku_id). Returns the title; the price and currency of the selected variant (the one the page selects, often its cheapest, or the sku_id asked; variants gives each variant's price), with the struck-through original price and the percent off when the page shows them; coupon, what the page says to do to pay less (use a coupon, buy several, pay with coins), never taken off the price; its shipping cost and shipping line, its delivery line and where it ships from (ships_from, as the page writes it), the returns line, the tax line under the price and payment offers in the page's words; availability, rating, review count, sold-count text, images, category, badges; the seller (store name, store id, seller id, positive feedback rate, followers, country); and every variant with its sku id, options, price, stock line and whether it can be bought. When delivery is free only above a minimum basket, shipping_text says so and shipping_price is null. When the page says the product cannot be shipped to the browser's address, shipping_text holds that line, shipping_price and delivery are null and available is false: a search card's "local shipping" banner does not prove delivery. A sold-out variant asked by sku_id comes back with available false, and no shipping or delivery. Prices and texts follow the AliExpress site and currency of the browser, or of the country passed. An unknown product, a sku_id the product does not have, a product AliExpress does not sell in the browser's region, or a link that is not a product page fails with an error that says so.
 
 ### How do I automatically get AliExpress product on aliexpress.com?
 
@@ -75,7 +78,7 @@ Required: product. Optional: sku_id, country.
 
 ### What does it return?
 
-It returns url, name, price, badges, images, rating, seller, sku_id, coupons, returns, currency, delivery, ships_to, tax_note, variants, available, condition, productId, sold_text, price_text, ships_from, category_id, availability, review_count, payment_offer, shipping_text, shipping_price.
+It returns url, name, price, badges, coupon, images, rating, seller, sku_id, coupons, returns, currency, delivery, discount, ships_to, tax_note, variants, available, condition, productId, sold_text, price_text, ships_from, category_id, availability, review_count, payment_offer, shipping_text, original_price, shipping_price.
 
 ### Do I need to be logged in to aliexpress.com?
 

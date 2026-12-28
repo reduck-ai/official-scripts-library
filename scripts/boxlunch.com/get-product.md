@@ -4,7 +4,7 @@ Automatically get BoxLunch product on boxlunch.com. Get one BoxLunch (boxlunch.c
 
 - Site: boxlunch.com
 - Address: `reduck/boxlunch.com/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/boxlunch.com/get-product
 - `id` (string, required): Product id, for Get BoxLunch product.
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The price shown, in US dollars. When price_is_from is true, the lowest price of the sizes. A "buy one, get one" offer (see promotions) is not in it.
+- `price` (number | null, required): The price shown, in US dollars. When price_is_from is true, the lowest price of the sizes. A "buy one, get one" offer or a code (see coupon) is not in it.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words: a code to enter at checkout with the saving it gives ("50% Off + Extra 50% Off, Code: EXTRA50": the extra 50% is not in price), or a "buy one, get one" offer ("BOGO 30% Off"). Null when the page shows none.
 - `images` (array, required): The pictures of the gallery, main one first.
 - `rating` (number | null, required): Average customer rating out of 5. Null when no one rated the product.
 - `license` (string | null, required): The franchise the page names, for example "Cars | Disney Pixar".
@@ -66,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, price, images, rating, license, options, reviews, currency, delivery, ships_to, variants, condition, master_id, list_price, promotions, breadcrumbs, description, availability, restrictions, review_count, price_is_from, shipping_price.
+It returns id, url, name, price, coupon, images, rating, license, options, reviews, currency, delivery, ships_to, variants, condition, master_id, list_price, promotions, breadcrumbs, description, availability, restrictions, review_count, price_is_from, shipping_price.
 
 ### Do I need to be logged in to boxlunch.com?
 

@@ -1,10 +1,10 @@
 # Get AT&T product
 
-Automatically get AT&T product on att.com. Read one product of AT&T's online store from its page URL (a phone, tablet, watch or accessory, as search-products and list_deals return it). Returns its SKU and product id, name, brand, model, colour and capacity, price and price before discount in USD, every pricing option the page offers (installment plan with its monthly price and term, full price) with the trade-in and other promotions of each, stock, rating and review count, pictures, description, key features, breadcrumb, delivery options, and the other variants (colour, capacity) with their URL and stock. An address that is not a product page is refused.
+Automatically get AT&T product on att.com. Read one product of AT&T's online store from its page URL (a phone, tablet, watch or accessory, as search-products and list_deals return it). Returns its SKU and product id, name, brand, model, colour and capacity, price and price before discount in USD, the page's offer tiles as coupon (what the shopper must do to pay less: a new line, a trade-in, an eligible plan), every pricing option the page offers (installment plan with its monthly price and term, full price) with the trade-in and other promotions of each, stock, rating and review count, pictures, description, key features, breadcrumb, delivery options, and the other variants (colour, capacity) with their URL and stock. An address that is not a product page is refused.
 
 - Site: att.com
 - Address: `reduck/att.com/get-product`
-- Updated: 2026-12-23 (v3)
+- Updated: 2026-12-28 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,9 @@ npx @reduck-ai/cli@latest run --script reduck/att.com/get-product
 
 - `url` (string, required): The page read.
 - `name` (string, required): Name of the variant as the page shows it.
+- `coupon` (string | null, required): What the shopper must do to pay less and what it saves, in AT&T's words: each offer tile of the page, its heading then its terms (Get iPhone 17 Pro 256GB for $4.43/mo. Save when you order online. Requires new line & eligible plan...), one per line. Null when the page shows none.
 - `images` (array, required): Pictures of the product, main first.
+- `offers` (array, required): The offer tiles of the page, in its order.
 - `sku_id` (string, required): AT&T SKU id of the variant the page shows.
 - `variations` (array, required): Every variant of the product (colour, capacity), the one read included.
 - `price_options` (array, required): Each way to pay the page offers.
@@ -32,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/att.com/get-product
 - `brand` (string | null, optional): Manufacturer.
 - `color` (string | null, optional): Colour of the variant.
 - `model` (string | null, optional): Model name.
-- `price` (number | null, optional): Full price of the variant to buy it outright, in USD, as the full-price option gives it.
+- `price` (number | null, optional): Full price of the variant to buy it outright, in USD, as the full-price option gives it, with no offer.
 - `rating` (number | null, optional): Average star rating out of 5.
 - `capacity` (string | null, optional): Storage capacity of the variant, as AT&T writes it (256 GB).
 - `currency` (string, optional): USD.
@@ -54,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/att.com/get-product
 
 ### What does "Get AT&T product" do?
 
-Read one product of AT&T's online store from its page URL (a phone, tablet, watch or accessory, as search-products and list_deals return it). Returns its SKU and product id, name, brand, model, colour and capacity, price and price before discount in USD, every pricing option the page offers (installment plan with its monthly price and term, full price) with the trade-in and other promotions of each, stock, rating and review count, pictures, description, key features, breadcrumb, delivery options, and the other variants (colour, capacity) with their URL and stock. An address that is not a product page is refused.
+Read one product of AT&T's online store from its page URL (a phone, tablet, watch or accessory, as search-products and list_deals return it). Returns its SKU and product id, name, brand, model, colour and capacity, price and price before discount in USD, the page's offer tiles as coupon (what the shopper must do to pay less: a new line, a trade-in, an eligible plan), every pricing option the page offers (installment plan with its monthly price and term, full price) with the trade-in and other promotions of each, stock, rating and review count, pictures, description, key features, breadcrumb, delivery options, and the other variants (colour, capacity) with their URL and stock. An address that is not a product page is refused.
 
 ### How do I automatically get AT&T product on att.com?
 
@@ -70,7 +72,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, kind, name, brand, color, model, price, images, rating, sku_id, capacity, currency, delivery, features, in_stock, ships_to, condition, breadcrumb, list_price, product_id, variations, description, availability, review_count, price_options, shipping_price, delivery_options.
+It returns url, kind, name, brand, color, model, price, coupon, images, offers, rating, sku_id, capacity, currency, delivery, features, in_stock, ships_to, condition, breadcrumb, list_price, product_id, variations, description, availability, review_count, price_options, shipping_price, delivery_options.
 
 ### Do I need to be logged in to att.com?
 

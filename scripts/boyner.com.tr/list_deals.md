@@ -4,7 +4,7 @@ Automatically list Boyner outlet deals on boyner.com.tr. List the reduced produc
 
 - Site: boyner.com.tr
 - Address: `reduck/boyner.com.tr/list_deals`
-- Updated: 2026-12-25 (v1)
+- Updated: 2026-12-27 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

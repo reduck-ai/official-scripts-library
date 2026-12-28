@@ -4,7 +4,7 @@ Automatically get Blancheporte product on blancheporte.fr. Read one product of B
 
 - Site: blancheporte.fr
 - Address: `reduck/blancheporte.fr/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-27 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,10 +29,11 @@ npx @reduck-ai/cli@latest run --script reduck/blancheporte.fr/get-product
 - `badge` (string | null, required): The badge on the price, for example "Outlet".
 - `brand` (string | null, required)
 - `color` (string | null, required)
-- `offer` (string | null, required): The shop's current offer on the product, with a promo code.
+- `offer` (string | null, required): The shop's current offer on the product, as its page writes it.
 - `price` (number | null, required): The price the page shows first, in currency. For a set, the price of its first article. With price_from true, other sizes can cost more.
 - `sizes` (array, required): Sizes of this colour with their stock. A bra lists its cups and its band sizes, each in its group. Empty for a set.
 - `colors` (array, required)
+- `coupon` (string | null, required): What the shopper types at checkout to pay less than price: the product's offer with the promo code the site gives for it, for example "-50% dès le 2ème art + livraison gratuite avec votre code promo : 296002". Null when the page shows no offer.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5. Null when nobody rated it.
 - `reviews` (array | null, required): The latest reviews, 20 at most. Empty when nobody reviewed it, null when they could not be read.
@@ -78,7 +79,7 @@ Optional: url, product_id.
 
 ### What does it return?
 
-It returns id, url, care, name, badge, brand, color, offer, price, sizes, colors, images, rating, reviews, currency, delivery, ships_to, condition, breadcrumb, components, list_price, price_from, price_text, price_unit, description, environment, availability, review_count, return_policy, review_summary, shipping_price, delivery_options, rating_breakdown, eco_participation, excluded_from_promo_codes.
+It returns id, url, care, name, badge, brand, color, offer, price, sizes, colors, coupon, images, rating, reviews, currency, delivery, ships_to, condition, breadcrumb, components, list_price, price_from, price_text, price_unit, description, environment, availability, review_count, return_policy, review_summary, shipping_price, delivery_options, rating_breakdown, eco_participation, excluded_from_promo_codes.
 
 ### Do I need to be logged in to blancheporte.fr?
 

@@ -4,7 +4,7 @@ Automatically get Best Buy product on bestbuy.com. Get one Best Buy (US) product
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/get-product`
-- Updated: 2026-12-20 (v11)
+- Updated: 2026-12-27 (v13)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,7 +29,8 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.com/get-product
 - `sku` (string, required)
 - `url` (string, required): The product page of this SKU.
 - `name` (string, required)
-- `price` (number | null, required): Price in US dollars, before tax and shipping. Null when the product is inactive or Best Buy shows the price only in the cart (price_message).
+- `price` (number | null, required): Price in US dollars, before tax and shipping, without the coupon. Null when the product is inactive or Best Buy shows the price only in the cart (price_message).
+- `coupon` (string | null, required): What the shopper must do to pay less than price, and what it saves, in the page's words: be a paying My Best Buy member ("My Best Buy\nPlus and Total members save $22."), or select a coupon on the page ("Save $20.00 with coupon\nSelect to apply"). With several, all of them, one after the other. An offer that lowers the price of another item, a gift and a utility company's rebate are not part of it. Null when the page shows none.
 - `offers` (array, required): Every offer the page lists for this product, this SKU's included: other sellers and conditions, each its own SKU. Empty for an inactive product.
 - `rating` (number | null, required): Average customer rating out of 5 that the page shows, Best Buy's own or one syndicated from another Best Buy site (rating_source). Null when the page says "Not yet reviewed".
 - `seller` (string | null, required): "Best Buy", or the Marketplace seller's name. Null when the page names none (inactive product).
@@ -79,7 +80,7 @@ Required: sku. Optional: zipCode.
 
 ### What does it return?
 
-It returns sku, upc, url, name, brand, model, price, images, offers, rating, seller, status, savings, category, currency, delivery, shipping, ships_to, condition, image_url, description, availability, button_state, review_count, price_message, rating_source, regular_price, shipping_price, specifications, can_add_to_cart, sold_by_best_buy, is_constrained_high_velocity.
+It returns sku, upc, url, name, brand, model, price, coupon, images, offers, rating, seller, status, savings, category, currency, delivery, shipping, ships_to, condition, image_url, description, availability, button_state, review_count, price_message, rating_source, regular_price, shipping_price, specifications, can_add_to_cart, sold_by_best_buy, is_constrained_high_velocity.
 
 ### Do I need to be logged in to bestbuy.com?
 

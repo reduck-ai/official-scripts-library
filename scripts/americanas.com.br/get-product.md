@@ -1,10 +1,10 @@
 # Get Americanas product
 
-Automatically get Americanas product on americanas.com.br. Fetch one Americanas (americanas.com.br) product page by its URL, as search-products returns it, for a Brazilian postcode (CEP) when zipCode gives one: SKU id, product id, name, brand, price (the first price the page shows, the Pix price when there is one, null when it is out of stock), list price, discount, currency, images, stock, rating and review count, seller, condition, GTIN, breadcrumb, description, specifications, the variants (colour, size) with the selected one and the link of each, and the extended warranty options. With zipCode, the price and the stock are those of that place, and it also returns ships_to (the place the page names), the delivery line, the delivery price and the availability line. Without it the page gives no delivery, so these are null. Prices are in Brazilian reais. A link to a product the store no longer has fails with a not-found error, and a postcode the store does not know is refused.
+Automatically get Americanas product on americanas.com.br. Fetch one Americanas (americanas.com.br) product page by its URL, as search-products returns it, for a Brazilian postcode (CEP) when zipCode gives one: SKU id, product id, name, brand, price (the first price the page shows, the Pix price when there is one, null when it is out of stock), the coupon the page shows beside the price (for example "cupom SONO10", a code to type in the basket; null when none), list price, discount, currency, images, stock, rating and review count, seller, condition, GTIN, breadcrumb, description, specifications, the variants (colour, size) with the selected one and the link of each, and the extended warranty options. With zipCode, the price and the stock are those of that place, and it also returns ships_to (the place the page names), the delivery line, the delivery price and the availability line. Without it the page gives no delivery, so these are null. Prices are in Brazilian reais. A link to a product the store no longer has fails with a not-found error, and a postcode the store does not know is refused.
 
 - Site: americanas.com.br
 - Address: `reduck/americanas.com.br/get-product`
-- Updated: 2026-12-23 (v3)
+- Updated: 2026-12-27 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/americanas.com.br/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The first price the page shows: the Pix price when the store gives one. Null when the product is out of stock: the page then shows no price.
+- `coupon` (string | null, required): The coupon the page shows beside the price, in its words, for example "cupom SONO10": a code to type in the basket to pay less than price. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -52,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/americanas.com.br/get-product
 
 ### What does "Get Americanas product" do?
 
-Fetch one Americanas (americanas.com.br) product page by its URL, as search-products returns it, for a Brazilian postcode (CEP) when zipCode gives one: SKU id, product id, name, brand, price (the first price the page shows, the Pix price when there is one, null when it is out of stock), list price, discount, currency, images, stock, rating and review count, seller, condition, GTIN, breadcrumb, description, specifications, the variants (colour, size) with the selected one and the link of each, and the extended warranty options. With zipCode, the price and the stock are those of that place, and it also returns ships_to (the place the page names), the delivery line, the delivery price and the availability line. Without it the page gives no delivery, so these are null. Prices are in Brazilian reais. A link to a product the store no longer has fails with a not-found error, and a postcode the store does not know is refused.
+Fetch one Americanas (americanas.com.br) product page by its URL, as search-products returns it, for a Brazilian postcode (CEP) when zipCode gives one: SKU id, product id, name, brand, price (the first price the page shows, the Pix price when there is one, null when it is out of stock), the coupon the page shows beside the price (for example "cupom SONO10", a code to type in the basket; null when none), list price, discount, currency, images, stock, rating and review count, seller, condition, GTIN, breadcrumb, description, specifications, the variants (colour, size) with the selected one and the link of each, and the extended warranty options. With zipCode, the price and the stock are those of that place, and it also returns ships_to (the place the page names), the delivery line, the delivery price and the availability line. Without it the page gives no delivery, so these are null. Prices are in Brazilian reais. A link to a product the store no longer has fails with a not-found error, and a postcode the store does not know is refused.
 
 ### How do I automatically get Americanas product on americanas.com.br?
 
@@ -68,7 +69,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, images, rating, seller, currency, delivery, in_stock, ships_to, variants, condition, breadcrumb, list_price, product_id, description, availability, review_count, shipping_price, specifications, discount_percent, warranty_options.
+It returns id, url, gtin, name, brand, price, coupon, images, rating, seller, currency, delivery, in_stock, ships_to, variants, condition, breadcrumb, list_price, product_id, description, availability, review_count, shipping_price, specifications, discount_percent, warranty_options.
 
 ### Do I need to be logged in to americanas.com.br?
 

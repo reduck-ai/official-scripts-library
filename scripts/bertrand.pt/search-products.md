@@ -4,7 +4,7 @@ Automatically search Bertrand books on bertrand.pt. Search the books of Bertrand
 
 - Site: bertrand.pt
 - Address: `reduck/bertrand.pt/search-products`
-- Updated: 2026-12-26 (v4)
+- Updated: 2026-12-27 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/bertrand.pt/search-products
 
 - `page` (integer, required)
 - `items` (array, required)
-- `filters` (array, required)
+- `filters` (array | null, required): Null when the site refused its filter panel to this browser: the results are still those of the search.
 - `total_results` (integer | null, required)
 - `currency` (string | null, optional)
 - `has_more` (boolean, optional)

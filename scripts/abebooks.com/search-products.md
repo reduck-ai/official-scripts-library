@@ -1,10 +1,10 @@
 # Search AbeBooks listings
 
-Automatically search AbeBooks listings on abebooks.com. Search AbeBooks.com by keywords, title, author or ISBN, with the site's sort orders and filters (condition, binding, first edition, signed, dust jacket, seller pictures, print on demand, product type, language, price range). Returns one page of 30 listings: each listing is one copy offered by one seller, with its id, URL, name, author, publisher line, ISBN, price in US dollars, condition, quantity available, shipping price, the "Ships from ... to ..." line and its destination for the chosen country (U.S.A. by default), seller name, URL and rating, the seller's description, and its picture. A listing that does not ship to the country says so in delivery, with no shipping price. Listings carry no product rating. has_next_page is false on the last page; a search with no match returns an empty list.
+Automatically search AbeBooks listings on abebooks.com. Search AbeBooks.com by keywords, title, author or ISBN, with the site's sort orders and filters (condition, binding, first edition, signed, dust jacket, seller pictures, print on demand, product type, language, price range). Returns one page of 30 listings: each listing is one copy offered by one seller, with its id, URL, name, author, publisher line, ISBN, price in US dollars, the seller's offer when the card shows one (coupon, for example "Buy 3 items, get 5% off from this seller", never taken off price), condition, quantity available, shipping price, the "Ships from ... to ..." line and its destination for the chosen country (U.S.A. by default), seller name, URL and rating, the seller's description, and its picture. A listing that does not ship to the country says so in delivery, with no shipping price. Listings carry no product rating. has_next_page is false on the last page; a search with no match returns an empty list.
 
 - Site: abebooks.com
 - Address: `reduck/abebooks.com/search-products`
-- Updated: 2026-12-24 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -49,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/abebooks.com/search-products
 
 ### What does "Search AbeBooks listings" do?
 
-Search AbeBooks.com by keywords, title, author or ISBN, with the site's sort orders and filters (condition, binding, first edition, signed, dust jacket, seller pictures, print on demand, product type, language, price range). Returns one page of 30 listings: each listing is one copy offered by one seller, with its id, URL, name, author, publisher line, ISBN, price in US dollars, condition, quantity available, shipping price, the "Ships from ... to ..." line and its destination for the chosen country (U.S.A. by default), seller name, URL and rating, the seller's description, and its picture. A listing that does not ship to the country says so in delivery, with no shipping price. Listings carry no product rating. has_next_page is false on the last page; a search with no match returns an empty list.
+Search AbeBooks.com by keywords, title, author or ISBN, with the site's sort orders and filters (condition, binding, first edition, signed, dust jacket, seller pictures, print on demand, product type, language, price range). Returns one page of 30 listings: each listing is one copy offered by one seller, with its id, URL, name, author, publisher line, ISBN, price in US dollars, the seller's offer when the card shows one (coupon, for example "Buy 3 items, get 5% off from this seller", never taken off price), condition, quantity available, shipping price, the "Ships from ... to ..." line and its destination for the chosen country (U.S.A. by default), seller name, URL and rating, the seller's description, and its picture. A listing that does not ship to the country says so in delivery, with no shipping price. Listings carry no product rating. has_next_page is false on the last page; a search with no match returns an empty list.
 
 ### How do I automatically search AbeBooks listings on abebooks.com?
 

@@ -4,7 +4,7 @@ Check which Dealroom account this browser is signed in to: email, name and user 
 
 - Site: dealroom.co
 - Address: `reduck/dealroom.co/whoami`
-- Updated: 2026-11-30 (v10)
+- Updated: 2026-12-26 (v11)
 - Author: Reduck AI (reduck)
 
 ## About

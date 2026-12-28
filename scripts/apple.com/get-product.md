@@ -4,7 +4,7 @@ Automatically get Apple Store product on apple.com. Get one Apple Store (US) pro
 
 - Site: apple.com
 - Address: `reduck/apple.com/get-product`
-- Updated: 2026-12-20 (v11)
+- Updated: 2026-12-27 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -34,6 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/apple.com/get-product
 - `color` (string | null, optional)
 - `price` (number | null, optional): Current price in currency. On a configuration page, the price of the configuration asked for, else the lowest price the page shows. Null for a plan billed by month or year, such as AppleCare+: price_text gives its price.
 - `badges` (array, optional): The labels next to the product, for example New.
+- `coupon` (string | null, optional): What the shopper can do to pay less than price, and what it saves, in the page's words: the trade-in credit line ("Get $35–$855 for your trade-in.") and each carrier deal, named by its carrier ("T-Mobile: Save up to $1099 with an eligible trade-in in any condition."), joined by "; ". price never includes them. Null when the page shows none, as on most product pages.
 - `images` (array, optional): The product's pictures as the page shows them, main image first. On a configuration page whose link or part number chooses a color, only the pictures of that color: the picture of the configuration, then the page's gallery for that color. On a configuration page with no color chosen, the page's gallery, which shows every color.
 - `rating` (null, optional): Always null: the Apple Store shows no customer ratings.
 - `seller` (string, optional): Always Apple.
@@ -83,7 +84,7 @@ Required: product. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, badges, images, rating, seller, country, currency, delivery, sections, ships_to, variants, available, condition, exclusive, financing, image_url, page_type, breadcrumb, list_price, price_text, description, refurbished, return_days, availability, free_returns, review_count, compatibility, shipping_cost, shipping_price, offer_availability.
+It returns id, url, name, brand, color, price, badges, coupon, images, rating, seller, country, currency, delivery, sections, ships_to, variants, available, condition, exclusive, financing, image_url, page_type, breadcrumb, list_price, price_text, description, refurbished, return_days, availability, free_returns, review_count, compatibility, shipping_cost, shipping_price, offer_availability.
 
 ### Do I need to be logged in to apple.com?
 

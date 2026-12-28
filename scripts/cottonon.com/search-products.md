@@ -1,10 +1,10 @@
 # Search Cotton On products
 
-Automatically search Cotton On products on cottonon.com. Search Cotton On (cottonon.com) by free text, with the site's sort orders, its filter bar (brand, size, colour as name:value) and a price range. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own products and prices. Returns one page of 60 results: each product's id, URL, name, price, price before discount, picture, rating and review count, promotion line and colour count, the total count and whether a next page exists. Prices are in currency, that of the country. ships_to is the country the page names. A search with no match returns an empty list.
+Automatically search Cotton On products on cottonon.com. Search Cotton On (cottonon.com) by free text, with the site's sort orders, its filter bar (brand, size, colour as name:value) and a price range. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own products and prices. Returns one page of 60 results: each product's id, URL, name, price, price before discount, coupon, picture, rating and review count, promotion line and colour count, the total count and whether a next page exists. coupon is what the shopper must do to pay less than price: buy several, or type the code the page gives for sale items; it is null when the promotion is already in price. Prices are in currency, that of the country. ships_to is the country the page names. A search with no match returns an empty list.
 
 - Site: cottonon.com
 - Address: `reduck/cottonon.com/search-products`
-- Updated: 2026-12-23 (v4)
+- Updated: 2026-12-27 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,12 +34,13 @@ npx @reduck-ai/cli@latest run --script reduck/cottonon.com/search-products
 - `currency` (string | null, required): ISO 4217 code of every price, as the page gives it.
 - `has_next_page` (boolean, required)
 - `total` (integer | null, optional)
+- `sign_up_offer` (string | null, optional): The offer the page makes to a shopper who subscribes, as written ("Join for 20% Off"). The page does not say which products it covers. Null when it shows none.
 
 ## FAQ
 
 ### What does "Search Cotton On products" do?
 
-Search Cotton On (cottonon.com) by free text, with the site's sort orders, its filter bar (brand, size, colour as name:value) and a price range. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own products and prices. Returns one page of 60 results: each product's id, URL, name, price, price before discount, picture, rating and review count, promotion line and colour count, the total count and whether a next page exists. Prices are in currency, that of the country. ships_to is the country the page names. A search with no match returns an empty list.
+Search Cotton On (cottonon.com) by free text, with the site's sort orders, its filter bar (brand, size, colour as name:value) and a price range. country picks the store of one of the nine countries the site delivers to on this address (US by default, AU, NZ, HK, MY, SG, GB, ZA, BR), with its own products and prices. Returns one page of 60 results: each product's id, URL, name, price, price before discount, coupon, picture, rating and review count, promotion line and colour count, the total count and whether a next page exists. coupon is what the shopper must do to pay less than price: buy several, or type the code the page gives for sale items; it is null when the promotion is already in price. Prices are in currency, that of the country. ships_to is the country the page names. A search with no match returns an empty list.
 
 ### How do I automatically search Cotton On products on cottonon.com?
 
@@ -55,7 +56,7 @@ Required: query. Optional: page, sort, country, price_max, price_min, refinement
 
 ### What does it return?
 
-It returns url, page, items, query, total, currency, has_next_page.
+It returns url, page, items, query, total, currency, has_next_page, sign_up_offer.
 
 ### Do I need to be logged in to cottonon.com?
 

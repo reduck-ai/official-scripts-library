@@ -4,7 +4,7 @@ Automatically search Bershka products on bershka.com. Search Bershka France prod
 
 - Site: bershka.com
 - Address: `reduck/bershka.com/search-products`
-- Updated: 2026-12-24 (v7)
+- Updated: 2026-12-28 (v9)
 - Author: Reduck AI (reduck)
 
 ## About

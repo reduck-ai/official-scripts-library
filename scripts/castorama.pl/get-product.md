@@ -1,10 +1,10 @@
 # Get Castorama.pl product
 
-Automatically get Castorama.pl product on castorama.pl. Fetch one castorama.pl (Castorama Poland) product page by its link or its product id, from Search Castorama.pl products. Returns the name, price and struck-through list price in złoty, unit price, rating and review count, the seller (Castorama or a partner seller), the home delivery and store pickup lines with whether each is available, description, features, technical specifications, manuals, pictures and breadcrumb. For products sold by the pack, price is the price of the pack and unit_price the price of a square metre. Price, stock and delivery are for a Polish postcode and its nearest store: pass zipCode, or leave it out for Warsaw (00-001). ships_to names the area. shipping_price is 0 when the product is marked as delivered free, else null, as the site gives the cost only at checkout. An unknown id or a link that is not a product page fails with an error that says so.
+Automatically get Castorama.pl product on castorama.pl. Fetch one castorama.pl (Castorama Poland) product page by its link or its product id, from Search Castorama.pl products. Returns the name, price and struck-through list price in złoty, coupon, unit price, rating and review count, the seller (Castorama or a partner seller), the home delivery and store pickup lines with whether each is available, description, features, technical specifications, manuals, pictures and breadcrumb. For products sold by the pack, price is the price of the pack and unit_price the price of a square metre. coupon gives the promotion lines that the page shows under the price, null when it shows none; an offer on the whole basket that the site announces only on its home page is not in it. Price, stock and delivery are for a Polish postcode and its nearest store: pass zipCode, or leave it out for Warsaw (00-001). ships_to names the area. shipping_price is 0 when the product is marked as delivered free, else null, as the site gives the cost only at checkout. An unknown id or a link that is not a product page fails with an error that says so.
 
 - Site: castorama.pl
 - Address: `reduck/castorama.pl/get-product`
-- Updated: 2026-12-24 (v4)
+- Updated: 2026-12-27 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,10 +24,11 @@ npx @reduck-ai/cli@latest run --script reduck/castorama.pl/get-product
 
 - `url` (string | null, required)
 - `name` (string | null, required)
-- `price` (number | null, required): The price of one piece or one pack, taxes included.
+- `price` (number | null, required): The price of one piece or one pack, taxes included, without the coupon.
 - `productId` (string, required)
 - `unit` (string | null, optional): The unit of unit_price, for example m².
 - `badge` (string | null, optional)
+- `coupon` (string | null, optional): The promotion lines the page shows under the price: what to do to pay less than price, in the site's words. Several are separated by " | ". Null when it shows none.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string | null, optional)
@@ -52,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/castorama.pl/get-product
 
 ### What does "Get Castorama.pl product" do?
 
-Fetch one castorama.pl (Castorama Poland) product page by its link or its product id, from Search Castorama.pl products. Returns the name, price and struck-through list price in złoty, unit price, rating and review count, the seller (Castorama or a partner seller), the home delivery and store pickup lines with whether each is available, description, features, technical specifications, manuals, pictures and breadcrumb. For products sold by the pack, price is the price of the pack and unit_price the price of a square metre. Price, stock and delivery are for a Polish postcode and its nearest store: pass zipCode, or leave it out for Warsaw (00-001). ships_to names the area. shipping_price is 0 when the product is marked as delivered free, else null, as the site gives the cost only at checkout. An unknown id or a link that is not a product page fails with an error that says so.
+Fetch one castorama.pl (Castorama Poland) product page by its link or its product id, from Search Castorama.pl products. Returns the name, price and struck-through list price in złoty, coupon, unit price, rating and review count, the seller (Castorama or a partner seller), the home delivery and store pickup lines with whether each is available, description, features, technical specifications, manuals, pictures and breadcrumb. For products sold by the pack, price is the price of the pack and unit_price the price of a square metre. coupon gives the promotion lines that the page shows under the price, null when it shows none; an offer on the whole basket that the site announces only on its home page is not in it. Price, stock and delivery are for a Polish postcode and its nearest store: pass zipCode, or leave it out for Warsaw (00-001). ships_to names the area. shipping_price is 0 when the product is marked as delivered free, else null, as the site gives the cost only at checkout. An unknown id or a link that is not a product page fails with an error that says so.
 
 ### How do I automatically get Castorama.pl product on castorama.pl?
 
@@ -68,7 +69,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, unit, badge, price, images, rating, seller, manuals, currency, delivery, features, ships_to, condition, price_per, productId, breadcrumb, fulfilment, list_price, unit_price, description, availability, review_count, shipping_price, specifications.
+It returns url, name, unit, badge, price, coupon, images, rating, seller, manuals, currency, delivery, features, ships_to, condition, price_per, productId, breadcrumb, fulfilment, list_price, unit_price, description, availability, review_count, shipping_price, specifications.
 
 ### Do I need to be logged in to castorama.pl?
 

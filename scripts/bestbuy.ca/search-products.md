@@ -4,7 +4,7 @@ Automatically search Best Buy Canada products on bestbuy.ca. Search Best Buy Can
 
 - Site: bestbuy.ca
 - Address: `reduck/bestbuy.ca/search-products`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-27 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

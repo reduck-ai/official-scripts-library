@@ -4,7 +4,7 @@ Automatically get Boyner product on boyner.com.tr. Get one product of boyner.com
 
 - Site: boyner.com.tr
 - Address: `reduck/boyner.com.tr/get-product`
-- Updated: 2026-12-25 (v4)
+- Updated: 2026-12-27 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/boyner.com.tr/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): The first coupon of the page's Kupon box, in its words ("200 TL indirim, Alt Limit: 2.000 TL"): what the shopper collects to pay less than price. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -76,7 +77,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, sizes, badges, colors, gender, images, offers, rating, seller, coupons, category, currency, delivery, in_stock, ships_to, campaigns, condition, attributes, list_price, breadcrumbs, description, availability, review_count, store_pickup, campaign_type, seller_rating, discount_label, favorite_count, shipping_price.
+It returns id, url, name, brand, price, sizes, badges, colors, coupon, gender, images, offers, rating, seller, coupons, category, currency, delivery, in_stock, ships_to, campaigns, condition, attributes, list_price, breadcrumbs, description, availability, review_count, store_pickup, campaign_type, seller_rating, discount_label, favorite_count, shipping_price.
 
 ### Do I need to be logged in to boyner.com.tr?
 

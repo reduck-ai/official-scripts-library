@@ -4,7 +4,7 @@ Automatically get Altex Romania product on altex.ro. Read one altex.ro product f
 
 - Site: altex.ro
 - Address: `reduck/altex.ro/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/altex.ro/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): The reductions the page offers on a condition (Extra beneficii), each with its condition, for example "-20% extra in app: Oferta este valabila ... doar in aplicatia Altex." One a line. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5. Null when no one rated it.
 - `currency` (string | null, required)
@@ -74,7 +75,7 @@ Optional: sku, url.
 
 ### What does it return?
 
-It returns ean, sku, url, name, brand, price, images, rating, seller, options, reviews, benefits, currency, delivery, discount, ships_to, condition, breadcrumb, list_price, price_text, description, availability, other_offers, review_count, shipping_price, specifications, resealed_offers, delivery_options, rating_breakdown, installment_price, recommended_price.
+It returns ean, sku, url, name, brand, price, coupon, images, rating, seller, options, reviews, benefits, currency, delivery, discount, ships_to, condition, breadcrumb, list_price, price_text, description, availability, other_offers, review_count, shipping_price, specifications, resealed_offers, delivery_options, rating_breakdown, installment_price, recommended_price.
 
 ### Do I need to be logged in to altex.ro?
 

@@ -4,7 +4,7 @@ Automatically get Argos product on argos.co.uk. Get one Argos product with its p
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/get-product`
-- Updated: 2026-12-20 (v8)
+- Updated: 2026-12-27 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,7 +28,8 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required): Price in pounds sterling (GBP), VAT included.
+- `price` (number | null, required): Price in pounds sterling (GBP), VAT included, without the coupon.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, and what it saves, as Argos writes it: a code ("Save 20% on selected Cookworks products. Offer valid until 29 December 2026. Use code COOK20 at checkout.") or a multi-buy ("2 for £15 on Selected Toys and Games."). All of them when there are several. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5. Null when nobody rated the product.
 - `currency` (string, required): The currency of price, as a code: GBP.
@@ -42,6 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/get-product
 - `shipping_price` (number | null, required): Always null: the page's delivery price depends on the slot and the basket ("Delivery from £4.95 or free over £100"), and without a postcode it shows none. delivery_cost gives the cost in the site's data.
 - `ean` (string | null, optional): EAN barcode.
 - `brand` (string | null, optional)
+- `badges` (array, optional): The badges of the product, by the names Argos gives them, for example "VALUE sale" or "INFO 2yr warranty".
 - `seller` (string | null, optional): Argos, or the partner seller's name.
 - `variants` (array, optional): Every version of the product (color, size), this one included, each with its own product number. Empty when there is one version.
 - `image_url` (string | null, optional)
@@ -54,6 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/argos.co.uk/get-product
 - `out_of_stock` (boolean | null, optional): True when Argos shows it out of stock everywhere.
 - `delivery_cost` (number | null, optional): Delivery cost in pounds, from the site's data.
 - `free_delivery` (boolean | null, optional)
+- `special_offers` (array, optional): Every special offer of the page, as Argos writes it, those that do not lower this product's price included (a free gift, a saving on another product bought with it).
 
 ## FAQ
 
@@ -75,7 +78,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, images, rating, seller, currency, delivery, ships_to, variants, condition, image_url, requested, breadcrumb, list_price, offer_text, product_id, collectable, deliverable, description, availability, out_of_stock, review_count, delivery_cost, free_delivery, shipping_price.
+It returns ean, url, name, brand, price, badges, coupon, images, rating, seller, currency, delivery, ships_to, variants, condition, image_url, requested, breadcrumb, list_price, offer_text, product_id, collectable, deliverable, description, availability, out_of_stock, review_count, delivery_cost, free_delivery, shipping_price, special_offers.
 
 ### Do I need to be logged in to argos.co.uk?
 

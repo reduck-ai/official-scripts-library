@@ -4,7 +4,7 @@ Automatically search Çiçeksepeti products on ciceksepeti.com. Search Çiçekse
 
 - Site: ciceksepeti.com
 - Address: `reduck/ciceksepeti.com/search-products`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-27 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

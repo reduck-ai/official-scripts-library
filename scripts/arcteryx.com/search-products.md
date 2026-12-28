@@ -4,7 +4,7 @@ Automatically search Arc'teryx products on arcteryx.com. Search the Arc'teryx st
 
 - Site: arcteryx.com
 - Address: `reduck/arcteryx.com/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

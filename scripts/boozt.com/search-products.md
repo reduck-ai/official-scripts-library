@@ -1,10 +1,10 @@
 # Search Boozt products
 
-Automatically search Boozt products on boozt.com. Search Boozt by free text, in the Swiss store (CHF) or, with country, in the store that delivers to that country, with the site's filters (department, brand, category, colour, material, activity, price range) and sort (popular, price low to high, price high to low). Returns one page of 60 results: each product's id, URL, name, brand, price and struck-through price as the card shows them, the place it ships to, the deal line ("CHF 95.40 mit 40% Deal"), badges, pictures, colour, sizes and stock flag, plus the total, the page count and the filters the page offers with their ids. Prices shown are those with Boozt's deal switch on, its default; in Switzerland the deal applies from 2 items for CHF 69 in total. A country Boozt does not deliver to fails with cause "no_delivery". Boozt can answer a query it does not know with other popular products instead of an empty page.
+Automatically search Boozt products on boozt.com. Search Boozt by free text, in the Swiss store (CHF) or, with country, in the store that delivers to that country, with the site's filters (department, brand, category, colour, material, activity, price range) and sort (popular, price low to high, price high to low). Returns one page of 60 results: each product's id, URL, name, brand, the place it ships to, badges, pictures, colour, sizes and stock flag, plus the total, the page count and the filters the page offers with their ids. price is what one item costs bought alone. Most products also have a deal that applies only when buying several items for a minimum total: coupon gives it with its condition ("CHF 106.60 mit 35% Deal - Shoppen Sie mindestens 2 Artikel für total CHF 69 oder mehr!") and deal_price its price, which is the one the site draws in red, sorts and filters by. A country Boozt does not deliver to fails with cause "no_delivery". Boozt can answer a query it does not know with other popular products instead of an empty page.
 
 - Site: boozt.com
 - Address: `reduck/boozt.com/search-products`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-27 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,13 +19,13 @@ npx @reduck-ai/cli@latest run --script reduck/boozt.com/search-products
 
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page, 60 results a page. page_count says how many there are.
-- `sort` (string, optional): popular (Beliebt, the default), price_asc (Preis niedrig-hoch), price_desc (Preis hoch-niedrig).
+- `sort` (string, optional): popular (Beliebt, the default), price_asc (Preis niedrig-hoch), price_desc (Preis hoch-niedrig). The site sorts by the price with the deal (deal_price), else by price.
 - `brands` (array, optional): Brand ids from filters (key brands).
 - `colors` (array, optional): Colour ids from filters (key colors).
 - `country` (string, optional): The country to deliver to, as a two-letter code, for example NL. Prices, currency and texts are then those of Boozt's store for that country. Default: CH. DK, SE, NO, FI, NL, DE, AT, FR, PL, IS, EE, LV, LT and CH have a store each; BE, HR, CZ, GR, HU, IE, IT, LU, PT, RO, SK, SI and ES share the one named Europe.
 - `materials` (array, optional): Material ids from filters (key materials).
-- `price_max` (number, optional): Maximum price, in the store's currency (CHF by default).
-- `price_min` (number, optional): Minimum price, in the store's currency (CHF by default).
+- `price_max` (number, optional): Maximum price, in the store's currency (CHF by default). The site compares it with the price with the deal (deal_price), else with price.
+- `price_min` (number, optional): Minimum price, in the store's currency (CHF by default). The site compares it with the price with the deal (deal_price), else with price.
 - `activities` (array, optional): Activity ids from filters (key activities).
 - `categories` (array, optional): Category ids from filters (key categories).
 - `department` (string, optional): Department id from filters (key departments): 1 Damen, 2 Herren, and so on. Default: all.
@@ -47,7 +47,7 @@ npx @reduck-ai/cli@latest run --script reduck/boozt.com/search-products
 
 ### What does "Search Boozt products" do?
 
-Search Boozt by free text, in the Swiss store (CHF) or, with country, in the store that delivers to that country, with the site's filters (department, brand, category, colour, material, activity, price range) and sort (popular, price low to high, price high to low). Returns one page of 60 results: each product's id, URL, name, brand, price and struck-through price as the card shows them, the place it ships to, the deal line ("CHF 95.40 mit 40% Deal"), badges, pictures, colour, sizes and stock flag, plus the total, the page count and the filters the page offers with their ids. Prices shown are those with Boozt's deal switch on, its default; in Switzerland the deal applies from 2 items for CHF 69 in total. A country Boozt does not deliver to fails with cause "no_delivery". Boozt can answer a query it does not know with other popular products instead of an empty page.
+Search Boozt by free text, in the Swiss store (CHF) or, with country, in the store that delivers to that country, with the site's filters (department, brand, category, colour, material, activity, price range) and sort (popular, price low to high, price high to low). Returns one page of 60 results: each product's id, URL, name, brand, the place it ships to, badges, pictures, colour, sizes and stock flag, plus the total, the page count and the filters the page offers with their ids. price is what one item costs bought alone. Most products also have a deal that applies only when buying several items for a minimum total: coupon gives it with its condition ("CHF 106.60 mit 35% Deal - Shoppen Sie mindestens 2 Artikel für total CHF 69 oder mehr!") and deal_price its price, which is the one the site draws in red, sorts and filters by. A country Boozt does not deliver to fails with cause "no_delivery". Boozt can answer a query it does not know with other popular products instead of an empty page.
 
 ### How do I automatically search Boozt products on boozt.com?
 

@@ -1,10 +1,10 @@
 # Get Cabela's product
 
-Automatically get Cabela's product on cabelas.com. Read one cabelas.com product page from its URL or its URL keyword (as search-products returns it): name, brand, SKU, price and currency (US dollars), the price before a discount when the page shows one, pictures, rating and review count, the online stock status, the delivery line, the store availability line of the default store, breadcrumb, description, and the variants with their own SKU, name, price and stock. The variant read is the one the page selects first. A link that no longer leads to a product page fails with an error that says where it led.
+Automatically get Cabela's product on cabelas.com. Read one cabelas.com product page from its URL or its URL keyword (as search-products returns it): name, brand, SKU, price and currency (US dollars), the price before a discount when the page shows one, the CLUB member price and saving when the page shows one (in coupon, e.g. "$114.98 CLUB Members Save $25.01"), pictures, rating and review count, the online stock status, the delivery line, the store availability line of the default store, breadcrumb, description, and the variants with their own SKU, name, price and stock. The variant read is the one the page selects first. A link that no longer leads to a product page fails with an error that says where it led.
 
 - Site: cabelas.com
 - Address: `reduck/cabelas.com/get-product`
-- Updated: 2026-12-20 (v1)
+- Updated: 2026-12-27 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/cabelas.com/get-product
 - `deal` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
+- `coupon` (string | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `web_id` (string | null, optional)
@@ -51,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/cabelas.com/get-product
 
 ### What does "Get Cabela's product" do?
 
-Read one cabelas.com product page from its URL or its URL keyword (as search-products returns it): name, brand, SKU, price and currency (US dollars), the price before a discount when the page shows one, pictures, rating and review count, the online stock status, the delivery line, the store availability line of the default store, breadcrumb, description, and the variants with their own SKU, name, price and stock. The variant read is the one the page selects first. A link that no longer leads to a product page fails with an error that says where it led.
+Read one cabelas.com product page from its URL or its URL keyword (as search-products returns it): name, brand, SKU, price and currency (US dollars), the price before a discount when the page shows one, the CLUB member price and saving when the page shows one (in coupon, e.g. "$114.98 CLUB Members Save $25.01"), pictures, rating and review count, the online stock status, the delivery line, the store availability line of the default store, breadcrumb, description, and the variants with their own SKU, name, price and stock. The variant read is the one the page selects first. A link that no longer leads to a product page fails with an error that says where it led.
 
 ### How do I automatically get Cabela's product on cabelas.com?
 
@@ -67,7 +68,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, sku, url, deal, name, brand, price, images, rating, web_id, savings, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, price_text, description, availability, review_count, stock_status, shipping_price, store_availability.
+It returns id, sku, url, deal, name, brand, price, coupon, images, rating, web_id, savings, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, price_text, description, availability, review_count, stock_status, shipping_price, store_availability.
 
 ### Do I need to be logged in to cabelas.com?
 

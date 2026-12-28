@@ -1,10 +1,10 @@
 # Search Bricomarche products
 
-Automatically search Bricomarche products on bricomarche.pl. Search Bricomarché Poland (bricomarche.pl) by free-text query, one page of about 20 results at a time, in the site's order. Each product has its URL, id, name, price and struck-through price in PLN, pictures, availability lines (delivery, in store), rating, review count, labels and brand. When the query matches a category, the site opens that category and its products are returned; url says which page. Returns total (the product count the page states), page and total_pages. An unknown query returns no items. Prices are the site's national online prices: the site sets no delivery place.
+Automatically search Bricomarche products on bricomarche.pl. Search Bricomarché Poland (bricomarche.pl) by free-text query, one page of about 20 results at a time, in the site's order. Each product has its URL, id, name, price and struck-through price in PLN, the lower price for members of the shop's card programme (coupon) when the card shows one, pictures, availability lines (delivery, in store), the free delivery label, rating, review count, labels and brand. When the query matches a category, the site opens that category and its products are returned; url says which page. Returns total (the product count the page states), page and total_pages. An unknown query returns no items. Prices are the site's national online prices: the site sets no delivery place.
 
 - Site: bricomarche.pl
 - Address: `reduck/bricomarche.pl/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-27 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/bricomarche.pl/search-products
 
 ### What does "Search Bricomarche products" do?
 
-Search Bricomarché Poland (bricomarche.pl) by free-text query, one page of about 20 results at a time, in the site's order. Each product has its URL, id, name, price and struck-through price in PLN, pictures, availability lines (delivery, in store), rating, review count, labels and brand. When the query matches a category, the site opens that category and its products are returned; url says which page. Returns total (the product count the page states), page and total_pages. An unknown query returns no items. Prices are the site's national online prices: the site sets no delivery place.
+Search Bricomarché Poland (bricomarche.pl) by free-text query, one page of about 20 results at a time, in the site's order. Each product has its URL, id, name, price and struck-through price in PLN, the lower price for members of the shop's card programme (coupon) when the card shows one, pictures, availability lines (delivery, in store), the free delivery label, rating, review count, labels and brand. When the query matches a category, the site opens that category and its products are returned; url says which page. Returns total (the product count the page states), page and total_pages. An unknown query returns no items. Prices are the site's national online prices: the site sets no delivery place.
 
 ### How do I automatically search Bricomarche products on bricomarche.pl?
 

@@ -4,7 +4,7 @@ Automatically get Coolblue product on coolblue.nl. Get the full details of one C
 
 - Site: coolblue.nl
 - Address: `reduck/coolblue.nl/get-product`
-- Updated: 2026-12-23 (v8)
+- Updated: 2026-12-27 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -27,10 +27,11 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.nl/get-product
 
 - `url` (string | null, required)
 - `name` (string | null, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price and what it saves, in the page's words (Dutch), with its condition: a manufacturer's cashback to claim after the purchase or a discount for trading in an old device, for example € 25,- cashback, then its explanation. With several, all of them. price never includes it. Null when the page shows none.
 - `rating` (number | null, required): Average review score out of rating_max (10), as Coolblue gives it. Null when the product has no review.
 - `delivery` (string | null, required): The delivery line the page shows under the order button, in Dutch, for example Gratis bezorgd wanneer het jou uitkomt. Null when the product cannot be ordered.
 - `ships_to` (string | null, required): The place the page names for its delivery line. Null: Coolblue's product page names none, its delivery is one promise for the Netherlands.
-- `condition` (string | null, required): The condition the page shows for the offer of price. Null: Coolblue's product page shows none for its new offer; the second-chance offer is second_chance_price.
+- `condition` (string | null, required): The condition the title shows for the offer of price, with its grade in Dutch when it has one, for example Refurbished (Zo goed als nieuw). Null when the page shows none, as for a new product. The second-chance offer is second_chance_price.
 - `requested` (string, required): The product number or link as the caller gave it.
 - `product_id` (string, required)
 - `availability` (string | null, required): The stock text the page shows beside the price, in Dutch, for example Op voorraad, Tijdelijk uitverkocht or Pre-order. Null when the page shows none.
@@ -39,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.nl/get-product
 - `cons` (array, optional)
 - `pros` (array, optional)
 - `brand` (string | null, optional)
-- `price` (number | null, optional): Price in euros, VAT included.
+- `price` (number | null, optional): Price in euros, VAT included, without the coupon.
 - `images` (array, optional)
 - `currency` (string | null, optional)
 - `breadcrumb` (array, optional): Category path, from the top category to the product.
@@ -48,6 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.nl/get-product
 - `manual_url` (string | null, optional)
 - `rating_max` (integer, optional): The top of Coolblue's review scale: 10.
 - `description` (string | null, optional)
+- `promo_label` (string | null, optional): The promotion label on the page, in Dutch, for example a cashback, a warranty, a gift or a reduction already in the price. Null when the page shows none.
 - `product_type` (string | null, optional): The product's category, in Dutch.
 - `aspect_ratings` (array, optional): Average score out of 10 for each aspect the reviewers rate, in Dutch.
 - `specifications` (array, optional): The specifications as the site groups them, names and values in Dutch.
@@ -65,7 +67,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.nl/get-product
 
 ### What does "Get Coolblue product" do?
 
-Get one product of Coolblue Netherlands (coolblue.nl) by its product number or product link. Returns the title, brand, price and the reference price before the reduction in euros, availability, the review score out of 10 as Coolblue gives it, the review count, the count of reviews for each number of stars and the score for each aspect, the images, the description, pros and cons, highlights, what is in the box, the specifications in their groups, the manufacturer code, the category path, the price of the second-chance (refurbished) offer, Coolblue's choice and the manual link. Texts are in Dutch. An unknown product number fails with an error that says so.
+Get one product of Coolblue Netherlands (coolblue.nl) by its product number or product link. Returns the title, brand, price and the reference price before the reduction in euros, coupon, promotion label, availability, the review score out of 10 as Coolblue gives it, the review count, the count of reviews for each number of stars and the score for each aspect, the images, the description, pros and cons, highlights, what is in the box, the specifications in their groups, the manufacturer code, the category path, the price of the second-chance (refurbished) offer, Coolblue's choice and the manual link. coupon is a saving that price does not include, such as a manufacturer's cashback or a trade-in discount, with its conditions. Texts are in Dutch. An unknown product number fails with an error that says so.
 
 ### How do I automatically get Coolblue product on coolblue.nl?
 
@@ -81,7 +83,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, cons, name, pros, brand, price, images, rating, currency, delivery, ships_to, condition, requested, breadcrumb, highlights, list_price, manual_url, product_id, rating_max, description, availability, product_type, review_count, aspect_ratings, shipping_price, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, pre_order_promise, availability_state, rating_distribution, second_chance_price, expected_release_date.
+It returns url, cons, name, pros, brand, price, coupon, images, rating, currency, delivery, ships_to, condition, requested, breadcrumb, highlights, list_price, manual_url, product_id, rating_max, description, promo_label, availability, product_type, review_count, aspect_ratings, shipping_price, specifications, included_in_box, list_price_type, coolblues_choice, manufacturer_code, pre_order_promise, availability_state, rating_distribution, second_chance_price, expected_release_date.
 
 ### Do I need to be logged in to coolblue.nl?
 

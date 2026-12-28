@@ -1,10 +1,10 @@
 # Get a Cape Union Mart product
 
-Automatically get a Cape Union Mart product on capeunionmart.co.za. Read one capeunionmart.co.za (South Africa) product page from its URL or its id (the number in the URL, which search-products returns). Returns id, style_id, url, name, brand, color, colors, price, list_price (the struck-through price when reduced), currency (ZAR), badges, images, description, sizes (each with its own id, price and whether it is in stock), attributes, breadcrumbs, availability, delivery (the page's delivery line, with its condition), rating and review_count (null when no one reviewed it), the reviews the page shows, and condition, shipping_price and ships_to. shipping_price is null because the page gives delivery free only above a basket amount; ships_to is null because the site delivers in South Africa only and has no place picker, so the script takes no zipCode or country.
+Automatically get a Cape Union Mart product on capeunionmart.co.za. Read one capeunionmart.co.za (South Africa) product page from its URL or its id (the number in the URL, which search-products returns). Returns id, style_id, url, name, brand, color, colors, price, list_price (the struck-through price when reduced), coupon (what the shopper must do to pay less than price, with its condition, e.g. buy two and save R200 at checkout; null when the page shows none), currency (ZAR), badges, images, description, sizes (each with its own id, price and whether it is in stock), attributes, category, availability (the stock line of the selected size when the page shows one, such as Only 2 Left or Sold Out Online, else the delivery line), delivery (the page's delivery line, with its condition), rating and review_count (null when no one reviewed it), the reviews the page shows, and condition, shipping_price and ships_to. shipping_price is null because the page gives delivery free only above a basket amount; ships_to is null because the site delivers in South Africa only and has no place picker, so the script takes no zipCode or country.
 
 - Site: capeunionmart.co.za
 - Address: `reduck/capeunionmart.co.za/get-product`
-- Updated: 2026-12-26 (v6)
+- Updated: 2026-12-27 (v7)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,14 +25,15 @@ npx @reduck-ai/cli@latest run --script reduck/capeunionmart.co.za/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The price the page shows for the selected size, in rand.
+- `price` (number | null, required): The price the page shows for the selected size, in rand, without the coupon.
+- `coupon` (string | null, required): What the shopper must do to pay less than price and what it saves, in the page's words, with its condition, e.g. "Buy 2 selected Old Khaki men's work shirts and save R200. Discount applies at checkout." Several are separated by "; ". Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
 - `ships_to` (string | null, required)
 - `condition` (string | null, required)
-- `availability` (string | null, required)
+- `availability` (string | null, required): The stock line of the selected size when the page shows one ("Only 2 Left", "Sold Out Online"), else the delivery line.
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required)
 - `brand` (string | null, optional)
@@ -50,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/capeunionmart.co.za/get-product
 
 ### What does "Get a Cape Union Mart product" do?
 
-Read one capeunionmart.co.za (South Africa) product page from its URL or its id (the number in the URL, which search-products returns). Returns id, style_id, url, name, brand, color, colors, price, list_price (the struck-through price when reduced), currency (ZAR), badges, images, description, sizes (each with its own id, price and whether it is in stock), attributes, breadcrumbs, availability, delivery (the page's delivery line, with its condition), rating and review_count (null when no one reviewed it), the reviews the page shows, and condition, shipping_price and ships_to. shipping_price is null because the page gives delivery free only above a basket amount; ships_to is null because the site delivers in South Africa only and has no place picker, so the script takes no zipCode or country.
+Read one capeunionmart.co.za (South Africa) product page from its URL or its id (the number in the URL, which search-products returns). Returns id, style_id, url, name, brand, color, colors, price, list_price (the struck-through price when reduced), coupon (what the shopper must do to pay less than price, with its condition, e.g. buy two and save R200 at checkout; null when the page shows none), currency (ZAR), badges, images, description, sizes (each with its own id, price and whether it is in stock), attributes, category, availability (the stock line of the selected size when the page shows one, such as Only 2 Left or Sold Out Online, else the delivery line), delivery (the page's delivery line, with its condition), rating and review_count (null when no one reviewed it), the reviews the page shows, and condition, shipping_price and ships_to. shipping_price is null because the page gives delivery free only above a basket amount; ships_to is null because the site delivers in South Africa only and has no place picker, so the script takes no zipCode or country.
 
 ### How do I automatically get a Cape Union Mart product on capeunionmart.co.za?
 
@@ -66,7 +67,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, badges, images, rating, reviews, category, currency, delivery, ships_to, style_id, condition, attributes, list_price, description, availability, review_count, shipping_price.
+It returns id, url, name, brand, color, price, sizes, badges, coupon, images, rating, reviews, category, currency, delivery, ships_to, style_id, condition, attributes, list_price, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to capeunionmart.co.za?
 

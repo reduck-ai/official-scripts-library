@@ -4,7 +4,7 @@ Automatically get an Auchan product on auchan.fr. Get an Auchan France product w
 
 - Site: auchan.fr
 - Address: `reduck/auchan.fr/get-product`
-- Updated: 2026-12-23 (v5)
+- Updated: 2026-12-27 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/auchan.fr/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `price` (number | null, required): Price in euros of the offer shown, null when the site shows none (no store chosen).
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words: a multi-buy ("-68% sur le 2ème") or a credit on the Auchan Waaoh loyalty account ("10 % cagnottés"), with the page's end date of the offer ("Promotion valable jusqu'au 11/01/2027"); several joined by " ; ". Null when the page shows none. A direct discount (struck price) is already in price.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -78,7 +79,7 @@ Required: product. Optional: zipCode, postcode.
 
 ### What does it return?
 
-It returns url, name, brand, price, stock, store, images, rating, seller, offerId, currency, delivery, sellerId, ships_to, condition, packaging, productId, reference, breadcrumb, list_price, offerCount, sellerType, description, reviewCount, availability, canAddToCart, pricePerUnit, review_count, shipping_price, deliveryChannel.
+It returns url, name, brand, price, stock, store, coupon, images, rating, seller, offerId, currency, delivery, sellerId, ships_to, condition, packaging, productId, reference, breadcrumb, list_price, offerCount, sellerType, description, reviewCount, availability, canAddToCart, pricePerUnit, review_count, shipping_price, deliveryChannel.
 
 ### Do I need to be logged in to auchan.fr?
 

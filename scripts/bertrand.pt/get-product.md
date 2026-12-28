@@ -4,7 +4,7 @@ Automatically get a Bertrand product on bertrand.pt. Read one product of Bertran
 
 - Site: bertrand.pt
 - Address: `reduck/bertrand.pt/get-product`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-27 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/bertrand.pt/get-product
 - `isbn` (string | null, optional)
 - `pages` (integer | null, optional)
 - `price` (number | null, optional)
+- `coupon` (null, optional): Null: the page shows no voucher, code or box to tick that lowers the price. The loyalty card's credit is in card_offer.
 - `format` (string | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional)
@@ -72,7 +73,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, isbn, name, pages, price, format, images, rating, authors, formats, currency, delivery, language, ships_to, condition, publisher, card_offer, categories, list_price, price_text, description, availability, review_count, date_published, discount_label, shipping_label, shipping_price, list_price_text.
+It returns id, url, isbn, name, pages, price, coupon, format, images, rating, authors, formats, currency, delivery, language, ships_to, condition, publisher, card_offer, categories, list_price, price_text, description, availability, review_count, date_published, discount_label, shipping_label, shipping_price, list_price_text.
 
 ### Do I need to be logged in to bertrand.pt?
 

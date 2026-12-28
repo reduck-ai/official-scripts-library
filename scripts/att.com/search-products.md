@@ -1,10 +1,10 @@
 # Search AT&T products
 
-Automatically search AT&T products on att.com. Search the Shop results of AT&T's site search (att.com/search) by free-text query, one page of 15 results at a time. Returns query, page, url, currency, has_next_page and items in page order: phones, tablets and watches (monthly installment price, the struck-through price before a trade-in offer, and whether the price needs a trade-in), accessories (one-time price and the price before discount), and the shop pages the search also lists (kind page, with no price). Each item has its kind, SKU id, name, brand, URL, image, offer label, rating and review count. AT&T offers no filter or sort on this search and shows at most 4 pages; has_next_page is false on the last one, on a page past it and when nothing matches.
+Automatically search AT&T products on att.com. Search the Shop results of AT&T's site search (att.com/search) by free-text query, one page of 15 results at a time. Returns query, page, url, currency, has_next_page and items in page order: phones, tablets and watches (the regular monthly installment price, and the card's offer as coupon, with its monthly price, when it needs a trade-in or a new line), accessories (one-time price and the price before discount), and the shop pages the search also lists (kind page, with no price). Each item has its kind, SKU id, name, brand, URL, image, offer badge, rating and review count. AT&T offers no filter or sort on this search and shows at most 4 pages; has_next_page is false on the last one, on a page past it and when nothing matches.
 
 - Site: att.com
 - Address: `reduck/att.com/search-products`
-- Updated: 2026-12-23 (v4)
+- Updated: 2026-12-28 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/att.com/search-products
 
 ### What does "Search AT&T products" do?
 
-Search the Shop results of AT&T's site search (att.com/search) by free-text query, one page of 15 results at a time. Returns query, page, url, currency, has_next_page and items in page order: phones, tablets and watches (monthly installment price, the struck-through price before a trade-in offer, and whether the price needs a trade-in), accessories (one-time price and the price before discount), and the shop pages the search also lists (kind page, with no price). Each item has its kind, SKU id, name, brand, URL, image, offer label, rating and review count. AT&T offers no filter or sort on this search and shows at most 4 pages; has_next_page is false on the last one, on a page past it and when nothing matches.
+Search the Shop results of AT&T's site search (att.com/search) by free-text query, one page of 15 results at a time. Returns query, page, url, currency, has_next_page and items in page order: phones, tablets and watches (the regular monthly installment price, and the card's offer as coupon, with its monthly price, when it needs a trade-in or a new line), accessories (one-time price and the price before discount), and the shop pages the search also lists (kind page, with no price). Each item has its kind, SKU id, name, brand, URL, image, offer badge, rating and review count. AT&T offers no filter or sort on this search and shows at most 4 pages; has_next_page is false on the last one, on a page past it and when nothing matches.
 
 ### How do I automatically search AT&T products on att.com?
 

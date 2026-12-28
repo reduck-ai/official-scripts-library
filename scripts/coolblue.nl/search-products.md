@@ -4,7 +4,7 @@ Automatically search Coolblue products on coolblue.nl. Search the products of Co
 
 - Site: coolblue.nl
 - Address: `reduck/coolblue.nl/search-products`
-- Updated: 2026-12-23 (v10)
+- Updated: 2026-12-27 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.nl/search-products
 
 ### What does "Search Coolblue products" do?
 
-Search Coolblue Netherlands (coolblue.nl) by free-text query, with the site's sort orders, a price range and the filters of its filter column (category, brand, review score and the product's own attributes). Returns one page of products: product number, name, link, brand, price and the reference price before the reduction in euros, review score, review count, image, availability, Coolblue's choice, promotion label and a flag for sponsored products, plus the total count, page count, has_next_page, the filter values the site offers (each with the filter string to pass back and its count) and the price range of the list. Coolblue rates products out of 10, and rating is returned as the site gives it. Coolblue sends some queries (a category word or a brand) to a category or brand page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a landing page without a list. A search with no result returns an empty list.
+Search Coolblue Netherlands (coolblue.nl) by free-text query, with the site's sort orders, a price range and the filters of its filter column (category, brand, review score and the product's own attributes). Returns one page of products: product number, name, link, brand, price and the reference price before the reduction in euros, coupon, review score, review count, image, availability, Coolblue's choice, promotion label and a flag for sponsored products, plus the total count, page count, has_next_page, the filter values the site offers (each with the filter string to pass back and its count) and the price range of the list. coupon is a saving that price does not include, such as a manufacturer's cashback or a trade-in discount; Get Coolblue product gives its conditions. Coolblue rates products out of 10, and rating is returned as the site gives it. Coolblue sends some queries (a category word or a brand) to a category or brand page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters, or no items when it is a landing page without a list. A search with no result returns an empty list.
 
 ### How do I automatically search Coolblue products on coolblue.nl?
 

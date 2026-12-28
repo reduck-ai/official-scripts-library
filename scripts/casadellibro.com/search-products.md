@@ -4,7 +4,7 @@ Automatically search Casa del Libro products on casadellibro.com. Search casadel
 
 - Site: casadellibro.com
 - Address: `reduck/casadellibro.com/search-products`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-27 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

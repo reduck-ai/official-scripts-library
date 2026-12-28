@@ -4,7 +4,7 @@ Automatically search Altex Romania products on altex.ro. Search altex.ro, the Ro
 
 - Site: altex.ro
 - Address: `reduck/altex.ro/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

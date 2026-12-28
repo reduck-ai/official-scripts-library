@@ -1,10 +1,10 @@
 # Get Decathlon India product
 
-Automatically get Decathlon India product on decathlon.in. Fetch one Decathlon India (decathlon.in) product page from its link or its id, as Search Decathlon India products returns them. Returns the name, brand, description, category, badges, rating and review count, the price the page shows, the MRP and the discount in Indian rupees, every picture of the colour the link opens, the seller, the sizes of that colour (each with its article id, label, price, MRP and whether it is in stock), the other colours with their link, the specifications, the reviews the page shows, and the delivery and store pickup lines of the page. Pass zipCode (an Indian pincode) to read these lines for that place, as the page's pincode picker sets it: ships_to names the place, Bangalore 560001 without it. A pincode the site does not know, and a link or id that is not a decathlon.in product, fail with an error that says so.
+Automatically get Decathlon India product on decathlon.in. Fetch one Decathlon India (decathlon.in) product page from its link or its id, as Search Decathlon India products returns them. Returns the name, brand, description, category, badges, rating and review count, the price the page shows, the MRP and the discount in Indian rupees, the offers of its Offers box (such as "Buy 2 @ ₹2199 & Save ₹399") in coupon, with each offer's title and terms, every picture of the colour the link opens, the seller, the sizes of that colour (each with its article id, label, price, MRP and whether it is in stock), the other colours with their link, the specifications, the reviews the page shows, and the delivery and store pickup lines of the page. Pass zipCode (an Indian pincode) to read these lines for that place, as the page's pincode picker sets it: ships_to names the place, Bangalore 560001 without it. A pincode the site does not know, and a link or id that is not a decathlon.in product, fail with an error that says so.
 
 - Site: decathlon.in
 - Address: `reduck/decathlon.in/get-product`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-27 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.in/get-product
 - `sizes` (array, optional)
 - `badges` (array, optional)
 - `colors` (array, optional)
+- `coupon` (string | null, optional): The offers of the page's "Offers" box under the price, in its words ("Buy 2 @ ₹2199 & Save ₹399"), several joined with "; ". Null when the page shows none.
 - `images` (array, optional)
 - `pickup` (string | null, optional)
 - `rating` (number | null, optional)
@@ -44,6 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.in/get-product
 - `ships_to` (string | null, optional)
 - `condition` (string | null, optional)
 - `list_price` (number | null, optional)
+- `promotions` (array, optional): Each offer of the page's "View all offers" panel.
 - `description` (string | null, optional)
 - `store_count` (integer | null, optional)
 - `availability` (string | null, optional)
@@ -55,7 +57,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.in/get-product
 
 ### What does "Get Decathlon India product" do?
 
-Fetch one Decathlon India (decathlon.in) product page from its link or its id, as Search Decathlon India products returns them. Returns the name, brand, description, category, badges, rating and review count, the price the page shows, the MRP and the discount in Indian rupees, every picture of the colour the link opens, the seller, the sizes of that colour (each with its article id, label, price, MRP and whether it is in stock), the other colours with their link, the specifications, the reviews the page shows, and the delivery and store pickup lines of the page. Pass zipCode (an Indian pincode) to read these lines for that place, as the page's pincode picker sets it: ships_to names the place, Bangalore 560001 without it. A pincode the site does not know, and a link or id that is not a decathlon.in product, fail with an error that says so.
+Fetch one Decathlon India (decathlon.in) product page from its link or its id, as Search Decathlon India products returns them. Returns the name, brand, description, category, badges, rating and review count, the price the page shows, the MRP and the discount in Indian rupees, the offers of its Offers box (such as "Buy 2 @ ₹2199 & Save ₹399") in coupon, with each offer's title and terms, every picture of the colour the link opens, the seller, the sizes of that colour (each with its article id, label, price, MRP and whether it is in stock), the other colours with their link, the specifications, the reviews the page shows, and the delivery and store pickup lines of the page. Pass zipCode (an Indian pincode) to read these lines for that place, as the page's pincode picker sets it: ships_to names the place, Bangalore 560001 without it. A pincode the site does not know, and a link or id that is not a decathlon.in product, fail with an error that says so.
 
 ### How do I automatically get Decathlon India product on decathlon.in?
 
@@ -71,7 +73,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, sizes, badges, colors, images, pickup, rating, seller, reviews, category, currency, delivery, discount, in_stock, ships_to, condition, list_price, description, store_count, availability, review_count, shipping_price, specifications.
+It returns id, url, name, brand, price, sizes, badges, colors, coupon, images, pickup, rating, seller, reviews, category, currency, delivery, discount, in_stock, ships_to, condition, list_price, promotions, description, store_count, availability, review_count, shipping_price, specifications.
 
 ### Do I need to be logged in to decathlon.in?
 

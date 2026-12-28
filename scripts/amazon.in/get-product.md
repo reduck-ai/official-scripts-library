@@ -4,7 +4,7 @@ Automatically get Amazon.in product on amazon.in. Get one Amazon.in product: tit
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/get-product`
-- Updated: 2026-12-20 (v8)
+- Updated: 2026-12-27 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -57,12 +57,13 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.in/get-product
 - `feature_bullets` (array, required): "About this item" bullets; empty when not rendered (e.g. books).
 - `rating_breakdown` (object | null, required): Percentage of ratings per star bucket, e.g. {"5_star":"73%"}. Null when not rendered.
 - `delivery_estimate` (string | null, required): Delivery date/time message, when shown.
+- `coupon` (string | null, optional): What the shopper must do to pay less than price, in the page's words, with its condition, for example "Apply 300€ voucher". price never includes it. Null when the page shows none.
 
 ## FAQ
 
 ### What does "Get Amazon.in product" do?
 
-Fetch a single Amazon.in product page by ASIN. Returns name, byline, brand, price and its currency, list_price, shipping_price, delivery, rating, review_count, rating_breakdown, availability, condition, breadcrumb, image_url, images, feature_bullets, description, attributes, variant_asins, deal, badges, delivery_estimate, return_policy, and seller. delivery is the featured offer's first delivery line as the page writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a minimum basket) or with no price. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. zipCode sets the delivery PIN code. ships_to is the delivery place as the page names it.
+Fetch a single Amazon.in product page by ASIN. Returns name, byline, brand, price and its currency, list_price, shipping_price, delivery, rating, review_count, rating_breakdown, availability, condition, breadcrumb, image_url, images, feature_bullets, description, attributes, variant_asins, coupon, deal, badges, delivery_estimate, return_policy, and seller. delivery is the featured offer's first delivery line as the page writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a minimum basket) or with no price. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. zipCode sets the delivery PIN code. ships_to is the delivery place as the page names it.
 
 ### How do I automatically get Amazon.in product on amazon.in?
 
@@ -78,7 +79,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, name, brand, price, badges, byline, images, rating, seller, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, coupon, images, rating, seller, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
 
 ### Do I need to be logged in to amazon.in?
 

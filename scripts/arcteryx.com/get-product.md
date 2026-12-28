@@ -1,10 +1,10 @@
 # Get Arc'teryx product
 
-Automatically get Arc'teryx product on arcteryx.com. Read one product of the Arc'teryx store (arcteryx.com) from its URL or its id: name, price of the selected colour with the price before a discount, pictures, rating, review count, availability, delivery line, every colour and size with its price and stock, description, features, materials, weight, care, and the latest reviews its page holds. colour selects a colour; without it, the page's own choice is read, which can be sold out while others are in stock: see colours. country sets the shipping region, among those with a store on arcteryx.com; without it, the one in the URL, else Canada. availability is the site's stock line when the selected colour is sold out or its only size is low, else its notice when only professionals can buy the product, else the delivery line. A product that does not exist is refused.
+Automatically get Arc'teryx product on arcteryx.com. Read one product of the Arc'teryx store (arcteryx.com) from its URL or its id: name, price of the selected colour with the price before a discount, the extra discount announced beside the price as coupon, pictures, rating, review count, availability, delivery line, every colour and size with its price and stock, description, features, materials, weight, care, and the latest reviews its page holds. colour selects a colour; without it, the page's own choice is read, which can be sold out while others are in stock: see colours. country sets the shipping region, among those with a store on arcteryx.com; without it, the one in the URL, else Canada. availability is the site's stock line when the selected colour is sold out or its only size is low, else its notice when only professionals can buy the product, else the delivery line. A product that does not exist is refused.
 
 - Site: arcteryx.com
 - Address: `reduck/arcteryx.com/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/arcteryx.com/get-product
 - `price` (number | null, required): The price of the selected colour.
 - `sizes` (array, required): The sizes in the selected colour.
 - `colour` (string | null, required)
+- `coupon` (string | null, required): The extra discount the page announces under the price, in its words. It is not taken off price. Null when the page shows none.
 - `images` (array, required): The pictures of the selected colour, main one first.
 - `rating` (number | null, required): Average out of 5. Null when nobody rated it.
 - `colours` (array, required)
@@ -63,7 +64,7 @@ npx @reduck-ai/cli@latest run --script reduck/arcteryx.com/get-product
 
 ### What does "Get Arc'teryx product" do?
 
-Read one product of the Arc'teryx store (arcteryx.com) from its URL or its id: name, price of the selected colour with the price before a discount, pictures, rating, review count, availability, delivery line, every colour and size with its price and stock, description, features, materials, weight, care, and the latest reviews its page holds. colour selects a colour; without it, the page's own choice is read, which can be sold out while others are in stock: see colours. country sets the shipping region, among those with a store on arcteryx.com; without it, the one in the URL, else Canada. availability is the site's stock line when the selected colour is sold out or its only size is low, else its notice when only professionals can buy the product, else the delivery line. A product that does not exist is refused.
+Read one product of the Arc'teryx store (arcteryx.com) from its URL or its id: name, price of the selected colour with the price before a discount, the extra discount announced beside the price as coupon, pictures, rating, review count, availability, delivery line, every colour and size with its price and stock, description, features, materials, weight, care, and the latest reviews its page holds. colour selects a colour; without it, the page's own choice is read, which can be sold out while others are in stock: see colours. country sets the shipping region, among those with a store on arcteryx.com; without it, the one in the URL, else Canada. availability is the site's stock line when the selected colour is sold out or its only size is low, else its notice when only professionals can buy the product, else the delivery line. A product that does not exist is refused.
 
 ### How do I automatically get Arc'teryx product on arcteryx.com?
 
@@ -79,7 +80,7 @@ Optional: id, url, colour, country, language.
 
 ### What does it return?
 
-It returns id, fit, url, name, price, sizes, badges, colour, gender, images, is_new, rating, weight, colours, reviews, category, currency, delivery, features, ships_to, variants, condition, materials, activities, breadcrumb, list_price, description, availability, review_count, shipping_price, size_chart_url, care_instructions, short_description.
+It returns id, fit, url, name, price, sizes, badges, colour, coupon, gender, images, is_new, rating, weight, colours, reviews, category, currency, delivery, features, ships_to, variants, condition, materials, activities, breadcrumb, list_price, description, availability, review_count, shipping_price, size_chart_url, care_instructions, short_description.
 
 ### Do I need to be logged in to arcteryx.com?
 

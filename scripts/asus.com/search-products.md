@@ -4,7 +4,7 @@ Automatically search ASUS store products on asus.com. Search the products of the
 
 - Site: asus.com
 - Address: `reduck/asus.com/search-products`
-- Updated: 2026-12-23 (v5)
+- Updated: 2026-12-27 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it

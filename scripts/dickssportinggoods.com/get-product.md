@@ -4,7 +4,7 @@ Automatically get DICK'S product on dickssportinggoods.com. Get the details of o
 
 - Site: dickssportinggoods.com
 - Address: `reduck/dickssportinggoods.com/get-product`
-- Updated: 2026-12-21 (v11)
+- Updated: 2026-12-27 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,7 +29,8 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/get-product
 - `id` (string, required): The site's product id.
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The lowest price the product sells for now, in US dollars (the site's lowest offer price across its variants). It is the first price of the search card. The product page can first show the price range of the colors at their regular price, and a lower sale price beside the swatch of each color on sale.
+- `price` (number | null, required): The lowest price the product sells for now, in US dollars (the site's lowest offer price across its variants), without the coupon. It is the first price of the search card. The product page can first show the price range of the colors at their regular price, and a lower sale price beside the swatch of each color on sale.
+- `coupon` (string | null, required): What to do to pay less than price, in the page's words, with its condition ("Limited-Time Sale: Buy 2 for $40 on Select TaylorMade Distance + Golf Balls! Must Add 2 to Cart for Discount."). It is promotion when that line is a saving to unlock. Null when the page shows none, or when the site did not give its promotions to this run.
 - `images` (array, required): The pictures of the page's gallery, main one first, for the color the page shows: the color of the link's color parameter, else the first color swatch.
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated the product.
 - `currency` (string, required): The currency of price, as a code: USD.
@@ -43,6 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/get-product
 - `brand` (string | null, optional)
 - `clearance` (boolean, optional)
 - `price_max` (number | null, optional): Highest price of the variants, in US dollars.
+- `promotion` (string | null, optional): The promotion line under the product's name, in the page's words, also when it lowers no price ("Free Shipping Plus Free Returns on CALIA!"). Null when the page shows none, or when the site did not give its promotions to this run.
 - `highlights` (array, optional)
 - `list_price` (number | null, optional): Lowest regular price before a discount, in US dollars.
 - `description` (string | null, optional): The product description as text.
@@ -54,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/dickssportinggoods.com/get-product
 
 ### What does "Get DICK'S product" do?
 
-Read one DICK'S Sporting Goods product from its product id or link: name, brand, link, price range and regular price in US dollars, the pictures of its gallery, rating and review count, description, highlights, specifications, and every variant (color, size) with its own sku, price, regular price, discount, image and the quantity the site can ship online. With a US ZIP code, also the dates the site estimates for ground shipping there, and that place as the page names it ("Ship to 10001"); the site delivers in the US only. A link with a color parameter gives the pictures and the dates of that color. The delivery price is always null: the site gives none before the cart. An id or link the site does not know fails with an error that says so.
+Read one DICK'S Sporting Goods product from its product id or link: name, brand, link, price range and regular price in US dollars, the coupon (what to do to pay less, such as a multi-buy offer, in the page's words) and the promotion line of the page, the pictures of its gallery, rating and review count, description, highlights, specifications, and every variant (color, size) with its own sku, price, regular price, discount, image and the quantity the site can ship online. With a US ZIP code, also the dates the site estimates for ground shipping there, and that place as the page names it ("Ship to 10001"); the site delivers in the US only. A link with a color parameter gives the pictures and the dates of that color. The delivery price is always null: the site gives none before the cart. An id or link the site does not know fails with an error that says so.
 
 ### How do I automatically get DICK'S product on dickssportinggoods.com?
 
@@ -70,7 +72,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, currency, delivery, ships_to, variants, clearance, condition, price_max, highlights, list_price, description, availability, product_type, review_count, list_price_max, shipping_price, specifications.
+It returns id, url, name, brand, price, coupon, images, rating, currency, delivery, ships_to, variants, clearance, condition, price_max, promotion, highlights, list_price, description, availability, product_type, review_count, list_price_max, shipping_price, specifications.
 
 ### Do I need to be logged in to dickssportinggoods.com?
 

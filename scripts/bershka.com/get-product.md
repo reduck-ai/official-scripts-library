@@ -4,7 +4,7 @@ Automatically get Bershka product on bershka.com. Get a Bershka France product w
 
 - Site: bershka.com
 - Address: `reduck/bershka.com/get-product`
-- Updated: 2026-12-24 (v5)
+- Updated: 2026-12-28 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,8 +28,9 @@ npx @reduck-ai/cli@latest run --script reduck/bershka.com/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required): Price of the colour the page shows first: the colour of the link (its colorId), else the product's own colour.
+- `price` (number | null, required): Price of the colour the page shows first, without the coupon: the colour of the link (its colorId), else the product's own colour.
 - `colors` (array, required): Every colour of the product, each with every size.
+- `coupon` (string | null, required): What to do to pay less than price and what it saves, in the site's words: the discount for buying several products that carry the same label (Combo Wins). Null when the page shows none.
 - `images` (array, required): Every picture of the colour the page shows first, in the order of the page, main picture first.
 - `rating` (number | null, required): Null: Bershka shows no rating.
 - `currency` (string, required): Currency of the prices, as an ISO code.
@@ -65,7 +66,7 @@ Required: product. Optional: country.
 
 ### What does it return?
 
-It returns url, name, price, colors, images, rating, benefits, currency, delivery, oldPrice, ships_to, condition, productId, description, availability, review_count, shipping_price, displayReference.
+It returns url, name, price, colors, coupon, images, rating, benefits, currency, delivery, oldPrice, ships_to, condition, productId, description, availability, review_count, shipping_price, displayReference.
 
 ### Do I need to be logged in to bershka.com?
 

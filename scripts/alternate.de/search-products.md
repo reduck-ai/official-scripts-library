@@ -4,7 +4,7 @@ Automatically search Alternate products on alternate.de. Search Alternate German
 
 - Site: alternate.de
 - Address: `reduck/alternate.de/search-products`
-- Updated: 2026-12-25 (v9)
+- Updated: 2026-12-28 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/alternate.de/search-products
 
 ### What does "Search Alternate products" do?
 
-Search products on Alternate Germany (alternate.de, the German store) by keywords, and get one page of results in the order the site gives for relevance: each product with its Alternate product id (Art.-Nr.), name, brand, variant line, link, image, price, the struck-through price before a discount and currency (euros, VAT included), rating out of 5 and review count, a condition badge (B-Ware, Refurbished), the card's badges (Gratis Versand is free delivery), availability as the site shows it, and key specifications. Shipping price and delivery are null: a result card shows neither, Get Alternate product gives them. Delivery is one promise for Germany: the site names no place (ships_to is null) and takes no postcode or country. A page has up to 24 results: pass page for the next ones, and use total to know how many pages there are. The site answers almost every search with products, close matches included. A page after the last one gives an empty list. When the site sends a search to another page (a brand or category page), redirectUrl gives that page.
+Search products on Alternate Germany (alternate.de, the German store) by keywords, and get one page of results in the order the site gives for relevance: each product with its Alternate product id (Art.-Nr.), name, brand, variant line, link, image, price, the struck-through price before a discount and currency (euros, VAT included), the coupon the card shows (a cashback to claim after the purchase, for example € 75,00 Cashback), rating out of 5 and review count, a condition badge (B-Ware, Refurbished), the card's badges (Gratis Versand is free delivery), availability as the site shows it, and key specifications. Shipping price and delivery are null: a result card shows neither, Get Alternate product gives them, with the conditions of a cashback. Delivery is one promise for Germany: the site names no place (ships_to is null) and takes no postcode or country. A page has up to 24 results: pass page for the next ones, and use total to know how many pages there are. The site answers almost every search with products, close matches included. A page after the last one gives an empty list. When the site sends a search to another page (a brand or category page), redirectUrl gives that page.
 
 ### How do I automatically search Alternate products on alternate.de?
 

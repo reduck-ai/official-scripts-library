@@ -4,7 +4,7 @@ Automatically get American Eagle product on ae.com. Read one American Eagle or A
 
 - Site: ae.com
 - Address: `reduck/ae.com/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,6 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/ae.com/get-product
 - `sizes` (array, optional)
 - `badges` (array, optional)
 - `colors` (array, optional)
+- `coupon` (string | null, optional): What to do to pay less than price, in the page's words, e.g. "Buy 10 for $38 (Save $51)". Null when the page shows no such offer.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `details` (array, optional)
@@ -71,7 +72,7 @@ Optional: id, url, country.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, badges, colors, images, rating, details, reviews, currency, delivery, ships_to, condition, breadcrumb, list_price, promotions, description, availability, review_count, shipping_price, rating_breakdown, marketing_message, recommended_count.
+It returns id, url, name, brand, color, price, sizes, badges, colors, coupon, images, rating, details, reviews, currency, delivery, ships_to, condition, breadcrumb, list_price, promotions, description, availability, review_count, shipping_price, rating_breakdown, marketing_message, recommended_count.
 
 ### Do I need to be logged in to ae.com?
 

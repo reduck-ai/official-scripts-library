@@ -1,10 +1,10 @@
 # Get an Answear.com product
 
-Automatically get an Answear.com product on answear.com. Read one product of Answear.com (Poland, prices in PLN) from its URL or its id: name, brand, price, regular price and lowest price of the last 30 days when it is reduced, badges, colour and the other colours, each size with its stock, pictures, description, its rating and review count when it has one, delivery line and delivery time. A product that is no longer sold comes back with available false. A link that leads to another product is refused.
+Automatically get an Answear.com product on answear.com. Read one product of Answear.com (Poland, prices in PLN) from its URL or its id: name, brand, price, regular price and lowest price of the last 30 days when it is reduced, the extra discount given in the basket with its condition (coupon), the loyalty club's offer, badges, colour and the other colours, each size with its stock, pictures, description, its rating and review count when it has one, delivery line and delivery time. A product that is no longer sold comes back with available false. A link that leads to another product is refused.
 
 - Site: answear.com
 - Address: `reduck/answear.com/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,11 +35,13 @@ npx @reduck-ai/cli@latest run --script reduck/answear.com/get-product
 - `title` (string | null, optional)
 - `badges` (array, optional)
 - `colors` (array, optional)
+- `coupon` (string | null, optional): What the basket takes off the price, with its condition, as the page says it.
 - `rating` (number | null, optional)
 - `delivery` (string | null, optional)
 - `ships_to` (string | null, optional)
 - `condition` (string | null, optional)
 - `materials` (string | null, optional)
+- `club_offer` (string | null, optional): What a member of the shop's loyalty club can save on the product, as the page says it.
 - `list_price` (number | null, optional)
 - `breadcrumbs` (array, optional)
 - `description` (string | null, optional)
@@ -54,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/answear.com/get-product
 
 ### What does "Get an Answear.com product" do?
 
-Read one product of Answear.com (Poland, prices in PLN) from its URL or its id: name, brand, price, regular price and lowest price of the last 30 days when it is reduced, badges, colour and the other colours, each size with its stock, pictures, description, its rating and review count when it has one, delivery line and delivery time. A product that is no longer sold comes back with available false. A link that leads to another product is refused.
+Read one product of Answear.com (Poland, prices in PLN) from its URL or its id: name, brand, price, regular price and lowest price of the last 30 days when it is reduced, the extra discount given in the basket with its condition (coupon), the loyalty club's offer, badges, colour and the other colours, each size with its stock, pictures, description, its rating and review count when it has one, delivery line and delivery time. A product that is no longer sold comes back with available false. A link that leads to another product is refused.
 
 ### How do I automatically get an Answear.com product on answear.com?
 
@@ -70,7 +72,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, title, badges, colors, images, rating, currency, delivery, ships_to, available, condition, materials, list_price, breadcrumbs, description, availability, review_count, producer_code, promotion_note, shipping_price, lowest_price_30_days.
+It returns id, url, name, brand, color, price, sizes, title, badges, colors, coupon, images, rating, currency, delivery, ships_to, available, condition, materials, club_offer, list_price, breadcrumbs, description, availability, review_count, producer_code, promotion_note, shipping_price, lowest_price_30_days.
 
 ### Do I need to be logged in to answear.com?
 

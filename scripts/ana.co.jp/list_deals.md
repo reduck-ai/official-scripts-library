@@ -4,7 +4,7 @@ Automatically list ANA Mall deals on ana.co.jp. List the products on sale at ANA
 
 - Site: ana.co.jp
 - Address: `reduck/ana.co.jp/list_deals`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

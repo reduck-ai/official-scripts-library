@@ -4,7 +4,7 @@ Automatically search Allegro Lokalnie ads on allegrolokalnie.pl. Search Allegro 
 
 - Site: allegrolokalnie.pl
 - Address: `reduck/allegrolokalnie.pl/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

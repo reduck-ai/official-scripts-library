@@ -1,10 +1,10 @@
 # Get AgriEuro Italy product
 
-Automatically get AgriEuro Italy product on agrieuro.com. Read one product of AgriEuro Italy (agrieuro.com), the garden, farm and workshop machinery shop, from its link or its id, as Search AgriEuro Italy products returns them: name, brand, price in euros, the crossed-out price with its label (suggested price, or price outside the outlet) and the discount, stock line and number in stock, the delivery line with its estimated dates, shipping price, pictures, rating, review count and the latest reviews the page shows (up to 10), badges, level of use, shop code, EAN, manufacturer code, category path, description and technical data by group. versions lists the versions of the product, for example with another battery, each with its own link, price and stock. For an outlet product, condition is what its name states. A product sold on quote has a null price. The coupon that some pages offer is not returned. The shop has no choice of delivery place, so ships_to is null. A product that does not exist fails with cause "not_found". Texts are in Italian.
+Automatically get AgriEuro Italy product on agrieuro.com. Read one product of AgriEuro Italy (agrieuro.com), the garden, farm and workshop machinery shop, from its link or its id, as Search AgriEuro Italy products returns them: name, brand, price in euros, the coupon the page offers (what it saves, the price to pay with it and where to enter it), the crossed-out price with its label (suggested price, or price outside the outlet) and the discount, stock line and number in stock, the delivery line with its estimated dates, shipping price, pictures, rating, review count and the latest reviews the page shows (up to 10), badges, level of use, shop code, EAN, manufacturer code, category path, description and technical data by group. versions lists the versions of the product, for example with another battery, each with its own link, price and stock. For an outlet product, condition is what its name states. A product sold on quote has a null price. price is without the coupon, and coupon is null when the page shows none, as for a sold-out product. When the shop gives the coupon's code only on request, the coupon text says so and does not hold the code. The shop has no choice of delivery place, so ships_to is null. A product that does not exist fails with cause "not_found". Texts are in Italian.
 
 - Site: agrieuro.com
 - Address: `reduck/agrieuro.com/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/agrieuro.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): VAT included. Null for a product sold on quote.
+- `price` (number | null, required): VAT included, without the coupon. Null for a product sold on quote.
+- `coupon` (string | null, required): What to do to pay less than price, and what it saves, in the page's words, its lines separated by " | ": the saving, how to get the code, the price to pay with it, and where to enter it. Null when the page shows no coupon, as for a sold-out product.
 - `images` (array, required)
 - `rating` (number | null, required): Out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -56,7 +57,7 @@ npx @reduck-ai/cli@latest run --script reduck/agrieuro.com/get-product
 
 ### What does "Get AgriEuro Italy product" do?
 
-Read one product of AgriEuro Italy (agrieuro.com), the garden, farm and workshop machinery shop, from its link or its id, as Search AgriEuro Italy products returns them: name, brand, price in euros, the crossed-out price with its label (suggested price, or price outside the outlet) and the discount, stock line and number in stock, the delivery line with its estimated dates, shipping price, pictures, rating, review count and the latest reviews the page shows (up to 10), badges, level of use, shop code, EAN, manufacturer code, category path, description and technical data by group. versions lists the versions of the product, for example with another battery, each with its own link, price and stock. For an outlet product, condition is what its name states. A product sold on quote has a null price. The coupon that some pages offer is not returned. The shop has no choice of delivery place, so ships_to is null. A product that does not exist fails with cause "not_found". Texts are in Italian.
+Read one product of AgriEuro Italy (agrieuro.com), the garden, farm and workshop machinery shop, from its link or its id, as Search AgriEuro Italy products returns them: name, brand, price in euros, the coupon the page offers (what it saves, the price to pay with it and where to enter it), the crossed-out price with its label (suggested price, or price outside the outlet) and the discount, stock line and number in stock, the delivery line with its estimated dates, shipping price, pictures, rating, review count and the latest reviews the page shows (up to 10), badges, level of use, shop code, EAN, manufacturer code, category path, description and technical data by group. versions lists the versions of the product, for example with another battery, each with its own link, price and stock. For an outlet product, condition is what its name states. A product sold on quote has a null price. price is without the coupon, and coupon is null when the page shows none, as for a sold-out product. When the shop gives the coupon's code only on request, the coupon text says so and does not hold the code. The shop has no choice of delivery place, so ships_to is null. A product that does not exist fails with cause "not_found". Texts are in Italian.
 
 ### How do I automatically get AgriEuro Italy product on agrieuro.com?
 
@@ -72,7 +73,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, ean, mpn, url, code, name, brand, level, price, badges, images, rating, reviews, currency, delivery, ships_to, versions, condition, breadcrumb, list_price, price_text, description, availability, review_count, stock_detail, return_policy, discount_label, shipping_price, technical_data, list_price_label.
+It returns id, ean, mpn, url, code, name, brand, level, price, badges, coupon, images, rating, reviews, currency, delivery, ships_to, versions, condition, breadcrumb, list_price, price_text, description, availability, review_count, stock_detail, return_policy, discount_label, shipping_price, technical_data, list_price_label.
 
 ### Do I need to be logged in to agrieuro.com?
 

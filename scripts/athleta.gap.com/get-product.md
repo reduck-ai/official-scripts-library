@@ -4,7 +4,7 @@ Automatically get Athleta product on athleta.gap.com. Get one Athleta US product
 
 - Site: athleta.gap.com
 - Address: `reduck/athleta.gap.com/get-product`
-- Updated: 2026-12-05 (v5)
+- Updated: 2026-12-28 (v7)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,12 +28,20 @@ npx @reduck-ai/cli@latest run --script reduck/athleta.gap.com/get-product
 
 - `url` (string, required): The product page of the selected color, in the form that productId or url takes.
 - `name` (string | null, required)
-- `price` (number | null, required): The price in US dollars of the selected color (selectedColorId), the lowest of its sizes, as the page shows it. Each color has its own price in colors. Null when the page shows no price for that color.
+- `price` (number | null, required): The price in US dollars the page shows for the selected color (selectedColorId), the lowest of its sizes. Null when the page shows no price.
 - `colors` (array, required)
+- `coupon` (string | null, required): The offer the page shows under the price that lowers what is paid at checkout, in its words ("Extra 40% Off at Checkout. Final Sale"). Null when it shows none.
 - `images` (array, required): Every picture of the selected color, main picture first, over https.
 - `currency` (string, required): The currency of price, as a code: USD.
+- `delivery` (string | null, required): The shipping line in the page's words ("Free Shipping on $50+ for Encore Members").
+- `ships_to` (string | null, required): Null: the page names no place for shipping, which is within the US.
 - `variants` (array, required)
+- `condition` (string | null, required): Null: the page states no condition.
 - `productId` (string, required)
+- `list_price` (number | null, required): The regular price the page strikes through beside price. Null when it strikes none.
+- `availability` (string | null, required): The stock line of shipping, else the shipping line, in the page's words.
+- `review_count` (integer | null, required): The count of ratings shown beside the rating.
+- `shipping_price` (number | null, required): Null: the page shows free shipping only on a condition, and no other delivery price.
 - `selectedColorId` (string | null, required)
 - `fits` (array, optional)
 - `brand` (string | null, optional)
@@ -63,7 +71,7 @@ Optional: url, productId.
 
 ### What does it return?
 
-It returns url, fits, name, brand, price, colors, images, rating, details, currency, variants, productId, sizeLabels, description, reviewCount, selectedColorId.
+It returns url, fits, name, brand, price, colors, coupon, images, rating, details, currency, delivery, ships_to, variants, condition, productId, list_price, sizeLabels, description, reviewCount, availability, review_count, shipping_price, selectedColorId.
 
 ### Do I need to be logged in to athleta.gap.com?
 

@@ -1,10 +1,10 @@
 # Get Appliances Direct product
 
-Automatically get Appliances Direct product on appliancesdirect.co.uk. Fetch one product of appliancesdirect.co.uk (UK) from its URL: name, brand, sku, price in pounds, saving, images, availability (stock and first delivery day), delivery, shipping_price, collection, condition (the grade of a refurbished product), colour or size options with their own URL and price, features, description, specifications, badges, rating with its breakdown, review count and the latest reviews. Without zipCode, delivery is the shop's price for most of the UK. zipCode gives the delivery that the page selects for that UK postcode, with its day and its price, and ships_to is then that postcode; a postcode the shop does not know or deliver to is refused. The page shows the amount saved and no earlier price, so list_price is null. A link whose product is gone, or that opens another product, fails with an error that says so.
+Automatically get Appliances Direct product on appliancesdirect.co.uk. Fetch one product of appliancesdirect.co.uk (UK) from its URL: name, brand, sku, price in pounds, saving, coupon (the code, trade-in, cashback or pair that takes more off price, with its conditions), images, availability (stock and first delivery day), delivery, shipping_price, collection, condition (the grade of a refurbished product), colour or size options with their own URL and price, features, description, specifications, badges, rating with its breakdown, review count and the latest reviews. Without zipCode, delivery is the shop's price for most of the UK. zipCode gives the delivery that the page selects for that UK postcode, with its day and its price, and ships_to is then that postcode; a postcode the shop does not know or deliver to is refused. The page shows the amount saved and no earlier price, so list_price is null. A link whose product is gone, or that opens another product, fails with an error that says so.
 
 - Site: appliancesdirect.co.uk
 - Address: `reduck/appliancesdirect.co.uk/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,8 +28,9 @@ npx @reduck-ai/cli@latest run --script reduck/appliancesdirect.co.uk/get-product
 - `gtin` (string | null, required)
 - `name` (string, required)
 - `brand` (string | null, required)
-- `price` (number | null, required): The price to pay, VAT included. Null when the page shows none.
+- `price` (number | null, required): The price to pay without the coupon, VAT included. Null when the page shows none.
 - `badges` (array, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price (enter a code, trade in, claim cashback, buy a pair), what it saves and its condition, in the site's words. price never includes it. Several are separated by " | ". Null when the page shows none.
 - `images` (array, required)
 - `pickup` (string | null, required): Where and when the product can be collected.
 - `rating` (number | null, required): Average stars out of 5. Null when no one rated it.
@@ -59,7 +60,7 @@ npx @reduck-ai/cli@latest run --script reduck/appliancesdirect.co.uk/get-product
 
 ### What does "Get Appliances Direct product" do?
 
-Fetch one product of appliancesdirect.co.uk (UK) from its URL: name, brand, sku, price in pounds, saving, images, availability (stock and first delivery day), delivery, shipping_price, collection, condition (the grade of a refurbished product), colour or size options with their own URL and price, features, description, specifications, badges, rating with its breakdown, review count and the latest reviews. Without zipCode, delivery is the shop's price for most of the UK. zipCode gives the delivery that the page selects for that UK postcode, with its day and its price, and ships_to is then that postcode; a postcode the shop does not know or deliver to is refused. The page shows the amount saved and no earlier price, so list_price is null. A link whose product is gone, or that opens another product, fails with an error that says so.
+Fetch one product of appliancesdirect.co.uk (UK) from its URL: name, brand, sku, price in pounds, saving, coupon (the code, trade-in, cashback or pair that takes more off price, with its conditions), images, availability (stock and first delivery day), delivery, shipping_price, collection, condition (the grade of a refurbished product), colour or size options with their own URL and price, features, description, specifications, badges, rating with its breakdown, review count and the latest reviews. Without zipCode, delivery is the shop's price for most of the UK. zipCode gives the delivery that the page selects for that UK postcode, with its day and its price, and ships_to is then that postcode; a postcode the shop does not know or deliver to is refused. The page shows the amount saved and no earlier price, so list_price is null. A link whose product is gone, or that opens another product, fails with an error that says so.
 
 ### How do I automatically get Appliances Direct product on appliancesdirect.co.uk?
 
@@ -75,7 +76,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, sku, url, gtin, name, brand, price, badges, images, pickup, rating, saving, options, reviews, currency, delivery, features, ships_to, condition, attributes, breadcrumb, list_price, price_text, description, availability, review_count, energy_rating, saving_percent, shipping_price, delivery_options, rating_breakdown, other_condition_from.
+It returns id, sku, url, gtin, name, brand, price, badges, coupon, images, pickup, rating, saving, options, reviews, currency, delivery, features, ships_to, condition, attributes, breadcrumb, list_price, price_text, description, availability, review_count, energy_rating, saving_percent, shipping_price, delivery_options, rating_breakdown, other_condition_from.
 
 ### Do I need to be logged in to appliancesdirect.co.uk?
 

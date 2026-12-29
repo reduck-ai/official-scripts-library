@@ -4,7 +4,7 @@ Automatically get Baldai1.lt product on baldai1.lt. Fetch one product page of Ba
 
 - Site: baldai1.lt
 - Address: `reduck/baldai1.lt/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/baldai1.lt/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price. Null: the shop shows no coupon or code on its product pages.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -70,7 +71,7 @@ Required: url. Optional: language.
 
 ### What does it return?
 
-It returns url, name, brand, price, badges, images, rating, options, reviews, currency, delivery, packages, services, ships_to, condition, attributes, breadcrumb, highlights, list_price, product_id, availability, installments, review_count, discount_label, shipping_price, additional_info, additional_products.
+It returns url, name, brand, price, badges, coupon, images, rating, options, reviews, currency, delivery, packages, services, ships_to, condition, attributes, breadcrumb, highlights, list_price, product_id, availability, installments, review_count, discount_label, shipping_price, additional_info, additional_products.
 
 ### Do I need to be logged in to baldai1.lt?
 

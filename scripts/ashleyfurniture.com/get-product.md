@@ -4,7 +4,7 @@ Automatically get Ashley Furniture product on ashleyfurniture.com. Read one Ashl
 
 - Site: ashleyfurniture.com
 - Address: `reduck/ashleyfurniture.com/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,7 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/ashleyfurniture.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
+- `price` (number | null, required): The price to pay without the coupon.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -38,6 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/ashleyfurniture.com/get-product
 - `shipping_price` (number | null, required): 0 when the page says "Free Ground Shipping". Null when the page gives no delivery price.
 - `brand` (string | null, optional)
 - `badges` (array, optional)
+- `coupon` (string | null, optional): What the shopper must do to pay less than price, in the page's words: the special offers of the product, then the store's sign-up offer, each with its terms (minimum purchase, excluded products), separated by " | ". price never includes it. Null when the page shows none.
 - `options` (array, optional)
 - `reviews` (array | null, optional): The first reviews of the page, those of the product itself, then those of the same model in other colours or sizes. Null when they could not be read.
 - `materials` (array, optional)
@@ -73,7 +74,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, badges, images, rating, options, reviews, currency, delivery, ships_to, condition, materials, weight_lb, breadcrumb, dimensions, list_price, promotions, description, availability, review_count, included_items, review_summary, shipping_price, feature_bullets, rating_breakdown, min_order_quantity, assembly_instructions.
+It returns id, url, name, brand, price, badges, coupon, images, rating, options, reviews, currency, delivery, ships_to, condition, materials, weight_lb, breadcrumb, dimensions, list_price, promotions, description, availability, review_count, included_items, review_summary, shipping_price, feature_bullets, rating_breakdown, min_order_quantity, assembly_instructions.
 
 ### Do I need to be logged in to ashleyfurniture.com?
 

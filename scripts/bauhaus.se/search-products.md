@@ -4,7 +4,7 @@ Automatically search BAUHAUS Sweden products on bauhaus.se. Search bauhaus.se, t
 
 - Site: bauhaus.se
 - Address: `reduck/bauhaus.se/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

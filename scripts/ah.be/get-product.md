@@ -1,10 +1,10 @@
 # Get Albert Heijn Belgium (ah.be) product
 
-Automatically get Albert Heijn Belgium (ah.be) product on ah.be. Read one product of the Belgian Albert Heijn webshop (ah.be) from its URL or its product number (1589 or wi1589): name, brand, EAN, price in euros, and when it is in the Bonus the struck-through price, the deal label (e.g. "VOOR 3.99"), its start and end dates and its period as the page says it ("vanaf maandag" when it has not started yet); pack size, normal price per unit, pictures, whether it can be ordered online and what the page says when it cannot, the short description and highlights, the variants (e.g. "los", "2 stuks") with their links, and the text of each information section of the page (description, ingredients, nutrition, storage...). A link that opens another product is refused with the product it opened; a product that is gone gives a not_found error. Prices are the national webshop prices: ah.be shows no rating, delivery price or delivery line on a product page without a chosen delivery address, so those fields are null.
+Automatically get Albert Heijn Belgium (ah.be) product on ah.be. Read one product of the Belgian Albert Heijn webshop (ah.be) from its URL or its product number (1589 or wi1589): name, brand, EAN, price in euros, coupon, and when it is in the Bonus the struck-through price, the deal label (e.g. "VOOR 3.99"), its start and end dates and its period as the page says it ("vanaf maandag" when it has not started yet); pack size, normal price per unit, pictures, whether it can be ordered online and what the page says when it cannot, the short description and highlights, the variants (e.g. "los", "2 stuks") with their links, and the text of each information section of the page (description, ingredients, nutrition, storage...). price is what one costs; coupon is what the shopper must do to pay less, in the page's words: buy several ("2 voor 5.50", "1+1 gratis"). It is null when the discount is already in price. delivery is the free delivery offer of the product with its minimum ("gratis levering bij 15 euro"), null when it has none. A link that opens another product is refused with the product it opened; a product that is gone gives a not_found error. Prices are the national webshop prices: ah.be shows no rating or delivery price on a product page without a chosen delivery address, so those fields are null.
 
 - Site: ah.be
 - Address: `reduck/ah.be/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,7 +25,8 @@ npx @reduck-ai/cli@latest run --script reduck/ah.be/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The price the page shows, in euros. When deal.period says the deal starts later, a reduced price holds from then.
+- `price` (number | null, required): The price of one that the page shows, in euros. An offer on several is in coupon. When deal.period says the deal starts later, a reduced price holds from then.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, as the page's badge writes it: buy several ("2 voor 5.50", "1+1 gratis"), with its period when the page gives one ("1+2 gratis, vanaf 2 jan"). Null when there is none, or when the discount is already in price.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -53,7 +54,7 @@ npx @reduck-ai/cli@latest run --script reduck/ah.be/get-product
 
 ### What does "Get Albert Heijn Belgium (ah.be) product" do?
 
-Read one product of the Belgian Albert Heijn webshop (ah.be) from its URL or its product number (1589 or wi1589): name, brand, EAN, price in euros, and when it is in the Bonus the struck-through price, the deal label (e.g. "VOOR 3.99"), its start and end dates and its period as the page says it ("vanaf maandag" when it has not started yet); pack size, normal price per unit, pictures, whether it can be ordered online and what the page says when it cannot, the short description and highlights, the variants (e.g. "los", "2 stuks") with their links, and the text of each information section of the page (description, ingredients, nutrition, storage...). A link that opens another product is refused with the product it opened; a product that is gone gives a not_found error. Prices are the national webshop prices: ah.be shows no rating, delivery price or delivery line on a product page without a chosen delivery address, so those fields are null.
+Read one product of the Belgian Albert Heijn webshop (ah.be) from its URL or its product number (1589 or wi1589): name, brand, EAN, price in euros, coupon, and when it is in the Bonus the struck-through price, the deal label (e.g. "VOOR 3.99"), its start and end dates and its period as the page says it ("vanaf maandag" when it has not started yet); pack size, normal price per unit, pictures, whether it can be ordered online and what the page says when it cannot, the short description and highlights, the variants (e.g. "los", "2 stuks") with their links, and the text of each information section of the page (description, ingredients, nutrition, storage...). price is what one costs; coupon is what the shopper must do to pay less, in the page's words: buy several ("2 voor 5.50", "1+1 gratis"). It is null when the discount is already in price. delivery is the free delivery offer of the product with its minimum ("gratis levering bij 15 euro"), null when it has none. A link that opens another product is refused with the product it opened; a product that is gone gives a not_found error. Prices are the national webshop prices: ah.be shows no rating or delivery price on a product page without a chosen delivery address, so those fields are null.
 
 ### How do I automatically get Albert Heijn Belgium (ah.be) product on ah.be?
 
@@ -69,7 +70,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, deal, gtin, name, brand, price, images, rating, summary, currency, delivery, sections, ships_to, variants, condition, orderable, unit_size, highlights, list_price, unit_price, best_before, availability, review_count, shipping_price, unit_price_unit.
+It returns id, url, deal, gtin, name, brand, price, coupon, images, rating, summary, currency, delivery, sections, ships_to, variants, condition, orderable, unit_size, highlights, list_price, unit_price, best_before, availability, review_count, shipping_price, unit_price_unit.
 
 ### Do I need to be logged in to ah.be?
 

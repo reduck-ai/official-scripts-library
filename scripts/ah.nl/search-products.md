@@ -1,10 +1,10 @@
 # Search Albert Heijn (ah.nl) products
 
-Automatically search Albert Heijn (ah.nl) products on ah.nl. Search the Albert Heijn webshop (ah.nl) by free text. Returns one page of 40 products as the results page lists them, sponsored ones included: id, URL, name, brand, price in euros, the struck-through price and the Bonus deal (its label such as "VOOR 1.49" or "2e halve prijs") when the product is in the Bonus, the advice price when shown, pack size, images, whether it can be ordered online and its stock label. Also returns the total count, has_next_page, the sort options and every filter of the page with its values and counts (pass them back as filters, name:value, or bonus for Bonus products only). For a query with no exact match ah.nl still shows its closest products, and the script returns them. Prices are the national webshop prices; ah.nl shows no rating, delivery price or delivery line on its results, so those fields are null.
+Automatically search Albert Heijn (ah.nl) products on ah.nl. Search the Albert Heijn webshop (ah.nl) by free text. Returns one page of 40 products as the results page lists them, sponsored ones included: id, URL, name, brand, price in euros, coupon, the struck-through price and the Bonus deal (its label such as "VOOR 1.49" or "2e halve prijs") when the product is in the Bonus, the advice price when shown, pack size, images, whether it can be ordered online and its stock label. price is what one costs; coupon is what the shopper must do to pay less, in the card's words: buy several ("2 voor 5.50", "1+1 gratis"). It is null when the discount is already in price. Also returns the total count, has_next_page, the sort options and every filter of the page with its values and counts (pass them back as filters, name:value, or bonus for Bonus products only). For a query with no exact match ah.nl still shows its closest products, and the script returns them. Prices are the national webshop prices; ah.nl shows no rating, delivery price or delivery line on its results, so those fields are null.
 
 - Site: ah.nl
 - Address: `reduck/ah.nl/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/ah.nl/search-products
 
 ### What does "Search Albert Heijn (ah.nl) products" do?
 
-Search the Albert Heijn webshop (ah.nl) by free text. Returns one page of 40 products as the results page lists them, sponsored ones included: id, URL, name, brand, price in euros, the struck-through price and the Bonus deal (its label such as "VOOR 1.49" or "2e halve prijs") when the product is in the Bonus, the advice price when shown, pack size, images, whether it can be ordered online and its stock label. Also returns the total count, has_next_page, the sort options and every filter of the page with its values and counts (pass them back as filters, name:value, or bonus for Bonus products only). For a query with no exact match ah.nl still shows its closest products, and the script returns them. Prices are the national webshop prices; ah.nl shows no rating, delivery price or delivery line on its results, so those fields are null.
+Search the Albert Heijn webshop (ah.nl) by free text. Returns one page of 40 products as the results page lists them, sponsored ones included: id, URL, name, brand, price in euros, coupon, the struck-through price and the Bonus deal (its label such as "VOOR 1.49" or "2e halve prijs") when the product is in the Bonus, the advice price when shown, pack size, images, whether it can be ordered online and its stock label. price is what one costs; coupon is what the shopper must do to pay less, in the card's words: buy several ("2 voor 5.50", "1+1 gratis"). It is null when the discount is already in price. Also returns the total count, has_next_page, the sort options and every filter of the page with its values and counts (pass them back as filters, name:value, or bonus for Bonus products only). For a query with no exact match ah.nl still shows its closest products, and the script returns them. Prices are the national webshop prices; ah.nl shows no rating, delivery price or delivery line on its results, so those fields are null.
 
 ### How do I automatically search Albert Heijn (ah.nl) products on ah.nl?
 

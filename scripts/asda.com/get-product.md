@@ -4,7 +4,7 @@ Automatically get ASDA Groceries product on asda.com. Read one product of ASDA G
 
 - Site: asda.com
 - Address: `reduck/asda.com/get-product`
-- Updated: 2026-12-24 (v3)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/asda.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What the shopper must buy to pay less than price, in ASDA's words, for example Any 2 for £3. Null when none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -40,8 +41,8 @@ npx @reduck-ai/cli@latest run --script reduck/asda.com/get-product
 - `brand` (string | null, optional)
 - `offer` (string | null, optional): The offer badge, for example Any 2 for £4. Null when none.
 - `in_stock` (boolean | null, optional): Whether the product can be ordered from ASDA's default store.
-- `was_price` (number | null, optional): The struck-through price the page shows, null when none.
 - `categories` (array, optional): The breadcrumb, from the top category to the shelf.
+- `list_price` (number | null, optional): The struck-through price the page shows, null when none.
 - `price_type` (string | null, optional): ASDA's kind of price: List, Rollback, Dropped...
 - `max_quantity` (integer | null, optional)
 - `price_per_unit` (string | null, optional): As the page writes it, for example £1.25/lt.
@@ -66,7 +67,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, ean, url, name, size, brand, offer, price, images, rating, currency, delivery, in_stock, ships_to, condition, was_price, categories, price_type, availability, max_quantity, review_count, price_per_unit, shipping_price.
+It returns id, ean, url, name, size, brand, offer, price, coupon, images, rating, currency, delivery, in_stock, ships_to, condition, categories, list_price, price_type, availability, max_quantity, review_count, price_per_unit, shipping_price.
 
 ### Do I need to be logged in to asda.com?
 

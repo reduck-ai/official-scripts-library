@@ -4,7 +4,7 @@ Automatically list Amazon.com.au deals on amazon.com.au. Get the deals on Amazon
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/list_deals`
-- Updated: 2026-12-14 (v5)
+- Updated: 2026-12-28 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/list_deals
 
 ### What does "List Amazon.com.au deals" do?
 
-List the deals on Amazon.com.au's deals page (Today's Deals, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it (for example "Black Friday Deal", or a countdown) and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null.
+List the deals on Amazon.com.au's deals page (Today's Deals, Black Friday), one page of 30 at a time: each deal's ASIN, title, URL, image, deal price and list price with their labels as Amazon writes them and the currency the page shows, the discount badge, the deal label as Amazon writes it (for example "Black Friday Deal", or a countdown) and its end time, deal id, type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL) and state, percent claimed for lightning deals, rating, review count and brand. Optional: a tab of the page by the id from tabs, refinements as group:value taken from refinements, a discount range in percent and a price range, when the page offers them. Returns the store's tabs and the refinements available for this view. Pass next_cursor back as cursor for the next page; it is null when the page is empty. A filter the page does not offer is refused, not ignored. Tabs and filters change with Amazon's events. A product without a deal of its own can appear in the grid; its deal fields are null. member_price is set on a deal that only Prime members get. It is equal to price, because the deal shows no other price, and member_price_label gives the words of the deal.
 
 ### How do I automatically list Amazon.com.au deals on amazon.com.au?
 

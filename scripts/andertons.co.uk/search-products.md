@@ -4,7 +4,7 @@ Automatically search Andertons products on andertons.co.uk. Search Andertons Mus
 
 - Site: andertons.co.uk
 - Address: `reduck/andertons.co.uk/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

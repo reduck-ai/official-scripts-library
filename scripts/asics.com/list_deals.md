@@ -4,7 +4,7 @@ Automatically list ASICS Singapore deals on asics.com. List the reduced products
 
 - Site: asics.com
 - Address: `reduck/asics.com/list_deals`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get Aritzia product on aritzia.com. Read one product page of Aritz
 
 - Site: aritzia.com
 - Address: `reduck/aritzia.com/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,15 +30,14 @@ npx @reduck-ai/cli@latest run --script reduck/aritzia.com/get-product
 - `price` (number | null, required): The price of the colour read.
 - `sizes` (array, required): The sizes of the colour read.
 - `colour` (object, required)
+- `coupon` (string | null, required): Null: the page shows no coupon, code or member price to a shopper who is not signed in.
 - `images` (array, required): The gallery of the colour read, main picture first.
 - `rating` (number | null, required): Average rating out of 5. Null when no one rated it.
 - `colours` (array, required)
 - `currency` (string | null, required)
-- `delivery` (string | null, required): The page's shipping line, with its condition, then its delivery time.
 - `ships_to` (string | null, required): The country the store is set to, as the site's country selector writes it.
 - `condition` (string | null, required): Null: the site states no condition.
 - `list_price` (number | null, required): The price before the discount. Null when the colour is not reduced.
-- `availability` (string | null, required): Sold Out Online when no size of the colour can be ordered, else the page's delivery time. The stock line of each size is in sizes.
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): Null: the page gives no price, only the condition for free shipping, which delivery holds.
 - `fit` (string | null, optional)
@@ -49,9 +48,11 @@ npx @reduck-ai/cli@latest run --script reduck/aritzia.com/get-product
 - `warmth` (string | null, optional)
 - `details` (string | null, optional): Origin, content and care.
 - `tagline` (string | null, optional)
+- `delivery` (string | null, optional): The page's shipping line, with its condition, then its delivery time. Null when the page shows no shipping lines.
 - `features` (string | null, optional)
 - `subtitle` (string | null, optional)
 - `description` (string | null, optional)
+- `availability` (string | null, optional): Sold Out Online when no size of the colour can be ordered, else the page's delivery time, or null when the page shows none. The stock line of each size is in sizes.
 - `size_and_fit` (array, optional)
 
 ## FAQ
@@ -74,7 +75,7 @@ Required: product. Optional: colour, country, language.
 
 ### What does it return?
 
-It returns id, fit, url, name, badge, brand, model, price, sizes, colour, fabric, images, rating, warmth, colours, details, tagline, currency, delivery, features, ships_to, subtitle, condition, list_price, description, availability, review_count, size_and_fit, shipping_price.
+It returns id, fit, url, name, badge, brand, model, price, sizes, colour, coupon, fabric, images, rating, warmth, colours, details, tagline, currency, delivery, features, ships_to, subtitle, condition, list_price, description, availability, review_count, size_and_fit, shipping_price.
 
 ### Do I need to be logged in to aritzia.com?
 

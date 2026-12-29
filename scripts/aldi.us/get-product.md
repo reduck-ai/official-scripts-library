@@ -4,7 +4,7 @@ Automatically get ALDI US product on aldi.us. Read one product of the ALDI US on
 
 - Site: aldi.us
 - Address: `reduck/aldi.us/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/aldi.us/get-product
 - `size` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
+- `coupon` (string | null, optional): What the shopper must do to pay less than price, in the page's words ("Buy 2, save $1"), several joined by "; ". Null when the page shows none.
 - `images` (array, optional)
 - `itemId` (string | null, optional)
 - `rating` (number | null, optional): Out of 5. Null when no one rated it.
@@ -38,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/aldi.us/get-product
 - `condition` (string | null, optional): Always null: the site shows no item condition.
 - `sale_note` (string | null, optional): The note under the price ("Price Drop Ends Soon").
 - `deal_label` (string | null, optional): The discount the buy box shows ("20% off").
+- `list_price` (number | null, optional): The struck-through price, when on sale.
 - `price_text` (string | null, optional)
 - `store_name` (string | null, optional): The ALDI store the page prices from.
 - `description` (string | null, optional)
@@ -45,7 +47,6 @@ npx @reduck-ai/cli@latest run --script reduck/aldi.us/get-product
 - `availability` (string | null, optional): The stock line in the site's words ("Many in stock", "Out of stock"). Null when the page shows none.
 - `review_count` (integer | null, optional)
 - `category_path` (array, optional)
-- `regular_price` (number | null, optional): The struck-through price, when on sale.
 - `shipping_price` (number | null, optional): Null: the product page shows no delivery fee for the item.
 - `unit_price_text` (string | null, optional)
 
@@ -69,7 +70,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, size, brand, price, images, itemId, rating, details, currency, delivery, ships_to, available, condition, productId, sale_note, deal_label, price_text, store_name, description, stock_level, availability, review_count, category_path, regular_price, shipping_price, unit_price_text.
+It returns url, name, size, brand, price, coupon, images, itemId, rating, details, currency, delivery, ships_to, available, condition, productId, sale_note, deal_label, list_price, price_text, store_name, description, stock_level, availability, review_count, category_path, shipping_price, unit_price_text.
 
 ### Do I need to be logged in to aldi.us?
 

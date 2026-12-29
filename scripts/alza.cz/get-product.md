@@ -4,7 +4,7 @@ Automatically get Alza.cz product on alza.cz. Get the name, brand, price in Czec
 
 - Site: alza.cz
 - Address: `reduck/alza.cz/get-product`
-- Updated: 2026-12-21 (v10)
+- Updated: 2026-12-28 (v11)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -30,7 +30,8 @@ npx @reduck-ai/cli@latest run --script reduck/alza.cz/get-product
 - `code` (string | null, required): Alza product code.
 - `name` (string | null, required)
 - `brand` (string | null, required)
-- `price` (number | null, required): Current price in Czech crowns, taxes included.
+- `price` (number | null, required): Current price in Czech crowns, taxes included, without the coupon.
+- `coupon` (string | null, required): What to do to pay less than price, and the price then, in the page's words: a discount code (Koupit s kódem VYPRODEJ30CZ 13 990,-), a cashback, a trade-in bonus or the AlzaPlus+ member price, with its condition. Several are separated by |. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -38,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/alza.cz/get-product
 - `ships_to` (string | null, required): The place the delivery line names, for example PSČ 602 00, Brno, Zábrdovice. Null without a zipCode: the page names no place.
 - `condition` (string | null, required): The selected condition option of the page, for example Nový or Použitý. Null when the page offers none.
 - `productId` (string, required)
+- `list_price` (number | null, required): The earlier price struck through beside the price. Null: Alza strikes none, also on a reduced product (it shows a badge such as Super cena and the saving, Ušetříte 2 000,-).
 - `description` (string | null, required)
 - `availability` (string | null, required): The page's stock line, in its words, for example Skladem > 5 ks. Null when the site gave none.
 - `review_count` (integer | null, required): The number of ratings shown beside the stars.
@@ -64,7 +66,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, code, name, brand, price, images, rating, currency, delivery, ships_to, condition, productId, description, availability, review_count, stock_status, shipping_price.
+It returns url, code, name, brand, price, coupon, images, rating, currency, delivery, ships_to, condition, productId, list_price, description, availability, review_count, stock_status, shipping_price.
 
 ### Do I need to be logged in to alza.cz?
 

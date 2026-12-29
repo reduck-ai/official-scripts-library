@@ -4,7 +4,7 @@ Automatically search Amazon.com.au products on amazon.com.au. Search Amazon.com.
 
 - Site: amazon.com.au
 - Address: `reduck/amazon.com.au/search-products`
-- Updated: 2026-12-27 (v11)
+- Updated: 2026-12-28 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -45,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.au/search-products
 
 ### What does "Search Amazon.com.au products" do?
 
-Search Amazon.com.au by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, availability, condition, delivery, shipping_price, ships_to, images, sponsored, coupon, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. deal is the deal the card shows: its id, its label as Amazon writes it (for example "Black Friday Deal"), and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in the currency the store displays, returned as currency: Australian dollars unless the browser prefers another. Pinned to an Australian postcode unless zipCode gives another; country NZ sets a delivery to New Zealand, the only other country Amazon's "Deliver to" list offers (zip is then empty). ships_to is the delivery place as the page names it.
+Search Amazon.com.au by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, member_price, member_price_label, rating, review_count, availability, condition, delivery, shipping_price, ships_to, images, sponsored, coupon, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. deal is the deal the card shows: its id, its label as Amazon writes it (for example "Black Friday Deal"), and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice or a sustainability label. Prices are in the currency the store displays, returned as currency: Australian dollars unless the browser prefers another. Pinned to an Australian postcode unless zipCode gives another; country NZ sets a delivery to New Zealand, the only other country Amazon's "Deliver to" list offers (zip is then empty). ships_to is the delivery place as the page names it. member_price is the price that only Prime members pay, with the words of the page in member_price_label. A card can show only that price: price is then equal to it.
 
 ### How do I automatically search Amazon.com.au products on amazon.com.au?
 

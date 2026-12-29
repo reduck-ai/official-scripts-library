@@ -4,7 +4,7 @@ Automatically search Alternate Netherlands products on alternate.nl. Search prod
 
 - Site: alternate.nl
 - Address: `reduck/alternate.nl/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

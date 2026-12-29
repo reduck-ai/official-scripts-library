@@ -4,7 +4,7 @@ Automatically search ANA Mall products on ana.co.jp. Search ANA Mall (anamall.an
 
 - Site: ana.co.jp
 - Address: `reduck/ana.co.jp/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically search BAUHAUS Spain products on bauhaus.es. Search bauhaus.es, th
 
 - Site: bauhaus.es
 - Address: `reduck/bauhaus.es/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

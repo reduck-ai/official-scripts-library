@@ -4,7 +4,7 @@ Automatically search Banana Republic products on bananarepublic.gap.com. Search 
 
 - Site: bananarepublic.gap.com
 - Address: `reduck/bananarepublic.gap.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-28 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/bananarepublic.gap.com/search-prod
 
 ### What does "Search Banana Republic products" do?
 
-Search the Banana Republic US store (bananarepublic.gap.com) by free text, with the sort orders and filters of the site. Returns one page of up to 200 products as the site lists them: the product id, the id and link of the first color, the name, the sale and regular price range in US dollars, the rating, the review count, the number of colors, the image, the badges and offers shown on the card, and up to 5 colors with their own id, price and image. Also returns the total number of results, the page count, whether a next page exists, and the filters the site offers for this search (department, size, color, fit and more), each value with its result count. A search with no match, or a page past the last one, returns an empty list. When Banana Republic sends a search term to another page (for example a help page), the list is empty and redirectUrl gives that page. Pass a productId or url to Get Banana Republic product to see the sizes.
+Search the Banana Republic US store (bananarepublic.gap.com) by free text, with the sort orders and filters of the site. Returns one page of up to 200 products as the site lists them: the product id, the id and link of the first color, the name, the price and list_price (the crossed-out price before a discount) in US dollars the card shows (those of its first color), the coupon (what to do to pay less than price, such as "Extra 20% off applied at checkout" or "Buy 2 or More, Save 30%"), the price range of all the colors, the rating, the review count, the number of colors, the pictures, the badges and offer lines shown on the card, and up to 5 colors with their own id, price, coupon and image. price never includes the coupon. Also returns the total number of results, the page count, whether a next page exists, and the filters the site offers for this search (department, size, color, fit and more), each value with its result count. A search with no match, or a page past the last one, returns an empty list. When Banana Republic sends a search term to another page (for example a help page), the list is empty and redirectUrl gives that page. Pass a productId or url to Get Banana Republic product to see the sizes and delivery.
 
 ### How do I automatically search Banana Republic products on bananarepublic.gap.com?
 

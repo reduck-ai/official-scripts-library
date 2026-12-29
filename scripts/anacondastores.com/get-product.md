@@ -1,10 +1,10 @@
 # Get Anaconda product
 
-Automatically get Anaconda product on anacondastores.com. Fetch one product page of Anaconda (anacondastores.com, Australian camping, outdoor and sports shop) by its url or id: name, brand, price, list_price (the full price before a sale), club_price (the price for members of the Adventure Club), colours, sizes, stock, delivery option, delivery rates by zone, rating, the reviews the page shows, pictures, description, features and specifications. price is what a shopper who is not a member pays; for a range across sizes it is the low end and price_max the high end. A product with sizes shows its stock and delivery only once a size is chosen: pass the url or id of one of its sizes. zipCode, an Australian postcode, adds the stock of the nearest stores for Click & Collect in stores, and ships_to names it. delivery_rates gives what the page asks for this product's delivery type in metro, regional and remote areas; the page does not say which area a postcode is in, so shipping_price is null unless delivery costs the same everywhere. A product that does not exist fails with an error that says so.
+Automatically get Anaconda product on anacondastores.com. Fetch one product page of Anaconda (anacondastores.com, Australian camping, outdoor and sports shop) by its url or id: name, brand, price, coupon, list_price (the full price before a sale), club_price (the price for members of the Adventure Club), colours, sizes, stock, delivery option, delivery rates by zone, rating, the reviews the page shows, pictures, description, features and specifications. price is what a shopper who is not a member pays for one; for a range across sizes it is the low end and price_max the high end. coupon is what to do to pay less, in the page's words: the club price with how to join, and multi-buys; it is null when the page shows none, and a free gift is only in promotion. A product with sizes shows its stock and delivery only once a size is chosen: pass the url or id of one of its sizes. zipCode, an Australian postcode, adds the stock of the nearest stores for Click & Collect in stores, and ships_to names it. delivery_rates gives what the page asks for this product's delivery type in metro, regional and remote areas; the page does not say which area a postcode is in, so shipping_price is null unless delivery costs the same everywhere. A product that does not exist fails with an error that says so.
 
 - Site: anacondastores.com
 - Address: `reduck/anacondastores.com/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/anacondastores.com/get-product
 - `name` (string, required)
 - `price` (number | null, required): The price a shopper who is not a club member pays; the low end of a range.
 - `sizes` (array, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words: the club price with how to get it ("CLUB $59 - Sign Up or Log In for free to access exclusive Club Prices") and multi-buys ("Buy 2 ... for $99"), separated by "; ". Null when the page shows none. A gift that does not lower the price is only in promotion.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, as the page shows it. Null when nobody rated it.
 - `stores` (array, required): The stores near zipCode and the product's Click & Collect status in each. Empty without zipCode.
@@ -59,7 +60,7 @@ npx @reduck-ai/cli@latest run --script reduck/anacondastores.com/get-product
 
 ### What does "Get Anaconda product" do?
 
-Fetch one product page of Anaconda (anacondastores.com, Australian camping, outdoor and sports shop) by its url or id: name, brand, price, list_price (the full price before a sale), club_price (the price for members of the Adventure Club), colours, sizes, stock, delivery option, delivery rates by zone, rating, the reviews the page shows, pictures, description, features and specifications. price is what a shopper who is not a member pays; for a range across sizes it is the low end and price_max the high end. A product with sizes shows its stock and delivery only once a size is chosen: pass the url or id of one of its sizes. zipCode, an Australian postcode, adds the stock of the nearest stores for Click & Collect in stores, and ships_to names it. delivery_rates gives what the page asks for this product's delivery type in metro, regional and remote areas; the page does not say which area a postcode is in, so shipping_price is null unless delivery costs the same everywhere. A product that does not exist fails with an error that says so.
+Fetch one product page of Anaconda (anacondastores.com, Australian camping, outdoor and sports shop) by its url or id: name, brand, price, coupon, list_price (the full price before a sale), club_price (the price for members of the Adventure Club), colours, sizes, stock, delivery option, delivery rates by zone, rating, the reviews the page shows, pictures, description, features and specifications. price is what a shopper who is not a member pays for one; for a range across sizes it is the low end and price_max the high end. coupon is what to do to pay less, in the page's words: the club price with how to join, and multi-buys; it is null when the page shows none, and a free gift is only in promotion. A product with sizes shows its stock and delivery only once a size is chosen: pass the url or id of one of its sizes. zipCode, an Australian postcode, adds the stock of the nearest stores for Click & Collect in stores, and ships_to names it. delivery_rates gives what the page asks for this product's delivery type in metro, regional and remote areas; the page does not say which area a postcode is in, so shipping_price is null unless delivery costs the same everywhere. A product that does not exist fails with an error that says so.
 
 ### How do I automatically get Anaconda product on anacondastores.com?
 
@@ -75,7 +76,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, sku, url, name, brand, price, sizes, badges, images, rating, stores, colours, reviews, currency, delivery, features, ships_to, condition, price_max, promotion, breadcrumb, club_price, list_price, description, availability, review_count, delivery_rates, shipping_price, specifications, club_price_label, rating_breakdown.
+It returns id, sku, url, name, brand, price, sizes, badges, coupon, images, rating, stores, colours, reviews, currency, delivery, features, ships_to, condition, price_max, promotion, breadcrumb, club_price, list_price, description, availability, review_count, delivery_rates, shipping_price, specifications, club_price_label, rating_breakdown.
 
 ### Do I need to be logged in to anacondastores.com?
 

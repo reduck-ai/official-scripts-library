@@ -4,7 +4,7 @@ Automatically search Athleta products on athleta.gap.com. Search the Athleta US 
 
 - Site: athleta.gap.com
 - Address: `reduck/athleta.gap.com/search-products`
-- Updated: 2026-12-05 (v4)
+- Updated: 2026-12-28 (v6)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,10 +1,10 @@
 # Search Bambu Lab store products
 
-Automatically search Bambu Lab store products on bambulab.com. Search the Bambu Lab US store (us.store.bambulab.com) by free text, 24 results a page, sorted by relevance or by price. Each result gives its id and URL (which Get Bambu Lab product takes), name, price in US dollars with its label as the card writes it (for example "after bulk sale"), whether the card shows "From", the struck-through price with its label (for example "Typical Price"), the card's badges (for example "Flash Sale", "New"), its pictures and its stock line. The search cards show no rating, delivery or shipping place: those fields are null, and Get Bambu Lab product gives them. total is the store's count of results; has_next_page is false on the last page. A search with no match returns an empty list. corrected_query is the query the store searched instead, when it corrected the spelling.
+Automatically search Bambu Lab store products on bambulab.com. Search the Bambu Lab US store (us.store.bambulab.com) by free text, 24 results a page, sorted by relevance or by price. Each result gives its id and URL (which Get Bambu Lab store product takes), name, price in US dollars, whether the card shows "From", the struck-through price with its label (for example "Typical Price"), the card's badges (for example "Flash Sale", "New"), its pictures and its stock line. During a bulk sale most filament cards show only the price of each when buying many: coupon ("$9.74 USD after bulk sale") and bulk_price give it, and price is null, as the card does not say what one costs; Get Bambu Lab store product does. The search cards show no rating, delivery or shipping place: those fields are null. total is the store's count of results; has_next_page is false on the last page. A search with no match returns an empty list. corrected_query is the query the store searched instead, when it corrected the spelling.
 
 - Site: bambulab.com
 - Address: `reduck/bambulab.com/search-products`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/bambulab.com/search-products
 
 ### What does "Search Bambu Lab store products" do?
 
-Search the Bambu Lab US store (us.store.bambulab.com) by free text, 24 results a page, sorted by relevance or by price. Each result gives its id and URL (which Get Bambu Lab product takes), name, price in US dollars with its label as the card writes it (for example "after bulk sale"), whether the card shows "From", the struck-through price with its label (for example "Typical Price"), the card's badges (for example "Flash Sale", "New"), its pictures and its stock line. The search cards show no rating, delivery or shipping place: those fields are null, and Get Bambu Lab product gives them. total is the store's count of results; has_next_page is false on the last page. A search with no match returns an empty list. corrected_query is the query the store searched instead, when it corrected the spelling.
+Search the Bambu Lab US store (us.store.bambulab.com) by free text, 24 results a page, sorted by relevance or by price. Each result gives its id and URL (which Get Bambu Lab store product takes), name, price in US dollars, whether the card shows "From", the struck-through price with its label (for example "Typical Price"), the card's badges (for example "Flash Sale", "New"), its pictures and its stock line. During a bulk sale most filament cards show only the price of each when buying many: coupon ("$9.74 USD after bulk sale") and bulk_price give it, and price is null, as the card does not say what one costs; Get Bambu Lab store product does. The search cards show no rating, delivery or shipping place: those fields are null. total is the store's count of results; has_next_page is false on the last page. A search with no match returns an empty list. corrected_query is the query the store searched instead, when it corrected the spelling.
 
 ### How do I automatically search Bambu Lab store products on bambulab.com?
 

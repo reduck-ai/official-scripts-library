@@ -1,10 +1,10 @@
 # Search ananas.rs products
 
-Automatically search ananas.rs products on ananas.rs. Search the products of ananas.rs, Serbia's online marketplace, by free text, with the site's own sorts and filters: price range, brand, category, fast delivery, free delivery, reduced products, Ananas Global, and the other filters of its left column (colour, size, memory…). Returns one page of up to 48 results: id, name, url, seller, price in dinars, price before a discount, lowest price of the last 30 days, pictures, rating and review count, stock or delivery promise, badges and colours. Also returns the total, whether a next page exists, and the filters this search offers, whose values go back in brands, category or refinements. The same product is listed once per seller, each with its own id and price. The site stops at page 100. A search with no match returns an empty list. The site names no delivery place, so ships_to is null.
+Automatically search ananas.rs products on ananas.rs. Search the products of ananas.rs, Serbia's online marketplace, by free text, with the site's own sorts and filters: price range, brand, category, fast delivery, free delivery, reduced products, Ananas Global, and the other filters of its left column (colour, size, memory…). Returns one page of up to 48 results: id, name, url, seller, price in dinars, coupon (the voucher code on the card and what it saves), price before a discount, lowest price of the last 30 days, pictures, rating and review count, stock or delivery promise, badges and colours. Also returns the total, whether a next page exists, and the filters this search offers, whose values go back in brands, category or refinements. The same product is listed once per seller, each with its own id and price. The site stops at page 100. A search with no match returns an empty list. The site names no delivery place, so ships_to is null.
 
 - Site: ananas.rs
 - Address: `reduck/ananas.rs/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/ananas.rs/search-products
 
 ## Output
 
-- `url` (string, required): The search on ananas.rs.
+- `url` (string, required): The search on ananas.rs, before its filters.
 - `page` (integer, required)
 - `items` (array, required): The products, in the order of the site. Empty when nothing matches.
 - `query` (string, required)
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/ananas.rs/search-products
 
 ### What does "Search ananas.rs products" do?
 
-Search the products of ananas.rs, Serbia's online marketplace, by free text, with the site's own sorts and filters: price range, brand, category, fast delivery, free delivery, reduced products, Ananas Global, and the other filters of its left column (colour, size, memory…). Returns one page of up to 48 results: id, name, url, seller, price in dinars, price before a discount, lowest price of the last 30 days, pictures, rating and review count, stock or delivery promise, badges and colours. Also returns the total, whether a next page exists, and the filters this search offers, whose values go back in brands, category or refinements. The same product is listed once per seller, each with its own id and price. The site stops at page 100. A search with no match returns an empty list. The site names no delivery place, so ships_to is null.
+Search the products of ananas.rs, Serbia's online marketplace, by free text, with the site's own sorts and filters: price range, brand, category, fast delivery, free delivery, reduced products, Ananas Global, and the other filters of its left column (colour, size, memory…). Returns one page of up to 48 results: id, name, url, seller, price in dinars, coupon (the voucher code on the card and what it saves), price before a discount, lowest price of the last 30 days, pictures, rating and review count, stock or delivery promise, badges and colours. Also returns the total, whether a next page exists, and the filters this search offers, whose values go back in brands, category or refinements. The same product is listed once per seller, each with its own id and price. The site stops at page 100. A search with no match returns an empty list. The site names no delivery place, so ships_to is null.
 
 ### How do I automatically search ananas.rs products on ananas.rs?
 

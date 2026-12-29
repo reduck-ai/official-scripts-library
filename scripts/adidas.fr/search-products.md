@@ -4,7 +4,7 @@ Automatically search adidas.fr products on adidas.fr. Search the adidas French s
 
 - Site: adidas.fr
 - Address: `reduck/adidas.fr/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -1,10 +1,10 @@
 # Get A101 product
 
-Automatically get A101 product on a101.com.tr. Fetch one product page of A101 (a101.com.tr), the Turkish discount supermarket, by its link or its id, from any of its storefronts: Kapıda (groceries), Ekstra (electronics, home, clothing) or Pati (pets). Returns the name, brand, price and price before the discount in Turkish lira, discount label, pictures, stock line, delivery line and whether delivery is free, badges, colour and size, the other sizes and colours with their price and stock, instalment plans by card, description, country of origin, barcode and category path. For clothing, a link ending in ?s=37 opens size 37. A101 shows no ratings or reviews. Kapıda prices and stock are those of the store the site shows a visitor with no address, as choosing an address needs an account; ships_to is null. A product that A101 no longer sells is refused.
+Automatically get A101 product on a101.com.tr. Fetch one product page of A101 (a101.com.tr), the Turkish discount supermarket, by its link or its id, from any of its storefronts: Kapıda (groceries), Ekstra (electronics, home, clothing) or Pati (pets). Returns the name, brand, price and price before the discount in Turkish lira, coupon, discount label, pictures, stock line, delivery line and whether delivery is free, badges, colour and size, the other sizes and colours with their price and stock, instalment plans by card, description, country of origin, barcode and category path. coupon is a lower price that Kapıda gives on a condition, in its words: a minimum basket ("₺149,50 10 TL Sepette") or a quantity ("₺108,00 20 tanesi"); price is the one without it. For clothing, a link ending in ?s=37 opens size 37. A101 shows no ratings or reviews. Kapıda prices and stock are those of the store the site shows a visitor with no address, as choosing an address needs an account; ships_to is null. A product that A101 no longer sells is refused.
 
 - Site: a101.com.tr
 - Address: `reduck/a101.com.tr/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,7 +25,8 @@ npx @reduck-ai/cli@latest run --script reduck/a101.com.tr/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
+- `price` (number | null, required): The price without the coupon.
+- `coupon` (string | null, required): A lower price and what to do to get it, in the shop's words: "₺149,50 10 TL Sepette" is 149.50 TL in a basket of 10 TL or more, "₺108,00 20 tanesi" is 108 TL for 20. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Null: A101 shows no ratings.
 - `currency` (string | null, required)
@@ -55,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/a101.com.tr/get-product
 
 ### What does "Get A101 product" do?
 
-Fetch one product page of A101 (a101.com.tr), the Turkish discount supermarket, by its link or its id, from any of its storefronts: Kapıda (groceries), Ekstra (electronics, home, clothing) or Pati (pets). Returns the name, brand, price and price before the discount in Turkish lira, discount label, pictures, stock line, delivery line and whether delivery is free, badges, colour and size, the other sizes and colours with their price and stock, instalment plans by card, description, country of origin, barcode and category path. For clothing, a link ending in ?s=37 opens size 37. A101 shows no ratings or reviews. Kapıda prices and stock are those of the store the site shows a visitor with no address, as choosing an address needs an account; ships_to is null. A product that A101 no longer sells is refused.
+Fetch one product page of A101 (a101.com.tr), the Turkish discount supermarket, by its link or its id, from any of its storefronts: Kapıda (groceries), Ekstra (electronics, home, clothing) or Pati (pets). Returns the name, brand, price and price before the discount in Turkish lira, coupon, discount label, pictures, stock line, delivery line and whether delivery is free, badges, colour and size, the other sizes and colours with their price and stock, instalment plans by card, description, country of origin, barcode and category path. coupon is a lower price that Kapıda gives on a condition, in its words: a minimum basket ("₺149,50 10 TL Sepette") or a quantity ("₺108,00 20 tanesi"); price is the one without it. For clothing, a link ending in ?s=37 opens size 37. A101 shows no ratings or reviews. Kapıda prices and stock are those of the store the site shows a visitor with no address, as choosing an address needs an account; ships_to is null. A product that A101 no longer sells is refused.
 
 ### How do I automatically get A101 product on a101.com.tr?
 
@@ -71,7 +72,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, size, brand, color, price, badges, images, rating, barcode, currency, delivery, in_stock, ships_to, variants, condition, list_price, storefront, breadcrumbs, description, return_days, availability, installments, review_count, discount_label, shipping_price, country_of_origin.
+It returns id, url, name, size, brand, color, price, badges, coupon, images, rating, barcode, currency, delivery, in_stock, ships_to, variants, condition, list_price, storefront, breadcrumbs, description, return_days, availability, installments, review_count, discount_label, shipping_price, country_of_origin.
 
 ### Do I need to be logged in to a101.com.tr?
 

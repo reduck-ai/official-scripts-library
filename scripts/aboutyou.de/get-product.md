@@ -4,7 +4,7 @@ Automatically get About You product on aboutyou.de. Get the details of one About
 
 - Site: aboutyou.de
 - Address: `reduck/aboutyou.de/get-product`
-- Updated: 2026-12-25 (v5)
+- Updated: 2026-12-28 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -28,8 +28,9 @@ npx @reduck-ai/cli@latest run --script reduck/aboutyou.de/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `brand` (string | null, required)
-- `price` (number | null, required): The price the page shows before a size is chosen. When sizes differ in price it is the lowest one (price_text then starts with "Ab"); variants gives the price of each size.
+- `price` (number | null, required): The price the page shows before a size is chosen, without the coupon. When sizes differ in price it is the lowest one (price_text then starts with "Ab"); variants gives the price of each size.
 - `badges` (array, required): The labels on the pictures and beside the price, for example "DEAL", "SALE", "Fast ausverkauft".
+- `coupon` (string | null, required): The coupon the page offers on this product, in its words: the line beside the price, then each coupon with its value, its condition and its shop, for example "Coupon-Ermäßigung. Spare bis zu 10%: -10% nur für Neukunden! Für Deine nächste Bestellung (Frauen)". The shopper activates it on the product before adding it to the basket. Null when the page offers none.
 - `images` (array, required): The pictures of the page's gallery, main one first.
 - `rating` (number | null, required): Null: About You shows no rating on its products.
 - `category` (string | null, required)
@@ -68,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, brand, price, badges, images, rating, category, currency, delivery, ships_to, sold_out, variants, condition, productId, list_price, price_text, description, availability, review_count, shipping_price, lowest_price_30_days.
+It returns url, name, brand, price, badges, coupon, images, rating, category, currency, delivery, ships_to, sold_out, variants, condition, productId, list_price, price_text, description, availability, review_count, shipping_price, lowest_price_30_days.
 
 ### Do I need to be logged in to aboutyou.de?
 

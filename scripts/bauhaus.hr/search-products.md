@@ -4,7 +4,7 @@ Automatically search BAUHAUS Hrvatska products on bauhaus.hr. Search the product
 
 - Site: bauhaus.hr
 - Address: `reduck/bauhaus.hr/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -1,10 +1,10 @@
 # Get About You Netherlands product
 
-Automatically get About You Netherlands product on aboutyou.nl. Get one product of the About You Dutch store (aboutyou.nl) from its product id or its link: name, brand, category, description, price and price before the discount in euros, last lowest price, labels, pictures, stock line, delivery cost and time, and every variant (one colour in one size) with its own price, stock state, seller, barcode and image. About You shows no ratings or reviews, so those fields are null. A product id or link that About You does not know gives an error that tells you to check it.
+Automatically get About You Netherlands product on aboutyou.nl. Get one product of the About You Dutch store (aboutyou.nl) from its product id or its link: name, brand, category, description, price and price before the discount in euros, the coupon that lowers the price with its conditions, last lowest price, labels, pictures, stock line, delivery cost and time, and every variant (one colour in one size) with its own price, stock state, seller, barcode and image. price is the one without the coupon. About You shows no ratings or reviews, so those fields are null. A product id or link that About You does not know gives an error that tells you to check it.
 
 - Site: aboutyou.nl
 - Address: `reduck/aboutyou.nl/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,8 +24,9 @@ npx @reduck-ai/cli@latest run --script reduck/aboutyou.nl/get-product
 - `url` (string, required)
 - `name` (string | null, required)
 - `brand` (string | null, required)
-- `price` (number | null, required): The price the page shows before a size is chosen. When sizes differ in price it is the lowest one (price_text then starts with "Vanaf"); variants gives the price of each size.
+- `price` (number | null, required): The price the page shows before a size is chosen, without the coupon. When sizes differ in price it is the lowest one (price_text then starts with "Vanaf"); variants gives the price of each size.
 - `badges` (array, required): The labels on the pictures and beside the price, for example "DEAL" or "Bijna uitverkocht".
+- `coupon` (string | null, required): The coupon that lowers the price once the shopper activates it on the product page: what it saves and its conditions, in the page's words, for example "10% COUPON - uitsluitend voor nieuwe klanten! ...". Several are separated by " | ". Null when the page shows none.
 - `images` (array, required): The pictures of the page's gallery, main one first.
 - `rating` (number | null, required): Null: About You shows no rating on its products.
 - `category` (string | null, required)
@@ -48,7 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/aboutyou.nl/get-product
 
 ### What does "Get About You Netherlands product" do?
 
-Get one product of the About You Dutch store (aboutyou.nl) from its product id or its link: name, brand, category, description, price and price before the discount in euros, last lowest price, labels, pictures, stock line, delivery cost and time, and every variant (one colour in one size) with its own price, stock state, seller, barcode and image. About You shows no ratings or reviews, so those fields are null. A product id or link that About You does not know gives an error that tells you to check it.
+Get one product of the About You Dutch store (aboutyou.nl) from its product id or its link: name, brand, category, description, price and price before the discount in euros, the coupon that lowers the price with its conditions, last lowest price, labels, pictures, stock line, delivery cost and time, and every variant (one colour in one size) with its own price, stock state, seller, barcode and image. price is the one without the coupon. About You shows no ratings or reviews, so those fields are null. A product id or link that About You does not know gives an error that tells you to check it.
 
 ### How do I automatically get About You Netherlands product on aboutyou.nl?
 
@@ -64,7 +65,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, brand, price, badges, images, rating, category, currency, delivery, ships_to, sold_out, variants, condition, productId, list_price, price_text, description, availability, review_count, shipping_price, lowest_price_30_days.
+It returns url, name, brand, price, badges, coupon, images, rating, category, currency, delivery, ships_to, sold_out, variants, condition, productId, list_price, price_text, description, availability, review_count, shipping_price, lowest_price_30_days.
 
 ### Do I need to be logged in to aboutyou.nl?
 

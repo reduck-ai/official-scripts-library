@@ -4,7 +4,7 @@ Automatically get ARK product on ark.no. Get one product of ark.no, the Norwegia
 
 - Site: ark.no
 - Address: `reduck/ark.no/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/ark.no/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): What a shopper who is not a member pays online, as the page draws it.
+- `coupon` (string | null, required): What a shopper does to pay less than price, in the page's words: the price for ARK-venn members, ARK's free loyalty club, with its label, the saving and the page's prompt to join. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5.
 - `currency` (string | null, required)
@@ -72,7 +73,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, price, stock, badges, byline, images, rating, saving, formats, reviews, currency, delivery, editions, ships_to, condition, attributes, breadcrumb, list_price, price_note, description, availability, member_price, review_count, shipping_price, list_price_label, rating_breakdown, member_price_label.
+It returns id, url, name, price, stock, badges, byline, coupon, images, rating, saving, formats, reviews, currency, delivery, editions, ships_to, condition, attributes, breadcrumb, list_price, price_note, description, availability, member_price, review_count, shipping_price, list_price_label, rating_breakdown, member_price_label.
 
 ### Do I need to be logged in to ark.no?
 

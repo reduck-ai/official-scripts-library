@@ -4,7 +4,7 @@ Automatically get AUTODOC Italy (auto-doc.it) product on auto-doc.it. Read one c
 
 - Site: auto-doc.it
 - Address: `reduck/auto-doc.it/get-product`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,7 +17,7 @@ npx @reduck-ai/cli@latest run --script reduck/auto-doc.it/get-product
 
 ## Input
 
-- `url` (string, required): The product's URL on auto-doc.it (https://www.auto-doc.it/ridex/7998953) or its numeric id (7998953).
+- `url` (string, required): The product's URL on auto-doc.it (https://www.auto-doc.it/ridex/7998953, or https://www.auto-doc.it/pneumatici/star-performer-6959956786411-221031462 for a tyre) or its numeric id (7998953).
 
 ## Output
 
@@ -27,7 +27,9 @@ npx @reduck-ai/cli@latest run --script reduck/auto-doc.it/get-product
 - `ean` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
+- `sizes` (array, optional): The volumes of an oil or a fluid, each a product of its own. Empty when the page lists none.
 - `badges` (array, optional)
+- `coupon` (string | null, optional): Null: the site shows no coupon on a product, its reductions are already in the price.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `deposit` (string | null, optional): What the page says of a deposit on the old part, in its words. Null when it says nothing.
@@ -43,17 +45,18 @@ npx @reduck-ai/cli@latest run --script reduck/auto-doc.it/get-product
 - `list_price` (number | null, optional)
 - `oe_numbers` (array, optional)
 - `price_text` (string | null, optional)
-- `price_unit` (string | null, optional): What the price is for, when the page says it ("/ Prezzo per unità").
+- `price_unit` (string | null, optional): What is written beside the price, when the page says it: "/ Prezzo per unità", or the price of a litre.
 - `rating_max` (number, optional)
 - `price_notes` (array, optional)
 - `availability` (string | null, optional)
 - `review_count` (integer | null, optional)
 - `delivery_date` (string | null, optional)
+- `pack_contents` (string | null, optional): How many pieces the price is for, when the page says it ("2 spazzole tergicristallo nella confezione").
 - `article_number` (string | null, optional)
-- `shipping_price` (number | null, optional)
+- `shipping_price` (number | null, optional): 0 when the page says delivery is free. Null otherwise: the price is without delivery costs, which the page does not give.
 - `specifications` (array, optional)
 - `list_price_text` (string | null, optional)
-- `pack_price_text` (string | null, optional): The second price line of a part the shop proposes in twos ("125,98 € / Prezzo per 2 articoli").
+- `pack_price_text` (string | null, optional): The second price line of a part the shop proposes in sets ("237,96 € / Prezzo per 4 articoli").
 
 ## FAQ
 
@@ -75,7 +78,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, badges, images, rating, deposit, reviews, sold_by, currency, delivery, discount, ships_to, subtitle, condition, breadcrumb, list_price, oe_numbers, price_text, price_unit, rating_max, price_notes, availability, review_count, delivery_date, article_number, shipping_price, specifications, list_price_text, pack_price_text.
+It returns id, ean, url, name, brand, price, sizes, badges, coupon, images, rating, deposit, reviews, sold_by, currency, delivery, discount, ships_to, subtitle, condition, breadcrumb, list_price, oe_numbers, price_text, price_unit, rating_max, price_notes, availability, review_count, delivery_date, pack_contents, article_number, shipping_price, specifications, list_price_text, pack_price_text.
 
 ### Do I need to be logged in to auto-doc.it?
 

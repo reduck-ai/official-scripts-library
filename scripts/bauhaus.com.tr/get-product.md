@@ -4,7 +4,7 @@ Automatically get a Bauhaus Türkiye product on bauhaus.com.tr. Reads one produc
 
 - Site: bauhaus.com.tr
 - Address: `reduck/bauhaus.com.tr/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/bauhaus.com.tr/get-product
 - `id` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
+- `coupon` (string | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `currency` (string | null, optional)
@@ -62,7 +63,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, currency, delivery, discount, ships_to, condition, list_price, price_text, availability, installments, review_count, shipping_price, list_price_text.
+It returns id, url, name, brand, price, coupon, images, rating, currency, delivery, discount, ships_to, condition, list_price, price_text, availability, installments, review_count, shipping_price, list_price_text.
 
 ### Do I need to be logged in to bauhaus.com.tr?
 

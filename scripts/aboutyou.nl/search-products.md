@@ -1,10 +1,10 @@
 # Search About You Netherlands products
 
-Automatically search About You Netherlands products on aboutyou.nl. Search the About You Dutch store (aboutyou.nl) by free text, in the women's, men's or kids' shop. Returns the products of the page About You opens for the search, in its order: id (for Get About You Netherlands product), name, brand, link, price and price before the discount in euros, last lowest price, labels, picture, sizes in stock and whether it is sponsored. About You sends many searches to a brand or category page, where a sort, a price range and a sale filter apply; its plain results page offers none of them, and ignored_args then names the ones that were not applied. A search that names one product by its id returns that product. For a word it does not know, About You shows products that do not match it rather than an empty page.
+Automatically search About You Netherlands products on aboutyou.nl. Search the About You Dutch store (aboutyou.nl) by free text, in the women's, men's or kids' shop. Returns the products of the page About You opens for the search, in its order: id (for Get About You Netherlands product), name, brand, link, price and price before the discount in euros, the coupon that lowers the price and the price with it, last lowest price, labels, picture, sizes in stock and whether it is sponsored. price is always the one without the coupon. About You sends many searches to a brand or category page, where a sort, a price range and a sale filter apply; its plain results page offers none of them, and ignored_args then names the ones that were not applied. A search that names one product by its id returns that product. For a word it does not know, About You shows products that do not match it rather than an empty page.
 
 - Site: aboutyou.nl
 - Address: `reduck/aboutyou.nl/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/aboutyou.nl/search-products
 
 ### What does "Search About You Netherlands products" do?
 
-Search the About You Dutch store (aboutyou.nl) by free text, in the women's, men's or kids' shop. Returns the products of the page About You opens for the search, in its order: id (for Get About You Netherlands product), name, brand, link, price and price before the discount in euros, last lowest price, labels, picture, sizes in stock and whether it is sponsored. About You sends many searches to a brand or category page, where a sort, a price range and a sale filter apply; its plain results page offers none of them, and ignored_args then names the ones that were not applied. A search that names one product by its id returns that product. For a word it does not know, About You shows products that do not match it rather than an empty page.
+Search the About You Dutch store (aboutyou.nl) by free text, in the women's, men's or kids' shop. Returns the products of the page About You opens for the search, in its order: id (for Get About You Netherlands product), name, brand, link, price and price before the discount in euros, the coupon that lowers the price and the price with it, last lowest price, labels, picture, sizes in stock and whether it is sponsored. price is always the one without the coupon. About You sends many searches to a brand or category page, where a sort, a price range and a sale filter apply; its plain results page offers none of them, and ignored_args then names the ones that were not applied. A search that names one product by its id returns that product. For a word it does not know, About You shows products that do not match it rather than an empty page.
 
 ### How do I automatically search About You Netherlands products on aboutyou.nl?
 

@@ -1,10 +1,10 @@
 # List Aaron's deals
 
-Automatically list Aaron's deals on aarons.com. List the products on an Aaron's (rent-to-own) deals page, 24 per page: each product's SKU, title, brand, category, URL, picture, the deal badge (for example UP TO 40% OFF) and sale label, the weekly lease price and the weekly price before the discount with its term (Own it in 104 weeks), the monthly lease price and the monthly price before the discount with its term, rating and review count. Without tab it reads the Sale page. Returns the deals pages the shop links to (Sale, Clearance, category sales, seasonal events) as tabs with their ids, the number of products the page lists (in stock) and the larger count its header states (out of stock included), and whether a next page exists. A deals page whose products are all out of stock returns deals empty. Prices are lease payments as the site shows them, not purchase prices; Aaron's shows them only to a browser with a delivery location (store) set, so on a fresh browser the price fields come back null.
+Automatically list Aaron's deals on aarons.com. List the products on an Aaron's (rent-to-own) deals page, 24 per page: each product's SKU, title, brand, category, URL, picture, the deal badge (for example UP TO 40% OFF) and sale label, the weekly lease price and the weekly price before the discount with its term (Own it in 104 weeks), the monthly lease price and the monthly price before the discount with its term, rating and review count. Without tab it reads the Sale page. Returns the deals pages the shop links to (Sale, Clearance, category sales, seasonal events) as tabs with their ids, the number of products the page lists (in stock) and the larger count its header states (out of stock included), and whether a next page exists. A deals page whose products are all out of stock returns deals empty. Prices are lease payments as the site shows them, not purchase prices. They are for the place the site picks from the browser's address, or for Atlanta when no Aaron's store serves that one.
 
 - Site: aarons.com
 - Address: `reduck/aarons.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/aarons.com/list_deals
 
 ### What does "List Aaron's deals" do?
 
-List the products on an Aaron's (rent-to-own) deals page, 24 per page: each product's SKU, title, brand, category, URL, picture, the deal badge (for example UP TO 40% OFF) and sale label, the weekly lease price and the weekly price before the discount with its term (Own it in 104 weeks), the monthly lease price and the monthly price before the discount with its term, rating and review count. Without tab it reads the Sale page. Returns the deals pages the shop links to (Sale, Clearance, category sales, seasonal events) as tabs with their ids, the number of products the page lists (in stock) and the larger count its header states (out of stock included), and whether a next page exists. A deals page whose products are all out of stock returns deals empty. Prices are lease payments as the site shows them, not purchase prices; Aaron's shows them only to a browser with a delivery location (store) set, so on a fresh browser the price fields come back null.
+List the products on an Aaron's (rent-to-own) deals page, 24 per page: each product's SKU, title, brand, category, URL, picture, the deal badge (for example UP TO 40% OFF) and sale label, the weekly lease price and the weekly price before the discount with its term (Own it in 104 weeks), the monthly lease price and the monthly price before the discount with its term, rating and review count. Without tab it reads the Sale page. Returns the deals pages the shop links to (Sale, Clearance, category sales, seasonal events) as tabs with their ids, the number of products the page lists (in stock) and the larger count its header states (out of stock included), and whether a next page exists. A deals page whose products are all out of stock returns deals empty. Prices are lease payments as the site shows them, not purchase prices. They are for the place the site picks from the browser's address, or for Atlanta when no Aaron's store serves that one.
 
 ### How do I automatically list Aaron's deals on aarons.com?
 

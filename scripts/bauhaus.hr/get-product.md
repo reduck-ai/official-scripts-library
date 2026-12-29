@@ -4,7 +4,7 @@ Automatically get BAUHAUS Hrvatska product on bauhaus.hr. Read one product of ba
 
 - Site: bauhaus.hr
 - Address: `reduck/bauhaus.hr/get-product`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/bauhaus.hr/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, optional)
+- `coupon` (string | null, optional): What the shopper must do to pay less than the price, in the page's words. Null: bauhaus.hr shows none.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `currency` (string | null, optional)
@@ -63,7 +64,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, price, images, rating, currency, delivery, features, ships_to, condition, attributes, list_price, breadcrumbs, description, availability, review_count, shipping_price, list_price_label, thirty_days_best_price.
+It returns id, url, name, price, coupon, images, rating, currency, delivery, features, ships_to, condition, attributes, list_price, breadcrumbs, description, availability, review_count, shipping_price, list_price_label, thirty_days_best_price.
 
 ### Do I need to be logged in to bauhaus.hr?
 

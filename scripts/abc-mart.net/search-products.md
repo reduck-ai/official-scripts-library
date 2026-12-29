@@ -1,10 +1,10 @@
 # Search ABC-MART products
 
-Automatically search ABC-MART products on abc-mart.net. Search ABC-MART (abc-mart.net), the Japanese shoe shop, by free text, brand or product code, with its sort orders and filters: gender, brand, category, shoe size, clothing size, colour, material, price range, sale products only, and sold-out products included. Returns one page of up to 60 products (limit keeps the first ones), with the total and has_next_page. Each has its id and URL (Get ABC-MART product takes both), name, full name with its colour, brand, gender, price in yen with tax, the price before the discount and discount label when reduced, badges such as NEW, SALE or GOOD PRICE, and picture. Each colour of a model is a product of its own. Cards show no stock line, delivery or rating: Get ABC-MART product gives them. ABC-MART shows at most 17 pages (about 1,000 products): narrow a wider search with the filters. An empty list means ABC-MART found nothing, or the page is after the last one. The products of its GRAND STAGE store are not included. Texts are in Japanese, so search in Japanese or by brand name.
+Automatically search ABC-MART products on abc-mart.net. Search ABC-MART (abc-mart.net), the Japanese shoe shop, by free text, brand or product code, with its sort orders and filters: gender, brand, category, shoe size, clothing size, colour, material, price range, sale products only, and sold-out products included. Returns one page of up to 60 products (limit keeps the first ones), with the total and has_next_page. Each has its id and URL (Get ABC-MART product takes both), name, full name with its colour, brand, gender, price in yen with tax, the price before the discount and discount label when reduced, badges such as NEW, SALE or GOOD PRICE, labels such as waterproof or excluded from coupons, coupon when the card says a coupon takes the product, and picture. Coupons on a whole order, which the shop announces on its campaign pages only, are not on the cards and not returned. Each colour of a model is a product of its own. Cards show no stock line, delivery or rating: Get ABC-MART product gives them. ABC-MART shows at most 17 pages (about 1,000 products): narrow a wider search with the filters. An empty list means ABC-MART found nothing, or the page is after the last one. The products of its GRAND STAGE store are not included. Texts are in Japanese, so search in Japanese or by brand name.
 
 - Site: abc-mart.net
 - Address: `reduck/abc-mart.net/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,6 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/abc-mart.net/search-products
 - `items` (array, required)
 - `query` (string, required)
 - `total` (integer | null, required)
+- `complete` (boolean, required): False when limit left out products that the page shows.
 - `currency` (string, required)
 - `has_next_page` (boolean, required)
 
@@ -47,7 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/abc-mart.net/search-products
 
 ### What does "Search ABC-MART products" do?
 
-Search ABC-MART (abc-mart.net), the Japanese shoe shop, by free text, brand or product code, with its sort orders and filters: gender, brand, category, shoe size, clothing size, colour, material, price range, sale products only, and sold-out products included. Returns one page of up to 60 products (limit keeps the first ones), with the total and has_next_page. Each has its id and URL (Get ABC-MART product takes both), name, full name with its colour, brand, gender, price in yen with tax, the price before the discount and discount label when reduced, badges such as NEW, SALE or GOOD PRICE, and picture. Each colour of a model is a product of its own. Cards show no stock line, delivery or rating: Get ABC-MART product gives them. ABC-MART shows at most 17 pages (about 1,000 products): narrow a wider search with the filters. An empty list means ABC-MART found nothing, or the page is after the last one. The products of its GRAND STAGE store are not included. Texts are in Japanese, so search in Japanese or by brand name.
+Search ABC-MART (abc-mart.net), the Japanese shoe shop, by free text, brand or product code, with its sort orders and filters: gender, brand, category, shoe size, clothing size, colour, material, price range, sale products only, and sold-out products included. Returns one page of up to 60 products (limit keeps the first ones), with the total and has_next_page. Each has its id and URL (Get ABC-MART product takes both), name, full name with its colour, brand, gender, price in yen with tax, the price before the discount and discount label when reduced, badges such as NEW, SALE or GOOD PRICE, labels such as waterproof or excluded from coupons, coupon when the card says a coupon takes the product, and picture. Coupons on a whole order, which the shop announces on its campaign pages only, are not on the cards and not returned. Each colour of a model is a product of its own. Cards show no stock line, delivery or rating: Get ABC-MART product gives them. ABC-MART shows at most 17 pages (about 1,000 products): narrow a wider search with the filters. An empty list means ABC-MART found nothing, or the page is after the last one. The products of its GRAND STAGE store are not included. Texts are in Japanese, so search in Japanese or by brand name.
 
 ### How do I automatically search ABC-MART products on abc-mart.net?
 
@@ -63,7 +64,7 @@ Required: query. Optional: page, sort, brand, color, limit, gender, on_sale, cat
 
 ### What does it return?
 
-It returns url, page, items, query, total, currency, has_next_page.
+It returns url, page, items, query, total, complete, currency, has_next_page.
 
 ### Do I need to be logged in to abc-mart.net?
 

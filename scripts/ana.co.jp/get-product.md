@@ -4,7 +4,7 @@ Automatically get ANA Mall product on ana.co.jp. Read one product of ANA Mall (a
 
 - Site: ana.co.jp
 - Address: `reduck/ana.co.jp/get-product`
-- Updated: 2026-12-24 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,7 +26,8 @@ npx @reduck-ai/cli@latest run --script reduck/ana.co.jp/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): Price in yen, tax included.
+- `price` (number | null, required): Price in yen, tax included, without the coupon.
+- `coupon` (string | null, required): Every coupon the page offers for this product, one per line: what it saves, its condition and its dates, in the page's words. The shopper gets it on the page, then uses it at checkout. Null when the page shows none.
 - `images` (array, required): The pictures of the gallery, main one first. For a product with variants, those of the variant read.
 - `rating` (number | null, required): Average out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -38,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/ana.co.jp/get-product
 - `shipping_price` (number | null, required): Delivery cost in yen to ships_to. 0 when the page says it is free.
 - `brand` (string | null, optional)
 - `seller` (string | null, optional)
-- `coupons` (array, optional)
+- `coupons` (array, optional): The same coupons as coupon, one by one.
 - `details` (array, optional): The other text blocks of the page.
 - `notices` (array, optional): Notes beside the cart button, for example that the order cannot be cancelled.
 - `reviews` (array | null, optional): The first reviews, up to 10. Null when they could not be read.
@@ -71,7 +72,7 @@ Optional: id, url, prefecture.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, rating, seller, coupons, details, notices, reviews, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, seller_url, description, availability, review_count, discount_label, shipping_price, specifications, can_add_to_cart.
+It returns id, url, name, brand, price, coupon, images, rating, seller, coupons, details, notices, reviews, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, seller_url, description, availability, review_count, discount_label, shipping_price, specifications, can_add_to_cart.
 
 ### Do I need to be logged in to ana.co.jp?
 

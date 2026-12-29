@@ -4,7 +4,7 @@ Automatically search Alibaba.com products on alibaba.com. Search Alibaba.com pro
 
 - Site: alibaba.com
 - Address: `reduck/alibaba.com/search-products`
-- Updated: 2026-12-23 (v9)
+- Updated: 2026-12-28 (v11)
 - Author: Reduck AI (reduck)
 
 ## About

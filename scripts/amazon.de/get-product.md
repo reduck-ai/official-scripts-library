@@ -4,7 +4,7 @@ Automatically get Amazon.de product on amazon.de. Get the details of one Amazon.
 
 - Site: amazon.de
 - Address: `reduck/amazon.de/get-product`
-- Updated: 2026-12-27 (v13)
+- Updated: 2026-12-28 (v15)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.de/get-product
 - `deal` (object | null, required): The deal that the page shows for this product. Null when there is no deal. A deal can apply to one variant only: then only the ASIN of that variant shows it.
 - `name` (string | null, required)
 - `brand` (string | null, required): Brand parsed from the byline. Null for books, whose byline names authors instead.
-- `price` (number | null, required): Featured-offer price, in currency. Null when no buy-now price shows (e.g. a Kindle title not available for purchase).
+- `price` (number | null, required): Featured-offer price, in currency. Null when no buy-now price shows (e.g. a Kindle title not available for purchase). The price that all shoppers can pay, not the one for Prime members, unless the page has no other offer.
 - `badges` (array, required): Badges next to the title, other than the deal. Empty when there are none.
 - `byline` (string | null, required): Verbatim byline, e.g. "Besuche den Anker-Store", "by Author (Author)".
 - `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
@@ -58,13 +58,15 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.de/get-product
 - `rating_breakdown` (object | null, required): Percentage of ratings per star bucket, e.g. {"5_star":"73%"}. Null when not rendered.
 - `delivery_estimate` (string | null, required): Delivery date/time message, when shown.
 - `coupon` (string | null, optional): What the shopper must do to pay less than price, in the page's words, with its condition, for example "Apply 300€ voucher". price never includes it. Null when the page shows none.
-- `price_text` (string | null, optional): The featured-offer price as the page writes it.
+- `price_text` (string | null, optional): The words of the page for price.
+- `member_price` (number | null, optional): The price that only Prime members pay, in currency. It is equal to price when the page has no offer for other shoppers. Null when the page shows none.
+- `member_price_label` (string | null, optional): The words of the page for member_price, for example "Exclusive Prime price". Null when member_price is null.
 
 ## FAQ
 
 ### What does "Get Amazon.de product" do?
 
-Fetch a single Amazon.de product page by ASIN. Returns name, byline, brand, price and its currency, list_price, shipping_price, delivery, rating, review_count, rating_breakdown, availability, condition, breadcrumb, images, feature_bullets, description, attributes, variant_asins, coupon, deal, badges, delivery_estimate, return_policy, and seller. delivery is the first delivery line of the featured offer, as the page writes it, with its condition ("FREE delivery Thursday, 10 December on eligible first order."). shipping_price is the amount that line adds to price: 0 when delivery is free with no condition, null when the line shows no price or a price under a condition (a first order, an order minimum). availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Befristetes Angebot" or "Black Friday Deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. Audible audiobook ASINs open Audible's own product page instead, so they fail at once with an error that gives that page's URL. zipCode sets a delivery postcode in Germany; country sets a delivery to another country that Amazon's "Deliver to" list offers (zip is then empty). ships_to is the delivery place as the page names it.
+Fetch a single Amazon.de product page by ASIN. Returns name, byline, brand, price and its currency, list_price, member_price, member_price_label, shipping_price, delivery, rating, review_count, rating_breakdown, availability, condition, breadcrumb, images, feature_bullets, description, attributes, variant_asins, coupon, deal, badges, delivery_estimate, return_policy, and seller. delivery is the first delivery line of the featured offer, as the page writes it, with its condition ("FREE delivery Thursday, 10 December on eligible first order."). shipping_price is the amount that line adds to price: 0 when delivery is free with no condition, null when the line shows no price or a price under a condition (a first order, an order minimum). availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it (for example "Befristetes Angebot" or "Black Friday Deal") and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. For books, brand is null and feature_bullets and attributes are usually empty. Audible audiobook ASINs open Audible's own product page instead, so they fail at once with an error that gives that page's URL. zipCode sets a delivery postcode in Germany; country sets a delivery to another country that Amazon's "Deliver to" list offers (zip is then empty). ships_to is the delivery place as the page names it. member_price is the price that only Prime members pay, with the words of the page in member_price_label. price is the one that all shoppers can pay.
 
 ### How do I automatically get Amazon.de product on amazon.de?
 
@@ -80,7 +82,7 @@ Required: asin. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, name, brand, price, badges, byline, coupon, images, rating, seller, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, coupon, images, rating, seller, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, member_price, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate, member_price_label.
 
 ### Do I need to be logged in to amazon.de?
 

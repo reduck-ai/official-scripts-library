@@ -4,7 +4,7 @@ Automatically search Ashley Furniture products on ashleyfurniture.com. Search As
 
 - Site: ashleyfurniture.com
 - Address: `reduck/ashleyfurniture.com/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

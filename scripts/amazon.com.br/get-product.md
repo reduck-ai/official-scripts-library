@@ -4,7 +4,7 @@ Automatically get Amazon.com.br product on amazon.com.br. Get an Amazon.com.br p
 
 - Site: amazon.com.br
 - Address: `reduck/amazon.com.br/get-product`
-- Updated: 2026-12-27 (v9)
+- Updated: 2026-12-28 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,7 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.br/get-product
 - `deal` (object | null, required): The deal that the page shows for this product. Null when there is no deal.
 - `name` (string | null, required)
 - `brand` (string | null, required): Brand parsed from the byline. Null for books, whose byline names authors instead.
-- `price` (number | null, required): Featured-offer price, in currency. Null when no buy-now price shows.
+- `price` (number | null, required): Featured-offer price, in currency. Null when no buy-now price shows. The price that all shoppers can pay, not the one for Prime members, unless the page has no other offer.
 - `badges` (array, required): Badges next to the title, other than the deal. Empty when there are none.
 - `byline` (string | null, required): Verbatim byline, as the page writes it.
 - `images` (array, required): Every picture of the page's gallery at its largest size, main picture first. The main picture alone when the page has no gallery.
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.br/get-product
 - `attributes` (object, required): Product-overview spec table; empty when not rendered.
 - `breadcrumb` (array, required): Category path; empty when no wayfinding breadcrumb.
 - `list_price` (number | null, required): Struck-through list price, in currency, when shown.
-- `price_text` (string | null, required): The featured-offer price as the page writes it.
+- `price_text` (string | null, required): The words of the page for price.
 - `description` (string | null, required): Product description block, when present.
 - `availability` (string | null, required): What the page shows about buying the product now, copied from the page in its language: its stock text, else its first delivery line, as in delivery. Never the words of a button. Null when the page shows neither.
 - `review_count` (integer | null, required): The number of ratings that rating is the average of (Amazon's global ratings). Null when the page shows none.
@@ -58,12 +58,16 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.com.br/get-product
 - `rating_breakdown` (object | null, required): Percentage of ratings per star bucket, e.g. {"5_star":"73%"}. Null when not rendered.
 - `delivery_estimate` (string | null, required): Delivery date/time message, when shown.
 - `coupon` (string | null, optional): What the shopper must do to pay less than price, in the page's words, with its condition, for example "Apply 300€ voucher". price never includes it. Null when the page shows none.
+- `pix_price` (number | null, optional): The price of a payment by Pix, in currency, which the page shows first. Null when the page shows none.
+- `member_price` (number | null, optional): The price that only Prime members pay, in currency. It is equal to price when the page has no offer for other shoppers. Null when the page shows none.
+- `pix_price_label` (string | null, optional): The words of the page for pix_price, for example "2% off à vista no Pix e NuPay [Débito ou Limite Adicional]". Null when pix_price is null.
+- `member_price_label` (string | null, optional): The words of the page for member_price, for example "Exclusive Prime price". Null when member_price is null.
 
 ## FAQ
 
 ### What does "Get Amazon.com.br product" do?
 
-Fetch one Amazon.com.br product page by ASIN: name, byline, brand, price and its currency, list price, shipping price, delivery, rating, review count, rating breakdown, availability, condition, breadcrumb, image, feature bullets, description, attributes, variants, coupon, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line as the page writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. zipCode sets the delivery CEP. ships_to is the delivery place as the page names it.
+Fetch one Amazon.com.br product page by ASIN: name, byline, brand, price and its currency, list price, member_price, member_price_label, pix_price, pix_price_label, shipping price, delivery, rating, review count, rating breakdown, availability, condition, breadcrumb, image, feature bullets, description, attributes, variants, coupon, deal, badges, delivery estimate, return policy and seller. delivery is the featured offer's first delivery line as the page writes it, with its condition; shipping_price is what that line adds to the price: 0 when free with no condition, null under a condition (a first order) or with no price. availability is the stock text, else the delivery line, never a button's words. deal is the deal the page shows: its id, its label as Amazon writes it and its end time. badges are the other badges next to the title, for example Amazon's Choice. The returned asin can differ from the requested one when Amazon resolves a variant. zipCode sets the delivery CEP. ships_to is the delivery place as the page names it. member_price is the price that only Prime members pay, with the words of the page in member_price_label. price is the one that all shoppers can pay. pix_price is the price of a payment by Pix, with its words in pix_price_label.
 
 ### How do I automatically get Amazon.com.br product on amazon.com.br?
 
@@ -79,7 +83,7 @@ Required: asin. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, zip, asin, deal, name, brand, price, badges, byline, coupon, images, rating, seller, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, price_text, description, availability, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, rating_breakdown, delivery_estimate.
+It returns url, zip, asin, deal, name, brand, price, badges, byline, coupon, images, rating, seller, currency, delivery, ships_to, condition, image_url, pix_price, attributes, breadcrumb, list_price, price_text, description, availability, member_price, review_count, return_policy, variant_asins, requested_asin, shipping_price, feature_bullets, pix_price_label, rating_breakdown, delivery_estimate, member_price_label.
 
 ### Do I need to be logged in to amazon.com.br?
 

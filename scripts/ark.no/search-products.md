@@ -4,7 +4,7 @@ Automatically search ARK products on ark.no. Search ark.no, the Norwegian booksh
 
 - Site: ark.no
 - Address: `reduck/ark.no/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

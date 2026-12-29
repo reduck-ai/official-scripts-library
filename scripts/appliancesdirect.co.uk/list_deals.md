@@ -1,10 +1,10 @@
 # List Appliances Direct deals
 
-Automatically list Appliances Direct deals on appliancesdirect.co.uk. List the products of a deals page of appliancesdirect.co.uk (UK), 24 at a time: url, name, brand, price in pounds, list_price and saving, images, availability, rating, condition, delivery, badges and features. tabs gives the deals pages the site has now (cooking, laundry, TVs, one for each brand on sale and more); pass the id of one as tab, else the first is read. Optional: a sort order (saving puts the highest amount first) and a price range. The site can put a product with no reduction on a deals page: its saving and list_price are then null. For some reduced products the site gives the saving alone, and list_price is null. The deals pages change with the sales of the shop, and a tab it no longer has is refused with the list of those it has.
+Automatically list Appliances Direct deals on appliancesdirect.co.uk. List the products of a deals page of appliancesdirect.co.uk (UK), 24 at a time: url, name, brand, price in pounds, list_price and saving, coupon (the code, trade-in, cashback or pair that takes more off price, with its conditions), images, availability, rating, condition, delivery, badges and features. tabs gives the deals pages the site has now (cooking, laundry, TVs, one for each brand on sale and more); pass the id of one as tab, else the first is read. Optional: a sort order (saving puts the highest amount first) and a price range. The site can put a product with no reduction on a deals page: its saving and list_price are then null. For some reduced products the site gives the saving alone, and list_price is null. The deals pages change with the sales of the shop, and a tab it no longer has is refused with the list of those it has.
 
 - Site: appliancesdirect.co.uk
 - Address: `reduck/appliancesdirect.co.uk/list_deals`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/appliancesdirect.co.uk/list_deals
 
 ### What does "List Appliances Direct deals" do?
 
-List the products of a deals page of appliancesdirect.co.uk (UK), 24 at a time: url, name, brand, price in pounds, list_price and saving, images, availability, rating, condition, delivery, badges and features. tabs gives the deals pages the site has now (cooking, laundry, TVs, one for each brand on sale and more); pass the id of one as tab, else the first is read. Optional: a sort order (saving puts the highest amount first) and a price range. The site can put a product with no reduction on a deals page: its saving and list_price are then null. For some reduced products the site gives the saving alone, and list_price is null. The deals pages change with the sales of the shop, and a tab it no longer has is refused with the list of those it has.
+List the products of a deals page of appliancesdirect.co.uk (UK), 24 at a time: url, name, brand, price in pounds, list_price and saving, coupon (the code, trade-in, cashback or pair that takes more off price, with its conditions), images, availability, rating, condition, delivery, badges and features. tabs gives the deals pages the site has now (cooking, laundry, TVs, one for each brand on sale and more); pass the id of one as tab, else the first is read. Optional: a sort order (saving puts the highest amount first) and a price range. The site can put a product with no reduction on a deals page: its saving and list_price are then null. For some reduced products the site gives the saving alone, and list_price is null. The deals pages change with the sales of the shop, and a tab it no longer has is refused with the list of those it has.
 
 ### How do I automatically list Appliances Direct deals on appliancesdirect.co.uk?
 

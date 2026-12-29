@@ -4,7 +4,7 @@ Automatically search Abercrombie & Fitch products on abercrombie.com. Search abe
 
 - Site: abercrombie.com
 - Address: `reduck/abercrombie.com/search-products`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

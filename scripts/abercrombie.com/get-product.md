@@ -4,7 +4,7 @@ Automatically get Abercrombie & Fitch product on abercrombie.com. Read one produ
 
 - Site: abercrombie.com
 - Address: `reduck/abercrombie.com/get-product`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/abercrombie.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): How to pay less than price, in the site's words: the price of a member of its free programme ("€ 39 myA&F Price") and the item's promotion ("Extra 25% Off In Bag"). Null when the page shows none for the item; store_offers gives the offers of the whole store.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -74,7 +75,7 @@ Required: url. Optional: country.
 
 ### What does it return?
 
-It returns id, url, care, name, color, price, sizes, badges, colors, fabric, images, rating, currency, delivery, in_stock, ships_to, condition, final_sale, list_price, price_flag, price_text, breadcrumbs, description, availability, review_count, store_offers, promo_message, shipping_price, member_price_text, short_description, rating_distribution.
+It returns id, url, care, name, color, price, sizes, badges, colors, coupon, fabric, images, rating, currency, delivery, in_stock, ships_to, condition, final_sale, list_price, price_flag, price_text, breadcrumbs, description, availability, review_count, store_offers, promo_message, shipping_price, member_price_text, short_description, rating_distribution.
 
 ### Do I need to be logged in to abercrombie.com?
 

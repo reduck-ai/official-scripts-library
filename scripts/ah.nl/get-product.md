@@ -1,10 +1,10 @@
 # Get Albert Heijn (ah.nl) product
 
-Automatically get Albert Heijn (ah.nl) product on ah.nl. Read one product of the Albert Heijn webshop (ah.nl) from its URL or its product number (441199 or wi441199): name, brand, EAN, price in euros, and when it is in the Bonus the struck-through price, the deal label (e.g. "VOOR 1.49") and its start and end dates; pack size, price per unit, pictures, whether it can be ordered online and its stock label, the short description and highlights, the variants (e.g. "los", "2 stuks") with their links, the best-before promise after delivery, and the text of each information section of the page (description, ingredients, nutrition, storage...). A link that opens another product is refused with the product it opened; a product that is gone gives a not_found error. Prices are the national webshop prices: ah.nl shows no rating, delivery price or delivery line on a product page without a chosen delivery address, so those fields are null.
+Automatically get Albert Heijn (ah.nl) product on ah.nl. Read one product of the Albert Heijn webshop (ah.nl) from its URL or its product number (441199 or wi441199): name, brand, EAN, price in euros, coupon, and when it is in the Bonus the struck-through price, the deal label (e.g. "VOOR 1.49") and its start and end dates; pack size, price per unit, pictures, whether it can be ordered online and its stock label, the short description and highlights, the variants (e.g. "los", "2 stuks") with their links, the best-before promise after delivery, and the text of each information section of the page (description, ingredients, nutrition, storage...). price is what one costs; coupon is what the shopper must do to pay less, in the page's words: buy several ("2 voor 5.50", "1+1 gratis"). It is null when the discount is already in price. A link that opens another product is refused with the product it opened; a product that is gone gives a not_found error. Prices are the national webshop prices: ah.nl shows no rating, delivery price or delivery line on a product page without a chosen delivery address, so those fields are null.
 
 - Site: ah.nl
 - Address: `reduck/ah.nl/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,7 +25,8 @@ npx @reduck-ai/cli@latest run --script reduck/ah.nl/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The price to pay now, Bonus included, in euros.
+- `price` (number | null, required): The price of one, in euros, with a Bonus discount that needs nothing from the shopper already in it. An offer on several is in coupon.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, as the page's badge writes it: buy several ("2 voor 5.50", "2e halve prijs", "1+1 gratis"). Null when there is none, or when the discount is already in price.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -53,7 +54,7 @@ npx @reduck-ai/cli@latest run --script reduck/ah.nl/get-product
 
 ### What does "Get Albert Heijn (ah.nl) product" do?
 
-Read one product of the Albert Heijn webshop (ah.nl) from its URL or its product number (441199 or wi441199): name, brand, EAN, price in euros, and when it is in the Bonus the struck-through price, the deal label (e.g. "VOOR 1.49") and its start and end dates; pack size, price per unit, pictures, whether it can be ordered online and its stock label, the short description and highlights, the variants (e.g. "los", "2 stuks") with their links, the best-before promise after delivery, and the text of each information section of the page (description, ingredients, nutrition, storage...). A link that opens another product is refused with the product it opened; a product that is gone gives a not_found error. Prices are the national webshop prices: ah.nl shows no rating, delivery price or delivery line on a product page without a chosen delivery address, so those fields are null.
+Read one product of the Albert Heijn webshop (ah.nl) from its URL or its product number (441199 or wi441199): name, brand, EAN, price in euros, coupon, and when it is in the Bonus the struck-through price, the deal label (e.g. "VOOR 1.49") and its start and end dates; pack size, price per unit, pictures, whether it can be ordered online and its stock label, the short description and highlights, the variants (e.g. "los", "2 stuks") with their links, the best-before promise after delivery, and the text of each information section of the page (description, ingredients, nutrition, storage...). price is what one costs; coupon is what the shopper must do to pay less, in the page's words: buy several ("2 voor 5.50", "1+1 gratis"). It is null when the discount is already in price. A link that opens another product is refused with the product it opened; a product that is gone gives a not_found error. Prices are the national webshop prices: ah.nl shows no rating, delivery price or delivery line on a product page without a chosen delivery address, so those fields are null.
 
 ### How do I automatically get Albert Heijn (ah.nl) product on ah.nl?
 
@@ -69,7 +70,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, deal, gtin, name, brand, price, images, rating, summary, currency, delivery, sections, ships_to, variants, condition, orderable, unit_size, highlights, list_price, unit_price, best_before, availability, review_count, shipping_price, unit_price_unit.
+It returns id, url, deal, gtin, name, brand, price, coupon, images, rating, summary, currency, delivery, sections, ships_to, variants, condition, orderable, unit_size, highlights, list_price, unit_price, best_before, availability, review_count, shipping_price, unit_price_unit.
 
 ### Do I need to be logged in to ah.nl?
 

@@ -4,7 +4,7 @@ Automatically get BAUHAUS Sweden product on bauhaus.se. Fetch one product of bau
 
 - Site: bauhaus.se
 - Address: `reduck/bauhaus.se/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/bauhaus.se/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words, with its condition ("Köp 2 st, betala 169 kr. Lägg till önskat antal produkter från kampanjen i varukorgen för att få rabatten. ...", "Få produkt på köpet"). Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -72,7 +73,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns ean, sku, url, name, brand, price, badges, images, rating, reviews, savings, currency, delivery, ships_to, condition, documents, attributes, breadcrumb, list_price, price_text, unit_price, description, store_stock, availability, review_count, back_in_stock, price_quantity, price_valid_to, shipping_price.
+It returns ean, sku, url, name, brand, price, badges, coupon, images, rating, reviews, savings, currency, delivery, ships_to, condition, documents, attributes, breadcrumb, list_price, price_text, unit_price, description, store_stock, availability, review_count, back_in_stock, price_quantity, price_valid_to, shipping_price.
 
 ### Do I need to be logged in to bauhaus.se?
 

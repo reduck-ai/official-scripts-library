@@ -4,7 +4,7 @@ Automatically get AliExpress product on aliexpress.com. Get the details of one A
 
 - Site: aliexpress.com
 - Address: `reduck/aliexpress.com/get-product`
-- Updated: 2026-12-27 (v21)
+- Updated: 2026-12-28 (v25)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -48,6 +48,7 @@ npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product
 - `tax_note` (string | null, optional): The line under the price about VAT and import duties, e.g. "Preis inkl. MwSt. | Zölle werden an der Kasse berechnet". Null when the page shows none.
 - `condition` (string | null, optional): Null: AliExpress product pages show no condition.
 - `sold_text` (string | null, optional)
+- `list_price` (number | null, optional): The struck-through price beside the price, in currency. Null when the page shows none, as is usual in the EU.
 - `price_text` (string | null, optional)
 - `ships_from` (string | null, optional): The ship-from line the page shows beside the shipping line, in its words, e.g. "Versand von Germany". Null when the page shows none.
 - `category_id` (string | null, optional)
@@ -55,7 +56,6 @@ npx @reduck-ai/cli@latest run --script reduck/aliexpress.com/get-product
 - `review_count` (integer | null, optional)
 - `payment_offer` (string | null, optional): The payment offer line under the price, e.g. "Genießen Sie bis zu 33 € Rabatt beim Checkout mit Klarna".
 - `shipping_text` (string | null, optional): The shipping line of the selected delivery option, in the page's words, e.g. "Standard: Kostenloser Versand", "Standard: 5,47€" or "Kostenloser Versand · Versand von Germany". When the page cannot deliver the product to the browser's address, its words for that: "Dieses Produkt kann nicht an Ihre Adresse versendet werden. Wählen Sie ein anderes Produkt oder eine andere Adresse aus."
-- `original_price` (number | null, optional): The struck-through price beside the price, in currency. Null when the page shows none, as is usual in the EU.
 - `shipping_price` (number | null, optional): What delivery of the selected variant adds to price, in currency: 0 when the page says shipping is free. Null when the page shows no amount in that currency, or no delivery (a sold-out sku_id, or an address the page cannot deliver to).
 
 ## FAQ
@@ -78,7 +78,7 @@ Required: product. Optional: sku_id, country.
 
 ### What does it return?
 
-It returns url, name, price, badges, coupon, images, rating, seller, sku_id, coupons, returns, currency, delivery, discount, ships_to, tax_note, variants, available, condition, productId, sold_text, price_text, ships_from, category_id, availability, review_count, payment_offer, shipping_text, original_price, shipping_price.
+It returns url, name, price, badges, coupon, images, rating, seller, sku_id, coupons, returns, currency, delivery, discount, ships_to, tax_note, variants, available, condition, productId, sold_text, list_price, price_text, ships_from, category_id, availability, review_count, payment_offer, shipping_text, shipping_price.
 
 ### Do I need to be logged in to aliexpress.com?
 

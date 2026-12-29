@@ -4,7 +4,7 @@ Automatically get Argos product on argos.co.uk. Get one Argos product with its p
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/get-product`
-- Updated: 2026-12-27 (v9)
+- Updated: 2026-12-28 (v10)
 - Author: Reduck AI (reduck)
 
 ## About

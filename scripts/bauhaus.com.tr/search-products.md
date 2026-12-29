@@ -4,7 +4,7 @@ Automatically search Bauhaus Türkiye products on bauhaus.com.tr. Searches bauha
 
 - Site: bauhaus.com.tr
 - Address: `reduck/bauhaus.com.tr/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

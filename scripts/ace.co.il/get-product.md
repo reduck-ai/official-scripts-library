@@ -4,7 +4,7 @@ Automatically get an ACE (ace.co.il) product on ace.co.il. Read one product of A
 
 - Site: ace.co.il
 - Address: `reduck/ace.co.il/get-product`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,7 +27,8 @@ npx @reduck-ai/cli@latest run --script reduck/ace.co.il/get-product
 - `id` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
-- `badges` (array, optional)
+- `badges` (array, optional): The labels on the product, such as a price drop, free delivery, best seller, or an offer on a second unit.
+- `coupon` (string | null, optional): What the shopper can do to pay less than the price, in the page's words: the price for members of the ACE club, and the coupon the site offers on all its pages, with its condition. Null when the page shows none.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string | null, optional)
@@ -40,10 +41,13 @@ npx @reduck-ai/cli@latest run --script reduck/ace.co.il/get-product
 - `categories` (array, optional)
 - `list_price` (number | null, optional)
 - `description` (string | null, optional)
+- `site_banner` (string | null, optional)
 - `availability` (string | null, optional)
+- `member_price` (number | null, optional)
 - `review_count` (integer | null, optional)
 - `shipping_price` (number | null, optional)
 - `delivery_options` (array, optional)
+- `member_price_label` (string | null, optional)
 
 ## FAQ
 
@@ -65,7 +69,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, badges, images, rating, seller, savings, currency, delivery, ships_to, condition, deal_ends, categories, list_price, description, availability, review_count, shipping_price, delivery_options.
+It returns id, url, name, brand, price, badges, coupon, images, rating, seller, savings, currency, delivery, ships_to, condition, deal_ends, categories, list_price, description, site_banner, availability, member_price, review_count, shipping_price, delivery_options, member_price_label.
 
 ### Do I need to be logged in to ace.co.il?
 

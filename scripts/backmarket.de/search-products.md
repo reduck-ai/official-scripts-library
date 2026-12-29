@@ -1,10 +1,10 @@
 # Search Back Market Germany products
 
-Automatically search Back Market Germany products on backmarket.de. Searches the products of Back Market Germany (backmarket.de) for a query, with the sort of the site (Beliebtheit, price low to high, price high to low), its filters (brand, model, condition, storage, color, release year, shipping time, warranty and more) and a price range in EUR, one page of up to 31 at a time. Each item has its product id, offer id, name, variant, brand, category, the starting price in EUR, the price when new, condition grade, seller id, warranty, rating, review count, stock, its deals (price drop with the last lowest price, a campaign discount with its code), badges, picture, product page link and model page link. Returns the total, the page count and the filters with their values and counts for this search; pass a value back in refinements. A search with no match returns items empty.
+Automatically search Back Market Germany products on backmarket.de. Searches the products of Back Market Germany (backmarket.de) for a query, with the sort of the site (Beliebtheit, price low to high, price high to low), its filters (brand, model, condition, storage, color, release year, shipping time, warranty and more) and a price range in EUR, one page of up to 31 at a time. Each item has its product id, offer id, name, variant, brand, category, the starting price in EUR, the coupon that lowers it (a discount at checkout, or a code of the site's banner for its category), the price when new, condition grade, seller id, warranty, rating, review count, stock, its deals (price drop with the last lowest price, a campaign discount with its code), badges, picture, product page link and model page link. Returns the total, the page count, the promotions of the site's banner and the filters with their values and counts for this search; pass a value back in refinements. A search with no match returns items empty.
 
 - Site: backmarket.de
 - Address: `reduck/backmarket.de/search-products`
-- Updated: 2026-12-25 (v4)
+- Updated: 2026-12-28 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,13 +35,14 @@ npx @reduck-ai/cli@latest run --script reduck/backmarket.de/search-products
 - `has_next_page` (boolean, required)
 - `sort` (string | null, optional)
 - `page_count` (integer | null, optional)
+- `promotions` (array, optional): The promotions of the banner on top of the page, in the site's words. One can be for some products only, as its text says.
 - `total_results` (integer | null, optional): Number of products the site found for the search and filters, over all its pages.
 
 ## FAQ
 
 ### What does "Search Back Market Germany products" do?
 
-Searches the products of Back Market Germany (backmarket.de) for a query, with the sort of the site (Beliebtheit, price low to high, price high to low), its filters (brand, model, condition, storage, color, release year, shipping time, warranty and more) and a price range in EUR, one page of up to 31 at a time. Each item has its product id, offer id, name, variant, brand, category, the starting price in EUR, the price when new, condition grade, seller id, warranty, rating, review count, stock, its deals (price drop with the last lowest price, a campaign discount with its code), badges, picture, product page link and model page link. Returns the total, the page count and the filters with their values and counts for this search; pass a value back in refinements. A search with no match returns items empty.
+Searches the products of Back Market Germany (backmarket.de) for a query, with the sort of the site (Beliebtheit, price low to high, price high to low), its filters (brand, model, condition, storage, color, release year, shipping time, warranty and more) and a price range in EUR, one page of up to 31 at a time. Each item has its product id, offer id, name, variant, brand, category, the starting price in EUR, the coupon that lowers it (a discount at checkout, or a code of the site's banner for its category), the price when new, condition grade, seller id, warranty, rating, review count, stock, its deals (price drop with the last lowest price, a campaign discount with its code), badges, picture, product page link and model page link. Returns the total, the page count, the promotions of the site's banner and the filters with their values and counts for this search; pass a value back in refinements. A search with no match returns items empty.
 
 ### How do I automatically search Back Market Germany products on backmarket.de?
 
@@ -57,7 +58,7 @@ Required: query. Optional: page, sort, limit, price_max, price_min, refinements.
 
 ### What does it return?
 
-It returns url, page, sort, items, query, page_count, refinements, has_next_page, total_results.
+It returns url, page, sort, items, query, page_count, promotions, refinements, has_next_page, total_results.
 
 ### Do I need to be logged in to backmarket.de?
 

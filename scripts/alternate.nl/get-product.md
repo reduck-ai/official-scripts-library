@@ -4,7 +4,7 @@ Automatically get Alternate Netherlands product on alternate.nl. Get one product
 
 - Site: alternate.nl
 - Address: `reduck/alternate.nl/get-product`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,8 +40,8 @@ npx @reduck-ai/cli@latest run --script reduck/alternate.nl/get-product
 - `variant` (string | null, optional): The line under the name (part number, interface, form).
 - `category` (string | null, optional)
 - `dispatch` (string | null, optional): The line under the stock, such as voor 22:00 uur besteld, vandaag verzonden.
-- `listPrice` (number | null, optional): The struck price the page shows above the price.
 - `priceText` (string | null, optional)
+- `list_price` (number | null, optional): The struck price the page shows above the price.
 - `promotions` (string | null, optional): The running promotions button, such as 1 Lopende actie.
 - `description` (string | null, optional)
 - `canAddToCart` (boolean, optional)
@@ -68,7 +68,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, badges, images, rating, seller, variant, category, currency, delivery, dispatch, condition, listPrice, priceText, productId, promotions, description, availability, canAddToCart, review_count, listPriceHint, shipping_price, manufacturerPartNumber.
+It returns ean, url, name, brand, price, badges, images, rating, seller, variant, category, currency, delivery, dispatch, condition, priceText, productId, list_price, promotions, description, availability, canAddToCart, review_count, listPriceHint, shipping_price, manufacturerPartNumber.
 
 ### Do I need to be logged in to alternate.nl?
 

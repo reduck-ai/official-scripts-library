@@ -4,7 +4,7 @@ Automatically search Autotrader UK cars on autotrader.co.uk. Search the used and
 
 - Site: autotrader.co.uk
 - Address: `reduck/autotrader.co.uk/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -23,7 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/autotrader.co.uk/search-products
 - `model` (string, optional): Model as Autotrader names it, e.g. "3 Series", "Golf". Needs make.
 - `query` (string, optional): Free-text keywords, as typed in Autotrader's keyword box, e.g. "bmw 3 series m sport".
 - `filters` (object, optional): Other Autotrader filters, by their name in the site's search address, each a value or a list of values, e.g. {"fuel_type": "Diesel", "transmission": "Automatic", "body_type": ["Estate", "SUV"], "min_year_manufactured": "2020", "max_mileage": "60000", "distance": "50", "seller_type": "private", "colour": "Black", "year_manufactured": "new"}.
-- `postcode` (string, optional): UK postcode that distances and the distance filter are measured from.
+- `zipCode` (string, optional): UK postcode of the shopper, e.g. "M1 1AE": distances and the distance filter are measured from it. Autotrader needs one to search: without it, SW1A 1AA (central London).
 - `max_price` (integer, optional): Maximum price in pounds.
 - `min_price` (integer, optional): Minimum price in pounds.
 
@@ -34,6 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/autotrader.co.uk/search-products
 - `items` (array, required)
 - `currency` (string, required): GBP: every price is in pounds.
 - `has_next_page` (boolean, required)
+- `ships_to` (string | null, optional): The postcode the page measures distances from.
 - `page_count` (integer | null, optional)
 - `total_results` (integer | null, optional)
 
@@ -53,11 +54,11 @@ You do not need one. "Search Autotrader UK cars" drives the real autotrader.co.u
 
 ### What information do I need to provide?
 
-Optional: make, page, sort, model, query, filters, postcode, max_price, min_price.
+Optional: make, page, sort, model, query, filters, zipCode, max_price, min_price.
 
 ### What does it return?
 
-It returns url, page, items, currency, page_count, has_next_page, total_results.
+It returns url, page, items, currency, ships_to, page_count, has_next_page, total_results.
 
 ### Do I need to be logged in to autotrader.co.uk?
 

@@ -1,10 +1,10 @@
 # Search Arcaplanet products
 
-Automatically search Arcaplanet products on arcaplanet.it. Search arcaplanet.it, the Italian pet shop, by free text. Returns one page of results (20 a page): total, page, has_next_page, currency (EUR) and items, each with its id (the variant id get-product takes), url, name, brand, price, list price when the card strikes one, price per unit, picture, home delivery line, store pickup line, stock flag, Trustpilot rating and review count, and badges. Delivery is to Italy only and the card's delivery line is one promise for the whole country, so ships_to is null. An empty list means the shop found nothing.
+Automatically search Arcaplanet products on arcaplanet.it. Search arcaplanet.it, the Italian pet shop, by free text. Returns one page of results (20 a page): total, page, has_next_page, currency (EUR) and items, each with its id (the variant id get-product takes), url, name, brand, price, list price when the card strikes one, the discount code the page shows with its condition, price per unit, picture, home delivery line, store pickup line, stock flag, Trustpilot rating and review count, and badges. Delivery is to Italy only and the card's delivery line is one promise for the whole country, so ships_to is null. An empty list means the shop found nothing.
 
 - Site: arcaplanet.it
 - Address: `reduck/arcaplanet.it/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/arcaplanet.it/search-products
 
 ### What does "Search Arcaplanet products" do?
 
-Search arcaplanet.it, the Italian pet shop, by free text. Returns one page of results (20 a page): total, page, has_next_page, currency (EUR) and items, each with its id (the variant id get-product takes), url, name, brand, price, list price when the card strikes one, price per unit, picture, home delivery line, store pickup line, stock flag, Trustpilot rating and review count, and badges. Delivery is to Italy only and the card's delivery line is one promise for the whole country, so ships_to is null. An empty list means the shop found nothing.
+Search arcaplanet.it, the Italian pet shop, by free text. Returns one page of results (20 a page): total, page, has_next_page, currency (EUR) and items, each with its id (the variant id get-product takes), url, name, brand, price, list price when the card strikes one, the discount code the page shows with its condition, price per unit, picture, home delivery line, store pickup line, stock flag, Trustpilot rating and review count, and badges. Delivery is to Italy only and the card's delivery line is one promise for the whole country, so ships_to is null. An empty list means the shop found nothing.
 
 ### How do I automatically search Arcaplanet products on arcaplanet.it?
 

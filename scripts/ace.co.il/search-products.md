@@ -4,7 +4,7 @@ Automatically search ACE (ace.co.il) products on ace.co.il. Search the products 
 
 - Site: ace.co.il
 - Address: `reduck/ace.co.il/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,10 +18,9 @@ npx @reduck-ai/cli@latest run --script reduck/ace.co.il/search-products
 ## Input
 
 - `query` (string, required)
-- `page` (integer, optional)
-- `sort` (string, optional): The site's sort options; leave out for its default.
-- `limit` (integer, optional)
-- `direction` (string, optional)
+- `page` (integer, optional): The site shows up to 60 products a page.
+- `sort` (string, optional): The site's sort options: best match (its default), price from low to high, or best sellers.
+- `limit` (integer, optional): The first products of the page, in the site's order. Leave out for the whole page.
 
 ## Output
 
@@ -30,7 +29,9 @@ npx @reduck-ai/cli@latest run --script reduck/ace.co.il/search-products
 - `page` (integer, optional)
 - `total` (integer | null, optional)
 - `message` (string | null, optional)
+- `complete` (boolean, optional): False when limit left out products of the page.
 - `currency` (string | null, optional)
+- `site_banner` (string | null, optional)
 
 ## FAQ
 
@@ -48,11 +49,11 @@ You do not need one. "Search ACE (ace.co.il) products" drives the real ace.co.il
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, limit, direction.
+Required: query. Optional: page, sort, limit.
 
 ### What does it return?
 
-It returns url, page, items, total, message, currency.
+It returns url, page, items, total, message, complete, currency, site_banner.
 
 ### Do I need to be logged in to ace.co.il?
 

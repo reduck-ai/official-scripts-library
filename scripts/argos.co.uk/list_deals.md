@@ -4,7 +4,7 @@ Automatically list Argos deals on argos.co.uk. List the products Argos (argos.co
 
 - Site: argos.co.uk
 - Address: `reduck/argos.co.uk/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

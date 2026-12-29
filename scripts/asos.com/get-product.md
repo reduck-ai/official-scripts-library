@@ -4,7 +4,7 @@ Automatically get ASOS product on asos.com. Get the details of one ASOS UK produ
 
 - Site: asos.com
 - Address: `reduck/asos.com/get-product`
-- Updated: 2026-12-27 (v8)
+- Updated: 2026-12-28 (v9)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -47,6 +47,7 @@ npx @reduck-ai/cli@latest run --script reduck/asos.com/get-product
 - `variants` (array, optional): Every size of the product.
 - `condition` (string | null, optional): Null: the page states no condition.
 - `categories` (array, optional): Category path of the page, from the top.
+- `list_price` (number | null, optional): Price before the reduction, when the product is reduced.
 - `sizeAndFit` (string | null, optional)
 - `description` (string | null, optional)
 - `productCode` (string | null, optional): ASOS product code, as shown on the page.
@@ -57,7 +58,6 @@ npx @reduck-ai/cli@latest run --script reduck/asos.com/get-product
 - `discontinued` (boolean, optional)
 - `otherColours` (array, optional): The same product in other colours.
 - `review_count` (integer | null, optional): The number of reviews that rating is the average of. Null when there are none.
-- `previousPrice` (number | null, optional): Price before the reduction, when the product is reduced.
 - `shipping_price` (number | null, optional): The standard delivery fee for this product alone, when it costs no more than the minimum order for free delivery. Null when the product passes that minimum by itself (delivery gives the condition), and when the page shows no fee.
 - `brandDescription` (string | null, optional)
 - `discountPercentage` (number | null, optional)
@@ -86,7 +86,7 @@ Required: product. Optional: country.
 
 ### What does it return?
 
-It returns fit, url, name, brand, price, colour, coupon, gender, images, rating, aboutMe, inStock, oneSize, careInfo, currency, delivery, ships_to, variants, condition, productId, categories, sizeAndFit, description, productCode, productType, reviewCount, sellingFast, availability, discontinued, otherColours, review_count, previousPrice, shipping_price, brandDescription, discountPercentage, countryOfManufacture, percentageRecommended, recommendedRetailPrice, lowestPriceInLast30Days.
+It returns fit, url, name, brand, price, colour, coupon, gender, images, rating, aboutMe, inStock, oneSize, careInfo, currency, delivery, ships_to, variants, condition, productId, categories, list_price, sizeAndFit, description, productCode, productType, reviewCount, sellingFast, availability, discontinued, otherColours, review_count, shipping_price, brandDescription, discountPercentage, countryOfManufacture, percentageRecommended, recommendedRetailPrice, lowestPriceInLast30Days.
 
 ### Do I need to be logged in to asos.com?
 

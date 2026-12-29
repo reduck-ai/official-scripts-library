@@ -4,7 +4,7 @@ Automatically search AutoZone products on autozone.com. Search AutoZone by keywo
 
 - Site: autozone.com
 - Address: `reduck/autozone.com/search-products`
-- Updated: 2026-12-24 (v11)
+- Updated: 2026-12-28 (v13)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,14 +33,14 @@ npx @reduck-ai/cli@latest run --script reduck/autozone.com/search-products
 - `total_pages` (integer | null, required)
 - `has_next_page` (boolean, required)
 - `total_results` (integer, required)
-- `redirect_url` (string | null, optional): The page the site opens instead of a result list (for example a product id), or null.
+- `redirect_url` (string | null, optional): The page the site opens instead of a result list (for example a product page), or null.
 - `corrected_query` (string | null, optional): The text the site searched instead, when it corrected the query.
 
 ## FAQ
 
 ### What does "Search AutoZone products" do?
 
-Search the AutoZone catalogue by keyword or part number and return one page of 24 products with price, rating, brand, part number and stock, as the site's search page lists them.
+Search the AutoZone catalogue by keyword or part number and return one page of up to 24 products, as the site's search page lists them: price in US dollars, price before a deal, coupon, refundable core charge, member reward, rating, brand, part number, pickup and delivery lines, and the store they are for (ships_to). coupon gives the first 3 deals of a product and the site's promo code with its condition; deals_count says how many deals there are, and Get an AutoZone product gives them all. zipCode sets the first store the site's store finder lists for a US ZIP code; without it, the site picks the store. shipping_price is null when free delivery depends on a basket amount. The site answers a SKU number with its product page: that one product is returned, and redirect_url gives its address. A page past the last one returns an empty list. condition is always null, as the site shows none.
 
 ### How do I automatically search AutoZone products on autozone.com?
 

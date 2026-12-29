@@ -4,7 +4,7 @@ Automatically search Backcountry products on backcountry.com. Search Backcountry
 
 - Site: backcountry.com
 - Address: `reduck/backcountry.com/search-products`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

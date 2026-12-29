@@ -4,7 +4,7 @@ Automatically get an ASICS Singapore product on asics.com. Read one product of t
 
 - Site: asics.com
 - Address: `reduck/asics.com/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,20 +25,21 @@ npx @reduck-ai/cli@latest run --script reduck/asics.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
-- `images` (array, required)
-- `rating` (number | null, required)
-- `currency` (string | null, required)
-- `delivery` (string | null, required)
-- `ships_to` (string | null, required)
-- `condition` (string | null, required)
-- `availability` (string | null, required)
-- `review_count` (integer | null, required)
-- `shipping_price` (number | null, required)
+- `price` (number | null, optional)
 - `sizes` (array, optional)
 - `colour` (string | null, optional)
+- `coupon` (string | null, optional)
+- `images` (array, optional)
+- `rating` (number | null, optional)
+- `currency` (string | null, optional)
+- `delivery` (string | null, optional)
+- `ships_to` (string | null, optional)
+- `condition` (string | null, optional)
 - `list_price` (number | null, optional)
 - `price_text` (string | null, optional)
+- `availability` (string | null, optional)
+- `review_count` (integer | null, optional)
+- `shipping_price` (number | null, optional)
 
 ## FAQ
 
@@ -60,7 +61,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, price, sizes, colour, images, rating, currency, delivery, ships_to, condition, list_price, price_text, availability, review_count, shipping_price.
+It returns id, url, name, price, sizes, colour, coupon, images, rating, currency, delivery, ships_to, condition, list_price, price_text, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to asics.com?
 

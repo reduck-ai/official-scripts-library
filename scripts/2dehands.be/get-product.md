@@ -1,10 +1,10 @@
 # Get a 2dehands ad
 
-Automatically get a 2dehands ad on 2dehands.be. Read one classified ad of 2dehands.be from its link or its id (m2479171161), as one object: title, full description, price in euros and the kind of price (fixed, bidding from, bid, see description, free), the price as the page writes it, the current bids, condition and every labelled detail of the ad, category, photos, the delivery line with its price, the shipping options, pickup or shipping, reserved flag, date offered, views and favorites, and the seller: name, type, years on 2dehands, place, rating out of 5 and its review count. A classified ad has no product reviews: the rating is the seller's. An ad with no asking price has a null price; a free ad has price 0. An ad that was removed is refused with a clear error.
+Automatically get a 2dehands ad on 2dehands.be. Read one classified ad of 2dehands.be from its link or its id (m2479171161), as one object: title, full description, price in euros and the kind of price (fixed, bidding from, bid, see description, free), the price as the page writes it, the discount code the seller gives in the text and what it saves (coupon), the current bids, condition and every labelled detail of the ad, category, photos, the delivery line with its price, the shipping options, pickup or shipping, reserved flag, date offered, views and favorites, and the seller: name, type, years on 2dehands, place, rating out of 5 and its review count. A classified ad has no product reviews: the rating is the seller's. An ad with no asking price has a null price; a free ad has price 0. An ad that was removed is refused with a clear error.
 
 - Site: 2dehands.be
 - Address: `reduck/2dehands.be/get-product`
-- Updated: 2026-12-27 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/2dehands.be/get-product
 - `bids` (array, optional)
 - `price` (number | null, optional)
 - `since` (string | null, optional)
+- `coupon` (string | null, optional): The discount code the seller gives in the text of the ad and what it saves, in the seller's words. Null when the text gives none.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (object, optional)
@@ -37,6 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/2dehands.be/get-product
 - `ships_to` (null, optional): Always null: the ad page names no place for its delivery prices.
 - `condition` (string | null, optional)
 - `attributes` (array, optional)
+- `list_price` (number | null, optional): Always null: 2dehands strikes no earlier price beside the price of an ad.
 - `price_text` (string | null, optional)
 - `price_type` (string | null, optional)
 - `view_count` (integer | null, optional)
@@ -55,7 +57,7 @@ npx @reduck-ai/cli@latest run --script reduck/2dehands.be/get-product
 
 ### What does "Get a 2dehands ad" do?
 
-Read one classified ad of 2dehands.be from its link or its id (m2479171161), as one object: title, full description, price in euros and the kind of price (fixed, bidding from, bid, see description, free), the price as the page writes it, the current bids, condition and every labelled detail of the ad, category, photos, the delivery line with its price, the shipping options, pickup or shipping, reserved flag, date offered, views and favorites, and the seller: name, type, years on 2dehands, place, rating out of 5 and its review count. A classified ad has no product reviews: the rating is the seller's. An ad with no asking price has a null price; a free ad has price 0. An ad that was removed is refused with a clear error.
+Read one classified ad of 2dehands.be from its link or its id (m2479171161), as one object: title, full description, price in euros and the kind of price (fixed, bidding from, bid, see description, free), the price as the page writes it, the discount code the seller gives in the text and what it saves (coupon), the current bids, condition and every labelled detail of the ad, category, photos, the delivery line with its price, the shipping options, pickup or shipping, reserved flag, date offered, views and favorites, and the seller: name, type, years on 2dehands, place, rating out of 5 and its review count. A classified ad has no product reviews: the rating is the seller's. An ad with no asking price has a null price; a free ad has price 0. An ad that was removed is refused with a clear error.
 
 ### How do I automatically get a 2dehands ad on 2dehands.be?
 
@@ -71,7 +73,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, bids, name, price, since, images, rating, seller, category, currency, delivery, reserved, ships_to, condition, attributes, price_text, price_type, view_count, category_id, description, availability, review_count, delivery_type, shipping_price, bidding_enabled, favorited_count, parent_category, shipping_options.
+It returns id, url, bids, name, price, since, coupon, images, rating, seller, category, currency, delivery, reserved, ships_to, condition, attributes, list_price, price_text, price_type, view_count, category_id, description, availability, review_count, delivery_type, shipping_price, bidding_enabled, favorited_count, parent_category, shipping_options.
 
 ### Do I need to be logged in to 2dehands.be?
 

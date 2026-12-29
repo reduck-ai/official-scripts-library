@@ -1,10 +1,10 @@
 # Get Arnotts product
 
-Automatically get Arnotts product on arnotts.ie. Fetch one product page of Arnotts (arnotts.ie), the Dublin department store, by its link or its product number. Returns name, brand, price and price before the reduction, recommended price, currency, pictures, badges, special offers, stock or delivery line, delivery price, color, sizes with their stock, every variant with its own number and price, category path, the text of each section (description, details, delivery and returns), the rating, the review count and the first five reviews. country picks the store: IE (Ireland, in euros, the default) or GB (Northern Ireland, in pounds); no other country is served. The price is null where the page shows none. When the price depends on the size, price is the lowest one shown and price_max the highest. An unknown product, or a link that opens another product, fails with an error that says so.
+Automatically get Arnotts product on arnotts.ie. Fetch one product page of Arnotts (arnotts.ie), the Dublin department store, by its link or its product number. Returns name, brand, price and price before the reduction, recommended price, currency, pictures, badges, special offers, the coupon (an offer that lowers the price further, such as an extra 15% off at checkout), stock or delivery line, delivery price, color, sizes with their stock, every variant with its own number and price, category path, the text of each section (description, details, delivery and returns), the rating, the review count and the first five reviews. country picks the store: IE (Ireland, in euros, the default) or GB (Northern Ireland, in pounds); no other country is served. The price is null where the page shows none. When the price depends on the size, price is the lowest one shown and price_max the highest. An unknown product, or a link that opens another product, fails with an error that says so.
 
 - Site: arnotts.ie
 - Address: `reduck/arnotts.ie/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/arnotts.ie/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price to pay. The lowest one when the price depends on the size and none is chosen. Null when the page shows no price.
+- `coupon` (string | null, required): Each special offer that lowers the price further than price, as its title and its text on the page ("Enjoy Extra 15% Off Phase Eight: ... Discount applied at Checkout."), separated by " | ". Null when the page shows none: the sale's offers are already in price, and a free gift with a spend is in offers only.
 - `images` (array, required): The gallery, main picture first.
 - `rating` (number | null, required): Average rating out of 5. Null when no one rated the product.
 - `currency` (string | null, required): EUR or GBP. Null when price is null.
@@ -58,7 +59,7 @@ npx @reduck-ai/cli@latest run --script reduck/arnotts.ie/get-product
 
 ### What does "Get Arnotts product" do?
 
-Fetch one product page of Arnotts (arnotts.ie), the Dublin department store, by its link or its product number. Returns name, brand, price and price before the reduction, recommended price, currency, pictures, badges, special offers, stock or delivery line, delivery price, color, sizes with their stock, every variant with its own number and price, category path, the text of each section (description, details, delivery and returns), the rating, the review count and the first five reviews. country picks the store: IE (Ireland, in euros, the default) or GB (Northern Ireland, in pounds); no other country is served. The price is null where the page shows none. When the price depends on the size, price is the lowest one shown and price_max the highest. An unknown product, or a link that opens another product, fails with an error that says so.
+Fetch one product page of Arnotts (arnotts.ie), the Dublin department store, by its link or its product number. Returns name, brand, price and price before the reduction, recommended price, currency, pictures, badges, special offers, the coupon (an offer that lowers the price further, such as an extra 15% off at checkout), stock or delivery line, delivery price, color, sizes with their stock, every variant with its own number and price, category path, the text of each section (description, details, delivery and returns), the rating, the review count and the first five reviews. country picks the store: IE (Ireland, in euros, the default) or GB (Northern Ireland, in pounds); no other country is served. The price is null where the page shows none. When the price depends on the size, price is the lowest one shown and price_max the highest. An unknown product, or a link that opens another product, fails with an error that says so.
 
 ### How do I automatically get Arnotts product on arnotts.ie?
 
@@ -74,7 +75,7 @@ Required: product. Optional: country.
 
 ### What does it return?
 
-It returns rrp, url, name, brand, color, price, sizes, badges, images, offers, rating, reviews, currency, delivery, sections, ships_to, variants, condition, master_id, price_max, breadcrumb, collection, list_price, price_note, price_text, product_id, availability, requested_id, review_count, shipping_price, rating_breakdown.
+It returns rrp, url, name, brand, color, price, sizes, badges, coupon, images, offers, rating, reviews, currency, delivery, sections, ships_to, variants, condition, master_id, price_max, breadcrumb, collection, list_price, price_note, price_text, product_id, availability, requested_id, review_count, shipping_price, rating_breakdown.
 
 ### Do I need to be logged in to arnotts.ie?
 

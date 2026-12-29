@@ -4,7 +4,7 @@ Automatically list Ace Hardware deals on acehardware.com. List the products of a
 
 - Site: acehardware.com
 - Address: `reduck/acehardware.com/list_deals`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

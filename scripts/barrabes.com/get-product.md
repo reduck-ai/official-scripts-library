@@ -1,10 +1,10 @@
 # Get Barrabes product
 
-Automatically get Barrabes product on barrabes.com. One product of barrabes.com from its URL or its id: name, brand, price and price before the discount, discount badge, currency, pictures, the estimated delivery line, rating and review count with the reviews the page carries, the selected colour and the other colours, and each size with whether it can be chosen. Optional country (ISO code) sets the shipping country as the site's "Enviar a" picker does; ships_to names the country the page delivers to. A product that does not exist is refused.
+Automatically get Barrabes product on barrabes.com. One product of barrabes.com from its URL or its id: name, brand, price and price before the discount, discount badge, coupon with its code and condition, currency, pictures, the stock line or the estimated delivery line, any free delivery offer, rating and review count with the reviews the page carries, the selected colour and the other colours, and each size with whether it can be chosen. A sold-out product has no price, and availability says so. Optional country (ISO code) sets the shipping country as the site's "Enviar a" picker does; ships_to names the country the page delivers to. A product that does not exist is refused.
 
 - Site: barrabes.com
 - Address: `reduck/barrabes.com/get-product`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/barrabes.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What to do to pay less than price, and what it saves, in the page's words, for the selected size. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -48,13 +49,14 @@ npx @reduck-ai/cli@latest run --script reduck/barrabes.com/get-product
 - `price_text` (string | null, optional)
 - `description` (string | null, optional)
 - `discount_label` (string | null, optional)
+- `shipping_offer` (string | null, optional): The free or reduced delivery offer the page shows under the price, in its words. Null when it shows none.
 - `list_price_text` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get Barrabes product" do?
 
-One product of barrabes.com from its URL or its id: name, brand, price and price before the discount, discount badge, currency, pictures, the estimated delivery line, rating and review count with the reviews the page carries, the selected colour and the other colours, and each size with whether it can be chosen. Optional country (ISO code) sets the shipping country as the site's "Enviar a" picker does; ships_to names the country the page delivers to. A product that does not exist is refused.
+One product of barrabes.com from its URL or its id: name, brand, price and price before the discount, discount badge, coupon with its code and condition, currency, pictures, the stock line or the estimated delivery line, any free delivery offer, rating and review count with the reviews the page carries, the selected colour and the other colours, and each size with whether it can be chosen. A sold-out product has no price, and availability says so. Optional country (ISO code) sets the shipping country as the site's "Enviar a" picker does; ships_to names the country the page delivers to. A product that does not exist is refused.
 
 ### How do I automatically get Barrabes product on barrabes.com?
 
@@ -70,7 +72,7 @@ Optional: id, url, country.
 
 ### What does it return?
 
-It returns id, url, name, size, brand, color, price, sizes, colors, images, rating, reviews, currency, delivery, ships_to, condition, tax_label, categories, list_price, price_text, description, availability, review_count, discount_label, shipping_price, list_price_text.
+It returns id, url, name, size, brand, color, price, sizes, colors, coupon, images, rating, reviews, currency, delivery, ships_to, condition, tax_label, categories, list_price, price_text, description, availability, review_count, discount_label, shipping_offer, shipping_price, list_price_text.
 
 ### Do I need to be logged in to barrabes.com?
 

@@ -4,7 +4,7 @@ Automatically search ASICS Singapore products on asics.com. Search the ASICS Sin
 
 - Site: asics.com
 - Address: `reduck/asics.com/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

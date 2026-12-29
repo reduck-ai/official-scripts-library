@@ -4,7 +4,7 @@ Automatically get Backcountry product on backcountry.com. Read one product page 
 
 - Site: backcountry.com
 - Address: `reduck/backcountry.com/get-product`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/backcountry.com/get-product
 - `url` (string, required): The page the browser ended on.
 - `name` (string, required)
 - `price` (number | null, required): The lowest price the page shows, in US dollars (the first of a range such as $191.20 - $239.00).
+- `coupon` (string | null, required): The member offer the page shows under Add To Cart, in its words, with its terms ("$41.50 Cash Back on this item, with Summit Club+ ($49/year membership — US billing address required)"). Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, to one decimal as the page shows it. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -68,7 +69,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, promo, sizes, specs, colors, images, rating, currency, delivery, in_stock, ships_to, variants, condition, price_max, categories, highlights, list_price, description, availability, review_count, shipping_price, max_discount_percent.
+It returns id, url, name, brand, price, promo, sizes, specs, colors, coupon, images, rating, currency, delivery, in_stock, ships_to, variants, condition, price_max, categories, highlights, list_price, description, availability, review_count, shipping_price, max_discount_percent.
 
 ### Do I need to be logged in to backcountry.com?
 

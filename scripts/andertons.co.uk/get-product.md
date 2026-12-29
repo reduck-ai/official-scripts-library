@@ -4,7 +4,7 @@ Automatically get Andertons product on andertons.co.uk. Read one product page of
 
 - Site: andertons.co.uk
 - Address: `reduck/andertons.co.uk/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/andertons.co.uk/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price, as the promotion line says it, for example Get £45 Cashback Until January 13th 2027! or 4 For 3 On Tone City & Landlord FX Pedals!. Null when the page shows none, as for a free gift or a saving already in price.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -44,7 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/andertons.co.uk/get-product
 - `list_price` (number | null, optional): The struck-through price before the discount. Null when the page shows none.
 - `price_text` (string | null, optional): The price as the page writes it, a range for a product sold at several values.
 - `product_id` (string | null, optional)
-- `promo_text` (string | null, optional)
+- `promo_text` (string | null, optional): The promotion line above the name, whatever its kind.
 - `description` (string | null, optional)
 - `saving_text` (string | null, optional)
 - `stock_store` (string | null, optional)
@@ -53,6 +54,7 @@ npx @reduck-ai/cli@latest run --script reduck/andertons.co.uk/get-product
 - `stock_warehouse` (string | null, optional)
 - `rating_breakdown` (object | null, optional): The number of ratings of each star, for example {"5_star": 5}.
 - `delivery_estimate` (string | null, optional)
+- `promotion_details` (array, optional): The offer boxes of the page, as they read: how to claim a cashback, a free gift, an extended warranty.
 
 ## FAQ
 
@@ -74,7 +76,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, sku, url, name, brand, price, images, rating, bundles, options, reviews, summary, currency, delivery, ships_to, condition, breadcrumb, list_price, price_text, product_id, promo_text, description, saving_text, stock_store, availability, badge_images, review_count, delivery_note, shipping_price, stock_warehouse, rating_breakdown, delivery_estimate.
+It returns id, sku, url, name, brand, price, coupon, images, rating, bundles, options, reviews, summary, currency, delivery, ships_to, condition, breadcrumb, list_price, price_text, product_id, promo_text, description, saving_text, stock_store, availability, badge_images, review_count, delivery_note, shipping_price, stock_warehouse, rating_breakdown, delivery_estimate, promotion_details.
 
 ### Do I need to be logged in to andertons.co.uk?
 

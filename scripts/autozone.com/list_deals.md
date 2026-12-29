@@ -1,10 +1,10 @@
 # List AutoZone deals
 
-Automatically list AutoZone deals on autozone.com. List the products of an AutoZone deals page: clearance by default, or one of the deals the site's deals page links to (for example "Save up to $10 Select Duralast Battery Chargers"), by the id from tabs. Returns the first page of products (up to 24) with price, former price when the site shows one, the deal's label, rating, pickup and delivery lines and the store they are for, plus the total count and every deals page found. Deals change with AutoZone's promotions; a deal page with no product returns an empty list.
+Automatically list AutoZone deals on autozone.com. List the products of an AutoZone deals page: clearance by default, or one of the deals the site's deals page links to (for example "Save up to $10 Select Duralast Battery Chargers"), by the id from tabs. Returns the first page of products (up to 24) with price in US dollars, former price when the site shows one, the deal's label, coupon (the offer to pay less, such as "Buy One, Get One 50% Off", and the site's promo code with its condition), refundable core charge, member reward, rating, pickup and delivery lines and the store they are for, plus the total count and every deals page found. Deals change with AutoZone's promotions; a deal page with no product returns an empty list, and a deal id that is gone is refused with the ids there are now.
 
 - Site: autozone.com
 - Address: `reduck/autozone.com/list_deals`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/autozone.com/list_deals
 
 ### What does "List AutoZone deals" do?
 
-List the products of an AutoZone deals page: clearance by default, or one of the deals the site's deals page links to (for example "Save up to $10 Select Duralast Battery Chargers"), by the id from tabs. Returns the first page of products (up to 24) with price, former price when the site shows one, the deal's label, rating, pickup and delivery lines and the store they are for, plus the total count and every deals page found. Deals change with AutoZone's promotions; a deal page with no product returns an empty list.
+List the products of an AutoZone deals page: clearance by default, or one of the deals the site's deals page links to (for example "Save up to $10 Select Duralast Battery Chargers"), by the id from tabs. Returns the first page of products (up to 24) with price in US dollars, former price when the site shows one, the deal's label, coupon (the offer to pay less, such as "Buy One, Get One 50% Off", and the site's promo code with its condition), refundable core charge, member reward, rating, pickup and delivery lines and the store they are for, plus the total count and every deals page found. Deals change with AutoZone's promotions; a deal page with no product returns an empty list, and a deal id that is gone is refused with the ids there are now.
 
 ### How do I automatically list AutoZone deals on autozone.com?
 

@@ -4,7 +4,7 @@ Automatically get BAUHAUS Spain product on bauhaus.es. Fetch one product of bauh
 
 - Site: bauhaus.es
 - Address: `reduck/bauhaus.es/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/bauhaus.es/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price the page shows, VAT included, for the unit of price_unit.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words: the shop's quantity discount, with the price from each quantity on. price never includes it. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -82,7 +83,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, badges, images, pickup, rating, options, reviews, savings, currency, delivery, ships_to, subtitle, condition, documents, attributes, breadcrumb, highlights, list_price, price_text, price_unit, unit_price, description, availability, energy_class, review_count, return_policy, price_validity, shipping_price, shipping_method, rating_breakdown, scope_of_delivery, availability_store, availability_online.
+It returns id, ean, url, name, brand, price, badges, coupon, images, pickup, rating, options, reviews, savings, currency, delivery, ships_to, subtitle, condition, documents, attributes, breadcrumb, highlights, list_price, price_text, price_unit, unit_price, description, availability, energy_class, review_count, return_policy, price_validity, shipping_price, shipping_method, rating_breakdown, scope_of_delivery, availability_store, availability_online.
 
 ### Do I need to be logged in to bauhaus.es?
 

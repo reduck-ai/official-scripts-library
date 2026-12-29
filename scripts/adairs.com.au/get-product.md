@@ -4,7 +4,7 @@ Automatically get Adairs product on adairs.com.au. Read one product of Adairs (a
 
 - Site: adairs.com.au
 - Address: `reduck/adairs.com.au/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/adairs.com.au/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price to pay for the first size the page lists.
+- `coupon` (string | null, required): The lower price a Linen Lovers member pays for the first size, as the page writes it, with what the page says membership costs ("Linen Lovers $106.87. … $19.95 for a two year membership.") and its Linen Lovers offers. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5.
 - `currency` (string | null, required)
@@ -68,7 +69,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, badge, brand, deals, price, images, rating, details, reviews, currency, delivery, ships_to, variants, condition, categories, list_price, availability, member_price, other_styles, review_count, recommendation, shipping_price, whats_included.
+It returns id, url, name, badge, brand, deals, price, coupon, images, rating, details, reviews, currency, delivery, ships_to, variants, condition, categories, list_price, availability, member_price, other_styles, review_count, recommendation, shipping_price, whats_included.
 
 ### Do I need to be logged in to adairs.com.au?
 

@@ -1,10 +1,10 @@
 # Search Animalis products
 
-Automatically search Animalis products on animalis.com. Search the Animalis pet store (animalis.com, France) for products: 24 per page, each with its name, brand, URL and id for Get Animalis product, picture, price (the lowest of its sizes, with the highest beside it), price before a discount, promotion badges, unit price, size options, rating and review count. Takes the site's sorts and its filters (category, brand, age, species, promotions, price range and the others it lists in refinements). Returns the total count, the filters available for this search, and next_page. An empty items list means the store found nothing.
+Automatically search Animalis products on animalis.com. Search the Animalis pet store (animalis.com, France) for products: 24 per page, each with its name, brand, URL and id for Get Animalis product, picture, price (the lowest of its sizes, with the highest beside it), price before a discount, coupon, promotion badges, unit price, size options, rating and review count. coupon is what the shopper must do to pay less than price, in the store's words: a multi-buy offer ("6+1 offert") and the code of the store's banner, for example for a first order; it is never taken off price, and Get Animalis product gives the offer's condition. Takes the site's sorts and its filters (category, brand, age, species, promotions, price range and the others it lists in refinements). Returns the total count, the filters available for this search, and next_page. An empty items list means the store found nothing.
 
 - Site: animalis.com
 - Address: `reduck/animalis.com/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/animalis.com/search-products
 
 ### What does "Search Animalis products" do?
 
-Search the Animalis pet store (animalis.com, France) for products: 24 per page, each with its name, brand, URL and id for Get Animalis product, picture, price (the lowest of its sizes, with the highest beside it), price before a discount, promotion badges, unit price, size options, rating and review count. Takes the site's sorts and its filters (category, brand, age, species, promotions, price range and the others it lists in refinements). Returns the total count, the filters available for this search, and next_page. An empty items list means the store found nothing.
+Search the Animalis pet store (animalis.com, France) for products: 24 per page, each with its name, brand, URL and id for Get Animalis product, picture, price (the lowest of its sizes, with the highest beside it), price before a discount, coupon, promotion badges, unit price, size options, rating and review count. coupon is what the shopper must do to pay less than price, in the store's words: a multi-buy offer ("6+1 offert") and the code of the store's banner, for example for a first order; it is never taken off price, and Get Animalis product gives the offer's condition. Takes the site's sorts and its filters (category, brand, age, species, promotions, price range and the others it lists in refinements). Returns the total count, the filters available for this search, and next_page. An empty items list means the store found nothing.
 
 ### How do I automatically search Animalis products on animalis.com?
 

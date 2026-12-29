@@ -4,7 +4,7 @@ Automatically search Aritzia products on aritzia.com. Search Aritzia (aritzia.co
 
 - Site: aritzia.com
 - Address: `reduck/aritzia.com/search-products`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

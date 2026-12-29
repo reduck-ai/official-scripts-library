@@ -1,10 +1,10 @@
 # Search Barrabes products
 
-Automatically search Barrabes products on barrabes.com. Search barrabes.com as its search box does: the products in items, each with its id and URL (for get-product), name, brand, price and price before the discount, discount, currency, picture, sizes in stock and category, plus the total count. Optional sort (relevance, price up or down), page and limit (up to 100 a page). An empty list means the site has no match. The search box gives no delivery, rating or stock line: those fields are null; get-product gives them.
+Automatically search Barrabes products on barrabes.com. Search barrabes.com as its search box does: the products in items, each with its id and URL (for get-product), name, brand, price and price before the discount, discount, currency, picture, sizes in stock and category, plus the total count. Optional sort (relevance, price up or down), page and limit (up to 100 a page). An empty list means the site has no match. The search box gives no coupon, delivery, rating or stock line: those fields are null; get-product gives them.
 
 - Site: barrabes.com
 - Address: `reduck/barrabes.com/search-products`
-- Updated: 2026-12-25 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/barrabes.com/search-products
 
 ### What does "Search Barrabes products" do?
 
-Search barrabes.com as its search box does: the products in items, each with its id and URL (for get-product), name, brand, price and price before the discount, discount, currency, picture, sizes in stock and category, plus the total count. Optional sort (relevance, price up or down), page and limit (up to 100 a page). An empty list means the site has no match. The search box gives no delivery, rating or stock line: those fields are null; get-product gives them.
+Search barrabes.com as its search box does: the products in items, each with its id and URL (for get-product), name, brand, price and price before the discount, discount, currency, picture, sizes in stock and category, plus the total count. Optional sort (relevance, price up or down), page and limit (up to 100 a page). An empty list means the site has no match. The search box gives no coupon, delivery, rating or stock line: those fields are null; get-product gives them.
 
 ### How do I automatically search Barrabes products on barrabes.com?
 

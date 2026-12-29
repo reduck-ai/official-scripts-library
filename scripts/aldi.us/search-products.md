@@ -4,7 +4,7 @@ Automatically search ALDI US products on aldi.us. Search the ALDI US online stor
 
 - Site: aldi.us
 - Address: `reduck/aldi.us/search-products`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -1,10 +1,10 @@
 # List Back Market US deals
 
-Automatically list Back Market US deals on backmarket.com. Lists the deals of Back Market US (backmarket.com/en-us), from its Great deals page: refurbished products with a price drop or a great price, by category and brand tab (iPhone, Samsung, MacBook, iPad, Apple Watch, consoles, accessories...). Each deal has its title, variant, condition grade, refurbished price, the last lowest price and percent of a price drop, the price new, the deal types, rating, review count, stock, image and URL. Without tab, returns the deals of every tab the page shows when it opens; pass an id from tabs to read one tab only. The tabs and their products change with the site's campaigns; a tab with no deal returns deals empty.
+Automatically list Back Market US deals on backmarket.com. Lists the deals of Back Market US (backmarket.com/en-us), from its Great deals page: refurbished products with a price drop, a discount taken off at checkout or a great price, by category and brand tab (iPhone, Samsung, MacBook, iPad, Apple Watch, consoles, accessories...). Each deal has its title, variant, condition grade, refurbished price, the coupon with its code and the price after it, the last lowest price and percent of a price drop, the price new, the deal types, rating, review count, stock, image and URL. Without tab, returns the deals of every tab the page shows when it opens; pass an id from tabs to read one tab only. The tabs and their products change with the site's campaigns; a tab with no deal returns deals empty.
 
 - Site: backmarket.com
 - Address: `reduck/backmarket.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/backmarket.com/list_deals
 
 ### What does "List Back Market US deals" do?
 
-Lists the deals of Back Market US (backmarket.com/en-us), from its Great deals page: refurbished products with a price drop or a great price, by category and brand tab (iPhone, Samsung, MacBook, iPad, Apple Watch, consoles, accessories...). Each deal has its title, variant, condition grade, refurbished price, the last lowest price and percent of a price drop, the price new, the deal types, rating, review count, stock, image and URL. Without tab, returns the deals of every tab the page shows when it opens; pass an id from tabs to read one tab only. The tabs and their products change with the site's campaigns; a tab with no deal returns deals empty.
+Lists the deals of Back Market US (backmarket.com/en-us), from its Great deals page: refurbished products with a price drop, a discount taken off at checkout or a great price, by category and brand tab (iPhone, Samsung, MacBook, iPad, Apple Watch, consoles, accessories...). Each deal has its title, variant, condition grade, refurbished price, the coupon with its code and the price after it, the last lowest price and percent of a price drop, the price new, the deal types, rating, review count, stock, image and URL. Without tab, returns the deals of every tab the page shows when it opens; pass an id from tabs to read one tab only. The tabs and their products change with the site's campaigns; a tab with no deal returns deals empty.
 
 ### How do I automatically list Back Market US deals on backmarket.com?
 

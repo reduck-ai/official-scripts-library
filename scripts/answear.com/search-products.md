@@ -1,10 +1,10 @@
 # Search Answear.com products
 
-Automatically search Answear.com products on answear.com. Search the products of Answear.com (Poland, prices in PLN) in one section of the shop (women, men, kids, home), 80 a page: each product's id, URL, name, brand, price, regular price and lowest price of the last 30 days when it is reduced, discount, badges, colour, sizes with their stock, and pictures. Optional: sort, page, only reduced or only regular-priced products, and colours by the names the colours filter returns. Returns the total count of results and the colours the search can be filtered by. An empty list means the shop found nothing.
+Automatically search Answear.com products on answear.com. Search the products of Answear.com (Poland, prices in PLN) in one section of the shop (women, men, kids, home), up to 80 a page: each product's id, URL, name, brand, price, regular price and lowest price of the last 30 days when it is reduced, the extra discount given in the basket (coupon), badges, colour, sizes with their stock, and pictures. Optional: sort, page, only reduced or only regular-priced products, and colours by the names the colours filter returns. Returns the total count of results and the colours the search can be filtered by. An empty list means the shop found nothing.
 
 - Site: answear.com
 - Address: `reduck/answear.com/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/answear.com/search-products
 
 ### What does "Search Answear.com products" do?
 
-Search the products of Answear.com (Poland, prices in PLN) in one section of the shop (women, men, kids, home), 80 a page: each product's id, URL, name, brand, price, regular price and lowest price of the last 30 days when it is reduced, discount, badges, colour, sizes with their stock, and pictures. Optional: sort, page, only reduced or only regular-priced products, and colours by the names the colours filter returns. Returns the total count of results and the colours the search can be filtered by. An empty list means the shop found nothing.
+Search the products of Answear.com (Poland, prices in PLN) in one section of the shop (women, men, kids, home), up to 80 a page: each product's id, URL, name, brand, price, regular price and lowest price of the last 30 days when it is reduced, the extra discount given in the basket (coupon), badges, colour, sizes with their stock, and pictures. Optional: sort, page, only reduced or only regular-priced products, and colours by the names the colours filter returns. Returns the total count of results and the colours the search can be filtered by. An empty list means the shop found nothing.
 
 ### How do I automatically search Answear.com products on answear.com?
 

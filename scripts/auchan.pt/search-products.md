@@ -4,7 +4,7 @@ Automatically search Auchan Portugal products on auchan.pt. Search the products 
 
 - Site: auchan.pt
 - Address: `reduck/auchan.pt/search-products`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

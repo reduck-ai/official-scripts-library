@@ -4,7 +4,7 @@ Automatically get an Auchan Portugal product on auchan.pt. Read one product of A
 
 - Site: auchan.pt
 - Address: `reduck/auchan.pt/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,7 +27,8 @@ npx @reduck-ai/cli@latest run --script reduck/auchan.pt/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `brand` (string | null, required)
-- `price` (number | null, required): The price to pay, in currency. For a product sold by weight, the price of a kilo (price_text says so). Null when the page shows none.
+- `price` (number | null, required): The price to pay without the coupon, in currency. For a product sold by weight, the price of a kilo (price_text says so). Null when the page shows none.
+- `coupon` (string | null, required): What the shopper must do to pay less than price and what it saves, in the page's words, with its condition, for example "-15% APÓS ADICIONAR AO CARRINHO. Campanha exclusiva para membros Clube Auchan. Desconto aplicado após adicionar o produto ao carrinho." Several are separated by " | ". Gifts and credit offers are only in promotions. Null when the page shows none.
 - `images` (array, required)
 - `labels` (array, required): The picture labels of the page, such as an energy class.
 - `pickup` (string | null, required): The store pickup line, as shown.
@@ -73,7 +74,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, labels, pickup, rating, deposit, reviews, currency, delivery, ships_to, available, condition, attributes, breadcrumb, list_price, price_text, promotions, unit_price, description, availability, review_count, discount_label, shipping_price, list_price_text, promotion_period.
+It returns id, ean, url, name, brand, price, coupon, images, labels, pickup, rating, deposit, reviews, currency, delivery, ships_to, available, condition, attributes, breadcrumb, list_price, price_text, promotions, unit_price, description, availability, review_count, discount_label, shipping_price, list_price_text, promotion_period.
 
 ### Do I need to be logged in to auchan.pt?
 

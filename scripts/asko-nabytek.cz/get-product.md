@@ -1,10 +1,10 @@
 # Get ASKO - NÁBYTEK product
 
-Automatically get ASKO - NÁBYTEK product on asko-nabytek.cz. Read one product of the Czech furniture shop ASKO - NÁBYTEK (asko-nabytek.cz) from its URL or its id (for example 4627885.5): name, brand when the page shows its logo, price in Czech crowns, the crossed-out price with its label, pictures, stock line, the stores where it can be collected at once, badges, category, description, features, dimensions and other specifications, documents, and its options (colour, size, variant) with the link of each. When it is cheaper with a promo code, price is what anyone pays without it, and price_with_code and promo_code give the offer. zipCode, a Czech postcode, gives the delivery line for that place (when the shop dispatches it), and ships_to names it; without it the page shows no delivery line. A postcode the shop does not know is refused. The page shows no delivery price, rating or review, so these are null. A product the shop does not have, or a link that opens another product, fails with an error that says so.
+Automatically get ASKO - NÁBYTEK product on asko-nabytek.cz. Read one product of the Czech furniture shop ASKO - NÁBYTEK (asko-nabytek.cz) from its URL or its id (for example 4627885.5): name, brand when the page shows its logo, price in Czech crowns, the crossed-out price with its label, pictures, stock line, the stores where it can be collected at once, badges, category, description, features, dimensions and other specifications, documents, and its options (colour, size, variant) with the link of each. When it is cheaper with a promo code, price is what anyone pays without it, coupon gives the offer in the page's words with its dates, and price_with_code and promo_code give its price and its code. coupon also gives an offer of two for the price of one (1+1), whose code the shop writes only in the first picture. zipCode, a Czech postcode, gives the delivery line for that place (when the shop dispatches it), and ships_to names it; without it the page shows no delivery line. A postcode the shop does not know is refused. The page shows no delivery price, rating or review, so these are null. A product the shop does not have, or a link that opens another product, fails with an error that says so.
 
 - Site: asko-nabytek.cz
 - Address: `reduck/asko-nabytek.cz/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/asko-nabytek.cz/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price without a promo code.
+- `coupon` (string | null, required): The promo code to type to pay less than price, with the price it gives, what it saves and, when the page says so, its dates, in the page's words. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Null: the shop shows no ratings.
 - `currency` (string | null, required)
@@ -58,7 +59,7 @@ npx @reduck-ai/cli@latest run --script reduck/asko-nabytek.cz/get-product
 
 ### What does "Get ASKO - NÁBYTEK product" do?
 
-Read one product of the Czech furniture shop ASKO - NÁBYTEK (asko-nabytek.cz) from its URL or its id (for example 4627885.5): name, brand when the page shows its logo, price in Czech crowns, the crossed-out price with its label, pictures, stock line, the stores where it can be collected at once, badges, category, description, features, dimensions and other specifications, documents, and its options (colour, size, variant) with the link of each. When it is cheaper with a promo code, price is what anyone pays without it, and price_with_code and promo_code give the offer. zipCode, a Czech postcode, gives the delivery line for that place (when the shop dispatches it), and ships_to names it; without it the page shows no delivery line. A postcode the shop does not know is refused. The page shows no delivery price, rating or review, so these are null. A product the shop does not have, or a link that opens another product, fails with an error that says so.
+Read one product of the Czech furniture shop ASKO - NÁBYTEK (asko-nabytek.cz) from its URL or its id (for example 4627885.5): name, brand when the page shows its logo, price in Czech crowns, the crossed-out price with its label, pictures, stock line, the stores where it can be collected at once, badges, category, description, features, dimensions and other specifications, documents, and its options (colour, size, variant) with the link of each. When it is cheaper with a promo code, price is what anyone pays without it, coupon gives the offer in the page's words with its dates, and price_with_code and promo_code give its price and its code. coupon also gives an offer of two for the price of one (1+1), whose code the shop writes only in the first picture. zipCode, a Czech postcode, gives the delivery line for that place (when the shop dispatches it), and ships_to names it; without it the page shows no delivery line. A postcode the shop does not know is refused. The page shows no delivery price, rating or review, so these are null. A product the shop does not have, or a link that opens another product, fails with an error that says so.
 
 ### How do I automatically get ASKO - NÁBYTEK product on asko-nabytek.cz?
 
@@ -74,7 +75,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, badges, images, rating, options, summary, currency, delivery, ships_to, condition, documents, attributes, breadcrumb, list_price, promo_code, description, stock_lines, availability, review_count, pickup_stores, discount_label, shipping_price, feature_bullets, price_with_code, delivery_message, list_price_label.
+It returns id, url, name, brand, price, badges, coupon, images, rating, options, summary, currency, delivery, ships_to, condition, documents, attributes, breadcrumb, list_price, promo_code, description, stock_lines, availability, review_count, pickup_stores, discount_label, shipping_price, feature_bullets, price_with_code, delivery_message, list_price_label.
 
 ### Do I need to be logged in to asko-nabytek.cz?
 

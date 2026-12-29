@@ -4,7 +4,7 @@ Automatically search Amazon.it products on amazon.it. Search Amazon.it with Amaz
 
 - Site: amazon.it
 - Address: `reduck/amazon.it/search-products`
-- Updated: 2026-12-27 (v9)
+- Updated: 2026-12-28 (v10)
 - Author: Reduck AI (reduck)
 
 ## About

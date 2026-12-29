@@ -1,10 +1,10 @@
 # Get Animalis product
 
-Automatically get Animalis product on animalis.com. Read one product of the Animalis pet store (animalis.com, France) from its URL or its id (a product id such as PM97227_M, or a size's id such as 5254): name, brand, price of the selected size, price before a discount and the discount badge, promotions, unit price, pictures, rating and review count, each size with its price and stock, and the store pickup and home delivery options as the page writes them. A size's URL or id reads that size. Throws when the product does not exist.
+Automatically get Animalis product on animalis.com. Read one product of the Animalis pet store (animalis.com, France) from its URL or its id (a product id such as PM97227_M, or a size's id such as 5254): name, brand, price of the selected size, price before a discount and the discount badge, coupon, promotions, unit price, pictures, rating and review count, each size with its price and stock, and the store pickup and home delivery options as the page writes them. coupon is what the shopper must do to pay less than price, in the store's words: a multi-buy offer with its condition, and the code of the store's banner, for example for a first order; it is never taken off price. A size's URL or id reads that size. Throws when the product does not exist.
 
 - Site: animalis.com
 - Address: `reduck/animalis.com/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/animalis.com/get-product
 - `currency` (string | null, required)
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
+- `coupon` (string | null, optional): What the shopper must do to pay less than price, in the site's words: the product's multi-buy offer with its condition, the code of the store's banner. Not taken off price. Null when there is none.
 - `rating` (number | null, optional)
 - `delivery` (string | null, optional)
 - `ships_to` (string | null, optional)
@@ -50,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/animalis.com/get-product
 
 ### What does "Get Animalis product" do?
 
-Read one product of the Animalis pet store (animalis.com, France) from its URL or its id (a product id such as PM97227_M, or a size's id such as 5254): name, brand, price of the selected size, price before a discount and the discount badge, promotions, unit price, pictures, rating and review count, each size with its price and stock, and the store pickup and home delivery options as the page writes them. A size's URL or id reads that size. Throws when the product does not exist.
+Read one product of the Animalis pet store (animalis.com, France) from its URL or its id (a product id such as PM97227_M, or a size's id such as 5254): name, brand, price of the selected size, price before a discount and the discount badge, coupon, promotions, unit price, pictures, rating and review count, each size with its price and stock, and the store pickup and home delivery options as the page writes them. coupon is what the shopper must do to pay less than price, in the store's words: a multi-buy offer with its condition, and the code of the store's banner, for example for a first order; it is never taken off price. A size's URL or id reads that size. Throws when the product does not exist.
 
 ### How do I automatically get Animalis product on animalis.com?
 
@@ -66,7 +67,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, images, rating, currency, delivery, ships_to, variants, condition, fulfilment, list_price, promotions, unit_price, variant_id, breadcrumbs, availability, review_count, discount_label, shipping_price.
+It returns id, url, gtin, name, brand, price, coupon, images, rating, currency, delivery, ships_to, variants, condition, fulfilment, list_price, promotions, unit_price, variant_id, breadcrumbs, availability, review_count, discount_label, shipping_price.
 
 ### Do I need to be logged in to animalis.com?
 

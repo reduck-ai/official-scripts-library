@@ -4,7 +4,7 @@ Automatically search Baldai1.lt products on baldai1.lt. Search Baldai1.lt, a Lit
 
 - Site: baldai1.lt
 - Address: `reduck/baldai1.lt/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

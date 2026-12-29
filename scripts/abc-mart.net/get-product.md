@@ -1,10 +1,10 @@
 # Get ABC-MART product
 
-Automatically get ABC-MART product on abc-mart.net. Read one product page of ABC-MART (abc-mart.net), the Japanese shoe shop, from its URL or its id, as Search ABC-MART products returns them. Returns its name, brand, price in yen with tax, the price before the discount, discount label and badges, points, gallery pictures, stock line, delivery line and shipping price, every size with its stock and dispatch date, the other colours with their id, specifications, description, size advice, gender, category path, rating, rating breakdown, review count and the newest reviews the page shows (up to 5). availability is the line of the size the id stands for when it can be ordered, else of the first size that can, else of the first size. ABC-MART shows reviews only on some brands, such as VANS, HAWKINS, Danner and ABC SELECT: rating is null elsewhere. Shipping is free on most products; an add-on product (あわせ買い対象商品) can only be bought with another one, so its shipping_price is null and purchase_note says so. The page names no delivery place, so ships_to is null. A product that no longer exists fails with cause "not_found". Links of its GRAND STAGE store are not taken. Texts are in Japanese.
+Automatically get ABC-MART product on abc-mart.net. Read one product page of ABC-MART (abc-mart.net), the Japanese shoe shop, from its URL or its id, as Search ABC-MART products returns them. Returns its name, brand, price in yen with tax, the price before the discount, discount label and badges, coupon when the page says a coupon takes the product, labels such as waterproof or excluded from coupons, points, gallery pictures, stock line, delivery line and shipping price, every size with its stock and dispatch date, the other colours with their id, specifications, description, size advice, gender, category path, rating, rating breakdown, review count and the newest reviews the page shows (up to 5). Coupons on a whole order, which the shop announces on its campaign pages only, are not on the product page and not returned. availability is the line of the size the id stands for when it can be ordered, else of the first size that can, else of the first size. ABC-MART shows reviews only on some brands, such as VANS, HAWKINS, Danner and ABC SELECT: rating is null elsewhere. Shipping is free on most products; an add-on product (あわせ買い対象商品) can only be bought with another one, so its shipping_price is null and purchase_note says so. The page names no delivery place, so ships_to is null. A product that no longer exists fails with cause "not_found". Links of its GRAND STAGE store are not taken. Texts are in Japanese.
 
 - Site: abc-mart.net
 - Address: `reduck/abc-mart.net/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/abc-mart.net/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): In yen, tax included.
+- `coupon` (string | null, required): The page's label for a coupon that takes this product, in the site's words, e.g. ￥500クーポン対象. price never includes it. Null when the page shows none; the label クーポン対象外 (no coupon takes this product) is in labels.
 - `images` (array, required)
 - `rating` (number | null, required): Out of 5.
 - `currency` (string | null, required)
@@ -41,6 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/abc-mart.net/get-product
 - `badges` (array, optional)
 - `colors` (array, optional)
 - `gender` (string | null, optional)
+- `labels` (array, optional): The labels above the specifications, drawn as pictures, e.g. クーポン対象外, 防水, ABC-MART限定. A label is null when its picture is a new one whose words are not known.
 - `points` (string | null, optional)
 - `reviews` (array | null, optional): The newest reviews the page shows. Null when they did not load: reviews_error says why.
 - `services` (array, optional): The labels under the price, e.g. free shipping, store pickup.
@@ -59,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/abc-mart.net/get-product
 
 ### What does "Get ABC-MART product" do?
 
-Read one product page of ABC-MART (abc-mart.net), the Japanese shoe shop, from its URL or its id, as Search ABC-MART products returns them. Returns its name, brand, price in yen with tax, the price before the discount, discount label and badges, points, gallery pictures, stock line, delivery line and shipping price, every size with its stock and dispatch date, the other colours with their id, specifications, description, size advice, gender, category path, rating, rating breakdown, review count and the newest reviews the page shows (up to 5). availability is the line of the size the id stands for when it can be ordered, else of the first size that can, else of the first size. ABC-MART shows reviews only on some brands, such as VANS, HAWKINS, Danner and ABC SELECT: rating is null elsewhere. Shipping is free on most products; an add-on product (あわせ買い対象商品) can only be bought with another one, so its shipping_price is null and purchase_note says so. The page names no delivery place, so ships_to is null. A product that no longer exists fails with cause "not_found". Links of its GRAND STAGE store are not taken. Texts are in Japanese.
+Read one product page of ABC-MART (abc-mart.net), the Japanese shoe shop, from its URL or its id, as Search ABC-MART products returns them. Returns its name, brand, price in yen with tax, the price before the discount, discount label and badges, coupon when the page says a coupon takes the product, labels such as waterproof or excluded from coupons, points, gallery pictures, stock line, delivery line and shipping price, every size with its stock and dispatch date, the other colours with their id, specifications, description, size advice, gender, category path, rating, rating breakdown, review count and the newest reviews the page shows (up to 5). Coupons on a whole order, which the shop announces on its campaign pages only, are not on the product page and not returned. availability is the line of the size the id stands for when it can be ordered, else of the first size that can, else of the first size. ABC-MART shows reviews only on some brands, such as VANS, HAWKINS, Danner and ABC SELECT: rating is null elsewhere. Shipping is free on most products; an add-on product (あわせ買い対象商品) can only be bought with another one, so its shipping_price is null and purchase_note says so. The page names no delivery place, so ships_to is null. A product that no longer exists fails with cause "not_found". Links of its GRAND STAGE store are not taken. Texts are in Japanese.
 
 ### How do I automatically get ABC-MART product on abc-mart.net?
 
@@ -75,7 +77,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, badges, colors, gender, images, points, rating, reviews, currency, delivery, services, ships_to, condition, full_name, categories, list_price, description, size_advice, availability, review_count, purchase_note, reviews_error, discount_label, shipping_price, specifications, rating_breakdown.
+It returns id, url, name, brand, color, price, sizes, badges, colors, coupon, gender, images, labels, points, rating, reviews, currency, delivery, services, ships_to, condition, full_name, categories, list_price, description, size_advice, availability, review_count, purchase_note, reviews_error, discount_label, shipping_price, specifications, rating_breakdown.
 
 ### Do I need to be logged in to abc-mart.net?
 

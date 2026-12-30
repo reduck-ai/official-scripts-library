@@ -1,10 +1,10 @@
 # Get Blivakker product
 
-Automatically get Blivakker product on blivakker.no. Get one product of blivakker.no, Norway's beauty shop, from its link or its id: brand, name, price in NOK as shown first (a member price keeps its label and condition, such as "Medlemspris:" and "Gjelder ved kjøp av 2"), the regular price, price before the discount, badges, online stock line ("Finnes online", "Utsolgt"), gallery pictures, average rating and review count, the reviews the page shows, its shade or size options, EAN, category path and description. A link or id that matches no product is refused.
+Automatically get Blivakker product on blivakker.no. Get one product of blivakker.no, Norway's beauty shop, from its link or its id: brand, name, price in NOK for one item, price before the discount, coupon (the member offer in the page's words, such as "Kjøp 2, få 25%", with its price and condition), member price, badges, online stock line ("Finnes online", "Utsolgt"), gallery pictures, average rating and review count, the reviews the page shows, its shade or size options, EAN, category path and description. A link or id that matches no product is refused.
 
 - Site: blivakker.no
 - Address: `reduck/blivakker.no/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,30 +25,32 @@ npx @reduck-ai/cli@latest run --script reduck/blivakker.no/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
-- `images` (array, required)
-- `rating` (number | null, required)
-- `currency` (string | null, required)
-- `delivery` (string | null, required)
-- `ships_to` (string | null, required)
-- `condition` (string | null, required)
-- `availability` (string | null, required)
-- `review_count` (integer | null, required)
-- `shipping_price` (number | null, required)
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
+- `price` (number | null, optional): What one item costs without the coupon.
 - `badges` (array, optional)
+- `coupon` (string | null, optional): What to do to pay less than price, in the page's words: the member offer with its price and condition.
+- `images` (array, optional)
 - `pickup` (string | null, optional)
+- `rating` (number | null, optional)
 - `options` (array, optional)
 - `reviews` (array, optional)
+- `currency` (string | null, optional)
+- `delivery` (string | null, optional)
 - `in_stock` (boolean | null, optional)
+- `ships_to` (string | null, optional)
+- `condition` (string | null, optional)
 - `categories` (array, optional)
 - `list_price` (number | null, optional)
 - `price_text` (string | null, optional)
 - `description` (string | null, optional)
 - `price_label` (string | null, optional)
+- `availability` (string | null, optional)
+- `member_price` (number | null, optional): The price each with the offer of coupon.
+- `review_count` (integer | null, optional)
 - `options_label` (string | null, optional)
 - `regular_price` (number | null, optional)
+- `shipping_price` (number | null, optional)
 - `list_price_text` (string | null, optional)
 - `price_condition` (string | null, optional)
 
@@ -56,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/blivakker.no/get-product
 
 ### What does "Get Blivakker product" do?
 
-Get one product of blivakker.no, Norway's beauty shop, from its link or its id: brand, name, price in NOK as shown first (a member price keeps its label and condition, such as "Medlemspris:" and "Gjelder ved kjøp av 2"), the regular price, price before the discount, badges, online stock line ("Finnes online", "Utsolgt"), gallery pictures, average rating and review count, the reviews the page shows, its shade or size options, EAN, category path and description. A link or id that matches no product is refused.
+Get one product of blivakker.no, Norway's beauty shop, from its link or its id: brand, name, price in NOK for one item, price before the discount, coupon (the member offer in the page's words, such as "Kjøp 2, få 25%", with its price and condition), member price, badges, online stock line ("Finnes online", "Utsolgt"), gallery pictures, average rating and review count, the reviews the page shows, its shade or size options, EAN, category path and description. A link or id that matches no product is refused.
 
 ### How do I automatically get Blivakker product on blivakker.no?
 
@@ -72,7 +74,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, badges, images, pickup, rating, options, reviews, currency, delivery, in_stock, ships_to, condition, categories, list_price, price_text, description, price_label, availability, review_count, options_label, regular_price, shipping_price, list_price_text, price_condition.
+It returns id, url, gtin, name, brand, price, badges, coupon, images, pickup, rating, options, reviews, currency, delivery, in_stock, ships_to, condition, categories, list_price, price_text, description, price_label, availability, member_price, review_count, options_label, regular_price, shipping_price, list_price_text, price_condition.
 
 ### Do I need to be logged in to blivakker.no?
 

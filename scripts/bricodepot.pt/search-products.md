@@ -4,7 +4,7 @@ Automatically search Brico Depôt Portugal products on bricodepot.pt. Search the
 
 - Site: bricodepot.pt
 - Address: `reduck/bricodepot.pt/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

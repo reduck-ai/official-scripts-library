@@ -1,10 +1,10 @@
 # Search Biltema Norway products
 
-Automatically search Biltema Norway products on biltema.no. Search Biltema's Norwegian shop (biltema.no) by text or article number, with the shop's own sort orders and filters: categories, new products, reduced prices and tested products. Returns one page of up to 20 products in items, each with its URL, name, article numbers, price in Norwegian kroner, previous price when it is reduced, multi-buy prices and picture. total is the number of matches, has_next_page says when to stop, and categories lists the categories of the matches with the id that the categories input takes. Give a store by its name to get the stock line and the shelf in that store: without one, Biltema shows no stock on its search results and availability is null. Biltema has no home delivery and no product ratings, so those fields are null. items is empty when nothing matches.
+Automatically search Biltema Norway products on biltema.no. Search Biltema's Norwegian shop (biltema.no) by text or article number, with the shop's own sort orders and filters: categories, new products, reduced prices and tested products. Returns one page of up to 20 products in items, each with its URL, name, article numbers, price in Norwegian kroner, previous price when it is reduced, coupon, multi-buy prices and picture. coupon is what to buy to pay less, in the shop's words: several of the product, or a mix of products of the same offer. total is the number of matches, has_next_page says when to stop, and categories lists the categories of the matches with the id that the categories input takes. Give a store by its name to get the stock line and the shelf in that store: without one, Biltema shows no stock on its search results and availability is null. Biltema has no home delivery and no product ratings, so those fields are null. items is empty when nothing matches.
 
 - Site: biltema.no
 - Address: `reduck/biltema.no/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -42,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/biltema.no/search-products
 
 ### What does "Search Biltema Norway products" do?
 
-Search Biltema's Norwegian shop (biltema.no) by text or article number, with the shop's own sort orders and filters: categories, new products, reduced prices and tested products. Returns one page of up to 20 products in items, each with its URL, name, article numbers, price in Norwegian kroner, previous price when it is reduced, multi-buy prices and picture. total is the number of matches, has_next_page says when to stop, and categories lists the categories of the matches with the id that the categories input takes. Give a store by its name to get the stock line and the shelf in that store: without one, Biltema shows no stock on its search results and availability is null. Biltema has no home delivery and no product ratings, so those fields are null. items is empty when nothing matches.
+Search Biltema's Norwegian shop (biltema.no) by text or article number, with the shop's own sort orders and filters: categories, new products, reduced prices and tested products. Returns one page of up to 20 products in items, each with its URL, name, article numbers, price in Norwegian kroner, previous price when it is reduced, coupon, multi-buy prices and picture. coupon is what to buy to pay less, in the shop's words: several of the product, or a mix of products of the same offer. total is the number of matches, has_next_page says when to stop, and categories lists the categories of the matches with the id that the categories input takes. Give a store by its name to get the stock line and the shelf in that store: without one, Biltema shows no stock on its search results and availability is null. Biltema has no home delivery and no product ratings, so those fields are null. items is empty when nothing matches.
 
 ### How do I automatically search Biltema Norway products on biltema.no?
 

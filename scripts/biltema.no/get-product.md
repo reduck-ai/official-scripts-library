@@ -1,10 +1,10 @@
 # Get Biltema Norway product
 
-Automatically get Biltema Norway product on biltema.no. Read one product of Biltema's Norwegian shop (biltema.no), from its page URL or its article number (such as 15-886). Returns its name, price in Norwegian kroner with and without VAT, previous price and last day of a price reduction, multi-buy prices, price per unit, pictures, stock line, category path, description, specifications, manuals and manufacturer. A product sold in several sizes or models lists each one in variants, with its own article number, price and stock line; price is then the lowest one. Give a store by its name to get the stock, the shelf and the restock date in that store: without one, the stock line counts the stores that have the product. Biltema has no home delivery and no product ratings, so those fields are null. An article number or URL that does not exist fails with a clear message.
+Automatically get Biltema Norway product on biltema.no. Read one product of Biltema's Norwegian shop (biltema.no), from its page URL or its article number (such as 15-886). Returns its name, price in Norwegian kroner with and without VAT, previous price and last day of a price reduction, coupon, multi-buy prices, price per unit, pictures, stock line, category path, description, specifications, manuals and manufacturer. coupon is what to buy to pay less and what it saves, in the shop's words: several of the product, or a mix of products of the same offer. A product sold in several sizes or models lists each one in variants, with its own article number, price, coupon and stock line; price is then the lowest one. Give a store by its name to get the stock, the shelf and the restock date in that store: without one, the stock line counts the stores that have the product. Biltema has no home delivery and no product ratings, so those fields are null. An article number or URL that does not exist fails with a clear message.
 
 - Site: biltema.no
 - Address: `reduck/biltema.no/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,9 +26,10 @@ npx @reduck-ai/cli@latest run --script reduck/biltema.no/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `unit` (string | null, required): The unit of unit_price, such as L.
-- `price` (number | null, required): Price with VAT. The lowest of its variants when price_is_from is true.
+- `price` (number | null, required): Price of one, with VAT, without the coupon. The lowest of its variants when price_is_from is true.
 - `shelf` (string | null, required): The shelf in the store (Hylleplass). Null when no store was given, or with several variants.
 - `store` (string | null, required): The store the stock is shown for. Null when none was given.
+- `coupon` (string | null, required): What to buy to pay less than price for each, in the shop's words, with what it saves: "Kjøp 3 for 99,90 · Du sparer 10,80" is 3 for 99.90 kr., 10.80 kr. saved. "Blande" in place of "Kjøp" means any products of that offer. With several variants, the offer on those at price: "Mix & Match: 5 for 99,90". Null when the page shows no offer.
 - `images` (array, required)
 - `is_new` (boolean, required)
 - `rating` (number | null, required): Null: the shop shows no rating.
@@ -68,7 +69,7 @@ npx @reduck-ai/cli@latest run --script reduck/biltema.no/get-product
 
 ### What does "Get Biltema Norway product" do?
 
-Read one product of Biltema's Norwegian shop (biltema.no), from its page URL or its article number (such as 15-886). Returns its name, price in Norwegian kroner with and without VAT, previous price and last day of a price reduction, multi-buy prices, price per unit, pictures, stock line, category path, description, specifications, manuals and manufacturer. A product sold in several sizes or models lists each one in variants, with its own article number, price and stock line; price is then the lowest one. Give a store by its name to get the stock, the shelf and the restock date in that store: without one, the stock line counts the stores that have the product. Biltema has no home delivery and no product ratings, so those fields are null. An article number or URL that does not exist fails with a clear message.
+Read one product of Biltema's Norwegian shop (biltema.no), from its page URL or its article number (such as 15-886). Returns its name, price in Norwegian kroner with and without VAT, previous price and last day of a price reduction, coupon, multi-buy prices, price per unit, pictures, stock line, category path, description, specifications, manuals and manufacturer. coupon is what to buy to pay less and what it saves, in the shop's words: several of the product, or a mix of products of the same offer. A product sold in several sizes or models lists each one in variants, with its own article number, price, coupon and stock line; price is then the lowest one. Give a store by its name to get the stock, the shelf and the restock date in that store: without one, the stock line counts the stores that have the product. Biltema has no home delivery and no product ratings, so those fields are null. An article number or URL that does not exist fails with a clear message.
 
 ### How do I automatically get Biltema Norway product on biltema.no?
 
@@ -84,7 +85,7 @@ Optional: url, store, article_number.
 
 ### What does it return?
 
-It returns url, name, unit, price, shelf, store, images, is_new, rating, category, currency, delivery, ships_to, variants, condition, documents, is_tested, multi_buy, list_price, product_id, unit_price, description, replaced_by, availability, deal_ends_on, is_clearance, manufacturer, plus_deposit, price_ex_vat, restock_date, review_count, is_phased_out, price_is_from, article_number, shipping_price, specifications, stores_in_stock, delivery_options, is_mix_and_match, is_price_reduced.
+It returns url, name, unit, price, shelf, store, coupon, images, is_new, rating, category, currency, delivery, ships_to, variants, condition, documents, is_tested, multi_buy, list_price, product_id, unit_price, description, replaced_by, availability, deal_ends_on, is_clearance, manufacturer, plus_deposit, price_ex_vat, restock_date, review_count, is_phased_out, price_is_from, article_number, shipping_price, specifications, stores_in_stock, delivery_options, is_mix_and_match, is_price_reduced.
 
 ### Do I need to be logged in to biltema.no?
 

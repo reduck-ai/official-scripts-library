@@ -4,7 +4,7 @@ Automatically get Bob Shop product on bobshop.co.za. Fetch one product page of B
 
 - Site: bobshop.co.za
 - Address: `reduck/bobshop.co.za/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/bobshop.co.za/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The first price the page shows. For an auction, the current or starting bid.
+- `coupon` (string | null, required): Null: a product page shows no coupon. The site takes promo codes at checkout only.
 - `images` (array, required)
 - `rating` (number | null, required): The average of the customer ratings of this product, out of 5, as the page shows it. Null when nobody rated it.
 - `status` (string | null, required): OPEN, LOADED (not open yet) or CLOSED.
@@ -72,7 +73,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, price, images, rating, seller, status, ends_at, options, returns, currency, delivery, ships_to, variants, condition, attributes, bids_label, breadcrumb, list_price, description, sale_format, availability, review_count, buy_now_price, discount_label, shipping_price, delivery_details, selected_variant, shipping_options.
+It returns id, url, name, price, coupon, images, rating, seller, status, ends_at, options, returns, currency, delivery, ships_to, variants, condition, attributes, bids_label, breadcrumb, list_price, description, sale_format, availability, review_count, buy_now_price, discount_label, shipping_price, delivery_details, selected_variant, shipping_options.
 
 ### Do I need to be logged in to bobshop.co.za?
 

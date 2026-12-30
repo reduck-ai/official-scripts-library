@@ -1,10 +1,10 @@
 # Search Bilka products
 
-Automatically search Bilka products on bilka.dk. Search bilka.dk (Denmark) by free text, with the site's own sort orders and filters: price range, brand, category, campaign and stock status. Returns one page of up to 60 products as the result cards show them: product id, name, link, price in Danish kroner, the price before a discount (Før), badges such as "Spar 50%" or "Skarp pris", picture, the online and pickup stock lines, energy class and brand, plus the total count, the number of pages and the filter values offered for this search (pass them back in refinements). Wine and other goods sold by the case are priced per case, with the unit price in price_notes. Bilka shows no ratings, and its result cards name no delivery place or exact delivery price; Get Bilka product gives the delivery options for a postcode. A search with no match, or a page past the last one, returns an empty list. Advertised products that the site mixes in have sponsored true.
+Automatically search Bilka products on bilka.dk. Search bilka.dk (Denmark) by free text, with the site's own sort orders and filters: price range, brand, category, campaign and stock status. Returns one page of up to 60 products as the result cards show them: product id, name, link, price in Danish kroner, the price before a discount (Før), the member price shown for Salling Group Plus members ("Plus pris 49,-", in coupon), badges such as "Spar 50%" or "Skarp pris", picture, the online and pickup stock lines, energy class and brand, plus the total count, the number of pages and the filter values offered for this search (pass them back in refinements). Wine and other goods sold by the case are priced per case, with the unit price in price_notes. Bilka shows no ratings, and its result cards name no delivery place or exact delivery price; Get Bilka product gives the delivery options for a postcode. A search with no match, or a page past the last one, returns an empty list. Advertised products that the site mixes in have sponsored true.
 
 - Site: bilka.dk
 - Address: `reduck/bilka.dk/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/bilka.dk/search-products
 
 ### What does "Search Bilka products" do?
 
-Search bilka.dk (Denmark) by free text, with the site's own sort orders and filters: price range, brand, category, campaign and stock status. Returns one page of up to 60 products as the result cards show them: product id, name, link, price in Danish kroner, the price before a discount (Før), badges such as "Spar 50%" or "Skarp pris", picture, the online and pickup stock lines, energy class and brand, plus the total count, the number of pages and the filter values offered for this search (pass them back in refinements). Wine and other goods sold by the case are priced per case, with the unit price in price_notes. Bilka shows no ratings, and its result cards name no delivery place or exact delivery price; Get Bilka product gives the delivery options for a postcode. A search with no match, or a page past the last one, returns an empty list. Advertised products that the site mixes in have sponsored true.
+Search bilka.dk (Denmark) by free text, with the site's own sort orders and filters: price range, brand, category, campaign and stock status. Returns one page of up to 60 products as the result cards show them: product id, name, link, price in Danish kroner, the price before a discount (Før), the member price shown for Salling Group Plus members ("Plus pris 49,-", in coupon), badges such as "Spar 50%" or "Skarp pris", picture, the online and pickup stock lines, energy class and brand, plus the total count, the number of pages and the filter values offered for this search (pass them back in refinements). Wine and other goods sold by the case are priced per case, with the unit price in price_notes. Bilka shows no ratings, and its result cards name no delivery place or exact delivery price; Get Bilka product gives the delivery options for a postcode. A search with no match, or a page past the last one, returns an empty list. Advertised products that the site mixes in have sponsored true.
 
 ### How do I automatically search Bilka products on bilka.dk?
 

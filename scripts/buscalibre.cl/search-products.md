@@ -4,7 +4,7 @@ Automatically search Buscalibre Chile products on buscalibre.cl. Search Buscalib
 
 - Site: buscalibre.cl
 - Address: `reduck/buscalibre.cl/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

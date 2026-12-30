@@ -4,7 +4,7 @@ Automatically get Brico Depôt Portugal product on bricodepot.pt. Fetch one prod
 
 - Site: bricodepot.pt
 - Address: `reduck/bricodepot.pt/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,7 +28,8 @@ npx @reduck-ai/cli@latest run --script reduck/bricodepot.pt/get-product
 - `ean` (string | null, optional)
 - `name` (string, optional)
 - `brand` (string | null, optional)
-- `price` (number | null, optional): Price in euros of one item, box or pack, taxes included.
+- `price` (number | null, optional): Price in euros of one item, box or pack, taxes included, without the coupon.
+- `coupon` (string | null, optional): What to do to pay less than price, in the page's words: the price by quantity, with how many units to buy, the price per unit and for all of them, and where it is applied. For example "3 unidades por: 8,95 €/un. Pack de 3 unidades a 26.85€. Desconto aplicado no carrinho". Null when the page shows none.
 - `images` (array, optional)
 - `labels` (array, optional)
 - `pickup` (string | null, optional): The store pickup line of the page. Null for a product with no store pickup.
@@ -74,7 +75,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, ean, sku, url, name, brand, price, images, labels, pickup, rating, seller, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, unit_price, description, saving_text, store_stock, availability, online_stock, review_count, seller_rating, shipping_price, can_add_to_cart, unit_list_price, unit_price_text.
+It returns id, ean, sku, url, name, brand, price, coupon, images, labels, pickup, rating, seller, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, unit_price, description, saving_text, store_stock, availability, online_stock, review_count, seller_rating, shipping_price, can_add_to_cart, unit_list_price, unit_price_text.
 
 ### Do I need to be logged in to bricodepot.pt?
 

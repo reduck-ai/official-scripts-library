@@ -1,10 +1,10 @@
 # Search Blivakker products
 
-Automatically search Blivakker products on blivakker.no. Search blivakker.no, Norway's beauty shop, and get one page of up to 42 products: id, link, brand, name, price in NOK as shown first (a member price keeps its label and condition, such as "Medlemspris:" and "Gjelder ved kjøp av 2"), price before the discount, savings, picture, stars and review count, badges (such as "Utsolgt", "Prisfavoritt") and stock. Sort by best sellers, A to Z, lowest or highest price, newest, highest discount, best rated or relevance. Pass skip (a multiple of 42) for the next page. A search that names a brand or a category opens that page, and its products are returned. A search with no match returns an empty list.
+Automatically search Blivakker products on blivakker.no. Search blivakker.no, Norway's beauty shop, and get one page of products: id, link, brand, name, price in NOK for one item, price before the discount, savings, coupon (the member offer in the page's words, such as "Kjøp 2, få 25%", with its price and condition), member price, picture, stars and review count, badges (such as "Utsolgt", "Prisfavoritt") and stock. Sort by best sellers, A to Z, lowest or highest price, newest, highest discount, best rated or relevance. Pass next_skip back as skip for the next page. A search that names a brand or a category opens that page, and its products are returned, with no total. A search with no match returns an empty list.
 
 - Site: blivakker.no
 - Address: `reduck/blivakker.no/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,7 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/blivakker.no/search-products
 ## Input
 
 - `query` (string, required): Words to search for, as typed in the site's search box.
-- `skip` (integer, optional): How many results to skip: 0, 42, 84… next_skip of the previous page.
+- `skip` (integer, optional): How many results to skip: next_skip of the previous page.
 - `sort` (string, optional): Order of the results. Omit for the site's default.
 
 ## Output
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/blivakker.no/search-products
 
 ### What does "Search Blivakker products" do?
 
-Search blivakker.no, Norway's beauty shop, and get one page of up to 42 products: id, link, brand, name, price in NOK as shown first (a member price keeps its label and condition, such as "Medlemspris:" and "Gjelder ved kjøp av 2"), price before the discount, savings, picture, stars and review count, badges (such as "Utsolgt", "Prisfavoritt") and stock. Sort by best sellers, A to Z, lowest or highest price, newest, highest discount, best rated or relevance. Pass skip (a multiple of 42) for the next page. A search that names a brand or a category opens that page, and its products are returned. A search with no match returns an empty list.
+Search blivakker.no, Norway's beauty shop, and get one page of products: id, link, brand, name, price in NOK for one item, price before the discount, savings, coupon (the member offer in the page's words, such as "Kjøp 2, få 25%", with its price and condition), member price, picture, stars and review count, badges (such as "Utsolgt", "Prisfavoritt") and stock. Sort by best sellers, A to Z, lowest or highest price, newest, highest discount, best rated or relevance. Pass next_skip back as skip for the next page. A search that names a brand or a category opens that page, and its products are returned, with no total. A search with no match returns an empty list.
 
 ### How do I automatically search Blivakker products on blivakker.no?
 

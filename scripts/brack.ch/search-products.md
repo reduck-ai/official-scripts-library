@@ -1,10 +1,10 @@
 # Search brack.ch products
 
-Automatically search brack.ch products on brack.ch. Search the Swiss shop brack.ch: one page of up to 48 products in CHF, each with its article number, link, name, brand, price and price before a discount, pictures, the stock count its card shows, rating, review count, category, labels and EAN. Optional: a sort, manufacturers, and the kind of offer (sale, offer, new...) as the site's filters, and the page. brack.ch's search always fills the page with its closest matches, so a search with no exact match still returns products; total_results is the count the site gives. Pass next_page back as page; it is null on the last page.
+Automatically search brack.ch products on brack.ch. Search the Swiss shop brack.ch: one page of up to 48 products in CHF, each with its article number, link, name, brand, price and price before a discount, what to do to pay less (a cashback, a bulk price, Brack Plus membership), pictures, the stock count its card shows, rating, review count, category, labels and EAN. Optional: a sort, manufacturers, and the kind of offer (promotion, clearance, cashback, bulk price, new...) as the site's filters, and the page. brack.ch's search always fills the page with its closest matches, so a search with no exact match still returns products; total_results is the count the site gives. Pass next_page back as page; it is null on the last page.
 
 - Site: brack.ch
 - Address: `reduck/brack.ch/search-products`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,7 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/brack.ch/search-products
 - `query` (string, required): The search terms.
 - `page` (integer, optional): The page, from 1; next_page of the previous call.
 - `sort` (string, optional): The site's sort: rankasc (best results, the default), priceasc, pricedesc, newdesc, stockdesc, ratingdesc.
-- `kinds` (array, optional): Kinds of offer, as the site's filter takes them: offer, trade (sale), sale, intropromotion, cashback, new.
+- `kinds` (array, optional): Kinds of offer, as the site's filter takes them: offer (promotions), trade (clearance), intropromotion, cashback, productBulkPrice (bulk prices), brackPlusPrice (a price for Brack Plus members), occassion (checked returns), new, sustainableAlternative.
 - `manufacturers` (array, optional): Manufacturer names, as the site writes them (Apple, Samsung).
 
 ## Output
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/brack.ch/search-products
 
 ### What does "Search brack.ch products" do?
 
-Search the Swiss shop brack.ch: one page of up to 48 products in CHF, each with its article number, link, name, brand, price and price before a discount, pictures, the stock count its card shows, rating, review count, category, labels and EAN. Optional: a sort, manufacturers, and the kind of offer (sale, offer, new...) as the site's filters, and the page. brack.ch's search always fills the page with its closest matches, so a search with no exact match still returns products; total_results is the count the site gives. Pass next_page back as page; it is null on the last page.
+Search the Swiss shop brack.ch: one page of up to 48 products in CHF, each with its article number, link, name, brand, price and price before a discount, what to do to pay less (a cashback, a bulk price, Brack Plus membership), pictures, the stock count its card shows, rating, review count, category, labels and EAN. Optional: a sort, manufacturers, and the kind of offer (promotion, clearance, cashback, bulk price, new...) as the site's filters, and the page. brack.ch's search always fills the page with its closest matches, so a search with no exact match still returns products; total_results is the count the site gives. Pass next_page back as page; it is null on the last page.
 
 ### How do I automatically search brack.ch products on brack.ch?
 

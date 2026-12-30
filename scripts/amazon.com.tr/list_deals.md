@@ -4,7 +4,7 @@ Automatically list Amazon.com.tr deals on amazon.com.tr. List the current deals 
 
 - Site: amazon.com.tr
 - Address: `reduck/amazon.com.tr/list_deals`
-- Updated: 2026-12-28 (v6)
+- Updated: 2026-12-29 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

@@ -1,10 +1,10 @@
 # Get bonprix.cz product
 
-Automatically get bonprix.cz product on bonprix.cz. Read one product page of the Czech bonprix shop (bonprix.cz) from its URL: name, price in Czech crowns, the struck-through price and discount when it is reduced, the earlier price, the colour of the page and the other colours with their links, each size with its price and the availability label the size list gives, the pictures of the gallery, the average rating and review count, the reviews the page shows (rating, date, text in Czech, first name, size and colour bought, country), the description, the item number and the breadcrumbs. A link to a colour the product no longer has opens the product's default colour: the result then has that page's URL. A link to a product that does not exist is refused. The page shows no delivery line or delivery price (delivery is free above an order value), so those fields are null, and it takes no postcode or country.
+Automatically get bonprix.cz product on bonprix.cz. Read one product page of the Czech bonprix shop (bonprix.cz) from its URL: name, price in Czech crowns, the struck-through price and discount when it is reduced, the earlier price, as coupon the discount code the shop's top bar offers with its condition (or null), the colour of the page and the other colours with their links, each size with its price and the availability label the size list gives, the pictures of the gallery, the average rating and review count, the reviews the page shows (rating, date, text in Czech, first name, size and colour bought, country), the description, the item number and the breadcrumbs. A link to a colour the product no longer has opens the product's default colour: the result then has that page's URL. A link to a product that does not exist is refused. The page shows no delivery line or delivery price (delivery is free above an order value), so those fields are null, and it takes no postcode or country.
 
 - Site: bonprix.cz
 - Address: `reduck/bonprix.cz/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/bonprix.cz/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price the page shows before a size is chosen: the lowest price of the colour's sizes.
+- `coupon` (string | null, required): The code offer the shop shows on the page for every order, in its words with its condition (for example a first-order discount code and a minimum order value). Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -54,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/bonprix.cz/get-product
 
 ### What does "Get bonprix.cz product" do?
 
-Read one product page of the Czech bonprix shop (bonprix.cz) from its URL: name, price in Czech crowns, the struck-through price and discount when it is reduced, the earlier price, the colour of the page and the other colours with their links, each size with its price and the availability label the size list gives, the pictures of the gallery, the average rating and review count, the reviews the page shows (rating, date, text in Czech, first name, size and colour bought, country), the description, the item number and the breadcrumbs. A link to a colour the product no longer has opens the product's default colour: the result then has that page's URL. A link to a product that does not exist is refused. The page shows no delivery line or delivery price (delivery is free above an order value), so those fields are null, and it takes no postcode or country.
+Read one product page of the Czech bonprix shop (bonprix.cz) from its URL: name, price in Czech crowns, the struck-through price and discount when it is reduced, the earlier price, as coupon the discount code the shop's top bar offers with its condition (or null), the colour of the page and the other colours with their links, each size with its price and the availability label the size list gives, the pictures of the gallery, the average rating and review count, the reviews the page shows (rating, date, text in Czech, first name, size and colour bought, country), the description, the item number and the breadcrumbs. A link to a colour the product no longer has opens the product's default colour: the result then has that page's URL. A link to a product that does not exist is refused. The page shows no delivery line or delivery price (delivery is free above an order value), so those fields are null, and it takes no postcode or country.
 
 ### How do I automatically get bonprix.cz product on bonprix.cz?
 
@@ -70,7 +71,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, new, url, name, sale, brand, color, price, sizes, colors, images, rating, premium, reviews, currency, delivery, ships_to, style_id, condition, list_price, breadcrumbs, description, availability, review_count, earlier_price, catalog_number, shipping_price, discount_percent.
+It returns id, new, url, name, sale, brand, color, price, sizes, colors, coupon, images, rating, premium, reviews, currency, delivery, ships_to, style_id, condition, list_price, breadcrumbs, description, availability, review_count, earlier_price, catalog_number, shipping_price, discount_percent.
 
 ### Do I need to be logged in to bonprix.cz?
 

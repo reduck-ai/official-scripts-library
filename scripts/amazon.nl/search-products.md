@@ -4,7 +4,7 @@ Automatically search Amazon.nl products on amazon.nl. Get Amazon Netherlands pro
 
 - Site: amazon.nl
 - Address: `reduck/amazon.nl/search-products`
-- Updated: 2026-12-27 (v11)
+- Updated: 2026-12-29 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -44,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.nl/search-products
 
 ### What does "Search Amazon.nl products" do?
 
-Search Amazon.nl by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, rating, review_count, availability, condition, delivery, shipping_price, ships_to, images, sponsored, coupon, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Amazon.nl takes no postcode from a signed-out visitor, so zip is empty: country BE sets a delivery to Belgium, the only other country its "Deliver to" list offers; without it, the delivery location is the one Amazon infers from the browser. ships_to is the delivery place as the page names it.
+Search Amazon.nl by free-text query, with Amazon's own filters: department, sort order, price range and refinements. Returns one page of results (asin, name, url, price, list_price, member_price, member_price_label, rating, review_count, availability, condition, delivery, shipping_price, ships_to, images, sponsored, coupon, deal, badges, formats) with currency and has_next_page. delivery is the card's first delivery line, with its condition; shipping_price is what that line adds to price, 0 when free with no condition, null under a condition such as a first order. deal is the deal the card shows: its id, its label as Amazon writes it, and the end of its countdown when it shows one. badges are the other badges of the card, for example Amazon's Choice. Prices are in the currency the store displays, returned as currency: euros unless the browser prefers another. Amazon.nl takes no postcode from a signed-out visitor, so zip is empty: country BE sets a delivery to Belgium, the only other country its "Deliver to" list offers; without it, the delivery location is the one Amazon infers from the browser. ships_to is the delivery place as the page names it. member_price is the price that only Prime members pay, with the words of the page in member_price_label. A card can show only that price: price is then equal to it.
 
 ### How do I automatically search Amazon.nl products on amazon.nl?
 

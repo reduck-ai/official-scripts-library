@@ -1,10 +1,10 @@
 # Get Bergfreunde.nl product
 
-Automatically get Bergfreunde.nl product on bergfreunde.nl. Read one product of bergfreunde.nl (the Dutch shop) from its URL: id (article number), url, name, brand, price and its label, list_price (the struck-through price), the 30-day best price line, currency (EUR), the gallery images, the selected colour, every colour and size with its discount badge or whether it is in stock, availability (the stock line, else the delivery time), delivery (the delivery-time line, "Levertijd: 2-4 werkdagen"), shipping_price (0 when the page says delivery is free, else the shop's delivery cost to the country) with its label, ships_to, rating, review_count, the reviews the page shows (author, date, stars, title, text, advantages, disadvantages, recommended use), attributes, description and GTIN. Price, sizes and stock are those of the variant the page opens on. country sets the delivery country, the Netherlands (the default) or Belgium, the only two the shop delivers to. A link that is not a product page fails with an error that names the page it opened.
+Automatically get Bergfreunde.nl product on bergfreunde.nl. Read one product of bergfreunde.nl (the Dutch shop) from its URL: id (article number), url, name, brand, price and its label, coupon, list_price (the struck-through price), the 30-day best price line, currency (EUR), the gallery images, the selected colour, every colour and size with its discount badge or whether it is in stock, availability (the stock line, else the delivery time), delivery (the delivery-time line, "Levertijd: 2-4 werkdagen"), shipping_price (0 when the page says delivery is free, else the shop's delivery cost to the country) with its label, ships_to, rating, review_count, the reviews the page shows (author, date, stars, title, text, advantages, disadvantages, recommended use), attributes, description and GTIN. coupon is what the shopper must do to pay less than price: the shop's welcome discount for opening a customer account, with its minimum order and terms; it is null for the gift voucher, which its terms exclude. Price, sizes and stock are those of the variant the page opens on. country sets the delivery country, the Netherlands (the default) or Belgium, the only two the shop delivers to. A link that is not a product page fails with an error that names the page it opened.
 
 - Site: bergfreunde.nl
 - Address: `reduck/bergfreunde.nl/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/bergfreunde.nl/get-product
 
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
+- `price` (number | null, required): The price to pay, without the coupon.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words, with its condition: the shop's welcome discount for opening a customer account. Null for the gift voucher, which its terms exclude, and when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -54,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/bergfreunde.nl/get-product
 
 ### What does "Get Bergfreunde.nl product" do?
 
-Read one product of bergfreunde.nl (the Dutch shop) from its URL: id (article number), url, name, brand, price and its label, list_price (the struck-through price), the 30-day best price line, currency (EUR), the gallery images, the selected colour, every colour and size with its discount badge or whether it is in stock, availability (the stock line, else the delivery time), delivery (the delivery-time line, "Levertijd: 2-4 werkdagen"), shipping_price (0 when the page says delivery is free, else the shop's delivery cost to the country) with its label, ships_to, rating, review_count, the reviews the page shows (author, date, stars, title, text, advantages, disadvantages, recommended use), attributes, description and GTIN. Price, sizes and stock are those of the variant the page opens on. country sets the delivery country, the Netherlands (the default) or Belgium, the only two the shop delivers to. A link that is not a product page fails with an error that names the page it opened.
+Read one product of bergfreunde.nl (the Dutch shop) from its URL: id (article number), url, name, brand, price and its label, coupon, list_price (the struck-through price), the 30-day best price line, currency (EUR), the gallery images, the selected colour, every colour and size with its discount badge or whether it is in stock, availability (the stock line, else the delivery time), delivery (the delivery-time line, "Levertijd: 2-4 werkdagen"), shipping_price (0 when the page says delivery is free, else the shop's delivery cost to the country) with its label, ships_to, rating, review_count, the reviews the page shows (author, date, stars, title, text, advantages, disadvantages, recommended use), attributes, description and GTIN. coupon is what the shopper must do to pay less than price: the shop's welcome discount for opening a customer account, with its minimum order and terms; it is null for the gift voucher, which its terms exclude. Price, sizes and stock are those of the variant the page opens on. country sets the delivery country, the Netherlands (the default) or Belgium, the only two the shop delivers to. A link that is not a product page fails with an error that names the page it opened.
 
 ### How do I automatically get Bergfreunde.nl product on bergfreunde.nl?
 
@@ -70,7 +71,7 @@ Required: url. Optional: country.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, color, price, sizes, stock, colors, images, rating, reviews, currency, delivery, ships_to, condition, attributes, list_price, description, price_label, availability, review_count, shipping_label, shipping_price, list_price_label, lowest_30_days_label.
+It returns id, url, gtin, name, brand, color, price, sizes, stock, colors, coupon, images, rating, reviews, currency, delivery, ships_to, condition, attributes, list_price, description, price_label, availability, review_count, shipping_label, shipping_price, list_price_label, lowest_30_days_label.
 
 ### Do I need to be logged in to bergfreunde.nl?
 

@@ -4,7 +4,7 @@ Automatically get Bonami.cz product on bonami.cz. Read one product of the Czech 
 
 - Site: bonami.cz
 - Address: `reduck/bonami.cz/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,12 +25,14 @@ npx @reduck-ai/cli@latest run --script reduck/bonami.cz/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price without a discount code.
+- `coupon` (string | null, required): The page's discount-code line, as it writes it ("Sleva 15 % s kódem CHRISTMAS"): what the shopper types at checkout to pay code_price. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5. Null when no one rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
 - `ships_to` (null, required)
 - `condition` (null, required)
+- `list_price` (number | null, required): The struck-through original price ("Původně"), when the page shows one.
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): The price of the first home delivery option the page lists ("Od 95 Kč").
@@ -42,7 +44,6 @@ npx @reduck-ai/cli@latest run --script reduck/bonami.cz/get-product
 - `variants` (array, optional)
 - `categories` (array, optional)
 - `code_price` (number | null, optional): The price with the current discount code, as the page shows it ("1 580 Kč s kódem"). Null when the page shows none.
-- `list_price` (number | null, optional): The struck-through original price ("Původně"), when the page shows one.
 - `parameters` (string | null, optional)
 - `price_text` (string | null, optional)
 - `stock_note` (string | null, optional)
@@ -70,7 +71,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, ean, url, code, name, brand, price, images, pickup, rating, reviews, currency, delivery, ships_to, variants, condition, categories, code_price, list_price, parameters, price_text, stock_note, description, availability, product_type, review_count, shipping_price, code_expires_at.
+It returns id, ean, url, code, name, brand, price, coupon, images, pickup, rating, reviews, currency, delivery, ships_to, variants, condition, categories, code_price, list_price, parameters, price_text, stock_note, description, availability, product_type, review_count, shipping_price, code_expires_at.
 
 ### Do I need to be logged in to bonami.cz?
 

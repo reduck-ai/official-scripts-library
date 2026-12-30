@@ -4,7 +4,7 @@ Automatically get Brico.be product on brico.be. Fetch one product of brico.be (t
 
 - Site: brico.be
 - Address: `reduck/brico.be/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,7 +28,8 @@ npx @reduck-ai/cli@latest run --script reduck/brico.be/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `brand` (string | null, required)
-- `price` (number | null, required): The price the page shows, taxes included. With a price_label, it needs what that label says.
+- `price` (number | null, required): The price a shopper without the customer card pays, taxes included. When the page shows a card price, that one is in coupon and card_price.
+- `coupon` (string | null, required): The card price as the page shows it, for example "Avec la carte : 149,- (-25%)": holders of Brico's free customer card pay it. Null when the page shows none.
 - `images` (array, required)
 - `pickup` (string | null, required): How many stores have it, for pickup, as the page says it.
 - `rating` (number | null, required): Average out of 5. Null when nobody rated it, or when the reviews did not load.
@@ -42,12 +43,13 @@ npx @reduck-ai/cli@latest run --script reduck/brico.be/get-product
 - `condition` (string | null, required): Null: the site names no condition.
 - `documents` (array, required)
 - `breadcrumb` (array, required)
+- `card_price` (number | null, required): The price for holders of the free customer card, from coupon. Null without one.
 - `highlights` (array, required)
-- `list_price` (number | null, required): The struck-through price. Null when the page shows none.
+- `list_price` (number | null, required): The struck-through price, when it is above price. Null otherwise.
 - `unit_price` (string | null, required): The price per unit as the page shows it, for example "par m² 14,99".
 - `description` (string | null, required)
 - `eco_cheques` (boolean, required)
-- `price_label` (string | null, required): The label over the price, for example "Avec la carte": the price is for holders of the free customer card, others pay list_price.
+- `price_label` (string | null, required): The label over the price the page draws, for example "Avec la carte" (a card price, then in coupon).
 - `availability` (string | null, required): The stock line of home delivery, else the number of stores that have it, else what the page says instead.
 - `review_count` (integer | null, required)
 - `discount_label` (string | null, required)
@@ -77,7 +79,7 @@ Required: product. Optional: zipCode, language.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, pickup, rating, seller, stores, reviews, currency, delivery, ships_to, variants, condition, documents, breadcrumb, highlights, list_price, unit_price, description, eco_cheques, price_label, availability, review_count, discount_label, shipping_price, specifications, list_price_label, bricoplanit_price, min_order_quantity.
+It returns id, ean, url, name, brand, price, coupon, images, pickup, rating, seller, stores, reviews, currency, delivery, ships_to, variants, condition, documents, breadcrumb, card_price, highlights, list_price, unit_price, description, eco_cheques, price_label, availability, review_count, discount_label, shipping_price, specifications, list_price_label, bricoplanit_price, min_order_quantity.
 
 ### Do I need to be logged in to brico.be?
 

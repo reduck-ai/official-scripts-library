@@ -4,7 +4,7 @@ Automatically search AutoPower.bg car parts on autopower.bg. Search the AutoPowe
 
 - Site: autopower.bg
 - Address: `reduck/autopower.bg/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -1,10 +1,10 @@
 # Search bonprix.cz products
 
-Automatically search bonprix.cz products on bonprix.cz. Search the Czech bonprix shop (bonprix.cz) by free text. Returns one page of up to 65 results as the search page lists them: each product's URL (the form Get bonprix.cz product takes), name, price in Czech crowns, the struck-through price and discount percent when it is reduced, the earlier price, its colour and the other colours with their prices, the sale, premium and new flags, and its pictures. Also the total count and whether a next page exists. For some words (for example "šaty") the shop opens a category page instead of results: the script then returns that page's first 65 products and its URL in redirected_to; a page past the first of such a category is refused. An empty list means the shop found nothing. The shop delivers only within Czechia and shows no delivery place, so the result takes no postcode or country.
+Automatically search bonprix.cz products on bonprix.cz. Search the Czech bonprix shop (bonprix.cz) by free text. Returns one page of up to 65 results as the search page lists them: each product's URL (the form Get bonprix.cz product takes), name, price in Czech crowns, the struck-through price and discount percent when it is reduced, the earlier price, its colour and the other colours with their prices, the sale, premium and new flags, its pictures, and as coupon the discount code the shop's top bar offers, with its condition (for example 10% off a first order above a minimum value), or null. Also the total count and whether a next page exists. For some words (for example "šaty") the shop opens a category page instead of results: the script then returns that page's first 65 products and its URL in redirected_to; a page past the first of such a category is refused. An empty list means the shop found nothing. The shop delivers only within Czechia and shows no delivery place, so the result takes no postcode or country.
 
 - Site: bonprix.cz
 - Address: `reduck/bonprix.cz/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/bonprix.cz/search-products
 
 ### What does "Search bonprix.cz products" do?
 
-Search the Czech bonprix shop (bonprix.cz) by free text. Returns one page of up to 65 results as the search page lists them: each product's URL (the form Get bonprix.cz product takes), name, price in Czech crowns, the struck-through price and discount percent when it is reduced, the earlier price, its colour and the other colours with their prices, the sale, premium and new flags, and its pictures. Also the total count and whether a next page exists. For some words (for example "šaty") the shop opens a category page instead of results: the script then returns that page's first 65 products and its URL in redirected_to; a page past the first of such a category is refused. An empty list means the shop found nothing. The shop delivers only within Czechia and shows no delivery place, so the result takes no postcode or country.
+Search the Czech bonprix shop (bonprix.cz) by free text. Returns one page of up to 65 results as the search page lists them: each product's URL (the form Get bonprix.cz product takes), name, price in Czech crowns, the struck-through price and discount percent when it is reduced, the earlier price, its colour and the other colours with their prices, the sale, premium and new flags, its pictures, and as coupon the discount code the shop's top bar offers, with its condition (for example 10% off a first order above a minimum value), or null. Also the total count and whether a next page exists. For some words (for example "šaty") the shop opens a category page instead of results: the script then returns that page's first 65 products and its URL in redirected_to; a page past the first of such a category is refused. An empty list means the shop found nothing. The shop delivers only within Czechia and shows no delivery place, so the result takes no postcode or country.
 
 ### How do I automatically search bonprix.cz products on bonprix.cz?
 

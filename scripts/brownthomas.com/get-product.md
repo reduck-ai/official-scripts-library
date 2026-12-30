@@ -4,7 +4,7 @@ Automatically get Brown Thomas product on brownthomas.com. Fetch one product pag
 
 - Site: brownthomas.com
 - Address: `reduck/brownthomas.com/get-product`
-- Updated: 2026-12-25 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/brownthomas.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price to pay. The lowest one when the price depends on the size and none is chosen. Null when the page shows no price.
+- `coupon` (string | null, required): Each special offer that lowers the price further and that the shopper must claim (a code, a spend), as its title and its text on the page, separated by " | ". Null when the page shows none: the sale's offers are already in price, and a free gift with a spend is in offers only.
 - `images` (array, required): The gallery, main picture first.
 - `rating` (number | null, required): Average rating out of 5. Null when no one rated the product.
 - `currency` (string | null, required): EUR or GBP. Null when price is null.
@@ -74,7 +75,7 @@ Required: product. Optional: country.
 
 ### What does it return?
 
-It returns rrp, url, name, brand, color, price, sizes, badges, images, offers, rating, reviews, currency, delivery, sections, ships_to, variants, condition, master_id, price_max, breadcrumb, collection, list_price, price_note, price_text, product_id, availability, requested_id, review_count, shipping_price, rating_breakdown.
+It returns rrp, url, name, brand, color, price, sizes, badges, coupon, images, offers, rating, reviews, currency, delivery, sections, ships_to, variants, condition, master_id, price_max, breadcrumb, collection, list_price, price_note, price_text, product_id, availability, requested_id, review_count, shipping_price, rating_breakdown.
 
 ### Do I need to be logged in to brownthomas.com?
 

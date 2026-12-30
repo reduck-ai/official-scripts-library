@@ -1,10 +1,10 @@
 # Get Boot Barn product
 
-Automatically get Boot Barn product on bootbarn.com. Read one bootbarn.com (US) product page, from its URL or its item number: name, brand, item number and style number, price in US dollars, the original price and the discount label when it is marked down, badges (for example Special Offer: FREE SHIPPING), stock line ("In Stock, Ships Today"), the ship-to-address delivery line ("Arrives in 3-6 business days"), shipping price (0 when the page offers free shipping, otherwise null), pictures of the gallery, colors and sizes with whether each size can be selected, and the average rating and review count of its reviews. The delivery promise is one for the United States: Boot Barn takes no postcode for it, so ships_to is null. A link to a product that no longer exists fails with a not found error.
+Automatically get Boot Barn product on bootbarn.com. Read one bootbarn.com (US) product page, from its URL or its item number: name, brand, item number and style number, price, the original price and the discount label when it is marked down, the promotions of the page and the coupon to earn (for example "2 for $88"), badges, stock or delivery line, shipping price (0 when the page offers free shipping, otherwise null), pictures of the gallery, colors and sizes with whether each size can be selected, and the average rating and review count. Pass country to see the product as delivered to another country: the price then comes in the currency Boot Barn uses for it, and ships_to names the country. Boot Barn takes no postcode for delivery. A country it does not deliver to, or a product that no longer exists, fails with an error that says so.
 
 - Site: bootbarn.com
 - Address: `reduck/bootbarn.com/get-product`
-- Updated: 2026-12-24 (v4)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/bootbarn.com/get-product
 
 - `id` (string, optional): The item number (id of search-products), when no url is given.
 - `url` (string, optional): A bootbarn.com product link, as search-products returns it.
+- `country` (string, optional): Country code to deliver to (CA, GB, NL). The price then comes in the currency Boot Barn uses for it. Default: the United States.
 
 ## Output
 
@@ -32,14 +33,16 @@ npx @reduck-ai/cli@latest run --script reduck/bootbarn.com/get-product
 - `sizes` (array, optional)
 - `badges` (array, optional)
 - `colors` (array, optional)
+- `coupon` (string | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional)
 - `discount` (string | null, optional)
-- `ships_to` (null, optional)
+- `ships_to` (string | null, optional)
 - `condition` (null, optional)
 - `list_price` (number | null, optional)
+- `promotions` (array, optional)
 - `availability` (string | null, optional)
 - `review_count` (integer | null, optional)
 - `shipping_price` (number | null, optional)
@@ -48,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/bootbarn.com/get-product
 
 ### What does "Get Boot Barn product" do?
 
-Read one bootbarn.com (US) product page, from its URL or its item number: name, brand, item number and style number, price in US dollars, the original price and the discount label when it is marked down, badges (for example Special Offer: FREE SHIPPING), stock line ("In Stock, Ships Today"), the ship-to-address delivery line ("Arrives in 3-6 business days"), shipping price (0 when the page offers free shipping, otherwise null), pictures of the gallery, colors and sizes with whether each size can be selected, and the average rating and review count of its reviews. The delivery promise is one for the United States: Boot Barn takes no postcode for it, so ships_to is null. A link to a product that no longer exists fails with a not found error.
+Read one bootbarn.com (US) product page, from its URL or its item number: name, brand, item number and style number, price, the original price and the discount label when it is marked down, the promotions of the page and the coupon to earn (for example "2 for $88"), badges, stock or delivery line, shipping price (0 when the page offers free shipping, otherwise null), pictures of the gallery, colors and sizes with whether each size can be selected, and the average rating and review count. Pass country to see the product as delivered to another country: the price then comes in the currency Boot Barn uses for it, and ships_to names the country. Boot Barn takes no postcode for delivery. A country it does not deliver to, or a product that no longer exists, fails with an error that says so.
 
 ### How do I automatically get Boot Barn product on bootbarn.com?
 
@@ -60,11 +63,11 @@ You do not need one. "Get Boot Barn product" drives the real bootbarn.com pages 
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, country.
 
 ### What does it return?
 
-It returns id, mpn, url, name, brand, color, price, sizes, badges, colors, images, rating, currency, delivery, discount, ships_to, condition, list_price, availability, review_count, shipping_price.
+It returns id, mpn, url, name, brand, color, price, sizes, badges, colors, coupon, images, rating, currency, delivery, discount, ships_to, condition, list_price, promotions, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to bootbarn.com?
 

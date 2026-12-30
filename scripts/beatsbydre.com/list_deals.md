@@ -4,7 +4,7 @@ Automatically list Beats by Dre US deals on beatsbydre.com. List the products on
 
 - Site: beatsbydre.com
 - Address: `reduck/beatsbydre.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,7 +17,7 @@ npx @reduck-ai/cli@latest run --script reduck/beatsbydre.com/list_deals
 
 ## Input
 
-- `tab` (string, optional): A deals page by its id from tabs. Omit for the special offers page.
+- `tab` (string, optional): A deals page by its id from tabs. Default: the special offers page.
 
 ## Output
 

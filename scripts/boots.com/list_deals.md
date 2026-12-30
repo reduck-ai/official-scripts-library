@@ -4,7 +4,7 @@ Automatically list Boots deals on boots.com. List the products on a Boots (boots
 
 - Site: boots.com
 - Address: `reduck/boots.com/list_deals`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

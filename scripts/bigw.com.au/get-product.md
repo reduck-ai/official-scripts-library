@@ -4,7 +4,7 @@ Automatically get BIG W product on bigw.com.au. Read one product of BIG W Austra
 
 - Site: bigw.com.au
 - Address: `reduck/bigw.com.au/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/bigw.com.au/get-product
 - `name` (string, required)
 - `brand` (string | null, required)
 - `price` (number | null, required): The price the page shows first: the lowest one when it shows a range.
+- `coupon` (string | null, required): What the shopper must do to pay less than price (a voucher, a code), in the page's words. Null: while the online shop is offline, the pages show none.
 - `images` (array, required)
 - `notice` (string | null, required): The banner on top of the page, in the store's words. Null when the store shows none.
 - `rating` (number | null, required): Null: the page shows no rating.
@@ -69,7 +70,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, notice, rating, barcode, currency, delivery, features, rrp_text, ships_to, variants, condition, price_max, breadcrumb, list_price, description, promo_label, saving_text, availability, review_count, original_text, shipping_price, list_price_date.
+It returns id, url, name, brand, price, coupon, images, notice, rating, barcode, currency, delivery, features, rrp_text, ships_to, variants, condition, price_max, breadcrumb, list_price, description, promo_label, saving_text, availability, review_count, original_text, shipping_price, list_price_date.
 
 ### Do I need to be logged in to bigw.com.au?
 

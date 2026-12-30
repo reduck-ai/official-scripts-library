@@ -4,7 +4,7 @@ Automatically list BenQ US deals on benq.com. List the products the BenQ US stor
 
 - Site: benq.com
 - Address: `reduck/benq.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

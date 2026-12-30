@@ -1,10 +1,10 @@
 # Search Belk products
 
-Automatically search Belk products on belk.com. Search Belk (belk.com, US) products by keywords, 60 a page, in items: id, name, brand, link, picture, sale price and price before the discount in USD, rating and review count, badge, the offers each card shows, colors and whether a partner seller sells it, plus the result count as Belk shows it (for example "10,000+"). Belk's search cards show no stock or delivery line, so those fields are null. Belk answers keywords it does not know with close matches, not with an empty list. A page past the last one gives an empty list.
+Automatically search Belk products on belk.com. Search Belk (belk.com, US) products by keywords, 60 a page, in items: id, name, brand, link, picture, price now and price before the discount in USD, the price after a coupon with its code, rating and review count, badge, the offers each card shows, colors and whether a partner seller sells it, plus the result count as Belk shows it (for example "10,000+"). Belk's search cards show no stock, delivery line or delivery place, so those fields are null: Get Belk product gives them for a ZIP code. Belk answers keywords it does not know with close matches, not with an empty list. A page past the last one gives an empty list.
 
 - Site: belk.com
 - Address: `reduck/belk.com/search-products`
-- Updated: 2026-12-18 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/belk.com/search-products
 
 - `query` (string, required): Keywords, for example "dress".
 - `page` (integer, optional): Results page, 60 products a page.
+- `zipCode` (string, optional): US ZIP code to deliver to, 5 digits, for example 10001. Belk's search cards are the same for every ZIP code: Get Belk product gives the delivery to one.
 
 ## Output
 
@@ -34,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/belk.com/search-products
 
 ### What does "Search Belk products" do?
 
-Search Belk (belk.com, US) products by keywords, 60 a page, in items: id, name, brand, link, picture, sale price and price before the discount in USD, rating and review count, badge, the offers each card shows, colors and whether a partner seller sells it, plus the result count as Belk shows it (for example "10,000+"). Belk's search cards show no stock or delivery line, so those fields are null. Belk answers keywords it does not know with close matches, not with an empty list. A page past the last one gives an empty list.
+Search Belk (belk.com, US) products by keywords, 60 a page, in items: id, name, brand, link, picture, price now and price before the discount in USD, the price after a coupon with its code, rating and review count, badge, the offers each card shows, colors and whether a partner seller sells it, plus the result count as Belk shows it (for example "10,000+"). Belk's search cards show no stock, delivery line or delivery place, so those fields are null: Get Belk product gives them for a ZIP code. Belk answers keywords it does not know with close matches, not with an empty list. A page past the last one gives an empty list.
 
 ### How do I automatically search Belk products on belk.com?
 
@@ -46,7 +47,7 @@ You do not need one. "Search Belk products" drives the real belk.com pages in a 
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

@@ -4,7 +4,7 @@ Automatically list Boulanger deals on boulanger.com. List the products of a prom
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/list_deals`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,7 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/list_deals
 
 - `tab` (string, required): The id of the promotions page read.
 - `url` (string, required): The promotions page read.
-- `tabs` (array, required): The promotions pages that Boulanger's menu links to now, in its order.
+- `tabs` (array, required): The promotions pages that Boulanger's home page menu links to now, in its order. Empty when a tab was given and Boulanger's home page could not be read: the deals of that tab are still returned.
 - `deals` (array, required): The products of the page, in the site's order.
 - `title` (string | null, required): The title of the promotions page, as Boulanger writes it.
 - `next_cursor` (integer | null, required): Pass it as cursor for the next page. Null on the last page.

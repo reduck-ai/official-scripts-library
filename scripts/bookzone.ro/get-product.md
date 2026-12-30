@@ -1,10 +1,10 @@
 # Get Bookzone.ro product
 
-Automatically get Bookzone.ro product on bookzone.ro. Read one product of bookzone.ro, the Romanian online bookshop, from its link, as Search Bookzone.ro products returns it: name, subtitle, authors, publisher, ISBN, price in lei and the producer's recommended price (PRP) with the discount badge, pictures, stock or delivery line, home delivery and Easybox locker lines, stock in Bookzone's own bookshops, rating with its breakdown and all the reviews the page holds, Goodreads rating, the lowest price of the book inside a package, the books of a package, specifications, categories and description. The page gives one delivery promise for Romania, which ships_to names; it shows no delivery price except on a product with free delivery, so shipping_price is otherwise null. A product that does not exist fails with a not_found error, and a link that opens something else is refused. Texts are in Romanian.
+Automatically get Bookzone.ro product on bookzone.ro. Read one product of bookzone.ro, the Romanian online bookshop, from its link, as Search Bookzone.ro products returns it: name, subtitle, authors, publisher, ISBN, price in lei and the producer's recommended price (PRP) with the discount badge, the coupon that lowers the price today (such as the extra discount of the shop's pop-up), pictures, stock or delivery line, home delivery and Easybox locker lines, stock in Bookzone's own bookshops, rating with its breakdown and all the reviews the page holds, Goodreads rating, the lowest price of the book inside a package, the books of a package, specifications, categories and description. The page gives one delivery promise for Romania, which ships_to names; it shows no delivery price except on a product with free delivery, so shipping_price is otherwise null. A product that does not exist fails with a not_found error, and a link that opens something else is refused. Texts are in Romanian.
 
 - Site: bookzone.ro
 - Address: `reduck/bookzone.ro/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/bookzone.ro/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than the price, and what it saves, in the page's words: the discount of the shop's pop-up while it runs, a first order discount, a lower price as a second book. Several are separated by |. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -60,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/bookzone.ro/get-product
 
 ### What does "Get Bookzone.ro product" do?
 
-Read one product of bookzone.ro, the Romanian online bookshop, from its link, as Search Bookzone.ro products returns it: name, subtitle, authors, publisher, ISBN, price in lei and the producer's recommended price (PRP) with the discount badge, pictures, stock or delivery line, home delivery and Easybox locker lines, stock in Bookzone's own bookshops, rating with its breakdown and all the reviews the page holds, Goodreads rating, the lowest price of the book inside a package, the books of a package, specifications, categories and description. The page gives one delivery promise for Romania, which ships_to names; it shows no delivery price except on a product with free delivery, so shipping_price is otherwise null. A product that does not exist fails with a not_found error, and a link that opens something else is refused. Texts are in Romanian.
+Read one product of bookzone.ro, the Romanian online bookshop, from its link, as Search Bookzone.ro products returns it: name, subtitle, authors, publisher, ISBN, price in lei and the producer's recommended price (PRP) with the discount badge, the coupon that lowers the price today (such as the extra discount of the shop's pop-up), pictures, stock or delivery line, home delivery and Easybox locker lines, stock in Bookzone's own bookshops, rating with its breakdown and all the reviews the page holds, Goodreads rating, the lowest price of the book inside a package, the books of a package, specifications, categories and description. The page gives one delivery promise for Romania, which ships_to names; it shows no delivery price except on a product with free delivery, so shipping_price is otherwise null. A product that does not exist fails with a not_found error, and a link that opens something else is refused. Texts are in Romanian.
 
 ### How do I automatically get Bookzone.ro product on bookzone.ro?
 
@@ -76,7 +77,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, isbn, name, price, badges, images, rating, authors, reviews, currency, delivery, ships_to, subtitle, condition, promotion, publisher, categories, list_price, description, store_stock, availability, review_count, goodreads_url, discount_label, shipping_price, specifications, locker_delivery, goodreads_rating, package_products, price_in_package, rating_breakdown, second_book_price, short_description.
+It returns id, url, isbn, name, price, badges, coupon, images, rating, authors, reviews, currency, delivery, ships_to, subtitle, condition, promotion, publisher, categories, list_price, description, store_stock, availability, review_count, goodreads_url, discount_label, shipping_price, specifications, locker_delivery, goodreads_rating, package_products, price_in_package, rating_breakdown, second_book_price, short_description.
 
 ### Do I need to be logged in to bookzone.ro?
 

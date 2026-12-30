@@ -4,7 +4,7 @@ Automatically search Builders South Africa products on builders.co.za. Search Bu
 
 - Site: builders.co.za
 - Address: `reduck/builders.co.za/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

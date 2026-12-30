@@ -4,7 +4,7 @@ Automatically get BenQ US product on benq.com. Read one product of the BenQ US s
 
 - Site: benq.com
 - Address: `reduck/benq.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,15 +28,19 @@ npx @reduck-ai/cli@latest run --script reduck/benq.com/get-product
 - `reviews` (array, required): The first page of reviews, newest first.
 - `sku` (string | null, optional)
 - `price` (number | null, optional): The price to pay, in US dollars. Null when the page shows none.
+- `coupon` (string | null, optional): What the shopper must do to pay less than price. Null: the buy page shows none.
 - `rating` (number | null, optional): Average rating out of 5. Null when no one rated it.
 - `currency` (string | null, optional)
+- `delivery` (string | null, optional): The delivery line as the page writes it. Null: the buy page shows none.
 - `features` (array, optional)
+- `ships_to` (string | null, optional): The place the page names for delivery. Null: the page names none, its delivery is for the US.
 - `condition` (string | null, optional)
 - `in_the_box` (array, optional)
 - `list_price` (number | null, optional): The struck-through price, in US dollars. Null when the page shows none.
 - `price_text` (string | null, optional)
 - `availability` (string | null, optional): The stock message, for example "This item is temporarily out of stock.", else the buy button, for example "Add to Cart".
 - `review_count` (integer | null, optional)
+- `shipping_price` (number | null, optional): What delivery adds to price. Null: the buy page shows no delivery price.
 - `list_price_text` (string | null, optional)
 
 ## FAQ
@@ -59,7 +63,7 @@ Required: url.
 
 ### What does it return?
 
-It returns sku, url, name, price, images, rating, buy_url, reviews, currency, features, condition, in_the_box, list_price, price_text, availability, review_count, list_price_text.
+It returns sku, url, name, price, coupon, images, rating, buy_url, reviews, currency, delivery, features, ships_to, condition, in_the_box, list_price, price_text, availability, review_count, shipping_price, list_price_text.
 
 ### Do I need to be logged in to benq.com?
 

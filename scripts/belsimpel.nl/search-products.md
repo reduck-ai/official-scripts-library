@@ -4,7 +4,7 @@ Automatically search Belsimpel products on belsimpel.nl. Search Belsimpel.nl (Du
 
 - Site: belsimpel.nl
 - Address: `reduck/belsimpel.nl/search-products`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

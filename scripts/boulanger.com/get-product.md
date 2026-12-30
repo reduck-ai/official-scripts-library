@@ -4,7 +4,7 @@ Automatically get Boulanger product on boulanger.com. Get the details of one Bou
 
 - Site: boulanger.com
 - Address: `reduck/boulanger.com/get-product`
-- Updated: 2026-12-22 (v14)
+- Updated: 2026-12-28 (v16)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,10 +29,12 @@ npx @reduck-ai/cli@latest run --script reduck/boulanger.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string | null, required)
+- `coupon` (string | null, required): The page's offers that lower what the shopper pays, in French as written, joined with " ; ": a cashback to claim (Offre de remboursement : 30€ remboursés), a discount for Club+/Infinity members, or a credit on their account. Not included in price. Null when the page shows none.
+- `offers` (array, required): Every offer the page lists beside the price, as written: the coupons, and rentals and gifts.
 - `ean` (string | null, optional)
 - `brand` (string | null, optional)
 - `grade` (string | null, optional): The grade of a refurbished offer as the page shows it, for example Bon état or Excellent état. Null for a new product.
-- `price` (number | null, optional): Price in euros.
+- `price` (number | null, optional): Price in euros, before any cashback or member discount of coupon.
 - `images` (array, optional)
 - `rating` (number | null, optional): Average stars out of 5, null when there are no reviews.
 - `seller` (string | null, optional): boulanger, or the marketplace seller. Null only for a product with no offer.
@@ -74,7 +76,7 @@ Required: id. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, grade, price, images, rating, seller, currency, delivery, offer_id, ships_to, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, shipping_price, delivery_options, product_condition, schema_availability.
+It returns id, ean, url, name, brand, grade, price, coupon, images, offers, rating, seller, currency, delivery, offer_id, ships_to, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, shipping_price, delivery_options, product_condition, schema_availability.
 
 ### Do I need to be logged in to boulanger.com?
 

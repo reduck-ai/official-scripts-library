@@ -1,10 +1,10 @@
 # Get blinkit product
 
-Automatically get blinkit product on blinkit.com. Read one product of blinkit.com (India) from its link or its id: name, brand, unit, price and MRP in rupees, discount, gallery pictures, stock, the delivery time blinkit shows, its pack sizes with their prices, its categories and the details its page lists (description, ingredients, shelf life…). Prices, stock and delivery time are those of the store that serves the browser's area. blinkit shows no ratings or reviews. A product that blinkit no longer has fails with a user error.
+Automatically get blinkit product on blinkit.com. Read one product of blinkit.com (India) from its link or its id: name, brand, unit, price and MRP in rupees, discount, gallery pictures, stock, the delivery time blinkit shows, its pack sizes with their prices, its categories and the details its page lists (description, ingredients, shelf life…). Prices, stock and delivery time are those of the store that serves the pincode given, or blinkit's default area (in Gurugram) without one. A product out of stock has no price, as on its page. blinkit shows no ratings or reviews. A product that blinkit no longer has, or a pincode it does not find or deliver to, fails with a user error.
 
 - Site: blinkit.com
 - Address: `reduck/blinkit.com/get-product`
-- Updated: 2026-12-21 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,14 +28,15 @@ npx @reduck-ai/cli@latest run --script reduck/blinkit.com/get-product
 - `product_id` (string, required)
 - `unit` (string | null, optional)
 - `brand` (string | null, optional)
-- `price` (number | null, optional)
+- `price` (number | null, optional): Null when the product is out of stock: blinkit then shows no price.
+- `coupon` (string | null, optional): Null: blinkit shows no coupon on its products.
 - `images` (array, optional)
 - `rating` (number | null, optional): Null: blinkit shows no ratings.
 - `details` (array, optional)
 - `currency` (string | null, optional)
-- `delivery` (string | null, optional)
+- `delivery` (string | null, optional): The delivery time blinkit shows for the place, such as Delivery in 8 minutes. Null when the product is out of stock.
 - `in_stock` (boolean, optional)
-- `ships_to` (string | null, optional): The delivery place blinkit's header names, such as Bengaluru, Karnataka 560001, India. Null when it names none (blinkit's default area).
+- `ships_to` (string | null, optional): The delivery place blinkit's header names, such as Bengaluru, Karnataka 560001, India.
 - `variants` (array, optional)
 - `condition` (string | null, optional)
 - `inventory` (integer | null, optional)
@@ -43,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/blinkit.com/get-product
 - `list_price` (number | null, optional)
 - `price_note` (string | null, optional)
 - `price_text` (string | null, optional)
-- `availability` (string | null, optional)
+- `availability` (string | null, optional): Out of stock, or the delivery time of a product in stock.
 - `review_count` (integer | null, optional): Null: blinkit shows no reviews.
 - `discount_label` (string | null, optional)
 - `shipping_price` (number | null, optional): Null: blinkit's delivery fee depends on the cart.
@@ -53,7 +54,7 @@ npx @reduck-ai/cli@latest run --script reduck/blinkit.com/get-product
 
 ### What does "Get blinkit product" do?
 
-Read one product of blinkit.com (India) from its link or its id: name, brand, unit, price and MRP in rupees, discount, gallery pictures, stock, the delivery time blinkit shows, its pack sizes with their prices, its categories and the details its page lists (description, ingredients, shelf life…). Prices, stock and delivery time are those of the store that serves the browser's area. blinkit shows no ratings or reviews. A product that blinkit no longer has fails with a user error.
+Read one product of blinkit.com (India) from its link or its id: name, brand, unit, price and MRP in rupees, discount, gallery pictures, stock, the delivery time blinkit shows, its pack sizes with their prices, its categories and the details its page lists (description, ingredients, shelf life…). Prices, stock and delivery time are those of the store that serves the pincode given, or blinkit's default area (in Gurugram) without one. A product out of stock has no price, as on its page. blinkit shows no ratings or reviews. A product that blinkit no longer has, or a pincode it does not find or deliver to, fails with a user error.
 
 ### How do I automatically get blinkit product on blinkit.com?
 
@@ -69,7 +70,7 @@ Optional: url, zipCode, product_id.
 
 ### What does it return?
 
-It returns url, name, unit, brand, price, images, rating, details, currency, delivery, in_stock, ships_to, variants, condition, inventory, categories, list_price, price_note, price_text, product_id, availability, review_count, discount_label, shipping_price, list_price_text.
+It returns url, name, unit, brand, price, coupon, images, rating, details, currency, delivery, in_stock, ships_to, variants, condition, inventory, categories, list_price, price_note, price_text, product_id, availability, review_count, discount_label, shipping_price, list_price_text.
 
 ### Do I need to be logged in to blinkit.com?
 

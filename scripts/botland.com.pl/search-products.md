@@ -4,7 +4,7 @@ Automatically search Botland products on botland.com.pl. Search Botland (botland
 
 - Site: botland.com.pl
 - Address: `reduck/botland.com.pl/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

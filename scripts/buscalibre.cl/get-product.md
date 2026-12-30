@@ -4,7 +4,7 @@ Automatically get Buscalibre Chile product on buscalibre.cl. Read one product of
 
 - Site: buscalibre.cl
 - Address: `reduck/buscalibre.cl/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,12 +26,14 @@ npx @reduck-ai/cli@latest run --script reduck/buscalibre.cl/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than the price, in the page's words. Null: Buscalibre's product pages show no coupon.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5. Null when no one rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
 - `ships_to` (string | null, required)
 - `condition` (string | null, required): For example "Libro Nuevo" or "Libro Usado (Buen Estado)". Null for an ebook or a product out of stock.
+- `list_price` (number | null, required): The struck-through price. Null when none is shown.
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): Null: the page shows no delivery price.
@@ -43,7 +45,6 @@ npx @reduck-ai/cli@latest run --script reduck/buscalibre.cl/get-product
 - `publisher` (string | null, optional)
 - `attributes` (object, optional)
 - `categories` (array, optional)
-- `list_price` (number | null, optional): The struck-through price. Null when none is shown.
 - `price_text` (string | null, optional)
 - `description` (string | null, optional)
 
@@ -67,7 +68,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, isbn, name, price, author, images, offers, rating, reviews, currency, delivery, discount, ships_to, condition, publisher, attributes, categories, list_price, price_text, description, availability, review_count, shipping_price.
+It returns id, url, isbn, name, price, author, coupon, images, offers, rating, reviews, currency, delivery, discount, ships_to, condition, publisher, attributes, categories, list_price, price_text, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to buscalibre.cl?
 

@@ -4,7 +4,7 @@ Automatically get Best Buy product on bestbuy.com. Get one Best Buy (US) product
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/get-product`
-- Updated: 2026-12-27 (v13)
+- Updated: 2026-12-28 (v14)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -51,10 +51,10 @@ npx @reduck-ai/cli@latest run --script reduck/bestbuy.com/get-product
 - `delivery` (string | null, optional): The shipping line the page shows for zipCode, in its words: the price, then the delivery date on a second line ("Shipping – $5.49\nWed, Dec 9", "Shipping – FREE\nMon, Dec 14"), or "Shipping not available for this item" for a product sold by reservation that cannot ship. Store pickup, which depends on the store nearest the browser, is not part of it. Null when the page shows no shipping line (sold out, inactive) or Best Buy answered nothing for zipCode.
 - `shipping` (object | null, optional): Shipping to zipCode. Null when Best Buy answered nothing for it.
 - `image_url` (string | null, optional)
+- `list_price` (number | null, optional): The price before a discount that the page strikes through beside price. Null when it strikes none.
 - `description` (string | null, optional)
 - `button_state` (string | null, optional): Best Buy's state of the add-to-cart button, e.g. ADD_TO_CART, SOLD_OUT, COMING_SOON.
 - `price_message` (string | null, optional)
-- `regular_price` (number | null, optional)
 - `shipping_price` (number | null, optional): What shipping to zipCode adds to price, in US dollars, as the page's shipping line shows it (delivery): 0 when it says FREE. It is the shipping option the page shows, which is not always the first of shipping.options. Null when the page shows no shipping price: sold out, shipping not available, an inactive product, or no answer from Best Buy for zipCode.
 - `specifications` (array, optional)
 - `can_add_to_cart` (boolean, optional): True when Best Buy's button state is ADD_TO_CART. A product sold by reservation (is_constrained_high_velocity) can be true while its page shows no button to buy.
@@ -80,7 +80,7 @@ Required: sku. Optional: zipCode.
 
 ### What does it return?
 
-It returns sku, upc, url, name, brand, model, price, coupon, images, offers, rating, seller, status, savings, category, currency, delivery, shipping, ships_to, condition, image_url, description, availability, button_state, review_count, price_message, rating_source, regular_price, shipping_price, specifications, can_add_to_cart, sold_by_best_buy, is_constrained_high_velocity.
+It returns sku, upc, url, name, brand, model, price, coupon, images, offers, rating, seller, status, savings, category, currency, delivery, shipping, ships_to, condition, image_url, list_price, description, availability, button_state, review_count, price_message, rating_source, shipping_price, specifications, can_add_to_cart, sold_by_best_buy, is_constrained_high_velocity.
 
 ### Do I need to be logged in to bestbuy.com?
 

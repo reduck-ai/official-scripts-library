@@ -1,10 +1,10 @@
 # Get Bilka product
 
-Automatically get Bilka product on bilka.dk. Read one product page of bilka.dk (Denmark) from its link or its product id, as Search Bilka products returns them: name, brand, price in Danish kroner, the price before a discount (Før), badges such as "Spar 50%", offer dates, pictures, online stock line ("På lager online (5+)", "Ikke på lager online", "Sælges ikke online"), Click & Collect line, purchase limit, energy class, EAN, description, specifications, breadcrumb, and every variant with its price and link. With zipCode, a Danish postcode, it asks the page's delivery panel for that postcode and returns the options with their expected date and price: delivery is the first option it lists that is not a pickup in a store, shipping_price its price, ships_to the postcode. Without zipCode the page names no place and no delivery price, so these are null; they are null too for a product not sold online, or when the panel gives no answer (delivery_message then holds what it says). Wine and other goods sold by the case are priced per case, with the unit price in price_notes. Bilka shows no ratings or reviews. An unknown product fails with a not found error.
+Automatically get Bilka product on bilka.dk. Read one product page of bilka.dk (Denmark) from its link or its product id, as Search Bilka products returns them: name, brand, price in Danish kroner, the price before a discount (Før), the member price that the page shows for Salling Group Plus members ("Plus pris 49,-", in coupon), badges such as "Spar 50%", offer dates, pictures, online stock line ("På lager online (5+)", "Ikke på lager online", "Sælges ikke online"), Click & Collect line, purchase limit, energy class, EAN, description, specifications, breadcrumb, and every variant with its price and link. With zipCode, a Danish postcode, it asks the page's delivery panel for that postcode and returns the options with their expected date and price: delivery is the first option it lists that is not a pickup in a store, shipping_price its price, ships_to the postcode. Without zipCode the page names no place and no delivery price, so these are null; they are null too for a product not sold online, or when the panel gives no answer (delivery_message then holds what it says). Wine and other goods sold by the case are priced per case, with the unit price in price_notes. Bilka shows no ratings or reviews. An unknown product fails with a not found error.
 
 - Site: bilka.dk
 - Address: `reduck/bilka.dk/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/bilka.dk/get-product
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
 - `badges` (array, optional)
+- `coupon` (string | null, optional): The lower price the page shows for members of Salling Group Plus, in its words ("Plus pris 49,-"). Null when it shows none.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `summary` (string | null, optional)
@@ -60,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/bilka.dk/get-product
 
 ### What does "Get Bilka product" do?
 
-Read one product page of bilka.dk (Denmark) from its link or its product id, as Search Bilka products returns them: name, brand, price in Danish kroner, the price before a discount (Før), badges such as "Spar 50%", offer dates, pictures, online stock line ("På lager online (5+)", "Ikke på lager online", "Sælges ikke online"), Click & Collect line, purchase limit, energy class, EAN, description, specifications, breadcrumb, and every variant with its price and link. With zipCode, a Danish postcode, it asks the page's delivery panel for that postcode and returns the options with their expected date and price: delivery is the first option it lists that is not a pickup in a store, shipping_price its price, ships_to the postcode. Without zipCode the page names no place and no delivery price, so these are null; they are null too for a product not sold online, or when the panel gives no answer (delivery_message then holds what it says). Wine and other goods sold by the case are priced per case, with the unit price in price_notes. Bilka shows no ratings or reviews. An unknown product fails with a not found error.
+Read one product page of bilka.dk (Denmark) from its link or its product id, as Search Bilka products returns them: name, brand, price in Danish kroner, the price before a discount (Før), the member price that the page shows for Salling Group Plus members ("Plus pris 49,-", in coupon), badges such as "Spar 50%", offer dates, pictures, online stock line ("På lager online (5+)", "Ikke på lager online", "Sælges ikke online"), Click & Collect line, purchase limit, energy class, EAN, description, specifications, breadcrumb, and every variant with its price and link. With zipCode, a Danish postcode, it asks the page's delivery panel for that postcode and returns the options with their expected date and price: delivery is the first option it lists that is not a pickup in a store, shipping_price its price, ships_to the postcode. Without zipCode the page names no place and no delivery price, so these are null; they are null too for a product not sold online, or when the panel gives no answer (delivery_message then holds what it says). Wine and other goods sold by the case are priced per case, with the unit price in price_notes. Bilka shows no ratings or reviews. An unknown product fails with a not found error.
 
 ### How do I automatically get Bilka product on bilka.dk?
 
@@ -76,7 +77,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, sku, url, gtin, name, brand, price, badges, images, rating, summary, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, price_text, description, price_notes, availability, energy_class, max_quantity, online_stock, review_count, store_pickup, offer_validity, shipping_price, specifications, list_price_text, delivery_message, delivery_options.
+It returns id, sku, url, gtin, name, brand, price, badges, coupon, images, rating, summary, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, price_text, description, price_notes, availability, energy_class, max_quantity, online_stock, review_count, store_pickup, offer_validity, shipping_price, specifications, list_price_text, delivery_message, delivery_options.
 
 ### Do I need to be logged in to bilka.dk?
 

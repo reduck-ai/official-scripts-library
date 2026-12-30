@@ -1,10 +1,10 @@
 # List Boot Barn deals
 
-Automatically list Boot Barn deals on bootbarn.com. List the marked-down products of bootbarn.com (US), 24 at a time, from its Sale section: All Sale by default, or one of the sale and promotion pages of its Sale menu (men's sale boots, women's sale boots, kids' sale, holiday promotions…) by the id given in tabs. Each deal has its id, url, name, brand, price in US dollars, the original price and the savings label when the card shows them (for example "30% Total Savings"), its promotion line, badges and picture. Also returns the tabs found in the site's Sale menu, the total count of the page, its sort orders and filters. Promotion pages change with Boot Barn's events; a page that has no product returns an empty list. Pass page for the next 24.
+Automatically list Boot Barn deals on bootbarn.com. List the marked-down products of bootbarn.com (US), 24 at a time, from its Sale section: All Sale by default, or one of the sale and promotion pages of its Sale menu (men's sale boots, women's sale boots, kids' sale, holiday promotions…) by the id given in tabs. Each deal has its id, url, name, brand, price in US dollars, the original price and the savings label when the card shows them (for example "30% Total Savings"), its promotion line, the coupon to earn (for example "2 for $88"), badges and picture. Also returns the tabs found in the site's Sale menu, the total count of the page, its sort orders and filters. Promotion pages change with Boot Barn's events; a page that has no product returns an empty list. Pass page for the next 24.
 
 - Site: bootbarn.com
 - Address: `reduck/bootbarn.com/list_deals`
-- Updated: 2026-12-24 (v3)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/bootbarn.com/list_deals
 
 ### What does "List Boot Barn deals" do?
 
-List the marked-down products of bootbarn.com (US), 24 at a time, from its Sale section: All Sale by default, or one of the sale and promotion pages of its Sale menu (men's sale boots, women's sale boots, kids' sale, holiday promotions…) by the id given in tabs. Each deal has its id, url, name, brand, price in US dollars, the original price and the savings label when the card shows them (for example "30% Total Savings"), its promotion line, badges and picture. Also returns the tabs found in the site's Sale menu, the total count of the page, its sort orders and filters. Promotion pages change with Boot Barn's events; a page that has no product returns an empty list. Pass page for the next 24.
+List the marked-down products of bootbarn.com (US), 24 at a time, from its Sale section: All Sale by default, or one of the sale and promotion pages of its Sale menu (men's sale boots, women's sale boots, kids' sale, holiday promotions…) by the id given in tabs. Each deal has its id, url, name, brand, price in US dollars, the original price and the savings label when the card shows them (for example "30% Total Savings"), its promotion line, the coupon to earn (for example "2 for $88"), badges and picture. Also returns the tabs found in the site's Sale menu, the total count of the page, its sort orders and filters. Promotion pages change with Boot Barn's events; a page that has no product returns an empty list. Pass page for the next 24.
 
 ### How do I automatically list Boot Barn deals on bootbarn.com?
 

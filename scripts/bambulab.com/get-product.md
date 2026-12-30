@@ -4,7 +4,7 @@ Automatically get Bambu Lab store product on bambulab.com. Read one product of t
 
 - Site: bambulab.com
 - Address: `reduck/bambulab.com/get-product`
-- Updated: 2026-12-28 (v6)
+- Updated: 2026-12-29 (v7)
 - Author: Reduck AI (reduck)
 
 ## Run it

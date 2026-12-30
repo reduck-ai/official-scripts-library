@@ -4,7 +4,7 @@ Automatically search BenQ US products on benq.com. Search the products of the Be
 
 - Site: benq.com
 - Address: `reduck/benq.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

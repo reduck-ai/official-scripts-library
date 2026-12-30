@@ -4,7 +4,7 @@ Automatically list Books-A-Million deals on booksamillion.com. List the offers o
 
 - Site: booksamillion.com
 - Address: `reduck/booksamillion.com/list_deals`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

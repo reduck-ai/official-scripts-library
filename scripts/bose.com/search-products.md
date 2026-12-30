@@ -1,10 +1,10 @@
 # Search Bose US products
 
-Automatically search Bose US products on bose.com. Search Bose's US store (bose.com) by free-text query, with the store's sort orders and its filters (features, activity, color, new...). Returns the total the store counts, the products of the Products section in page order up to limit, then the Accessories section, each with section, name, product id, variant id and color, URL, price and price before the discount in USD, deal label and amount off, stock, condition (Refurbished) and picture, plus the filters the page offers (name and value to pass back in refinements). When the store answers a search with a category page (refurbished, sale, soundbar), returns that page's products. The store shows no delivery line in its results: get-product gives it for a ZIP code. Nothing found: total 0 and items empty.
+Automatically search Bose US products on bose.com. Search Bose's US store (bose.com) by free-text query, with the store's sort orders and its filters (features, activity, color, new...). Returns the total the store counts, the products of the Products section in page order up to limit, then the Accessories section, each with section, name, product id, variant id and color, URL, price and price before the discount in USD, deal label and amount off, the coupon the page shows with its conditions (such as 10% off a first purchase), stock, condition (Refurbished) and picture, plus the filters the page offers (name and value to pass back in refinements). When the store answers a search with a category page (refurbished, sale, soundbar), returns that page's products. The store shows no delivery line in its results: get-product gives it for a ZIP code. Nothing found: total 0 and items empty.
 
 - Site: bose.com
 - Address: `reduck/bose.com/search-products`
-- Updated: 2026-12-24 (v4)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/bose.com/search-products
 
 ### What does "Search Bose US products" do?
 
-Search Bose's US store (bose.com) by free-text query, with the store's sort orders and its filters (features, activity, color, new...). Returns the total the store counts, the products of the Products section in page order up to limit, then the Accessories section, each with section, name, product id, variant id and color, URL, price and price before the discount in USD, deal label and amount off, stock, condition (Refurbished) and picture, plus the filters the page offers (name and value to pass back in refinements). When the store answers a search with a category page (refurbished, sale, soundbar), returns that page's products. The store shows no delivery line in its results: get-product gives it for a ZIP code. Nothing found: total 0 and items empty.
+Search Bose's US store (bose.com) by free-text query, with the store's sort orders and its filters (features, activity, color, new...). Returns the total the store counts, the products of the Products section in page order up to limit, then the Accessories section, each with section, name, product id, variant id and color, URL, price and price before the discount in USD, deal label and amount off, the coupon the page shows with its conditions (such as 10% off a first purchase), stock, condition (Refurbished) and picture, plus the filters the page offers (name and value to pass back in refinements). When the store answers a search with a category page (refurbished, sale, soundbar), returns that page's products. The store shows no delivery line in its results: get-product gives it for a ZIP code. Nothing found: total 0 and items empty.
 
 ### How do I automatically search Bose US products on bose.com?
 

@@ -4,7 +4,7 @@ Automatically search AutoZone Mexico products on autozone.com.mx. Search autozon
 
 - Site: autozone.com.mx
 - Address: `reduck/autozone.com.mx/search-products`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

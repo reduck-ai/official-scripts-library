@@ -4,7 +4,7 @@ Automatically search Brown Thomas products on brownthomas.com. Search Brown Thom
 
 - Site: brownthomas.com
 - Address: `reduck/brownthomas.com/search-products`
-- Updated: 2026-12-25 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

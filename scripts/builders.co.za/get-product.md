@@ -4,7 +4,7 @@ Automatically get Builders South Africa product on builders.co.za. Fetch one pro
 
 - Site: builders.co.za
 - Address: `reduck/builders.co.za/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/builders.co.za/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): Null: the site shows no coupon on a product page.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -72,7 +73,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, deal, name, brand, price, images, pickup, rating, reviews, currency, delivery, in_stock, ships_to, condition, attributes, breadcrumb, highlights, list_price, price_note, product_id, description, online_only, availability, review_count, return_policy, shipping_price, rating_breakdown.
+It returns id, ean, url, deal, name, brand, price, coupon, images, pickup, rating, reviews, currency, delivery, in_stock, ships_to, condition, attributes, breadcrumb, highlights, list_price, price_note, product_id, description, online_only, availability, review_count, return_policy, shipping_price, rating_breakdown.
 
 ### Do I need to be logged in to builders.co.za?
 

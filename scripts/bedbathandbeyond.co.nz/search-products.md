@@ -4,7 +4,7 @@ Automatically search Bed Bath & Beyond NZ products on bedbathandbeyond.co.nz. Se
 
 - Site: bedbathandbeyond.co.nz
 - Address: `reduck/bedbathandbeyond.co.nz/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

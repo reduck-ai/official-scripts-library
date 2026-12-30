@@ -4,7 +4,7 @@ Automatically get B&H product on bhphotovideo.com. Get one B&H Photo Video produ
 
 - Site: bhphotovideo.com
 - Address: `reduck/bhphotovideo.com/get-product`
-- Updated: 2026-12-25 (v10)
+- Updated: 2026-12-28 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,7 +32,8 @@ npx @reduck-ai/cli@latest run --script reduck/bhphotovideo.com/get-product
 - `name` (string | null, required)
 - `gtin` (string | null, optional)
 - `brand` (string | null, optional)
-- `price` (number | null, optional): The price to pay. Null when the page shows none, as for a price B&H gives only in the cart.
+- `price` (number | null, optional): The price to pay without the coupon. Null when the page shows none, as for a price B&H gives only in the cart.
+- `coupon` (string | null, optional): What the shopper must do to pay less than price, in the page's words: a coupon (Clip Coupon - Save $5.00, or $29.90 coupon applied in cart when B&H takes it off in the cart by itself), a quantity discount or a mail-in rebate, separated by a semicolon. price never includes it. Null when the page shows none.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string, optional)
@@ -70,7 +71,7 @@ Required: product. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, images, rating, seller, currency, delivery, ships_to, variants, available, bh_number, condition, list_price, mfr_number, availability, review_count, stock_status, shipping_price.
+It returns id, url, gtin, name, brand, price, coupon, images, rating, seller, currency, delivery, ships_to, variants, available, bh_number, condition, list_price, mfr_number, availability, review_count, stock_status, shipping_price.
 
 ### Do I need to be logged in to bhphotovideo.com?
 

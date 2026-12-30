@@ -4,7 +4,7 @@ Automatically search bol.com products on bol.com. Search bol.com and get one pag
 
 - Site: bol.com
 - Address: `reduck/bol.com/search-products`
-- Updated: 2026-12-27 (v11)
+- Updated: 2026-12-28 (v12)
 - Author: Reduck AI (reduck)
 
 ## About

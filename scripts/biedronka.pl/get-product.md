@@ -1,10 +1,10 @@
 # Get Biedronka product
 
-Automatically get Biedronka product on biedronka.pl. Read one Biedronka product from its link or its number. A product of the online shop (home.biedronka.pl) gives its name, brand, price in złoty, the crossed-out price with the label that says what it is, the unit price, the promotion's dates and the regular price, badges, pictures, stock or delivery line, free delivery, sizes and other options, EAN, description, attributes and manufacturer. A link to one of this week's store offers (www.biedronka.pl/pl/product,id,…) gives its name, price, picture, description and the dates of the offer; sold says which of the two it is. Biedronka shows no ratings or reviews, and delivers in Poland at one price list, with no place to choose. A link that opens another product is refused.
+Automatically get Biedronka product on biedronka.pl. Read one Biedronka product from its link or its number. A product of the online shop (home.biedronka.pl) gives its name, brand, price in złoty, coupon, promotions, the crossed-out price with the label that says what it is, the unit price, the promotion's dates and the regular price, badges, pictures, stock or delivery line, free delivery, sizes and other options, EAN, description, attributes and manufacturer. coupon is what the shopper must do to pay less than price, never taken off it, with its condition and end date: type a code once signed in, or buy several. promotions has every offer the page explains, also one that only lowers the price of another product. A link to one of this week's store offers (www.biedronka.pl/pl/product,id,…) gives its name, price, picture, description and the dates of the offer; sold says which of the two it is. Biedronka shows no ratings or reviews, and delivers in Poland at one price list, with no place to choose. A link that opens another product is refused.
 
 - Site: biedronka.pl
 - Address: `reduck/biedronka.pl/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/biedronka.pl/get-product
 - `brand` (string | null, required)
 - `price` (number | null, required)
 - `badges` (array, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words with its condition and end date: type a code in the basket once signed in, or buy several. price never includes it. Null when the page shows none, and when its offer only lowers the price of another product.
 - `images` (array, required)
 - `rating` (number | null, required): Null: the site shows no ratings.
 - `options` (array, required)
@@ -41,6 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/biedronka.pl/get-product
 - `breadcrumb` (array, required)
 - `list_price` (number | null, required): The crossed-out price; list_price_label says what it is. Null when the page shows none.
 - `price_text` (string | null, required): The price as the page writes it, with its unit on a store offer.
+- `promotions` (array, required): Every offer the page explains, the coupon's included, and those that lower the price of another product bought with this one.
 - `description` (string | null, required)
 - `price_label` (string | null, required): The label under the price of a store offer, for example SUPERCENA.
 - `availability` (string | null, required): The stock line when the page shows one (unavailable, few pieces left), else the first delivery line. For a store offer, its dates.
@@ -57,7 +59,7 @@ npx @reduck-ai/cli@latest run --script reduck/biedronka.pl/get-product
 
 ### What does "Get Biedronka product" do?
 
-Read one Biedronka product from its link or its number. A product of the online shop (home.biedronka.pl) gives its name, brand, price in złoty, the crossed-out price with the label that says what it is, the unit price, the promotion's dates and the regular price, badges, pictures, stock or delivery line, free delivery, sizes and other options, EAN, description, attributes and manufacturer. A link to one of this week's store offers (www.biedronka.pl/pl/product,id,…) gives its name, price, picture, description and the dates of the offer; sold says which of the two it is. Biedronka shows no ratings or reviews, and delivers in Poland at one price list, with no place to choose. A link that opens another product is refused.
+Read one Biedronka product from its link or its number. A product of the online shop (home.biedronka.pl) gives its name, brand, price in złoty, coupon, promotions, the crossed-out price with the label that says what it is, the unit price, the promotion's dates and the regular price, badges, pictures, stock or delivery line, free delivery, sizes and other options, EAN, description, attributes and manufacturer. coupon is what the shopper must do to pay less than price, never taken off it, with its condition and end date: type a code once signed in, or buy several. promotions has every offer the page explains, also one that only lowers the price of another product. A link to one of this week's store offers (www.biedronka.pl/pl/product,id,…) gives its name, price, picture, description and the dates of the offer; sold says which of the two it is. Biedronka shows no ratings or reviews, and delivers in Poland at one price list, with no place to choose. A link that opens another product is refused.
 
 ### How do I automatically get Biedronka product on biedronka.pl?
 
@@ -73,7 +75,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, ean, url, name, sold, brand, price, badges, images, rating, options, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, price_text, description, price_label, availability, manufacturer, review_count, price_details, discount_label, shipping_price, delivery_details, list_price_label, short_description.
+It returns id, ean, url, name, sold, brand, price, badges, coupon, images, rating, options, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, price_text, promotions, description, price_label, availability, manufacturer, review_count, price_details, discount_label, shipping_price, delivery_details, list_price_label, short_description.
 
 ### Do I need to be logged in to biedronka.pl?
 

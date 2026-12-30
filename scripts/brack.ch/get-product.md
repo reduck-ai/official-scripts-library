@@ -1,10 +1,10 @@
 # Get a brack.ch product
 
-Automatically get a brack.ch product on brack.ch. Read one product of the Swiss shop brack.ch from its link or its article number: name, brand, subtitle, price in CHF and price before a discount, pictures, the stock line and count, the delivery date and the shipping line as the page writes them, rating and review count, variants (colour, size...) with their links, key points, manufacturer number, EAN, warranty and breadcrumbs. A link that leads to another product is refused and names it.
+Automatically get a brack.ch product on brack.ch. Read one product of the Swiss shop brack.ch from its link or its article number: name, brand, subtitle, price in CHF and price before a discount, what to do to pay less (a cashback, bulk prices, Brack Plus membership), pictures, the stock line and count, the delivery date and the shipping line as the page writes them, rating and review count, labels, variants (colour, size...) with their links, key points, manufacturer number, EAN, warranty and breadcrumbs. A link that leads to another product is refused and names it.
 
 - Site: brack.ch
 - Address: `reduck/brack.ch/get-product`
-- Updated: 2026-12-25 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,7 +25,8 @@ npx @reduck-ai/cli@latest run --script reduck/brack.ch/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
+- `price` (number | null, required): The price of one piece, without the coupon. On a product with bulk prices, the page selects the largest quantity and draws its price first; that one is in coupon.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words: claim a cashback ("Cashback CHF 150"), buy several ("Mengenrabatt: 3 Stück 9.99 / Stk. -10%, 6 Stück 8.88 / Stk. -20%"), or be a member of Brack Plus, the shop's free membership ("Brack Plus: Noch kein Mitglied?"; the site does not say the member price). Several are separated by a semicolon. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -54,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/brack.ch/get-product
 
 ### What does "Get a brack.ch product" do?
 
-Read one product of the Swiss shop brack.ch from its link or its article number: name, brand, subtitle, price in CHF and price before a discount, pictures, the stock line and count, the delivery date and the shipping line as the page writes them, rating and review count, variants (colour, size...) with their links, key points, manufacturer number, EAN, warranty and breadcrumbs. A link that leads to another product is refused and names it.
+Read one product of the Swiss shop brack.ch from its link or its article number: name, brand, subtitle, price in CHF and price before a discount, what to do to pay less (a cashback, bulk prices, Brack Plus membership), pictures, the stock line and count, the delivery date and the shipping line as the page writes them, rating and review count, labels, variants (colour, size...) with their links, key points, manufacturer number, EAN, warranty and breadcrumbs. A link that leads to another product is refused and names it.
 
 ### How do I automatically get a brack.ch product on brack.ch?
 
@@ -70,7 +71,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, intro, price, stock, images, labels, rating, restock, currency, delivery, shipping, ships_to, subtitle, variants, condition, key_points, list_price, breadcrumbs, availability, review_count, shipping_price, warranty_months, manufacturer_number.
+It returns id, ean, url, name, brand, intro, price, stock, coupon, images, labels, rating, restock, currency, delivery, shipping, ships_to, subtitle, variants, condition, key_points, list_price, breadcrumbs, availability, review_count, shipping_price, warranty_months, manufacturer_number.
 
 ### Do I need to be logged in to brack.ch?
 

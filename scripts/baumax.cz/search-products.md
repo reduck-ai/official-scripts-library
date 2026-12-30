@@ -4,7 +4,7 @@ Automatically search Baumax.cz products on baumax.cz. Search the Czech DIY and f
 
 - Site: baumax.cz
 - Address: `reduck/baumax.cz/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

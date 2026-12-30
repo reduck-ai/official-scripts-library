@@ -4,7 +4,7 @@ Automatically search Bob Shop products on bobshop.co.za. Search Bob Shop (bobsho
 
 - Site: bobshop.co.za
 - Address: `reduck/bobshop.co.za/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

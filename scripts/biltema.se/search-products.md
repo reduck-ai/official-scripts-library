@@ -4,7 +4,7 @@ Automatically search Biltema Sweden products on biltema.se. Search Biltema's Swe
 
 - Site: biltema.se
 - Address: `reduck/biltema.se/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

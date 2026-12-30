@@ -4,7 +4,7 @@ Automatically get bol.com product on bol.com. Get one bol.com product: title, br
 
 - Site: bol.com
 - Address: `reduck/bol.com/get-product`
-- Updated: 2026-12-27 (v13)
+- Updated: 2026-12-28 (v14)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,7 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/bol.com/get-product
 
 - `product` (string, required): A bol.com product id as returned by Search bol.com products (for example 9300000000353594), or the link of a bol.com product page.
 - `country` (string, optional): The country of the store, as bol.com's country picker offers it: NL (Netherlands) or BE (Belgium). Prices, stock and delivery are those of that country.
-- `zipCode` (string, optional): A postcode of the Netherlands (for example 9711LM), set as the page's own location dialog does: the delivery options are then those of that postcode, and ships_to names it. Only with country NL: bol.com's Belgian store has no postcode picker, and a zipCode with country BE fails.
+- `zipCode` (string, optional): A postcode of the Netherlands (for example 9711LM), set as the page's own location dialog does: the delivery options are then those of that postcode, and ships_to names it. The pages of some products have no such dialog: ships_to then names the country, for which their delivery line is. Only with country NL: bol.com's Belgian store has no postcode picker, and a zipCode with country BE fails.
 
 ## Output
 
@@ -32,6 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/bol.com/get-product
 - `coupon` (string | null, required): What the shopper must do to pay less than price, and what it saves, in the page's words, in Dutch, with its condition: "Bespaar direct € 2,00 met deze Select-deal" (with a Select membership), "2 × 12,34 (5% korting)" (the price of each when buying 2), "2 + 1 gratis: 2+1 gratis op wasstrip". Several are separated by "; ". Null when the page shows none.
 - `ships_to` (string | null, required): The place the page names for its delivery, as it writes it: the postcode when zipCode is set (for example 9711LM), else the country of the store (Nederland or België).
 - `productId` (string, required)
+- `list_price` (number | null, required): The price before a discount that the page strikes through beside price. Null when it strikes none: bol.com writes its advised and usual prices without striking them, see reference_price.
 - `brand` (string | null, optional)
 - `price` (number | null, optional): The price of the best offer, the one the page shows first, without the coupon. Null when no offer is on sale.
 - `images` (array, optional): Every picture of the product page, main one first, each in its largest size.
@@ -48,8 +49,10 @@ npx @reduck-ai/cli@latest run --script reduck/bol.com/get-product
 - `availability` (string | null, optional): The stock line of the best offer, else its delivery line, in Dutch. "Niet leverbaar" when no offer is on sale.
 - `review_count` (integer | null, optional): The number of reviews that rating is the average of. Null when there are none.
 - `shipping_price` (number | null, optional): 0 when the page says that the price includes delivery. Null when delivery is free only from a minimum order.
+- `reference_price` (number | null, optional): The higher price the page writes under price, not struck through. reference_price_label says what it is. Null when it shows none.
 - `delivery_options` (array, optional): The delivery option lines the page shows for that postcode, in Dutch, for example "Ook zondag in huis (bestel voor za 23:00)" or "Alleen standaard bezorgopties". Empty when no postcode is set.
 - `deliveryDescription` (string | null, optional)
+- `reference_price_label` (string | null, optional): What reference_price is, in the page's words: "Adviesprijs" (the price the maker advises) or "Meest getoonde prijs in de laatste 90 dagen, promoties uitgezonderd" (the price shown most in the last 90 days).
 
 ## FAQ
 
@@ -71,7 +74,7 @@ Required: product. Optional: country, zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, price, coupon, images, rating, seller, offerId, currency, delivery, ships_to, available, condition, productId, description, reviewCount, selectPrice, availability, review_count, shipping_price, delivery_options, deliveryDescription.
+It returns url, name, brand, price, coupon, images, rating, seller, offerId, currency, delivery, ships_to, available, condition, productId, list_price, description, reviewCount, selectPrice, availability, review_count, shipping_price, reference_price, delivery_options, deliveryDescription, reference_price_label.
 
 ### Do I need to be logged in to bol.com?
 

@@ -4,7 +4,7 @@ Automatically search Brick Owl catalog on brickowl.com. Search the Brick Owl LEG
 
 - Site: brickowl.com
 - Address: `reduck/brickowl.com/search-products`
-- Updated: 2026-12-25 (v4)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/brickowl.com/search-products
 - `query` (string, required)
 - `currency` (string | null, required): ISO 4217 code of every price of the page, as the site shows it. Null when no item shows a price.
 - `has_next_page` (boolean, required)
-- `total_results` (integer | null, required): The count the page states ("1 to 60 of 159" is 159). Null when it states none.
+- `total_results` (integer | null, required): The count the page states ("1 to 60 of 159" is 159, "21 Items" is 21). Null when it states none.
 
 ## FAQ
 

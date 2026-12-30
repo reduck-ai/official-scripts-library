@@ -4,7 +4,7 @@ Automatically get a Bever product on bever.nl. Read one product of bever.nl, the
 
 - Site: bever.nl
 - Address: `reduck/bever.nl/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/bever.nl/get-product
 - `price` (number | null, optional)
 - `sizes` (array, optional)
 - `colour` (string | null, optional)
+- `coupon` (string | null, optional): The promotion the page shows for this product, paid in the basket, in the page's words with its condition and end date ("2e halve prijs op geselecteerde Ayacucho- en Protest-pullies\nKorting wordt verrekend in de winkelmand. Geldig t/m 07-02-2027."). Null when the page shows none.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `colours` (array, optional)
@@ -64,7 +65,7 @@ Required: url.
 
 ### What does it return?
 
-It returns url, name, badge, brand, price, sizes, colour, images, rating, colours, currency, delivery, ships_to, condition, list_price, description, availability, product_code, review_count, category_path, shipping_price, discount_percentage.
+It returns url, name, badge, brand, price, sizes, colour, coupon, images, rating, colours, currency, delivery, ships_to, condition, list_price, description, availability, product_code, review_count, category_path, shipping_price, discount_percentage.
 
 ### Do I need to be logged in to bever.nl?
 

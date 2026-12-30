@@ -4,7 +4,7 @@ Automatically search Brico.be products on brico.be. Search brico.be (the Belgian
 
 - Site: brico.be
 - Address: `reduck/brico.be/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

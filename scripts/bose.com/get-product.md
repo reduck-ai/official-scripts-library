@@ -1,10 +1,10 @@
 # Get Bose US product
 
-Automatically get Bose US product on bose.com. Read one product of Bose's US store (bose.com) from its URL or its product id (e.g. QCUH2-HEADPHONEARN, or a SET-... bundle). Returns name, product and variant ids, URL, the price and price before the discount in USD, the deal label, stock, condition (Refurbished), shipping price, rating and review count, breadcrumb, pictures, color options, description, the specification table, and the reviews the page shows (the rest have pages of their own). With a US ZIP code, also the delivery date to it. An unknown id, or a link that lands on another product, is refused.
+Automatically get Bose US product on bose.com. Read one product of Bose's US store (bose.com) from its URL or its product id (e.g. QCUH2-HEADPHONEARN, or a SET-... bundle). Returns name, product and variant ids, URL, the price and price before the discount in USD, the deal label, the coupon the page shows with its conditions (such as 10% off a first purchase), stock, condition (Refurbished), shipping price, rating and review count, breadcrumb, pictures, color options, description, the specification table, and the reviews the page shows (the rest have pages of their own). With a US ZIP code, also the delivery date to it. An unknown id, or a link that lands on another product, is refused.
 
 - Site: bose.com
 - Address: `reduck/bose.com/get-product`
-- Updated: 2026-12-24 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,7 +25,8 @@ npx @reduck-ai/cli@latest run --script reduck/bose.com/get-product
 
 - `url` (string, required): The product page read.
 - `name` (string | null, required)
-- `price` (number | null, required): Current price shown, in USD.
+- `price` (number | null, required): Current price shown, in USD, without the coupon.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words, with its condition, for example "Get 10% off your first purchase! For new My Bose members only (first purchase). ...". Several are separated by " | ". Null when the page shows none, or only one whose terms exclude the product (refurbished, aviation).
 - `images` (array, required): Pictures of the gallery, in page order.
 - `rating` (number | null, required): Average stars out of 5.
 - `options` (array, required): The variant pickers (Color). Empty when the product has none.
@@ -53,7 +54,7 @@ npx @reduck-ai/cli@latest run --script reduck/bose.com/get-product
 
 ### What does "Get Bose US product" do?
 
-Read one product of Bose's US store (bose.com) from its URL or its product id (e.g. QCUH2-HEADPHONEARN, or a SET-... bundle). Returns name, product and variant ids, URL, the price and price before the discount in USD, the deal label, stock, condition (Refurbished), shipping price, rating and review count, breadcrumb, pictures, color options, description, the specification table, and the reviews the page shows (the rest have pages of their own). With a US ZIP code, also the delivery date to it. An unknown id, or a link that lands on another product, is refused.
+Read one product of Bose's US store (bose.com) from its URL or its product id (e.g. QCUH2-HEADPHONEARN, or a SET-... bundle). Returns name, product and variant ids, URL, the price and price before the discount in USD, the deal label, the coupon the page shows with its conditions (such as 10% off a first purchase), stock, condition (Refurbished), shipping price, rating and review count, breadcrumb, pictures, color options, description, the specification table, and the reviews the page shows (the rest have pages of their own). With a US ZIP code, also the delivery date to it. An unknown id, or a link that lands on another product, is refused.
 
 ### How do I automatically get Bose US product on bose.com?
 
@@ -69,7 +70,7 @@ Optional: url, zipCode, product_id.
 
 ### What does it return?
 
-It returns url, name, price, images, rating, options, reviews, currency, delivery, in_stock, ships_to, condition, requested, attributes, breadcrumb, deal_label, list_price, price_text, product_id, variant_id, description, availability, review_count, shipping_price, list_price_text.
+It returns url, name, price, coupon, images, rating, options, reviews, currency, delivery, in_stock, ships_to, condition, requested, attributes, breadcrumb, deal_label, list_price, price_text, product_id, variant_id, description, availability, review_count, shipping_price, list_price_text.
 
 ### Do I need to be logged in to bose.com?
 

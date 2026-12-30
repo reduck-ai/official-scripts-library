@@ -4,7 +4,7 @@ Automatically search Biltema Finland products on biltema.fi. Search Biltema's Fi
 
 - Site: biltema.fi
 - Address: `reduck/biltema.fi/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

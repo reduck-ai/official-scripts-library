@@ -1,5 +1,5 @@
 {
-	"count": 4117,
+	"count": 4150,
 	"scripts": [
 		{
 			"address": "@reduck/2dehands.be/get-product",
@@ -875,7 +875,7 @@
 			"address": "@reduck/ajmadison.com/get-product",
 			"path": "scripts/ajmadison.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ajmadison.com/get-product",
-			"lastmod": "2026-12-21"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/ajmadison.com/list_deals",
@@ -887,7 +887,7 @@
 			"address": "@reduck/ajmadison.com/search-products",
 			"path": "scripts/ajmadison.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/ajmadison.com/search-products",
-			"lastmod": "2026-12-21"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/aldi.us/get-product",
@@ -1100,6 +1100,24 @@
 			"lastmod": "2026-12-19"
 		},
 		{
+			"address": "@reduck/alta.ge/get-product",
+			"path": "scripts/alta.ge/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/alta.ge/get-product",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/alta.ge/list_deals",
+			"path": "scripts/alta.ge/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/alta.ge/list_deals",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/alta.ge/search-products",
+			"path": "scripts/alta.ge/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/alta.ge/search-products",
+			"lastmod": "2026-12-29"
+		},
+		{
 			"address": "@reduck/alternate.de/add_to_cart",
 			"path": "scripts/alternate.de/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/alternate.de/add_to_cart",
@@ -1259,19 +1277,19 @@
 			"address": "@reduck/amazon.ae/get-product",
 			"path": "scripts/amazon.ae/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.ae/get-product",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.ae/list_deals",
 			"path": "scripts/amazon.ae/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.ae/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.ae/search-products",
 			"path": "scripts/amazon.ae/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.ae/search-products",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.ca/get_deal",
@@ -1385,7 +1403,7 @@
 			"address": "@reduck/amazon.co.uk/get_deal",
 			"path": "scripts/amazon.co.uk/get_deal.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.co.uk/get_deal",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.co.uk/get-product-offers",
@@ -1403,7 +1421,7 @@
 			"address": "@reduck/amazon.co.uk/get-product",
 			"path": "scripts/amazon.co.uk/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.co.uk/get-product",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.co.uk/get-seller",
@@ -1421,7 +1439,7 @@
 			"address": "@reduck/amazon.co.uk/list_deals",
 			"path": "scripts/amazon.co.uk/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.co.uk/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.co.uk/list_orders",
@@ -1457,7 +1475,7 @@
 			"address": "@reduck/amazon.co.uk/search-products",
 			"path": "scripts/amazon.co.uk/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.co.uk/search-products",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.co.uk/whoami",
@@ -1469,19 +1487,19 @@
 			"address": "@reduck/amazon.co.za/get-product",
 			"path": "scripts/amazon.co.za/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.co.za/get-product",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.co.za/list_deals",
 			"path": "scripts/amazon.co.za/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.co.za/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.co.za/search-products",
 			"path": "scripts/amazon.co.za/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.co.za/search-products",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.com.au/add_to_cart",
@@ -1511,7 +1529,7 @@
 			"address": "@reduck/amazon.com.au/list_deals",
 			"path": "scripts/amazon.com.au/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.com.au/list_deals",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.com.au/list_orders",
@@ -1535,19 +1553,19 @@
 			"address": "@reduck/amazon.com.be/get-product",
 			"path": "scripts/amazon.com.be/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.com.be/get-product",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.com.be/list_deals",
 			"path": "scripts/amazon.com.be/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.com.be/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.com.be/search-products",
 			"path": "scripts/amazon.com.be/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.com.be/search-products",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.com.br/get_deal",
@@ -1577,7 +1595,7 @@
 			"address": "@reduck/amazon.com.br/list_deals",
 			"path": "scripts/amazon.com.br/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.com.br/list_deals",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.com.br/search-products",
@@ -1625,7 +1643,7 @@
 			"address": "@reduck/amazon.com.tr/list_deals",
 			"path": "scripts/amazon.com.tr/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.com.tr/list_deals",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.com.tr/search-products",
@@ -1883,19 +1901,19 @@
 			"address": "@reduck/amazon.eg/get-product",
 			"path": "scripts/amazon.eg/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.eg/get-product",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.eg/list_deals",
 			"path": "scripts/amazon.eg/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.eg/list_deals",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.eg/search-products",
 			"path": "scripts/amazon.eg/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.eg/search-products",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.es/add_to_cart",
@@ -1937,7 +1955,7 @@
 			"address": "@reduck/amazon.es/get_deal",
 			"path": "scripts/amazon.es/get_deal.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.es/get_deal",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.es/get-product-offers",
@@ -1955,7 +1973,7 @@
 			"address": "@reduck/amazon.es/get-product",
 			"path": "scripts/amazon.es/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.es/get-product",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.es/get-seller",
@@ -1973,7 +1991,7 @@
 			"address": "@reduck/amazon.es/list_deals",
 			"path": "scripts/amazon.es/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.es/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.es/list_orders",
@@ -2009,7 +2027,7 @@
 			"address": "@reduck/amazon.es/search-products",
 			"path": "scripts/amazon.es/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.es/search-products",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.es/whoami",
@@ -2189,7 +2207,7 @@
 			"address": "@reduck/amazon.in/list_deals",
 			"path": "scripts/amazon.in/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.in/list_deals",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.in/remove_from_cart",
@@ -2207,7 +2225,7 @@
 			"address": "@reduck/amazon.it/get_deal",
 			"path": "scripts/amazon.it/get_deal.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.it/get_deal",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.it/get-product-offers",
@@ -2225,49 +2243,49 @@
 			"address": "@reduck/amazon.it/get-product",
 			"path": "scripts/amazon.it/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.it/get-product",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.it/list_deals",
 			"path": "scripts/amazon.it/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.it/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.it/search-products",
 			"path": "scripts/amazon.it/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.it/search-products",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.nl/get_deal",
 			"path": "scripts/amazon.nl/get_deal.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.nl/get_deal",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.nl/get-product",
 			"path": "scripts/amazon.nl/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.nl/get-product",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.nl/list_deals",
 			"path": "scripts/amazon.nl/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.nl/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.nl/search-products",
 			"path": "scripts/amazon.nl/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.nl/search-products",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.pl/get_deal",
 			"path": "scripts/amazon.pl/get_deal.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.pl/get_deal",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.pl/get-product-offers",
@@ -2303,19 +2321,19 @@
 			"address": "@reduck/amazon.sa/get-product",
 			"path": "scripts/amazon.sa/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.sa/get-product",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.sa/list_deals",
 			"path": "scripts/amazon.sa/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.sa/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.sa/search-products",
 			"path": "scripts/amazon.sa/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.sa/search-products",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.se/get-product-reviews",
@@ -2327,19 +2345,43 @@
 			"address": "@reduck/amazon.se/get-product",
 			"path": "scripts/amazon.se/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.se/get-product",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.se/list_deals",
 			"path": "scripts/amazon.se/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.se/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/amazon.se/search-products",
 			"path": "scripts/amazon.se/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/amazon.se/search-products",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/amazon.sg/get_deal",
+			"path": "scripts/amazon.sg/get_deal.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/amazon.sg/get_deal",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/amazon.sg/get-product",
+			"path": "scripts/amazon.sg/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/amazon.sg/get-product",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/amazon.sg/list_deals",
+			"path": "scripts/amazon.sg/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/amazon.sg/list_deals",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/amazon.sg/search-products",
+			"path": "scripts/amazon.sg/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/amazon.sg/search-products",
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/americanas.com.br/get-product",
@@ -3632,10 +3674,46 @@
 			"lastmod": "2026-12-29"
 		},
 		{
+			"address": "@reduck/autodoc.co.uk/get-product",
+			"path": "scripts/autodoc.co.uk/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/autodoc.co.uk/get-product",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/autodoc.co.uk/list_deals",
+			"path": "scripts/autodoc.co.uk/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/autodoc.co.uk/list_deals",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/autodoc.co.uk/search-products",
+			"path": "scripts/autodoc.co.uk/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/autodoc.co.uk/search-products",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/autodoc.de/get-product",
+			"path": "scripts/autodoc.de/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/autodoc.de/get-product",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/autodoc.de/list_deals",
+			"path": "scripts/autodoc.de/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/autodoc.de/list_deals",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/autodoc.de/search-products",
+			"path": "scripts/autodoc.de/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/autodoc.de/search-products",
+			"lastmod": "2026-12-29"
+		},
+		{
 			"address": "@reduck/autodoc.es/get-product",
 			"path": "scripts/autodoc.es/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/autodoc.es/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/autodoc.es/list_deals",
@@ -3647,19 +3725,25 @@
 			"address": "@reduck/autodoc.es/search-products",
 			"path": "scripts/autodoc.es/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/autodoc.es/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/autopower.bg/get-product",
 			"path": "scripts/autopower.bg/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/autopower.bg/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/autopower.bg/list_deals",
+			"path": "scripts/autopower.bg/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/autopower.bg/list_deals",
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/autopower.bg/search-products",
 			"path": "scripts/autopower.bg/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/autopower.bg/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/autotrader.co.uk/get-product",
@@ -3683,19 +3767,19 @@
 			"address": "@reduck/autozone.com.mx/get-product",
 			"path": "scripts/autozone.com.mx/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/autozone.com.mx/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/autozone.com.mx/list_deals",
 			"path": "scripts/autozone.com.mx/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/autozone.com.mx/list_deals",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/autozone.com.mx/search-products",
 			"path": "scripts/autozone.com.mx/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/autozone.com.mx/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/autozone.com/add_to_cart",
@@ -3899,19 +3983,19 @@
 			"address": "@reduck/bajaao.com/get-product",
 			"path": "scripts/bajaao.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bajaao.com/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bajaao.com/list_deals",
 			"path": "scripts/bajaao.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bajaao.com/list_deals",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bajaao.com/search-products",
 			"path": "scripts/bajaao.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bajaao.com/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/baldai1.lt/get-product",
@@ -3935,7 +4019,7 @@
 			"address": "@reduck/bambulab.com/get-product",
 			"path": "scripts/bambulab.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bambulab.com/get-product",
-			"lastmod": "2026-12-28"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bambulab.com/list_deals",
@@ -4181,7 +4265,7 @@
 			"address": "@reduck/bauhaus.dk/get-product",
 			"path": "scripts/bauhaus.dk/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bauhaus.dk/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bauhaus.dk/list_deals",
@@ -4193,7 +4277,7 @@
 			"address": "@reduck/bauhaus.dk/search-products",
 			"path": "scripts/bauhaus.dk/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bauhaus.dk/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bauhaus.es/get-product",
@@ -4232,6 +4316,24 @@
 			"lastmod": "2026-12-29"
 		},
 		{
+			"address": "@reduck/bauhaus.info/get-product",
+			"path": "scripts/bauhaus.info/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/bauhaus.info/get-product",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/bauhaus.info/list_deals",
+			"path": "scripts/bauhaus.info/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/bauhaus.info/list_deals",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/bauhaus.info/search-products",
+			"path": "scripts/bauhaus.info/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/bauhaus.info/search-products",
+			"lastmod": "2026-12-29"
+		},
+		{
 			"address": "@reduck/bauhaus.se/get-product",
 			"path": "scripts/bauhaus.se/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bauhaus.se/get-product",
@@ -4253,7 +4355,7 @@
 			"address": "@reduck/baumax.cz/get-product",
 			"path": "scripts/baumax.cz/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/baumax.cz/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/baumax.cz/list_deals",
@@ -4265,7 +4367,7 @@
 			"address": "@reduck/baumax.cz/search-products",
 			"path": "scripts/baumax.cz/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/baumax.cz/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bazzar.hr/get-product",
@@ -4286,6 +4388,18 @@
 			"lastmod": "2026-12-19"
 		},
 		{
+			"address": "@reduck/bbs.io-tech.fi/get-product",
+			"path": "scripts/bbs.io-tech.fi/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/bbs.io-tech.fi/get-product",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/bbs.io-tech.fi/search-products",
+			"path": "scripts/bbs.io-tech.fi/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/bbs.io-tech.fi/search-products",
+			"lastmod": "2026-12-29"
+		},
+		{
 			"address": "@reduck/beatsbydre.com/add_to_cart",
 			"path": "scripts/beatsbydre.com/add_to_cart.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/beatsbydre.com/add_to_cart",
@@ -4295,7 +4409,7 @@
 			"address": "@reduck/beatsbydre.com/get-product",
 			"path": "scripts/beatsbydre.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/beatsbydre.com/get-product",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/beatsbydre.com/list_cart_items",
@@ -4307,7 +4421,7 @@
 			"address": "@reduck/beatsbydre.com/list_deals",
 			"path": "scripts/beatsbydre.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/beatsbydre.com/list_deals",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/beatsbydre.com/remove_from_cart",
@@ -4319,13 +4433,13 @@
 			"address": "@reduck/beatsbydre.com/search-products",
 			"path": "scripts/beatsbydre.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/beatsbydre.com/search-products",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bedbathandbeyond.co.nz/get-product",
 			"path": "scripts/bedbathandbeyond.co.nz/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bedbathandbeyond.co.nz/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bedbathandbeyond.co.nz/list_deals",
@@ -4337,7 +4451,7 @@
 			"address": "@reduck/bedbathandbeyond.co.nz/search-products",
 			"path": "scripts/bedbathandbeyond.co.nz/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bedbathandbeyond.co.nz/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bedbathandbeyond.com/add_to_cart",
@@ -4421,13 +4535,13 @@
 			"address": "@reduck/belk.com/search-products",
 			"path": "scripts/belk.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/belk.com/search-products",
-			"lastmod": "2026-12-18"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/belsimpel.nl/get-product",
 			"path": "scripts/belsimpel.nl/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/belsimpel.nl/get-product",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/belsimpel.nl/list_deals",
@@ -4439,7 +4553,7 @@
 			"address": "@reduck/belsimpel.nl/search-products",
 			"path": "scripts/belsimpel.nl/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/belsimpel.nl/search-products",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/benq.com/add_to_cart",
@@ -4457,7 +4571,7 @@
 			"address": "@reduck/benq.com/get-product",
 			"path": "scripts/benq.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/benq.com/get-product",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/benq.com/list_cart_items",
@@ -4469,7 +4583,7 @@
 			"address": "@reduck/benq.com/list_deals",
 			"path": "scripts/benq.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/benq.com/list_deals",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/benq.com/remove_from_cart",
@@ -4481,7 +4595,7 @@
 			"address": "@reduck/benq.com/search-products",
 			"path": "scripts/benq.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/benq.com/search-products",
-			"lastmod": "2026-12-09"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bergfreunde.de/get-product",
@@ -4505,7 +4619,7 @@
 			"address": "@reduck/bergfreunde.eu/get-product",
 			"path": "scripts/bergfreunde.eu/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bergfreunde.eu/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bergfreunde.eu/list_deals",
@@ -4517,13 +4631,13 @@
 			"address": "@reduck/bergfreunde.eu/search-products",
 			"path": "scripts/bergfreunde.eu/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bergfreunde.eu/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bergfreunde.nl/get-product",
 			"path": "scripts/bergfreunde.nl/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bergfreunde.nl/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bergfreunde.nl/list_deals",
@@ -4535,7 +4649,7 @@
 			"address": "@reduck/bergfreunde.nl/search-products",
 			"path": "scripts/bergfreunde.nl/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bergfreunde.nl/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/berlin-city-tour.de/add_to_cart",
@@ -4661,7 +4775,7 @@
 			"address": "@reduck/bestbuy.com/get-product",
 			"path": "scripts/bestbuy.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bestbuy.com/get-product",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bestbuy.com/list_cart_items",
@@ -4691,13 +4805,13 @@
 			"address": "@reduck/bestbuy.com/search-products",
 			"path": "scripts/bestbuy.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bestbuy.com/search-products",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bestdenki.com.sg/get-product",
 			"path": "scripts/bestdenki.com.sg/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bestdenki.com.sg/get-product",
-			"lastmod": "2026-12-21"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bestdenki.com.sg/list_deals",
@@ -4709,13 +4823,13 @@
 			"address": "@reduck/bestdenki.com.sg/search-products",
 			"path": "scripts/bestdenki.com.sg/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bestdenki.com.sg/search-products",
-			"lastmod": "2026-12-21"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bever.nl/get-product",
 			"path": "scripts/bever.nl/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bever.nl/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bever.nl/list_deals",
@@ -4727,7 +4841,7 @@
 			"address": "@reduck/bever.nl/search-products",
 			"path": "scripts/bever.nl/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bever.nl/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/beyerdynamic.com/list_deals",
@@ -4739,7 +4853,7 @@
 			"address": "@reduck/bhphotovideo.com/get-product",
 			"path": "scripts/bhphotovideo.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bhphotovideo.com/get-product",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bhphotovideo.com/list_deals",
@@ -4751,25 +4865,31 @@
 			"address": "@reduck/bhphotovideo.com/search-products",
 			"path": "scripts/bhphotovideo.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bhphotovideo.com/search-products",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/biccamera.com/get-product",
 			"path": "scripts/biccamera.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biccamera.com/get-product",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-28"
+		},
+		{
+			"address": "@reduck/biccamera.com/list_deals",
+			"path": "scripts/biccamera.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/biccamera.com/list_deals",
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/biccamera.com/search-products",
 			"path": "scripts/biccamera.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biccamera.com/search-products",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/biedronka.pl/get-product",
 			"path": "scripts/biedronka.pl/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biedronka.pl/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/biedronka.pl/list_deals",
@@ -4781,13 +4901,31 @@
 			"address": "@reduck/biedronka.pl/search-products",
 			"path": "scripts/biedronka.pl/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biedronka.pl/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/bigbadtoystore.com/get-product",
+			"path": "scripts/bigbadtoystore.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/bigbadtoystore.com/get-product",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/bigbadtoystore.com/list_deals",
+			"path": "scripts/bigbadtoystore.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/bigbadtoystore.com/list_deals",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/bigbadtoystore.com/search-products",
+			"path": "scripts/bigbadtoystore.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/bigbadtoystore.com/search-products",
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bigw.com.au/get-product",
 			"path": "scripts/bigw.com.au/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bigw.com.au/get-product",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bigw.com.au/list_deals",
@@ -4799,7 +4937,7 @@
 			"address": "@reduck/bilka.dk/get-product",
 			"path": "scripts/bilka.dk/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bilka.dk/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bilka.dk/list_deals",
@@ -4811,7 +4949,7 @@
 			"address": "@reduck/bilka.dk/search-products",
 			"path": "scripts/bilka.dk/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bilka.dk/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/billetterie.chateauversailles.fr/add_to_cart",
@@ -4865,7 +5003,7 @@
 			"address": "@reduck/biltema.dk/get-product",
 			"path": "scripts/biltema.dk/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biltema.dk/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/biltema.dk/list_deals",
@@ -4877,13 +5015,13 @@
 			"address": "@reduck/biltema.dk/search-products",
 			"path": "scripts/biltema.dk/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biltema.dk/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/biltema.fi/get-product",
 			"path": "scripts/biltema.fi/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biltema.fi/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/biltema.fi/list_deals",
@@ -4895,13 +5033,13 @@
 			"address": "@reduck/biltema.fi/search-products",
 			"path": "scripts/biltema.fi/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biltema.fi/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/biltema.no/get-product",
 			"path": "scripts/biltema.no/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biltema.no/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/biltema.no/list_deals",
@@ -4913,13 +5051,13 @@
 			"address": "@reduck/biltema.no/search-products",
 			"path": "scripts/biltema.no/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biltema.no/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/biltema.se/get-product",
 			"path": "scripts/biltema.se/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biltema.se/get-product",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/biltema.se/list_deals",
@@ -4931,7 +5069,7 @@
 			"address": "@reduck/biltema.se/search-products",
 			"path": "scripts/biltema.se/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/biltema.se/search-products",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bing.com/search",
@@ -4949,7 +5087,7 @@
 			"address": "@reduck/bkmkitap.com/get-product",
 			"path": "scripts/bkmkitap.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bkmkitap.com/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bkmkitap.com/list_deals",
@@ -4961,7 +5099,7 @@
 			"address": "@reduck/bkmkitap.com/search-products",
 			"path": "scripts/bkmkitap.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bkmkitap.com/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/blancheporte.fr/get-product",
@@ -4982,28 +5120,46 @@
 			"lastmod": "2026-12-27"
 		},
 		{
+			"address": "@reduck/blibli.com/get-product",
+			"path": "scripts/blibli.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/blibli.com/get-product",
+			"lastmod": "2026-12-28"
+		},
+		{
+			"address": "@reduck/blibli.com/list_deals",
+			"path": "scripts/blibli.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/blibli.com/list_deals",
+			"lastmod": "2026-12-28"
+		},
+		{
+			"address": "@reduck/blibli.com/search-products",
+			"path": "scripts/blibli.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/blibli.com/search-products",
+			"lastmod": "2026-12-28"
+		},
+		{
 			"address": "@reduck/blinkit.com/get-product",
 			"path": "scripts/blinkit.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/blinkit.com/get-product",
-			"lastmod": "2026-12-21"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/blinkit.com/list_deals",
 			"path": "scripts/blinkit.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/blinkit.com/list_deals",
-			"lastmod": "2026-12-21"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/blinkit.com/search-products",
 			"path": "scripts/blinkit.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/blinkit.com/search-products",
-			"lastmod": "2026-12-21"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/blivakker.no/get-product",
 			"path": "scripts/blivakker.no/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/blivakker.no/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/blivakker.no/list_deals",
@@ -5015,7 +5171,7 @@
 			"address": "@reduck/blivakker.no/search-products",
 			"path": "scripts/blivakker.no/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/blivakker.no/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bloomingdales.com/get-product",
@@ -5057,7 +5213,7 @@
 			"address": "@reduck/bobshop.co.za/get-product",
 			"path": "scripts/bobshop.co.za/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bobshop.co.za/get-product",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bobshop.co.za/list_deals",
@@ -5069,7 +5225,7 @@
 			"address": "@reduck/bobshop.co.za/search-products",
 			"path": "scripts/bobshop.co.za/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bobshop.co.za/search-products",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bol.com/add_to_cart",
@@ -5081,7 +5237,7 @@
 			"address": "@reduck/bol.com/get-product",
 			"path": "scripts/bol.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bol.com/get-product",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bol.com/list_cart_items",
@@ -5105,7 +5261,7 @@
 			"address": "@reduck/bol.com/search-products",
 			"path": "scripts/bol.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bol.com/search-products",
-			"lastmod": "2026-12-27"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bombas.com/add_to_cart",
@@ -5141,7 +5297,7 @@
 			"address": "@reduck/bonami.cz/get-product",
 			"path": "scripts/bonami.cz/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bonami.cz/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bonami.cz/list_deals",
@@ -5153,13 +5309,13 @@
 			"address": "@reduck/bonami.cz/search-products",
 			"path": "scripts/bonami.cz/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bonami.cz/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bonito.pl/get-product",
 			"path": "scripts/bonito.pl/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bonito.pl/get-product",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bonito.pl/list_deals",
@@ -5171,13 +5327,13 @@
 			"address": "@reduck/bonito.pl/search-products",
 			"path": "scripts/bonito.pl/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bonito.pl/search-products",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bonprix.at/get-product",
 			"path": "scripts/bonprix.at/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bonprix.at/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bonprix.at/list_deals",
@@ -5189,13 +5345,13 @@
 			"address": "@reduck/bonprix.at/search-products",
 			"path": "scripts/bonprix.at/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bonprix.at/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bonprix.cz/get-product",
 			"path": "scripts/bonprix.cz/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bonprix.cz/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bonprix.cz/list_deals",
@@ -5207,7 +5363,25 @@
 			"address": "@reduck/bonprix.cz/search-products",
 			"path": "scripts/bonprix.cz/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bonprix.cz/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/boodmo.com/get-product",
+			"path": "scripts/boodmo.com/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/boodmo.com/get-product",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/boodmo.com/list_deals",
+			"path": "scripts/boodmo.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/boodmo.com/list_deals",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/boodmo.com/search-products",
+			"path": "scripts/boodmo.com/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/boodmo.com/search-products",
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/booking.com/get_hotel",
@@ -5237,25 +5411,25 @@
 			"address": "@reduck/booksamillion.com/get-product",
 			"path": "scripts/booksamillion.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/booksamillion.com/get-product",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/booksamillion.com/list_deals",
 			"path": "scripts/booksamillion.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/booksamillion.com/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/booksamillion.com/search-products",
 			"path": "scripts/booksamillion.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/booksamillion.com/search-products",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bookzone.ro/get-product",
 			"path": "scripts/bookzone.ro/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bookzone.ro/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bookzone.ro/list_deals",
@@ -5267,7 +5441,7 @@
 			"address": "@reduck/bookzone.ro/search-products",
 			"path": "scripts/bookzone.ro/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bookzone.ro/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/boostmobile.com/add_to_cart",
@@ -5285,7 +5459,7 @@
 			"address": "@reduck/boostmobile.com/get-product",
 			"path": "scripts/boostmobile.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boostmobile.com/get-product",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/boostmobile.com/list_cart_items",
@@ -5309,49 +5483,49 @@
 			"address": "@reduck/boostmobile.com/search-products",
 			"path": "scripts/boostmobile.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boostmobile.com/search-products",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bootbarn.com/get-product",
 			"path": "scripts/bootbarn.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bootbarn.com/get-product",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bootbarn.com/list_deals",
 			"path": "scripts/bootbarn.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bootbarn.com/list_deals",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bootbarn.com/search-products",
 			"path": "scripts/bootbarn.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bootbarn.com/search-products",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/boots.com/get-product",
 			"path": "scripts/boots.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boots.com/get-product",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/boots.com/list_deals",
 			"path": "scripts/boots.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boots.com/list_deals",
-			"lastmod": "2026-12-18"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/boots.com/search-products",
 			"path": "scripts/boots.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boots.com/search-products",
-			"lastmod": "2026-12-18"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/boots.ie/get-product",
 			"path": "scripts/boots.ie/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boots.ie/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/boots.ie/list_deals",
@@ -5363,7 +5537,7 @@
 			"address": "@reduck/boots.ie/search-products",
 			"path": "scripts/boots.ie/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boots.ie/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/boozt.com/get-product",
@@ -5387,7 +5561,7 @@
 			"address": "@reduck/booztlet.com/get-product",
 			"path": "scripts/booztlet.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/booztlet.com/get-product",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/booztlet.com/list_deals",
@@ -5399,7 +5573,7 @@
 			"address": "@reduck/booztlet.com/search-products",
 			"path": "scripts/booztlet.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/booztlet.com/search-products",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bose.com/add_to_cart",
@@ -5417,7 +5591,7 @@
 			"address": "@reduck/bose.com/get-product",
 			"path": "scripts/bose.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bose.com/get-product",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bose.com/list_cart_items",
@@ -5429,7 +5603,7 @@
 			"address": "@reduck/bose.com/list_deals",
 			"path": "scripts/bose.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bose.com/list_deals",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bose.com/remove_from_cart",
@@ -5441,7 +5615,7 @@
 			"address": "@reduck/bose.com/search-products",
 			"path": "scripts/bose.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bose.com/search-products",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/boticario.com.br/get-product",
@@ -5465,7 +5639,7 @@
 			"address": "@reduck/botland.com.pl/get-product",
 			"path": "scripts/botland.com.pl/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/botland.com.pl/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/botland.com.pl/list_deals",
@@ -5477,7 +5651,7 @@
 			"address": "@reduck/botland.com.pl/search-products",
 			"path": "scripts/botland.com.pl/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/botland.com.pl/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/boulanger.com/add_to_cart",
@@ -5489,7 +5663,7 @@
 			"address": "@reduck/boulanger.com/get-product",
 			"path": "scripts/boulanger.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boulanger.com/get-product",
-			"lastmod": "2026-12-22"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/boulanger.com/list_cart_items",
@@ -5501,7 +5675,7 @@
 			"address": "@reduck/boulanger.com/list_deals",
 			"path": "scripts/boulanger.com/list_deals.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boulanger.com/list_deals",
-			"lastmod": "2026-12-19"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/boulanger.com/remove_from_cart",
@@ -5513,7 +5687,7 @@
 			"address": "@reduck/boulanger.com/search-products",
 			"path": "scripts/boulanger.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/boulanger.com/search-products",
-			"lastmod": "2026-12-21"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/boursobank.com/simulate-personal-loan",
@@ -5561,7 +5735,7 @@
 			"address": "@reduck/brack.ch/get-product",
 			"path": "scripts/brack.ch/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/brack.ch/get-product",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/brack.ch/list_deals",
@@ -5573,7 +5747,7 @@
 			"address": "@reduck/brack.ch/search-products",
 			"path": "scripts/brack.ch/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/brack.ch/search-products",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/brandfetch.com/download_logo",
@@ -5585,7 +5759,7 @@
 			"address": "@reduck/breuninger.com/get-product",
 			"path": "scripts/breuninger.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/breuninger.com/get-product",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/breuninger.com/list_deals",
@@ -5597,25 +5771,31 @@
 			"address": "@reduck/breuninger.com/search-products",
 			"path": "scripts/breuninger.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/breuninger.com/search-products",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/brickowl.com/get-product",
 			"path": "scripts/brickowl.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/brickowl.com/get-product",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
+		},
+		{
+			"address": "@reduck/brickowl.com/list_deals",
+			"path": "scripts/brickowl.com/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/brickowl.com/list_deals",
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/brickowl.com/search-products",
 			"path": "scripts/brickowl.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/brickowl.com/search-products",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/brico.be/get-product",
 			"path": "scripts/brico.be/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/brico.be/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/brico.be/list_deals",
@@ -5627,7 +5807,7 @@
 			"address": "@reduck/brico.be/search-products",
 			"path": "scripts/brico.be/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/brico.be/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bricodepot.fr/add_to_cart",
@@ -5639,7 +5819,7 @@
 			"address": "@reduck/bricodepot.fr/get-product",
 			"path": "scripts/bricodepot.fr/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bricodepot.fr/get-product",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bricodepot.fr/list_cart_items",
@@ -5669,13 +5849,13 @@
 			"address": "@reduck/bricodepot.fr/search-products",
 			"path": "scripts/bricodepot.fr/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bricodepot.fr/search-products",
-			"lastmod": "2026-12-24"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bricodepot.pt/get-product",
 			"path": "scripts/bricodepot.pt/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bricodepot.pt/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bricodepot.pt/list_deals",
@@ -5687,7 +5867,7 @@
 			"address": "@reduck/bricodepot.pt/search-products",
 			"path": "scripts/bricodepot.pt/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bricodepot.pt/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bricomarche.pl/get-product",
@@ -5711,19 +5891,19 @@
 			"address": "@reduck/brilliantearth.com/get-product",
 			"path": "scripts/brilliantearth.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/brilliantearth.com/get-product",
-			"lastmod": "2026-12-18"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/brilliantearth.com/search-products",
 			"path": "scripts/brilliantearth.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/brilliantearth.com/search-products",
-			"lastmod": "2026-12-18"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/brownthomas.com/get-product",
 			"path": "scripts/brownthomas.com/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/brownthomas.com/get-product",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/brownthomas.com/list_deals",
@@ -5735,7 +5915,7 @@
 			"address": "@reduck/brownthomas.com/search-products",
 			"path": "scripts/brownthomas.com/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/brownthomas.com/search-products",
-			"lastmod": "2026-12-25"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/browserbase.com/get_usage",
@@ -5768,10 +5948,28 @@
 			"lastmod": "2026-11-30"
 		},
 		{
+			"address": "@reduck/buecher.de/get-product",
+			"path": "scripts/buecher.de/get-product.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/buecher.de/get-product",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/buecher.de/list_deals",
+			"path": "scripts/buecher.de/list_deals.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/buecher.de/list_deals",
+			"lastmod": "2026-12-29"
+		},
+		{
+			"address": "@reduck/buecher.de/search-products",
+			"path": "scripts/buecher.de/search-products.md",
+			"url": "https://reduck.ai/explore/scripts/reduck/buecher.de/search-products",
+			"lastmod": "2026-12-29"
+		},
+		{
 			"address": "@reduck/bug.co.il/get-product",
 			"path": "scripts/bug.co.il/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bug.co.il/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/bug.co.il/list_deals",
@@ -5783,13 +5981,13 @@
 			"address": "@reduck/bug.co.il/search-products",
 			"path": "scripts/bug.co.il/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bug.co.il/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/builders.co.za/get-product",
 			"path": "scripts/builders.co.za/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/builders.co.za/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/builders.co.za/list_deals",
@@ -5801,7 +5999,7 @@
 			"address": "@reduck/builders.co.za/search-products",
 			"path": "scripts/builders.co.za/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/builders.co.za/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/builtin.com/search_jobs",
@@ -5831,19 +6029,19 @@
 			"address": "@reduck/bunnings.co.nz/get-product",
 			"path": "scripts/bunnings.co.nz/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bunnings.co.nz/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bunnings.co.nz/search-products",
 			"path": "scripts/bunnings.co.nz/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bunnings.co.nz/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bunnings.com.au/get-product",
 			"path": "scripts/bunnings.com.au/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bunnings.com.au/get-product",
-			"lastmod": "2026-12-21"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/bunnings.com.au/list_deals",
@@ -5855,13 +6053,13 @@
 			"address": "@reduck/bunnings.com.au/search-products",
 			"path": "scripts/bunnings.com.au/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/bunnings.com.au/search-products",
-			"lastmod": "2026-12-21"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/buscalibre.cl/get-product",
 			"path": "scripts/buscalibre.cl/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/buscalibre.cl/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/buscalibre.cl/list_deals",
@@ -5873,13 +6071,13 @@
 			"address": "@reduck/buscalibre.cl/search-products",
 			"path": "scripts/buscalibre.cl/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/buscalibre.cl/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/buscalibre.com.ar/get-product",
 			"path": "scripts/buscalibre.com.ar/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/buscalibre.com.ar/get-product",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/buscalibre.com.ar/list_deals",
@@ -5891,7 +6089,7 @@
 			"address": "@reduck/buscalibre.com.ar/search-products",
 			"path": "scripts/buscalibre.com.ar/search-products.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/buscalibre.com.ar/search-products",
-			"lastmod": "2026-12-26"
+			"lastmod": "2026-12-29"
 		},
 		{
 			"address": "@reduck/but.fr/add_to_cart",
@@ -5903,7 +6101,7 @@
 			"address": "@reduck/but.fr/get-product",
 			"path": "scripts/but.fr/get-product.md",
 			"url": "https://reduck.ai/explore/scripts/reduck/but.fr/get-product",
-			"lastmod": "2026-12-23"
+			"lastmod": "2026-12-28"
 		},
 		{
 			"address": "@reduck/but.fr/list_cart_items",

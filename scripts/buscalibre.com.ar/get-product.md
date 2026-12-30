@@ -1,10 +1,10 @@
 # Get Buscalibre Argentina book
 
-Automatically get Buscalibre Argentina book on buscalibre.com.ar. Fetch one product page of buscalibre.com.ar (Argentina) by its URL or its id. Returns name, authors, publisher, price in Argentine pesos, list_price, discount, images, availability (the stock line), condition, delivery (the arrival line, with its dates and place), ships_to, origin, rating, review_count, the book's attributes (year, language, pages, binding, ISBN, categories), description, author biography and every review on the page. offers lists each option the page sells, for example a new copy and an imported used one, each with its own price, condition and delivery; price is the option the page selects. A sold-out book has no price and no offers, and availability says so. The site shows no delivery cost before the checkout, so shipping_price is null. A link that leads to another product is refused.
+Automatically get Buscalibre Argentina book on buscalibre.com.ar. Fetch one product page of buscalibre.com.ar (Argentina) by its URL or its id. Returns name, authors, publisher, price in Argentine pesos, list_price, coupon (a promotion the shopper must act on, such as "Promoción 3x2"), discount, images, availability (the stock line), condition, delivery (the arrival line, with its dates and place), ships_to, origin, rating, review_count, the book's attributes (year, language, pages, binding, ISBN, categories), description, author biography and every review on the page. offers lists each option the page sells, for example a new copy and an imported used one, each with its own price, condition and delivery; price is the option the page selects. A sold-out book has no price and no offers, and availability says so. The site shows no delivery cost before the checkout, so shipping_price is null. A link that leads to another product is refused.
 
 - Site: buscalibre.com.ar
 - Address: `reduck/buscalibre.com.ar/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,7 +25,8 @@ npx @reduck-ai/cli@latest run --script reduck/buscalibre.com.ar/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, optional): The price of the option the page selects. Null when the book is sold out.
+- `price` (number | null, optional): The price of the option the page selects, without the coupon. Null when the book is sold out.
+- `coupon` (string | null, optional): The promotion the shopper must act on to pay less than price, in the site's words: "Promoción 3x2" (take three, pay two). Null when the page shows none.
 - `images` (array, optional)
 - `offers` (array, optional)
 - `origin` (string | null, optional): Where the copy comes from: "Origen: Argentina", "Importado".
@@ -50,7 +51,7 @@ npx @reduck-ai/cli@latest run --script reduck/buscalibre.com.ar/get-product
 
 ### What does "Get Buscalibre Argentina book" do?
 
-Fetch one product page of buscalibre.com.ar (Argentina) by its URL or its id. Returns name, authors, publisher, price in Argentine pesos, list_price, discount, images, availability (the stock line), condition, delivery (the arrival line, with its dates and place), ships_to, origin, rating, review_count, the book's attributes (year, language, pages, binding, ISBN, categories), description, author biography and every review on the page. offers lists each option the page sells, for example a new copy and an imported used one, each with its own price, condition and delivery; price is the option the page selects. A sold-out book has no price and no offers, and availability says so. The site shows no delivery cost before the checkout, so shipping_price is null. A link that leads to another product is refused.
+Fetch one product page of buscalibre.com.ar (Argentina) by its URL or its id. Returns name, authors, publisher, price in Argentine pesos, list_price, coupon (a promotion the shopper must act on, such as "Promoción 3x2"), discount, images, availability (the stock line), condition, delivery (the arrival line, with its dates and place), ships_to, origin, rating, review_count, the book's attributes (year, language, pages, binding, ISBN, categories), description, author biography and every review on the page. offers lists each option the page sells, for example a new copy and an imported used one, each with its own price, condition and delivery; price is the option the page selects. A sold-out book has no price and no offers, and availability says so. The site shows no delivery cost before the checkout, so shipping_price is null. A link that leads to another product is refused.
 
 ### How do I automatically get Buscalibre Argentina book on buscalibre.com.ar?
 
@@ -66,7 +67,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, price, images, offers, origin, rating, authors, reviews, currency, delivery, discount, ships_to, condition, publisher, attributes, author_bio, list_price, description, availability, review_count, shipping_price.
+It returns id, url, name, price, coupon, images, offers, origin, rating, authors, reviews, currency, delivery, discount, ships_to, condition, publisher, attributes, author_bio, list_price, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to buscalibre.com.ar?
 

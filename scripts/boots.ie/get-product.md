@@ -1,10 +1,10 @@
 # Get Boots Ireland product
 
-Automatically get Boots Ireland product on boots.ie. Read one product page of Boots Ireland (boots.ie) from its URL, as Search Boots Ireland products returns it: its name, brand, item codes, price in euro, the prices before a discount and the saving, size and unit price, promotions, stock, delivery and click and collect lines, pictures, colours or sizes with the ones out of stock, Advantage Card points, description and its sections (how to use, ingredients), average rating and review count, and the newest reviews the page shows (up to 8). Prices and delivery are for Ireland. A page that no longer exists, is not a product, or sends to another product is refused with a clear error.
+Automatically get Boots Ireland product on boots.ie. Read one product page of Boots Ireland (boots.ie) from its URL, as Search Boots Ireland products returns it: its name, brand, item codes, price in euro, the prices before a discount and the saving, size and unit price, promotions, the code to type or the Advantage Card offer to pay less, stock, delivery and click and collect lines, pictures, colours or sizes with the ones out of stock, Advantage Card points, description and its sections (how to use, ingredients), average rating and review count, and the newest reviews the page shows (up to 8). Prices and delivery are for Ireland. A page that no longer exists, is not a product, or sends to another product is refused with a clear error.
 
 - Site: boots.ie
 - Address: `reduck/boots.ie/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/boots.ie/get-product
 - `id` (string, required): The number at the end of the product's URL.
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required)
+- `price` (number | null, required): The price the page shows, without the coupon.
+- `coupon` (string | null, required): What to do to pay less than the price, with what it saves and its condition, as the page writes it: type a code ("Use code HEALTHY15 to save 15 percent on selected Health and Wellness - online only") or use the Advantage Card ("Save 1/3 on selected Pampers with your Advantage Card"). Several are separated by "; ". Null when there is none. Every offer, multibuys included, is in promotions.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5, to one decimal as the page shows it. Null when no one rated it.
 - `currency` (string | null, required)
@@ -41,15 +42,15 @@ npx @reduck-ai/cli@latest run --script reduck/boots.ie/get-product
 - `details` (array, optional): The sections under the description (How to use, Ingredients, Hazards and Cautions).
 - `options` (array, optional): The colours or sizes to choose from. Empty when there is no choice.
 - `reviews` (array, optional)
-- `list_price` (number | null, optional): The first struck-through price. Null when there is none.
+- `list_price` (number | null, optional): The first price before the discount. Null when there is none.
 - `price_text` (string | null, optional)
-- `promotions` (array, optional)
+- `promotions` (array, optional): The promotions the page lists, codes included.
 - `unit_price` (string | null, optional): As the page writes it ("0.2 L | €11.20 per 1L").
 - `description` (string | null, optional)
 - `product_code` (string | null, optional): The code the page shows beside the price.
 - `stock_message` (string | null, optional): The full message of a product that cannot be bought online.
-- `earlier_prices` (array, optional): Every struck-through price, in the page order: a product reduced twice shows two.
-- `list_price_label` (string | null, optional)
+- `earlier_prices` (array, optional): Every price before the discount, in the page order: a product reduced twice shows two.
+- `list_price_label` (string | null, optional): "Was" or "RRP", as the page writes it.
 - `click_and_collect` (string | null, optional): The click and collect line, with its price and condition.
 - `incentivized_review_count` (integer | null, optional): Reviewers who received an incentive, such as a free product.
 
@@ -57,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/boots.ie/get-product
 
 ### What does "Get Boots Ireland product" do?
 
-Read one product page of Boots Ireland (boots.ie) from its URL, as Search Boots Ireland products returns it: its name, brand, item codes, price in euro, the prices before a discount and the saving, size and unit price, promotions, stock, delivery and click and collect lines, pictures, colours or sizes with the ones out of stock, Advantage Card points, description and its sections (how to use, ingredients), average rating and review count, and the newest reviews the page shows (up to 8). Prices and delivery are for Ireland. A page that no longer exists, is not a product, or sends to another product is refused with a clear error.
+Read one product page of Boots Ireland (boots.ie) from its URL, as Search Boots Ireland products returns it: its name, brand, item codes, price in euro, the prices before a discount and the saving, size and unit price, promotions, the code to type or the Advantage Card offer to pay less, stock, delivery and click and collect lines, pictures, colours or sizes with the ones out of stock, Advantage Card points, description and its sections (how to use, ingredients), average rating and review count, and the newest reviews the page shows (up to 8). Prices and delivery are for Ireland. A page that no longer exists, is not a product, or sends to another product is refused with a clear error.
 
 ### How do I automatically get Boots Ireland product on boots.ie?
 
@@ -73,7 +74,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, points, rating, saving, details, options, reviews, currency, delivery, in_stock, ships_to, condition, list_price, price_text, promotions, unit_price, description, availability, product_code, review_count, stock_message, earlier_prices, shipping_price, list_price_label, click_and_collect, incentivized_review_count.
+It returns id, url, name, brand, price, coupon, images, points, rating, saving, details, options, reviews, currency, delivery, in_stock, ships_to, condition, list_price, price_text, promotions, unit_price, description, availability, product_code, review_count, stock_message, earlier_prices, shipping_price, list_price_label, click_and_collect, incentivized_review_count.
 
 ### Do I need to be logged in to boots.ie?
 

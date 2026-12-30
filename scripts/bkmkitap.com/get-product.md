@@ -4,7 +4,7 @@ Automatically get bkmkitap.com product on bkmkitap.com. Fetch one product page o
 
 - Site: bkmkitap.com
 - Address: `reduck/bkmkitap.com/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/bkmkitap.com/get-product
 - `brand` (string | null, required)
 - `price` (number | null, required)
 - `author` (string | null, required): The author of a book, or the line of a product that is not a book.
+- `coupon` (string | null, required): Null: the page shows no coupon.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, as the page writes it. Null when nobody rated it.
 - `reviews` (array | null, required): The reviews on the page, newest first, 10 at most. Null when they did not load.
@@ -70,7 +71,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, code, name, brand, price, author, images, rating, reviews, savings, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, units_sold, description, availability, review_count, reviews_error, loyalty_points, shipping_price, discount_percent, list_price_label, rating_breakdown.
+It returns id, url, code, name, brand, price, author, coupon, images, rating, reviews, savings, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, units_sold, description, availability, review_count, reviews_error, loyalty_points, shipping_price, discount_percent, list_price_label, rating_breakdown.
 
 ### Do I need to be logged in to bkmkitap.com?
 

@@ -4,7 +4,7 @@ Automatically get Bed Bath & Beyond NZ product on bedbathandbeyond.co.nz. Read o
 
 - Site: bedbathandbeyond.co.nz
 - Address: `reduck/bedbathandbeyond.co.nz/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/bedbathandbeyond.co.nz/get-product
 - `brand` (string | null, required)
 - `price` (number | null, required): The price of the variant the page selects.
 - `badges` (array, required)
+- `coupon` (null, required): Null: the store's product pages show no coupon, code or member price. Its reductions are already in price.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5. Null when nobody rated it.
 - `options` (array, required)
@@ -67,7 +68,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns url, name, brand, price, badges, images, rating, options, reviews, currency, delivery, features, sections, ships_to, variants, condition, breadcrumb, list_price, price_text, product_id, description, availability, review_count, shipping_price.
+It returns url, name, brand, price, badges, coupon, images, rating, options, reviews, currency, delivery, features, sections, ships_to, variants, condition, breadcrumb, list_price, price_text, product_id, description, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to bedbathandbeyond.co.nz?
 

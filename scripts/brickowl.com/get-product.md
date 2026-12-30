@@ -4,7 +4,7 @@ Automatically get Brick Owl product on brickowl.com. Read one item of the Brick 
 
 - Site: brickowl.com
 - Address: `reduck/brickowl.com/get-product`
-- Updated: 2026-12-25 (v5)
+- Updated: 2026-12-28 (v6)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,7 +25,8 @@ npx @reduck-ai/cli@latest run --script reduck/brickowl.com/get-product
 - `url` (string, required)
 - `boid` (string | null, required)
 - `name` (string, required)
-- `price` (number | null, required): The lowest price of the "Available from" headline. Null when the page shows none.
+- `price` (number | null, required): The lowest price of the "Available from" headline, as the page shows it. It can differ by some cents from the same offer in offers, and leaves out incomplete sets. Null when the page shows none.
+- `coupon` (string | null, required): Always null: the page shows no coupon.
 - `images` (array, required)
 - `offers` (array, required): The store offers the page lists, in its order (price, lowest first): its first 40.
 - `rating` (number | null, required): Always null: Brick Owl does not rate catalog items.
@@ -34,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/brickowl.com/get-product
 - `delivery` (string | null, required): That offer's shipping line as the page writes it, null when none.
 - `ships_to` (string | null, required): The country set with the country arg, as Brick Owl's Regional Settings picker names it ("United Kingdom"): offers, prices and shipping are for that country. Null without the arg: the site then picks the country from the browser's address.
 - `condition` (string | null, required): The condition of the offer that the headline price matches, when one offer of the list has that price.
+- `list_price` (number | null, required): Always null: the page shows no price before a discount, also for an offer that its store has on sale. List Brick Owl deals reads the stores' sales.
 - `availability` (string | null, required): The headline's stock line, e.g. "23 Available". Null when the page shows none.
 - `review_count` (integer | null, required): Always null.
 - `shipping_price` (number | null, required): The shipping that offer's store states, null when it asks for a quote.
@@ -58,7 +60,7 @@ Required: url. Optional: country.
 
 ### What does it return?
 
-It returns url, boid, name, price, images, offers, rating, details, currency, delivery, ships_to, condition, availability, review_count, shipping_price.
+It returns url, boid, name, price, coupon, images, offers, rating, details, currency, delivery, ships_to, condition, list_price, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to brickowl.com?
 

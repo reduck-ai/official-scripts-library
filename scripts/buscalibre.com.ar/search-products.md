@@ -1,10 +1,10 @@
 # Search Buscalibre Argentina books
 
-Automatically search Buscalibre Argentina books on buscalibre.com.ar. Search the books of buscalibre.com.ar (Argentina) by title, author or ISBN, with the site's own filters: condition, category and fast shipping, and its sort orders. Returns one page of up to 50 results: total_results, has_next_page and items (id, url, name, author, details, price in Argentine pesos, list_price, discount, images, rating, review_count, condition, badges, isbn, ships_to). When the search matches one single book, as an ISBN does, the site opens its page: that book is then the only item, with its availability and delivery line. Result cards show no stock or delivery line, so availability, delivery and shipping_price are null on them; Get Buscalibre Argentina book gives them. A search with no match, or a page past the last one, returns an empty list with the site's message.
+Automatically search Buscalibre Argentina books on buscalibre.com.ar. Search the books of buscalibre.com.ar (Argentina) by title, author or ISBN, with the site's own filters: condition, category and fast shipping, and its sort orders. Returns one page of up to 50 results: total_results, has_next_page and items (id, url, name, author, details, price in Argentine pesos, list_price, coupon, discount, used_offer, images, rating, review_count, condition, badges, isbn, ships_to). coupon is a promotion the shopper must act on, such as "Promoción 3x2"; used_offer is the card's line that sells a used copy at another price. When the search matches one single book, as an ISBN does, the site opens its page: that book is then the only item, with its availability and delivery line. Result cards show no stock or delivery line, so availability, delivery and shipping_price are null on them; Get Buscalibre Argentina book gives availability and delivery. A search with no match, or a page past the last one, returns an empty list with the site's message.
 
 - Site: buscalibre.com.ar
 - Address: `reduck/buscalibre.com.ar/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/buscalibre.com.ar/search-products
 
 ### What does "Search Buscalibre Argentina books" do?
 
-Search the books of buscalibre.com.ar (Argentina) by title, author or ISBN, with the site's own filters: condition, category and fast shipping, and its sort orders. Returns one page of up to 50 results: total_results, has_next_page and items (id, url, name, author, details, price in Argentine pesos, list_price, discount, images, rating, review_count, condition, badges, isbn, ships_to). When the search matches one single book, as an ISBN does, the site opens its page: that book is then the only item, with its availability and delivery line. Result cards show no stock or delivery line, so availability, delivery and shipping_price are null on them; Get Buscalibre Argentina book gives them. A search with no match, or a page past the last one, returns an empty list with the site's message.
+Search the books of buscalibre.com.ar (Argentina) by title, author or ISBN, with the site's own filters: condition, category and fast shipping, and its sort orders. Returns one page of up to 50 results: total_results, has_next_page and items (id, url, name, author, details, price in Argentine pesos, list_price, coupon, discount, used_offer, images, rating, review_count, condition, badges, isbn, ships_to). coupon is a promotion the shopper must act on, such as "Promoción 3x2"; used_offer is the card's line that sells a used copy at another price. When the search matches one single book, as an ISBN does, the site opens its page: that book is then the only item, with its availability and delivery line. Result cards show no stock or delivery line, so availability, delivery and shipping_price are null on them; Get Buscalibre Argentina book gives availability and delivery. A search with no match, or a page past the last one, returns an empty list with the site's message.
 
 ### How do I automatically search Buscalibre Argentina books on buscalibre.com.ar?
 

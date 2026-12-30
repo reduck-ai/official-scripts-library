@@ -1,10 +1,10 @@
 # Get Bic Camera product
 
-Automatically get Bic Camera product on biccamera.com. Read one product of biccamera.com (ビックカメラ.com) from its URL or its item id: name, brand, price in yen, points, pictures, stock of the selected variant, delivery line, rating, review count, the reviews shown on the page and the colour and capacity variants with their price and stock. Prices are in Japanese yen. Fails with cause "blocked" when the site refuses the browser: run it again from another browser.
+Automatically get Bic Camera product on biccamera.com. Read one product of biccamera.com (ビックカメラ.com) from its URL or its item id: name, brand, price in yen, coupon or subscription saving, campaigns, points, pictures, stock, delivery line and cost for a postcode, rating, review count, the reviews shown on the page and the variants (colour, capacity, size) with their price and stock. A product no longer sold keeps its last price, with the site's end-of-sale line as availability.
 
 - Site: biccamera.com
 - Address: `reduck/biccamera.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,32 +19,39 @@ npx @reduck-ai/cli@latest run --script reduck/biccamera.com/get-product
 
 - `id` (string, optional): The item id, the number in /bc/item/<id>/ (also id in search-products).
 - `url` (string, optional): The product page, e.g. https://www.biccamera.com/bc/item/14459233/
+- `zipCode` (string, optional): Japanese postcode the delivery line is for, e.g. 530-0001. Omit for the site's default place (Toshima, Tokyo).
 
 ## Output
 
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): Price with tax, in yen.
-- `images` (array, required)
-- `rating` (number | null, required)
-- `reviews` (array, required)
-- `currency` (string | null, required)
-- `delivery` (string | null, required): The delivery line, without its order countdown.
-- `variants` (array, required)
-- `condition` (string | null, required)
-- `availability` (string | null, required): The stock line of the selected variant, else the delivery line.
-- `review_count` (integer | null, required)
-- `shipping_price` (number | null, required): 0 when the delivery line says delivery is free, else null.
 - `brand` (string | null, optional)
+- `price` (number | null, optional): Price with tax, in yen, before any coupon.
+- `coupon` (string | null, optional): The coupon or subscription saving the page offers, with its condition, in the site's words.
+- `images` (array, optional)
 - `points` (string | null, optional): The Bic points line as the page writes it.
+- `rating` (number | null, optional)
+- `reviews` (array, optional)
+- `currency` (string | null, optional)
+- `delivery` (string | null, optional): The delivery line, without its order countdown.
+- `ships_to` (string | null, optional): The place the page names for its delivery line.
+- `variants` (array, optional)
+- `campaigns` (array, optional): The product's other campaigns: trade-in, bonus points, bought together, instalments.
+- `condition` (string | null, optional): Outlet or used mark in the product's name.
+- `deal_label` (string | null, optional): The mark beside a reduced price, in the site's words.
+- `list_price` (number | null, optional): The price struck through beside the price. Null: the site strikes none, a reduced price has only its deal label.
 - `price_text` (string | null, optional)
+- `availability` (string | null, optional): The stock line of the selected variant, else the page's stock or delivery line without its shipping cost.
+- `review_count` (integer | null, optional)
+- `price_comment` (string | null, optional): The sale line above the price.
+- `shipping_price` (number | null, optional): In yen. 0 when the page says delivery is free. Null when it gives no cost.
 
 ## FAQ
 
 ### What does "Get Bic Camera product" do?
 
-Read one product of biccamera.com (ビックカメラ.com) from its URL or its item id: name, brand, price in yen, points, pictures, stock of the selected variant, delivery line, rating, review count, the reviews shown on the page and the colour and capacity variants with their price and stock. Prices are in Japanese yen. Fails with cause "blocked" when the site refuses the browser: run it again from another browser.
+Read one product of biccamera.com (ビックカメラ.com) from its URL or its item id: name, brand, price in yen, coupon or subscription saving, campaigns, points, pictures, stock, delivery line and cost for a postcode, rating, review count, the reviews shown on the page and the variants (colour, capacity, size) with their price and stock. A product no longer sold keeps its last price, with the site's end-of-sale line as availability.
 
 ### How do I automatically get Bic Camera product on biccamera.com?
 
@@ -56,11 +63,11 @@ You do not need one. "Get Bic Camera product" drives the real biccamera.com page
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, points, rating, reviews, currency, delivery, variants, condition, price_text, availability, review_count, shipping_price.
+It returns id, url, name, brand, price, coupon, images, points, rating, reviews, currency, delivery, ships_to, variants, campaigns, condition, deal_label, list_price, price_text, availability, review_count, price_comment, shipping_price.
 
 ### Do I need to be logged in to biccamera.com?
 

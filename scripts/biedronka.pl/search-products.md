@@ -1,10 +1,10 @@
 # Search Biedronka products
 
-Automatically search Biedronka products on biedronka.pl. Search the online shop of Biedronka (home.biedronka.pl, the "Sklep online" of biedronka.pl) by free text, with the shop's own sort orders and filters: category, brand and other refinements, price range. Returns one page of results in items: id, name, url, brand, price in złoty, the crossed-out price with the label that says what it is (often the lowest price of the last 30 days), discount and promotion badges, picture, stock text when the card shows one, and free delivery. Also returns the total, and the categories and refinements the shop offers for this search. The shop shows no ratings, and delivers in Poland at one price list, with no place to choose. The weekly offers sold only in the stores are not in this search. A search for a product number opens that product, which is then the only item.
+Automatically search Biedronka products on biedronka.pl. Search the online shop of Biedronka (home.biedronka.pl, the "Sklep online" of biedronka.pl) by free text, with the shop's own sort orders and filters: category, brand and other refinements, price range. Returns one page of results in items: id, name, url, brand, price in złoty, coupon, the crossed-out price with the label that says what it is (often the lowest price of the last 30 days), discount and promotion badges, picture, stock text when the card shows one, and free delivery. coupon is what the shopper must do to pay less than price, never taken off it: type a code once signed in, or buy several; get-product gives its full condition. An offer that only lowers another product is in badges alone. Also returns the total, and the categories and refinements the shop offers for this search. The shop shows no ratings, and delivers in Poland at one price list, with no place to choose. The weekly offers sold only in the stores are not in this search. A search for a product number opens that product, which is then the only item.
 
 - Site: biedronka.pl
 - Address: `reduck/biedronka.pl/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -43,7 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/biedronka.pl/search-products
 
 ### What does "Search Biedronka products" do?
 
-Search the online shop of Biedronka (home.biedronka.pl, the "Sklep online" of biedronka.pl) by free text, with the shop's own sort orders and filters: category, brand and other refinements, price range. Returns one page of results in items: id, name, url, brand, price in złoty, the crossed-out price with the label that says what it is (often the lowest price of the last 30 days), discount and promotion badges, picture, stock text when the card shows one, and free delivery. Also returns the total, and the categories and refinements the shop offers for this search. The shop shows no ratings, and delivers in Poland at one price list, with no place to choose. The weekly offers sold only in the stores are not in this search. A search for a product number opens that product, which is then the only item.
+Search the online shop of Biedronka (home.biedronka.pl, the "Sklep online" of biedronka.pl) by free text, with the shop's own sort orders and filters: category, brand and other refinements, price range. Returns one page of results in items: id, name, url, brand, price in złoty, coupon, the crossed-out price with the label that says what it is (often the lowest price of the last 30 days), discount and promotion badges, picture, stock text when the card shows one, and free delivery. coupon is what the shopper must do to pay less than price, never taken off it: type a code once signed in, or buy several; get-product gives its full condition. An offer that only lowers another product is in badges alone. Also returns the total, and the categories and refinements the shop offers for this search. The shop shows no ratings, and delivers in Poland at one price list, with no place to choose. The weekly offers sold only in the stores are not in this search. A search for a product number opens that product, which is then the only item.
 
 ### How do I automatically search Biedronka products on biedronka.pl?
 

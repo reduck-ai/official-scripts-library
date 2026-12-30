@@ -4,7 +4,7 @@ Automatically search Best Buy products on bestbuy.com. Search Best Buy (US) prod
 
 - Site: bestbuy.com
 - Address: `reduck/bestbuy.com/search-products`
-- Updated: 2026-12-27 (v20)
+- Updated: 2026-12-28 (v21)
 - Author: Reduck AI (reduck)
 
 ## About

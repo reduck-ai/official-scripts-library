@@ -4,7 +4,7 @@ Automatically search Booztlet products on booztlet.com. Search Booztlet, Boozt's
 
 - Site: booztlet.com
 - Address: `reduck/booztlet.com/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

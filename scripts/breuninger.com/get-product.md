@@ -4,7 +4,7 @@ Automatically get Breuninger product on breuninger.com. Get one product of Breun
 
 - Site: breuninger.com
 - Address: `reduck/breuninger.com/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,6 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/breuninger.com/get-product
 - `sizes` (array, required)
 - `badges` (array, required)
 - `colors` (array, required): Every color of the product. Empty when the page offers no choice of color.
+- `coupon` (string | null, required): What the shopper does to pay less than price, in the page's words: each promotion banner of the page (a code to type in the last step of the order, and for whom), then the price with the promotion (Mit Aktionsrabatt: 71,99 €). Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Always null: Breuninger shows no ratings.
 - `seller` (string | null, required): What the page says when a partner sells the product (Breuninger Partner). Null for Breuninger's own products.
@@ -79,7 +80,7 @@ Optional: url, country, color_id, product_id.
 
 ### What does it return?
 
-It returns url, care, name, brand, color, price, sizes, badges, colors, images, rating, seller, details, color_id, currency, delivery, material, ships_to, subtitle, condition, attributes, breadcrumb, list_price, price_text, product_id, unit_price, description, ingredients, availability, manufacturer, review_count, discount_label, shipping_price, lowest_price_30_days.
+It returns url, care, name, brand, color, price, sizes, badges, colors, coupon, images, rating, seller, details, color_id, currency, delivery, material, ships_to, subtitle, condition, attributes, breadcrumb, list_price, price_text, product_id, unit_price, description, ingredients, availability, manufacturer, review_count, discount_label, shipping_price, lowest_price_30_days.
 
 ### Do I need to be logged in to breuninger.com?
 

@@ -1,10 +1,10 @@
 # Search bug.co.il products
 
-Automatically search bug.co.il products on bug.co.il. Search the Israeli electronics store BUG (bug.co.il) by free text, with its sort orders and paging. Returns one page of results (about 30 a page): each with its id, URL, name, brand, price in shekels, the price before a discount when the card shows one, its picture and its sticker. has_next_page says when a next page exists. A search with no match returns an empty list. When the site answers a search with a product page, that one product is returned. The site shows no rating, reviews or delivery line on its cards: those fields are null.
+Automatically search bug.co.il products on bug.co.il. Search the Israeli electronics store BUG (bug.co.il) by free text, with its sort orders and paging. Returns one page of results (about 30 a page): each with its id, URL, name, brand, price in shekels, the price before a discount when the card shows one, the lower price for members of the store's free club (coupon, and member_price as a number) when the card shows one, its picture and its sticker. has_next_page says when a next page exists. A search with no match returns an empty list. When the site answers a search with a product page, that one product is returned. Cards show no rating, reviews, stock or delivery line: those fields are then null.
 
 - Site: bug.co.il
 - Address: `reduck/bug.co.il/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/bug.co.il/search-products
 
 ### What does "Search bug.co.il products" do?
 
-Search the Israeli electronics store BUG (bug.co.il) by free text, with its sort orders and paging. Returns one page of results (about 30 a page): each with its id, URL, name, brand, price in shekels, the price before a discount when the card shows one, its picture and its sticker. has_next_page says when a next page exists. A search with no match returns an empty list. When the site answers a search with a product page, that one product is returned. The site shows no rating, reviews or delivery line on its cards: those fields are null.
+Search the Israeli electronics store BUG (bug.co.il) by free text, with its sort orders and paging. Returns one page of results (about 30 a page): each with its id, URL, name, brand, price in shekels, the price before a discount when the card shows one, the lower price for members of the store's free club (coupon, and member_price as a number) when the card shows one, its picture and its sticker. has_next_page says when a next page exists. A search with no match returns an empty list. When the site answers a search with a product page, that one product is returned. Cards show no rating, reviews, stock or delivery line: those fields are then null.
 
 ### How do I automatically search bug.co.il products on bug.co.il?
 

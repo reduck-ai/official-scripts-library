@@ -4,7 +4,7 @@ Automatically get Bonito product on bonito.pl. Fetch one product page of bonito.
 
 - Site: bonito.pl
 - Address: `reduck/bonito.pl/get-product`
-- Updated: 2026-12-25 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/bonito.pl/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What to do to pay less than price. Null: the shop's product pages show no coupon and no code, as a promotion is already in the price.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -70,7 +71,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, ean, url, name, price, badges, images, rating, reviews, currency, delivery, dispatch, ships_to, condition, attributes, breadcrumb, list_price, price_text, description, availability, review_count, delivery_lines, shipping_price, delivery_options, list_price_label, reference_prices, buyers_last_30_days.
+It returns id, ean, url, name, price, badges, coupon, images, rating, reviews, currency, delivery, dispatch, ships_to, condition, attributes, breadcrumb, list_price, price_text, description, availability, review_count, delivery_lines, shipping_price, delivery_options, list_price_label, reference_prices, buyers_last_30_days.
 
 ### Do I need to be logged in to bonito.pl?
 

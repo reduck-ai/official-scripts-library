@@ -4,7 +4,7 @@ Automatically list AutoZone Mexico deals on autozone.com.mx. List the products o
 
 - Site: autozone.com.mx
 - Address: `reduck/autozone.com.mx/list_deals`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-29 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

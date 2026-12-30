@@ -4,7 +4,7 @@ Automatically search Bonami.cz products on bonami.cz. Search the Czech home and 
 
 - Site: bonami.cz
 - Address: `reduck/bonami.cz/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

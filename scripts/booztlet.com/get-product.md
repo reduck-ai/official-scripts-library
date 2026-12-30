@@ -4,7 +4,7 @@ Automatically get Booztlet product on booztlet.com. Read one product of Booztlet
 
 - Site: booztlet.com
 - Address: `reduck/booztlet.com/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,7 +26,8 @@ npx @reduck-ai/cli@latest run --script reduck/booztlet.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The price the page shows first, for the size it selects.
+- `price` (number | null, required): The price of one item without the voucher of coupon, for the size the page selects.
+- `coupon` (string | null, required): Booztlet's discount voucher, on by default, in the page's words: its condition and the price with it, for example "Kaufe mindestens 2 Artikel für insgesamt 69 € oder mehr! 49.95 € mit Rabatt". Null when the product has none.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5. Null when nobody rated the product.
 - `currency` (string | null, required)
@@ -47,10 +48,11 @@ npx @reduck-ai/cli@latest run --script reduck/booztlet.com/get-product
 - `reviews` (array, optional)
 - `in_stock` (boolean | null, optional)
 - `breadcrumb` (array, optional)
-- `list_price` (number | null, optional)
+- `list_price` (number | null, optional): The struck-through price of the price without the voucher, when the page shows one.
 - `price_text` (string | null, optional)
 - `description` (string | null, optional)
 - `reviews_total` (integer | null, optional)
+- `price_with_coupon` (number | null, optional): The red price the page draws, paid only when the voucher's condition is met.
 - `rating_distribution` (object | null, optional): Ratings per star, keyed "1" to "5".
 
 ## FAQ
@@ -73,7 +75,7 @@ Optional: id, url, country.
 
 ### What does it return?
 
-It returns id, sku, url, deal, name, brand, color, price, sizes, badges, colors, images, rating, details, reviews, currency, delivery, in_stock, ships_to, condition, breadcrumb, list_price, price_text, description, availability, review_count, reviews_total, shipping_price, rating_distribution.
+It returns id, sku, url, deal, name, brand, color, price, sizes, badges, colors, coupon, images, rating, details, reviews, currency, delivery, in_stock, ships_to, condition, breadcrumb, list_price, price_text, description, availability, review_count, reviews_total, shipping_price, price_with_coupon, rating_distribution.
 
 ### Do I need to be logged in to booztlet.com?
 

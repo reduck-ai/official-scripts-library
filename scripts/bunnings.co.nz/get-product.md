@@ -1,10 +1,10 @@
 # Get Bunnings New Zealand product
 
-Automatically get Bunnings New Zealand product on bunnings.co.nz. Read one product of bunnings.co.nz from its URL or its item number (I/N), as Search Bunnings New Zealand products gives them. Returns item_number, url, name, brand, seller (for a Marketplace item), price and currency (NZD), images (every picture of the gallery), rating and review_count, options (the other sizes or colours, each with its own item number), breadcrumb, features, description, specifications, offers (the product's labels) and campaign (the promotion the page shows, such as free delivery on tools). Give zipCode (a New Zealand postcode) to set it in the page's Delivery picker: ships_to then names the place ("Auckland 1010"), and delivery, shipping_price and availability are the delivery panel's fee, date and stock line for it. Without zipCode the page names no place: ships_to and delivery are null, and availability only says when an item is sold in store only. Prices are those of the site's default store. A link that opens another product, an item that does not exist and a postcode the picker does not know each fail with an error that says so.
+Automatically get Bunnings New Zealand product on bunnings.co.nz. Read one product of bunnings.co.nz from its URL or its item number (I/N), as Search Bunnings New Zealand products gives them. Returns item_number, url, name, brand, seller (for a Marketplace item), price and currency (NZD), images (every picture of the gallery), rating and review_count, options (the other sizes or colours, each with its own item number), breadcrumb, features, description, specifications, offers (the product's labels) and campaign (the promotion the page shows, such as free delivery on tools). list_price and coupon are null: Bunnings shows no price before a discount and no coupon, and a "Redemption Offer" is a bonus product with a purchase, whose terms are in description. Give zipCode (a New Zealand postcode) to set it in the page's Delivery picker: ships_to then names the place ("Auckland 1010"), and delivery, shipping_price and availability are the delivery panel's fee, date and stock line for it. Without zipCode the page names no place: ships_to and delivery are null, and availability only says when an item is sold in store only. Prices are those of the site's default store. A link that opens another product, an item that does not exist and a postcode the picker does not know each fail with an error that says so.
 
 - Site: bunnings.co.nz
 - Address: `reduck/bunnings.co.nz/get-product`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,12 +26,14 @@ npx @reduck-ai/cli@latest run --script reduck/bunnings.co.nz/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): Null: the page shows no coupon, code or lower price on a condition. A "Redemption Offer" (a bonus product with a purchase) is in offers, and its terms, when the page gives them, in description.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, as the page shows it (one decimal). Null when no one rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery panel's fee and date lines for the place of zipCode, as the page writes them. Null without zipCode.
 - `ships_to` (string | null, required): The place the Delivery picker names, e.g. "Auckland 1010". Null without zipCode.
 - `condition` (string | null, required): Null: the page states no condition.
+- `list_price` (number | null, required): The price before a discount, struck through beside the price. Null: the page shows one price only.
 - `item_number` (string, required)
 - `availability` (string | null, required): With zipCode, the delivery panel's stock line ("Available", "Low stock"). "In-store only" when the page says the item is not sold online. Null when the page shows neither.
 - `review_count` (integer | null, required)
@@ -51,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/bunnings.co.nz/get-product
 
 ### What does "Get Bunnings New Zealand product" do?
 
-Read one product of bunnings.co.nz from its URL or its item number (I/N), as Search Bunnings New Zealand products gives them. Returns item_number, url, name, brand, seller (for a Marketplace item), price and currency (NZD), images (every picture of the gallery), rating and review_count, options (the other sizes or colours, each with its own item number), breadcrumb, features, description, specifications, offers (the product's labels) and campaign (the promotion the page shows, such as free delivery on tools). Give zipCode (a New Zealand postcode) to set it in the page's Delivery picker: ships_to then names the place ("Auckland 1010"), and delivery, shipping_price and availability are the delivery panel's fee, date and stock line for it. Without zipCode the page names no place: ships_to and delivery are null, and availability only says when an item is sold in store only. Prices are those of the site's default store. A link that opens another product, an item that does not exist and a postcode the picker does not know each fail with an error that says so.
+Read one product of bunnings.co.nz from its URL or its item number (I/N), as Search Bunnings New Zealand products gives them. Returns item_number, url, name, brand, seller (for a Marketplace item), price and currency (NZD), images (every picture of the gallery), rating and review_count, options (the other sizes or colours, each with its own item number), breadcrumb, features, description, specifications, offers (the product's labels) and campaign (the promotion the page shows, such as free delivery on tools). list_price and coupon are null: Bunnings shows no price before a discount and no coupon, and a "Redemption Offer" is a bonus product with a purchase, whose terms are in description. Give zipCode (a New Zealand postcode) to set it in the page's Delivery picker: ships_to then names the place ("Auckland 1010"), and delivery, shipping_price and availability are the delivery panel's fee, date and stock line for it. Without zipCode the page names no place: ships_to and delivery are null, and availability only says when an item is sold in store only. Prices are those of the site's default store. A link that opens another product, an item that does not exist and a postcode the picker does not know each fail with an error that says so.
 
 ### How do I automatically get Bunnings New Zealand product on bunnings.co.nz?
 
@@ -67,7 +69,7 @@ Optional: url, zipCode, item_number.
 
 ### What does it return?
 
-It returns url, name, brand, price, images, offers, rating, seller, options, campaign, currency, delivery, features, ships_to, condition, breadcrumb, price_text, description, item_number, availability, review_count, shipping_price, specifications.
+It returns url, name, brand, price, coupon, images, offers, rating, seller, options, campaign, currency, delivery, features, ships_to, condition, breadcrumb, list_price, price_text, description, item_number, availability, review_count, shipping_price, specifications.
 
 ### Do I need to be logged in to bunnings.co.nz?
 

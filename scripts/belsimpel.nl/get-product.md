@@ -4,7 +4,7 @@ Automatically get Belsimpel product on belsimpel.nl. Read one product of Belsimp
 
 - Site: belsimpel.nl
 - Address: `reduck/belsimpel.nl/get-product`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/belsimpel.nl/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): The offers the page names "Actie" beside the product, each with its condition, in the page's words: a cashback to claim, a free product, a voucher (for example "Actie: Maak kans op €500,- shoptegoed! Schrijf een review op Tweakers.net en maak kans op een Belsimpel-voucher ter waarde van €500,-!"). Several are separated by " | ". Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -42,6 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/belsimpel.nl/get-product
 - `price_text` (string | null, optional)
 - `rating_max` (number | null, optional)
 - `outlet_offer` (object | null, optional)
+- `special_offers` (array, optional): Each "Actie" offer of the page, with the link to its conditions. Empty when the page shows none.
 - `list_price_label` (string | null, optional)
 - `store_availability` (string | null, optional): The stock line of Belsimpel's shop, as the page writes it (for example "Winkel: Op voorraad").
 
@@ -65,7 +67,7 @@ Required: url. Optional: country.
 
 ### What does it return?
 
-It returns id, sku, url, gtin, name, brand, price, images, rating, currency, delivery, ships_to, condition, list_price, price_text, rating_max, availability, outlet_offer, review_count, shipping_price, list_price_label, store_availability.
+It returns id, sku, url, gtin, name, brand, price, coupon, images, rating, currency, delivery, ships_to, condition, list_price, price_text, rating_max, availability, outlet_offer, review_count, shipping_price, special_offers, list_price_label, store_availability.
 
 ### Do I need to be logged in to belsimpel.nl?
 

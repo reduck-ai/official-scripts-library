@@ -4,7 +4,7 @@ Automatically search Bajaao products on bajaao.com. Search Bajaao (bajaao.com, I
 
 - Site: bajaao.com
 - Address: `reduck/bajaao.com/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

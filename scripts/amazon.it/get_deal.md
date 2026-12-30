@@ -4,7 +4,7 @@ Automatically get an Amazon.it deal on amazon.it. Read one Amazon.it deal and ev
 
 - Site: amazon.it
 - Address: `reduck/amazon.it/get_deal`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.it/get_deal
 
 ### What does "Get an Amazon.it deal" do?
 
-Read one deal on Amazon.it by its deal id (the 8-character id in an amazon.it/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, name, URL, images, deal price and list price with their labels, rating, review count and brand. A deal that Amazon shows no product for is refused.
+Read one deal on Amazon.it by its deal id (the 8-character id in an amazon.it/deal/<id> link, or deal_id from list_deals): the deal's type, state, label as Amazon writes it, discount badge, end time and percent claimed, plus every product in it with ASIN, name, URL, images, deal price and list price with their labels, rating, review count and brand. A deal that Amazon shows no product for is refused. member_price is set on a deal that only Prime members get. It is equal to price, because the deal shows no other price, and member_price_label gives the words of the deal.
 
 ### How do I automatically get an Amazon.it deal on amazon.it?
 

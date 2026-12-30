@@ -4,7 +4,7 @@ Automatically get an AutoZone Mexico product on autozone.com.mx. Read one autozo
 
 - Site: autozone.com.mx
 - Address: `reduck/autozone.com.mx/get-product`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,12 +26,14 @@ npx @reduck-ai/cli@latest run --script reduck/autozone.com.mx/get-product
 - `url` (string | null, required)
 - `name` (string | null, required)
 - `price` (number | null, required): The price the page shows, the reduced one when there is a discount, without the core deposit. Null when the store has no price for it.
+- `coupon` (string | null, required): The offer the shopper picks in the page's "Ver Ofertas Disponibles" panel to pay less than price, in the site's words ("Compra una amarra y llevate la segunda al 25% de descuento"); several are joined by " | ". Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5. Null when no one rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): Null: the site sells for pickup in store and shows no delivery line.
 - `ships_to` (string | null, required): The store the page names: price and stock are for it.
 - `condition` (string | null, required): Null: the site states no condition.
+- `list_price` (number | null, required): The price before the discount, struck through on the page. Null without a discount.
 - `availability` (string | null, required): The pickup line of the page, in the site's words ("Disponible | Av. Dr Erazo # 6").
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): Null: the site sells for pickup in store and shows no delivery price.
@@ -44,7 +46,6 @@ npx @reduck-ai/cli@latest run --script reduck/autozone.com.mx/get-product
 - `variants` (array, optional): The products the options lead to.
 - `warranty` (string | null, optional)
 - `sub_brand` (string | null, optional)
-- `list_price` (number | null, optional): The price before the discount, struck through on the page. Null without a discount.
 - `breadcrumbs` (array, optional)
 - `description` (string | null, optional)
 - `part_number` (string | null, optional)
@@ -52,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/autozone.com.mx/get-product
 - `discount_label` (string | null, optional): What the page writes beside the price: the saving ("ahorra $200.00") or "Liquidación". Null when it writes none.
 - `specifications` (array, optional)
 - `vehicle_fitment` (string | null, optional): VEHICLE_SPECIFIC or UNIVERSAL, as the site labels it.
-- `promotion_available` (boolean | null, optional): True when the site has an offer on the product: a reduced price, or a bundle or second-item offer to open on its page.
+- `promotion_available` (boolean | null, optional): True when the site has an offer on the product: a reduced price, or a bundle or second-item offer that coupon gives.
 
 ## FAQ
 
@@ -74,7 +75,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, store, images, rating, options, reviews, category, currency, delivery, features, ships_to, variants, warranty, condition, sub_brand, list_price, breadcrumbs, description, part_number, availability, core_deposit, review_count, discount_label, shipping_price, specifications, vehicle_fitment, promotion_available.
+It returns id, url, name, brand, price, store, coupon, images, rating, options, reviews, category, currency, delivery, features, ships_to, variants, warranty, condition, sub_brand, list_price, breadcrumbs, description, part_number, availability, core_deposit, review_count, discount_label, shipping_price, specifications, vehicle_fitment, promotion_available.
 
 ### Do I need to be logged in to autozone.com.mx?
 

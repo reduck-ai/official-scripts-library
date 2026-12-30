@@ -4,7 +4,7 @@ Automatically get Baumax.cz product on baumax.cz. Fetch one product page of the 
 
 - Site: baumax.cz
 - Address: `reduck/baumax.cz/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/baumax.cz/get-product
 - `brand` (string | null, required)
 - `price` (number | null, required): The price to pay for one unit, as the page shows it first.
 - `badges` (array, required)
+- `coupon` (string | null, required): Null: a product page shows no coupon or code. The site's discounts are already in the price.
 - `images` (array, required)
 - `rating` (number | null, required): Null: the site has no ratings.
 - `options` (array, required)
@@ -74,7 +75,7 @@ Optional: url, product_id.
 
 ### What does it return?
 
-It returns id, url, code, deal, name, unit, brand, price, badges, images, rating, options, currency, delivery, ships_to, condition, lead_time, pack_unit, attributes, breadcrumb, list_price, pack_price, description, availability, review_count, pickup_options, shipping_price, can_add_to_cart, delivery_options, lowest_price_30d, related_products.
+It returns id, url, code, deal, name, unit, brand, price, badges, coupon, images, rating, options, currency, delivery, ships_to, condition, lead_time, pack_unit, attributes, breadcrumb, list_price, pack_price, description, availability, review_count, pickup_options, shipping_price, can_add_to_cart, delivery_options, lowest_price_30d, related_products.
 
 ### Do I need to be logged in to baumax.cz?
 

@@ -1,10 +1,10 @@
 # Search Brilliant Earth products
 
-Automatically search Brilliant Earth products on brilliantearth.com. Search Brilliant Earth (US store, prices in US dollars) by free-text query, with the site's sort orders and paging (60 results a page). Returns query, page, total_results, has_next_page, currency and items: each product's name, URL, SKU, price, pictures and its metal variants with their own price and link. A search that the site answers with a category page (for example "engagement ring" opens the engagement rings page) returns the products that page shows first, with redirect_url set to that page. Rating, stock and delivery are not on the search results: they are null. An empty list means the site found nothing.
+Automatically search Brilliant Earth products on brilliantearth.com. Search Brilliant Earth by free-text query, with the site's sort orders and paging (60 results a page). Returns query, page, total_results, has_next_page, currency and items: each product's name, URL, SKU, price, badge, pictures and its metal variants with their link and, where the site gives it, their price. Prices are in US dollars for the United States; pass country for the prices of another one, in its currency. A country the shop does not serve is refused. A search that the site answers with a category page (for example "engagement ring" opens the engagement rings page) returns the products that page shows first, with redirect_url set to that page. Rating, stock and delivery are not on the search results: they are null. An empty list means the site found nothing.
 
 - Site: brilliantearth.com
 - Address: `reduck/brilliantearth.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,13 +20,14 @@ npx @reduck-ai/cli@latest run --script reduck/brilliantearth.com/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page, 60 results a page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order offered by the site: relevance, best_sellers, price_asc (low to high), price_desc (high to low).
+- `country` (string, optional): The country to ship to, as a two-letter code (NL, CA, GB), as the site's country picker takes it: prices are then in that country's currency.
 
 ## Output
 
 - `page` (integer, required)
 - `items` (array, required)
 - `query` (string, required)
-- `currency` (string, required)
+- `currency` (string | null, required): Null when there is no item to price.
 - `has_next_page` (boolean, required)
 - `redirect_url` (string | null, optional): The category page the site opened instead of search results, when it did.
 - `total_results` (integer | null, optional)
@@ -35,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/brilliantearth.com/search-products
 
 ### What does "Search Brilliant Earth products" do?
 
-Search Brilliant Earth (US store, prices in US dollars) by free-text query, with the site's sort orders and paging (60 results a page). Returns query, page, total_results, has_next_page, currency and items: each product's name, URL, SKU, price, pictures and its metal variants with their own price and link. A search that the site answers with a category page (for example "engagement ring" opens the engagement rings page) returns the products that page shows first, with redirect_url set to that page. Rating, stock and delivery are not on the search results: they are null. An empty list means the site found nothing.
+Search Brilliant Earth by free-text query, with the site's sort orders and paging (60 results a page). Returns query, page, total_results, has_next_page, currency and items: each product's name, URL, SKU, price, badge, pictures and its metal variants with their link and, where the site gives it, their price. Prices are in US dollars for the United States; pass country for the prices of another one, in its currency. A country the shop does not serve is refused. A search that the site answers with a category page (for example "engagement ring" opens the engagement rings page) returns the products that page shows first, with redirect_url set to that page. Rating, stock and delivery are not on the search results: they are null. An empty list means the site found nothing.
 
 ### How do I automatically search Brilliant Earth products on brilliantearth.com?
 
@@ -47,7 +48,7 @@ You do not need one. "Search Brilliant Earth products" drives the real brilliant
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort.
+Required: query. Optional: page, sort, country.
 
 ### What does it return?
 

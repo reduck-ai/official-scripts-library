@@ -1,10 +1,10 @@
 # List blinkit deals
 
-Automatically list blinkit deals on blinkit.com. List the products blinkit.com (India) sells below their MRP in one of its category listings, ten listed products at a time: each reduced product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture and stock. blinkit has no deals page, so the deals are read from its categories: pass a tab id from tabs (a subcategory such as Peanut Butter) to read that one; without it, Dairy, Bread & Eggs > Milk is read. Pass next_cursor back as cursor for the next ten products; it is null after the last. A page can hold no deal, then deals is empty and next_cursor goes on. Prices and stock are those of the store that serves the browser's area.
+Automatically list blinkit deals on blinkit.com. List the products of one category of blinkit.com (India) in the store's own order by discount, biggest first, ten at a time: each product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture, stock and delivery time. blinkit has no deals page, so the deals are read from its categories: pass a tab id from tabs (a subcategory such as Peanut Butter) to read that one; without it, Dairy, Bread & Eggs > Milk is read. The products sold below their MRP come first; one that is not reduced has list_price null, and those out of stock come last. Pass next_cursor back as cursor for the next ten products; it is null after the last. Prices and stock are those of the store that serves blinkit's default area, in Gurugram.
 
 - Site: blinkit.com
 - Address: `reduck/blinkit.com/list_deals`
-- Updated: 2026-12-21 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,18 +25,18 @@ npx @reduck-ai/cli@latest run --script reduck/blinkit.com/list_deals
 - `tab` (string, required)
 - `url` (string, required)
 - `tabs` (array, required)
-- `deals` (array, required)
+- `deals` (array, required): In blinkit's order by discount, biggest first. After the last reduced product come those sold at their MRP, whose list_price is null, then those out of stock.
 - `next_cursor` (string | null, required)
 - `currency` (string, optional)
 - `tab_label` (string | null, optional)
-- `products_read` (integer, optional): How many listed products this page read, reduced or not.
+- `products_read` (integer, optional): How many products this page holds, reduced or not.
 - `total_products` (integer | null, optional)
 
 ## FAQ
 
 ### What does "List blinkit deals" do?
 
-List the products blinkit.com (India) sells below their MRP in one of its category listings, ten listed products at a time: each reduced product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture and stock. blinkit has no deals page, so the deals are read from its categories: pass a tab id from tabs (a subcategory such as Peanut Butter) to read that one; without it, Dairy, Bread & Eggs > Milk is read. Pass next_cursor back as cursor for the next ten products; it is null after the last. A page can hold no deal, then deals is empty and next_cursor goes on. Prices and stock are those of the store that serves the browser's area.
+List the products of one category of blinkit.com (India) in the store's own order by discount, biggest first, ten at a time: each product's id, link, name, brand, unit, price and MRP in rupees, discount label, picture, stock and delivery time. blinkit has no deals page, so the deals are read from its categories: pass a tab id from tabs (a subcategory such as Peanut Butter) to read that one; without it, Dairy, Bread & Eggs > Milk is read. The products sold below their MRP come first; one that is not reduced has list_price null, and those out of stock come last. Pass next_cursor back as cursor for the next ten products; it is null after the last. Prices and stock are those of the store that serves blinkit's default area, in Gurugram.
 
 ### How do I automatically list blinkit deals on blinkit.com?
 

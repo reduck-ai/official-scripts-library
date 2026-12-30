@@ -1,10 +1,10 @@
 # Get AJ Madison product
 
-Automatically get AJ Madison product on ajmadison.com. Read one product of ajmadison.com (US appliance store) from its URL or its model number (sku, as search-products returns it). Returns its name, brand, description, price and the MSRP struck through beside it in US dollars, its pictures, the stock badge, the delivery estimate and the free delivery banner, its rating and review count, its color and the other colors of the same model with their price and stock, and its UPC.
+Automatically get AJ Madison product on ajmadison.com. Read one product or appliance package of ajmadison.com (US appliance store) from its URL or its model number (sku, as search-products returns it). Returns its name, brand, description, price and the MSRP struck through beside it in US dollars, its rebates and cart savings (coupon) with what to buy, what each gives and when it ends, its tags, its pictures, the stock badge, the delivery estimate for a ZIP code and the free delivery banner, its rating and review count, its color and the other colors of the same model with their price and stock, and its UPC. ships_to names the place the delivery line is for: when the site does not take the ZIP code, it is null or another place, so compare it with the one asked. A package also gives the model numbers of its appliances; its page has no delivery estimate, so the ZIP code changes nothing there.
 
 - Site: ajmadison.com
 - Address: `reduck/ajmadison.com/get-product`
-- Updated: 2026-12-21 (v3)
+- Updated: 2026-12-29 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/ajmadison.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): The rebates and cart savings the page offers beyond the price, each with what to buy, what it gives and its end date, separated by " | ". Mail-in rebates are paid back after the purchase. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -37,18 +38,20 @@ npx @reduck-ai/cli@latest run --script reduck/ajmadison.com/get-product
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): 0 when the page says free delivery is available, else null.
 - `upc` (string | null, optional)
+- `tags` (array, optional): The tags beside the name, e.g. "Sale", "Buy More Save More", "2 Year Warranty".
 - `brand` (string | null, optional)
 - `color` (string | null, optional)
 - `variants` (array, optional)
 - `list_price` (number | null, optional): The struck-through MSRP beside the price. Null when the page shows none.
 - `description` (string | null, optional)
+- `package_skus` (array, optional): The model numbers of the appliances of a package. Empty for a single product.
 - `delivery_banner` (string | null, optional): e.g. "FREE Delivery Available".
 
 ## FAQ
 
 ### What does "Get AJ Madison product" do?
 
-Read one product of ajmadison.com (US appliance store) from its URL or its model number (sku, as search-products returns it). Returns its name, brand, description, price and the MSRP struck through beside it in US dollars, its pictures, the stock badge, the delivery estimate and the free delivery banner, its rating and review count, its color and the other colors of the same model with their price and stock, and its UPC.
+Read one product or appliance package of ajmadison.com (US appliance store) from its URL or its model number (sku, as search-products returns it). Returns its name, brand, description, price and the MSRP struck through beside it in US dollars, its rebates and cart savings (coupon) with what to buy, what each gives and when it ends, its tags, its pictures, the stock badge, the delivery estimate for a ZIP code and the free delivery banner, its rating and review count, its color and the other colors of the same model with their price and stock, and its UPC. ships_to names the place the delivery line is for: when the site does not take the ZIP code, it is null or another place, so compare it with the one asked. A package also gives the model numbers of its appliances; its page has no delivery estimate, so the ZIP code changes nothing there.
 
 ### How do I automatically get AJ Madison product on ajmadison.com?
 
@@ -64,7 +67,7 @@ Optional: sku, url, zipCode.
 
 ### What does it return?
 
-It returns sku, upc, url, name, brand, color, price, images, rating, currency, delivery, ships_to, variants, condition, list_price, description, availability, review_count, shipping_price, delivery_banner.
+It returns sku, upc, url, name, tags, brand, color, price, coupon, images, rating, currency, delivery, ships_to, variants, condition, list_price, description, availability, package_skus, review_count, shipping_price, delivery_banner.
 
 ### Do I need to be logged in to ajmadison.com?
 

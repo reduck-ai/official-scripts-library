@@ -4,7 +4,7 @@ Automatically get an Amazon.es deal on amazon.es. Get one Amazon.es deal with it
 
 - Site: amazon.es
 - Address: `reduck/amazon.es/get_deal`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/amazon.es/get_deal
 
 ### What does "Get an Amazon.es deal" do?
 
-Get one Amazon.es deal by its id (deal_id from List Amazon.es deals or Get Amazon.es product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, name, URL, images, deal price and list price, rating and review count. A deal card shows no delivery line: shipping_price and delivery are null. A deal that has ended or does not exist is refused with a message that says so.
+Get one Amazon.es deal by its id (deal_id from List Amazon.es deals or Get Amazon.es product): its type (LIGHTNING_DEAL, BEST_DEAL, TOP_DEAL), state, discount badge and deal label as Amazon writes them, end time when it counts down, percent claimed for lightning deals, and every product the deal covers, each with ASIN, name, URL, images, deal price and list price, rating and review count. A deal card shows no delivery line: shipping_price and delivery are null. A deal that has ended or does not exist is refused with a message that says so. member_price is set on a deal that only Prime members get. It is equal to price, because the deal shows no other price, and member_price_label gives the words of the deal.
 
 ### How do I automatically get an Amazon.es deal on amazon.es?
 

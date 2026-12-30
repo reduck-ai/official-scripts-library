@@ -1,10 +1,10 @@
 # Search Boot Barn products
 
-Automatically search Boot Barn products on bootbarn.com. Search bootbarn.com (US) by free text, with Boot Barn's own sort orders and the filters of its left column (size, gender, category, brand, toe, style, color, heel…) and a price range. Returns one page of 24 results: each product's id, url, name, brand, price in US dollars, the original price and the savings label when it is marked down, its promotion line, badges (for example Exclusive or Big & Tall), number of colors and picture. Also returns the total count, the filters available for this search with their values and counts (pass them back in refinements), and the sort orders. Delivery, stock and ratings are not on the search cards and come back null: Get Boot Barn product gives them. Boot Barn answers a query it does not know with its closest matches rather than an empty list; a query that names a category or a brand can open that listing, whose products are returned. A page past the last one returns no items.
+Automatically search Boot Barn products on bootbarn.com. Search bootbarn.com (US) by free text, with Boot Barn's own sort orders and the filters of its left column (size, gender, category, brand, toe, style, color, heel…) and a price range. Returns one page of 24 results: each product's id, url, name, brand, price, the original price and the savings label when it is marked down, its promotion line, the coupon to earn (for example "2 for $88"), badges (for example Exclusive or Big & Tall), number of colors and picture. Pass country to search as a shopper in another country: prices then come in the currency Boot Barn uses for it, and ships_to names the country; a country it does not deliver to fails with an error that says so. Also returns the total count, the filters available for this search with their values and counts (pass them back in refinements), and the sort orders. Delivery, stock and ratings are not on the search cards and come back null: Get Boot Barn product gives them. Boot Barn answers a query it does not know with its closest matches rather than an empty list; a query that names a category or a brand can open that listing, whose products are returned. A page past the last one returns no items.
 
 - Site: bootbarn.com
 - Address: `reduck/bootbarn.com/search-products`
-- Updated: 2026-12-24 (v4)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/bootbarn.com/search-products
 - `query` (string, required): Free text, as typed in Boot Barn's search box.
 - `page` (integer, optional)
 - `sort` (string, optional): A sort id from sorts: Featured, best-sellers, newest, price-low-to-high, price-high-to-low.
+- `country` (string, optional): Country code to deliver to (CA, GB, NL). Prices then come in the currency Boot Barn uses for it. Default: the United States.
 - `maxPrice` (number, optional)
 - `minPrice` (number, optional)
 - `refinements` (object, optional): Filters by filter id (from filters, e.g. brand, size, color-map, ref-gender), each with one or more values as listed there.
@@ -41,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/bootbarn.com/search-products
 
 ### What does "Search Boot Barn products" do?
 
-Search bootbarn.com (US) by free text, with Boot Barn's own sort orders and the filters of its left column (size, gender, category, brand, toe, style, color, heel…) and a price range. Returns one page of 24 results: each product's id, url, name, brand, price in US dollars, the original price and the savings label when it is marked down, its promotion line, badges (for example Exclusive or Big & Tall), number of colors and picture. Also returns the total count, the filters available for this search with their values and counts (pass them back in refinements), and the sort orders. Delivery, stock and ratings are not on the search cards and come back null: Get Boot Barn product gives them. Boot Barn answers a query it does not know with its closest matches rather than an empty list; a query that names a category or a brand can open that listing, whose products are returned. A page past the last one returns no items.
+Search bootbarn.com (US) by free text, with Boot Barn's own sort orders and the filters of its left column (size, gender, category, brand, toe, style, color, heel…) and a price range. Returns one page of 24 results: each product's id, url, name, brand, price, the original price and the savings label when it is marked down, its promotion line, the coupon to earn (for example "2 for $88"), badges (for example Exclusive or Big & Tall), number of colors and picture. Pass country to search as a shopper in another country: prices then come in the currency Boot Barn uses for it, and ships_to names the country; a country it does not deliver to fails with an error that says so. Also returns the total count, the filters available for this search with their values and counts (pass them back in refinements), and the sort orders. Delivery, stock and ratings are not on the search cards and come back null: Get Boot Barn product gives them. Boot Barn answers a query it does not know with its closest matches rather than an empty list; a query that names a category or a brand can open that listing, whose products are returned. A page past the last one returns no items.
 
 ### How do I automatically search Boot Barn products on bootbarn.com?
 
@@ -53,7 +54,7 @@ You do not need one. "Search Boot Barn products" drives the real bootbarn.com pa
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, maxPrice, minPrice, refinements.
+Required: query. Optional: page, sort, country, maxPrice, minPrice, refinements.
 
 ### What does it return?
 

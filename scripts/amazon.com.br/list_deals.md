@@ -4,7 +4,7 @@ Automatically list Amazon.com.br deals on amazon.com.br. Get the deals on Amazon
 
 - Site: amazon.com.br
 - Address: `reduck/amazon.com.br/list_deals`
-- Updated: 2026-12-28 (v6)
+- Updated: 2026-12-29 (v7)
 - Author: Reduck AI (reduck)
 
 ## About

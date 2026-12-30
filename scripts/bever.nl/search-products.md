@@ -4,7 +4,7 @@ Automatically search Bever products on bever.nl. Search the products of bever.nl
 
 - Site: bever.nl
 - Address: `reduck/bever.nl/search-products`
-- Updated: 2026-12-26 (v6)
+- Updated: 2026-12-29 (v7)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get Biltema Finland product on biltema.fi. Read one product of Bil
 
 - Site: biltema.fi
 - Address: `reduck/biltema.fi/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/biltema.fi/get-product
 - `price` (number | null, required): Price with VAT. The lowest of its variants when price_is_from is true.
 - `shelf` (string | null, required): The shelf in the store (Hyllypaikka). Null when no store was given, or with several variants.
 - `store` (string | null, required): The store the stock is shown for. Null when none was given.
+- `coupon` (string | null, required): What the shopper buys to pay less, as the page writes it under the price, such as "3 hintaan 5,90" (3 for 5.90 €). Null when the product has none, or with several variants: each variant gives its own in multi_buy. Biltema has no discount codes.
 - `images` (array, required)
 - `is_new` (boolean, required)
 - `rating` (number | null, required): Null: the shop shows no rating.
@@ -86,7 +87,7 @@ Optional: url, store, language, article_number.
 
 ### What does it return?
 
-It returns url, name, unit, price, shelf, store, images, is_new, rating, deposit, category, currency, delivery, ships_to, variants, condition, documents, is_tested, multi_buy, list_price, product_id, unit_price, description, in_web_shop, replaced_by, availability, deal_ends_on, is_clearance, manufacturer, price_ex_vat, restock_date, review_count, is_phased_out, price_is_from, article_number, shipping_price, specifications, stores_in_stock, delivery_options, is_price_reduced, web_shop_availability.
+It returns url, name, unit, price, shelf, store, coupon, images, is_new, rating, deposit, category, currency, delivery, ships_to, variants, condition, documents, is_tested, multi_buy, list_price, product_id, unit_price, description, in_web_shop, replaced_by, availability, deal_ends_on, is_clearance, manufacturer, price_ex_vat, restock_date, review_count, is_phased_out, price_is_from, article_number, shipping_price, specifications, stores_in_stock, delivery_options, is_price_reduced, web_shop_availability.
 
 ### Do I need to be logged in to biltema.fi?
 

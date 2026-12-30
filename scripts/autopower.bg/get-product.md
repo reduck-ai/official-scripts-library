@@ -4,7 +4,7 @@ Automatically get an AutoPower.bg car part on autopower.bg. Read one product of 
 
 - Site: autopower.bg
 - Address: `reduck/autopower.bg/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,7 +17,7 @@ npx @reduck-ai/cli@latest run --script reduck/autopower.bg/get-product
 
 ## Input
 
-- `url` (string, required): The link of the product page, as Search AutoPower.bg car parts returns it.
+- `url` (string, required): The link of the product page, as Search AutoPower.bg car parts or List AutoPower.bg deals returns it.
 
 ## Output
 
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/autopower.bg/get-product
 - `ean` (string | null, optional)
 - `brand` (string | null, optional)
 - `specs` (array, optional)
+- `coupon` (string | null, optional): Null: the store shows no coupon or code on a product.
 - `rating` (number | null, optional)
 - `category` (string | null, optional)
 - `delivery` (string | null, optional)
@@ -44,6 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/autopower.bg/get-product
 - `review_count` (integer | null, optional)
 - `discount_label` (string | null, optional)
 - `shipping_price` (number | null, optional)
+- `app_price_label` (string | null, optional): The page's own line on the prices of the store's mobile app, which it gives without an amount. Null when the page shows none.
 - `list_price_text` (string | null, optional)
 
 ## FAQ
@@ -66,7 +68,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, specs, images, rating, category, currency, delivery, ships_to, subtitle, condition, list_price, price_text, part_number, saving_text, availability, review_count, discount_label, shipping_price, list_price_text.
+It returns id, ean, url, name, brand, price, specs, coupon, images, rating, category, currency, delivery, ships_to, subtitle, condition, list_price, price_text, part_number, saving_text, availability, review_count, discount_label, shipping_price, app_price_label, list_price_text.
 
 ### Do I need to be logged in to autopower.bg?
 

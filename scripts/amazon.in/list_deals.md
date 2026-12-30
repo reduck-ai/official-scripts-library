@@ -4,7 +4,7 @@ Automatically list Amazon.in deals on amazon.in. List the deals on Amazon.in's d
 
 - Site: amazon.in
 - Address: `reduck/amazon.in/list_deals`
-- Updated: 2026-12-28 (v3)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

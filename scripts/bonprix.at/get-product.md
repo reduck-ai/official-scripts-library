@@ -1,10 +1,10 @@
 # Get bonprix Austria product
 
-Automatically get bonprix Austria product on bonprix.at. Read one product of bonprix Austria (bonprix.at: fashion, shoes, home) in one colour, from its link or its product number, as Search bonprix Austria products and List bonprix Austria deals return them. Returns name, brand, colour, price in euros, the price before a discount, the lowest price of the last 30 days when the shop gives it, discount, badges, pictures, delivery time, delivery price per order, rating, review count and the ten latest reviews, description, material and other details, category path, every colour with its own number, link and price, and every size with its link, price and stock line. Each colour is a product number of its own. Without a size, availability is the line that the page shows first; the link of a size, from sizes, reads that size. price_from is true when the price is that of the cheapest size. The shop has no setting for a delivery place, so ships_to is null. A product that the shop no longer has fails with cause not_found. Texts are in German.
+Automatically get bonprix Austria product on bonprix.at. Read one product of bonprix Austria (bonprix.at: fashion, shoes, home) in one colour, from its link or its product number, as Search bonprix Austria products and List bonprix Austria deals return them. Returns name, brand, colour, price in euros, the price before a discount, the lowest price of the last 30 days when the shop gives it, discount, coupon, badges, pictures, delivery time, delivery price per order, rating, review count and the ten latest reviews, description, material and other details, category path, every colour with its own number, link and price, and every size with its link, price and stock line. coupon is what the shop offers on any order to pay less than price, with its condition, such as a discount for a newsletter sign-up. vouchers lists the shop's vouchers, those for free delivery included. Each colour is a product number of its own. Without a size, availability is the line that the page shows first; the link of a size, from sizes, reads that size. price_from is true when the price is that of the cheapest size. The shop has no setting for a delivery place, so ships_to is null. A product that the shop no longer has fails with cause not_found. Texts are in German.
 
 - Site: bonprix.at
 - Address: `reduck/bonprix.at/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/bonprix.at/get-product
 - `price` (number | null, required)
 - `sizes` (array, required)
 - `colors` (array, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price and what it saves, with its condition, in the shop's words, such as "10% + Versand gratis – 30 Tage gültig nach Newsletter-Anmeldung, ab € 75 Warenwert". Several are separated by " | ", and only one can be used per order. price never includes it. Null when the shop shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Out of 5.
 - `currency` (string | null, required)
@@ -43,6 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/bonprix.at/get-product
 - `reviews` (array, optional): The latest reviews that the page holds, up to ten.
 - `in_stock` (boolean, optional)
 - `services` (array, optional)
+- `vouchers` (array | null, optional): Every voucher of the shop's panel "Gutscheine & Rabatte", those for free delivery included. They are for the whole order, one per order. Null when the panel could not be read.
 - `attributes` (array, optional)
 - `breadcrumb` (array, optional)
 - `list_price` (number | null, optional): The price before the discount: crossed out, or marked "Früherer Preis". Null when there is none.
@@ -57,7 +59,7 @@ npx @reduck-ai/cli@latest run --script reduck/bonprix.at/get-product
 
 ### What does "Get bonprix Austria product" do?
 
-Read one product of bonprix Austria (bonprix.at: fashion, shoes, home) in one colour, from its link or its product number, as Search bonprix Austria products and List bonprix Austria deals return them. Returns name, brand, colour, price in euros, the price before a discount, the lowest price of the last 30 days when the shop gives it, discount, badges, pictures, delivery time, delivery price per order, rating, review count and the ten latest reviews, description, material and other details, category path, every colour with its own number, link and price, and every size with its link, price and stock line. Each colour is a product number of its own. Without a size, availability is the line that the page shows first; the link of a size, from sizes, reads that size. price_from is true when the price is that of the cheapest size. The shop has no setting for a delivery place, so ships_to is null. A product that the shop no longer has fails with cause not_found. Texts are in German.
+Read one product of bonprix Austria (bonprix.at: fashion, shoes, home) in one colour, from its link or its product number, as Search bonprix Austria products and List bonprix Austria deals return them. Returns name, brand, colour, price in euros, the price before a discount, the lowest price of the last 30 days when the shop gives it, discount, coupon, badges, pictures, delivery time, delivery price per order, rating, review count and the ten latest reviews, description, material and other details, category path, every colour with its own number, link and price, and every size with its link, price and stock line. coupon is what the shop offers on any order to pay less than price, with its condition, such as a discount for a newsletter sign-up. vouchers lists the shop's vouchers, those for free delivery included. Each colour is a product number of its own. Without a size, availability is the line that the page shows first; the link of a size, from sizes, reads that size. price_from is true when the price is that of the cheapest size. The shop has no setting for a delivery place, so ships_to is null. A product that the shop no longer has fails with cause not_found. Texts are in German.
 
 ### How do I automatically get bonprix Austria product on bonprix.at?
 
@@ -73,7 +75,7 @@ Optional: url, product_id.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, badges, colors, images, rating, reviews, currency, delivery, in_stock, services, ships_to, condition, attributes, breadcrumb, list_price, price_from, description, availability, review_count, shipping_text, shipping_price, discount_percent, short_description, lowest_price_30_days.
+It returns id, url, name, brand, color, price, sizes, badges, colors, coupon, images, rating, reviews, currency, delivery, in_stock, services, ships_to, vouchers, condition, attributes, breadcrumb, list_price, price_from, description, availability, review_count, shipping_text, shipping_price, discount_percent, short_description, lowest_price_30_days.
 
 ### Do I need to be logged in to bonprix.at?
 

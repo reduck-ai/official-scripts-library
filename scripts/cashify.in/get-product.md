@@ -1,10 +1,10 @@
 # Get Cashify product
 
-Automatically get Cashify product on cashify.in. Read one refurbished product page of Cashify (India) from its URL, as a search result gives it. Returns the variant the page selects (condition, storage, colour), with its price in rupees (null when the page says "Not Available"), the struck-through list_price, the gold_price for Cashify Gold members, condition (for example "Best Value", "Fair", "Superb"), availability, in_stock and stock_left, rating and review_count, images of the page's gallery, warranty, refund days, cash on delivery, tags, the specifications of the variant, the page's options (Condition, Storage, Color) and every variant with its own price and stock, and the reviews the page holds. Pass zipCode, an Indian postal code, to get the page's delivery line for it (a date, or that Cashify does not deliver there) and ships_to; without it both are null. The page shows no delivery price. A link to a page that does not exist fails with a not_found error.
+Automatically get Cashify product on cashify.in. Read one refurbished product page of Cashify (India) from its URL, as a search result gives it. Returns the variant the page selects (condition, storage, colour), with its price in rupees (null when the page says "Not Available"), the struck-through list_price, the gold_price for Cashify Gold members, the coupon (the ways the page gives to pay less: Cashify's paid GOLD membership, and the UPI/card offer, which Cashify shows to some visitors only), condition (for example "Best Value", "Fair", "Superb"), availability, in_stock and stock_left, rating and review_count, images of the page's gallery, warranty, refund days, cash on delivery, tags, the specifications of the variant, the page's options (Condition, Storage, Color) and every variant with its own price and stock, and the reviews the page holds. Pass zipCode, an Indian postal code, to get the page's delivery line for it (a date, or that Cashify does not deliver there) and ships_to; without it both are null. The page shows no delivery price. A link to a page that does not exist fails with a not_found error.
 
 - Site: cashify.in
 - Address: `reduck/cashify.in/get-product`
-- Updated: 2026-12-23 (v4)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/cashify.in/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): How to pay less than price, in the page's words, for example "Get it for ₹44,099 with GOLD; Pay full amount today ₹43,218, Includes ₹881 UPI/card offer". GOLD is Cashify's paid membership; the second amount counts both GOLD and the offer. Cashify shows the UPI/card offer to some visitors only. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -61,7 +62,7 @@ npx @reduck-ai/cli@latest run --script reduck/cashify.in/get-product
 
 ### What does "Get Cashify product" do?
 
-Read one refurbished product page of Cashify (India) from its URL, as a search result gives it. Returns the variant the page selects (condition, storage, colour), with its price in rupees (null when the page says "Not Available"), the struck-through list_price, the gold_price for Cashify Gold members, condition (for example "Best Value", "Fair", "Superb"), availability, in_stock and stock_left, rating and review_count, images of the page's gallery, warranty, refund days, cash on delivery, tags, the specifications of the variant, the page's options (Condition, Storage, Color) and every variant with its own price and stock, and the reviews the page holds. Pass zipCode, an Indian postal code, to get the page's delivery line for it (a date, or that Cashify does not deliver there) and ships_to; without it both are null. The page shows no delivery price. A link to a page that does not exist fails with a not_found error.
+Read one refurbished product page of Cashify (India) from its URL, as a search result gives it. Returns the variant the page selects (condition, storage, colour), with its price in rupees (null when the page says "Not Available"), the struck-through list_price, the gold_price for Cashify Gold members, the coupon (the ways the page gives to pay less: Cashify's paid GOLD membership, and the UPI/card offer, which Cashify shows to some visitors only), condition (for example "Best Value", "Fair", "Superb"), availability, in_stock and stock_left, rating and review_count, images of the page's gallery, warranty, refund days, cash on delivery, tags, the specifications of the variant, the page's options (Condition, Storage, Color) and every variant with its own price and stock, and the reviews the page holds. Pass zipCode, an Indian postal code, to get the page's delivery line for it (a date, or that Cashify does not deliver there) and ships_to; without it both are null. The page shows no delivery price. A link to a page that does not exist fails with a not_found error.
 
 ### How do I automatically get Cashify product on cashify.in?
 
@@ -77,7 +78,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, sku, url, name, tags, brand, color, price, images, rating, options, reviews, storage, currency, delivery, in_stock, ships_to, variants, warranty, condition, assured_by, gold_price, list_price, stock_left, variant_id, refund_days, availability, product_type, review_count, variant_name, cod_available, emi_available, shipping_price, specifications.
+It returns id, sku, url, name, tags, brand, color, price, coupon, images, rating, options, reviews, storage, currency, delivery, in_stock, ships_to, variants, warranty, condition, assured_by, gold_price, list_price, stock_left, variant_id, refund_days, availability, product_type, review_count, variant_name, cod_available, emi_available, shipping_price, specifications.
 
 ### Do I need to be logged in to cashify.in?
 

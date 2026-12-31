@@ -1,10 +1,10 @@
 # Get Caseking product
 
-Automatically get Caseking product on caseking.de. Read one product of caseking.de, the German PC hardware shop, from its URL or its article number (LUNA-071, as Search Caseking products returns it). Returns its id, name, url, brand, EAN, price and list_price (the struck-through price of a reduced item) in EUR, availability as the page writes it (Auf Lager, Vorbestellung with its date, or that it is no longer available), the shipping line, images, badges, breadcrumb, short description, rating, review_count and the reviews the page shows. country sets the delivery country, from those Caseking delivers to: the price then holds that country's VAT, and shipping_price is what the cart asks to ship the product there. Caseking takes a country only with an item in the cart, so the run puts one in, then takes it out again. ships_to names the country the price is for, Germany by default. A product that does not exist fails with cause "not_found".
+Automatically get Caseking product on caseking.de. Read one product of caseking.de, the German PC hardware shop, from its URL or its article number (LUNA-071, as Search Caseking products returns it). Returns its id, name, url, brand, EAN, price and list_price (the struck-through price of a reduced item) in EUR, coupon (a voucher or code that lowers the price further, null when the page shows none), promotions (the promotion boxes of the page, such as a game that comes with a mainboard), gift (the free gift and its value), availability as the page writes it (Auf Lager, Vorbestellung with its date, or that it is no longer available), the shipping line, images, badges, breadcrumb, short description, rating, review_count and the reviews the page shows. country sets the delivery country, from those Caseking delivers to: the price then holds that country's VAT, and shipping_price is what the cart asks to ship the product there. Caseking takes a country only with an item in the cart, so the run puts one in, then takes it out again. ships_to names the country the price is for, Germany by default. A product that does not exist fails with cause "not_found".
 
 - Site: caseking.de
 - Address: `reduck/caseking.de/get-product`
-- Updated: 2026-12-25 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/caseking.de/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price (use a voucher or a code) and what it saves, in the page's words. price never includes it. With several, all of them, parted by " | ". Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -37,12 +38,14 @@ npx @reduck-ai/cli@latest run --script reduck/caseking.de/get-product
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): With country: what the cart asks to ship one unit of this product there. Without: 0 when the page says shipping is free, else null, as it gives only a starting price (ab 4,99€). Null too when the product cannot be ordered now, or when the cart already held other items.
 - `ean` (string | null, optional)
+- `gift` (string | null, optional): The free gift that comes with the product and its value, in the page's words, e.g. "Gratis Geschenk(e) im Wert von 29,90 € bei diesem Artikel enthalten: 1x noblechairs Memory Foam Kissen-Set". Null when the page shows none.
 - `brand` (string | null, optional)
 - `badges` (array, optional)
 - `reviews` (array, optional)
 - `breadcrumb` (array, optional)
 - `list_price` (number | null, optional)
 - `price_text` (string | null, optional)
+- `promotions` (array, optional): The promotion boxes above the price, each in the page's words: a game that comes with a mainboard, the warranty of a PC, a voucher. Empty when the page shows none.
 - `stock_status` (string | null, optional)
 - `shipping_note` (string | null, optional): The line under the price, e.g. "Inkl. MwSt., zzgl. Versandkosten ab 4,99€". It is the same for every country: "kostenloser Versand" holds for Germany only.
 - `list_price_text` (string | null, optional)
@@ -52,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/caseking.de/get-product
 
 ### What does "Get Caseking product" do?
 
-Read one product of caseking.de, the German PC hardware shop, from its URL or its article number (LUNA-071, as Search Caseking products returns it). Returns its id, name, url, brand, EAN, price and list_price (the struck-through price of a reduced item) in EUR, availability as the page writes it (Auf Lager, Vorbestellung with its date, or that it is no longer available), the shipping line, images, badges, breadcrumb, short description, rating, review_count and the reviews the page shows. country sets the delivery country, from those Caseking delivers to: the price then holds that country's VAT, and shipping_price is what the cart asks to ship the product there. Caseking takes a country only with an item in the cart, so the run puts one in, then takes it out again. ships_to names the country the price is for, Germany by default. A product that does not exist fails with cause "not_found".
+Read one product of caseking.de, the German PC hardware shop, from its URL or its article number (LUNA-071, as Search Caseking products returns it). Returns its id, name, url, brand, EAN, price and list_price (the struck-through price of a reduced item) in EUR, coupon (a voucher or code that lowers the price further, null when the page shows none), promotions (the promotion boxes of the page, such as a game that comes with a mainboard), gift (the free gift and its value), availability as the page writes it (Auf Lager, Vorbestellung with its date, or that it is no longer available), the shipping line, images, badges, breadcrumb, short description, rating, review_count and the reviews the page shows. country sets the delivery country, from those Caseking delivers to: the price then holds that country's VAT, and shipping_price is what the cart asks to ship the product there. Caseking takes a country only with an item in the cart, so the run puts one in, then takes it out again. ships_to names the country the price is for, Germany by default. A product that does not exist fails with cause "not_found".
 
 ### How do I automatically get Caseking product on caseking.de?
 
@@ -68,7 +71,7 @@ Optional: id, url, country.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, badges, images, rating, reviews, currency, delivery, ships_to, condition, breadcrumb, list_price, price_text, availability, review_count, stock_status, shipping_note, shipping_price, list_price_text, short_description.
+It returns id, ean, url, gift, name, brand, price, badges, coupon, images, rating, reviews, currency, delivery, ships_to, condition, breadcrumb, list_price, price_text, promotions, availability, review_count, stock_status, shipping_note, shipping_price, list_price_text, short_description.
 
 ### Do I need to be logged in to caseking.de?
 

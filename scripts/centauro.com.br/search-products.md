@@ -4,7 +4,7 @@ Automatically search Centauro products on centauro.com.br. Search centauro.com.b
 
 - Site: centauro.com.br
 - Address: `reduck/centauro.com.br/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,6 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/centauro.com.br/search-products
 - `page` (integer, optional): Result page, 36 results each.
 - `sort` (string, optional): Relevance (Relevância), AscPrice (Menor preço) or DescPrice (Maior preço).
 - `filters` (array, optional): Filters of the left column, each as the value returned in filters[].values[].value, e.g. "marca:nike" or "genero:feminino". All apply.
+- `zipCode` (string, optional): A Brazilian CEP (01310-100), as the site's header picker ("Informe seu CEP") takes it: ships_to names its address. The results and the cards are the same for every CEP.
 
 ## Output
 
@@ -49,7 +50,7 @@ You do not need one. "Search Centauro products" drives the real centauro.com.br 
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters.
+Required: query. Optional: page, sort, filters, zipCode.
 
 ### What does it return?
 

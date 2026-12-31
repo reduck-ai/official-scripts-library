@@ -4,7 +4,7 @@ Automatically search CCC products on ccc.eu. Search the shoes, bags and accessor
 
 - Site: ccc.eu
 - Address: `reduck/ccc.eu/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

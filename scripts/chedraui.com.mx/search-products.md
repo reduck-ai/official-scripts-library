@@ -1,10 +1,10 @@
 # Search Chedraui products
 
-Automatically search Chedraui products on chedraui.com.mx. Search the products of chedraui.com.mx (Mexico), one page at a time: each product's id, URL, name, brand, price and price before a discount in Mexican pesos, unit of sale, pictures, seller, promotions, stock flag and category. Optional: a sort as the site offers it, filters as the site's facets (department, brand, promotion), a postal code for the prices of that area, a page and a page size. An empty list means the site found nothing. Returns the total count of matches.
+Automatically search Chedraui products on chedraui.com.mx. Search the products of chedraui.com.mx (Mexico), one page at a time: each product's id, URL, name, brand, price and price before a discount in Mexican pesos, coupon (what to do to pay less, such as two for a set price), unit of sale, pictures, seller, promotions, stock flag and category. Optional: a sort as the site offers it, filters as the site's facets (department, brand, promotion), a postal code for the prices of that area, a page and a page size. With a postal code, the site sorts by its national price, so the prices of the area can be slightly out of order. An empty list means the site found nothing. Returns the total count of matches.
 
 - Site: chedraui.com.mx
 - Address: `reduck/chedraui.com.mx/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/chedraui.com.mx/search-products
 
 ### What does "Search Chedraui products" do?
 
-Search the products of chedraui.com.mx (Mexico), one page at a time: each product's id, URL, name, brand, price and price before a discount in Mexican pesos, unit of sale, pictures, seller, promotions, stock flag and category. Optional: a sort as the site offers it, filters as the site's facets (department, brand, promotion), a postal code for the prices of that area, a page and a page size. An empty list means the site found nothing. Returns the total count of matches.
+Search the products of chedraui.com.mx (Mexico), one page at a time: each product's id, URL, name, brand, price and price before a discount in Mexican pesos, coupon (what to do to pay less, such as two for a set price), unit of sale, pictures, seller, promotions, stock flag and category. Optional: a sort as the site offers it, filters as the site's facets (department, brand, promotion), a postal code for the prices of that area, a page and a page size. With a postal code, the site sorts by its national price, so the prices of the area can be slightly out of order. An empty list means the site found nothing. Returns the total count of matches.
 
 ### How do I automatically search Chedraui products on chedraui.com.mx?
 

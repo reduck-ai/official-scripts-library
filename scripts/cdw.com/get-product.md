@@ -4,7 +4,7 @@ Automatically get a CDW product on cdw.com. Get one product of CDW (cdw.com, US)
 
 - Site: cdw.com
 - Address: `reduck/cdw.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,25 +18,33 @@ npx @reduck-ai/cli@latest run --script reduck/cdw.com/get-product
 ## Input
 
 - `product` (string, required): The product link (https://www.cdw.com/product/<name>/<code>) or the CDW product code (CDW#).
+- `zipCode` (string, optional): A US ZIP code: the delivery estimate is for delivery there. Without it, the site's default ZIP code.
 
 ## Output
 
 - `url` (string, required)
 - `product_code` (string, required)
+- `name` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional): The advertised price, in US dollars.
 - `title` (string | null, optional)
+- `coupon` (string | null, optional): The instant savings or rebate line the page shows beside the price, null when none.
 - `images` (array, optional)
 - `rating` (number | null, optional): Out of 5; null when the product has no review.
 - `category` (string | null, optional)
 - `currency` (string, optional)
+- `delivery` (string | null, optional): The delivery line, for example Get it Mon, Jan 04, without the order countdown.
 - `mfg_part` (string | null, optional)
 - `overview` (string | null, optional)
+- `ships_to` (string | null, optional): The place the page names for its delivery estimate, for example Est. delivery date for 60061.
+- `condition` (string | null, optional): Null: the product page shows no condition.
 - `list_price` (number | null, optional): The struck-through price, in US dollars, when the page shows one.
 - `price_label` (string | null, optional): As written, for example Advertised Price.
 - `subcategory` (string | null, optional)
-- `availability` (string | null, optional): As the site records it, for example In Stock.
+- `availability` (string | null, optional): The stock line as the page writes it, for example In Stock (667 Units Available).
 - `review_count` (integer | null, optional)
+- `stock_status` (string | null, optional): As the site records it, for example In Stock.
+- `shipping_price` (number | null, optional): Null: the product page shows no delivery price.
 - `units_in_stock` (integer | null, optional)
 
 ## FAQ
@@ -55,11 +63,11 @@ You do not need one. "Get a CDW product" drives the real cdw.com pages in a brow
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, brand, price, title, images, rating, category, currency, mfg_part, overview, list_price, price_label, subcategory, availability, product_code, review_count, units_in_stock.
+It returns url, name, brand, price, title, coupon, images, rating, category, currency, delivery, mfg_part, overview, ships_to, condition, list_price, price_label, subcategory, availability, product_code, review_count, stock_status, shipping_price, units_in_stock.
 
 ### Do I need to be logged in to cdw.com?
 

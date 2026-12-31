@@ -1,10 +1,10 @@
 # Search Carrefour UAE products
 
-Automatically search Carrefour UAE products on carrefouruae.com. Search Carrefour UAE (carrefouruae.com) by free-text query, one page of 28 results at a time, with the site's sort orders and filters (delivery type, fulfilled by Carrefour, today's deals, brand, origin, price, seller type and the product's own attributes). Returns the total results and pages, has_next_page, the filters and sorts the search offers (pass a filter's value back in filters), and for each product its id, link, name, price in dirhams with the struck-through price, discount label, unit price and size lines, images, availability (the card's stock line, else its delivery line), delivery line, rating and review count, badges, seller and whether it is sponsored. A search with no match returns an empty list. Prices and delivery are for the store's default Dubai location.
+Automatically search Carrefour UAE products on carrefouruae.com. Search Carrefour UAE (carrefouruae.com) by free-text query, one page of 28 results at a time, with the site's sort orders and filters (delivery type, fulfilled by Carrefour, today's deals, brand, origin, price, seller type and the product's own attributes). Returns the total results and pages, has_next_page, the filters and sorts the search offers (pass a filter's value back in filters), and for each product its id, link, name, price in dirhams with the struck-through price, coupon (a voucher code, a saving for SHARE members, an offer on several items), discount label, unit price and size lines, images, availability (the card's stock line, else its delivery line), delivery line, the delivery place, rating and review count, badges, seller and whether it is sponsored. A search with no match returns an empty list. Prices and delivery are for the store's default Dubai location, which ships_to names.
 
 - Site: carrefouruae.com
 - Address: `reduck/carrefouruae.com/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefouruae.com/search-products
 
 ### What does "Search Carrefour UAE products" do?
 
-Search Carrefour UAE (carrefouruae.com) by free-text query, one page of 28 results at a time, with the site's sort orders and filters (delivery type, fulfilled by Carrefour, today's deals, brand, origin, price, seller type and the product's own attributes). Returns the total results and pages, has_next_page, the filters and sorts the search offers (pass a filter's value back in filters), and for each product its id, link, name, price in dirhams with the struck-through price, discount label, unit price and size lines, images, availability (the card's stock line, else its delivery line), delivery line, rating and review count, badges, seller and whether it is sponsored. A search with no match returns an empty list. Prices and delivery are for the store's default Dubai location.
+Search Carrefour UAE (carrefouruae.com) by free-text query, one page of 28 results at a time, with the site's sort orders and filters (delivery type, fulfilled by Carrefour, today's deals, brand, origin, price, seller type and the product's own attributes). Returns the total results and pages, has_next_page, the filters and sorts the search offers (pass a filter's value back in filters), and for each product its id, link, name, price in dirhams with the struck-through price, coupon (a voucher code, a saving for SHARE members, an offer on several items), discount label, unit price and size lines, images, availability (the card's stock line, else its delivery line), delivery line, the delivery place, rating and review count, badges, seller and whether it is sponsored. A search with no match returns an empty list. Prices and delivery are for the store's default Dubai location, which ships_to names.
 
 ### How do I automatically search Carrefour UAE products on carrefouruae.com?
 

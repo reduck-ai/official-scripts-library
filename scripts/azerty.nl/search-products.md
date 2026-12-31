@@ -4,7 +4,7 @@ Automatically search Azerty.nl products on azerty.nl. Search the products of Aze
 
 - Site: azerty.nl
 - Address: `reduck/azerty.nl/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

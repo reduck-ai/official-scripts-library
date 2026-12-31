@@ -4,7 +4,7 @@ Automatically get a Canadian Appliance Source product on canadianappliance.ca. R
 
 - Site: canadianappliance.ca
 - Address: `reduck/canadianappliance.ca/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/canadianappliance.ca/get-product
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
 - `title` (string | null, optional)
+- `coupon` (string | null, optional): The promotions shown beside the price (a brand promo, Mix & Match), each on its own line, in the page's words: what to buy with this item to save, and how much.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `category` (string | null, optional)
@@ -65,7 +66,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, title, images, rating, category, currency, delivery, discount, ships_to, condition, showrooms, list_price, price_text, price_label, availability, review_count, shipping_price.
+It returns id, url, gtin, name, brand, price, title, coupon, images, rating, category, currency, delivery, discount, ships_to, condition, showrooms, list_price, price_text, price_label, availability, review_count, shipping_price.
 
 ### Do I need to be logged in to canadianappliance.ca?
 

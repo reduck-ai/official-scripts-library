@@ -1,10 +1,10 @@
 # Get Byggmax Sweden product
 
-Automatically get Byggmax Sweden product on byggmax.se. Fetch one product of byggmax.se, the Swedish building materials and DIY store, from its link (as Search Byggmax Sweden products returns it). Returns name, article number, brand, pictures, price and earlier price in SEK, last day of the offer, price of a package for goods sold by measure, rating on 5, review count and the first reviews, variants (such as pack sizes or colours) with their article number and price, breadcrumb, description, technical data and documents. zipCode sets the shopper's place as the site does: it returns the online stock line, when the goods are expected to leave the warehouse (delivery), and the name, stock line and pickup line of the Byggmax store of that place; ships_to names the postcode. Without zipCode the site gives no stock and no delivery line, so these fields are null. availability is the stock line of the store when the store has the product, else the online one. The page gives no delivery cost, which the site states at checkout, so shipping_price is null. A link with no product fails with an error that says so. Texts are in Swedish.
+Automatically get Byggmax Sweden product on byggmax.se. Fetch one product of byggmax.se, the Swedish building materials and DIY store, from its link (as Search Byggmax Sweden products returns it). Returns name, article number, brand, pictures, price and earlier price in SEK, last day of the offer, badges, price of a package for goods sold by measure, rating on 5, review count and the first reviews, variants (such as pack sizes or colours) with their article number and price, breadcrumb, description, technical data and documents. coupon is the offer for who buys several, in the page's words, such as "3 för 2" or "Pris per pall (60st): 6 343,80 kr" for a full pallet; price is without it. Without zipCode a pallet offer is only "Pallpris". zipCode sets the shopper's place as the site does: it returns the online stock line, when the goods are expected to leave the warehouse (delivery), and the name, stock line and pickup line of the Byggmax store of that place; ships_to names the postcode. Without zipCode the site gives no stock and no delivery line, so these fields are null. availability is the stock line of the store when the store has the product, else the online one. The page gives no delivery cost, which the site states at checkout, so shipping_price is null. A link with no product fails with an error that says so. Texts are in Swedish.
 
 - Site: byggmax.se
 - Address: `reduck/byggmax.se/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/byggmax.se/get-product
 
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The price the page shows, per price_unit when it has one.
+- `price` (number | null, required): The price the page shows, per price_unit when it has one, without the coupon.
+- `coupon` (string | null, required): What to buy to pay less than price, in the page's words: "3 för 2" (3 for the price of 2), "10 för 199" (10 for 199 SEK), "Pris per pall (60st): 6 343,80 kr" (the price of a full pallet). Without zipCode a pallet offer is only "Pallpris", as its number of items depends on the store. Null when the page shows no such offer.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -38,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/byggmax.se/get-product
 - `sku` (string | null, optional)
 - `brand` (string | null, optional)
 - `store` (object | null, optional): Null when no postcode is set, or when the product is sold online only.
+- `badges` (array, optional)
 - `lengths` (array, optional): For timber sold by length: the lengths in stock in the store.
 - `reviews` (array | null, optional): The first reviews of the page. Null when they could not be read.
 - `subtitle` (string | null, optional)
@@ -61,7 +63,7 @@ npx @reduck-ai/cli@latest run --script reduck/byggmax.se/get-product
 
 ### What does "Get Byggmax Sweden product" do?
 
-Fetch one product of byggmax.se, the Swedish building materials and DIY store, from its link (as Search Byggmax Sweden products returns it). Returns name, article number, brand, pictures, price and earlier price in SEK, last day of the offer, price of a package for goods sold by measure, rating on 5, review count and the first reviews, variants (such as pack sizes or colours) with their article number and price, breadcrumb, description, technical data and documents. zipCode sets the shopper's place as the site does: it returns the online stock line, when the goods are expected to leave the warehouse (delivery), and the name, stock line and pickup line of the Byggmax store of that place; ships_to names the postcode. Without zipCode the site gives no stock and no delivery line, so these fields are null. availability is the stock line of the store when the store has the product, else the online one. The page gives no delivery cost, which the site states at checkout, so shipping_price is null. A link with no product fails with an error that says so. Texts are in Swedish.
+Fetch one product of byggmax.se, the Swedish building materials and DIY store, from its link (as Search Byggmax Sweden products returns it). Returns name, article number, brand, pictures, price and earlier price in SEK, last day of the offer, badges, price of a package for goods sold by measure, rating on 5, review count and the first reviews, variants (such as pack sizes or colours) with their article number and price, breadcrumb, description, technical data and documents. coupon is the offer for who buys several, in the page's words, such as "3 för 2" or "Pris per pall (60st): 6 343,80 kr" for a full pallet; price is without it. Without zipCode a pallet offer is only "Pallpris". zipCode sets the shopper's place as the site does: it returns the online stock line, when the goods are expected to leave the warehouse (delivery), and the name, stock line and pickup line of the Byggmax store of that place; ships_to names the postcode. Without zipCode the site gives no stock and no delivery line, so these fields are null. availability is the stock line of the store when the store has the product, else the online one. The page gives no delivery cost, which the site states at checkout, so shipping_price is null. A link with no product fails with an error that says so. Texts are in Swedish.
 
 ### How do I automatically get Byggmax Sweden product on byggmax.se?
 
@@ -77,7 +79,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, sku, url, name, brand, price, store, images, rating, lengths, reviews, currency, delivery, ships_to, subtitle, variants, condition, documents, attributes, breadcrumb, list_price, price_unit, description, price_label, availability, member_price, review_count, back_in_stock, package_price, price_valid_to, shipping_price, purchase_option, online_availability, lowest_price_30_days.
+It returns id, sku, url, name, brand, price, store, badges, coupon, images, rating, lengths, reviews, currency, delivery, ships_to, subtitle, variants, condition, documents, attributes, breadcrumb, list_price, price_unit, description, price_label, availability, member_price, review_count, back_in_stock, package_price, price_valid_to, shipping_price, purchase_option, online_availability, lowest_price_30_days.
 
 ### Do I need to be logged in to byggmax.se?
 

@@ -4,7 +4,7 @@ Automatically list Bever sale deals on bever.nl. The reduced products of bever.n
 
 - Site: bever.nl
 - Address: `reduck/bever.nl/list_deals`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

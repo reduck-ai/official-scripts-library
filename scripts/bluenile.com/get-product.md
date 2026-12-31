@@ -4,7 +4,7 @@ Automatically get Blue Nile jewelry product on bluenile.com. Read one Blue Nile 
 
 - Site: bluenile.com
 - Address: `reduck/bluenile.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,11 +24,13 @@ npx @reduck-ai/cli@latest run --script reduck/bluenile.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): Null: Blue Nile's product page shows no coupon or code to apply; a reduced price is already in price.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `item_id` (integer, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required): Null in this version: the delivery offer line is not read yet.
+- `ships_to` (string | null, required): Null: Blue Nile names no delivery place; its prices and delivery are one promise for the United States.
 - `condition` (string | null, required): Null: Blue Nile sells new items and states no condition.
 - `availability` (string | null, required): The ship-by date the page shows, as it writes it, for example "Friday, December 18".
 - `review_count` (integer | null, required)
@@ -61,7 +63,7 @@ Required: url.
 
 ### What does it return?
 
-It returns sku, url, name, metal, price, images, rating, status, item_id, currency, delivery, condition, list_price, description, availability, product_type, review_count, discount_label, shipping_price.
+It returns sku, url, name, metal, price, coupon, images, rating, status, item_id, currency, delivery, ships_to, condition, list_price, description, availability, product_type, review_count, discount_label, shipping_price.
 
 ### Do I need to be logged in to bluenile.com?
 

@@ -4,7 +4,7 @@ Automatically get a celio.com product on celio.com. Read one product page of cel
 
 - Site: celio.com
 - Address: `reduck/celio.com/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/celio.com/get-product
 - `price` (number | null, optional)
 - `sizes` (array, optional)
 - `colors` (array, optional)
+- `coupon` (string | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `currency` (string | null, optional)
@@ -64,7 +65,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, colors, images, rating, currency, delivery, ships_to, condition, list_price, breadcrumbs, description, availability, review_count, discount_label, shipping_price.
+It returns id, url, name, brand, color, price, sizes, colors, coupon, images, rating, currency, delivery, ships_to, condition, list_price, breadcrumbs, description, availability, review_count, discount_label, shipping_price.
 
 ### Do I need to be logged in to celio.com?
 

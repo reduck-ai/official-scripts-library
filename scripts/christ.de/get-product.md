@@ -4,7 +4,7 @@ Automatically get CHRIST product on christ.de. Read one product of the German je
 
 - Site: christ.de
 - Address: `reduck/christ.de/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,8 +25,9 @@ npx @reduck-ai/cli@latest run --script reduck/christ.de/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `brand` (string | null, required)
-- `price` (number | null, required)
+- `price` (number | null, required): The price to pay without the coupon.
 - `badges` (array, required)
+- `coupon` (string | null, required): The voucher code to type to pay less than price, what it saves and its condition, in the shop's words, for example "Erhalte mit dem Code HEY2027 einen Rabatt von 27 € ab einem Einkaufswert von 129 €. Nur bis 03.01.27." Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5. Null when nobody rated it.
 - `options` (array, required): The colours and the sizes of the product. Empty when it has none.
@@ -35,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/christ.de/get-product
 - `delivery` (string | null, required): The delivery line with its cost, for example "Lieferzeit 1-3 Werktage (innerhalb Deutschland) zzgl. 3,99 €".
 - `ships_to` (string | null, required): The place the delivery line names, for example "innerhalb Deutschland".
 - `condition` (string | null, required): "2. CHANCE" for a second-chance item. Null for a new one.
-- `promotion` (object | null, required): The voucher the page shows for this product. price does not include it.
+- `promotion` (object | null, required): The first voucher of coupon in parts: its label, its text and its code. price does not include it.
 - `attributes` (object, required)
 - `breadcrumb` (array, required)
 - `list_price` (number | null, required): The struck-through price. Null when the page shows none.
@@ -66,7 +67,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, badges, images, rating, options, reviews, currency, delivery, ships_to, condition, promotion, attributes, breadcrumb, list_price, price_text, description, availability, review_count, shipping_price, list_price_label.
+It returns id, url, name, brand, price, badges, coupon, images, rating, options, reviews, currency, delivery, ships_to, condition, promotion, attributes, breadcrumb, list_price, price_text, description, availability, review_count, shipping_price, list_price_label.
 
 ### Do I need to be logged in to christ.de?
 

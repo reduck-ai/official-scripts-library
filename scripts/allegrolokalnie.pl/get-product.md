@@ -4,7 +4,7 @@ Automatically get Allegro Lokalnie ad on allegrolokalnie.pl. Fetch one ad of All
 
 - Site: allegrolokalnie.pl
 - Address: `reduck/allegrolokalnie.pl/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,6 +24,7 @@ npx @reduck-ai/cli@latest run --script reduck/allegrolokalnie.pl/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): In zloty; for an auction, its current bid.
+- `coupon` (string | null, required): Null: an ad page shows no coupon or voucher.
 - `images` (array, required)
 - `rating` (number | null, required): Null: an ad shows no rating.
 - `currency` (string | null, required)
@@ -68,7 +69,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, price, badges, images, params, rating, seller, currency, delivery, location, ships_to, condition, list_price, offer_type, description, availability, is_available, review_count, category_path, discount_label, shipping_price, auction_ends_at, delivery_options, price_negotiable.
+It returns id, url, name, price, badges, coupon, images, params, rating, seller, currency, delivery, location, ships_to, condition, list_price, offer_type, description, availability, is_available, review_count, category_path, discount_label, shipping_price, auction_ends_at, delivery_options, price_negotiable.
 
 ### Do I need to be logged in to allegrolokalnie.pl?
 

@@ -4,7 +4,7 @@ Automatically search celio.com products on celio.com. Search the products of cel
 
 - Site: celio.com
 - Address: `reduck/celio.com/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

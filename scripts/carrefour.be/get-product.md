@@ -1,10 +1,10 @@
 # Get Carrefour Belgium product
 
-Automatically get Carrefour Belgium product on carrefour.be. Read one Carrefour.be (Belgium) product page from its link or its 8-digit product id (as Search Carrefour Belgium products returns them): id, link, name, brand, price in euros with the struck-through price, unit price, how it is sold, the promotion label with its end date, badges, pictures, availability ("Indisponible" when the page says so, else null), category path and description. The site shows no rating or review. Prices are those of the online shop for a visitor who chose no store. An unknown product id fails with cause "not_found". Texts are in French.
+Automatically get Carrefour Belgium product on carrefour.be. Read one Carrefour.be (Belgium) product page from its link or its 8-digit product id (as Search Carrefour Belgium products returns them): id, link, name, brand, price in euros with the struck-through price, unit price, how it is sold, badges, pictures, category path, description, and the promotion with its end date: the cart takes the promotion off, so price does not include it. Pass zipCode, a Belgian postcode, for the price, stock and delivery terms of home delivery there: the shop takes full addresses only, so ships_to names one address of that postcode. A postcode the shop does not deliver to fails with cause "not_delivered", an unknown one with "unknown_place". Without zipCode, the price is that of the online shop with no place chosen, and availability is "Indisponible" or null. The site shows no rating or review. An unknown product id fails with cause "not_found". Texts are in French.
 
 - Site: carrefour.be
 - Address: `reduck/carrefour.be/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.be/get-product
 
 - `id` (string, optional)
 - `url` (string, optional)
+- `zipCode` (string, optional)
 
 ## Output
 
@@ -28,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.be/get-product
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
 - `badges` (array, optional)
+- `coupon` (string | null, optional)
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `package` (string | null, optional)
@@ -50,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.be/get-product
 
 ### What does "Get Carrefour Belgium product" do?
 
-Read one Carrefour.be (Belgium) product page from its link or its 8-digit product id (as Search Carrefour Belgium products returns them): id, link, name, brand, price in euros with the struck-through price, unit price, how it is sold, the promotion label with its end date, badges, pictures, availability ("Indisponible" when the page says so, else null), category path and description. The site shows no rating or review. Prices are those of the online shop for a visitor who chose no store. An unknown product id fails with cause "not_found". Texts are in French.
+Read one Carrefour.be (Belgium) product page from its link or its 8-digit product id (as Search Carrefour Belgium products returns them): id, link, name, brand, price in euros with the struck-through price, unit price, how it is sold, badges, pictures, category path, description, and the promotion with its end date: the cart takes the promotion off, so price does not include it. Pass zipCode, a Belgian postcode, for the price, stock and delivery terms of home delivery there: the shop takes full addresses only, so ships_to names one address of that postcode. A postcode the shop does not deliver to fails with cause "not_delivered", an unknown one with "unknown_place". Without zipCode, the price is that of the online shop with no place chosen, and availability is "Indisponible" or null. The site shows no rating or review. An unknown product id fails with cause "not_found". Texts are in French.
 
 ### How do I automatically get Carrefour Belgium product on carrefour.be?
 
@@ -62,11 +64,11 @@ You do not need one. "Get Carrefour Belgium product" drives the real carrefour.b
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, badges, images, rating, package, currency, delivery, ships_to, condition, categories, deal_label, list_price, price_text, unit_price, description, availability, review_count, deal_validity, shipping_price.
+It returns id, url, name, brand, price, badges, coupon, images, rating, package, currency, delivery, ships_to, condition, categories, deal_label, list_price, price_text, unit_price, description, availability, review_count, deal_validity, shipping_price.
 
 ### Do I need to be logged in to carrefour.be?
 

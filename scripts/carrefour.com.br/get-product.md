@@ -1,10 +1,10 @@
 # Get Carrefour Brazil product
 
-Automatically get Carrefour Brazil product on carrefour.com.br. Read one product of Carrefour Brazil (carrefour.com.br, the Shopping store) from its link or its SKU id, as Search Carrefour Brazil products returns them. Returns the name, brand, codes, price in reais (the Pix price the page shows first), the struck-through price, the Pix discount, the card price and its installments, seller and other sellers' offers, pictures, badges, options (voltage, colour, size) with the link of each, category path, description and specifications. With zipCode, a Brazilian postcode (CEP), the price and stock are those of that place, and it also returns the delivery line with its cost, every pickup and delivery option there, and ships_to, the place the page names; without it the page shows no delivery, so these are null. A product out of stock has the store's line as availability, and a null price when the page shows none. The site shows no rating or review. A postcode the store does not know is refused, and a link to a product that no longer exists fails with cause "not_found". Texts are in Portuguese.
+Automatically get Carrefour Brazil product on carrefour.com.br. Read one product of Carrefour Brazil (carrefour.com.br, the Shopping store) from its link or its SKU id, as Search Carrefour Brazil products returns them. Returns the name, brand, codes, price in reais (the Pix price the page shows first), the struck-through price, the Pix discount, the card price and its installments, the store's coupons for the product (the code to type in the cart and what it saves, such as "Cupom TV100: R$100 OFF nas suas compras"), seller and other sellers' offers, pictures, badges, options (voltage, colour, size) with the link of each, category path, description and specifications. With zipCode, a Brazilian postcode (CEP), the price and stock are those of that place, and it also returns the delivery line with its cost, every pickup and delivery option there, and ships_to, the place the page names; without it the page shows no delivery, so these are null. A product out of stock has the store's line as availability, and a null price when the page shows none. The site shows no rating or review. A postcode the store does not know is refused, and a link to a product that no longer exists fails with cause "not_found". Texts are in Portuguese.
 
 - Site: carrefour.com.br
 - Address: `reduck/carrefour.com.br/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,7 +25,8 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.com.br/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The first price of the page, "à vista no Pix". Null when the page shows none.
+- `price` (number | null, required): The first price of the page, "à vista no Pix", without the coupon. Null when the page shows none.
+- `coupon` (string | null, required): The store's coupons for this product, with the code to type in the cart and what it saves, in the words of the store's coupon page: "Cupom TV100: R$100 OFF nas suas compras". The product page draws the coupon as a stamp ("R$ 100 OFF"). Several are separated by "; ". Null when none applies, or when the product is out of stock.
 - `images` (array, required)
 - `rating` (number | null, required): Null: the site shows no rating.
 - `currency` (string | null, required)
@@ -58,7 +59,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.com.br/get-product
 
 ### What does "Get Carrefour Brazil product" do?
 
-Read one product of Carrefour Brazil (carrefour.com.br, the Shopping store) from its link or its SKU id, as Search Carrefour Brazil products returns them. Returns the name, brand, codes, price in reais (the Pix price the page shows first), the struck-through price, the Pix discount, the card price and its installments, seller and other sellers' offers, pictures, badges, options (voltage, colour, size) with the link of each, category path, description and specifications. With zipCode, a Brazilian postcode (CEP), the price and stock are those of that place, and it also returns the delivery line with its cost, every pickup and delivery option there, and ships_to, the place the page names; without it the page shows no delivery, so these are null. A product out of stock has the store's line as availability, and a null price when the page shows none. The site shows no rating or review. A postcode the store does not know is refused, and a link to a product that no longer exists fails with cause "not_found". Texts are in Portuguese.
+Read one product of Carrefour Brazil (carrefour.com.br, the Shopping store) from its link or its SKU id, as Search Carrefour Brazil products returns them. Returns the name, brand, codes, price in reais (the Pix price the page shows first), the struck-through price, the Pix discount, the card price and its installments, the store's coupons for the product (the code to type in the cart and what it saves, such as "Cupom TV100: R$100 OFF nas suas compras"), seller and other sellers' offers, pictures, badges, options (voltage, colour, size) with the link of each, category path, description and specifications. With zipCode, a Brazilian postcode (CEP), the price and stock are those of that place, and it also returns the delivery line with its cost, every pickup and delivery option there, and ships_to, the place the page names; without it the page shows no delivery, so these are null. A product out of stock has the store's line as availability, and a null price when the page shows none. The site shows no rating or review. A postcode the store does not know is refused, and a link to a product that no longer exists fails with cause "not_found". Texts are in Portuguese.
 
 ### How do I automatically get Carrefour Brazil product on carrefour.com.br?
 
@@ -74,7 +75,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, price, badges, images, rating, seller, options, currency, delivery, in_stock, ships_to, condition, reference, breadcrumb, card_price, list_price, product_id, description, availability, installments, other_offers, review_count, shipping_price, specifications, delivery_options, pix_discount_percent, store_card_installments.
+It returns id, url, gtin, name, brand, price, badges, coupon, images, rating, seller, options, currency, delivery, in_stock, ships_to, condition, reference, breadcrumb, card_price, list_price, product_id, description, availability, installments, other_offers, review_count, shipping_price, specifications, delivery_options, pix_discount_percent, store_card_installments.
 
 ### Do I need to be logged in to carrefour.com.br?
 

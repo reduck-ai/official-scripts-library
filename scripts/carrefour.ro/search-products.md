@@ -1,10 +1,10 @@
 # Search Carrefour Romania products
 
-Automatically search Carrefour Romania products on carrefour.ro. Search Carrefour.ro (Romania), the online shop of Carrefour's supermarkets and non-food, by free-text query, with the site's sorts, a price range and its filters (category, brand, colour). Returns the total results, has_next_page, the filters the search offers (pass a value's filter back in filters), and for each product its id (Get Carrefour Romania product takes it), product code, link, name, price in lei (RON) with the struck-through price, the price for holders of the Act for Good loyalty card, discount label, badges, picture, rating and review count. Search cards show no stock or delivery line: Get Carrefour Romania product gives them. Prices are the same for the whole country. A search with no match, or a page past the last one, returns an empty list. Texts are in Romanian.
+Automatically search Carrefour Romania products on carrefour.ro. Search Carrefour.ro (Romania), the online shop of Carrefour's supermarkets and non-food, by free-text query, with the site's sorts, a price range and its filters (category, brand, colour). Returns the total results, has_next_page, the filters the search offers (pass a value's filter back in filters), and for each product its id (Get Carrefour Romania product takes it), product code, link, name, price in lei (RON) with the struck-through price, the price for holders of the Act for Good loyalty card, the coupon or code that lowers the price with its condition and dates, discount label, badges, picture, rating and review count. A coupon that the purchase earns for a later one is only in badges. Search cards show no stock or delivery line: Get Carrefour Romania product gives them. Prices are the same for the whole country. A search with no match, or a page past the last one, returns an empty list. Texts are in Romanian.
 
 - Site: carrefour.ro
 - Address: `reduck/carrefour.ro/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.ro/search-products
 
 ### What does "Search Carrefour Romania products" do?
 
-Search Carrefour.ro (Romania), the online shop of Carrefour's supermarkets and non-food, by free-text query, with the site's sorts, a price range and its filters (category, brand, colour). Returns the total results, has_next_page, the filters the search offers (pass a value's filter back in filters), and for each product its id (Get Carrefour Romania product takes it), product code, link, name, price in lei (RON) with the struck-through price, the price for holders of the Act for Good loyalty card, discount label, badges, picture, rating and review count. Search cards show no stock or delivery line: Get Carrefour Romania product gives them. Prices are the same for the whole country. A search with no match, or a page past the last one, returns an empty list. Texts are in Romanian.
+Search Carrefour.ro (Romania), the online shop of Carrefour's supermarkets and non-food, by free-text query, with the site's sorts, a price range and its filters (category, brand, colour). Returns the total results, has_next_page, the filters the search offers (pass a value's filter back in filters), and for each product its id (Get Carrefour Romania product takes it), product code, link, name, price in lei (RON) with the struck-through price, the price for holders of the Act for Good loyalty card, the coupon or code that lowers the price with its condition and dates, discount label, badges, picture, rating and review count. A coupon that the purchase earns for a later one is only in badges. Search cards show no stock or delivery line: Get Carrefour Romania product gives them. Prices are the same for the whole country. A search with no match, or a page past the last one, returns an empty list. Texts are in Romanian.
 
 ### How do I automatically search Carrefour Romania products on carrefour.ro?
 

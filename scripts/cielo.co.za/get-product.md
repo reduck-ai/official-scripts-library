@@ -4,7 +4,7 @@ Automatically get a Cielo furniture product on cielo.co.za. Reads one product pa
 
 - Site: cielo.co.za
 - Address: `reduck/cielo.co.za/get-product`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/cielo.co.za/get-product
 - `id` (string | null, optional)
 - `sku` (string | null, optional)
 - `price` (number | null, optional)
+- `coupon` (string | null, optional): What to do to pay less than the price, in the page's words. Null when the page shows none.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `options` (array, optional)
@@ -63,7 +64,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, sku, url, name, price, images, rating, options, summary, currency, delivery, ships_to, condition, list_price, price_text, breadcrumbs, installment, availability, review_count, shipping_price, list_price_text.
+It returns id, sku, url, name, price, coupon, images, rating, options, summary, currency, delivery, ships_to, condition, list_price, price_text, breadcrumbs, installment, availability, review_count, shipping_price, list_price_text.
 
 ### Do I need to be logged in to cielo.co.za?
 

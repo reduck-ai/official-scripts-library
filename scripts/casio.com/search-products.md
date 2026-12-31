@@ -1,10 +1,10 @@
 # Search Casio products (casio.com Portugal)
 
-Automatically search Casio products (casio.com Portugal) on casio.com. Search the official Casio online store of Portugal (casio.com/pt) and return one page of 40 products: name, model code (SKU), URL, pictures, price and price before a discount in euros, whether it is in stock online, series and category. Pass page for the next page; total_count gives the number of matches. A search with no match returns an empty list.
+Automatically search Casio products (casio.com Portugal) on casio.com. Search the official Casio online store of Portugal (casio.com/pt) and return one page of 40 products: name, model code (SKU), URL, pictures, price and price before a discount in euros, whether it is in stock online, the store's label on the card (such as members only), series and category. Pass page for the next page; total_count gives the number of matches. A search with no match returns an empty list. The store delivers in mainland Portugal only.
 
 - Site: casio.com
 - Address: `reduck/casio.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -33,7 +33,7 @@ npx @reduck-ai/cli@latest run --script reduck/casio.com/search-products
 
 ### What does "Search Casio products (casio.com Portugal)" do?
 
-Search the official Casio online store of Portugal (casio.com/pt) and return one page of 40 products: name, model code (SKU), URL, pictures, price and price before a discount in euros, whether it is in stock online, series and category. Pass page for the next page; total_count gives the number of matches. A search with no match returns an empty list.
+Search the official Casio online store of Portugal (casio.com/pt) and return one page of 40 products: name, model code (SKU), URL, pictures, price and price before a discount in euros, whether it is in stock online, the store's label on the card (such as members only), series and category. Pass page for the next page; total_count gives the number of matches. A search with no match returns an empty list. The store delivers in mainland Portugal only.
 
 ### How do I automatically search Casio products (casio.com Portugal) on casio.com?
 

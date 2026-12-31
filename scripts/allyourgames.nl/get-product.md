@@ -4,7 +4,7 @@ Automatically get AllYourGames.nl product on allyourgames.nl. Read one product o
 
 - Site: allyourgames.nl
 - Address: `reduck/allyourgames.nl/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,11 +24,14 @@ npx @reduck-ai/cli@latest run --script reduck/allyourgames.nl/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): Null: a product page shows no coupon or code.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating on the page's scale of 10. Null when no one rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
-- `condition` (string | null, required): Null: the page states no condition per offer.
+- `ships_to` (string | null, required): Null: the shop names no delivery place of the shopper; its delivery line is one promise for the Netherlands.
+- `condition` (string | null, required): The condition the page states, for example "100% nieuw en gesealed!".
+- `list_price` (number | null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required): Null: the page shows no single count beside the rating; see rating_breakdown.
 - `shipping_price` (number | null, required): 0 when the page shows its free-shipping badge, else null.
@@ -38,7 +41,6 @@ npx @reduck-ai/cli@latest run --script reduck/allyourgames.nl/get-product
 - `labels` (array, optional)
 - `reviews` (array, optional)
 - `categories` (array, optional)
-- `list_price` (number | null, optional)
 - `price_text` (string | null, optional)
 - `rating_max` (number, optional)
 - `rating_breakdown` (array, optional)
@@ -64,7 +66,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, labels, rating, reviews, currency, delivery, condition, categories, list_price, price_text, rating_max, availability, review_count, shipping_price, rating_breakdown, free_shipping_label.
+It returns id, ean, url, name, brand, price, coupon, images, labels, rating, reviews, currency, delivery, ships_to, condition, categories, list_price, price_text, rating_max, availability, review_count, shipping_price, rating_breakdown, free_shipping_label.
 
 ### Do I need to be logged in to allyourgames.nl?
 

@@ -4,7 +4,7 @@ Automatically get a Cecotec product (cecotec.es) on cecotec.es. Reads one produc
 
 - Site: cecotec.es
 - Address: `reduck/cecotec.es/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/cecotec.es/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price the page shows, VAT included.
+- `coupon` (string | null, required): What the shopper must do to pay less than the price, in the page's words. Null: Cecotec's product page shows no coupon, a code is typed only in the cart.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -66,7 +67,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, ean, url, name, badge, price, title, images, rating, category, currency, delivery, discount, in_stock, ships_to, condition, list_price, price_text, description, availability, review_count, offer_validity, shipping_price, delivery_cost_line.
+It returns id, ean, url, name, badge, price, title, coupon, images, rating, category, currency, delivery, discount, in_stock, ships_to, condition, list_price, price_text, description, availability, review_count, offer_validity, shipping_price, delivery_cost_line.
 
 ### Do I need to be logged in to cecotec.es?
 

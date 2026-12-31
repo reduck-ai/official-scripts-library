@@ -1,10 +1,10 @@
 # Search Alternate Netherlands products
 
-Automatically search Alternate Netherlands products on alternate.nl. Search products on Alternate Netherlands (alternate.nl) by keywords, and get one page of results in the order the site gives for relevance: each product with its Alternate product id, name, brand, variant line, link, picture, price and currency (euros, VAT included), price before a discount when the card shows one, badges (such as free shipping), rating and review count, stock line as the site writes it in Dutch, and key specifications. A page has up to 24 results: pass page for the next ones, and use total to know how many there are. A page after the last one gives an empty list. When the site sends a search to another page (a brand or category page), redirectUrl gives that page and items its products.
+Automatically search Alternate Netherlands products on alternate.nl. Search products on Alternate Netherlands (alternate.nl) by keywords, and get one page of results in the order the site gives for relevance: each product with its Alternate product id, name, brand, variant line, link, picture, price and currency (euros, VAT included), price before a discount when the card shows one, coupon (the cashback the shopper can claim, such as € 50,00 Cashback, never taken off the price), badges (such as free shipping, or a gift card for a later order), rating and review count, stock line as the site writes it in Dutch, and key specifications. Delivery is for the Netherlands: the site has no choice of place. A page has up to 24 results: pass page for the next ones, and use total to know how many there are. A page after the last one gives an empty list. When the site sends a search to another page (a brand or category page), redirectUrl gives that page and items its products.
 
 - Site: alternate.nl
 - Address: `reduck/alternate.nl/search-products`
-- Updated: 2026-12-28 (v3)
+- Updated: 2026-12-30 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/alternate.nl/search-products
 
 ### What does "Search Alternate Netherlands products" do?
 
-Search products on Alternate Netherlands (alternate.nl) by keywords, and get one page of results in the order the site gives for relevance: each product with its Alternate product id, name, brand, variant line, link, picture, price and currency (euros, VAT included), price before a discount when the card shows one, badges (such as free shipping), rating and review count, stock line as the site writes it in Dutch, and key specifications. A page has up to 24 results: pass page for the next ones, and use total to know how many there are. A page after the last one gives an empty list. When the site sends a search to another page (a brand or category page), redirectUrl gives that page and items its products.
+Search products on Alternate Netherlands (alternate.nl) by keywords, and get one page of results in the order the site gives for relevance: each product with its Alternate product id, name, brand, variant line, link, picture, price and currency (euros, VAT included), price before a discount when the card shows one, coupon (the cashback the shopper can claim, such as € 50,00 Cashback, never taken off the price), badges (such as free shipping, or a gift card for a later order), rating and review count, stock line as the site writes it in Dutch, and key specifications. Delivery is for the Netherlands: the site has no choice of place. A page has up to 24 results: pass page for the next ones, and use total to know how many there are. A page after the last one gives an empty list. When the site sends a search to another page (a brand or category page), redirectUrl gives that page and items its products.
 
 ### How do I automatically search Alternate Netherlands products on alternate.nl?
 

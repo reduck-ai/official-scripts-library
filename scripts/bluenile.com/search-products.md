@@ -4,7 +4,7 @@ Automatically search Blue Nile jewelry on bluenile.com. Search Blue Nile's jewel
 
 - Site: bluenile.com
 - Address: `reduck/bluenile.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

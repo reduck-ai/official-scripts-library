@@ -4,7 +4,7 @@ Automatically search CDON products on cdon.se. Search cdon.se (Sweden) by free t
 
 - Site: cdon.se
 - Address: `reduck/cdon.se/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

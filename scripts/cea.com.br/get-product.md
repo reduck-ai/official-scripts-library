@@ -1,10 +1,10 @@
 # Get C&A Brazil product
 
-Automatically get C&A Brazil product on cea.com.br. Read one product of cea.com.br (C&A Brazil) from its link or its product id, as Search C&A Brazil products returns them. Returns its name, reference, brand, seller, price in reais and the struck-through price when reduced, labels, pictures, sizes with their stock, the other colors of the model with their links and prices, average rating, review count, the reviews its page lists (the positive ones, up to 50), category and description. With zipCode, a Brazilian postcode (CEP), it adds the delivery line with its cost, the delivery price, and every delivery and store pickup option for that place; without it the page names no place and these fields are null. A sold-out product has no price and its availability is "Produto Indisponível". A product that does not exist fails with cause "not_found".
+Automatically get C&A Brazil product on cea.com.br. Read one product of cea.com.br (C&A Brazil) from its link or its product id, as Search C&A Brazil products returns them. Returns its name, reference, brand, seller, price in reais and the struck-through price when reduced, the coupon or multi-buy offers that lower its price (for example "2 por R$199; cupom MAISPROMO: 30% off em 3 peças ou mais"), labels, pictures, sizes with their stock, the other colors of the model with their links and prices, average rating, review count, the reviews its page lists (the positive ones, up to 50), category and description. With zipCode, a Brazilian postcode (CEP), it adds the delivery line with its cost, the delivery price, and every delivery and store pickup option for that place; without it the page names no place and these fields are null. A sold-out product has no price and its availability is "Produto Indisponível". A product that does not exist fails with cause "not_found".
 
 - Site: cea.com.br
 - Address: `reduck/cea.com.br/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/cea.com.br/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): Null when the product is sold out: the page then shows no price.
+- `price` (number | null, required): The price without the coupon. Null when the product is sold out: the page then shows no price.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -41,6 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/cea.com.br/get-product
 - `sizes` (array, optional)
 - `badges` (array, optional)
 - `colors` (array, optional): The products of the same model in each color, this one included.
+- `coupon` (string | null, optional): What to do to pay less than price, in the page's words: a code to type, with what it saves and its condition ("cupom MAISPROMO: 30% off em 3 peças ou mais"), or a price for several ("2 por R$199"). Several are separated by "; ". Null when there is none, left out when the site did not give its labels.
 - `seller` (string | null, optional)
 - `reviews` (array, optional)
 - `category` (array, optional)
@@ -54,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/cea.com.br/get-product
 
 ### What does "Get C&A Brazil product" do?
 
-Read one product of cea.com.br (C&A Brazil) from its link or its product id, as Search C&A Brazil products returns them. Returns its name, reference, brand, seller, price in reais and the struck-through price when reduced, labels, pictures, sizes with their stock, the other colors of the model with their links and prices, average rating, review count, the reviews its page lists (the positive ones, up to 50), category and description. With zipCode, a Brazilian postcode (CEP), it adds the delivery line with its cost, the delivery price, and every delivery and store pickup option for that place; without it the page names no place and these fields are null. A sold-out product has no price and its availability is "Produto Indisponível". A product that does not exist fails with cause "not_found".
+Read one product of cea.com.br (C&A Brazil) from its link or its product id, as Search C&A Brazil products returns them. Returns its name, reference, brand, seller, price in reais and the struck-through price when reduced, the coupon or multi-buy offers that lower its price (for example "2 por R$199; cupom MAISPROMO: 30% off em 3 peças ou mais"), labels, pictures, sizes with their stock, the other colors of the model with their links and prices, average rating, review count, the reviews its page lists (the positive ones, up to 50), category and description. With zipCode, a Brazilian postcode (CEP), it adds the delivery line with its cost, the delivery price, and every delivery and store pickup option for that place; without it the page names no place and these fields are null. A sold-out product has no price and its availability is "Produto Indisponível". A product that does not exist fails with cause "not_found".
 
 ### How do I automatically get C&A Brazil product on cea.com.br?
 
@@ -70,7 +71,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, badges, colors, images, rating, seller, reviews, category, currency, delivery, in_stock, ships_to, condition, reference, list_price, description, availability, review_count, shipping_price, delivery_options.
+It returns id, url, name, brand, color, price, sizes, badges, colors, coupon, images, rating, seller, reviews, category, currency, delivery, in_stock, ships_to, condition, reference, list_price, description, availability, review_count, shipping_price, delivery_options.
 
 ### Do I need to be logged in to cea.com.br?
 

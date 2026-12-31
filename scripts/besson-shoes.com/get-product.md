@@ -4,7 +4,7 @@ Automatically get Besson product on besson-shoes.com. Read one product of Besson
 
 - Site: besson-shoes.com
 - Address: `reduck/besson-shoes.com/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,12 +27,14 @@ npx @reduck-ai/cli@latest run --script reduck/besson-shoes.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price without the loyalty programme.
+- `coupon` (string | null, required): What to do to pay less than price, in the page's words: the price for members of the loyalty programme and its conditions. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
 - `ships_to` (string | null, required): Null: the page names no delivery place.
 - `condition` (string | null, required): Null: the shop states no condition.
+- `list_price` (number | null, required): The price before a discount. Null when the page shows none.
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): The price in delivery, for one or two products.
@@ -44,11 +46,11 @@ npx @reduck-ai/cli@latest run --script reduck/besson-shoes.com/get-product
 - `attributes` (array, optional)
 - `breadcrumb` (array, optional)
 - `fit_advice` (string | null, optional)
-- `list_price` (number | null, optional): The price before a discount. Null when the page shows none.
 - `description` (string | null, optional)
 - `badge_images` (array, optional): The badges drawn on the picture, which the shop shows as pictures.
 - `member_offer` (string | null, optional): The condition of the member price, as the page writes it.
 - `member_price` (number | null, optional): The price for members of the loyalty programme. Null when the page shows none.
+- `announcements` (array, optional): The messages of the bar at the top of the page, for the whole shop. One can give a discount code and what it applies to.
 - `rating_criteria` (array, optional)
 - `delivery_options` (array, optional): Every delivery and pickup line of the page.
 - `rating_breakdown` (object | null, optional): The number of reviews for each number of stars.
@@ -73,7 +75,7 @@ Optional: sku, url, country.
 
 ### What does it return?
 
-It returns sku, url, name, brand, color, price, sizes, colors, images, rating, reviews, currency, delivery, ships_to, condition, attributes, breadcrumb, fit_advice, list_price, description, availability, badge_images, member_offer, member_price, review_count, shipping_price, rating_criteria, delivery_options, rating_breakdown.
+It returns sku, url, name, brand, color, price, sizes, colors, coupon, images, rating, reviews, currency, delivery, ships_to, condition, attributes, breadcrumb, fit_advice, list_price, description, availability, badge_images, member_offer, member_price, review_count, announcements, shipping_price, rating_criteria, delivery_options, rating_breakdown.
 
 ### Do I need to be logged in to besson-shoes.com?
 

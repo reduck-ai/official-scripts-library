@@ -4,7 +4,7 @@ Automatically get Cainz product on cainz.com. Read one product of the online sho
 
 - Site: cainz.com
 - Address: `reduck/cainz.com/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,12 +27,14 @@ npx @reduck-ai/cli@latest run --script reduck/cainz.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price of the option the page selects, in yen, tax included.
+- `coupon` (string | null, required): What the shopper must do to pay less than the price, in the page's words. Null: Cainz's pages show no coupon; its CAINZ Pay point gifts give points after purchase and lower no price.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
 - `ships_to` (string | null, required)
 - `condition` (string | null, required): Null: the page states no condition.
+- `list_price` (number | null, required): The price before a discount that the page strikes through. Null: Cainz strikes none, also on a product it labels セール.
 - `availability` (string | null, required): The stock line of the option the page selects, e.g. 在庫 364, else what the page says of delivery, e.g. 配送不可.
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): 0 when the page says 送料無料, the amount for one item when the product has its own (個別送料). Null when the page gives no amount: the shop's basic delivery fee then applies.
@@ -67,7 +69,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, images, labels, rating, options, reviews, currency, delivery, ships_to, variants, condition, breadcrumb, description, availability, review_count, reviews_error, shipping_notes, shipping_price, specifications.
+It returns id, url, name, brand, price, coupon, images, labels, rating, options, reviews, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, description, availability, review_count, reviews_error, shipping_notes, shipping_price, specifications.
 
 ### Do I need to be logged in to cainz.com?
 

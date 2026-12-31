@@ -1,10 +1,10 @@
 # Search Advance Auto Parts products
 
-Automatically search Advance Auto Parts products on advanceautoparts.com. Search Advance Auto Parts (advanceautoparts.com) by keyword or part number. Returns one page of 18 results in the order the site shows them, with the total count, the number of pages, the filters the site shows with their counts, and for each product its id, link, name with brand, part number, category, pictures, price and the price before a sale in US dollars, sale percent, home delivery stock line (Standard Delivery Available or Out of Stock), rating, review count and core charge. When the query is a general term, the site shows a category instead, and category says which. When the query is a part number, the site lists interchangeable parts, marked interchangeable. A page past the last one is refused with an error. Prices are the site's prices for a visitor with no store chosen.
+Automatically search Advance Auto Parts products on advanceautoparts.com. Search Advance Auto Parts (advanceautoparts.com) by keyword or part number, for a delivery ZIP code in the US. Returns one page of 18 results in the order the site shows them, with the total count, the number of pages, the filters the site shows with their counts, and for each product its id, link, name with brand, part number, category, pictures, price and the price before a sale in US dollars, the site's promo code when it works on the product, the pickup and delivery options with their cost, rating, review count and core charge. zipCode sets the place to deliver to and the nearest store for pickup; ships_to is the ZIP code the page names. A ZIP code that does not exist is refused with an error. When the query is a general term, the site shows a category instead, and category says which. When the site sends the query to another search term, searched_phrase says which. When the query is a part number, the site lists interchangeable parts, marked interchangeable. A page past the last one is refused with an error.
 
 - Site: advanceautoparts.com
 - Address: `reduck/advanceautoparts.com/search-products`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/advanceautoparts.com/search-produc
 
 - `query` (string, required): Keyword or part number, for example "brake pads" or "PH7317".
 - `page` (integer, optional): Result page, 18 results each. total_pages in the result says how far the site goes.
+- `zipCode` (string, optional): US ZIP code to deliver to. It also picks the nearest store for pickup.
 
 ## Output
 
@@ -38,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/advanceautoparts.com/search-produc
 
 ### What does "Search Advance Auto Parts products" do?
 
-Search Advance Auto Parts (advanceautoparts.com) by keyword or part number. Returns one page of 18 results in the order the site shows them, with the total count, the number of pages, the filters the site shows with their counts, and for each product its id, link, name with brand, part number, category, pictures, price and the price before a sale in US dollars, sale percent, home delivery stock line (Standard Delivery Available or Out of Stock), rating, review count and core charge. When the query is a general term, the site shows a category instead, and category says which. When the query is a part number, the site lists interchangeable parts, marked interchangeable. A page past the last one is refused with an error. Prices are the site's prices for a visitor with no store chosen.
+Search Advance Auto Parts (advanceautoparts.com) by keyword or part number, for a delivery ZIP code in the US. Returns one page of 18 results in the order the site shows them, with the total count, the number of pages, the filters the site shows with their counts, and for each product its id, link, name with brand, part number, category, pictures, price and the price before a sale in US dollars, the site's promo code when it works on the product, the pickup and delivery options with their cost, rating, review count and core charge. zipCode sets the place to deliver to and the nearest store for pickup; ships_to is the ZIP code the page names. A ZIP code that does not exist is refused with an error. When the query is a general term, the site shows a category instead, and category says which. When the site sends the query to another search term, searched_phrase says which. When the query is a part number, the site lists interchangeable parts, marked interchangeable. A page past the last one is refused with an error.
 
 ### How do I automatically search Advance Auto Parts products on advanceautoparts.com?
 
@@ -50,7 +51,7 @@ You do not need one. "Search Advance Auto Parts products" drives the real advanc
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

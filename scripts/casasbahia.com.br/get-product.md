@@ -1,10 +1,10 @@
 # Get Casas Bahia product
 
-Automatically get Casas Bahia product on casasbahia.com.br. Read one product of Casas Bahia (casasbahia.com.br, Brazil) from its link or its item code, as Search Casas Bahia products returns them. Returns the item code, name, brand, EAN, price in reais (the highlighted one, the Pix price when there is one), price before the discount, discount, card price, installments, seller, every seller's offer, pictures, options (voltage, colour, size) with the link of each, rating, review count, rating breakdown, the reviews the page shows first, category path, description and specifications. With zipCode, a Brazilian postcode (CEP), it also returns the pickup and delivery options there with their date and cost, and the price is the one of that place; without it the page shows no delivery, so delivery, shipping_price and ships_to are null. A product out of stock has a null price and the store's out-of-stock line as availability. A postcode the store does not know, or a link that is not a product, is refused.
+Automatically get Casas Bahia product on casasbahia.com.br. Read one product of Casas Bahia (casasbahia.com.br, Brazil) from its link or its item code, as Search Casas Bahia products returns them. Returns the item code, name, brand, EAN, price in reais (the highlighted one, the Pix price when there is one), price before the discount, discount, card price, coupon, installments, seller, every seller's offer, pictures, options (voltage, colour, size) with the link of each, rating, review count, rating breakdown, the reviews the page shows first, category path, description and specifications. coupon is the coupon the page shows, with its saving, its code and the store's rules: no price includes it, and the store often refuses it with Pix, so it then lowers the card price only. With zipCode, a Brazilian postcode (CEP), it also returns the pickup and delivery options there with their date and cost, and the price is the one of that place; without it the page shows no delivery, so delivery, shipping_price and ships_to are null. A product out of stock has a null price and the store's out-of-stock line as availability. A postcode the store does not know, or a link that is not a product, is refused.
 
 - Site: casasbahia.com.br
 - Address: `reduck/casasbahia.com.br/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/casasbahia.com.br/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): The coupon the page shows: its saving, the code to use at checkout and the store's rules, in the store's words. No price here includes it. When its rules exclude Pix, it lowers card_price, not a Pix price. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -59,7 +60,7 @@ npx @reduck-ai/cli@latest run --script reduck/casasbahia.com.br/get-product
 
 ### What does "Get Casas Bahia product" do?
 
-Read one product of Casas Bahia (casasbahia.com.br, Brazil) from its link or its item code, as Search Casas Bahia products returns them. Returns the item code, name, brand, EAN, price in reais (the highlighted one, the Pix price when there is one), price before the discount, discount, card price, installments, seller, every seller's offer, pictures, options (voltage, colour, size) with the link of each, rating, review count, rating breakdown, the reviews the page shows first, category path, description and specifications. With zipCode, a Brazilian postcode (CEP), it also returns the pickup and delivery options there with their date and cost, and the price is the one of that place; without it the page shows no delivery, so delivery, shipping_price and ships_to are null. A product out of stock has a null price and the store's out-of-stock line as availability. A postcode the store does not know, or a link that is not a product, is refused.
+Read one product of Casas Bahia (casasbahia.com.br, Brazil) from its link or its item code, as Search Casas Bahia products returns them. Returns the item code, name, brand, EAN, price in reais (the highlighted one, the Pix price when there is one), price before the discount, discount, card price, coupon, installments, seller, every seller's offer, pictures, options (voltage, colour, size) with the link of each, rating, review count, rating breakdown, the reviews the page shows first, category path, description and specifications. coupon is the coupon the page shows, with its saving, its code and the store's rules: no price includes it, and the store often refuses it with Pix, so it then lowers the card price only. With zipCode, a Brazilian postcode (CEP), it also returns the pickup and delivery options there with their date and cost, and the price is the one of that place; without it the page shows no delivery, so delivery, shipping_price and ships_to are null. A product out of stock has a null price and the store's out-of-stock line as availability. A postcode the store does not know, or a link that is not a product, is refused.
 
 ### How do I automatically get Casas Bahia product on casasbahia.com.br?
 
@@ -75,7 +76,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, offers, rating, seller, reviews, currency, delivery, in_stock, ships_to, variants, condition, breadcrumb, card_price, list_price, price_note, product_id, description, availability, installments, review_count, shipping_price, specifications, delivery_options, discount_percent, rating_breakdown, recommendation_percent.
+It returns id, ean, url, name, brand, price, coupon, images, offers, rating, seller, reviews, currency, delivery, in_stock, ships_to, variants, condition, breadcrumb, card_price, list_price, price_note, product_id, description, availability, installments, review_count, shipping_price, specifications, delivery_options, discount_percent, rating_breakdown, recommendation_percent.
 
 ### Do I need to be logged in to casasbahia.com.br?
 

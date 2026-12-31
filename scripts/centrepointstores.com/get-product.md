@@ -1,10 +1,10 @@
 # Get Centrepoint product
 
-Automatically get Centrepoint product on centrepointstores.com. Read one product of Centrepoint (centrepointstores.com) from its link or its id (the product_id of Search Centrepoint products): name, brand, price with the struck-through list_price and its currency, stock line or delivery date as availability, the "Get it by" delivery line, rating, review count and the first 20 reviews, pictures, colours with the product_id of each, sizes with their price and stock, description, specifications and breadcrumb. When sizes have different prices, price is the lowest one, as the page shows it, and can be that of a size that is sold out: variants gives each size's own. Reads the Saudi Arabia store unless the link or country names another one (UAE, Bahrain, Kuwait, Qatar, Oman), in English or Arabic. The delivery date is the one the page shows before a shopper picks an area. The page shows no delivery price, so shipping_price is null. The rating is in half stars, as the page draws it. An id or a link that leads to no product fails with a not_found error.
+Automatically get Centrepoint product on centrepointstores.com. Read one product of Centrepoint (centrepointstores.com) from its link or its id (the product_id of Search Centrepoint products): name, brand, price with the struck-through list_price and its currency, coupon (the page's promotion offers: a promo code, a multi-buy, a bank card offer), stock line or delivery date as availability, the "Get it by" delivery line, rating, review count and the first 20 reviews, pictures, colours with the product_id of each, sizes with their price and stock, description, specifications and breadcrumb. When sizes have different prices, price is the lowest one, as the page shows it, and can be that of a size that is sold out: variants gives each size's own. Reads the Saudi Arabia store unless the link or country names another one (UAE, Bahrain, Kuwait, Qatar, Oman), in English or Arabic. The delivery date is the one the page shows before a shopper picks an area. The page shows no delivery price, so shipping_price is null. The rating is in half stars, as the page draws it. An id or a link that leads to no product fails with a not_found error.
 
 - Site: centrepointstores.com
 - Address: `reduck/centrepointstores.com/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/centrepointstores.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words ("Use code: TRAVEL100 to get SAR 100 off orders of SAR 1,000+ on premium baby travel gear", "Buy any 2 for SAR 49"). Several offers are separated by "; ". Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5, in half stars as the page draws it. Null when nobody rated the product.
 - `currency` (string | null, required)
@@ -51,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/centrepointstores.com/get-product
 
 ### What does "Get Centrepoint product" do?
 
-Read one product of Centrepoint (centrepointstores.com) from its link or its id (the product_id of Search Centrepoint products): name, brand, price with the struck-through list_price and its currency, stock line or delivery date as availability, the "Get it by" delivery line, rating, review count and the first 20 reviews, pictures, colours with the product_id of each, sizes with their price and stock, description, specifications and breadcrumb. When sizes have different prices, price is the lowest one, as the page shows it, and can be that of a size that is sold out: variants gives each size's own. Reads the Saudi Arabia store unless the link or country names another one (UAE, Bahrain, Kuwait, Qatar, Oman), in English or Arabic. The delivery date is the one the page shows before a shopper picks an area. The page shows no delivery price, so shipping_price is null. The rating is in half stars, as the page draws it. An id or a link that leads to no product fails with a not_found error.
+Read one product of Centrepoint (centrepointstores.com) from its link or its id (the product_id of Search Centrepoint products): name, brand, price with the struck-through list_price and its currency, coupon (the page's promotion offers: a promo code, a multi-buy, a bank card offer), stock line or delivery date as availability, the "Get it by" delivery line, rating, review count and the first 20 reviews, pictures, colours with the product_id of each, sizes with their price and stock, description, specifications and breadcrumb. When sizes have different prices, price is the lowest one, as the page shows it, and can be that of a size that is sold out: variants gives each size's own. Reads the Saudi Arabia store unless the link or country names another one (UAE, Bahrain, Kuwait, Qatar, Oman), in English or Arabic. The delivery date is the one the page shows before a shopper picks an area. The page shows no delivery price, so shipping_price is null. The rating is in half stars, as the page draws it. An id or a link that leads to no product fails with a not_found error.
 
 ### How do I automatically get Centrepoint product on centrepointstores.com?
 
@@ -67,7 +68,7 @@ Required: product. Optional: country, language.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, colors, images, rating, reviews, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, product_id, returnable, description, availability, review_count, shipping_price, specifications.
+It returns url, name, brand, color, price, colors, coupon, images, rating, reviews, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, product_id, returnable, description, availability, review_count, shipping_price, specifications.
 
 ### Do I need to be logged in to centrepointstores.com?
 

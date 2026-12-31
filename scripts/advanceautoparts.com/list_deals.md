@@ -4,7 +4,7 @@ Automatically list Advance Auto Parts deals on advanceautoparts.com. List the pr
 
 - Site: advanceautoparts.com
 - Address: `reduck/advanceautoparts.com/list_deals`
-- Updated: 2026-12-18 (v1)
+- Updated: 2026-12-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

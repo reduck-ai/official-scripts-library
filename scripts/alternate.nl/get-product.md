@@ -1,10 +1,10 @@
 # Get Alternate Netherlands product
 
-Automatically get Alternate Netherlands product on alternate.nl. Get one product of Alternate Netherlands (alternate.nl) from its Alternate product id or product page link: name, brand, variant line, category, link, pictures, description, barcode number, manufacturer part number, price and currency (euros, VAT included), price before a discount when the page shows one, badges and running promotions, stock line, shipping line and its price, dispatch line, condition, seller, average rating out of 5 and review count, and whether the page offers an add to cart button. Texts are in Dutch, as the site writes them. An id that is not an Alternate product fails with an error that says so.
+Automatically get Alternate Netherlands product on alternate.nl. Get one product of Alternate Netherlands (alternate.nl) from its Alternate product id or product page link: name, brand, variant line, category, link, pictures, description, barcode number, manufacturer part number, price and currency (euros, VAT included), price before a discount when the page shows one, coupon (the cashback the shopper can claim, such as € 50,00 Cashback, never taken off the price), badges, running promotions with their conditions (such as a gift card for a later order), stock line, shipping line and its price, dispatch line, condition, seller, average rating out of 5 and review count, and whether the page offers an add to cart button. Delivery is for the Netherlands: the site has no choice of place. Texts are in Dutch, as the site writes them. An id that is not an Alternate product fails with an error that says so.
 
 - Site: alternate.nl
 - Address: `reduck/alternate.nl/get-product`
-- Updated: 2026-12-28 (v3)
+- Updated: 2026-12-30 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -23,11 +23,13 @@ npx @reduck-ai/cli@latest run --script reduck/alternate.nl/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required): Price in euros, VAT included.
+- `price` (number | null, required): Price in euros, VAT included, before the coupon.
+- `coupon` (string | null, required): What the shopper can claim to pay less than price, in the site's words, such as € 50,00 Cashback: money the brand pays back after the purchase. price never includes it. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The shipping line beside the price, such as Gratis standaard verzending.
+- `ships_to` (string | null, required): The place the site names for delivery. Null: Alternate names none, its delivery is one promise for the Netherlands.
 - `condition` (string | null, required): Null for a new product.
 - `productId` (string, required)
 - `availability` (string | null, required): The stock line, such as Op voorraad.
@@ -46,13 +48,14 @@ npx @reduck-ai/cli@latest run --script reduck/alternate.nl/get-product
 - `description` (string | null, optional)
 - `canAddToCart` (boolean, optional)
 - `listPriceHint` (string | null, optional): What the site says the struck price is, such as Beste prijs van de afgelopen 30 dagen.
+- `promotionDetails` (array, optional): The promotions that the running promotions button opens. Empty when the page has no such button.
 - `manufacturerPartNumber` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get Alternate Netherlands product" do?
 
-Get one product of Alternate Netherlands (alternate.nl) from its Alternate product id or product page link: name, brand, variant line, category, link, pictures, description, barcode number, manufacturer part number, price and currency (euros, VAT included), price before a discount when the page shows one, badges and running promotions, stock line, shipping line and its price, dispatch line, condition, seller, average rating out of 5 and review count, and whether the page offers an add to cart button. Texts are in Dutch, as the site writes them. An id that is not an Alternate product fails with an error that says so.
+Get one product of Alternate Netherlands (alternate.nl) from its Alternate product id or product page link: name, brand, variant line, category, link, pictures, description, barcode number, manufacturer part number, price and currency (euros, VAT included), price before a discount when the page shows one, coupon (the cashback the shopper can claim, such as € 50,00 Cashback, never taken off the price), badges, running promotions with their conditions (such as a gift card for a later order), stock line, shipping line and its price, dispatch line, condition, seller, average rating out of 5 and review count, and whether the page offers an add to cart button. Delivery is for the Netherlands: the site has no choice of place. Texts are in Dutch, as the site writes them. An id that is not an Alternate product fails with an error that says so.
 
 ### How do I automatically get Alternate Netherlands product on alternate.nl?
 
@@ -68,7 +71,7 @@ Required: product.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, badges, images, rating, seller, variant, category, currency, delivery, dispatch, condition, priceText, productId, list_price, promotions, description, availability, canAddToCart, review_count, listPriceHint, shipping_price, manufacturerPartNumber.
+It returns ean, url, name, brand, price, badges, coupon, images, rating, seller, variant, category, currency, delivery, dispatch, ships_to, condition, priceText, productId, list_price, promotions, description, availability, canAddToCart, review_count, listPriceHint, shipping_price, promotionDetails, manufacturerPartNumber.
 
 ### Do I need to be logged in to alternate.nl?
 

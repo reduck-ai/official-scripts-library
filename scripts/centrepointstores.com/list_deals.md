@@ -4,7 +4,7 @@ Automatically list Centrepoint deals on centrepointstores.com. List the products
 
 - Site: centrepointstores.com
 - Address: `reduck/centrepointstores.com/list_deals`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

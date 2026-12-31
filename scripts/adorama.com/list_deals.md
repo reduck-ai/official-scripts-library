@@ -4,7 +4,7 @@ Automatically list Adorama deals on adorama.com. List the deals Adorama.com show
 
 - Site: adorama.com
 - Address: `reduck/adorama.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically search Adorama products on adorama.com. Search Adorama.com by free
 
 - Site: adorama.com
 - Address: `reduck/adorama.com/search-products`
-- Updated: 2026-12-24 (v3)
+- Updated: 2026-12-30 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,8 @@ npx @reduck-ai/cli@latest run --script reduck/adorama.com/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page, 24 results a page. has_next_page says when to stop.
 - `filter` (string, optional): One filter of the search, by its value from filters of an earlier call for the same query, e.g. Brand_Sony or Item-Condition_Used-Items.
+- `country` (string, optional): Country code to deliver to, e.g. CA. Default US.
+- `zipCode` (string, optional): ZIP or postal code to deliver to, as Adorama's delivery picker takes it, e.g. 10001. Without it, the place the site picks.
 
 ## Output
 
@@ -48,7 +50,7 @@ You do not need one. "Search Adorama products" drives the real adorama.com pages
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, filter.
+Required: query. Optional: page, filter, country, zipCode.
 
 ### What does it return?
 

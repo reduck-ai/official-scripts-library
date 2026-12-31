@@ -4,7 +4,7 @@ Automatically search Besson products on besson-shoes.com. Search the shoes, clot
 
 - Site: besson-shoes.com
 - Address: `reduck/besson-shoes.com/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/besson-shoes.com/search-products
 - `has_next_page` (boolean, required)
 - `message` (string | null, optional): What the page says when it has no product to show.
 - `member_offer` (string | null, optional): The condition of the member prices, as the page writes it. Null when the page shows none.
+- `announcements` (array, optional): The messages of the bar at the top of the page, for the whole shop. One can give a discount code and what it applies to.
 
 ## FAQ
 
@@ -56,7 +57,7 @@ Required: query. Optional: page, sort, limit, country, filters, direction.
 
 ### What does it return?
 
-It returns url, page, items, query, filters, message, member_offer, has_next_page.
+It returns url, page, items, query, filters, message, member_offer, announcements, has_next_page.
 
 ### Do I need to be logged in to besson-shoes.com?
 

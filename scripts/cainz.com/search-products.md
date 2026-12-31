@@ -4,7 +4,7 @@ Automatically search Cainz products on cainz.com. Search the online shop of Cain
 
 - Site: cainz.com
 - Address: `reduck/cainz.com/search-products`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

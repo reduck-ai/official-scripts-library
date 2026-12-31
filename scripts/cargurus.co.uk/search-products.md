@@ -4,7 +4,7 @@ Automatically search used cars on CarGurus UK on cargurus.co.uk. Searches the us
 
 - Site: cargurus.co.uk
 - Address: `reduck/cargurus.co.uk/search-products`
-- Updated: 2026-12-21 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

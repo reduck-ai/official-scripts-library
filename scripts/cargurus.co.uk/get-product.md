@@ -4,7 +4,7 @@ Automatically get a used car listing on CarGurus UK on cargurus.co.uk. Reads one
 
 - Site: cargurus.co.uk
 - Address: `reduck/cargurus.co.uk/get-product`
-- Updated: 2026-12-21 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/cargurus.co.uk/get-product
 - `doors` (string | null, optional)
 - `price` (number | null, optional)
 - `seats` (string | null, optional)
+- `coupon` (string | null, optional)
 - `engine` (string | null, optional)
 - `images` (array, optional)
 - `owners` (integer | null, optional)
@@ -44,6 +45,7 @@ npx @reduck-ai/cli@latest run --script reduck/cargurus.co.uk/get-product
 - `ships_to` (string | null, optional)
 - `condition` (string | null, optional)
 - `drivetrain` (string | null, optional)
+- `list_price` (number | null, optional)
 - `price_text` (string | null, optional)
 - `deal_rating` (string | null, optional)
 - `description` (string | null, optional)
@@ -84,7 +86,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, mpg, url, fuel, name, ulez, doors, price, seats, engine, images, owners, rating, seller, mileage, options, currency, delivery, location, ships_to, condition, drivetrain, price_text, deal_rating, description, seller_type, availability, below_market, market_price, review_count, seller_phone, transmission, battery_range, price_history, seller_address, shipping_price, exterior_colour, insurance_group, days_on_cargurus, price_before_drop, registration_date.
+It returns id, mpg, url, fuel, name, ulez, doors, price, seats, coupon, engine, images, owners, rating, seller, mileage, options, currency, delivery, location, ships_to, condition, drivetrain, list_price, price_text, deal_rating, description, seller_type, availability, below_market, market_price, review_count, seller_phone, transmission, battery_range, price_history, seller_address, shipping_price, exterior_colour, insurance_group, days_on_cargurus, price_before_drop, registration_date.
 
 ### Do I need to be logged in to cargurus.co.uk?
 

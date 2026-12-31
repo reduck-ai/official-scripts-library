@@ -4,7 +4,7 @@ Automatically search Canadian Tire products on canadiantire.ca. Search canadiant
 
 - Site: canadiantire.ca
 - Address: `reduck/canadiantire.ca/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

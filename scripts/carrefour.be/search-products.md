@@ -1,10 +1,10 @@
 # Search Carrefour Belgium products
 
-Automatically search Carrefour Belgium products on carrefour.be. Search Carrefour.be (Belgium) by free-text query, 36 results a page, with the site's sorts (relevance, promotions first, price, name) and its promotion filter. Returns the total results, has_next_page, and for each product its id (Get Carrefour Belgium product takes it), link, name, brand, price in euros with the struck-through price, unit price, how it is sold, picture, the promotion label with its end date, badges, and availability ("Indisponible" when the card says so, else null). Prices are those of the online shop for a visitor who chose no store. A search with no match returns an empty list. Texts are in French.
+Automatically search Carrefour Belgium products on carrefour.be. Search Carrefour.be (Belgium) by free-text query, 36 results a page, with the site's sorts (relevance, promotions first, price, name) and its promotion filter. Returns the total results, has_next_page, and for each product its id (Get Carrefour Belgium product takes it), link, name, brand, price in euros with the struck-through price, unit price, how it is sold, picture, badges, and the promotion with its end date: the cart takes the promotion off, so price does not include it. Pass zipCode, a Belgian postcode, for the prices, stock and delivery terms of home delivery there: the shop takes full addresses only, so ships_to names one address of that postcode. A postcode the shop does not deliver to fails with cause "not_delivered", an unknown one with "unknown_place". Without zipCode, prices are those of the online shop with no place chosen, and availability is "Indisponible" or null. A search with no match returns an empty list. Texts are in French.
 
 - Site: carrefour.be
 - Address: `reduck/carrefour.be/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,6 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.be/search-products
 - `page` (integer, optional)
 - `sort` (string, optional)
 - `limit` (integer, optional)
+- `zipCode` (string, optional)
 - `on_promotion` (boolean, optional)
 
 ## Output
@@ -34,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefour.be/search-products
 
 ### What does "Search Carrefour Belgium products" do?
 
-Search Carrefour.be (Belgium) by free-text query, 36 results a page, with the site's sorts (relevance, promotions first, price, name) and its promotion filter. Returns the total results, has_next_page, and for each product its id (Get Carrefour Belgium product takes it), link, name, brand, price in euros with the struck-through price, unit price, how it is sold, picture, the promotion label with its end date, badges, and availability ("Indisponible" when the card says so, else null). Prices are those of the online shop for a visitor who chose no store. A search with no match returns an empty list. Texts are in French.
+Search Carrefour.be (Belgium) by free-text query, 36 results a page, with the site's sorts (relevance, promotions first, price, name) and its promotion filter. Returns the total results, has_next_page, and for each product its id (Get Carrefour Belgium product takes it), link, name, brand, price in euros with the struck-through price, unit price, how it is sold, picture, badges, and the promotion with its end date: the cart takes the promotion off, so price does not include it. Pass zipCode, a Belgian postcode, for the prices, stock and delivery terms of home delivery there: the shop takes full addresses only, so ships_to names one address of that postcode. A postcode the shop does not deliver to fails with cause "not_delivered", an unknown one with "unknown_place". Without zipCode, prices are those of the online shop with no place chosen, and availability is "Indisponible" or null. A search with no match returns an empty list. Texts are in French.
 
 ### How do I automatically search Carrefour Belgium products on carrefour.be?
 
@@ -46,7 +47,7 @@ You do not need one. "Search Carrefour Belgium products" drives the real carrefo
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, limit, on_promotion.
+Required: query. Optional: page, sort, limit, zipCode, on_promotion.
 
 ### What does it return?
 

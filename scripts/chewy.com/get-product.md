@@ -4,7 +4,7 @@ Automatically get a Chewy product on chewy.com. Read one Chewy (chewy.com) produ
 
 - Site: chewy.com
 - Address: `reduck/chewy.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,10 +26,12 @@ npx @reduck-ai/cli@latest run --script reduck/chewy.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words: the Autoship card of the buy box ("Autoship: $54.98 this order Save 35% (up to $20) today when you set up Autoship. $71.23 (-5%) future orders") and each promotion that asks for a code, joined by " · ". Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
+- `ships_to` (null, required): Always null: signed out, Chewy names no delivery place, and its delivery line is one promise for the US.
 - `condition` (null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
@@ -72,7 +74,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, gtin, name, brand, deals, price, images, rating, savings, currency, delivery, in_stock, variants, condition, dimensions, highlights, list_price, breadcrumbs, description, availability, product_name, review_count, autoship_price, price_per_unit, shipping_price, questions_count, selected_options, rating_distribution.
+It returns id, url, gtin, name, brand, deals, price, coupon, images, rating, savings, currency, delivery, in_stock, ships_to, variants, condition, dimensions, highlights, list_price, breadcrumbs, description, availability, product_name, review_count, autoship_price, price_per_unit, shipping_price, questions_count, selected_options, rating_distribution.
 
 ### Do I need to be logged in to chewy.com?
 

@@ -4,7 +4,7 @@ Automatically search antonline.com products on antonline.com. Search the product
 
 - Site: antonline.com
 - Address: `reduck/antonline.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

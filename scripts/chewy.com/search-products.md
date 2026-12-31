@@ -4,7 +4,7 @@ Automatically search Chewy products on chewy.com. Search Chewy (chewy.com) by fr
 
 - Site: chewy.com
 - Address: `reduck/chewy.com/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-30 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

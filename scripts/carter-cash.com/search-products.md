@@ -1,10 +1,10 @@
 # Search Carter-Cash products
 
-Automatically search Carter-Cash products on carter-cash.com. Search Carter-Cash (carter-cash.com, France) by free text: car parts, batteries, oils, accessories and tyres. Returns one page of results as the site lists them: name, URL, price in euros, picture, brand, reference, rating and review count, the pickup-in-store line and the delivery line, and the total result count. Carter-Cash can answer a search with a category page (a search for "batterie" opens the car battery category): the results are then that page's products, and url gives the page. A search with no match returns an empty list.
+Automatically search Carter-Cash products on carter-cash.com. Search Carter-Cash (carter-cash.com, France) by free text: car parts, batteries, oils, accessories and tyres. Returns one page of results as the site lists them: name, URL, price in euros, the refundable deposit of a part (consigne) and the price with it, picture, brand, reference, rating and review count, the pickup-in-store line and the delivery line, and the total result count. With a French postcode, the nearest store is set: ships_to names it, and the pickup lines are for it. Carter-Cash can answer a search with a category page (a search for "batterie" opens the car battery category): the results are then that page's products, and url gives the page. A search with no match returns an empty list.
 
 - Site: carter-cash.com
 - Address: `reduck/carter-cash.com/search-products`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/carter-cash.com/search-products
 
 - `query` (string, required): Free-text search: a product, a reference or an OEM number.
 - `page` (integer, optional): Result page (10 results a page on the search page, 24 on a category page). has_next_page says when to stop.
+- `zipCode` (string, optional): A French postcode, for example 69003. The store nearest to it is set, as in the site's store picker: the pickup lines are for that store, and ships_to names it. Without it, no store is set.
 
 ## Output
 
@@ -35,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/carter-cash.com/search-products
 
 ### What does "Search Carter-Cash products" do?
 
-Search Carter-Cash (carter-cash.com, France) by free text: car parts, batteries, oils, accessories and tyres. Returns one page of results as the site lists them: name, URL, price in euros, picture, brand, reference, rating and review count, the pickup-in-store line and the delivery line, and the total result count. Carter-Cash can answer a search with a category page (a search for "batterie" opens the car battery category): the results are then that page's products, and url gives the page. A search with no match returns an empty list.
+Search Carter-Cash (carter-cash.com, France) by free text: car parts, batteries, oils, accessories and tyres. Returns one page of results as the site lists them: name, URL, price in euros, the refundable deposit of a part (consigne) and the price with it, picture, brand, reference, rating and review count, the pickup-in-store line and the delivery line, and the total result count. With a French postcode, the nearest store is set: ships_to names it, and the pickup lines are for it. Carter-Cash can answer a search with a category page (a search for "batterie" opens the car battery category): the results are then that page's products, and url gives the page. A search with no match returns an empty list.
 
 ### How do I automatically search Carter-Cash products on carter-cash.com?
 
@@ -47,7 +48,7 @@ You do not need one. "Search Carter-Cash products" drives the real carter-cash.c
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

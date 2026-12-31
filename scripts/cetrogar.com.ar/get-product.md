@@ -1,10 +1,10 @@
 # Get Cetrogar product
 
-Automatically get Cetrogar product on cetrogar.com.ar. Read one product of Cetrogar (cetrogar.com.ar), the Argentine store of appliances, electronics, furniture and tools, from its link or its id: name, brand, store code, barcode, price in Argentine pesos, the struck-through price and discount, the price without national taxes, pictures, seller, stock, category path, description, technical data, and the home delivery options with their time and price. With a four-digit Argentine postcode (zipCode), prices and delivery are those of that place; without one, those of the store's default place, named in ships_to. A postcode the store does not serve is refused with cause "place_not_served". A product out of stock has a null price and "Sin stock" in availability; it can be read from its link only. The installment plans of each bank, and the discount for a bank transfer that some pictures announce, are not returned. The store shows no ratings or reviews. An unknown link or id fails with cause "not_found".
+Automatically get Cetrogar product on cetrogar.com.ar. Read one product of Cetrogar (cetrogar.com.ar), the Argentine store of appliances, electronics, furniture and tools, from its link or its id: name, brand, store code, barcode, price in Argentine pesos, the struck-through price and discount, the coupon (the discount for a way to pay, such as a bank transfer, that the picture announces and the price does not include), the price without national taxes, pictures, seller, stock, category path, description, technical data, and the home delivery options with their time and price. With a four-digit Argentine postcode (zipCode), prices and delivery are those of that place; without one, those of the store's default place, named in ships_to. A postcode the store does not serve is refused with cause "place_not_served". A product out of stock has a null price and "Sin stock" in availability; it can be read from its link only. The installment plans of each bank are not returned. The store shows no ratings or reviews. An unknown link or id fails with cause "not_found".
 
 - Site: cetrogar.com.ar
 - Address: `reduck/cetrogar.com.ar/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,7 +26,8 @@ npx @reduck-ai/cli@latest run --script reduck/cetrogar.com.ar/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): Null when the product is out of stock.
+- `price` (number | null, required): The price without the coupon. Null when the product is out of stock.
+- `coupon` (string | null, required): What to do to pay less than the price, and what it saves, in the words of the badge on the picture ("PAGANDO CON TRANSFERENCIA 15% OFF"). Null when the page shows none, or the product is out of stock.
 - `images` (array, required)
 - `rating` (number | null, required): Null: the store shows no ratings.
 - `currency` (string | null, required)
@@ -53,7 +54,7 @@ npx @reduck-ai/cli@latest run --script reduck/cetrogar.com.ar/get-product
 
 ### What does "Get Cetrogar product" do?
 
-Read one product of Cetrogar (cetrogar.com.ar), the Argentine store of appliances, electronics, furniture and tools, from its link or its id: name, brand, store code, barcode, price in Argentine pesos, the struck-through price and discount, the price without national taxes, pictures, seller, stock, category path, description, technical data, and the home delivery options with their time and price. With a four-digit Argentine postcode (zipCode), prices and delivery are those of that place; without one, those of the store's default place, named in ships_to. A postcode the store does not serve is refused with cause "place_not_served". A product out of stock has a null price and "Sin stock" in availability; it can be read from its link only. The installment plans of each bank, and the discount for a bank transfer that some pictures announce, are not returned. The store shows no ratings or reviews. An unknown link or id fails with cause "not_found".
+Read one product of Cetrogar (cetrogar.com.ar), the Argentine store of appliances, electronics, furniture and tools, from its link or its id: name, brand, store code, barcode, price in Argentine pesos, the struck-through price and discount, the coupon (the discount for a way to pay, such as a bank transfer, that the picture announces and the price does not include), the price without national taxes, pictures, seller, stock, category path, description, technical data, and the home delivery options with their time and price. With a four-digit Argentine postcode (zipCode), prices and delivery are those of that place; without one, those of the store's default place, named in ships_to. A postcode the store does not serve is refused with cause "place_not_served". A product out of stock has a null price and "Sin stock" in availability; it can be read from its link only. The installment plans of each bank are not returned. The store shows no ratings or reviews. An unknown link or id fails with cause "not_found".
 
 ### How do I automatically get Cetrogar product on cetrogar.com.ar?
 
@@ -69,7 +70,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, sku, url, gtin, name, brand, price, images, rating, seller, category, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, description, availability, review_count, discount_label, shipping_price, delivery_options, price_without_taxes.
+It returns id, sku, url, gtin, name, brand, price, coupon, images, rating, seller, category, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, description, availability, review_count, discount_label, shipping_price, delivery_options, price_without_taxes.
 
 ### Do I need to be logged in to cetrogar.com.ar?
 

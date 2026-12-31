@@ -1,10 +1,10 @@
 # Get Carrefour UAE product
 
-Automatically get Carrefour UAE product on carrefouruae.com. Read one Carrefour UAE (carrefouruae.com) product page from its link or its product id (as Search Carrefour UAE products returns them): name, brand, price in dirhams with the struck-through price, discount and unit price, availability (the page's stock line, else its delivery line), delivery line and options, shipping price (0 when the page says free delivery), rating, review count, rating breakdown and the reviews the page shows, badges, seller and the other sellers' offers, variants (size, colour, capacity) with their product ids, highlights, description, specifications, quick-glance facts, warranty, barcode, breadcrumb and images. Prices and delivery are for the store's default Dubai location. An unknown product id fails with an error that says so.
+Automatically get Carrefour UAE product on carrefouruae.com. Read one Carrefour UAE (carrefouruae.com) product page from its link or its product id (as Search Carrefour UAE products returns them): name, brand, price in dirhams with the struck-through price, coupon (a voucher code, the price for SHARE members, an offer on several items), discount and unit price, availability (the page's stock line, else its delivery line), delivery line and options, the delivery place, shipping price (0 when the page says free delivery), rating, review count, rating breakdown and the reviews the page shows, badges, seller and the other sellers' offers, variants (size, colour, capacity) with their product ids, highlights, description, specifications, quick-glance facts, warranty, barcode, minimum and maximum quantity, breadcrumb and images. A product out of stock has no price. Prices and delivery are for the store's default Dubai location, which ships_to names. An unknown product id fails with an error that says so.
 
 - Site: carrefouruae.com
 - Address: `reduck/carrefouruae.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefouruae.com/get-product
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
 - `badges` (array, optional)
+- `coupon` (string | null, optional): How to pay less than price, as the page says: a voucher code, a price for SHARE members, an offer on several items.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `seller` (string | null, optional)
@@ -36,6 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefouruae.com/get-product
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional)
 - `discount` (string | null, optional)
+- `ships_to` (string | null, optional): The delivery place the page names. Price, stock and delivery are for it.
 - `variants` (array, optional)
 - `vat_text` (string | null, optional)
 - `warranty` (string | null, optional)
@@ -47,6 +49,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefouruae.com/get-product
 - `description` (string | null, optional)
 - `availability` (string | null, optional)
 - `max_quantity` (number | null, optional)
+- `min_quantity` (number | null, optional)
 - `other_offers` (array, optional)
 - `quick_glance` (array, optional)
 - `review_count` (integer | null, optional)
@@ -60,7 +63,7 @@ npx @reduck-ai/cli@latest run --script reduck/carrefouruae.com/get-product
 
 ### What does "Get Carrefour UAE product" do?
 
-Read one Carrefour UAE (carrefouruae.com) product page from its link or its product id (as Search Carrefour UAE products returns them): name, brand, price in dirhams with the struck-through price, discount and unit price, availability (the page's stock line, else its delivery line), delivery line and options, shipping price (0 when the page says free delivery), rating, review count, rating breakdown and the reviews the page shows, badges, seller and the other sellers' offers, variants (size, colour, capacity) with their product ids, highlights, description, specifications, quick-glance facts, warranty, barcode, breadcrumb and images. Prices and delivery are for the store's default Dubai location. An unknown product id fails with an error that says so.
+Read one Carrefour UAE (carrefouruae.com) product page from its link or its product id (as Search Carrefour UAE products returns them): name, brand, price in dirhams with the struck-through price, coupon (a voucher code, the price for SHARE members, an offer on several items), discount and unit price, availability (the page's stock line, else its delivery line), delivery line and options, the delivery place, shipping price (0 when the page says free delivery), rating, review count, rating breakdown and the reviews the page shows, badges, seller and the other sellers' offers, variants (size, colour, capacity) with their product ids, highlights, description, specifications, quick-glance facts, warranty, barcode, minimum and maximum quantity, breadcrumb and images. A product out of stock has no price. Prices and delivery are for the store's default Dubai location, which ships_to names. An unknown product id fails with an error that says so.
 
 ### How do I automatically get Carrefour UAE product on carrefouruae.com?
 
@@ -76,7 +79,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, badges, images, rating, seller, barcode, reviews, currency, delivery, discount, variants, vat_text, warranty, condition, breadcrumb, highlights, list_price, unit_price, description, availability, max_quantity, other_offers, quick_glance, review_count, shipping_price, specifications, delivery_options, rating_breakdown, other_offers_label.
+It returns id, url, name, brand, price, badges, coupon, images, rating, seller, barcode, reviews, currency, delivery, discount, ships_to, variants, vat_text, warranty, condition, breadcrumb, highlights, list_price, unit_price, description, availability, max_quantity, min_quantity, other_offers, quick_glance, review_count, shipping_price, specifications, delivery_options, rating_breakdown, other_offers_label.
 
 ### Do I need to be logged in to carrefouruae.com?
 

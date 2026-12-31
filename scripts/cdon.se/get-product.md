@@ -4,7 +4,7 @@ Automatically get a CDON product on cdon.se. Read one product of cdon.se (Sweden
 
 - Site: cdon.se
 - Address: `reduck/cdon.se/get-product`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/cdon.se/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required)
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -69,7 +70,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, sku, url, gtin, name, brand, price, stock, images, rating, seller, currency, delivery, ships_to, condition, list_price, price_text, breadcrumbs, description, availability, review_count, other_sellers, shipping_price, specifications, list_price_text, discount_percentage.
+It returns id, sku, url, gtin, name, brand, price, stock, coupon, images, rating, seller, currency, delivery, ships_to, condition, list_price, price_text, breadcrumbs, description, availability, review_count, other_sellers, shipping_price, specifications, list_price_text, discount_percentage.
 
 ### Do I need to be logged in to cdon.se?
 

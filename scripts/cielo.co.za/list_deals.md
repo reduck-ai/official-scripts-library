@@ -1,10 +1,10 @@
 # List Cielo furniture deals
 
-Automatically list Cielo furniture deals on cielo.co.za. Lists the products of one deals page of cielo.co.za, the South African furniture store, with their price and, when the card shows one, their price before the discount, and the deals pages of the site's sale menu in tabs. Pass a tab id to read that deals page; without one, the first deals page of the menu is read. An empty deals list means the page holds no product today.
+Automatically list Cielo furniture deals on cielo.co.za. Lists the products of one deals page of cielo.co.za, the South African furniture store, with their price and, when the card shows one, their price before the discount, and the deals pages of the site's sale menu in tabs. Pass a tab id to read that deals page; without one, the clearance sale is read, which has products of every category, or the first deals page of the menu when the clearance is gone or empty. An empty deals list means the page holds no product today.
 
 - Site: cielo.co.za
 - Address: `reduck/cielo.co.za/list_deals`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/cielo.co.za/list_deals
 
 ### What does "List Cielo furniture deals" do?
 
-Lists the products of one deals page of cielo.co.za, the South African furniture store, with their price and, when the card shows one, their price before the discount, and the deals pages of the site's sale menu in tabs. Pass a tab id to read that deals page; without one, the first deals page of the menu is read. An empty deals list means the page holds no product today.
+Lists the products of one deals page of cielo.co.za, the South African furniture store, with their price and, when the card shows one, their price before the discount, and the deals pages of the site's sale menu in tabs. Pass a tab id to read that deals page; without one, the clearance sale is read, which has products of every category, or the first deals page of the menu when the clearance is gone or empty. An empty deals list means the page holds no product today.
 
 ### How do I automatically list Cielo furniture deals on cielo.co.za?
 

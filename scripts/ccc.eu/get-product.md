@@ -4,7 +4,7 @@ Automatically get CCC product on ccc.eu. Read one product of CCC (ccc.eu) from i
 
 - Site: ccc.eu
 - Address: `reduck/ccc.eu/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/ccc.eu/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): The discount in the cart and its condition, as the box under the price writes it ("Ten produkt kupisz z rabatem -40% przy zakupie min. 2 dowolnych produktów…"): price is before it. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Out of 5. Null when nobody rated it, and in the shops other than the Polish one, which show none.
 - `currency` (string | null, required)
@@ -72,7 +73,7 @@ Required: product. Optional: country.
 
 ### What does it return?
 
-It returns id, url, name, brand, color, price, sizes, badges, colors, images, rating, reviews, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, size_table, description, availability, review_count, shipping_price, available_online, delivery_options, discount_percent, available_in_stores, lowest_price_30_days.
+It returns id, url, name, brand, color, price, sizes, badges, colors, coupon, images, rating, reviews, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, size_table, description, availability, review_count, shipping_price, available_online, delivery_options, discount_percent, available_in_stores, lowest_price_30_days.
 
 ### Do I need to be logged in to ccc.eu?
 

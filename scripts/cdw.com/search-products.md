@@ -4,7 +4,7 @@ Automatically search CDW products on cdw.com. Search the products of CDW (cdw.co
 
 - Site: cdw.com
 - Address: `reduck/cdw.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-30 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -21,6 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/cdw.com/search-products
 - `page` (integer, optional): The results page, from 1; next_page of the previous call.
 - `sort` (string, optional): BestMatch (the site's order), TopSellersCombinedDesc (best sellers), MostRated (most reviews), DateSellStart (new arrivals), PriceAsc, PriceDesc, TopRated.
 - `filters` (array, optional): Filter ids as key:value, taken from the filters output of an earlier call with the same query (for example b:LOG for the brand Logitech).
+- `zipCode` (string, optional): A US ZIP code: the stock and delivery lines are for delivery there. Without it, the site's default ZIP code.
 - `page_size` (integer, optional)
 
 ## Output
@@ -30,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/cdw.com/search-products
 - `filters` (array, required)
 - `next_page` (integer | null, required): Pass it back as page; null on the last page.
 - `page` (integer, optional)
+- `currency` (string, optional)
 - `total_results` (integer | null, optional)
 
 ## FAQ
@@ -48,11 +50,11 @@ You do not need one. "Search CDW products" drives the real cdw.com pages in a br
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters, page_size.
+Required: query. Optional: page, sort, filters, zipCode, page_size.
 
 ### What does it return?
 
-It returns url, page, items, filters, next_page, total_results.
+It returns url, page, items, filters, currency, next_page, total_results.
 
 ### Do I need to be logged in to cdw.com?
 

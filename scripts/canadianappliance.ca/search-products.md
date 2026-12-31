@@ -4,7 +4,7 @@ Automatically search Canadian Appliance Source products on canadianappliance.ca.
 
 - Site: canadianappliance.ca
 - Address: `reduck/canadianappliance.ca/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get Call It Spring product on callitspring.com. Get one product of
 
 - Site: callitspring.com
 - Address: `reduck/callitspring.com/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/callitspring.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (null, required): Null: the store shows no coupon or promo code on its product pages.
 - `handle` (string, required)
 - `images` (array, required)
 - `rating` (number | null, required): Null: the store shows no ratings.
@@ -77,7 +78,7 @@ Required: url. Optional: size, zipCode.
 
 ### What does it return?
 
-It returns id, fit, url, name, badge, color, label, price, sizes, colors, handle, images, rating, details, returns, currency, delivery, ships_to, subtitle, condition, breadcrumb, highlights, list_price, price_text, description, price_badge, availability, installments, label_detail, review_count, selected_size, shipping_price, store_availability.
+It returns id, fit, url, name, badge, color, label, price, sizes, colors, coupon, handle, images, rating, details, returns, currency, delivery, ships_to, subtitle, condition, breadcrumb, highlights, list_price, price_text, description, price_badge, availability, installments, label_detail, review_count, selected_size, shipping_price, store_availability.
 
 ### Do I need to be logged in to callitspring.com?
 

@@ -1,10 +1,10 @@
 # List Cold Storage deals
 
-Automatically list Cold Storage deals on coldstorage.com.sg. List the products of a deals page of Cold Storage Singapore (coldstorage.com.sg), 30 at a time: by default the deals entry of the store menu (Carton Deals), or a promotion page of the home page banners by its id from tabs (for example christmas-treats). Each product has its slug, link, name, price in Singapore dollars and the price before the discount when the card shows one, the promotion label as the card writes it (for example "25% off" or "Any 2 @ $12.00"), all its labels, whether it is in stock and its picture. A product on a multi-buy offer ("Any 2 @ ...") keeps its single price and has no price before a discount. Also returns the page title, its product count and the deals pages found on the site (tabs). Pass next_cursor back as cursor for the next 30; it is null at the end of the list.
+Automatically list Cold Storage deals on coldstorage.com.sg. List the products of a deals page of Cold Storage Singapore (coldstorage.com.sg), 30 at a time: by default the deals entry of the store menu (Carton Deals), or a promotion page of the home page banners by its id from tabs (for example Chivas). Each product has its slug, link, name, price of one item in Singapore dollars and the price before the discount when the card shows one, the multi-buy offer in coupon (for example "Any 2 @ $12.00"), the promotion label as the card writes it (for example "25% off"), all its labels, whether it is in stock and its picture. A product on a multi-buy offer keeps its single price and has no price before a discount. Also returns the page title, its product count and the deals pages found on the site (tabs). Pass next_cursor back as cursor for the next 30; it is null at the end of the list.
 
 - Site: coldstorage.com.sg
 - Address: `reduck/coldstorage.com.sg/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/coldstorage.com.sg/list_deals
 
 ### What does "List Cold Storage deals" do?
 
-List the products of a deals page of Cold Storage Singapore (coldstorage.com.sg), 30 at a time: by default the deals entry of the store menu (Carton Deals), or a promotion page of the home page banners by its id from tabs (for example christmas-treats). Each product has its slug, link, name, price in Singapore dollars and the price before the discount when the card shows one, the promotion label as the card writes it (for example "25% off" or "Any 2 @ $12.00"), all its labels, whether it is in stock and its picture. A product on a multi-buy offer ("Any 2 @ ...") keeps its single price and has no price before a discount. Also returns the page title, its product count and the deals pages found on the site (tabs). Pass next_cursor back as cursor for the next 30; it is null at the end of the list.
+List the products of a deals page of Cold Storage Singapore (coldstorage.com.sg), 30 at a time: by default the deals entry of the store menu (Carton Deals), or a promotion page of the home page banners by its id from tabs (for example Chivas). Each product has its slug, link, name, price of one item in Singapore dollars and the price before the discount when the card shows one, the multi-buy offer in coupon (for example "Any 2 @ $12.00"), the promotion label as the card writes it (for example "25% off"), all its labels, whether it is in stock and its picture. A product on a multi-buy offer keeps its single price and has no price before a discount. Also returns the page title, its product count and the deals pages found on the site (tabs). Pass next_cursor back as cursor for the next 30; it is null at the end of the list.
 
 ### How do I automatically list Cold Storage deals on coldstorage.com.sg?
 

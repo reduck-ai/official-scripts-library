@@ -4,7 +4,7 @@ Automatically get a coop.ch product on coop.ch. Read one product of the online s
 
 - Site: coop.ch
 - Address: `reduck/coop.ch/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/coop.ch/get-product
 - `shipping_price` (number | null, required): Null: the product page shows no delivery price.
 - `ean` (string | null, optional)
 - `brand` (string | null, optional)
+- `coupon` (string | null, optional): What the shopper must do to pay less than price, in the page's words: 50% ab 2 (50% off from 2 pieces), 6.- pro 2 (2 pieces for 6 francs), 1+1. A percentage alone (20%) is taken off in the cart. price never includes it. Null when price already holds the promotion, or when there is none.
 - `stores` (array | null, optional): Null without zipCode.
 - `notices` (array, optional)
 - `reviews` (array | null, optional)
@@ -74,7 +75,7 @@ Optional: id, url, zipCode, language.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, rating, stores, notices, reviews, currency, delivery, quantity, ships_to, subtitle, condition, nutrition, promotion, list_price, unit_price, breadcrumbs, description, information, availability, review_count, nutrition_per, shipping_price, rating_breakdown.
+It returns id, ean, url, name, brand, price, coupon, images, rating, stores, notices, reviews, currency, delivery, quantity, ships_to, subtitle, condition, nutrition, promotion, list_price, unit_price, breadcrumbs, description, information, availability, review_count, nutrition_per, shipping_price, rating_breakdown.
 
 ### Do I need to be logged in to coop.ch?
 

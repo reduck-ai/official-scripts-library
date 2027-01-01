@@ -1,10 +1,10 @@
 # List Consumer Cellular deals
 
-Automatically list Consumer Cellular deals on consumercellular.com. List the phones and devices Consumer Cellular (consumercellular.com) sells on sale now, from its device listing filtered on sale: each item's name, brand, category, URL, image, sale price and regular price (as written and as numbers in USD), monthly payment option, colours and rating. Returns the deals places of the shop in tabs (on-sale); pass one as tab. When nothing is on sale, deals is empty.
+Automatically list Consumer Cellular deals on consumercellular.com. List the phones and devices Consumer Cellular (consumercellular.com) sells on sale now, from its device listing filtered on sale: each item's name, brand, category, URL, image, sale price and struck-through regular price (as written and as numbers in USD), monthly payment option, the monthly service plan it needs on top, stock flag, free shipping line and colours. Returns the deals places of the shop in tabs (on-sale); pass one as tab. When nothing is on sale, deals is empty.
 
 - Site: consumercellular.com
 - Address: `reduck/consumercellular.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-31 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/consumercellular.com/list_deals
 
 ### What does "List Consumer Cellular deals" do?
 
-List the phones and devices Consumer Cellular (consumercellular.com) sells on sale now, from its device listing filtered on sale: each item's name, brand, category, URL, image, sale price and regular price (as written and as numbers in USD), monthly payment option, colours and rating. Returns the deals places of the shop in tabs (on-sale); pass one as tab. When nothing is on sale, deals is empty.
+List the phones and devices Consumer Cellular (consumercellular.com) sells on sale now, from its device listing filtered on sale: each item's name, brand, category, URL, image, sale price and struck-through regular price (as written and as numbers in USD), monthly payment option, the monthly service plan it needs on top, stock flag, free shipping line and colours. Returns the deals places of the shop in tabs (on-sale); pass one as tab. When nothing is on sale, deals is empty.
 
 ### How do I automatically list Consumer Cellular deals on consumercellular.com?
 

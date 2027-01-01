@@ -1,10 +1,10 @@
 # Search Acer US store products
 
-Automatically search Acer US store products on acer.com. Search the products of the Acer US store (store.acer.com/en-us, the shop of acer.com) by free-text query, with the store's sort (price ascending or descending, best sellers, most viewed, new) and its filters (product series, price, processor, graphics, screen size, memory, storage, touchscreen, operating system…), given as param=value from the filters an earlier call returns. Returns one page of page_size results in items (product id, part number, name, URL, image, price and regular price with the text the page shows, discount label, stock), the total count, has_next_page and the filters offered for this search with their counts. A query with no match returns items empty.
+Automatically search Acer US store products on acer.com. Search the products of the Acer US store (store.acer.com/en-us, the shop of acer.com) by free-text query, with the store's sort (price ascending or descending, best sellers, most viewed, new) and its filters (product series, price, processor, graphics, screen size, memory, storage, touchscreen, operating system…), given as param=value from the filters an earlier call returns. Returns one page of page_size results in items (product id, part number, name, URL, pictures, price and regular price with the text the page shows, discount label, stock, average rating and review count, main specifications, offers shown with the product, the shipping line that a few products have), the total count, has_next_page and the filters offered for this search with their counts. The store shows no coupon or condition: these are null. A query with one match returns that product, with no filters. A query with no match returns items empty.
 
 - Site: acer.com
 - Address: `reduck/acer.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-31 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/acer.com/search-products
 
 ### What does "Search Acer US store products" do?
 
-Search the products of the Acer US store (store.acer.com/en-us, the shop of acer.com) by free-text query, with the store's sort (price ascending or descending, best sellers, most viewed, new) and its filters (product series, price, processor, graphics, screen size, memory, storage, touchscreen, operating system…), given as param=value from the filters an earlier call returns. Returns one page of page_size results in items (product id, part number, name, URL, image, price and regular price with the text the page shows, discount label, stock), the total count, has_next_page and the filters offered for this search with their counts. A query with no match returns items empty.
+Search the products of the Acer US store (store.acer.com/en-us, the shop of acer.com) by free-text query, with the store's sort (price ascending or descending, best sellers, most viewed, new) and its filters (product series, price, processor, graphics, screen size, memory, storage, touchscreen, operating system…), given as param=value from the filters an earlier call returns. Returns one page of page_size results in items (product id, part number, name, URL, pictures, price and regular price with the text the page shows, discount label, stock, average rating and review count, main specifications, offers shown with the product, the shipping line that a few products have), the total count, has_next_page and the filters offered for this search with their counts. The store shows no coupon or condition: these are null. A query with one match returns that product, with no filters. A query with no match returns items empty.
 
 ### How do I automatically search Acer US store products on acer.com?
 

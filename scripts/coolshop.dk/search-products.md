@@ -4,7 +4,7 @@ Automatically search Coolshop.dk products on coolshop.dk. Search Coolshop.dk (De
 
 - Site: coolshop.dk
 - Address: `reduck/coolshop.dk/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

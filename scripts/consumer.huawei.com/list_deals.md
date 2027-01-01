@@ -4,7 +4,7 @@ Automatically list Huawei Mexico store deals on consumer.huawei.com. Lists the p
 
 - Site: consumer.huawei.com
 - Address: `reduck/consumer.huawei.com/list_deals`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

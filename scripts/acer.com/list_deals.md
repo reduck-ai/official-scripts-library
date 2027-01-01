@@ -1,10 +1,10 @@
 # List Acer US store deals
 
-Automatically list Acer US store deals on acer.com. List the products on sale in the Acer US store (store.acer.com/en-us/sale, the Deals page of acer.com): each product's id, part number, title, URL, image, sale price and regular price with the text the page shows, the discount label (for example Save 50%) and stock status. Without a tab it reads the whole sale; tabs lists the sale pages of the store's menu (laptop-sale, monitor-sale…), which can be passed back as tab. Pages of page_size products (10 by default); next_page gives the next one.
+Automatically list Acer US store deals on acer.com. List the products on sale in the Acer US store (store.acer.com/en-us/sale, the Deals page of acer.com): each product's id, part number, title, URL, image, sale price and regular price with the text the page shows, the discount label (for example Save 50%) and stock status. Without a tab it reads the whole sale; tabs lists the product categories of the sale (Gaming Monitors, Everyday Laptops…), whose id can be passed back as tab. Pages of page_size products (10 by default); next_page gives the next one. A category with nothing on sale returns deals empty.
 
 - Site: acer.com
 - Address: `reduck/acer.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-31 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,7 +17,7 @@ npx @reduck-ai/cli@latest run --script reduck/acer.com/list_deals
 
 ## Input
 
-- `tab` (string, optional): A sale page, by its id from tabs (for example laptop-sale). Omit for the whole sale.
+- `tab` (string, optional): A category of the sale, by its id from tabs (for example 545, Gaming Monitors). Omit for the whole sale.
 - `page` (integer, optional): Page of results; next_page of the previous call.
 - `page_size` (integer, optional): Products per page, as the store's Show menu offers.
 
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/acer.com/list_deals
 
 ### What does "List Acer US store deals" do?
 
-List the products on sale in the Acer US store (store.acer.com/en-us/sale, the Deals page of acer.com): each product's id, part number, title, URL, image, sale price and regular price with the text the page shows, the discount label (for example Save 50%) and stock status. Without a tab it reads the whole sale; tabs lists the sale pages of the store's menu (laptop-sale, monitor-sale…), which can be passed back as tab. Pages of page_size products (10 by default); next_page gives the next one.
+List the products on sale in the Acer US store (store.acer.com/en-us/sale, the Deals page of acer.com): each product's id, part number, title, URL, image, sale price and regular price with the text the page shows, the discount label (for example Save 50%) and stock status. Without a tab it reads the whole sale; tabs lists the product categories of the sale (Gaming Monitors, Everyday Laptops…), whose id can be passed back as tab. Pages of page_size products (10 by default); next_page gives the next one. A category with nothing on sale returns deals empty.
 
 ### How do I automatically list Acer US store deals on acer.com?
 

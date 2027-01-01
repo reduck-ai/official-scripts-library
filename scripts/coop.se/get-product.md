@@ -1,10 +1,10 @@
 # Get Coop.se product
 
-Automatically get Coop.se product on coop.se. Read one product of the Coop online grocery store (coop.se) from its URL, or from its EAN id as Search Coop.se products returns it: name, brand, package size, price in SEK, the ordinary price and the offer when one runs (its label as the page writes it, such as "2 för 30 kr", the number to buy, and whether it is for members only), comparative price, labels, category, ingredients, country of origin and picture. Prices are those of the assortment the page names in ships_to (by default home delivery in Stockholm). Coop shows no rating, review or delivery line on its product pages: those fields are null. A product that Coop does not sell is refused with an error.
+Automatically get Coop.se product on coop.se. Read one product of the Coop online grocery store (coop.se) from its URL, or from its EAN id as Search Coop.se products returns it: name, brand, package size, price in SEK of one item, list price, coupon, deposit (pant), comparative price, labels, category, ingredients, country of origin and picture. An offer that asks something of the shopper is a coupon, in the page's words: buy several ("2 för 35 kr") or be a Coop member ("Medlemspris 25 kr/st"); price is then the ordinary price of one item. An offer for everyone is in price, with the earlier price in list_price. deal gives the parts of either offer: its label, the number to buy, the limit per household and its end. Prices are those of the assortment for ships_to: home delivery in Stockholm by default, or a Swedish postcode, which also gives the next delivery time. Coop shows no rating or review on its product pages: those fields are null. A product that Coop does not sell is refused with an error.
 
 - Site: coop.se
 - Address: `reduck/coop.se/get-product`
-- Updated: 2026-12-26 (v3)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,31 +26,34 @@ npx @reduck-ai/cli@latest run --script reduck/coop.se/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string, required)
-- `price` (number | null, required): The price of one item: the offer's price per item when an offer runs, else the ordinary price.
+- `price` (number | null, required): The price of one item without the coupon, its deposit (pant) not included. For a product sold by weight, the price the page gives per item (kr/st).
+- `coupon` (string | null, required): What to do to pay less than price, in the page's words: buy several (2 för 35 kr) or be a Coop member (Medlemspris 25 kr/st). Null when there is no such offer.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
 - `ships_to` (string | null, required)
 - `condition` (string | null, required)
+- `list_price` (number | null, required): The earlier price the page shows beside a reduced price, else null. list_price_label says which one it is.
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required)
 - `deal` (object | null, optional)
 - `brand` (string | null, optional)
 - `labels` (array, optional)
+- `deposit` (number | null, optional): The refundable deposit added to price at checkout. Null when there is none.
 - `category` (string | null, optional)
-- `list_price` (number | null, optional): The ordinary price (Ord. pris) when an offer runs, else null.
 - `ingredients` (string | null, optional)
 - `package_size` (string | null, optional)
-- `comparative_price` (string | null, optional)
+- `list_price_label` (string | null, optional)
+- `comparative_price` (string | null, optional): The price per kilo or litre that goes with price.
 - `country_of_origin` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get Coop.se product" do?
 
-Read one product of the Coop online grocery store (coop.se) from its URL, or from its EAN id as Search Coop.se products returns it: name, brand, package size, price in SEK, the ordinary price and the offer when one runs (its label as the page writes it, such as "2 för 30 kr", the number to buy, and whether it is for members only), comparative price, labels, category, ingredients, country of origin and picture. Prices are those of the assortment the page names in ships_to (by default home delivery in Stockholm). Coop shows no rating, review or delivery line on its product pages: those fields are null. A product that Coop does not sell is refused with an error.
+Read one product of the Coop online grocery store (coop.se) from its URL, or from its EAN id as Search Coop.se products returns it: name, brand, package size, price in SEK of one item, list price, coupon, deposit (pant), comparative price, labels, category, ingredients, country of origin and picture. An offer that asks something of the shopper is a coupon, in the page's words: buy several ("2 för 35 kr") or be a Coop member ("Medlemspris 25 kr/st"); price is then the ordinary price of one item. An offer for everyone is in price, with the earlier price in list_price. deal gives the parts of either offer: its label, the number to buy, the limit per household and its end. Prices are those of the assortment for ships_to: home delivery in Stockholm by default, or a Swedish postcode, which also gives the next delivery time. Coop shows no rating or review on its product pages: those fields are null. A product that Coop does not sell is refused with an error.
 
 ### How do I automatically get Coop.se product on coop.se?
 
@@ -66,7 +69,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, url, deal, name, brand, price, images, labels, rating, category, currency, delivery, ships_to, condition, list_price, ingredients, availability, package_size, review_count, shipping_price, comparative_price, country_of_origin.
+It returns id, url, deal, name, brand, price, coupon, images, labels, rating, deposit, category, currency, delivery, ships_to, condition, list_price, ingredients, availability, package_size, review_count, shipping_price, list_price_label, comparative_price, country_of_origin.
 
 ### Do I need to be logged in to coop.se?
 

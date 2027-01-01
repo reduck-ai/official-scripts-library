@@ -1,10 +1,10 @@
 # Get CompraGamer product
 
-Automatically get CompraGamer product on compragamer.com. Read one CompraGamer (Argentina) product from its URL or its id: name, brand, category path, SKU, its best price in Argentine pesos (paid by bank deposit or transfer) with the struck-through price when the page shows a discount, the price with other payment methods, the price without national taxes, the stock line, if it can be added to the cart, the warranty, all its pictures and its specifications by section. zipCode sets the delivery place, by an Argentine postal code of 4 digits: delivery is then the page's delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. CompraGamer shows no ratings, reviews or delivery price. A product that CompraGamer no longer sells, or a postal code it does not know, fails with an error.
+Automatically get CompraGamer product on compragamer.com. Read one CompraGamer (Argentina) product from its URL or its id: name, brand, category path, SKU, its best price in Argentine pesos (paid by bank deposit or transfer) with the struck-through price when the page shows a discount, the price with other payment methods, the price without national taxes, the stock line, if it can be added to the cart, the warranty, all its pictures and its specifications by section. On a used or open-box product, condition is Outlet and description gives its state. zipCode sets the delivery place, by an Argentine postal code of 4 digits: delivery is then the page's delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. CompraGamer shows no coupons, ratings, reviews or delivery price. A product that CompraGamer no longer sells, or sells only inside a built PC, or a postal code it does not know, fails with an error.
 
 - Site: compragamer.com
 - Address: `reduck/compragamer.com/get-product`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,12 +27,13 @@ npx @reduck-ai/cli@latest run --script reduck/compragamer.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): Mejor precio: the price paid by bank deposit or transfer.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words. Null: a CompraGamer product page shows no coupon.
 - `images` (array, required)
 - `rating` (number | null, required): Null: CompraGamer shows no ratings.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery line of the page for the place of ships_to, e.g. "Llega entre el 30 de dic. y el 4 de ene.". Null when the page only asks for a postal code.
 - `ships_to` (string | null, required): The delivery place as CompraGamer's header names it, e.g. "5000 - Cordoba". Null without zipCode: the site then names none.
-- `condition` (string | null, required): A string or null. Always null today: the page shows no condition line.
+- `condition` (string | null, required): "Outlet" on an outlet product (used, or its box opened): description then gives its state. Null when the page shows no condition, as for a new product.
 - `availability` (string | null, required): The stock line of the page, e.g. "Stock disponible". Null when the page shows none: can_add_to_cart then says if the product can be bought.
 - `review_count` (integer | null, required): Null: CompraGamer shows no reviews.
 - `shipping_price` (number | null, required): Null: the page shows a delivery date, never a delivery price.
@@ -41,6 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/compragamer.com/get-product
 - `warranty` (string | null, optional): The warranty line, e.g. "Garantía - 12 meses".
 - `categories` (array, optional): The category path of the page, e.g. ["Periféricos", "Mouses"].
 - `list_price` (number | null, optional): The struck-through price above the best price, when the page shows one.
+- `description` (string | null, optional): The text of the page about the product, one line each. On an outlet product, its state, e.g. "Producto de Outlet", "Caja abierta", "Leves marcas de uso". Null when the page has none.
 - `specifications` (array, optional)
 - `can_add_to_cart` (boolean | null, optional): False when the page's cart button is disabled: CompraGamer cannot sell the product now.
 - `other_payment_price` (number | null, optional): Otros medios de pago: the price paid by card or in instalments.
@@ -50,7 +52,7 @@ npx @reduck-ai/cli@latest run --script reduck/compragamer.com/get-product
 
 ### What does "Get CompraGamer product" do?
 
-Read one CompraGamer (Argentina) product from its URL or its id: name, brand, category path, SKU, its best price in Argentine pesos (paid by bank deposit or transfer) with the struck-through price when the page shows a discount, the price with other payment methods, the price without national taxes, the stock line, if it can be added to the cart, the warranty, all its pictures and its specifications by section. zipCode sets the delivery place, by an Argentine postal code of 4 digits: delivery is then the page's delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. CompraGamer shows no ratings, reviews or delivery price. A product that CompraGamer no longer sells, or a postal code it does not know, fails with an error.
+Read one CompraGamer (Argentina) product from its URL or its id: name, brand, category path, SKU, its best price in Argentine pesos (paid by bank deposit or transfer) with the struck-through price when the page shows a discount, the price with other payment methods, the price without national taxes, the stock line, if it can be added to the cart, the warranty, all its pictures and its specifications by section. On a used or open-box product, condition is Outlet and description gives its state. zipCode sets the delivery place, by an Argentine postal code of 4 digits: delivery is then the page's delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. CompraGamer shows no coupons, ratings, reviews or delivery price. A product that CompraGamer no longer sells, or sells only inside a built PC, or a postal code it does not know, fails with an error.
 
 ### How do I automatically get CompraGamer product on compragamer.com?
 
@@ -66,7 +68,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, sku, url, name, brand, price, images, rating, currency, delivery, ships_to, warranty, condition, categories, list_price, availability, review_count, shipping_price, specifications, can_add_to_cart, other_payment_price, price_without_taxes.
+It returns id, sku, url, name, brand, price, coupon, images, rating, currency, delivery, ships_to, warranty, condition, categories, list_price, description, availability, review_count, shipping_price, specifications, can_add_to_cart, other_payment_price, price_without_taxes.
 
 ### Do I need to be logged in to compragamer.com?
 

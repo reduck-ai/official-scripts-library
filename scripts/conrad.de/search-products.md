@@ -4,7 +4,7 @@ Automatically search Conrad products on conrad.de. Search products on Conrad Ger
 
 - Site: conrad.de
 - Address: `reduck/conrad.de/search-products`
-- Updated: 2026-12-05 (v7)
+- Updated: 2026-12-28 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -32,15 +32,15 @@ npx @reduck-ai/cli@latest run --script reduck/conrad.de/search-products
 - `query` (string, required)
 - `total` (integer | null, required): The number of results Conrad gives for the search.
 - `pageSize` (integer | null, required): The number of results Conrad asked for on this page.
-- `redirectUrl` (string | null, required): When Conrad sends this search to a category or brand page instead of results, the link of that page. Then items is empty.
-- `totalIsExact` (boolean | null, required): False when Conrad gives the total as a lower bound (it stops counting at 2000).
+- `redirectUrl` (string | null, required): When Conrad sends this search to a category or brand page instead of results, the link of that page. Then items holds the products that page lists.
+- `totalIsExact` (boolean | null, required): False when Conrad gives the total as a lower bound.
 - `correctedQuery` (string | null, required): The words Conrad searched instead, when it corrected the query.
 
 ## FAQ
 
 ### What does "Search Conrad products" do?
 
-Search products on Conrad Germany (conrad.de, the German store) by keywords, and get one page of results in the order the site gives for relevance: each product with its Conrad product id, name, link, brand, manufacturer part number, barcode number, image, price and currency (euros), whether the price includes VAT, the offer id and seller of the offer shown, how many other offers there are, availability, and placement (result, sponsored or highlighted). A browser with no account sees the business customer store, so prices are net prices without VAT. A page has up to 90 results: pass page for the next ones. A search with no match, or a page after the last result, gives an empty list. Some words (a brand or a category) send the site to a category page instead: then the list is empty and redirectUrl gives that page.
+Search products on Conrad Germany (conrad.de, the German store) by keywords, and get one page of results in the order the site gives for relevance: each product with its Conrad product id, name, link, brand, manufacturer part number, barcode number, picture, price, price before the discount, prices by quantity, shipping price, seller, how many other offers there are, stock line, delivery line, condition when it is refurbished, and placement (result, sponsored or highlighted). Prices are those of private customers, in euros with VAT, and delivery is for Germany. The site shows no rating, coupon or delivery place, so these are null. A page has up to 90 results: pass page for the next ones. A page after the last result gives an empty list. For words that match nothing, Conrad can give loosely related products. Some words (a brand or a category) send the site to a category page: then the items are the products that page lists, and redirectUrl gives its link.
 
 ### How do I automatically search Conrad products on conrad.de?
 

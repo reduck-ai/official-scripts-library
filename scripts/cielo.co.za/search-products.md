@@ -4,7 +4,7 @@ Automatically search Cielo furniture products on cielo.co.za. Searches cielo.co.
 
 - Site: cielo.co.za
 - Address: `reduck/cielo.co.za/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

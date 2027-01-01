@@ -4,7 +4,7 @@ Automatically get Coolshop.dk product on coolshop.dk. Read one product of Coolsh
 
 - Site: coolshop.dk
 - Address: `reduck/coolshop.dk/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolshop.dk/get-product
 - `brand` (string | null, required)
 - `price` (number | null, required)
 - `badges` (array, required)
+- `coupon` (string | null, required): What the shopper must do to pay less than price, and what it saves. Coolshop has no discount codes and shows no coupon, so it is null.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5.
 - `videos` (array, required)
@@ -72,7 +73,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, brand, price, badges, images, rating, videos, options, reviews, currency, delivery, ships_to, condition, breadcrumb, list_price, price_text, description, price_notes, status_note, availability, review_count, store_pickup, discount_label, shipping_price, specifications, list_price_label, rating_breakdown.
+It returns id, url, name, brand, price, badges, coupon, images, rating, videos, options, reviews, currency, delivery, ships_to, condition, breadcrumb, list_price, price_text, description, price_notes, status_note, availability, review_count, store_pickup, discount_label, shipping_price, specifications, list_price_label, rating_breakdown.
 
 ### Do I need to be logged in to coolshop.dk?
 

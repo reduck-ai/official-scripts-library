@@ -4,7 +4,7 @@ Automatically search Carter-Cash products on carter-cash.com. Search Carter-Cash
 
 - Site: carter-cash.com
 - Address: `reduck/carter-cash.com/search-products`
-- Updated: 2026-12-28 (v4)
+- Updated: 2026-12-31 (v7)
 - Author: Reduck AI (reduck)
 
 ## Run it

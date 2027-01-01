@@ -4,7 +4,7 @@ Automatically search Colruyt Belgium products on colruyt.be. Search the Belgian 
 
 - Site: colruyt.be
 - Address: `reduck/colruyt.be/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

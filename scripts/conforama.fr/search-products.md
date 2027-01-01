@@ -4,7 +4,7 @@ Automatically search Conforama products on conforama.fr. Search Conforama produc
 
 - Site: conforama.fr
 - Address: `reduck/conforama.fr/search-products`
-- Updated: 2026-12-18 (v12)
+- Updated: 2026-12-28 (v15)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/conforama.fr/search-products
 - `page` (integer, optional): Result page, starting at 1. Pages after the first take a second page load.
 - `sort` (string, optional): Sort order id from the sorts of a previous search, such as P1-PRODUCTS_price_asc (or /TW-4145 when the search showed a category). Leave out for the site's relevance order.
 - `filters` (array, optional): Filter ids from the filters of a previous search for the same query, such as segmentWeb=Console%20de%20jeux (or /NW-12689-vendu-par~conforama when the search showed a category). Values of one filter are alternatives; different filters all apply.
+- `zipCode` (string, optional): A postcode of France, such as 69003. Stock and delivery are then those of the Conforama store nearest to it, the first the site's store picker lists; ships_to names that store. Leave out for the site's national answer.
 
 ## Output
 
@@ -43,7 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/conforama.fr/search-products
 
 ### What does "Search Conforama products" do?
 
-Search Conforama.fr by free-text query. Returns one page of results with the total result and page counts, has_next_page, the items (product id, name, url, price and struck-through list price in euros, eco-participation, rating, review count, image, marketplace flag, badges, main characteristics, and the pickup and delivery lines each card shows with the shipping price when the card gives a fixed one), the sort orders and the filters the site offers for this search, each with the id to pass back in sort or filters and its result count. A query that matches a category of the shop lists that category. Pass page for further pages and stop when has_next_page is false. Pass a product id or url from the items to Get Conforama product.
+Search Conforama.fr by free-text query. Returns one page of results with the total result and page counts, has_next_page, the items (product id, name, url, price and struck-through list price in euros, coupon, eco-participation, rating, review count, image, marketplace flag, badges, main characteristics, and the pickup and delivery lines each card shows with the shipping price when the card gives a fixed one), the sort orders and the filters the site offers for this search, each with the id to pass back in sort or filters and its result count. Pass zipCode, a French postcode, to read stock and delivery for the Conforama store nearest to it; ships_to names that store, and is null when none is chosen. A query that matches a category of the shop lists that category, a product number returns that one product, and a search with no match returns an empty list. Pass page for further pages and stop when has_next_page is false. Pass a product id or url from the items to Get Conforama product.
 
 ### How do I automatically search Conforama products on conforama.fr?
 
@@ -55,7 +56,7 @@ You do not need one. "Search Conforama products" drives the real conforama.fr pa
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters.
+Required: query. Optional: page, sort, filters, zipCode.
 
 ### What does it return?
 

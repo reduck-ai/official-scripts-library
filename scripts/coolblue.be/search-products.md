@@ -1,10 +1,10 @@
 # Search Coolblue Belgium products
 
-Automatically search Coolblue Belgium products on coolblue.be. Search Coolblue Belgium (coolblue.be) by free-text query, on its Dutch pages, with the site's sort orders, one page of results at a time. Returns for each product its product number, link, name, brand, price and the reference price before the reduction in euros, review score out of 10 as Coolblue gives it, review count, image, stock or delivery line, Coolblue's choice, promotion label and a sponsored flag, plus has_next_page. A search with no result returns an empty list with a count of 0.
+Automatically search Coolblue Belgium products on coolblue.be. Search Coolblue Belgium (coolblue.be) by free-text query, on its Dutch pages, with the site's sort orders, one page of results at a time. Returns for each product its product number, link, name, brand, price and the reference price before the reduction in euros, coupon, condition of a refurbished product, review score out of 10 as Coolblue gives it, review count, image, stock or delivery line, Coolblue's choice, promotion label and a sponsored flag, plus the total count and has_next_page. coupon is a saving that price does not include, such as a manufacturer's cashback or a trade-in discount; Get Coolblue Belgium product gives its conditions. A search with no result returns an empty list with a count of 0.
 
 - Site: coolblue.be
 - Address: `reduck/coolblue.be/search-products`
-- Updated: 2026-12-24 (v3)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,13 +29,13 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.be/search-products
 - `query` (string, required)
 - `currency` (string, required): EUR.
 - `has_next_page` (boolean, required)
-- `total_results` (integer | null, required): 0 for a search with no result; null otherwise when the list does not give its count.
+- `total_results` (integer | null, required): Number of products that match, as the page shows it. Null when the page shows no count.
 
 ## FAQ
 
 ### What does "Search Coolblue Belgium products" do?
 
-Search Coolblue Belgium (coolblue.be) by free-text query, on its Dutch pages, with the site's sort orders, one page of results at a time. Returns for each product its product number, link, name, brand, price and the reference price before the reduction in euros, review score out of 10 as Coolblue gives it, review count, image, stock or delivery line, Coolblue's choice, promotion label and a sponsored flag, plus has_next_page. A search with no result returns an empty list with a count of 0.
+Search Coolblue Belgium (coolblue.be) by free-text query, on its Dutch pages, with the site's sort orders, one page of results at a time. Returns for each product its product number, link, name, brand, price and the reference price before the reduction in euros, coupon, condition of a refurbished product, review score out of 10 as Coolblue gives it, review count, image, stock or delivery line, Coolblue's choice, promotion label and a sponsored flag, plus the total count and has_next_page. coupon is a saving that price does not include, such as a manufacturer's cashback or a trade-in discount; Get Coolblue Belgium product gives its conditions. A search with no result returns an empty list with a count of 0.
 
 ### How do I automatically search Coolblue Belgium products on coolblue.be?
 

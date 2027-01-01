@@ -4,7 +4,7 @@ Automatically get Colruyt Belgium product on colruyt.be. Read one product of the
 
 - Site: colruyt.be
 - Address: `reduck/colruyt.be/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/colruyt.be/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price of one price_unit when you buy a single item. Null when the store does not sell the product.
+- `coupon` (string | null, required): What to do to pay less than price, in the page's words: the quantity to buy, and for a promotion with the Xtra card its dates ("3+1 GRATIS. Geldig van 16/12/26 t.e.m. 31/12/26 met XTRA", "5,39/st vanaf 3 st"). Null when there is none.
 - `images` (array, required)
 - `rating` (number | null, required): The score of the newspaper review the site shows, out of rating_max. Null when it shows none.
 - `currency` (string | null, required)
@@ -78,7 +79,7 @@ Optional: id, url, language.
 
 ### What does it return?
 
-It returns id, url, name, size, brand, gtins, price, images, is_bio, is_new, rating, category, currency, delivery, ships_to, allergens, condition, breadcrumb, list_price, price_unit, promotions, rating_max, unit_price, description, green_score, nutri_score, promo_price, availability, is_available, press_review, review_count, quantity_price, shipping_price, unit_price_unit.
+It returns id, url, name, size, brand, gtins, price, coupon, images, is_bio, is_new, rating, category, currency, delivery, ships_to, allergens, condition, breadcrumb, list_price, price_unit, promotions, rating_max, unit_price, description, green_score, nutri_score, promo_price, availability, is_available, press_review, review_count, quantity_price, shipping_price, unit_price_unit.
 
 ### Do I need to be logged in to colruyt.be?
 

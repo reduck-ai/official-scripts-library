@@ -1,10 +1,10 @@
 # List Coop.se deals
 
-Automatically list Coop.se deals on coop.se. List the current offers of the Coop online grocery store (coop.se), from its Aktuella erbjudanden page, 48 products a page, with its brand filter. Each deal has its EAN id, name, brand, package size, URL, price in SEK, the ordinary price, the offer (its label as the card writes it, such as "2 för 59 kr", the number to buy, the price for that number, whether it is for members only, and its end date), comparative price, labels, category and picture. For a members-only offer (Medlemspris), price is the ordinary price and the offer holds the members' price. total is the number of products on offer; tabs lists the deals pages the script reads.
+Automatically list Coop.se deals on coop.se. List the current offers of the Coop online grocery store (coop.se), from its Aktuella erbjudanden page, 48 products a page, with its brand filter. Each deal has its EAN id, name, brand, package size, URL, price in SEK of one item, list price, coupon, deposit (pant), comparative price, labels, category and picture. An offer for everyone is in price, with the earlier price in list_price. An offer that asks something of the shopper is a coupon, in the page's words: buy several ("2 för 59 kr") or be a Coop member ("Medlemspris 25 kr/st"); price is then the ordinary price of one item. deal gives the parts of either offer: its label, the number to buy, the price in the label, the limit per household, whether it is for members only, and its end. total is the number of products on offer; tabs lists the deals pages the script reads.
 
 - Site: coop.se
 - Address: `reduck/coop.se/list_deals`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/coop.se/list_deals
 
 ### What does "List Coop.se deals" do?
 
-List the current offers of the Coop online grocery store (coop.se), from its Aktuella erbjudanden page, 48 products a page, with its brand filter. Each deal has its EAN id, name, brand, package size, URL, price in SEK, the ordinary price, the offer (its label as the card writes it, such as "2 för 59 kr", the number to buy, the price for that number, whether it is for members only, and its end date), comparative price, labels, category and picture. For a members-only offer (Medlemspris), price is the ordinary price and the offer holds the members' price. total is the number of products on offer; tabs lists the deals pages the script reads.
+List the current offers of the Coop online grocery store (coop.se), from its Aktuella erbjudanden page, 48 products a page, with its brand filter. Each deal has its EAN id, name, brand, package size, URL, price in SEK of one item, list price, coupon, deposit (pant), comparative price, labels, category and picture. An offer for everyone is in price, with the earlier price in list_price. An offer that asks something of the shopper is a coupon, in the page's words: buy several ("2 för 59 kr") or be a Coop member ("Medlemspris 25 kr/st"); price is then the ordinary price of one item. deal gives the parts of either offer: its label, the number to buy, the price in the label, the limit per household, whether it is for members only, and its end. total is the number of products on offer; tabs lists the deals pages the script reads.
 
 ### How do I automatically list Coop.se deals on coop.se?
 

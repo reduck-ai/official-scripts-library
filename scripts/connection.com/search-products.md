@@ -1,10 +1,10 @@
 # Search Connection.com products
 
-Automatically search Connection.com products on connection.com. Search the Connection.com shop by free-text query, 12 results a page, with the site's sort orders and the refinements its results page offers (category, manufacturer, clearance only and others). Returns each product's SKU, name, manufacturer, manufacturer part number, category, price and URL, the result count the page states, whether a next page exists, and the refinements offered for this search (pass their values back in filters). A query with no match returns an empty items list.
+Automatically search Connection.com products on connection.com. Search the Connection.com shop by free-text query, 12 results a page, with the site's sort orders and the refinements its results page offers (category, manufacturer, clearance only and others). Returns each product's name, SKU, URL, price, lease offer, picture, availability, condition (Open Box, Refurbished...), badge, manufacturer, part number, category and highlights, the result count the page states, whether a next page exists, and the refinements offered for this search (pass their values back in filters). price is null for a product sold as "Call for price". A query that is one product's item or part number returns that product alone. A query with no match returns an empty items list. A page past the last one the site gives is refused. Connection shows no ratings, coupons or delivery place.
 
 - Site: connection.com
 - Address: `reduck/connection.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,7 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/connection.com/search-products
 
 - `url` (string, required)
 - `page` (integer, required)
-- `items` (array, required)
+- `items` (array, required): The products in page order, 12 a page, with at times one more that the shop recommends (see badge). When the query is the item or part number of one product, the site opens that product, returned here alone.
 - `query` (string, required)
 - `filters` (array, required)
 - `has_next_page` (boolean, required)
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/connection.com/search-products
 
 ### What does "Search Connection.com products" do?
 
-Search the Connection.com shop by free-text query, 12 results a page, with the site's sort orders and the refinements its results page offers (category, manufacturer, clearance only and others). Returns each product's SKU, name, manufacturer, manufacturer part number, category, price and URL, the result count the page states, whether a next page exists, and the refinements offered for this search (pass their values back in filters). A query with no match returns an empty items list.
+Search the Connection.com shop by free-text query, 12 results a page, with the site's sort orders and the refinements its results page offers (category, manufacturer, clearance only and others). Returns each product's name, SKU, URL, price, lease offer, picture, availability, condition (Open Box, Refurbished...), badge, manufacturer, part number, category and highlights, the result count the page states, whether a next page exists, and the refinements offered for this search (pass their values back in filters). price is null for a product sold as "Call for price". A query that is one product's item or part number returns that product alone. A query with no match returns an empty items list. A page past the last one the site gives is refused. Connection shows no ratings, coupons or delivery place.
 
 ### How do I automatically search Connection.com products on connection.com?
 

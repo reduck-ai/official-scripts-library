@@ -1,10 +1,10 @@
 # Search Coop.se products
 
-Automatically search Coop.se products on coop.se. Search the Coop online grocery store (coop.se) by free text, 24 products a page, with its brand and label filters. Each product has its EAN id, name, brand, package size, URL, price in SEK, the ordinary price and the offer when one runs (its label as the card writes it, such as "2 för 30 kr", the number to buy, and whether it is for members only), comparative price, labels, category and picture. Prices are those of the assortment the page names in ships_to (by default home delivery in Stockholm). total is the number of matches; an empty list means Coop found nothing. Coop shows no rating and no delivery line on its cards: those fields are null.
+Automatically search Coop.se products on coop.se. Search the Coop online grocery store (coop.se) by free text, 24 products a page, with its brand and label filters. Each product has its EAN id, name, brand, package size, URL, price in SEK of one item, list price, coupon, deposit (pant), comparative price, labels, category and picture. An offer that asks something of the shopper is a coupon, in the page's words: buy several ("2 för 35 kr") or be a Coop member ("Medlemspris 25 kr/st"); price is then the ordinary price of one item. An offer for everyone is in price, with the earlier price in list_price. deal gives the parts of either offer: its label, the number to buy, the limit per household and its end. Prices are those of the assortment for ships_to: home delivery in Stockholm by default, or a Swedish postcode, which also gives the next delivery time. total is the number of matches; an empty list means Coop found nothing. Coop shows no rating on its cards: those fields are null.
 
 - Site: coop.se
 - Address: `reduck/coop.se/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/coop.se/search-products
 
 ### What does "Search Coop.se products" do?
 
-Search the Coop online grocery store (coop.se) by free text, 24 products a page, with its brand and label filters. Each product has its EAN id, name, brand, package size, URL, price in SEK, the ordinary price and the offer when one runs (its label as the card writes it, such as "2 för 30 kr", the number to buy, and whether it is for members only), comparative price, labels, category and picture. Prices are those of the assortment the page names in ships_to (by default home delivery in Stockholm). total is the number of matches; an empty list means Coop found nothing. Coop shows no rating and no delivery line on its cards: those fields are null.
+Search the Coop online grocery store (coop.se) by free text, 24 products a page, with its brand and label filters. Each product has its EAN id, name, brand, package size, URL, price in SEK of one item, list price, coupon, deposit (pant), comparative price, labels, category and picture. An offer that asks something of the shopper is a coupon, in the page's words: buy several ("2 för 35 kr") or be a Coop member ("Medlemspris 25 kr/st"); price is then the ordinary price of one item. An offer for everyone is in price, with the earlier price in list_price. deal gives the parts of either offer: its label, the number to buy, the limit per household and its end. Prices are those of the assortment for ships_to: home delivery in Stockholm by default, or a Swedish postcode, which also gives the next delivery time. total is the number of matches; an empty list means Coop found nothing. Coop shows no rating on its cards: those fields are null.
 
 ### How do I automatically search Coop.se products on coop.se?
 

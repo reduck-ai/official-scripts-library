@@ -4,7 +4,7 @@ Automatically search coop.ch products on coop.ch. Search the online supermarket 
 
 - Site: coop.ch
 - Address: `reduck/coop.ch/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,6 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/coop.ch/search-products
 - `has_next_page` (boolean, required)
 - `total_results` (integer | null, required)
 - `title` (string | null, optional)
+- `range_promotions` (array, optional): Promotions on a whole range that the page shows among its products, for example 20% ab 2 on all the rice of a brand. Each counts in total_results.
 
 ## FAQ
 
@@ -56,7 +57,7 @@ Required: query. Optional: page, sort, filters, language, page_size.
 
 ### What does it return?
 
-It returns url, page, items, query, title, filters, currency, has_next_page, total_results.
+It returns url, page, items, query, title, filters, currency, has_next_page, total_results, range_promotions.
 
 ### Do I need to be logged in to coop.ch?
 

@@ -4,7 +4,7 @@ Automatically search Huawei Mexico products on consumer.huawei.com. Searches the
 
 - Site: consumer.huawei.com
 - Address: `reduck/consumer.huawei.com/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

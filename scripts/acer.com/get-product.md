@@ -1,10 +1,10 @@
 # Get Acer US store product
 
-Automatically get Acer US store product on acer.com. Read one product of the Acer US store (store.acer.com/en-us) from its URL or its part number (sku), as the store's search shows it: product id, part number, title, URL, image, price and regular price with the text the store shows, discount label and stock status. A part number or URL the store does not find is refused. Specifications, gallery and reviews are not returned.
+Automatically get Acer US store product on acer.com. Read one product of the Acer US store (store.acer.com/en-us) from its URL or its part number (sku), as the store's search shows it: product id, part number, name, URL, pictures, price and regular price with the text the store shows, discount label, badge, stock, average rating and review count, main specifications, description, the offers shown with it (a saving on accessories bought together), and the shipping line that a few products have. The store shows no coupon or condition: these are null. A part number or URL the store does not find is refused. The full specification table is not returned; the reviews are in get-product-reviews.
 
 - Site: acer.com
 - Address: `reduck/acer.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-31 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,22 +24,33 @@ npx @reduck-ai/cli@latest run --script reduck/acer.com/get-product
 
 - `url` (string, required)
 - `sku` (string | null, optional)
+- `name` (string | null, optional)
+- `badge` (string | null, optional)
 - `price` (number | null, optional)
-- `title` (string | null, optional)
+- `specs` (array, optional)
+- `coupon` (string | null, optional): The store shows no coupon on its products: null.
+- `images` (array, optional)
+- `rating` (number | null, optional): Null when no one rated it, or when the stars did not load.
 - `currency` (string | null, optional)
-- `image_url` (string | null, optional)
+- `delivery` (string | null, optional): The shipping line that some products show. Null for most.
+- `ships_to` (string | null, optional): The store names no delivery place: null.
+- `condition` (string | null, optional): The store shows none: null.
 - `list_price` (number | null, optional)
 - `price_text` (string | null, optional)
 - `product_id` (string | null, optional)
+- `description` (string | null, optional)
+- `offers_text` (array, optional): In the store's words, for example a saving on accessories bought with it.
 - `availability` (string | null, optional)
+- `review_count` (integer | null, optional)
 - `discount_label` (string | null, optional)
+- `shipping_price` (number | null, optional): 0 when the store says that shipping is free. Null for most products: the store gives no shipping price before the cart.
 - `list_price_text` (string | null, optional)
 
 ## FAQ
 
 ### What does "Get Acer US store product" do?
 
-Read one product of the Acer US store (store.acer.com/en-us) from its URL or its part number (sku), as the store's search shows it: product id, part number, title, URL, image, price and regular price with the text the store shows, discount label and stock status. A part number or URL the store does not find is refused. Specifications, gallery and reviews are not returned.
+Read one product of the Acer US store (store.acer.com/en-us) from its URL or its part number (sku), as the store's search shows it: product id, part number, name, URL, pictures, price and regular price with the text the store shows, discount label, badge, stock, average rating and review count, main specifications, description, the offers shown with it (a saving on accessories bought together), and the shipping line that a few products have. The store shows no coupon or condition: these are null. A part number or URL the store does not find is refused. The full specification table is not returned; the reviews are in get-product-reviews.
 
 ### How do I automatically get Acer US store product on acer.com?
 
@@ -55,7 +66,7 @@ Optional: sku, url.
 
 ### What does it return?
 
-It returns sku, url, price, title, currency, image_url, list_price, price_text, product_id, availability, discount_label, list_price_text.
+It returns sku, url, name, badge, price, specs, coupon, images, rating, currency, delivery, ships_to, condition, list_price, price_text, product_id, description, offers_text, availability, review_count, discount_label, shipping_price, list_price_text.
 
 ### Do I need to be logged in to acer.com?
 

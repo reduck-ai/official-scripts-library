@@ -1,10 +1,10 @@
 # Search Cold Storage products
 
-Automatically search Cold Storage products on coldstorage.com.sg. Searches the products of Cold Storage Singapore (coldstorage.com.sg), 30 at a time, with the sort of the site (default, brand, price) and its brand, country of origin and category filters. Each product has its slug, link, name, price in Singapore dollars and the price before the discount when the card shows one, the promotion label as the card writes it (for example "16% OFF" or "BUY 2 @ $4.95"), all its labels, whether it is in stock and its picture. Also returns the number of products found and the values of each filter for this query: pass them back as brands, countries or categories. Pass next_cursor back as cursor, with the same query, sort and filters, for the next 30; it is null at the end of the list. A search that finds nothing returns an empty list. The price range slider of the site is not supported.
+Automatically search Cold Storage products on coldstorage.com.sg. Searches the products of Cold Storage Singapore (coldstorage.com.sg), 30 at a time, with the sort of the site (default, brand, price; the site lists sold-out products last in each) and its brand, country of origin and category filters. Each product has its slug, link, name, price of one item in Singapore dollars, the price before the discount when the card shows one, the multi-buy offer in coupon (for example "Any 2 @ $5.00"), all its labels, whether it is in stock, its availability ("Sold Out", else the delivery line of the page), the delivery line of the site and its picture. The site shows no rating, review, condition, delivery price or delivery place: these fields are null. Also returns the number of products found and the values of each filter for this query: pass them back as brands, countries or categories. Pass next_cursor back as cursor, with the same query, sort and filters, for the next 30; it is null at the end of the list. A search or a set of filters that finds nothing returns an empty list. The price range slider of the site is not supported.
 
 - Site: coldstorage.com.sg
 - Address: `reduck/coldstorage.com.sg/search-products`
-- Updated: 2026-12-10 (v2)
+- Updated: 2026-12-30 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,13 +32,13 @@ npx @reduck-ai/cli@latest run --script reduck/coldstorage.com.sg/search-products
 - `query` (string, required)
 - `filters` (object, required): The values the filter panel offers for this query.
 - `next_cursor` (integer | null, required): Pass it as cursor for the next 30 products. Null at the end of the list.
-- `total` (integer | null, optional): The number of products the search page says it found, with the filters.
+- `total` (integer | null, optional): The number of products the site says it found, with the filters.
 
 ## FAQ
 
 ### What does "Search Cold Storage products" do?
 
-Searches the products of Cold Storage Singapore (coldstorage.com.sg), 30 at a time, with the sort of the site (default, brand, price) and its brand, country of origin and category filters. Each product has its slug, link, name, price in Singapore dollars and the price before the discount when the card shows one, the promotion label as the card writes it (for example "16% OFF" or "BUY 2 @ $4.95"), all its labels, whether it is in stock and its picture. Also returns the number of products found and the values of each filter for this query: pass them back as brands, countries or categories. Pass next_cursor back as cursor, with the same query, sort and filters, for the next 30; it is null at the end of the list. A search that finds nothing returns an empty list. The price range slider of the site is not supported.
+Searches the products of Cold Storage Singapore (coldstorage.com.sg), 30 at a time, with the sort of the site (default, brand, price; the site lists sold-out products last in each) and its brand, country of origin and category filters. Each product has its slug, link, name, price of one item in Singapore dollars, the price before the discount when the card shows one, the multi-buy offer in coupon (for example "Any 2 @ $5.00"), all its labels, whether it is in stock, its availability ("Sold Out", else the delivery line of the page), the delivery line of the site and its picture. The site shows no rating, review, condition, delivery price or delivery place: these fields are null. Also returns the number of products found and the values of each filter for this query: pass them back as brands, countries or categories. Pass next_cursor back as cursor, with the same query, sort and filters, for the next 30; it is null at the end of the list. A search or a set of filters that finds nothing returns an empty list. The price range slider of the site is not supported.
 
 ### How do I automatically search Cold Storage products on coldstorage.com.sg?
 

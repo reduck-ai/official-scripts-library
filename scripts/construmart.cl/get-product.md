@@ -1,10 +1,10 @@
 # Get Construmart product
 
-Automatically get Construmart product on construmart.cl. Fetch one product of construmart.cl (Chile, building materials and tools) by its link or its SKU: name, brand, price, price before a discount, price per m² for floors, price per unit of measure, volume price, pictures, stock line, stock for delivery and for pickup, summary, description and technical sheet. Prices and stock depend on the Construmart shop: store picks one (LA FLORIDA, in Santiago, by default), and ships_to names it. Prices are in Chilean pesos; a product out of stock shows no price. Construmart shows no ratings, reviews or delivery price. A link or a SKU with no product fails with an error that says so.
+Automatically get Construmart product on construmart.cl. Fetch one product of construmart.cl (Chile, building materials and tools) by its link or its SKU: name, brand, price, price before a discount, coupon (a lower price per unit from a quantity), price per m² for floors, price per unit of measure, volume price, pictures, stock line, stock for delivery and for pickup, summary, description and technical sheet. Prices and stock depend on the Construmart shop: store picks one (LA FLORIDA, in Santiago, by default), and ships_to names it. Prices are in Chilean pesos; a product out of stock shows no price. Construmart shows no ratings, reviews or delivery price. A link or a SKU with no product fails with an error that says so.
 
 - Site: construmart.cl
 - Address: `reduck/construmart.cl/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/construmart.cl/get-product
 - `brand` (string | null, required)
 - `price` (number | null, required): The price to pay for one unit (one box, for a floor sold by m²), in the shop. Null when the page shows none, as for a product out of stock.
 - `store` (string, required)
+- `coupon` (string | null, required): What to do to pay less than price, in the page's words: a lower price per unit from a quantity (PRECIO POR VOLUMEN -3% DESDE 15 UNIDADES $5.519 c/u). price never includes it. Null when the page shows none.
 - `images` (array, required): Pictures of the product, main one first.
 - `rating` (number | null, required): Null: Construmart shows no rating.
 - `summary` (string | null, required)
@@ -55,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/construmart.cl/get-product
 
 ### What does "Get Construmart product" do?
 
-Fetch one product of construmart.cl (Chile, building materials and tools) by its link or its SKU: name, brand, price, price before a discount, price per m² for floors, price per unit of measure, volume price, pictures, stock line, stock for delivery and for pickup, summary, description and technical sheet. Prices and stock depend on the Construmart shop: store picks one (LA FLORIDA, in Santiago, by default), and ships_to names it. Prices are in Chilean pesos; a product out of stock shows no price. Construmart shows no ratings, reviews or delivery price. A link or a SKU with no product fails with an error that says so.
+Fetch one product of construmart.cl (Chile, building materials and tools) by its link or its SKU: name, brand, price, price before a discount, coupon (a lower price per unit from a quantity), price per m² for floors, price per unit of measure, volume price, pictures, stock line, stock for delivery and for pickup, summary, description and technical sheet. Prices and stock depend on the Construmart shop: store picks one (LA FLORIDA, in Santiago, by default), and ships_to names it. Prices are in Chilean pesos; a product out of stock shows no price. Construmart shows no ratings, reviews or delivery price. A link or a SKU with no product fails with an error that says so.
 
 ### How do I automatically get Construmart product on construmart.cl?
 
@@ -71,7 +72,7 @@ Optional: sku, url, store.
 
 ### What does it return?
 
-It returns sku, url, name, brand, price, store, images, rating, summary, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, unit_price, description, availability, badge_images, price_per_m2, review_count, volume_price, stock_details, discount_label, shipping_price, list_price_per_m2.
+It returns sku, url, name, brand, price, store, coupon, images, rating, summary, currency, delivery, ships_to, condition, attributes, breadcrumb, list_price, unit_price, description, availability, badge_images, price_per_m2, review_count, volume_price, stock_details, discount_label, shipping_price, list_price_per_m2.
 
 ### Do I need to be logged in to construmart.cl?
 

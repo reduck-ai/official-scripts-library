@@ -1,10 +1,10 @@
 # Get Converse product
 
-Automatically get Converse product on converse.com. Get one product of the US store of Converse (converse.com), from its link or its style number: name, price in US dollars and price before a discount, promotion line, pictures, rating and review count, colors with a link to each, widths, sizes in stock, fit advice, description, features, badges and the reviews shown on its page. availability is the store's stock line, which it shows only when the color is sold out ("The product is sold out."); otherwise it is null and sizes lists the sizes in stock. The store shows no delivery line or delivery price with a product; announcements gives the lines of its top banner, such as "Free Shipping For Members". A product the store no longer sells is refused.
+Automatically get Converse product on converse.com. Get one product of the US store of Converse (converse.com), from its link or its style number: name, price in US dollars and price before a discount, promotion line, coupon (what the shopper must do to pay less, such as the sign-up offer), pictures, rating and review count, colors with a link to each, widths, sizes in stock and sizes sold out, fit advice, description, features, badges and the reviews shown on its page. availability is the store's stock line, which it shows only when the color is sold out ("The product is sold out."); otherwise it is null and sizes lists the sizes in stock. The store shows no delivery line or delivery price with a product; announcements gives the lines of its top banner, such as "Free Shipping For Members". A product the store no longer sells is refused.
 
 - Site: converse.com
 - Address: `reduck/converse.com/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/converse.com/get-product
 - `sizes` (array, optional)
 - `badges` (array, optional)
 - `colors` (array, optional)
+- `coupon` (string | null, optional): What the shopper must do to pay less than price (sign up, type a code) and what it saves, in the page's words, with its condition, for example "Get 15% off your next purchase … when you sign up to get notified. Exclusions apply." price never includes it. Null when the page shows none: a discount already in price is in promo.
 - `widths` (array, optional)
 - `reviews` (array, optional): The reviews the product page shows.
 - `features` (array, optional)
@@ -52,6 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/converse.com/get-product
 - `description` (string | null, optional)
 - `style_number` (string | null, optional): The SKU line of the page.
 - `announcements` (array, optional): The lines of the store's top banner.
+- `sizes_sold_out` (array, optional)
 - `description_title` (string | null, optional)
 - `short_description` (string | null, optional)
 
@@ -59,7 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/converse.com/get-product
 
 ### What does "Get Converse product" do?
 
-Get one product of the US store of Converse (converse.com), from its link or its style number: name, price in US dollars and price before a discount, promotion line, pictures, rating and review count, colors with a link to each, widths, sizes in stock, fit advice, description, features, badges and the reviews shown on its page. availability is the store's stock line, which it shows only when the color is sold out ("The product is sold out."); otherwise it is null and sizes lists the sizes in stock. The store shows no delivery line or delivery price with a product; announcements gives the lines of its top banner, such as "Free Shipping For Members". A product the store no longer sells is refused.
+Get one product of the US store of Converse (converse.com), from its link or its style number: name, price in US dollars and price before a discount, promotion line, coupon (what the shopper must do to pay less, such as the sign-up offer), pictures, rating and review count, colors with a link to each, widths, sizes in stock and sizes sold out, fit advice, description, features, badges and the reviews shown on its page. availability is the store's stock line, which it shows only when the color is sold out ("The product is sold out."); otherwise it is null and sizes lists the sizes in stock. The store shows no delivery line or delivery price with a product; announcements gives the lines of its top banner, such as "Free Shipping For Members". A product the store no longer sells is refused.
 
 ### How do I automatically get Converse product on converse.com?
 
@@ -75,7 +77,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, url, name, color, price, promo, sizes, badges, colors, images, rating, widths, reviews, currency, delivery, features, fit_note, ships_to, subtitle, condition, price_max, breadcrumb, highlights, list_price, price_text, description, availability, review_count, style_number, announcements, shipping_price, description_title, short_description.
+It returns id, url, name, color, price, promo, sizes, badges, colors, coupon, images, rating, widths, reviews, currency, delivery, features, fit_note, ships_to, subtitle, condition, price_max, breadcrumb, highlights, list_price, price_text, description, availability, review_count, style_number, announcements, shipping_price, sizes_sold_out, description_title, short_description.
 
 ### Do I need to be logged in to converse.com?
 

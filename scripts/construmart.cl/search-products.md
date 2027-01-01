@@ -1,10 +1,10 @@
 # Search Construmart products
 
-Automatically search Construmart products on construmart.cl. Search construmart.cl (Chile, building materials and tools) by free text or SKU. Returns one page of up to 20 products with SKU, name, link, brand, price, price before a discount, price per m² for floors, pictures and stock line, with the total and whether there is a next page. Prices and stock depend on the Construmart shop: store picks one (LA FLORIDA, in Santiago, by default), and ships_to names it. Optional: sort, price range, and the site's own filters, which include_filters lists. For some searches the site opens a category or a product instead of results: opened says which, and items holds what that page sells. A product out of stock shows no price. Prices are in Chilean pesos. No match returns an empty list.
+Automatically search Construmart products on construmart.cl. Search construmart.cl (Chile, building materials and tools) by free text or SKU. Returns one page of up to 20 products with SKU, name, link, brand, price, price before a discount, coupon (a lower price per unit from a quantity), price per m² for floors, pictures and stock line, with the total and whether there is a next page. Prices and stock depend on the Construmart shop: store picks one (LA FLORIDA, in Santiago, by default), and ships_to names it. Optional: sort, price range, and the site's own filters, which include_filters lists. For some searches the site opens a category or a product instead of results: opened says which, and items holds what that page sells. A product out of stock shows no price. Prices are in Chilean pesos. No match returns an empty list.
 
 - Site: construmart.cl
 - Address: `reduck/construmart.cl/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -46,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/construmart.cl/search-products
 
 ### What does "Search Construmart products" do?
 
-Search construmart.cl (Chile, building materials and tools) by free text or SKU. Returns one page of up to 20 products with SKU, name, link, brand, price, price before a discount, price per m² for floors, pictures and stock line, with the total and whether there is a next page. Prices and stock depend on the Construmart shop: store picks one (LA FLORIDA, in Santiago, by default), and ships_to names it. Optional: sort, price range, and the site's own filters, which include_filters lists. For some searches the site opens a category or a product instead of results: opened says which, and items holds what that page sells. A product out of stock shows no price. Prices are in Chilean pesos. No match returns an empty list.
+Search construmart.cl (Chile, building materials and tools) by free text or SKU. Returns one page of up to 20 products with SKU, name, link, brand, price, price before a discount, coupon (a lower price per unit from a quantity), price per m² for floors, pictures and stock line, with the total and whether there is a next page. Prices and stock depend on the Construmart shop: store picks one (LA FLORIDA, in Santiago, by default), and ships_to names it. Optional: sort, price range, and the site's own filters, which include_filters lists. For some searches the site opens a category or a product instead of results: opened says which, and items holds what that page sells. A product out of stock shows no price. Prices are in Chilean pesos. No match returns an empty list.
 
 ### How do I automatically search Construmart products on construmart.cl?
 

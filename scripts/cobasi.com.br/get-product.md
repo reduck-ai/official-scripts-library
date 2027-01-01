@@ -4,7 +4,7 @@ Automatically get Cobasi product on cobasi.com.br. Get one product of Cobasi (co
 
 - Site: cobasi.com.br
 - Address: `reduck/cobasi.com.br/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,6 +28,7 @@ npx @reduck-ai/cli@latest run --script reduck/cobasi.com.br/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price without a subscription. Null when the size is out of stock.
+- `coupon` (string | null, required): What the shopper does to pay less than price, in the page's words: the price with Compra Programada, Cobasi's repeat orders, and its discount, for example "Programe e economize - Facilite sua rotina com a Compra Programada: R$ 143,99 -10%". Null when the page offers none.
 - `images` (array, required)
 - `rating` (number | null, required): Null when no one rated it.
 - `currency` (string | null, required)
@@ -75,7 +76,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, sku, url, name, brand, price, badges, images, rating, seller, barcode, currency, delivery, in_stock, ships_to, condition, breadcrumb, highlights, list_price, variations, description, availability, installments, review_count, pickup_stores, discount_label, price_per_unit, shipping_price, specifications, delivery_options, subscriber_price.
+It returns id, sku, url, name, brand, price, badges, coupon, images, rating, seller, barcode, currency, delivery, in_stock, ships_to, condition, breadcrumb, highlights, list_price, variations, description, availability, installments, review_count, pickup_stores, discount_label, price_per_unit, shipping_price, specifications, delivery_options, subscriber_price.
 
 ### Do I need to be logged in to cobasi.com.br?
 

@@ -1,10 +1,10 @@
 # Search Consumer Cellular products
 
-Automatically search Consumer Cellular products on consumercellular.com. Search the phones and devices Consumer Cellular (consumercellular.com) sells, with the filters of its device listing (brand, device type, screen size, 5G, eSIM, on sale) and its sort (price high to low, price low to high, A-Z), up to a limit. Each item has its name, brand, category, product id, URL, image, price and regular price (as written and in USD), monthly payment option, colours, sizes and rating. The filter slugs the shop offers come back in available_filters. The shop keeps its Bring Your Own Device offer (product sim, $0) first in every sort when no filter removes it. The listing has no text query: the site's search box searches the whole site (help pages, plans), not its products. An empty items list means no device matches the filters.
+Automatically search Consumer Cellular products on consumercellular.com. Search the phones and devices Consumer Cellular (consumercellular.com) sells, with the filters of its device listing (brand, device type, screen size, 5G, eSIM, on sale) and its sort (price high to low, price low to high, A-Z), up to a limit. Each item is read as its tile shows it: name, brand, category, product id, URL, picture, price and struck-through regular price, monthly payment, the monthly service plan a watch or an alert device needs on top, stock flag (OUT OF STOCK, BACKORDER) and free shipping line. The filter slugs the shop offers come back in available_filters. The listing shows no rating, condition or delivery place, so these are null; get-product gives the condition. The shop keeps its Bring Your Own Device offer (product sim, no price) first in every sort when no filter removes it. The listing has no text query: the site's search box searches the whole site (help pages, devices no longer sold), not its products. An empty items list means no device matches the filters.
 
 - Site: consumercellular.com
 - Address: `reduck/consumercellular.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-31 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,7 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/consumercellular.com/search-produc
 
 - `url` (string, required)
 - `sort` (string, required)
-- `items` (array, required): The devices in the listing's order.
+- `items` (array, required): The devices in the listing's order. Empty when the shop says no device matches the filters.
 - `total` (integer, required): How many devices the listing shows for these filters.
 - `filters` (array, required)
 - `complete` (boolean, required): False when limit cut the list.
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/consumercellular.com/search-produc
 
 ### What does "Search Consumer Cellular products" do?
 
-Search the phones and devices Consumer Cellular (consumercellular.com) sells, with the filters of its device listing (brand, device type, screen size, 5G, eSIM, on sale) and its sort (price high to low, price low to high, A-Z), up to a limit. Each item has its name, brand, category, product id, URL, image, price and regular price (as written and in USD), monthly payment option, colours, sizes and rating. The filter slugs the shop offers come back in available_filters. The shop keeps its Bring Your Own Device offer (product sim, $0) first in every sort when no filter removes it. The listing has no text query: the site's search box searches the whole site (help pages, plans), not its products. An empty items list means no device matches the filters.
+Search the phones and devices Consumer Cellular (consumercellular.com) sells, with the filters of its device listing (brand, device type, screen size, 5G, eSIM, on sale) and its sort (price high to low, price low to high, A-Z), up to a limit. Each item is read as its tile shows it: name, brand, category, product id, URL, picture, price and struck-through regular price, monthly payment, the monthly service plan a watch or an alert device needs on top, stock flag (OUT OF STOCK, BACKORDER) and free shipping line. The filter slugs the shop offers come back in available_filters. The listing shows no rating, condition or delivery place, so these are null; get-product gives the condition. The shop keeps its Bring Your Own Device offer (product sim, no price) first in every sort when no filter removes it. The listing has no text query: the site's search box searches the whole site (help pages, devices no longer sold), not its products. An empty items list means no device matches the filters.
 
 ### How do I automatically search Consumer Cellular products on consumercellular.com?
 

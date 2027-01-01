@@ -4,7 +4,7 @@ Automatically get Huawei Mexico product on consumer.huawei.com. Reads one produc
 
 - Site: consumer.huawei.com
 - Address: `reduck/consumer.huawei.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,10 +24,12 @@ npx @reduck-ai/cli@latest run --script reduck/consumer.huawei.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): Every line of the product's promotions panel (coupons, financing, gifts), as the page writes it without its links, joined by '; '. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required)
+- `ships_to` (string | null, required): Null: the page names no delivery place; its delivery promise is one for all of Mexico.
 - `condition` (string | null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
@@ -41,6 +43,7 @@ npx @reduck-ai/cli@latest run --script reduck/consumer.huawei.com/get-product
 - `list_price` (number | null, optional)
 - `price_text` (string | null, optional)
 - `product_id` (string | null, optional)
+- `promotions` (array, optional): The lines of the product's promotions panel, one per entry.
 - `list_price_text` (string | null, optional)
 
 ## FAQ
@@ -63,7 +66,7 @@ Required: url.
 
 ### What does it return?
 
-It returns sku, url, name, badge, price, images, rating, saving, options, reviews, currency, delivery, subtitle, condition, list_price, price_text, product_id, availability, review_count, shipping_price, list_price_text.
+It returns sku, url, name, badge, price, coupon, images, rating, saving, options, reviews, currency, delivery, ships_to, subtitle, condition, list_price, price_text, product_id, promotions, availability, review_count, shipping_price, list_price_text.
 
 ### Do I need to be logged in to consumer.huawei.com?
 

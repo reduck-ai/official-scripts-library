@@ -1,10 +1,10 @@
 # Get a Conad product
 
-Automatically get a Conad product on conad.it. Read one product of Conad's online shop (spesaonline.conad.it) from its URL or its id: name, brand, price, price before a discount, price with a Conad card, price per unit, quantity, pictures, offer dates, badges, category path, EAN, and the sections of its page (description, ingredients, nutrition, producer, storage). Prices, offers and stock depend on the store: zipCode chooses the pickup store nearest to an Italian postcode (20121 Milano by default), and ships_to names it. availability is the stock line when the page shows one, for example when the store does not sell the product (price is then null), else the store's first pickup time. Conad shows no ratings and no delivery price on its products, so these fields are null.
+Automatically get a Conad product on conad.it. Read one product of Conad's online shop (spesaonline.conad.it) from its URL or its id: name, brand, price, price before a discount, coupon (the lower price for holders of a Conad card), price per unit, quantity, pictures, offer dates, badges, category path, EAN, and the sections of its page (description, ingredients, nutrition, producer, storage). Prices, offers and stock depend on the store: zipCode chooses the pickup store nearest to an Italian postcode (20121 Milano by default), and ships_to names it. availability is the stock line when the page shows one, for example when the store does not sell the product (price is then null), else the store's first pickup time. Conad shows no ratings and no delivery price on its products, so these fields are null.
 
 - Site: conad.it
 - Address: `reduck/conad.it/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -29,7 +29,8 @@ npx @reduck-ai/cli@latest run --script reduck/conad.it/get-product
 - `name` (string, required)
 - `brand` (string | null, required)
 - `price` (number | null, required): The price to pay without a Conad card, in the chosen store. Null when the store does not sell the product.
-- `badges` (array, required)
+- `badges` (array, required): The labels of the product, the extra points for holders of a Conad card included.
+- `coupon` (string | null, required): The offer that lowers the price for holders of a Conad card: the shop's title of these offers, then the struck-through price and the price with the card, for example "Offerte con Carte Conad: 4,48€ 3,98€". Null when there is none.
 - `images` (array, required)
 - `rating` (number | null, required): Null: the shop shows no ratings.
 - `currency` (string | null, required)
@@ -54,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/conad.it/get-product
 
 ### What does "Get a Conad product" do?
 
-Read one product of Conad's online shop (spesaonline.conad.it) from its URL or its id: name, brand, price, price before a discount, price with a Conad card, price per unit, quantity, pictures, offer dates, badges, category path, EAN, and the sections of its page (description, ingredients, nutrition, producer, storage). Prices, offers and stock depend on the store: zipCode chooses the pickup store nearest to an Italian postcode (20121 Milano by default), and ships_to names it. availability is the stock line when the page shows one, for example when the store does not sell the product (price is then null), else the store's first pickup time. Conad shows no ratings and no delivery price on its products, so these fields are null.
+Read one product of Conad's online shop (spesaonline.conad.it) from its URL or its id: name, brand, price, price before a discount, coupon (the lower price for holders of a Conad card), price per unit, quantity, pictures, offer dates, badges, category path, EAN, and the sections of its page (description, ingredients, nutrition, producer, storage). Prices, offers and stock depend on the store: zipCode chooses the pickup store nearest to an Italian postcode (20121 Milano by default), and ships_to names it. availability is the stock line when the page shows one, for example when the store does not sell the product (price is then null), else the store's first pickup time. Conad shows no ratings and no delivery price on its products, so these fields are null.
 
 ### How do I automatically get a Conad product on conad.it?
 
@@ -70,7 +71,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, badges, images, rating, currency, delivery, quantity, sections, ships_to, condition, breadcrumb, card_price, list_price, price_note, unit_price, offer_dates, availability, review_count, discount_label, shipping_price, card_list_price.
+It returns id, ean, url, name, brand, price, badges, coupon, images, rating, currency, delivery, quantity, sections, ships_to, condition, breadcrumb, card_price, list_price, price_note, unit_price, offer_dates, availability, review_count, discount_label, shipping_price, card_list_price.
 
 ### Do I need to be logged in to conad.it?
 

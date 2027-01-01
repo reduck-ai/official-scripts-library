@@ -1,10 +1,10 @@
 # Get Coolblue Belgium product
 
-Automatically get Coolblue Belgium product on coolblue.be. Get one product of Coolblue Belgium (coolblue.be) by its product number or product link, in Dutch, French or English. Returns the name, brand, product type, price and the reference price before the reduction in euros, stock text, delivery line and delivery cost, the images, the review score out of 10 as Coolblue gives it, the review count and the count for each number of stars, the description, pros and cons, highlights, the specifications in their groups, the category path, the price of the second-chance offer and Coolblue's choice. Delivery is one promise for all of Belgium. An unknown product number fails with an error that says so.
+Automatically get Coolblue Belgium product on coolblue.be. Get one product of Coolblue Belgium (coolblue.be) by its product number or product link, in Dutch, French or English. Returns the name, brand, product type, price and the reference price before the reduction in euros, coupon, promotion label, condition of a refurbished product, stock text, delivery line and delivery cost, the images, the review score out of 10 as Coolblue gives it, the review count and the count for each number of stars, the description, pros and cons, highlights, the specifications in their groups, the category path, the price of the second-chance offer and Coolblue's choice. coupon is a saving that price does not include, such as a manufacturer's cashback or a trade-in discount, with its conditions. Delivery is one promise for all of Belgium. An unknown product number fails with an error that says so.
 
 - Site: coolblue.be
 - Address: `reduck/coolblue.be/get-product`
-- Updated: 2026-12-24 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,13 +24,14 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.be/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required): Price in euros, VAT included.
+- `price` (number | null, required): Price in euros, VAT included, without the coupon.
+- `coupon` (string | null, required): What the shopper must do to pay less than price and what it saves, in the page's words and language, with its condition: a manufacturer's cashback to claim after the purchase or a discount for trading in an old device, for example € 50,- cashback, then its explanation. With several, all of them. price never includes it. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average review score out of rating_max (10), null when nobody rated it.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery line under the order button, null when the product cannot be ordered.
 - `ships_to` (string | null, required): The place the page names for its delivery line. Null: Coolblue's product page names none, its delivery is one promise for Belgium.
-- `condition` (string | null, required): Null: Coolblue shows no condition for its new offer; the second-chance offer is second_chance_price.
+- `condition` (string | null, required): The condition the title shows for the offer of price, with its grade in the page's language when it has one, for example Refurbished (Zo goed als nieuw). Null when the page shows none, as for a new product. The second-chance offer is second_chance_price.
 - `product_id` (string, required): Coolblue product number.
 - `availability` (string | null, required): The stock text beside the price, in the page's language, for example Morgen geleverd or Tijdelijk uitverkocht.
 - `review_count` (integer | null, required)
@@ -43,6 +44,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.be/get-product
 - `list_price` (number | null, optional): The reference price in euros shown struck through beside the price, null when none is shown.
 - `rating_max` (integer, optional)
 - `description` (string | null, optional)
+- `promo_label` (string | null, optional): The promotion label on the page, in its language, for example a cashback, a warranty, a gift or a bundle reduction already in the price. Null when the page shows none.
 - `product_type` (string | null, optional)
 - `specifications` (array, optional)
 - `list_price_type` (string | null, optional)
@@ -56,7 +58,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.be/get-product
 
 ### What does "Get Coolblue Belgium product" do?
 
-Get one product of Coolblue Belgium (coolblue.be) by its product number or product link, in Dutch, French or English. Returns the name, brand, product type, price and the reference price before the reduction in euros, stock text, delivery line and delivery cost, the images, the review score out of 10 as Coolblue gives it, the review count and the count for each number of stars, the description, pros and cons, highlights, the specifications in their groups, the category path, the price of the second-chance offer and Coolblue's choice. Delivery is one promise for all of Belgium. An unknown product number fails with an error that says so.
+Get one product of Coolblue Belgium (coolblue.be) by its product number or product link, in Dutch, French or English. Returns the name, brand, product type, price and the reference price before the reduction in euros, coupon, promotion label, condition of a refurbished product, stock text, delivery line and delivery cost, the images, the review score out of 10 as Coolblue gives it, the review count and the count for each number of stars, the description, pros and cons, highlights, the specifications in their groups, the category path, the price of the second-chance offer and Coolblue's choice. coupon is a saving that price does not include, such as a manufacturer's cashback or a trade-in discount, with its conditions. Delivery is one promise for all of Belgium. An unknown product number fails with an error that says so.
 
 ### How do I automatically get Coolblue Belgium product on coolblue.be?
 
@@ -72,7 +74,7 @@ Required: product. Optional: language.
 
 ### What does it return?
 
-It returns url, cons, name, pros, brand, price, images, rating, currency, delivery, ships_to, condition, categories, highlights, list_price, product_id, rating_max, description, availability, product_type, review_count, shipping_price, specifications, list_price_type, coolblues_choice, pre_order_promise, availability_state, rating_distribution, second_chance_price.
+It returns url, cons, name, pros, brand, price, coupon, images, rating, currency, delivery, ships_to, condition, categories, highlights, list_price, product_id, rating_max, description, promo_label, availability, product_type, review_count, shipping_price, specifications, list_price_type, coolblues_choice, pre_order_promise, availability_state, rating_distribution, second_chance_price.
 
 ### Do I need to be logged in to coolblue.be?
 

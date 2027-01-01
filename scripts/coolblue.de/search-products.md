@@ -4,7 +4,7 @@ Automatically search Coolblue Germany products on coolblue.de. Search Coolblue G
 
 - Site: coolblue.de
 - Address: `reduck/coolblue.de/search-products`
-- Updated: 2026-12-25 (v8)
+- Updated: 2026-12-28 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -31,7 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/coolblue.de/search-products
 
 ## Output
 
-- `url` (string, required): The page that gave the results.
+- `url` (string, required)
 - `page` (integer, required)
 - `items` (array, required)
 - `query` (string, required)

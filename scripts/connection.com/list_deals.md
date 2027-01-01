@@ -1,10 +1,10 @@
 # List Connection.com deals
 
-Automatically list Connection.com deals on connection.com. List the reduced products on a Connection.com deals page: each product's title, URL, SKU, image, current price and struck-through price before the discount. Without tab it reads the first place of the shop's Deals menu (the Clearance Center); tabs lists every place of the Deals menu (Deal of the Week, Open Box, Laptops...) with an id to pass back as tab. A deals page with no reduced product returns an empty deals list.
+Automatically list Connection.com deals on connection.com. List the reduced products on a Connection.com deals page: each product's title, URL, SKU, image, current price and struck-through price before the discount. Without tab it reads the Clearance Center, the first place of the shop's Deals menu; tabs lists every place of that menu (Deal of the Week, Open Box, Laptops...) with an id to pass back as tab. A deals page with no reduced product returns an empty deals list. An unknown tab is refused with the list of the places.
 
 - Site: connection.com
 - Address: `reduck/connection.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -17,7 +17,7 @@ npx @reduck-ai/cli@latest run --script reduck/connection.com/list_deals
 
 ## Input
 
-- `tab` (string, optional): A deals place by its id from tabs, e.g. clearance-center, deal-of-the-week or clearance-center/open-box. Omit for the first place of the Deals menu.
+- `tab` (string, optional): A deals place by its id from tabs, e.g. clearance-center, deal-of-the-week or clearance-center/open-box. Default: the Clearance Center, the first place of the Deals menu.
 
 ## Output
 
@@ -30,7 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/connection.com/list_deals
 
 ### What does "List Connection.com deals" do?
 
-List the reduced products on a Connection.com deals page: each product's title, URL, SKU, image, current price and struck-through price before the discount. Without tab it reads the first place of the shop's Deals menu (the Clearance Center); tabs lists every place of the Deals menu (Deal of the Week, Open Box, Laptops...) with an id to pass back as tab. A deals page with no reduced product returns an empty deals list.
+List the reduced products on a Connection.com deals page: each product's title, URL, SKU, image, current price and struck-through price before the discount. Without tab it reads the Clearance Center, the first place of the shop's Deals menu; tabs lists every place of that menu (Deal of the Week, Open Box, Laptops...) with an id to pass back as tab. A deals page with no reduced product returns an empty deals list. An unknown tab is refused with the list of the places.
 
 ### How do I automatically list Connection.com deals on connection.com?
 

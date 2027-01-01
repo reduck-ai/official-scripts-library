@@ -4,7 +4,7 @@ Automatically get Backcountry product on backcountry.com. Read one product page 
 
 - Site: backcountry.com
 - Address: `reduck/backcountry.com/get-product`
-- Updated: 2026-12-28 (v4)
+- Updated: 2026-12-31 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

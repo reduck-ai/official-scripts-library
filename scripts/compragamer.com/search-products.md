@@ -1,10 +1,10 @@
 # Search CompraGamer products
 
-Automatically search CompraGamer products on compragamer.com. Search CompraGamer (Argentina) by free text, with the site's sort (featured, higher or lower price). Returns the results in page order, up to limit: each product's id, url, name, brand, price in Argentine pesos (the best price, paid by bank deposit or transfer), the struck-through price and the discount label when the card shows a discount, its sale logo and its picture. zipCode sets the delivery place, by an Argentine postal code of 4 digits: each product then has its delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. A postal code that CompraGamer does not know fails with an error. When nothing matches, CompraGamer says so and shows other products: the script then returns no items and no_results true. complete is true when the list ended before limit.
+Automatically search CompraGamer products on compragamer.com. Search CompraGamer (Argentina) by free text, with the site's sort (featured, higher or lower price). Returns the results in page order, up to limit: each product's id, url, name, brand, price in Argentine pesos (the best price, paid by bank deposit or transfer), the struck-through price and the discount label when the card shows a discount, its sale logo and its picture. condition is Outlet on a used or open-box product. coupon is null: CompraGamer shows no coupon on its products. zipCode sets the delivery place, by an Argentine postal code of 4 digits: each product then has its delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. A postal code that CompraGamer does not know fails with an error. When nothing matches, CompraGamer says so and shows other products: the script then returns no items and no_results true. complete is true when the list ended before limit.
 
 - Site: compragamer.com
 - Address: `reduck/compragamer.com/search-products`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -35,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/compragamer.com/search-products
 
 ### What does "Search CompraGamer products" do?
 
-Search CompraGamer (Argentina) by free text, with the site's sort (featured, higher or lower price). Returns the results in page order, up to limit: each product's id, url, name, brand, price in Argentine pesos (the best price, paid by bank deposit or transfer), the struck-through price and the discount label when the card shows a discount, its sale logo and its picture. zipCode sets the delivery place, by an Argentine postal code of 4 digits: each product then has its delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. A postal code that CompraGamer does not know fails with an error. When nothing matches, CompraGamer says so and shows other products: the script then returns no items and no_results true. complete is true when the list ended before limit.
+Search CompraGamer (Argentina) by free text, with the site's sort (featured, higher or lower price). Returns the results in page order, up to limit: each product's id, url, name, brand, price in Argentine pesos (the best price, paid by bank deposit or transfer), the struck-through price and the discount label when the card shows a discount, its sale logo and its picture. condition is Outlet on a used or open-box product. coupon is null: CompraGamer shows no coupon on its products. zipCode sets the delivery place, by an Argentine postal code of 4 digits: each product then has its delivery line, and ships_to names the place. Without it, CompraGamer names no place and gives no delivery date. A postal code that CompraGamer does not know fails with an error. When nothing matches, CompraGamer says so and shows other products: the script then returns no items and no_results true. complete is true when the list ended before limit.
 
 ### How do I automatically search CompraGamer products on compragamer.com?
 

@@ -4,7 +4,7 @@ Bing's search results for any query, one page at a time, with title, link, snipp
 
 - Site: bing.com
 - Address: `reduck/bing.com/search`
-- Updated: 2026-12-19 (v58)
+- Updated: 2026-12-31 (v59)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -21,7 +21,7 @@ npx @reduck-ai/cli@latest run --script reduck/bing.com/search
 
 ## Input
 
-- `query` (string, required): The search query. site: works, and limits the results to that site; quoted phrases are loosened by Bing, not enforced.
+- `query` (string, required): The search query. site: limits the results to that site on the paired browser. On a cloud browser Bing often answers a site: search with another query's list (its first word's), and the run then fails saying so: run site: searches on the paired browser. Quoted phrases are loosened by Bing, not enforced.
 - `first` (integer, optional): Which page to read, as Bing addresses it: the position of its first result. Pages vary in size, so pass the `next` of the previous answer rather than computing it. Default 1.
 
 ## Output

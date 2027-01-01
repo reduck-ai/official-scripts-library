@@ -1,10 +1,10 @@
 # Search Conad products
 
-Automatically search Conad products on conad.it. Search Conad's online shop (spesaonline.conad.it) by free text, one page of 40 products at a time, with the shop's own sort orders and filters (category, brand, offers, dietary needs, region). Each product has its name, URL, id, brand, price, price before a discount, price with a Conad card, price per unit, quantity, picture, discount label, end of the offer and badges. Conad's prices, offers and range depend on the store: zipCode chooses the pickup store nearest to an Italian postcode (20121 Milano by default), ships_to names that store, and availability gives its first pickup time. The refinements output lists the filters of the search, to pass back as group:value. Conad shows no ratings and no delivery price on its products, so these fields are null.
+Automatically search Conad products on conad.it. Search Conad's online shop (spesaonline.conad.it) by free text, one page of 40 products at a time, with the shop's own sort orders and filters (category, brand, offers, dietary needs, region). Each product has its name, URL, id, brand, price, price before a discount, coupon (the lower price for holders of a Conad card), price per unit, quantity, picture, discount label, end of the offer and badges. Conad's prices, offers and range depend on the store: zipCode chooses the pickup store nearest to an Italian postcode (20121 Milano by default), ships_to names that store, and availability gives its first pickup time. The refinements output lists the filters of the search, to pass back as group:value. Conad shows no ratings and no delivery price on its products, so these fields are null.
 
 - Site: conad.it
 - Address: `reduck/conad.it/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-30 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -40,7 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/conad.it/search-products
 
 ### What does "Search Conad products" do?
 
-Search Conad's online shop (spesaonline.conad.it) by free text, one page of 40 products at a time, with the shop's own sort orders and filters (category, brand, offers, dietary needs, region). Each product has its name, URL, id, brand, price, price before a discount, price with a Conad card, price per unit, quantity, picture, discount label, end of the offer and badges. Conad's prices, offers and range depend on the store: zipCode chooses the pickup store nearest to an Italian postcode (20121 Milano by default), ships_to names that store, and availability gives its first pickup time. The refinements output lists the filters of the search, to pass back as group:value. Conad shows no ratings and no delivery price on its products, so these fields are null.
+Search Conad's online shop (spesaonline.conad.it) by free text, one page of 40 products at a time, with the shop's own sort orders and filters (category, brand, offers, dietary needs, region). Each product has its name, URL, id, brand, price, price before a discount, coupon (the lower price for holders of a Conad card), price per unit, quantity, picture, discount label, end of the offer and badges. Conad's prices, offers and range depend on the store: zipCode chooses the pickup store nearest to an Italian postcode (20121 Milano by default), ships_to names that store, and availability gives its first pickup time. The refinements output lists the filters of the search, to pass back as group:value. Conad shows no ratings and no delivery price on its products, so these fields are null.
 
 ### How do I automatically search Conad products on conad.it?
 

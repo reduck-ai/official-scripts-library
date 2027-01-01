@@ -4,7 +4,7 @@ Automatically get a Cash Express product on cashexpress.fr. Read one product of 
 
 - Site: cashexpress.fr
 - Address: `reduck/cashexpress.fr/get-product`
-- Updated: 2026-12-30 (v2)
+- Updated: 2026-12-31 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

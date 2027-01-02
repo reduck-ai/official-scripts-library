@@ -4,7 +4,7 @@ Automatically get Darty product on darty.com. Get one Darty.com product with its
 
 - Site: darty.com
 - Address: `reduck/darty.com/get-product`
-- Updated: 2026-12-24 (v11)
+- Updated: 2026-12-28 (v12)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,8 +29,10 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product
 - `id` (string, required)
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required): Price in euros. Null when the page shows none, as for a sold-out product.
+- `price` (number | null, required): Price in euros, without the coupon. Null when the page shows none, as for a sold-out product.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, and what it saves, in French as Darty writes it, with its condition: a refund by the brand (30€ remboursés - *Sous condition de confirmation de votre dossier) or a discount for subscribers of Darty Max (300€ de remise pour les abonnés Darty Max* - its terms and dates). Several are joined with " | ". price never includes it. Null when the page shows none.
 - `images` (array, required)
+- `offers` (array, required): Every offer the page lists for the product, as Darty writes it: those of coupon, and those that do not lower the price of this product alone (a bundle, a gift, a trial of a partner). Empty when it lists none.
 - `rating` (number | null, required): Average stars out of 5, null when there are no reviews.
 - `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
 - `ships_to` (string | null, required): The place the page delivers to, as its header writes it, for example Livré à Marseille (13001). Every field is as the page shows it for that place. Null when the page names none.
@@ -58,7 +60,7 @@ npx @reduck-ai/cli@latest run --script reduck/darty.com/get-product
 
 ### What does "Get Darty product" do?
 
-Fetch one Darty.com product page by its id (the product code that Search Darty products returns, for example 8194050). Returns name, brand, barcode number, price and struck-through list_price in euros, rating, review_count, availability, delivery, delivery_options, condition, seller, the number of sellers, shipping price, category, breadcrumb, images, description and the technical characteristics. delivery is the home delivery line in the page's words, with its price; availability is the first delivery line of an option that can be had, home delivery or store pickup, or the stock line of a sold-out product; delivery_options holds every delivery line. An unknown id fails with an error that says so.
+Fetch one Darty.com product page by its id (the product code that Search Darty products returns, for example 8194050). Returns name, brand, barcode number, price, coupon, offers and struck-through list_price in euros, rating, review_count, availability, delivery, delivery_options, condition, seller, the number of sellers, shipping price, category, breadcrumb, images, description and the technical characteristics. coupon is what lowers the price on a condition, in the page's words (a refund by the brand, a discount for Darty Max subscribers), never taken off price; offers lists every offer of the page, bundles and gifts included. delivery is the home delivery line in the page's words, with its price; availability is the first delivery line of an option that can be had, home delivery or store pickup, or the stock line of a sold-out product; delivery_options holds every delivery line. An unknown id fails with an error that says so.
 
 ### How do I automatically get Darty product on darty.com?
 
@@ -74,7 +76,7 @@ Required: id. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, images, rating, seller, category, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, seller_count, shipping_price, delivery_options, product_condition, schema_availability.
+It returns id, ean, url, name, brand, price, coupon, images, offers, rating, seller, category, currency, delivery, ships_to, condition, image_url, attributes, breadcrumb, list_price, description, availability, requested_id, review_count, seller_count, shipping_price, delivery_options, product_condition, schema_availability.
 
 ### Do I need to be logged in to darty.com?
 

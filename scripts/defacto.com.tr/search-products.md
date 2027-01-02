@@ -4,7 +4,7 @@ Automatically search DeFacto Türkiye products on defacto.com.tr. Search product
 
 - Site: defacto.com.tr
 - Address: `reduck/defacto.com.tr/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

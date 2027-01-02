@@ -1,10 +1,10 @@
 # Search Decathlon Spain products
 
-Automatically search Decathlon Spain products on decathlon.es. Search Decathlon Spain (decathlon.es, Spanish site, prices in euros; sports retailer and marketplace) by free-text query, with the site's own sort orders and filters. Returns one page of 40 results: the total number of results, the page count and has_next_page, then for each product its sku id, name, link, brand, price and struck-through list price in euros, discount, badges, rating, review count, pictures, the seller (Decathlon or a marketplace seller), availability and delivery lines, the sizes on offer and whether it can be bought online. Also returns the filters that apply and the filters the page offers (brand, color, size, sport, seller and more), each value with its result count and the facet to pass back in facets. A query the site sends to a category page returns that category's products, with its link in category_url. A query with no match gives an empty list. Pass a link to Get Decathlon Spain product. Texts are in Spanish.
+Automatically search Decathlon Spain products on decathlon.es. Search Decathlon Spain (decathlon.es, Spanish site, prices in euros; sports retailer and marketplace) by free-text query, with the site's own sort orders and filters. Returns one page of 40 results: the total number of results, the page count and has_next_page, then for each product its sku id, name, link, brand, price and struck-through list price in euros, discount, the coupon the card shows (what to do to pay less: a Decathlon membership, a promo code or several units), badges, rating, review count, pictures, the seller (Decathlon or a marketplace seller), availability and delivery lines, the sizes on offer and whether it can be bought online. Also returns the filters that apply and the filters the page offers (brand, color, size, sport, seller and more), each value with its result count and the facet to pass back in facets. A query the site sends to a category page returns that category's products, with its link in category_url. A query the site sends to one product's page, such as a product code, returns that product alone. A query with no match gives an empty list. Pass a link to Get Decathlon Spain product, which takes a postcode. Texts are in Spanish.
 
 - Site: decathlon.es
 - Address: `reduck/decathlon.es/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,14 +32,14 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.es/search-products
 - `total_pages` (integer | null, required)
 - `category_url` (string | null, required): The category page the site opened for this query instead of search results, whose listing the items are. Null for ordinary search results. A category page does not take the sort.
 - `has_next_page` (boolean, required)
-- `total_results` (integer | null, required)
+- `total_results` (integer | null, required): The number of results the site counts. Null when the site opened one product's page instead of a list: that product is then the only item.
 - `applied_filters` (array, required)
 
 ## FAQ
 
 ### What does "Search Decathlon Spain products" do?
 
-Search Decathlon Spain (decathlon.es, Spanish site, prices in euros; sports retailer and marketplace) by free-text query, with the site's own sort orders and filters. Returns one page of 40 results: the total number of results, the page count and has_next_page, then for each product its sku id, name, link, brand, price and struck-through list price in euros, discount, badges, rating, review count, pictures, the seller (Decathlon or a marketplace seller), availability and delivery lines, the sizes on offer and whether it can be bought online. Also returns the filters that apply and the filters the page offers (brand, color, size, sport, seller and more), each value with its result count and the facet to pass back in facets. A query the site sends to a category page returns that category's products, with its link in category_url. A query with no match gives an empty list. Pass a link to Get Decathlon Spain product. Texts are in Spanish.
+Search Decathlon Spain (decathlon.es, Spanish site, prices in euros; sports retailer and marketplace) by free-text query, with the site's own sort orders and filters. Returns one page of 40 results: the total number of results, the page count and has_next_page, then for each product its sku id, name, link, brand, price and struck-through list price in euros, discount, the coupon the card shows (what to do to pay less: a Decathlon membership, a promo code or several units), badges, rating, review count, pictures, the seller (Decathlon or a marketplace seller), availability and delivery lines, the sizes on offer and whether it can be bought online. Also returns the filters that apply and the filters the page offers (brand, color, size, sport, seller and more), each value with its result count and the facet to pass back in facets. A query the site sends to a category page returns that category's products, with its link in category_url. A query the site sends to one product's page, such as a product code, returns that product alone. A query with no match gives an empty list. Pass a link to Get Decathlon Spain product, which takes a postcode. Texts are in Spanish.
 
 ### How do I automatically search Decathlon Spain products on decathlon.es?
 

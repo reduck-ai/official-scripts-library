@@ -1,10 +1,10 @@
 # Get Decathlon Türkiye product
 
-Automatically get Decathlon Türkiye product on decathlon.com.tr. Fetch one Decathlon Türkiye (decathlon.com.tr) product page from its link (as returned by Search Decathlon Türkiye products), optionally for a Turkish postcode. Returns the name, brand, description, badges, rating and review count, the latest reviews the page shows, the color the link opens, the price the page shows and the struck-through price before a discount in Turkish lira, the notes under the price (promotion dates, delivery fee), every picture of that color, the stock, delivery and pickup lines of the page with the postcode they are for, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. The page gives no delivery price, only that a fee can apply. A link that is not a decathlon.com.tr product page, or a postcode the site does not know, fails with an error that says so. The site delivers only in Türkiye. Texts are in Turkish.
+Automatically get Decathlon Türkiye product on decathlon.com.tr. Fetch one Decathlon Türkiye (decathlon.com.tr) product page from its link (as returned by Search Decathlon Türkiye products), optionally for a Turkish postcode. Returns the name, brand, description, badges, rating and review count, the latest reviews the page shows, the color the link opens, the price the page shows and the struck-through price before a discount in Turkish lira, the coupon (what to do to pay less, such as buying several, with what it saves and its dates), the notes under the price (promotion dates, delivery fee), every picture of that color, the stock, delivery and pickup lines of the page with the postcode they are for, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. The page gives no delivery price, only that a fee can apply. A link that is not a decathlon.com.tr product page, or a postcode the site does not know, fails with an error that says so. The site delivers only in Türkiye. Texts are in Turkish.
 
 - Site: decathlon.com.tr
 - Address: `reduck/decathlon.com.tr/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.com.tr/get-product
 
 - `url` (string, required): The link of the product page read, without its query: the form this script takes.
 - `name` (string | null, required): The product name, as the page writes it.
-- `price` (number | null, required): The price the page shows, in Turkish lira, for the color the link opens (the price of each size is in variants). Null when it shows none.
+- `price` (number | null, required): The price the page shows, in Turkish lira, without the coupon, for the color the link opens (the price of each size is in variants). Null when it shows none.
+- `coupon` (string | null, required): What the shopper must do to pay less than price and what it saves, in the page's words, with its dates when shown: buy several (ÇOK AL AZ ÖDE ; 3 al %10 kazan ; Promosyon 25 Ara 2026 tarihinden 31 Ara 2026 tarihine kadar geçerlidir), or the price for each quantity. Several parts are separated by a semicolon. Null when the page shows none.
 - `images` (array, required): Every picture of the color the link opens, main one first.
 - `rating` (number | null, required): Average stars out of 5. Null when no one rated it.
 - `currency` (string | null, required): The currency of price, as a code: TRY. Null when price is null.
@@ -53,7 +54,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.com.tr/get-product
 
 ### What does "Get Decathlon Türkiye product" do?
 
-Fetch one Decathlon Türkiye (decathlon.com.tr) product page from its link (as returned by Search Decathlon Türkiye products), optionally for a Turkish postcode. Returns the name, brand, description, badges, rating and review count, the latest reviews the page shows, the color the link opens, the price the page shows and the struck-through price before a discount in Turkish lira, the notes under the price (promotion dates, delivery fee), every picture of that color, the stock, delivery and pickup lines of the page with the postcode they are for, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. The page gives no delivery price, only that a fee can apply. A link that is not a decathlon.com.tr product page, or a postcode the site does not know, fails with an error that says so. The site delivers only in Türkiye. Texts are in Turkish.
+Fetch one Decathlon Türkiye (decathlon.com.tr) product page from its link (as returned by Search Decathlon Türkiye products), optionally for a Turkish postcode. Returns the name, brand, description, badges, rating and review count, the latest reviews the page shows, the color the link opens, the price the page shows and the struck-through price before a discount in Turkish lira, the coupon (what to do to pay less, such as buying several, with what it saves and its dates), the notes under the price (promotion dates, delivery fee), every picture of that color, the stock, delivery and pickup lines of the page with the postcode they are for, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. The page gives no delivery price, only that a fee can apply. A link that is not a decathlon.com.tr product page, or a postcode the site does not know, fails with an error that says so. The site delivers only in Türkiye. Texts are in Turkish.
 
 ### How do I automatically get Decathlon Türkiye product on decathlon.com.tr?
 
@@ -69,7 +70,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, badges, images, rating, seller, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, price_notes, availability, other_colors, review_count, item_group_id, discount_label, shipping_price.
+It returns url, name, brand, color, price, badges, coupon, images, rating, seller, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, price_notes, availability, other_colors, review_count, item_group_id, discount_label, shipping_price.
 
 ### Do I need to be logged in to decathlon.com.tr?
 

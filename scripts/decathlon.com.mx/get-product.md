@@ -4,7 +4,7 @@ Automatically get Decathlon Mexico product on decathlon.com.mx. Fetch one Decath
 
 - Site: decathlon.com.mx
 - Address: `reduck/decathlon.com.mx/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.com.mx/get-product
 - `url` (string, required): The product page the browser ended on, without its query: the form this script takes.
 - `name` (string | null, required): The product name, as the page writes it.
 - `price` (number | null, required): The price the page shows first, in Mexican pesos (the price of each size is in variants). Null when the page shows no price.
+- `coupon` (string | null, required): What the shopper must do to pay less than price (a code, a coupon, buying several, a membership) and what it saves, as the page's badges write it; several are joined by "; ". Null when the page shows none, as for most products.
 - `images` (array, required): Every picture of the color the link opens, main one first.
 - `rating` (number | null, required): Average stars out of 5. Null when no one rated it.
 - `currency` (string | null, required): The currency of price, as a code: MXN. Null when price is null.
@@ -70,7 +71,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, badges, images, rating, seller, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, price_notes, availability, other_colors, review_count, item_group_id, discount_label, shipping_price, home_delivery_cost.
+It returns url, name, brand, color, price, badges, coupon, images, rating, seller, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, price_notes, availability, other_colors, review_count, item_group_id, discount_label, shipping_price, home_delivery_cost.
 
 ### Do I need to be logged in to decathlon.com.mx?
 

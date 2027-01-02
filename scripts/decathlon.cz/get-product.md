@@ -1,10 +1,10 @@
 # Get Decathlon Czechia product
 
-Automatically get Decathlon Czechia product on decathlon.cz. Fetch one Decathlon Czechia (decathlon.cz) product page from its link (as returned by Search Decathlon Czechia products), optionally for a Czech postcode. Returns the name, brand, description, rating, review count and the first reviews of the page, the color the link opens, the price the page shows and the struck-through price before a discount in Czech crowns, every picture of that color, the badges, the seller and the condition, the delivery and pickup lines of the page with the postcode they are for, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a decathlon.cz product page, a product that is gone, or a postcode the site does not know, fails with an error that says so. The site delivers only in Czechia. Texts are in Czech.
+Automatically get Decathlon Czechia product on decathlon.cz. Fetch one Decathlon Czechia (decathlon.cz) product page from its link (as returned by Search Decathlon Czechia products), optionally for a Czech postcode. Returns the name, brand, description, rating, review count and the first reviews of the page, the color the link opens, the price the page shows and the struck-through price before a discount in Czech crowns, the coupon (what to do to pay less, such as buying several, with what it saves), every picture of that color, the badges, the seller and the condition, the delivery and pickup lines of the page with the postcode they are for, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a decathlon.cz product page, a product that is gone, or a postcode the site does not know, fails with an error that says so. The site delivers only in Czechia. Texts are in Czech.
 
 - Site: decathlon.cz
 - Address: `reduck/decathlon.cz/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.cz/get-product
 
 - `url` (string, required): The product page the browser ended on, without its query: the form this script takes.
 - `name` (string | null, required): The product name, as the page writes it.
-- `price` (number | null, required): The price the page shows first, in Czech crowns (the price of each size is in variants). Null when the page shows no price.
+- `price` (number | null, required): The price the page shows first, in Czech crowns, without the coupon (the price of each size is in variants). Null when the page shows no price.
+- `coupon` (string | null, required): What the shopper must do to pay less than price and what it saves, in the page's words: the badge, then the terms of the offer, such as buying several (Kup víc a zaplať míň ; Kupte 2 a ušetřete 20 %), a code or a membership. Several parts are separated by a semicolon. Null when the page shows none.
 - `images` (array, required): Every picture of the color the link opens, main one first.
 - `rating` (number | null, required): Average stars out of 5. Null when no one rated it.
 - `currency` (string | null, required): The currency of price, as a code: CZK. Null when price is null.
@@ -37,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.cz/get-product
 - `shipping_price` (number | null, required): Always null: the page shows no delivery price, with or without a postcode. home_delivery_cost gives the one in the page's data.
 - `brand` (string | null, optional)
 - `color` (string | null, optional): The color the link opens.
-- `badges` (array, optional): The badges above the name, as written (Partnerský prodej, Second life).
+- `badges` (array, optional): The badges above the name, as written (Partnerský prodej, Second life, Výhodný set), the coupon's included.
 - `seller` (string | null, optional): The seller of the offer of price (Decathlon or a marketplace seller).
 - `reviews` (array | null, optional): The few reviews the product page shows. Empty when it has none, null when they did not load in time.
 - `model_id` (string | null, optional)
@@ -54,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.cz/get-product
 
 ### What does "Get Decathlon Czechia product" do?
 
-Fetch one Decathlon Czechia (decathlon.cz) product page from its link (as returned by Search Decathlon Czechia products), optionally for a Czech postcode. Returns the name, brand, description, rating, review count and the first reviews of the page, the color the link opens, the price the page shows and the struck-through price before a discount in Czech crowns, every picture of that color, the badges, the seller and the condition, the delivery and pickup lines of the page with the postcode they are for, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a decathlon.cz product page, a product that is gone, or a postcode the site does not know, fails with an error that says so. The site delivers only in Czechia. Texts are in Czech.
+Fetch one Decathlon Czechia (decathlon.cz) product page from its link (as returned by Search Decathlon Czechia products), optionally for a Czech postcode. Returns the name, brand, description, rating, review count and the first reviews of the page, the color the link opens, the price the page shows and the struck-through price before a discount in Czech crowns, the coupon (what to do to pay less, such as buying several, with what it saves), every picture of that color, the badges, the seller and the condition, the delivery and pickup lines of the page with the postcode they are for, and the sizes of that color: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colors of the product with their link. A link that is not a decathlon.cz product page, a product that is gone, or a postcode the site does not know, fails with an error that says so. The site delivers only in Czechia. Texts are in Czech.
 
 ### How do I automatically get Decathlon Czechia product on decathlon.cz?
 
@@ -70,7 +71,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, badges, images, rating, seller, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, price_notes, availability, other_colors, review_count, item_group_id, discount_label, shipping_price, home_delivery_cost.
+It returns url, name, brand, color, price, badges, coupon, images, rating, seller, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, price_notes, availability, other_colors, review_count, item_group_id, discount_label, shipping_price, home_delivery_cost.
 
 ### Do I need to be logged in to decathlon.cz?
 

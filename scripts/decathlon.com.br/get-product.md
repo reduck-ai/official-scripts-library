@@ -1,10 +1,10 @@
 # Get Decathlon Brazil product
 
-Automatically get Decathlon Brazil product on decathlon.com.br. Read one product of Decathlon Brazil (decathlon.com.br, Portuguese site, prices in Brazilian reais; sports retailer and marketplace) from its link or its product id, as Search Decathlon Brazil products returns them. Returns its name, brand, reference, price as the page shows it first (price_note says "no Pix" when it is the price for that payment), the price by card with its installments, the price before the discount, discount, cashback, badges, seller, every picture of the colour the link opens, stock line, the sizes of that colour with their own price and stock, the other colours with their link, category, description, benefits and technical information, rating, review count, the count for each number of stars and the latest reviews that the page shows. The page selects a size by itself; add ?skuId= with the id of another one to the link to read that one. With zipCode, a Brazilian postcode (CEP), it adds the delivery options there with their time and cost, and the stores where it can be picked up; without it the page names no place and these fields are null. A postcode the store does not deliver to has a null delivery. A product out of stock has a null price and "Produto indisponível" as availability. A product that is gone fails with cause "not_found". An id finds only a product that the site's search still shows: use the link for the others.
+Automatically get Decathlon Brazil product on decathlon.com.br. Read one product of Decathlon Brazil (decathlon.com.br, Portuguese site, prices in Brazilian reais; sports retailer and marketplace) from its link or its product id, as Search Decathlon Brazil products returns them. Returns its name, brand, reference, price as the page shows it first (price_note says "no Pix" when it is the price for that payment), the price by card with its installments, the price before the discount, discount, coupon (what to do to pay less than the price: a code to type, several units to buy), the unit price when several units are bought, cashback, badges, seller, every picture of the colour the link opens, stock line, the sizes of that colour with their own price and stock, the other colours with their link, category, description, benefits and technical information, rating, review count, the count for each number of stars and the latest reviews that the page shows. The page selects a size by itself; add ?skuId= with the id of another one to the link to read that one. With zipCode, a Brazilian postcode (CEP), it adds the delivery options there with their time and cost, and the stores where it can be picked up; without it the page names no place and these fields are null. A postcode the store does not deliver to has a null delivery. A product out of stock has a null price and "Produto indisponível" as availability. A product that is gone fails with cause "not_found". An id finds only a product that the site's search still shows: use the link for the others.
 
 - Site: decathlon.com.br
 - Address: `reduck/decathlon.com.br/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.com.br/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price the page shows first. Null when out of stock.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words: a code to type ("Cupom: CORRE15"), several units to buy ("Leve 2 Ganhe 10%OFF"), or payment by Pix when price does not include it. Several are joined with "; ". price never includes it. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
@@ -60,6 +61,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.com.br/get-product
 - `delivery_options` (array, optional)
 - `discount_percent` (number | null, optional): The number of the "25% OFF" label, null when none.
 - `rating_breakdown` (object | null, optional): The number of reviews for each number of stars.
+- `quantity_discounts` (array, optional): The "Desconto progressivo" table of the page: the price of each unit when the shopper buys that many. Empty when the page shows none.
 - `pix_discount_percent` (number | null, optional)
 - `technical_information` (string | null, optional)
 
@@ -67,7 +69,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.com.br/get-product
 
 ### What does "Get Decathlon Brazil product" do?
 
-Read one product of Decathlon Brazil (decathlon.com.br, Portuguese site, prices in Brazilian reais; sports retailer and marketplace) from its link or its product id, as Search Decathlon Brazil products returns them. Returns its name, brand, reference, price as the page shows it first (price_note says "no Pix" when it is the price for that payment), the price by card with its installments, the price before the discount, discount, cashback, badges, seller, every picture of the colour the link opens, stock line, the sizes of that colour with their own price and stock, the other colours with their link, category, description, benefits and technical information, rating, review count, the count for each number of stars and the latest reviews that the page shows. The page selects a size by itself; add ?skuId= with the id of another one to the link to read that one. With zipCode, a Brazilian postcode (CEP), it adds the delivery options there with their time and cost, and the stores where it can be picked up; without it the page names no place and these fields are null. A postcode the store does not deliver to has a null delivery. A product out of stock has a null price and "Produto indisponível" as availability. A product that is gone fails with cause "not_found". An id finds only a product that the site's search still shows: use the link for the others.
+Read one product of Decathlon Brazil (decathlon.com.br, Portuguese site, prices in Brazilian reais; sports retailer and marketplace) from its link or its product id, as Search Decathlon Brazil products returns them. Returns its name, brand, reference, price as the page shows it first (price_note says "no Pix" when it is the price for that payment), the price by card with its installments, the price before the discount, discount, coupon (what to do to pay less than the price: a code to type, several units to buy), the unit price when several units are bought, cashback, badges, seller, every picture of the colour the link opens, stock line, the sizes of that colour with their own price and stock, the other colours with their link, category, description, benefits and technical information, rating, review count, the count for each number of stars and the latest reviews that the page shows. The page selects a size by itself; add ?skuId= with the id of another one to the link to read that one. With zipCode, a Brazilian postcode (CEP), it adds the delivery options there with their time and cost, and the stores where it can be picked up; without it the page names no place and these fields are null. A postcode the store does not deliver to has a null delivery. A product out of stock has a null price and "Produto indisponível" as availability. A product that is gone fails with cause "not_found". An id finds only a product that the site's search still shows: use the link for the others.
 
 ### How do I automatically get Decathlon Brazil product on decathlon.com.br?
 
@@ -83,7 +85,7 @@ Optional: id, url, zipCode.
 
 ### What does it return?
 
-It returns id, ean, url, name, size, brand, color, price, sizes, badges, colors, images, rating, seller, sku_id, reviews, benefits, cashback, category, currency, delivery, in_stock, ships_to, condition, reference, card_price, list_price, price_note, description, availability, installments, review_count, pickup_points, shipping_price, delivery_options, discount_percent, rating_breakdown, pix_discount_percent, technical_information.
+It returns id, ean, url, name, size, brand, color, price, sizes, badges, colors, coupon, images, rating, seller, sku_id, reviews, benefits, cashback, category, currency, delivery, in_stock, ships_to, condition, reference, card_price, list_price, price_note, description, availability, installments, review_count, pickup_points, shipping_price, delivery_options, discount_percent, rating_breakdown, quantity_discounts, pix_discount_percent, technical_information.
 
 ### Do I need to be logged in to decathlon.com.br?
 

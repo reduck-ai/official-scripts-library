@@ -4,7 +4,7 @@ Automatically search Decathlon Mexico products on decathlon.com.mx. Search Decat
 
 - Site: decathlon.com.mx
 - Address: `reduck/decathlon.com.mx/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

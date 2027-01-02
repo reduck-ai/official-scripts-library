@@ -4,7 +4,7 @@ Automatically get Dangdang product on dangdang.com. Get the details of one Dangd
 
 - Site: dangdang.com
 - Address: `reduck/dangdang.com/get-product`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -33,10 +33,10 @@ npx @reduck-ai/cli@latest run --script reduck/dangdang.com/get-product
 - `shopId` (string | null, required): Id of the marketplace shop; null when Dangdang sells it.
 - `currency` (string, required)
 - `subtitle` (string | null, required)
-- `listPrice` (number | null, required): List price in yuan, as the page shows it.
 - `productId` (string, required)
 - `attributes` (array, required)
 - `categories` (array, required): The page's category path, from the widest category to the narrowest.
+- `list_price` (number | null, required): List price in yuan, as the page shows it.
 - `sellerType` (string, required): self when Dangdang sells it, marketplace when a shop does.
 - `reviewCount` (integer | null, required)
 - `availability` (string, required): InStock when the page offers add to cart, OutOfStock when it shows the sold out button, Unknown otherwise.
@@ -61,7 +61,7 @@ Required: product.
 
 ### What does it return?
 
-It returns url, name, price, images, seller, shopId, currency, subtitle, listPrice, productId, attributes, categories, sellerType, reviewCount, availability.
+It returns url, name, price, images, seller, shopId, currency, subtitle, productId, attributes, categories, list_price, sellerType, reviewCount, availability.
 
 ### Do I need to be logged in to dangdang.com?
 

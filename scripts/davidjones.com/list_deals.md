@@ -4,7 +4,7 @@ Automatically list David Jones deals on davidjones.com. List the reduced product
 
 - Site: davidjones.com
 - Address: `reduck/davidjones.com/list_deals`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

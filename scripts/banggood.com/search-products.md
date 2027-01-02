@@ -1,10 +1,10 @@
 # Search Banggood products
 
-Automatically search Banggood products on banggood.com. Search Banggood by free-text query, with its own sort (popular, newest, most reviews, price up or down), a category from the ones Banggood suggests for the query, and a price range. Returns one page of 60 results: each product's id, name, URL, image, price and price before discount (numbers and Banggood's labels), discount label, currency, ship-from warehouse and New User Bonus flag, plus the categories Banggood offers for the query (id to pass back as category, with its result count) and has_next_page. A query with no match returns an empty list. Prices follow the store's currency for the browser (USD in the US).
+Automatically search Banggood products on banggood.com. Search Banggood by free-text query, with its own sort (popular, newest, most reviews, price up or down), a category from the ones Banggood suggests for the query, a price range, and the country to ship to (country, e.g. HU). Returns one page of up to 60 results: each product's id, name, URL, image, price and price before discount (numbers and Banggood's labels), discount label, coupon label (New User Bonus: the price already counts it), rating and review count, free shipping label, currency and ship-from warehouse, plus the place the results are for, the categories Banggood offers for the query (id to pass back as category, with its result count) and has_next_page. A query with no match returns an empty list. Prices and the price range are in US dollars. A country Banggood does not have is refused with an error.
 
 - Site: banggood.com
 - Address: `reduck/banggood.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2027-01-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/banggood.com/search-products
 - `query` (string, required): Free-text search query.
 - `page` (integer, optional): Result page, 60 results a page; has_next_page says when to stop.
 - `sort` (string, optional): Banggood's sort: popular (its default), newest, most-reviews, price-asc or price-desc.
+- `country` (string, optional): The country to deliver to, as a two-letter code (HU, GB, US), as Banggood's "Ship to" picker sets it: the products, prices and free shipping are for it. Omit for the country Banggood picks from the browser's address; ships_to says which.
 - `category` (string, optional): Keep one category, by its id from categories of an earlier call with the same query.
 - `price_max` (integer, optional): Maximum price, in whole US dollars.
 - `price_min` (integer, optional): Minimum price, in whole US dollars.
@@ -33,13 +34,14 @@ npx @reduck-ai/cli@latest run --script reduck/banggood.com/search-products
 - `categories` (array, required): The categories Banggood offers for the query.
 - `has_next_page` (boolean, required)
 - `currency` (string | null, optional): ISO 4217 code of the prices, read from the price symbol.
+- `ships_to` (string | null, optional): The country Banggood shows the results for, e.g. "Hungary".
 - `page_count` (integer | null, optional): Number of result pages Banggood states.
 
 ## FAQ
 
 ### What does "Search Banggood products" do?
 
-Search Banggood by free-text query, with its own sort (popular, newest, most reviews, price up or down), a category from the ones Banggood suggests for the query, and a price range. Returns one page of 60 results: each product's id, name, URL, image, price and price before discount (numbers and Banggood's labels), discount label, currency, ship-from warehouse and New User Bonus flag, plus the categories Banggood offers for the query (id to pass back as category, with its result count) and has_next_page. A query with no match returns an empty list. Prices follow the store's currency for the browser (USD in the US).
+Search Banggood by free-text query, with its own sort (popular, newest, most reviews, price up or down), a category from the ones Banggood suggests for the query, a price range, and the country to ship to (country, e.g. HU). Returns one page of up to 60 results: each product's id, name, URL, image, price and price before discount (numbers and Banggood's labels), discount label, coupon label (New User Bonus: the price already counts it), rating and review count, free shipping label, currency and ship-from warehouse, plus the place the results are for, the categories Banggood offers for the query (id to pass back as category, with its result count) and has_next_page. A query with no match returns an empty list. Prices and the price range are in US dollars. A country Banggood does not have is refused with an error.
 
 ### How do I automatically search Banggood products on banggood.com?
 
@@ -51,11 +53,11 @@ You do not need one. "Search Banggood products" drives the real banggood.com pag
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, category, price_max, price_min.
+Required: query. Optional: page, sort, country, category, price_max, price_min.
 
 ### What does it return?
 
-It returns url, page, items, query, currency, categories, page_count, has_next_page.
+It returns url, page, items, query, currency, ships_to, categories, page_count, has_next_page.
 
 ### Do I need to be logged in to banggood.com?
 

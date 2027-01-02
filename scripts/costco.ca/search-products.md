@@ -1,10 +1,10 @@
 # Search Costco.ca products
 
-Automatically search Costco.ca products on costco.ca. Search the products of Costco Canada (costco.ca) by keyword, 24 per page, with the site's sort. Each product gives its link and id (which get-product takes), name, price in Canadian dollars as the tile shows it (the lowest of a range), the was price and the instant-saving line when there is one, whether it is members-only, its badges, picture, rating, review count and its delivery and warehouse lines. A search that the site answers with a category page returns that page's products. A search with no match returns an empty list.
+Automatically search Costco.ca products on costco.ca. Search the products of Costco Canada (costco.ca) by keyword, 24 per page, with the site's sort. Each product gives its link and id (which get-product takes), name, price in Canadian dollars as the tile shows it (the lowest of a range), the was price and the instant-saving line when there is one, whether it is members-only, its badges, picture, rating, review count and its delivery and warehouse lines. A search that the site answers with a category page returns that page's products. A search with no match returns an empty list. costco.ca refuses the addresses of some countries (seen from Turkey; Canada and the US work): from those the run fails with an error that says so.
 
 - Site: costco.ca
 - Address: `reduck/costco.ca/search-products`
-- Updated: 2026-12-19 (v5)
+- Updated: 2026-12-30 (v8)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -20,6 +20,7 @@ npx @reduck-ai/cli@latest run --script reduck/costco.ca/search-products
 - `query` (string, required): What to search for, e.g. "coffee maker".
 - `page` (integer, optional): Page of 24 results, starting at 1.
 - `sort` (string, optional)
+- `zipCode` (string, optional): A Canadian postal code to deliver to, e.g. V6B 1A1. Without it, the site's default place.
 
 ## Output
 
@@ -34,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/costco.ca/search-products
 
 ### What does "Search Costco.ca products" do?
 
-Search the products of Costco Canada (costco.ca) by keyword, 24 per page, with the site's sort. Each product gives its link and id (which get-product takes), name, price in Canadian dollars as the tile shows it (the lowest of a range), the was price and the instant-saving line when there is one, whether it is members-only, its badges, picture, rating, review count and its delivery and warehouse lines. A search that the site answers with a category page returns that page's products. A search with no match returns an empty list.
+Search the products of Costco Canada (costco.ca) by keyword, 24 per page, with the site's sort. Each product gives its link and id (which get-product takes), name, price in Canadian dollars as the tile shows it (the lowest of a range), the was price and the instant-saving line when there is one, whether it is members-only, its badges, picture, rating, review count and its delivery and warehouse lines. A search that the site answers with a category page returns that page's products. A search with no match returns an empty list. costco.ca refuses the addresses of some countries (seen from Turkey; Canada and the US work): from those the run fails with an error that says so.
 
 ### How do I automatically search Costco.ca products on costco.ca?
 
@@ -46,7 +47,7 @@ You do not need one. "Search Costco.ca products" drives the real costco.ca pages
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort.
+Required: query. Optional: page, sort, zipCode.
 
 ### What does it return?
 

@@ -4,7 +4,7 @@ Automatically get Decathlon Canada product on decathlon.ca. Fetch one Decathlon 
 
 - Site: decathlon.ca
 - Address: `reduck/decathlon.ca/get-product`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.ca/get-product
 
 - `url` (string, required): The product page link the browser ended on, without its query: the form this script takes.
 - `name` (string | null, required)
-- `price` (number | null, required): The price the page shows first, in Canadian dollars before taxes: that of the first size. Null when no size has a price.
+- `price` (number | null, required): The price the page shows first, in Canadian dollars before taxes: that of the first size, without a coupon. Null when no size has a price.
+- `coupon` (string | null, required): The coupon line the page draws under the price, as written: the price with the coupon, its code to type at checkout, and its end date. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average stars out of 5, null when no one rated it.
 - `currency` (string | null, required): CAD. Null when price is null.
@@ -65,7 +66,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, images, rating, seller, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, availability, other_colors, review_count, item_group_id, shipping_price.
+It returns url, name, brand, color, price, coupon, images, rating, seller, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, availability, other_colors, review_count, item_group_id, shipping_price.
 
 ### Do I need to be logged in to decathlon.ca?
 

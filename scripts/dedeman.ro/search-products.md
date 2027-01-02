@@ -4,7 +4,7 @@ Automatically search Dedeman products on dedeman.ro. Search dedeman.ro, the Roma
 
 - Site: dedeman.ro
 - Address: `reduck/dedeman.ro/search-products`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

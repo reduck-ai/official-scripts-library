@@ -4,7 +4,7 @@ Automatically search Coppel products on coppel.com. Search coppel.com (Mexico) b
 
 - Site: coppel.com
 - Address: `reduck/coppel.com/search-products`
-- Updated: 2026-12-21 (v3)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

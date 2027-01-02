@@ -4,7 +4,7 @@ Automatically search Columbia products on columbia.com. Search Columbia Sportswe
 
 - Site: columbia.com
 - Address: `reduck/columbia.com/search-products`
-- Updated: 2026-12-30 (v1)
+- Updated: 2027-01-01 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

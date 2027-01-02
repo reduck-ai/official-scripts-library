@@ -4,7 +4,7 @@ Automatically list Costco.ca deals on costco.ca. The products on sale at Costco 
 
 - Site: costco.ca
 - Address: `reduck/costco.ca/list_deals`
-- Updated: 2026-12-19 (v4)
+- Updated: 2026-12-31 (v11)
 - Author: Reduck AI (reduck)
 
 ## Run it

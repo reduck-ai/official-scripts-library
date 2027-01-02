@@ -4,7 +4,7 @@ Automatically get Decathlon product on decathlon.fr. Get a Decathlon.fr product'
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/get-product`
-- Updated: 2026-12-27 (v13)
+- Updated: 2026-12-28 (v14)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -36,7 +36,8 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.fr/get-product
 - `ships_to` (string | null, required): The postcode the home delivery line names (69002), as the page writes it: every field is as the page shows it for that place. Null when the page names none (no zipCode given): its delivery is then one promise for France.
 - `variants` (array, required): The sizes of the color the link opens, in the page's order.
 - `condition` (string | null, required): The condition the page shows, in French: Seconde vie for a used or refurbished product. Null when it shows none, as for a new product.
-- `availability` (string | null, required): What the page shows about stock, in French: its stock sticker (Dernières quantités), else its first delivery line, mode and status as written (Livraison à domicile : Recevez-le à partir du mer. 9 déc.). Null when it draws neither. Never a button's words.
+- `list_price` (number | null, required): The price before the discount that the page strikes through beside price (Prix initial), in euros, for the same size. Null when the page strikes none.
+- `availability` (string | null, required): What the page shows about stock, in French: its stock sticker (Dernières quantités), else its first delivery or pickup line, mode and status as written (Livraison à domicile : Recevez-le à partir du mer. 9 déc.). Null when it draws neither. Never a button's words.
 - `review_count` (integer | null, required): Number of reviews shown beside the rating, null when the page shows none.
 - `brand` (string | null, optional)
 - `color` (string | null, optional): The color the link opens.
@@ -68,7 +69,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, badges, coupon, images, rating, currency, delivery, model_id, ships_to, variants, condition, description, availability, other_colors, review_count, item_group_id, shipping_price.
+It returns url, name, brand, color, price, badges, coupon, images, rating, currency, delivery, model_id, ships_to, variants, condition, list_price, description, availability, other_colors, review_count, item_group_id, shipping_price.
 
 ### Do I need to be logged in to decathlon.fr?
 

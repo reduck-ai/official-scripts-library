@@ -4,7 +4,7 @@ Automatically list Decathlon deals on decathlon.fr. List the products of a deals
 
 - Site: decathlon.fr
 - Address: `reduck/decathlon.fr/list_deals`
-- Updated: 2026-12-12 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

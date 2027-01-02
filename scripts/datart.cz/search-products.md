@@ -1,10 +1,10 @@
 # Search Datart products
 
-Automatically search Datart products on datart.cz. Search datart.cz (Czech electronics shop) by free text, with the sort orders the site offers and paging by 24. Returns one page of results: each product's name, URL, code, brand, price and the struck-through price with its label (Datart shows the lowest price of the last 30 days), the saving, picture, rating and review count, flags as the card shows them (free delivery, extended warranty), the e-shop stock line, the delivery date and the stock in Datart's stores. Prices are in Czech crowns (CZK). For some queries Datart answers with a category page (a brand or a product line): the results are then the products of that page. An empty list means Datart found nothing.
+Automatically search Datart products on datart.cz. Search datart.cz (Czech electronics shop) by free text, with the sort orders the site offers and paging by 24. Returns one page of results: each product's name, URL, code, brand, price, the struck-through price with its label and the lowest price of the last 30 days, the saving, the discount code flag ("20 % SLEVA"; the product's page gives the code), picture, rating and review count, flags as the card shows them (free delivery, extended warranty), condition and price new of a second-hand item, the e-shop stock line, the delivery date and the stock in Datart's stores. Prices are in Czech crowns (CZK). For some queries Datart answers with a category page (a brand or a product line): the results are then the products of that page. For a very broad query (vysavac) it answers with a page of categories and no product: the run is refused and names the categories to search for. An empty list means Datart found nothing.
 
 - Site: datart.cz
 - Address: `reduck/datart.cz/search-products`
-- Updated: 2026-12-21 (v4)
+- Updated: 2026-12-28 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -34,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/datart.cz/search-products
 
 ### What does "Search Datart products" do?
 
-Search datart.cz (Czech electronics shop) by free text, with the sort orders the site offers and paging by 24. Returns one page of results: each product's name, URL, code, brand, price and the struck-through price with its label (Datart shows the lowest price of the last 30 days), the saving, picture, rating and review count, flags as the card shows them (free delivery, extended warranty), the e-shop stock line, the delivery date and the stock in Datart's stores. Prices are in Czech crowns (CZK). For some queries Datart answers with a category page (a brand or a product line): the results are then the products of that page. An empty list means Datart found nothing.
+Search datart.cz (Czech electronics shop) by free text, with the sort orders the site offers and paging by 24. Returns one page of results: each product's name, URL, code, brand, price, the struck-through price with its label and the lowest price of the last 30 days, the saving, the discount code flag ("20 % SLEVA"; the product's page gives the code), picture, rating and review count, flags as the card shows them (free delivery, extended warranty), condition and price new of a second-hand item, the e-shop stock line, the delivery date and the stock in Datart's stores. Prices are in Czech crowns (CZK). For some queries Datart answers with a category page (a brand or a product line): the results are then the products of that page. For a very broad query (vysavac) it answers with a page of categories and no product: the run is refused and names the categories to search for. An empty list means Datart found nothing.
 
 ### How do I automatically search Datart products on datart.cz?
 

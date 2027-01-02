@@ -4,7 +4,7 @@ Automatically get Cultura product on cultura.com. Get the details of one Cultura
 
 - Site: cultura.com
 - Address: `reduck/cultura.com/get-product`
-- Updated: 2026-12-22 (v13)
+- Updated: 2026-12-28 (v14)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -29,6 +29,7 @@ npx @reduck-ai/cli@latest run --script reduck/cultura.com/get-product
 - `url` (string, required): The product page, in the form get-product takes.
 - `name` (string | null, required): The name as the page writes it.
 - `price` (number | null, required): The price of the offer the page selects in its buy box: Cultura's own, or a partner seller's. Null when the page shows no price.
+- `coupon` (string | null, required): What still comes off price and on what condition, in the page's words: its promotion flag, then its promotion banner ("-20% au panier - CULTUR'ADDICT : profitez d'une remise de 20% au panier Prix réservé … Identifiez-vous avec votre compte client Cultura lors de votre achat."). Null when the page shows none, when price already counts it, and on a partner seller's offer.
 - `images` (array, required): Every picture of the product's gallery, main picture first, as https links on cdn.cultura.com.
 - `rating` (number | null, required): Average rating out of 5.
 - `currency` (string, required): The currency of the prices: EUR.
@@ -52,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/cultura.com/get-product
 
 ### What does "Get Cultura product" do?
 
-Read one cultura.com product page by its link or product id: name, the price of the offer the page selects (Cultura's own or a partner seller's), struck price, seller, condition, stock line, home delivery line and its cost, every picture, rating, category, description and marketplace offer count. When Cultura's own offer is selected, the page shows only a delivery to a store, so delivery and shipping_price are null.
+Read one cultura.com product page by its link or product id: name, the price of the offer the page selects (Cultura's own or a partner seller's), struck price, the promotion that still comes off the price with its condition (coupon), seller, condition, stock line, home delivery line and its cost, every picture, rating, category, description and marketplace offer count. When Cultura's own offer is selected, the page shows only a delivery to a store, so delivery and shipping_price are null.
 
 ### How do I automatically get Cultura product on cultura.com?
 
@@ -68,7 +69,7 @@ Required: product.
 
 ### What does it return?
 
-It returns id, ean, url, name, price, images, rating, seller, category, currency, delivery, in_stock, ships_to, condition, list_price, description, availability, review_count, shipping_price, author_or_brand, marketplace_offers, cheapest_marketplace_price.
+It returns id, ean, url, name, price, coupon, images, rating, seller, category, currency, delivery, in_stock, ships_to, condition, list_price, description, availability, review_count, shipping_price, author_or_brand, marketplace_offers, cheapest_marketplace_price.
 
 ### Do I need to be logged in to cultura.com?
 

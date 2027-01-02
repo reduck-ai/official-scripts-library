@@ -1,10 +1,10 @@
 # Get Cosmos Sport product
 
-Automatically get Cosmos Sport product on cosmossport.gr. Fetch one product page of the Greek sports shop Cosmos Sport (cosmossport.gr), by its URL or its id. Returns name, brand, price, the reference price and discount when the page shows them, pictures, stock line, delivery lines and delivery price, sizes on sale with their own price when it differs, colours with their links, labels, promotions, rating, reviews on the page, product codes, breadcrumb and description. availability is the stock line, or the first delivery line when the page has none. shipping_price is the home delivery fee; it is null when the price is above the amount from which the shop delivers free, as that depends on the order: delivery gives the condition. A product that is no longer sold, or an id that leads to another product, fails with an error that says so.
+Automatically get Cosmos Sport product on cosmossport.gr. Fetch one product page of the Greek sports shop Cosmos Sport (cosmossport.gr), by its URL or its id. Returns name, brand, price, the reference price and discount when the page shows them, the shop's offers that lower the price (coupon, for example -20% on 2+ products of a brand, applied in the cart), pictures, stock line, delivery lines and delivery price, sizes on sale with their own price when it differs, colours with their links, labels, promotions, rating, reviews on the page, product codes, breadcrumb and description. availability is the stock line, or the first delivery line when the page has none. shipping_price is the home delivery fee; it is null when the price is above the amount from which the shop delivers free, as that depends on the order: delivery gives the condition. A product that is no longer sold, or an id that leads to another product, fails with an error that says so.
 
 - Site: cosmossport.gr
 - Address: `reduck/cosmossport.gr/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -27,6 +27,7 @@ npx @reduck-ai/cli@latest run --script reduck/cosmossport.gr/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price the page shows first, before a size is chosen.
+- `coupon` (string | null, required): The shop's offers on this product that lower what the shopper pays, with their condition, in the page's words ("Nike: -20% σε 2+ προϊόντα - ΑΥΤΟΜΑΤΑ ΣΤΟ ΚΑΛΑΘΙ ΣΟΥ"), separated by "; ". Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5. Null when nobody rated the product.
 - `currency` (string | null, required)
@@ -45,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/cosmossport.gr/get-product
 - `reference` (string | null, optional)
 - `breadcrumb` (array, optional)
 - `list_price` (number | null, optional): The reference price the page shows beside a reduced price. Null when it shows none.
-- `promotions` (array, optional)
+- `promotions` (array, optional): Every info box the page shows under the price, offers and other links.
 - `description` (string | null, optional)
 - `price_label` (string | null, optional): The word before the price when it depends on the size ("Από", from). Null otherwise.
 - `size_advice` (string | null, optional)
@@ -58,7 +59,7 @@ npx @reduck-ai/cli@latest run --script reduck/cosmossport.gr/get-product
 
 ### What does "Get Cosmos Sport product" do?
 
-Fetch one product page of the Greek sports shop Cosmos Sport (cosmossport.gr), by its URL or its id. Returns name, brand, price, the reference price and discount when the page shows them, pictures, stock line, delivery lines and delivery price, sizes on sale with their own price when it differs, colours with their links, labels, promotions, rating, reviews on the page, product codes, breadcrumb and description. availability is the stock line, or the first delivery line when the page has none. shipping_price is the home delivery fee; it is null when the price is above the amount from which the shop delivers free, as that depends on the order: delivery gives the condition. A product that is no longer sold, or an id that leads to another product, fails with an error that says so.
+Fetch one product page of the Greek sports shop Cosmos Sport (cosmossport.gr), by its URL or its id. Returns name, brand, price, the reference price and discount when the page shows them, the shop's offers that lower the price (coupon, for example -20% on 2+ products of a brand, applied in the cart), pictures, stock line, delivery lines and delivery price, sizes on sale with their own price when it differs, colours with their links, labels, promotions, rating, reviews on the page, product codes, breadcrumb and description. availability is the stock line, or the first delivery line when the page has none. shipping_price is the home delivery fee; it is null when the price is above the amount from which the shop delivers free, as that depends on the order: delivery gives the condition. A product that is no longer sold, or an id that leads to another product, fails with an error that says so.
 
 ### How do I automatically get Cosmos Sport product on cosmossport.gr?
 
@@ -74,7 +75,7 @@ Optional: id, url, language.
 
 ### What does it return?
 
-It returns id, sku, url, name, brand, price, sizes, colors, images, labels, rating, reviews, currency, delivery, ships_to, condition, reference, breadcrumb, list_price, promotions, description, price_label, size_advice, availability, review_count, discount_label, shipping_price, delivery_options, list_price_label, rating_breakdown.
+It returns id, sku, url, name, brand, price, sizes, colors, coupon, images, labels, rating, reviews, currency, delivery, ships_to, condition, reference, breadcrumb, list_price, promotions, description, price_label, size_advice, availability, review_count, discount_label, shipping_price, delivery_options, list_price_label, rating_breakdown.
 
 ### Do I need to be logged in to cosmossport.gr?
 

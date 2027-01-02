@@ -4,7 +4,7 @@ Automatically search Currys products on currys.co.uk. Search Currys in the UK an
 
 - Site: currys.co.uk
 - Address: `reduck/currys.co.uk/search-products`
-- Updated: 2026-12-25 (v9)
+- Updated: 2026-12-28 (v10)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/currys.co.uk/search-products
 - `page` (integer, optional): Result page. has_next_page says when to stop.
 - `sort` (string, optional): Sort order: relevance (best match, the default), price_asc, price_desc, rating (customer rating), newest (newest arrivals).
 - `filters` (array, optional): Filters, each as field:value exactly as the filter of a value in facets gives it, for example "brand:SONY" or "price:0.0-200.0". Values of one field are alternatives; different fields all apply.
+- `zipCode` (string, optional): Full UK postcode to read delivery and store collection for, for example "M1 1AE". Without it, the cards give one line for the whole UK.
 - `page_size` (integer, optional): Products a page, as the site offers: 20, 30 or 50.
 - `price_max` (number, optional): Maximum price in pounds.
 - `price_min` (number, optional): Minimum price in pounds.
@@ -46,7 +47,7 @@ npx @reduck-ai/cli@latest run --script reduck/currys.co.uk/search-products
 
 ### What does "Search Currys products" do?
 
-Search Currys (currys.co.uk) by free-text query, with the site's sort orders, page size, a price range and the filters it offers for the list (brand, price ranges, delivery or collection and the product's own attributes). Returns one page of products: product number, name, link, brand, barcode number, price and price before the reduction in pounds sterling, rating, review count, image, the card's delivery and store collection lines, stock status, category path and a flag for paid placements, plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. Currys sends some queries (a category word) to a category page: then redirect_url gives that page, and the results are the products it lists with the same page, sort and filters. A query with no exact match can return a few products the site finds close to it; a search with no result at all returns an empty list.
+Search Currys (currys.co.uk) by free-text query, with the site's sort orders, page size, a price range and the filters it offers for the list (brand, price ranges, delivery or collection and the product's own attributes). Returns one page of products: product number, name, link, brand, barcode number, price and price before the reduction in pounds sterling, the coupon that lowers it (a code, a cashback, a trade-in) and every other offer, rating, review count, image, the card's delivery and store collection lines, stock status, category path and a flag for paid placements, plus the total count, has_next_page and the filter values the site offers, each with the filter string to pass back. With zipCode, a full UK postcode, the delivery and collection lines are for that place, which ships_to names; a postcode Currys does not know fails with an error that says so. Currys sends some queries (a category word) to a category page, and a product number to the page of that product: then redirect_url gives that page, and the results are the products it holds. A query with no exact match can return a few products the site finds close to it; a search with no result at all returns an empty list.
 
 ### How do I automatically search Currys products on currys.co.uk?
 
@@ -58,7 +59,7 @@ You do not need one. "Search Currys products" drives the real currys.co.uk pages
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, filters, page_size, price_max, price_min.
+Required: query. Optional: page, sort, filters, zipCode, page_size, price_max, price_min.
 
 ### What does it return?
 

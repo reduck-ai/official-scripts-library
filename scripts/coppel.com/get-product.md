@@ -1,10 +1,10 @@
 # Get Coppel product
 
-Automatically get Coppel product on coppel.com. Read one product of coppel.com (Mexico) from its page URL, as search-products returns it. Returns its id, SKU, name, brand, price and price before discount in MXN, badges, seller, the Coppel credit installment, its pictures, its stock line and its delivery line as the page writes them, its specifications and description. Coppel shows no rating on its products, so rating and review_count are null. A link to a product that no longer exists fails with a not_found error.
+Automatically get Coppel product on coppel.com. Read one product of coppel.com (Mexico) from its page URL, as search-products returns it. Returns its id, SKU, name, brand, price and price before discount in MXN, badges, seller, the Coppel credit installment, its sizes or other options, the other sellers the page lists with their prices, its pictures, its stock line and its delivery line as the page writes them, the delivery city the page names, its specifications and description. Coppel shows no rating and no coupon on its products, so rating, review_count and coupon are null. A link to a product that no longer exists fails with a not_found error.
 
 - Site: coppel.com
 - Address: `reduck/coppel.com/get-product`
-- Updated: 2026-12-21 (v5)
+- Updated: 2026-12-28 (v7)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,11 +25,12 @@ npx @reduck-ai/cli@latest run --script reduck/coppel.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): Precio de contado, in MXN.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, and what it saves. Null when the page shows none: Coppel's product pages show no coupon, and price already holds the discount of an Oferta.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The delivery block in the page's words, e.g. "Envío gratis* · *Dependerá del domicilio de entrega · Recíbelo entre 2 y 7 días hábiles".
-- `ships_to` (string | null, required): The delivery city the page's header names. Null when none is picked (the header asks "Elige tu ciudad de entrega").
+- `ships_to` (string | null, required): The delivery city the page's header names, e.g. "Ciudad de entrega: IZTAPALAPA,CIUDAD DE MEXICO". Null when it names none (the header asks "Elige tu ciudad de entrega").
 - `condition` (string | null, required)
 - `availability` (string | null, required)
 - `review_count` (integer | null, required)
@@ -38,7 +39,9 @@ npx @reduck-ai/cli@latest run --script reduck/coppel.com/get-product
 - `brand` (string | null, optional)
 - `specs` (array, optional)
 - `badges` (array, optional)
+- `offers` (array, optional): The sellers of this product, as the page lists them under "Otras opciones de compra", the one of price included. Empty when the page lists none.
 - `seller` (string | null, optional)
+- `variants` (array, optional): The options the page lets the shopper pick, such as each size. Empty when there is nothing to pick.
 - `breadcrumb` (array, optional)
 - `list_price` (number | null, optional)
 - `description` (string | null, optional): The description as HTML, as the page holds it.
@@ -50,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/coppel.com/get-product
 
 ### What does "Get Coppel product" do?
 
-Read one product of coppel.com (Mexico) from its page URL, as search-products returns it. Returns its id, SKU, name, brand, price and price before discount in MXN, badges, seller, the Coppel credit installment, its pictures, its stock line and its delivery line as the page writes them, its specifications and description. Coppel shows no rating on its products, so rating and review_count are null. A link to a product that no longer exists fails with a not_found error.
+Read one product of coppel.com (Mexico) from its page URL, as search-products returns it. Returns its id, SKU, name, brand, price and price before discount in MXN, badges, seller, the Coppel credit installment, its sizes or other options, the other sellers the page lists with their prices, its pictures, its stock line and its delivery line as the page writes them, the delivery city the page names, its specifications and description. Coppel shows no rating and no coupon on its products, so rating, review_count and coupon are null. A link to a product that no longer exists fails with a not_found error.
 
 ### How do I automatically get Coppel product on coppel.com?
 
@@ -66,7 +69,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, sku, url, name, brand, price, specs, badges, images, rating, seller, currency, delivery, ships_to, condition, breadcrumb, list_price, description, installment, availability, review_count, store_pickup, ships_to_home, shipping_price.
+It returns id, sku, url, name, brand, price, specs, badges, coupon, images, offers, rating, seller, currency, delivery, ships_to, variants, condition, breadcrumb, list_price, description, installment, availability, review_count, store_pickup, ships_to_home, shipping_price.
 
 ### Do I need to be logged in to coppel.com?
 

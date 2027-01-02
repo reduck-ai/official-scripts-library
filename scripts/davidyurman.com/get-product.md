@@ -1,10 +1,10 @@
 # Get David Yurman product
 
-Automatically get David Yurman product on davidyurman.com. Read one product of the David Yurman US store (davidyurman.com) from its URL or its product id: the id of the page it ends on, name as the page writes it, price of the selected variant and price before a discount when shown, currency, pictures, stock as the store's data gives it, style number, and the colours and sizes offered with the selected and unavailable ones. The store shows no ratings, reviews or delivery line on its product pages: those fields are null. A product that is gone fails with cause "not_found".
+Automatically get David Yurman product on davidyurman.com. Read one product of David Yurman (davidyurman.com) from its URL or its product id, for a shipping country the site offers (US by default, or CA, FR, GB, IT, DE): the id of the page it ends on, name, price and the top of a price range, price before a discount when shown, currency, pictures, stock or pre-order line, delivery line and its cost, the country it ships to, style number, details, and the colours and sizes shown with the selected and unavailable ones. High jewelry sold by appointment has a null price, as its page shows none. The store shows no ratings, reviews or coupons: those fields are null. A product that is gone, or not sold in that country, fails with cause "not_found".
 
 - Site: davidyurman.com
 - Address: `reduck/davidyurman.com/get-product`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -19,6 +19,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidyurman.com/get-product
 
 - `id` (string, optional): The product id (for example 883932261622), as search-products returns it. Used when url is not given.
 - `url` (string, optional): The product page on davidyurman.com, as search-products returns it.
+- `country` (string, optional): Country code of the delivery, which sets the store, its prices and its currency: US, CA, FR, GB, IT or DE, the countries of the site's picker. By default the country of the url, else US.
 
 ## Output
 
@@ -28,12 +29,19 @@ npx @reduck-ai/cli@latest run --script reduck/davidyurman.com/get-product
 - `price` (number | null, required)
 - `images` (array, required)
 - `currency` (string | null, required)
+- `upc` (string | null, optional)
+- `badge` (string | null, optional)
 - `sizes` (array, optional)
 - `colors` (array, optional)
+- `coupon` (string | null, optional)
 - `rating` (number | null, optional)
+- `details` (array, optional)
 - `delivery` (string | null, optional)
 - `in_stock` (boolean | null, optional)
+- `ships_to` (string | null, optional)
 - `condition` (string | null, optional)
+- `price_max` (number | null, optional)
+- `collection` (string | null, optional)
 - `list_price` (number | null, optional)
 - `price_text` (string | null, optional)
 - `availability` (string | null, optional)
@@ -45,7 +53,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidyurman.com/get-product
 
 ### What does "Get David Yurman product" do?
 
-Read one product of the David Yurman US store (davidyurman.com) from its URL or its product id: the id of the page it ends on, name as the page writes it, price of the selected variant and price before a discount when shown, currency, pictures, stock as the store's data gives it, style number, and the colours and sizes offered with the selected and unavailable ones. The store shows no ratings, reviews or delivery line on its product pages: those fields are null. A product that is gone fails with cause "not_found".
+Read one product of David Yurman (davidyurman.com) from its URL or its product id, for a shipping country the site offers (US by default, or CA, FR, GB, IT, DE): the id of the page it ends on, name, price and the top of a price range, price before a discount when shown, currency, pictures, stock or pre-order line, delivery line and its cost, the country it ships to, style number, details, and the colours and sizes shown with the selected and unavailable ones. High jewelry sold by appointment has a null price, as its page shows none. The store shows no ratings, reviews or coupons: those fields are null. A product that is gone, or not sold in that country, fails with cause "not_found".
 
 ### How do I automatically get David Yurman product on davidyurman.com?
 
@@ -57,11 +65,11 @@ You do not need one. "Get David Yurman product" drives the real davidyurman.com 
 
 ### What information do I need to provide?
 
-Optional: id, url.
+Optional: id, url, country.
 
 ### What does it return?
 
-It returns id, url, name, price, sizes, colors, images, rating, currency, delivery, in_stock, condition, list_price, price_text, availability, review_count, style_number, shipping_price.
+It returns id, upc, url, name, badge, price, sizes, colors, coupon, images, rating, details, currency, delivery, in_stock, ships_to, condition, price_max, collection, list_price, price_text, availability, review_count, style_number, shipping_price.
 
 ### Do I need to be logged in to davidyurman.com?
 

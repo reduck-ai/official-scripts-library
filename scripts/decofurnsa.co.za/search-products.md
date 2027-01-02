@@ -4,7 +4,7 @@ Automatically search Decofurn furniture on decofurnsa.co.za. Search Decofurn (de
 
 - Site: decofurnsa.co.za
 - Address: `reduck/decofurnsa.co.za/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

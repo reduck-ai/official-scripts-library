@@ -1,10 +1,10 @@
 # List Crate & Barrel deals
 
-Automatically list Crate & Barrel deals on crateandbarrel.com. List the products of Crate & Barrel's Sale section (crateandbarrel.com, US), 100 a page: id, name, link, sale price, regular price, the site's price label (Sale, Clearance), pictures, rating, review count, free shipping and stock codes. Optional: one tab of the Sale section (Clearance, a seasonal sale) by its id from tabs, and a sort. Returns the tabs of the Sale section with their product counts.
+Automatically list Crate & Barrel deals on crateandbarrel.com. List the products of Crate & Barrel's Sale section (crateandbarrel.com, US), 100 a page: id, name, link, sale price, regular price, the site's price label (Sale, Clearance), promo code, the lines the site puts on each (Lowest Price of the Year!), pictures, rating, review count, free shipping, final sale and stock codes. Optional: one tab of the Sale section (Clearance, a seasonal sale) by its id from tabs, and a sort. Returns the tabs of the Sale section with their product counts.
 
 - Site: crateandbarrel.com
 - Address: `reduck/crateandbarrel.com/list_deals`
-- Updated: 2026-12-14 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/crateandbarrel.com/list_deals
 
 ### What does "List Crate & Barrel deals" do?
 
-List the products of Crate & Barrel's Sale section (crateandbarrel.com, US), 100 a page: id, name, link, sale price, regular price, the site's price label (Sale, Clearance), pictures, rating, review count, free shipping and stock codes. Optional: one tab of the Sale section (Clearance, a seasonal sale) by its id from tabs, and a sort. Returns the tabs of the Sale section with their product counts.
+List the products of Crate & Barrel's Sale section (crateandbarrel.com, US), 100 a page: id, name, link, sale price, regular price, the site's price label (Sale, Clearance), promo code, the lines the site puts on each (Lowest Price of the Year!), pictures, rating, review count, free shipping, final sale and stock codes. Optional: one tab of the Sale section (Clearance, a seasonal sale) by its id from tabs, and a sort. Returns the tabs of the Sale section with their product counts.
 
 ### How do I automatically list Crate & Barrel deals on crateandbarrel.com?
 

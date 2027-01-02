@@ -4,7 +4,7 @@ Automatically list Columbia deals on columbia.com. List the reduced products of 
 
 - Site: columbia.com
 - Address: `reduck/columbia.com/list_deals`
-- Updated: 2026-12-30 (v1)
+- Updated: 2027-01-01 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

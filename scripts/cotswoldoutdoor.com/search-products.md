@@ -1,10 +1,10 @@
 # Search Cotswold Outdoor products
 
-Automatically search Cotswold Outdoor products on cotswoldoutdoor.com. Search Cotswold Outdoor (cotswoldoutdoor.com, the UK outdoor clothing and equipment shop) by free-text query, with the shop's own sort orders, price range and filters. Returns one page of up to 48 product cards in page order, each with its name, brand, colour, price in pounds, price before a discount (RRP or the shop's former price), discount and other labels, rating, review count, sizes in stock, other colours and pictures. A product can appear once per colour. For a general word or a brand (tent, patagonia), the shop opens a category or brand page instead of results: its products are then returned, and url is that page. When the shop corrects a spelling, searched_for gives the words it used. No match gives an empty list. Set include_filters to get the filters the shop offers for this search. Cards show no stock line, delivery or place: Get Cotswold Outdoor product gives them.
+Automatically search Cotswold Outdoor products on cotswoldoutdoor.com. Search Cotswold Outdoor (cotswoldoutdoor.com, the UK outdoor clothing and equipment shop) by free-text query, with the shop's own sort orders, price range and filters. Returns one page of up to 48 product cards in page order, each with its name, brand, colour, price in pounds, price before a discount (RRP or the shop's former price), coupon, discount and other labels, rating, review count, sizes in stock, other colours and pictures. A product can appear once per colour. For a general word or a brand (tent, patagonia), the shop opens a category or brand page instead of results: its products are then returned, and url is that page. When the shop corrects a spelling, searched_for gives the words it used. No match gives an empty list. Set include_filters to get the filters the shop offers for this search. zipCode, a UK postcode, sets the place of the shop's store picker: stores then lists the nearest stores, with how many products of the search each has. Pass one of their ids as store_id to list only what that store has in stock. Cards show no stock line or delivery: Get Cotswold Outdoor product gives them.
 
 - Site: cotswoldoutdoor.com
 - Address: `reduck/cotswoldoutdoor.com/search-products`
-- Updated: 2026-12-25 (v1)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -22,6 +22,8 @@ npx @reduck-ai/cli@latest run --script reduck/cotswoldoutdoor.com/search-product
 - `sort` (string, optional): Sort order: bestselling (the shop's default), price, date_first_online,desc (newest first), average_rating,desc (best rated first) or uk_v_saving_percentage,desc (highest discount first).
 - `limit` (integer, optional): The most products to return from the page.
 - `filters` (array, optional): The shop's filters as group:value, for example uk_fh_gender:womens;unisex. Take them from filters of an earlier call with include_filters. Values of one group are alternatives; different groups all apply. For a group with min and max: group:[min;max].
+- `zipCode` (string, optional): A UK postcode (LS1 4DY), set in the shop's store picker: stores then lists the nearest stores, with how many products of this search each has in stock, and ships_to names the place. The products listed stay the same: pass store_id to keep those of one store.
+- `store_id` (integer, optional): Keep only the products in stock in this store, with the sizes it has. Take the id from stores of an earlier call with zipCode.
 - `price_max` (number, optional): Maximum price, in pounds.
 - `price_min` (number, optional): Minimum price, in pounds.
 - `include_filters` (boolean, optional): Also return the filters the shop offers for this search, with their values.
@@ -36,6 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/cotswoldoutdoor.com/search-product
 - `has_next_page` (boolean, required)
 - `total_results` (integer, required)
 - `title` (string | null, optional): The name of the category or brand page the shop opened instead of results. Null for search results.
+- `stores` (array | null, optional): The stores of the shop, nearest to zipCode first. Null without zipCode.
 - `filters` (array | null, optional): The filters the shop offers for this search, when include_filters is set. Null otherwise.
 - `searched_for` (string | null, optional): The words the shop searched instead of the query, when it corrected or shortened it. Null otherwise.
 
@@ -43,7 +46,7 @@ npx @reduck-ai/cli@latest run --script reduck/cotswoldoutdoor.com/search-product
 
 ### What does "Search Cotswold Outdoor products" do?
 
-Search Cotswold Outdoor (cotswoldoutdoor.com, the UK outdoor clothing and equipment shop) by free-text query, with the shop's own sort orders, price range and filters. Returns one page of up to 48 product cards in page order, each with its name, brand, colour, price in pounds, price before a discount (RRP or the shop's former price), discount and other labels, rating, review count, sizes in stock, other colours and pictures. A product can appear once per colour. For a general word or a brand (tent, patagonia), the shop opens a category or brand page instead of results: its products are then returned, and url is that page. When the shop corrects a spelling, searched_for gives the words it used. No match gives an empty list. Set include_filters to get the filters the shop offers for this search. Cards show no stock line, delivery or place: Get Cotswold Outdoor product gives them.
+Search Cotswold Outdoor (cotswoldoutdoor.com, the UK outdoor clothing and equipment shop) by free-text query, with the shop's own sort orders, price range and filters. Returns one page of up to 48 product cards in page order, each with its name, brand, colour, price in pounds, price before a discount (RRP or the shop's former price), coupon, discount and other labels, rating, review count, sizes in stock, other colours and pictures. A product can appear once per colour. For a general word or a brand (tent, patagonia), the shop opens a category or brand page instead of results: its products are then returned, and url is that page. When the shop corrects a spelling, searched_for gives the words it used. No match gives an empty list. Set include_filters to get the filters the shop offers for this search. zipCode, a UK postcode, sets the place of the shop's store picker: stores then lists the nearest stores, with how many products of the search each has. Pass one of their ids as store_id to list only what that store has in stock. Cards show no stock line or delivery: Get Cotswold Outdoor product gives them.
 
 ### How do I automatically search Cotswold Outdoor products on cotswoldoutdoor.com?
 
@@ -55,11 +58,11 @@ You do not need one. "Search Cotswold Outdoor products" drives the real cotswold
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort, limit, filters, price_max, price_min, include_filters.
+Required: query. Optional: page, sort, limit, filters, zipCode, store_id, price_max, price_min, include_filters.
 
 ### What does it return?
 
-It returns url, page, items, query, title, filters, currency, searched_for, has_next_page, total_results.
+It returns url, page, items, query, title, stores, filters, currency, searched_for, has_next_page, total_results.
 
 ### Do I need to be logged in to cotswoldoutdoor.com?
 

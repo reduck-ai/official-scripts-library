@@ -1,10 +1,10 @@
 # Search Cosmos Sport products
 
-Automatically search Cosmos Sport products on cosmossport.gr. Search the Greek sports shop Cosmos Sport (cosmossport.gr) by free text or product code, with the site's own sort orders, price range and filters (category, type, size, gender, brand, sport, colour…). Returns one page of results in items: id, url, name, brand, price, the reference price and discount the card shows, pictures, labels (for example SALE or LAST SIZE), number of colours and the sizes on sale, with the total and has_next_page. Set include_filters to get the filters of this search, whose values filters takes. A search with no match, or a page past the last one, returns no items. Result cards show no stock line, rating or delivery, so these fields are null: Get Cosmos Sport product gives them. Prices are in euros, for the shop's delivery in Greece.
+Automatically search Cosmos Sport products on cosmossport.gr. Search the Greek sports shop Cosmos Sport (cosmossport.gr) by free text or product code, with the site's own sort orders, price range and filters (category, type, size, gender, brand, sport, colour…). Returns one page of results in items: id, url, name, brand, price, the reference price and discount the card shows, pictures, labels (for example SALE or LAST SIZE), number of colours and the sizes on sale, with the total and has_next_page. Set include_filters to get the filters of this search, whose values filters takes. A search with no match, or a page past the last one, returns no items. Result cards show no stock line, rating, offer or delivery, so these fields (coupon included) are null: Get Cosmos Sport product gives them. Prices are in euros, for the shop's delivery in Greece.
 
 - Site: cosmossport.gr
 - Address: `reduck/cosmossport.gr/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -42,7 +42,7 @@ npx @reduck-ai/cli@latest run --script reduck/cosmossport.gr/search-products
 
 ### What does "Search Cosmos Sport products" do?
 
-Search the Greek sports shop Cosmos Sport (cosmossport.gr) by free text or product code, with the site's own sort orders, price range and filters (category, type, size, gender, brand, sport, colour…). Returns one page of results in items: id, url, name, brand, price, the reference price and discount the card shows, pictures, labels (for example SALE or LAST SIZE), number of colours and the sizes on sale, with the total and has_next_page. Set include_filters to get the filters of this search, whose values filters takes. A search with no match, or a page past the last one, returns no items. Result cards show no stock line, rating or delivery, so these fields are null: Get Cosmos Sport product gives them. Prices are in euros, for the shop's delivery in Greece.
+Search the Greek sports shop Cosmos Sport (cosmossport.gr) by free text or product code, with the site's own sort orders, price range and filters (category, type, size, gender, brand, sport, colour…). Returns one page of results in items: id, url, name, brand, price, the reference price and discount the card shows, pictures, labels (for example SALE or LAST SIZE), number of colours and the sizes on sale, with the total and has_next_page. Set include_filters to get the filters of this search, whose values filters takes. A search with no match, or a page past the last one, returns no items. Result cards show no stock line, rating, offer or delivery, so these fields (coupon included) are null: Get Cosmos Sport product gives them. Prices are in euros, for the shop's delivery in Greece.
 
 ### How do I automatically search Cosmos Sport products on cosmossport.gr?
 

@@ -4,7 +4,7 @@ Automatically search Cricket Wireless phones on cricketwireless.com. Search the 
 
 - Site: cricketwireless.com
 - Address: `reduck/cricketwireless.com/search-products`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get an Adorama product on adorama.com. Read one Adorama.com produc
 
 - Site: adorama.com
 - Address: `reduck/adorama.com/get-product`
-- Updated: 2026-12-30 (v3)
+- Updated: 2027-01-01 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

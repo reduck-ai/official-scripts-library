@@ -4,7 +4,7 @@ Automatically search About You products on aboutyou.de. Search the About You Ger
 
 - Site: aboutyou.de
 - Address: `reduck/aboutyou.de/search-products`
-- Updated: 2026-12-28 (v3)
+- Updated: 2027-01-01 (v5)
 - Author: Reduck AI (reduck)
 
 ## Run it

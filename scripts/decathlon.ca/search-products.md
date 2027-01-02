@@ -4,7 +4,7 @@ Automatically search Decathlon Canada products on decathlon.ca. Search Decathlon
 
 - Site: decathlon.ca
 - Address: `reduck/decathlon.ca/search-products`
-- Updated: 2026-12-25 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it

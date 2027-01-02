@@ -1,10 +1,10 @@
 # List Banggood flash deals
 
-Automatically list Banggood flash deals on banggood.com. List the deals on Banggood's Flash Deals page, 30 at a time: each product's id, name, URL, image, deal price and price before the deal (numbers and Banggood's labels), discount percent, currency, rating, units sold, ship-from warehouse, deal start and end time, and the New User Bonus and first-units flags. By default it reads the page's main deals grid; pass category (an id from categories) to keep one category, and next_cursor back as cursor for the next page (null after the last). Pass tab (an id from tabs) to read one product section of the page instead, such as a limited first-units offer. Returns the page's tabs and categories, which change with Banggood's events. Prices follow the store's currency for the browser (USD in the US).
+Automatically list Banggood flash deals on banggood.com. List the deals on Banggood's Flash Deals page, 30 at a time: each product's id, name, URL, image, deal price and price before the deal (numbers and Banggood's labels), discount percent, currency, rating, units sold, ship-from warehouse, deal start and end time, and the New User Bonus and first-units flags. By default it reads the page's main deals grid; pass category (an id from categories) to keep one category, and next_cursor back as cursor for the next page (null after the last). Pass tab (an id from tabs) to read one product section of the page instead, such as a limited first-units offer. Returns the page's tabs and categories, which change with Banggood's events. Prices are in US dollars.
 
 - Site: banggood.com
 - Address: `reduck/banggood.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2027-01-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -37,7 +37,7 @@ npx @reduck-ai/cli@latest run --script reduck/banggood.com/list_deals
 
 ### What does "List Banggood flash deals" do?
 
-List the deals on Banggood's Flash Deals page, 30 at a time: each product's id, name, URL, image, deal price and price before the deal (numbers and Banggood's labels), discount percent, currency, rating, units sold, ship-from warehouse, deal start and end time, and the New User Bonus and first-units flags. By default it reads the page's main deals grid; pass category (an id from categories) to keep one category, and next_cursor back as cursor for the next page (null after the last). Pass tab (an id from tabs) to read one product section of the page instead, such as a limited first-units offer. Returns the page's tabs and categories, which change with Banggood's events. Prices follow the store's currency for the browser (USD in the US).
+List the deals on Banggood's Flash Deals page, 30 at a time: each product's id, name, URL, image, deal price and price before the deal (numbers and Banggood's labels), discount percent, currency, rating, units sold, ship-from warehouse, deal start and end time, and the New User Bonus and first-units flags. By default it reads the page's main deals grid; pass category (an id from categories) to keep one category, and next_cursor back as cursor for the next page (null after the last). Pass tab (an id from tabs) to read one product section of the page instead, such as a limited first-units offer. Returns the page's tabs and categories, which change with Banggood's events. Prices are in US dollars.
 
 ### How do I automatically list Banggood flash deals on banggood.com?
 

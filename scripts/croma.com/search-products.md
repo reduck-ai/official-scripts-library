@@ -4,7 +4,7 @@ Automatically search Croma products on croma.com. Search Croma (India) by keywor
 
 - Site: croma.com
 - Address: `reduck/croma.com/search-products`
-- Updated: 2026-12-21 (v7)
+- Updated: 2026-12-28 (v9)
 - Author: Reduck AI (reduck)
 
 ## About

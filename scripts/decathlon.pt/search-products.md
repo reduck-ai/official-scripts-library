@@ -4,7 +4,7 @@ Automatically search Decathlon Portugal products on decathlon.pt. Search Decathl
 
 - Site: decathlon.pt
 - Address: `reduck/decathlon.pt/search-products`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

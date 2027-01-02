@@ -4,7 +4,7 @@ Automatically get Dedeman product on dedeman.ro. Read one product of dedeman.ro,
 
 - Site: dedeman.ro
 - Address: `reduck/dedeman.ro/get-product`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-28 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,10 +25,12 @@ npx @reduck-ai/cli@latest run --script reduck/dedeman.ro/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price to pay, in RON.
-- `images` (array, required)
+- `coupon` (null, required): Null: Dedeman's product page shows no coupon or voucher to apply.
+- `images` (array, required): The pictures of the gallery, main one first, at the size the page draws (700 px).
 - `rating` (number | null, required): Average stars out of 5, as drawn. Null when nobody rated it.
 - `currency` (string | null, required)
 - `delivery` (null, required): Null: the page shows a delivery line only once a locality is picked.
+- `ships_to` (null, required): Null: the page names a place only once the shopper picks a county and a locality, and delivers within Romania only.
 - `condition` (null, required): Null: Dedeman states no condition.
 - `availability` (string | null, required): The stock label of the online offer (for example "În stoc"), else its first availability line.
 - `review_count` (integer | null, required)
@@ -59,7 +61,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, url, name, price, images, rating, currency, delivery, condition, list_price, price_note, price_unit, price_label, availability, review_count, shipping_price, availability_lines.
+It returns id, url, name, price, coupon, images, rating, currency, delivery, ships_to, condition, list_price, price_note, price_unit, price_label, availability, review_count, shipping_price, availability_lines.
 
 ### Do I need to be logged in to dedeman.ro?
 

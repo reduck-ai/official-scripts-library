@@ -1,10 +1,10 @@
 # List dealnews deals
 
-Automatically list dealnews deals on dealnews.com. Lists the deals dealnews (dealnews.com) shows now, one page at a time as the site pages them (20 to 40 deals): all its deals by default (its home page), or the deals of one of its categories (Electronics, Computers…) by the id from tabs. Each deal: id, title, store, price line as written ("$26", "Up to 80% off") with the price and the price before it as numbers when the card shows them, shipping note, badges (staff pick, Popular Deal, New, Ends Today), the verified time, image and dealnews link. Returns the categories in tabs. Pass next_cursor back as cursor for the next page.
+Automatically list dealnews deals on dealnews.com. Lists the deals dealnews (dealnews.com) shows now, one page at a time as the site pages them (20 to 50 deals): all its deals by default (its home page), or the deals of one of its categories (Electronics, Computers…) by the id from tabs. Each deal: id, name, dealnews page, link to the store, store, price line as written ("$26", "Up to 80% off") with the price and the price before it as numbers when it is one product, the coupon the price needs with its codes, shipping line and price, condition, whether it is expired, badges (Popular Deal, New, Ends Today), the verified time, picture and write-up. The price already counts the coupon. Returns the categories in tabs. Pass next_cursor back as cursor for the next page.
 
 - Site: dealnews.com
 - Address: `reduck/dealnews.com/list_deals`
-- Updated: 2026-12-19 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -32,7 +32,7 @@ npx @reduck-ai/cli@latest run --script reduck/dealnews.com/list_deals
 
 ### What does "List dealnews deals" do?
 
-Lists the deals dealnews (dealnews.com) shows now, one page at a time as the site pages them (20 to 40 deals): all its deals by default (its home page), or the deals of one of its categories (Electronics, Computers…) by the id from tabs. Each deal: id, title, store, price line as written ("$26", "Up to 80% off") with the price and the price before it as numbers when the card shows them, shipping note, badges (staff pick, Popular Deal, New, Ends Today), the verified time, image and dealnews link. Returns the categories in tabs. Pass next_cursor back as cursor for the next page.
+Lists the deals dealnews (dealnews.com) shows now, one page at a time as the site pages them (20 to 50 deals): all its deals by default (its home page), or the deals of one of its categories (Electronics, Computers…) by the id from tabs. Each deal: id, name, dealnews page, link to the store, store, price line as written ("$26", "Up to 80% off") with the price and the price before it as numbers when it is one product, the coupon the price needs with its codes, shipping line and price, condition, whether it is expired, badges (Popular Deal, New, Ends Today), the verified time, picture and write-up. The price already counts the coupon. Returns the categories in tabs. Pass next_cursor back as cursor for the next page.
 
 ### How do I automatically list dealnews deals on dealnews.com?
 

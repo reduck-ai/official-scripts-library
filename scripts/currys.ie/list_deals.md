@@ -1,10 +1,10 @@
 # List Currys Ireland deals
 
-Automatically list Currys Ireland deals on currys.ie. List the products of the deals page of Currys Ireland (currys.ie), one page at a time: product number, name, link, brand, barcode number, price and price before the reduction in euros, the saving as the card writes it (for example "Save €30.00"), rating, review count, image, key features, the card's delivery and store collection lines, stock status, category path and a flag for paid placements, plus the total count and has_next_page. Returns the sections of the deals page (Laptops & Computing, TVs, Mobile Phones...), each with the id to pass back as tab to list that section only; without tab, it lists all the deals. Takes the site's sort orders and page sizes. A page past the last one returns an empty list.
+Automatically list Currys Ireland deals on currys.ie. List the products of the deals page of Currys Ireland (currys.ie), one page at a time: product number, name, link, brand, barcode number, price and price before the reduction in euros, the saving as the card writes it (for example "Save €30.00"), the coupon or voucher code that lowers the price, the card's offer line, rating, review count, image, key features, the card's delivery and store collection lines, stock status, category path and a flag for paid placements, plus the total count and has_next_page. Returns the sections of the deals page (Laptops & Computing, TVs, Mobile Phones...), each with the id to pass back as tab to list that section only; without tab, it lists all the deals. Takes the site's sort orders and page sizes. A page past the last one returns an empty list.
 
 - Site: currys.ie
 - Address: `reduck/currys.ie/list_deals`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -39,7 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/currys.ie/list_deals
 
 ### What does "List Currys Ireland deals" do?
 
-List the products of the deals page of Currys Ireland (currys.ie), one page at a time: product number, name, link, brand, barcode number, price and price before the reduction in euros, the saving as the card writes it (for example "Save €30.00"), rating, review count, image, key features, the card's delivery and store collection lines, stock status, category path and a flag for paid placements, plus the total count and has_next_page. Returns the sections of the deals page (Laptops & Computing, TVs, Mobile Phones...), each with the id to pass back as tab to list that section only; without tab, it lists all the deals. Takes the site's sort orders and page sizes. A page past the last one returns an empty list.
+List the products of the deals page of Currys Ireland (currys.ie), one page at a time: product number, name, link, brand, barcode number, price and price before the reduction in euros, the saving as the card writes it (for example "Save €30.00"), the coupon or voucher code that lowers the price, the card's offer line, rating, review count, image, key features, the card's delivery and store collection lines, stock status, category path and a flag for paid placements, plus the total count and has_next_page. Returns the sections of the deals page (Laptops & Computing, TVs, Mobile Phones...), each with the id to pass back as tab to list that section only; without tab, it lists all the deals. Takes the site's sort orders and page sizes. A page past the last one returns an empty list.
 
 ### How do I automatically list Currys Ireland deals on currys.ie?
 

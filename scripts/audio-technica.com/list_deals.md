@@ -4,7 +4,7 @@ Automatically list Audio-Technica US deals on audio-technica.com. List the produ
 
 - Site: audio-technica.com
 - Address: `reduck/audio-technica.com/list_deals`
-- Updated: 2026-12-08 (v1)
+- Updated: 2027-01-02 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get a Courir France product on courir.com. Read one product of Cou
 
 - Site: courir.com
 - Address: `reduck/courir.com/get-product`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,14 +28,19 @@ npx @reduck-ai/cli@latest run --script reduck/courir.com/get-product
 - `price` (number | null, required): Price in euros, VAT included; the lowest price of the sizes when price_from is true.
 - `sizes` (array, required): The sizes of the product, in the page's order.
 - `colors` (array, required): The colours of the model, each a product of its own.
+- `coupon` (string | null, required): The myCOURIR member offer the page shows beside the price, in its words (for example Rejoignez myCOURIR : jusqu'à -40% sur vos achats.); null when it shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5; null when nobody rated the product.
-- `reviews` (array, required): The reviews the page shows (the first 8, newest first); empty when there is none.
+- `reviews` (array | null, required): The reviews the page shows (the first 8, newest first); empty when there is none; null when the page did not draw its reviews this run.
 - `currency` (string | null, required): EUR.
+- `delivery` (string | null, required): Null: the page shows no home delivery line, only free delivery to a store.
+- `ships_to` (string | null, required): Null: the page names no place; delivery is for France.
+- `condition` (string | null, required): Null: the page shows no condition.
 - `list_price` (number | null, required): The struck-through price; null when the page shows none.
 - `product_id` (string, required): Courir product number.
 - `availability` (string | null, required): InStock or OutOfStock, as the page declares it for the product.
 - `review_count` (integer, required)
+- `shipping_price` (number | null, required): Null: the page shows no home delivery price.
 - `color` (string | null, optional): The colour of this product, as the page writes it.
 - `labels` (array, optional): The badges on the pictures, for example Christmas Fever or Outlet.
 - `category` (string | null, optional): The category path, for example Homme / CHAUSSURES / SNEAKERS.
@@ -64,7 +69,7 @@ Optional: url, product_id.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, sizes, colors, images, labels, rating, reviews, category, currency, list_price, price_from, product_id, composition, description, availability, review_count, discount_label.
+It returns url, name, brand, color, price, sizes, colors, coupon, images, labels, rating, reviews, category, currency, delivery, ships_to, condition, list_price, price_from, product_id, composition, description, availability, review_count, discount_label, shipping_price.
 
 ### Do I need to be logged in to courir.com?
 

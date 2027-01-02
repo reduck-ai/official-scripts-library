@@ -4,7 +4,7 @@ Automatically search Courir France products on courir.com. Search Courir France 
 
 - Site: courir.com
 - Address: `reduck/courir.com/search-products`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

@@ -4,7 +4,7 @@ Automatically get Decathlon Portugal product on decathlon.pt. Fetch one Decathlo
 
 - Site: decathlon.pt
 - Address: `reduck/decathlon.pt/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.pt/get-product
 
 - `url` (string, required): The link of the product page read, without its query: the form this script takes.
 - `name` (string | null, required): The product name, as the page writes it.
-- `price` (number | null, required): The price the page shows before a size is picked, in euros (the price of each size is in variants). Null when the page shows none.
+- `price` (number | null, required): The price the page shows before a size is picked, in euros, without the coupon (the price of each size is in variants). Null when the page shows none.
+- `coupon` (string | null, required): What the shopper must do to pay less than price and what it saves, in the page's words, with its dates when shown: type a code, buy several units, or buy a larger quantity (with the price of each quantity). Several are separated by a semicolon. Null when the page shows none.
 - `images` (array, required): Every picture of the color the link opens, main one first.
 - `rating` (number | null, required): Average stars out of 5, as the page shows it. Null when no one rated it.
 - `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
@@ -70,7 +71,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, badges, images, rating, seller, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, price_notes, availability, other_colors, review_count, item_group_id, discount_label, shipping_price, condition_options.
+It returns url, name, brand, color, price, badges, coupon, images, rating, seller, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, price_notes, availability, other_colors, review_count, item_group_id, discount_label, shipping_price, condition_options.
 
 ### Do I need to be logged in to decathlon.pt?
 

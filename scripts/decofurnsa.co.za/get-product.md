@@ -4,7 +4,7 @@ Automatically get Decofurn product on decofurnsa.co.za. Read one product page of
 
 - Site: decofurnsa.co.za
 - Address: `reduck/decofurnsa.co.za/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/decofurnsa.co.za/get-product
 - `name` (string, required)
 - `sku` (string | null, optional)
 - `price` (number | null, optional)
+- `coupon` (string | null, optional): Null: Decofurn's product pages show no coupon or promo code.
 - `images` (array, optional)
 - `rating` (number | null, optional): Out of 5. Null when no one rated it.
 - `reviews` (array, optional): The first reviews, as the page shows them.
@@ -66,7 +67,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, sku, url, name, price, images, rating, reviews, currency, delivery, in_stock, ships_to, variants, condition, list_price, description, availability, product_type, review_count, discount_label, shipping_price, specifications, rating_breakdown, selected_variant.
+It returns id, sku, url, name, price, coupon, images, rating, reviews, currency, delivery, in_stock, ships_to, variants, condition, list_price, description, availability, product_type, review_count, discount_label, shipping_price, specifications, rating_breakdown, selected_variant.
 
 ### Do I need to be logged in to decofurnsa.co.za?
 

@@ -4,7 +4,7 @@ Automatically get a Crutchfield product on crutchfield.com. Read one Crutchfield
 
 - Site: crutchfield.com
 - Address: `reduck/crutchfield.com/get-product`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/crutchfield.com/get-product
 - `brand` (string | null, optional): Brand.
 - `price` (number | null, optional): Price in US dollars; null when the page shows no amount.
 - `title` (string | null, optional): Product title, the same as name.
+- `coupon` (string | null, optional): The offers Crutchfield shows beside the price, in its words, separated by "; ": what to buy with the product to save, e.g. Save $100 with select Sony 4K TVs; Save $100 on a Sony BRAVIA Theater Sub bundle. Null when it shows none.
 - `images` (array, optional): Pictures of the product.
 - `rating` (number | null, optional): Average rating out of 5.
 - `details` (string | null, optional): Details text of the page (features and specifications), as plain text.
@@ -80,7 +81,7 @@ Optional: sku, url, zipCode.
 
 ### What does it return?
 
-It returns sku, url, gtin, name, unit, brand, price, title, images, rating, details, category, currency, delivery, mfr_part, overview, ships_to, subtitle, variants, condition, image_url, variation, dimensions, highlights, in_the_box, list_price, price_label, availability, review_count, savings_note, stock_status, discount_label, shipping_price, list_price_label, declared_condition, declared_availability.
+It returns sku, url, gtin, name, unit, brand, price, title, coupon, images, rating, details, category, currency, delivery, mfr_part, overview, ships_to, subtitle, variants, condition, image_url, variation, dimensions, highlights, in_the_box, list_price, price_label, availability, review_count, savings_note, stock_status, discount_label, shipping_price, list_price_label, declared_condition, declared_availability.
 
 ### Do I need to be logged in to crutchfield.com?
 

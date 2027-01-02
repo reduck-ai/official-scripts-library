@@ -1,10 +1,10 @@
 # Get David Jones product
 
-Automatically get David Jones product on davidjones.com. Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, colours and sizes with what is available, pictures, description, the stock or delivery-only line, and the average rating with its review count. zipCode, an Australian postcode, sets the place as the page's Delivery panel does: ships_to names it ("Melbourne VIC 3000, Australia"), delivery is the first delivery option and delivery_options holds them all with their price, for the first size in stock. shipping_price is null when that option depends on an order total ("FREE for orders over $100"). Without zipCode, the page names no place and delivery is its general line, when it shows one. A postcode the site does not know is refused, and a product that is gone fails with cause not_found.
+Automatically get David Jones product on davidjones.com. Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, coupon when the shopper must act to pay less ("BUY 2 FOR $59 EACH", with its terms), every offer of the page, colours and sizes with what is available, pictures, description, the stock or delivery-only line, and the average rating with its review count. zipCode, an Australian postcode, sets the place as the page's Delivery panel does: ships_to names it ("Melbourne VIC 3000, Australia"), delivery is the first delivery option and delivery_options holds them all with their price, for the first size in stock. shipping_price is null when that option depends on an order total ("FREE for orders over $100"). Without zipCode, the page names no place and delivery is its general line, when it shows one. A postcode the site does not know is refused, and a product that is gone fails with cause not_found.
 
 - Site: davidjones.com
 - Address: `reduck/davidjones.com/get-product`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price the page shows first (the sale price when there is one; the lowest of a range).
+- `coupon` (string | null, required): What to do to pay less than price, with its terms, for example "BUY 2 FOR $59 EACH - Buy 2 or more^ selected full priced polos for $59* Each from Rodd & Gunn. Discount applied in the shopping bag. ...". One per line when there are several. Null when there is none: an offer already in the price is in offers alone.
 - `images` (array, required)
 - `rating` (number | null, required): Average out of 5. Null when nobody rated it.
 - `currency` (string | null, required)
@@ -39,6 +40,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/get-product
 - `brand` (string | null, optional)
 - `sizes` (array, optional): The sizes of the selected colour.
 - `colour` (string | null, optional): The colour the page shows selected.
+- `offers` (array, optional): Every offer the page ties to the product, also those already in the price ("Prices as marked") and bonus gifts.
 - `colours` (array, optional)
 - `in_stock` (boolean | null, optional)
 - `list_price` (number | null, optional)
@@ -55,7 +57,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/get-product
 
 ### What does "Get David Jones product" do?
 
-Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, colours and sizes with what is available, pictures, description, the stock or delivery-only line, and the average rating with its review count. zipCode, an Australian postcode, sets the place as the page's Delivery panel does: ships_to names it ("Melbourne VIC 3000, Australia"), delivery is the first delivery option and delivery_options holds them all with their price, for the first size in stock. shipping_price is null when that option depends on an order total ("FREE for orders over $100"). Without zipCode, the page names no place and delivery is its general line, when it shows one. A postcode the site does not know is refused, and a product that is gone fails with cause not_found.
+Read one product of davidjones.com (Australia, prices in AUD) from its link or its id: brand, name, price, price before the discount and the saving as the page writes it, coupon when the shopper must act to pay less ("BUY 2 FOR $59 EACH", with its terms), every offer of the page, colours and sizes with what is available, pictures, description, the stock or delivery-only line, and the average rating with its review count. zipCode, an Australian postcode, sets the place as the page's Delivery panel does: ships_to names it ("Melbourne VIC 3000, Australia"), delivery is the first delivery option and delivery_options holds them all with their price, for the first size in stock. shipping_price is null when that option depends on an order total ("FREE for orders over $100"). Without zipCode, the page names no place and delivery is its general line, when it shows one. A postcode the site does not know is refused, and a product that is gone fails with cause not_found.
 
 ### How do I automatically get David Jones product on davidjones.com?
 
@@ -71,7 +73,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns id, url, name, badge, brand, price, sizes, colour, images, rating, colours, currency, delivery, in_stock, ships_to, condition, list_price, price_text, price_type, can_deliver, description, availability, review_count, discount_label, shipping_price, list_price_text, delivery_options, can_click_collect.
+It returns id, url, name, badge, brand, price, sizes, colour, coupon, images, offers, rating, colours, currency, delivery, in_stock, ships_to, condition, list_price, price_text, price_type, can_deliver, description, availability, review_count, discount_label, shipping_price, list_price_text, delivery_options, can_click_collect.
 
 ### Do I need to be logged in to davidjones.com?
 

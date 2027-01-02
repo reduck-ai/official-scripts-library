@@ -4,7 +4,7 @@ Automatically search Decathlon Croatia products on decathlon.hr. Search Decathlo
 
 - Site: decathlon.hr
 - Address: `reduck/decathlon.hr/search-products`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

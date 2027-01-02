@@ -4,7 +4,7 @@ Automatically get Cult Beauty UK product on cultbeauty.co.uk. Read one product o
 
 - Site: cultbeauty.co.uk
 - Address: `reduck/cultbeauty.co.uk/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -30,6 +30,7 @@ npx @reduck-ai/cli@latest run --script reduck/cultbeauty.co.uk/get-product
 - `badge` (string | null, optional)
 - `brand` (string | null, optional)
 - `price` (number | null, optional)
+- `coupon` (string | null, optional): A code the page gives to pay less than price, in its words, with its condition (such as a code for new customers). Null when the page shows none.
 - `rating` (number | null, optional)
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional): Null: the product page shows no delivery line of its own.
@@ -66,7 +67,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, badge, brand, price, images, rating, reviews, currency, delivery, ships_to, variants, condition, list_price, price_text, description, availability, review_count, reviews_shown, variant_label, shipping_price, list_price_text.
+It returns id, url, name, badge, brand, price, coupon, images, rating, reviews, currency, delivery, ships_to, variants, condition, list_price, price_text, description, availability, review_count, reviews_shown, variant_label, shipping_price, list_price_text.
 
 ### Do I need to be logged in to cultbeauty.co.uk?
 

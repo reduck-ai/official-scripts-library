@@ -4,7 +4,7 @@ Automatically get Decathlon Croatia product on decathlon.hr. Fetch one Decathlon
 
 - Site: decathlon.hr
 - Address: `reduck/decathlon.hr/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,6 +25,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.hr/get-product
 - `url` (string, required): The product page the browser ended on: the form this script takes.
 - `name` (string | null, required)
 - `price` (number | null, required): The price the page shows, in euros, VAT included.
+- `coupon` (null, required): Always null: the page shows no coupon or code to pay less, and the site takes no voucher.
 - `images` (array, required): The pictures of the page's gallery, main one first.
 - `rating` (number | null, required): Average stars out of 5. Null when no one rated it.
 - `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
@@ -71,7 +72,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, badges, images, rating, seller, stores, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, product_id, description, price_notes, availability, other_colors, review_count, selected_sku, discount_label, shipping_price.
+It returns url, name, brand, color, price, badges, coupon, images, rating, seller, stores, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, product_id, description, price_notes, availability, other_colors, review_count, selected_sku, discount_label, shipping_price.
 
 ### Do I need to be logged in to decathlon.hr?
 

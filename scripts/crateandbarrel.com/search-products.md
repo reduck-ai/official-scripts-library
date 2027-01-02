@@ -4,7 +4,7 @@ Automatically search Crate & Barrel products on crateandbarrel.com. Search the C
 
 - Site: crateandbarrel.com
 - Address: `reduck/crateandbarrel.com/search-products`
-- Updated: 2026-12-14 (v5)
+- Updated: 2026-12-28 (v6)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -24,6 +24,7 @@ npx @reduck-ai/cli@latest run --script reduck/crateandbarrel.com/search-products
 - `query` (string, required): Words to search for, as typed in the site's search box (for example "table lamp"), or a product id.
 - `page` (integer, optional): Page of results, 100 products a page.
 - `sort` (string, optional): Order of the results, as the site's sort menu offers it.
+- `zipCode` (string, optional): A US ZIP code to deliver to, for example 10001. Omit for the ZIP the site picks from the browser's address.
 
 ## Output
 
@@ -40,7 +41,7 @@ npx @reduck-ai/cli@latest run --script reduck/crateandbarrel.com/search-products
 
 ### What does "Search Crate & Barrel products" do?
 
-Search the Crate & Barrel catalogue (crateandbarrel.com, US) for a query and return one page of products (100 a page), in the site's order or a sort of its menu: id, name, link, price, regular price, price label (Sale, Clearance), pictures, rating, review count, free shipping, stock codes, brand, category and colors, with the total number of results.
+Search the Crate & Barrel catalogue (crateandbarrel.com, US) for a query and return one page of products (100 a page), in the site's order or a sort of its menu: id, name, link, price, regular price, price label (Sale, Clearance), promo code, the lines the site puts on each (Bestseller, Lowest Price of the Year!), pictures, rating, review count, free shipping, final sale, stock codes, brand, category and colors, with the total number of results. Optional: a US ZIP code to deliver to.
 
 ### How do I automatically search Crate & Barrel products on crateandbarrel.com?
 
@@ -52,7 +53,7 @@ You do not need one. "Search Crate & Barrel products" drives the real crateandba
 
 ### What information do I need to provide?
 
-Required: query. Optional: page, sort.
+Required: query. Optional: page, sort, zipCode.
 
 ### What does it return?
 

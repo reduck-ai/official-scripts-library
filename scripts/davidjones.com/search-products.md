@@ -1,10 +1,10 @@
 # Search David Jones products
 
-Automatically search David Jones products on davidjones.com. Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), the card's badge (for example "Bestseller"), pictures and average rating. zipCode, an Australian postcode, is looked up in the site's delivery picker, and ships_to names the place it gives ("Melbourne VIC 3000, Australia"); results and prices are the same for every place, and a postcode the site does not know is refused. The cards show no stock or delivery line: Get David Jones product gives them. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item.
+Automatically search David Jones products on davidjones.com. Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), coupon when the shopper must act to pay less ("BUY 2 SAVE 15%"), the card's offer line and badge (for example "Bestseller"), pictures and average rating. zipCode, an Australian postcode, is looked up in the site's delivery picker, and ships_to names the place it gives ("Melbourne VIC 3000, Australia"); results and prices are the same for every place, and a postcode the site does not know is refused. The cards show no stock or delivery line: Get David Jones product gives them. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item.
 
 - Site: davidjones.com
 - Address: `reduck/davidjones.com/search-products`
-- Updated: 2026-12-25 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -38,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/davidjones.com/search-products
 
 ### What does "Search David Jones products" do?
 
-Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), the card's badge (for example "Bestseller"), pictures and average rating. zipCode, an Australian postcode, is looked up in the site's delivery picker, and ships_to names the place it gives ("Melbourne VIC 3000, Australia"); results and prices are the same for every place, and a postcode the site does not know is refused. The cards show no stock or delivery line: Get David Jones product gives them. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item.
+Search davidjones.com (Australia, prices in AUD) by free text, with the site's sort and a page number. Returns one page of up to 24 products: id, URL, brand, name, price, price before the discount and the saving as the card writes it ("You save 50%"), coupon when the shopper must act to pay less ("BUY 2 SAVE 15%"), the card's offer line and badge (for example "Bestseller"), pictures and average rating. zipCode, an Australian postcode, is looked up in the site's delivery picker, and ships_to names the place it gives ("Melbourne VIC 3000, Australia"); results and prices are the same for every place, and a postcode the site does not know is refused. The cards show no stock or delivery line: Get David Jones product gives them. When the site answers a search with one of its category or brand pages, the products of that page are returned and url gives it. An empty list means the site found no item.
 
 ### How do I automatically search David Jones products on davidjones.com?
 

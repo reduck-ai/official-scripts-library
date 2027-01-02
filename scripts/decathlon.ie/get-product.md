@@ -1,10 +1,10 @@
 # Get Decathlon Ireland product
 
-Automatically get Decathlon Ireland product on decathlon.ie. Fetch one Decathlon Ireland (decathlon.ie) product page from its link (as returned by Search Decathlon Ireland products), optionally for an Irish Eircode. Returns the name, brand, description, badges, rating, review count and the reviews the page shows first, the colour the link opens, the price the page shows and the struck-through price before a discount in euros, the notes under the price (promotion dates, lowest price in 30 days), every picture of that colour, the delivery and pickup lines of the page with the Eircode they are for, and the sizes of that colour: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colours of the product with their link. A link that is not a decathlon.ie product page, a link the site sends to another product, and an Eircode the site does not know fail with an error that says so. The site's postcode picker takes only Irish Eircodes.
+Automatically get Decathlon Ireland product on decathlon.ie. Fetch one Decathlon Ireland (decathlon.ie) product page from its link (as returned by Search Decathlon Ireland products), optionally for an Irish Eircode. Returns the name, brand, description, badges, rating, review count and the reviews the page shows first, the colour the link opens, the price the page shows and the struck-through price before a discount in euros, the coupon (what to do to pay less, such as buying several, with the total for each quantity and its dates), the bundles the page sells of the product with others and their total price, the notes under the price (promotion dates, lowest price in 30 days), every picture of that colour, the delivery and pickup lines of the page with the Eircode they are for, and the sizes of that colour: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colours of the product with their link. A link that is not a decathlon.ie product page, a link the site sends to another product, and an Eircode the site does not know fail with an error that says so. The site's postcode picker takes only Irish Eircodes.
 
 - Site: decathlon.ie
 - Address: `reduck/decathlon.ie/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.ie/get-product
 
 - `url` (string, required): The link of the product page read, without its query: the form this script takes.
 - `name` (string | null, required): The product name, as the page writes it.
-- `price` (number | null, required): The price the page shows before a size is picked, in euros (the price of each size is in variants). Null when the page shows none.
+- `price` (number | null, required): The price the page shows before a size is picked, in euros, without the coupon (the price of each size is in variants). Null when the page shows none.
+- `coupon` (string | null, required): What the shopper must do to pay less than price and what it saves, in the page's words, with its dates when shown: buy several (Buy More for Less, then the total for each quantity, such as 2 for €22.32), type a code or be a member. Several are separated by a semicolon. Null when the page shows none. A set with other products is in bundles.
 - `images` (array, required): Every picture of the colour the link opens, main one first.
 - `rating` (number | null, required): Average stars out of 5, as the page shows it. Null when no one rated it.
 - `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
@@ -32,17 +33,18 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.ie/get-product
 - `ships_to` (string | null, required): The Eircode the home delivery line names, as the page writes it, once one is set: every delivery and pickup line is then for that place. Null when none is set.
 - `variants` (array, required): The sizes of the colour the link opens, in the page's order.
 - `condition` (string | null, required): The second-hand badge of the page, as written, with the grade when the page shows a single one. Null for a new product, as the page then shows none.
+- `list_price` (number | null, required): The struck-through price the page shows beside price, in euros. Null when it shows none.
 - `availability` (string | null, required): The stock badge of the page (Last chance), else the first delivery or pickup line of an option the shopper can get, mode, status and stock as written, else the first line shown. Null when the page shows none.
 - `review_count` (integer | null, required): Null when there are no reviews.
 - `shipping_price` (number | null, required): 0 when the page shows the free home delivery badge. Null otherwise: the page shows no other delivery price, with or without an Eircode.
 - `brand` (string | null, optional)
 - `color` (string | null, optional): The colour the link opens.
-- `badges` (array, optional): The badges above the name, as written (Last chance).
+- `badges` (array, optional): Every badge above the name, as written (Last chance, Bundle Deal), the coupon included.
 - `seller` (string | null, optional): The seller of the offer of price (Decathlon or a marketplace seller).
+- `bundles` (array, optional): The sets the page sells of this product with others (Get the bundle), online only. Empty when it shows none.
 - `reviews` (array | null, optional): The reviews the page shows first. Empty when there are none, null when they did not load.
 - `model_id` (string | null, optional)
 - `fulfilment` (array, optional): Every line of the page's delivery and pickup block, in its order.
-- `list_price` (number | null, optional): The struck-through price the page shows beside price, in euros. Null when it shows none.
 - `description` (string | null, optional)
 - `price_notes` (array, optional): The small lines under the price, as written: the promotion's dates, the lowest price in 30 days. Empty when there are none.
 - `other_colors` (array, optional)
@@ -54,7 +56,7 @@ npx @reduck-ai/cli@latest run --script reduck/decathlon.ie/get-product
 
 ### What does "Get Decathlon Ireland product" do?
 
-Fetch one Decathlon Ireland (decathlon.ie) product page from its link (as returned by Search Decathlon Ireland products), optionally for an Irish Eircode. Returns the name, brand, description, badges, rating, review count and the reviews the page shows first, the colour the link opens, the price the page shows and the struck-through price before a discount in euros, the notes under the price (promotion dates, lowest price in 30 days), every picture of that colour, the delivery and pickup lines of the page with the Eircode they are for, and the sizes of that colour: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colours of the product with their link. A link that is not a decathlon.ie product page, a link the site sends to another product, and an Eircode the site does not know fail with an error that says so. The site's postcode picker takes only Irish Eircodes.
+Fetch one Decathlon Ireland (decathlon.ie) product page from its link (as returned by Search Decathlon Ireland products), optionally for an Irish Eircode. Returns the name, brand, description, badges, rating, review count and the reviews the page shows first, the colour the link opens, the price the page shows and the struck-through price before a discount in euros, the coupon (what to do to pay less, such as buying several, with the total for each quantity and its dates), the bundles the page sells of the product with others and their total price, the notes under the price (promotion dates, lowest price in 30 days), every picture of that colour, the delivery and pickup lines of the page with the Eircode they are for, and the sizes of that colour: each with its sku id, offer id, price and list price, the seller (Decathlon or a marketplace seller), the condition and whether it can be bought. Also lists the other colours of the product with their link. A link that is not a decathlon.ie product page, a link the site sends to another product, and an Eircode the site does not know fail with an error that says so. The site's postcode picker takes only Irish Eircodes.
 
 ### How do I automatically get Decathlon Ireland product on decathlon.ie?
 
@@ -70,7 +72,7 @@ Required: url. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, color, price, badges, images, rating, seller, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, price_notes, availability, other_colors, review_count, item_group_id, discount_label, shipping_price, condition_options.
+It returns url, name, brand, color, price, badges, coupon, images, rating, seller, bundles, reviews, currency, delivery, model_id, ships_to, variants, condition, fulfilment, list_price, description, price_notes, availability, other_colors, review_count, item_group_id, discount_label, shipping_price, condition_options.
 
 ### Do I need to be logged in to decathlon.ie?
 

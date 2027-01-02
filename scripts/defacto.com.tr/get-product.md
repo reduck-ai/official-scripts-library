@@ -4,7 +4,7 @@ Automatically get DeFacto Türkiye product on defacto.com.tr. Read one product o
 
 - Site: defacto.com.tr
 - Address: `reduck/defacto.com.tr/get-product`
-- Updated: 2026-12-26 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -31,6 +31,7 @@ npx @reduck-ai/cli@latest run --script reduck/defacto.com.tr/get-product
 - `color` (string | null, optional)
 - `sizes` (array, optional)
 - `colors` (array, optional)
+- `coupon` (string | null, optional): What the shopper must do to pay less than price, in the page's words. Null: DeFacto's product page shows none.
 - `rating` (number | null, optional)
 - `reviews` (array, optional)
 - `campaign` (string | null, optional)
@@ -71,7 +72,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, url, name, color, price, sizes, colors, images, rating, reviews, campaign, currency, delivery, in_stock, ships_to, condition, long_name, list_price, price_text, breadcrumbs, composition, description, availability, product_code, review_count, shipping_text, shipping_price, list_price_text.
+It returns id, url, name, color, price, sizes, colors, coupon, images, rating, reviews, campaign, currency, delivery, in_stock, ships_to, condition, long_name, list_price, price_text, breadcrumbs, composition, description, availability, product_code, review_count, shipping_text, shipping_price, list_price_text.
 
 ### Do I need to be logged in to defacto.com.tr?
 

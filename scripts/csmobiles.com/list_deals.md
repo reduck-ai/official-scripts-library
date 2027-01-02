@@ -4,7 +4,7 @@ Automatically list CSMobiles deals on csmobiles.com. Lists the products that csm
 
 - Site: csmobiles.com
 - Address: `reduck/csmobiles.com/list_deals`
-- Updated: 2026-12-09 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it

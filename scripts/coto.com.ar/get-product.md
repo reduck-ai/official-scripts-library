@@ -1,10 +1,10 @@
 # Get Coto product
 
-Automatically get Coto product on coto.com.ar. Read one product of Coto (coto.com.ar), the Argentine supermarket that also sells appliances, clothing and homeware, from its link or its id: name, brand, barcode, price in Argentine pesos, the regular price when a discount lowers it, promotions in the site's words, installments, price per litre or kilo, every picture, category path, description and characteristics. price is what any shopper pays for one unit: the lower price of a multi-buy ("Llevando 2", "2x1") or of the Comunidad members programme is in promotions, with its condition. A product out of stock has a null price and the site's own line in availability. Only appliances show how they can be delivered; for other products in stock, availability and delivery are null, and available says whether the product can be ordered. Prices are those Coto shows to a visitor who is not signed in; a delivery address can only be chosen in an account. Coto shows no ratings or reviews. An unknown id fails with cause "not_found".
+Automatically get Coto product on coto.com.ar. Read one product of Coto (coto.com.ar), the Argentine supermarket that also sells appliances, clothing and homeware, from its link or its id: name, brand, barcode, price in Argentine pesos, the regular price when a discount lowers it, promotions in the site's words, installments, price per litre or kilo, every picture, category path, description and characteristics. price is what any shopper pays for one unit. coupon says how to pay less, in the site's words: buy several units ("Llevando 2 70% 2da $4.718,99"), or be a member of the Comunidad programme, sometimes in one payment; promotions gives the same offers in detail. A product out of stock has a null price and the site's own line in availability. Only appliances show how they can be delivered; for other products in stock, availability and delivery are null, and available says whether the product can be ordered. Prices are those Coto shows to a visitor who is not signed in; a delivery address can only be chosen in an account. Coto shows no ratings or reviews. An unknown id fails with cause "not_found".
 
 - Site: coto.com.ar
 - Address: `reduck/coto.com.ar/get-product`
-- Updated: 2026-12-24 (v1)
+- Updated: 2026-12-28 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -26,6 +26,7 @@ npx @reduck-ai/cli@latest run --script reduck/coto.com.ar/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): What any shopper pays for one unit (or one kilo): the discounted price when the discount has no condition, else the regular price. Null when the product is out of stock: its page then shows no price.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, and the price of each unit then, in the site's words with its condition, for example "Llevando 2 70% 2da $4.718,99 (No acumulable con otras promos)" (buy 2) or "1 Pago 20% Con COMUNIDAD pagas $615.999,20 (No acumulable con otras promos)" (members of the Comunidad programme, in one payment). Several are separated by "; ". Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Null: Coto shows no ratings.
 - `currency` (string | null, required)
@@ -54,7 +55,7 @@ npx @reduck-ai/cli@latest run --script reduck/coto.com.ar/get-product
 
 ### What does "Get Coto product" do?
 
-Read one product of Coto (coto.com.ar), the Argentine supermarket that also sells appliances, clothing and homeware, from its link or its id: name, brand, barcode, price in Argentine pesos, the regular price when a discount lowers it, promotions in the site's words, installments, price per litre or kilo, every picture, category path, description and characteristics. price is what any shopper pays for one unit: the lower price of a multi-buy ("Llevando 2", "2x1") or of the Comunidad members programme is in promotions, with its condition. A product out of stock has a null price and the site's own line in availability. Only appliances show how they can be delivered; for other products in stock, availability and delivery are null, and available says whether the product can be ordered. Prices are those Coto shows to a visitor who is not signed in; a delivery address can only be chosen in an account. Coto shows no ratings or reviews. An unknown id fails with cause "not_found".
+Read one product of Coto (coto.com.ar), the Argentine supermarket that also sells appliances, clothing and homeware, from its link or its id: name, brand, barcode, price in Argentine pesos, the regular price when a discount lowers it, promotions in the site's words, installments, price per litre or kilo, every picture, category path, description and characteristics. price is what any shopper pays for one unit. coupon says how to pay less, in the site's words: buy several units ("Llevando 2 70% 2da $4.718,99"), or be a member of the Comunidad programme, sometimes in one payment; promotions gives the same offers in detail. A product out of stock has a null price and the site's own line in availability. Only appliances show how they can be delivered; for other products in stock, availability and delivery are null, and available says whether the product can be ordered. Prices are those Coto shows to a visitor who is not signed in; a delivery address can only be chosen in an account. Coto shows no ratings or reviews. An unknown id fails with cause "not_found".
 
 ### How do I automatically get Coto product on coto.com.ar?
 
@@ -70,7 +71,7 @@ Optional: id, url.
 
 ### What does it return?
 
-It returns id, ean, url, name, brand, price, badges, images, rating, currency, delivery, ships_to, available, condition, attributes, breadcrumb, list_price, promotions, description, availability, installments, review_count, reference_unit, shipping_price, reference_price, delivery_options, price_without_taxes.
+It returns id, ean, url, name, brand, price, badges, coupon, images, rating, currency, delivery, ships_to, available, condition, attributes, breadcrumb, list_price, promotions, description, availability, installments, review_count, reference_unit, shipping_price, reference_price, delivery_options, price_without_taxes.
 
 ### Do I need to be logged in to coto.com.ar?
 

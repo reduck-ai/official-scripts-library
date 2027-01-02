@@ -4,7 +4,7 @@ Automatically search CVS products on cvs.com. Search CVS shop products and get a
 
 - Site: cvs.com
 - Address: `reduck/cvs.com/search-products`
-- Updated: 2026-12-18 (v6)
+- Updated: 2026-12-28 (v8)
 - Author: Reduck AI (reduck)
 
 ## About
@@ -23,6 +23,7 @@ npx @reduck-ai/cli@latest run --script reduck/cvs.com/search-products
 
 - `query` (string, required): The words to search for, as typed in the site's search box, e.g. "vitamin c".
 - `page` (integer, optional): The results page to return, from 1. Each page has about 20 products.
+- `zipCode` (string, optional): A US ZIP code, e.g. "60614": the pickup and delivery lines are then for it, from the nearest CVS store with pickup, which ships_to names. Without it, the site picks the store for the browser's location.
 
 ## Output
 
@@ -37,7 +38,7 @@ npx @reduck-ai/cli@latest run --script reduck/cvs.com/search-products
 
 ### What does "Search CVS products" do?
 
-Search CVS (cvs.com, US) shop products by keyword, one results page of about 20 products at a time; the site may add one sponsored product to a page. Gives each product's id, name, link, brand, price, regular price, unit price, deal, rating, review count, image and number of variants, with the total number of results and pages. A search with no match, or a page after the last one, gives an empty items list. Pharmacy and prescription items are not part of these results.
+Search CVS (cvs.com, US) shop products by keyword, one results page of about 20 products at a time; the site may add a few sponsored products to a page. Gives each product's id, name, link, brand, price, regular price when on sale, unit price, deal, coupon, pickup and delivery lines, rating, review count, image and number of variants, with the total number of results and pages. With a US ZIP code, the pickup and delivery lines are for the nearest store with pickup. A search with no match, or a page after the last one, gives an empty items list; a ZIP code with no store near it gives an error that says so. Pharmacy and prescription items are not part of these results.
 
 ### How do I automatically search CVS products on cvs.com?
 
@@ -49,7 +50,7 @@ You do not need one. "Search CVS products" drives the real cvs.com pages in a br
 
 ### What information do I need to provide?
 
-Required: query. Optional: page.
+Required: query. Optional: page, zipCode.
 
 ### What does it return?
 

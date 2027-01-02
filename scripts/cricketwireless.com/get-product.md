@@ -4,7 +4,7 @@ Automatically get Cricket Wireless product on cricketwireless.com. Read one Cric
 
 - Site: cricketwireless.com
 - Address: `reduck/cricketwireless.com/get-product`
-- Updated: 2026-12-24 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,8 +24,9 @@ npx @reduck-ai/cli@latest run --script reduck/cricketwireless.com/get-product
 - `sku` (string, required): Cricket's SKU of the phone in the selected capacity and color.
 - `url` (string, required): The page read.
 - `name` (string | null, required)
-- `price` (number | null, required): The price the page shows first, in USD.
+- `price` (number | null, required): The price the page shows first, in USD. It includes the offer when offer.selected is true, and holds under price_terms.
 - `specs` (object, required): The spec rows of the page, by name.
+- `coupon` (string | null, required): What the shopper must do to pay less than price, in the page's words: the text of an offer whose box is not ticked. Null when the page shows none, or when its offer is already ticked and so included in price (see offer).
 - `images` (array, required)
 - `options` (array, required)
 - `currency` (string | null, required): USD; null when price is null.
@@ -33,7 +34,7 @@ npx @reduck-ai/cli@latest run --script reduck/cricketwireless.com/get-product
 - `requested_url` (string, required)
 - `os` (string | null, optional)
 - `brand` (string | null, optional)
-- `offer` (object | null, optional): The offer the price comes with, when the page shows one.
+- `offer` (object | null, optional): The offer beside the price, when the page shows one.
 - `rating` (number | null, optional): Null: Cricket shows no rating.
 - `delivery` (string | null, optional): The delivery line, as the page writes it, for example Free 2-business day shipping. The page shows it for a phone that is out of stock too.
 - `ships_to` (string | null, optional): Null: Cricket names no delivery place. Its delivery is one promise for the United States.
@@ -70,7 +71,7 @@ Required: url.
 
 ### What does it return?
 
-It returns os, sku, url, name, brand, offer, price, specs, images, rating, options, currency, delivery, features, ships_to, condition, line_type, list_price, price_text, device_type, price_terms, account_type, availability, review_count, stock_status, customer_type, requested_url, shipping_price.
+It returns os, sku, url, name, brand, offer, price, specs, coupon, images, rating, options, currency, delivery, features, ships_to, condition, line_type, list_price, price_text, device_type, price_terms, account_type, availability, review_count, stock_status, customer_type, requested_url, shipping_price.
 
 ### Do I need to be logged in to cricketwireless.com?
 

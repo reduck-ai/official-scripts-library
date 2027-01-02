@@ -1,10 +1,10 @@
 # Get Currys Ireland product
 
-Automatically get Currys Ireland product on currys.ie. Fetch one Currys Ireland (currys.ie) product page by product number or product link. Returns name, link, brand, barcode number, price and price before the reduction in euros, rating and review count, the stock or delivery line in the page's words, store collection line, condition for a refurbished item, all images, description, key features, category path, delivery cost declared for the product, technical specifications, and every version of the product (color, size) with its own number and price. Give an Eircode to get the delivery, its cost when the page shows one, and the nearest store for that place. An unknown product number or Eircode fails with an error that says so.
+Automatically get Currys Ireland product on currys.ie. Fetch one Currys Ireland (currys.ie) product page by product number or product link. Returns name, link, brand, barcode number, price and price before the reduction in euros, the coupons or voucher codes that lower the price, every deal and offer of the page with its terms, rating and review count, the stock or delivery line in the page's words, store collection line, condition for a refurbished item, all images, description, key features, category path, delivery cost declared for the product, technical specifications, and every version of the product (color, size) with its own number and price. Give an Eircode to get the delivery, its cost when the page shows one, and the nearest store for that place. An unknown product number or Eircode fails with an error that says so.
 
 - Site: currys.ie
 - Address: `reduck/currys.ie/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -24,7 +24,8 @@ npx @reduck-ai/cli@latest run --script reduck/currys.ie/get-product
 
 - `url` (string, required)
 - `name` (string | null, required)
-- `price` (number | null, required): Price in euros (EUR), VAT included.
+- `price` (number | null, required): Price in euros (EUR), VAT included, without the coupon.
+- `coupon` (string | null, required): What to do to pay less than price for this product and what it saves, in the page's words, for example Spend €500 or more on 2 or more large kitchen appliances and get 10% off. Use code MULTI10IE. With several, all of them, separated by |. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required): Average rating out of 5. Null when nobody rated the product.
 - `currency` (string | null, required): The currency of price, as a code: EUR. Null when price is null.
@@ -38,6 +39,7 @@ npx @reduck-ai/cli@latest run --script reduck/currys.ie/get-product
 - `shipping_price` (number | null, required): What that delivery line adds, in euros. Null when the line gives no cost, as without an Eircode.
 - `ean` (string | null, optional)
 - `brand` (string | null, optional)
+- `offers` (array, optional): Every offer or note of the page's Deals & offers panel, with its terms. Some cut the price of another product bought with this one. Empty when there is none.
 - `features` (array, optional)
 - `shipping` (array, optional): The delivery cost the page's data declares for the product in Ireland.
 - `variants` (array, optional): Every version of the product (color, size), this one included. Empty when there is one version.
@@ -57,7 +59,7 @@ npx @reduck-ai/cli@latest run --script reduck/currys.ie/get-product
 
 ### What does "Get Currys Ireland product" do?
 
-Fetch one Currys Ireland (currys.ie) product page by product number or product link. Returns name, link, brand, barcode number, price and price before the reduction in euros, rating and review count, the stock or delivery line in the page's words, store collection line, condition for a refurbished item, all images, description, key features, category path, delivery cost declared for the product, technical specifications, and every version of the product (color, size) with its own number and price. Give an Eircode to get the delivery, its cost when the page shows one, and the nearest store for that place. An unknown product number or Eircode fails with an error that says so.
+Fetch one Currys Ireland (currys.ie) product page by product number or product link. Returns name, link, brand, barcode number, price and price before the reduction in euros, the coupons or voucher codes that lower the price, every deal and offer of the page with its terms, rating and review count, the stock or delivery line in the page's words, store collection line, condition for a refurbished item, all images, description, key features, category path, delivery cost declared for the product, technical specifications, and every version of the product (color, size) with its own number and price. Give an Eircode to get the delivery, its cost when the page shows one, and the nearest store for that place. An unknown product number or Eircode fails with an error that says so.
 
 ### How do I automatically get Currys Ireland product on currys.ie?
 
@@ -73,7 +75,7 @@ Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns ean, url, name, brand, price, images, rating, currency, delivery, features, shipping, ships_to, variants, condition, requested, was_label, breadcrumb, collection, list_price, product_id, stock_code, description, availability, review_count, stock_status, discount_label, shipping_price, specifications, delivery_available, collection_available.
+It returns ean, url, name, brand, price, coupon, images, offers, rating, currency, delivery, features, shipping, ships_to, variants, condition, requested, was_label, breadcrumb, collection, list_price, product_id, stock_code, description, availability, review_count, stock_status, discount_label, shipping_price, specifications, delivery_available, collection_available.
 
 ### Do I need to be logged in to currys.ie?
 

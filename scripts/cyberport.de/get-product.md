@@ -4,7 +4,7 @@ Automatically get cyberport.de product on cyberport.de. Read one product of the 
 
 - Site: cyberport.de
 - Address: `reduck/cyberport.de/get-product`
-- Updated: 2026-12-19 (v3)
+- Updated: 2026-12-29 (v4)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -25,11 +25,14 @@ npx @reduck-ai/cli@latest run --script reduck/cyberport.de/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required)
+- `coupon` (string | null, required): A discount the shopper gets by ticking a box in the price box, in the shop's words. Null when the page shows none.
 - `images` (array, required)
 - `rating` (number | null, required)
 - `currency` (string | null, required)
 - `delivery` (string | null, required): The shipping line under the price, e.g. "inkl. MwSt. zzgl. Versand ab 6,99 €".
+- `ships_to` (string | null, required): Null: the page names no delivery place; its prices are for delivery in Germany.
 - `condition` (string | null, required): Null: the page states no condition for a new product.
+- `list_price` (number | null, required): The struck-through UVP the page shows. Null when it shows none.
 - `availability` (string | null, required): The online availability line, as the page writes it.
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): 0 when the page says shipping is free; null when it gives only a starting price ("ab 6,99 €").
@@ -38,7 +41,6 @@ npx @reduck-ai/cli@latest run --script reduck/cyberport.de/get-product
 - `brand` (string | null, optional)
 - `reviews` (array, optional)
 - `variants` (array, optional)
-- `list_price` (number | null, optional): The struck-through UVP the page shows. Null when it shows none.
 - `bullet_points` (array, optional)
 - `discount_percent` (number | null, optional): The badge beside the UVP, e.g. 5 for "-5%".
 - `availability_status` (string | null, optional): The shop's own code for it, e.g. AVAILABLE.
@@ -63,7 +65,7 @@ Required: url.
 
 ### What does it return?
 
-It returns id, mpn, url, gtin, name, brand, price, images, rating, reviews, currency, delivery, variants, condition, list_price, availability, review_count, bullet_points, shipping_price, discount_percent, availability_status.
+It returns id, mpn, url, gtin, name, brand, price, coupon, images, rating, reviews, currency, delivery, ships_to, variants, condition, list_price, availability, review_count, bullet_points, shipping_price, discount_percent, availability_status.
 
 ### Do I need to be logged in to cyberport.de?
 

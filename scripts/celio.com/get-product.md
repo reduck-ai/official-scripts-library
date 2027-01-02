@@ -4,7 +4,7 @@ Automatically get a celio.com product on celio.com. Read one product page of cel
 
 - Site: celio.com
 - Address: `reduck/celio.com/get-product`
-- Updated: 2026-12-28 (v2)
+- Updated: 2027-01-01 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it

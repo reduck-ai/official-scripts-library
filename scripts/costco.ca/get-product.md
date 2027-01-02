@@ -4,7 +4,7 @@ Automatically get Costco.ca product on costco.ca. Fetch one Costco Canada (costc
 
 - Site: costco.ca
 - Address: `reduck/costco.ca/get-product`
-- Updated: 2026-12-19 (v2)
+- Updated: 2026-12-28 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,6 +18,7 @@ npx @reduck-ai/cli@latest run --script reduck/costco.ca/get-product
 ## Input
 
 - `product` (string, required): The product id (the digits at the end of a costco.ca/p/... link, e.g. 4000319022) or the product page link itself.
+- `zipCode` (string, optional): A Canadian postal code to deliver to, e.g. V6B 1A1. Without it, the site's default place.
 
 ## Output
 
@@ -27,19 +28,21 @@ npx @reduck-ai/cli@latest run --script reduck/costco.ca/get-product
 - `brand` (string | null, optional)
 - `price` (number | null, optional): The price the page shows, after an instant saving. Null on a members-only item.
 - `promo` (string | null, optional): The saving the page shows, e.g. $15 OFF.
+- `coupon` (string | null, optional): What the shopper must do to pay less than the price. Costco applies its savings in the price: null unless the page shows one.
 - `images` (array, optional)
 - `rating` (number | null, optional)
 - `reviews` (array, optional)
 - `currency` (string | null, optional)
 - `delivery` (string | null, optional): The delivery option of How To Get It, e.g. Delivery Estimated Wed, Dec 23.
 - `features` (array, optional)
+- `ships_to` (string | null, optional): The delivery postal code the page names, e.g. V6B 1A1.
 - `condition` (string | null, optional)
 - `breadcrumb` (array, optional)
 - `list_price` (number | null, optional): The was price beside an instant saving.
 - `description` (string | null, optional)
 - `item_number` (string | null, optional)
 - `promo_dates` (string | null, optional): The dates of the saving, as the page writes them.
-- `availability` (string | null, optional): The stock line for the default postal code, e.g. Available; else the stock state of the page's data.
+- `availability` (string | null, optional): The stock line for the delivery postal code, e.g. Available; else the stock state of the page's data.
 - `members_only` (boolean, optional)
 - `review_count` (integer | null, optional)
 - `delivery_info` (string | null, optional): The note under the delivery options, e.g. Shipping & Handling Included.
@@ -61,11 +64,11 @@ You do not need one. "Get Costco.ca product" drives the real costco.ca pages in 
 
 ### What information do I need to provide?
 
-Required: product.
+Required: product. Optional: zipCode.
 
 ### What does it return?
 
-It returns url, name, brand, price, promo, images, rating, reviews, currency, delivery, features, condition, breadcrumb, list_price, product_id, description, item_number, promo_dates, availability, members_only, review_count, delivery_info, shipping_price.
+It returns url, name, brand, price, promo, coupon, images, rating, reviews, currency, delivery, features, ships_to, condition, breadcrumb, list_price, product_id, description, item_number, promo_dates, availability, members_only, review_count, delivery_info, shipping_price.
 
 ### Do I need to be logged in to costco.ca?
 

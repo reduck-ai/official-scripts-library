@@ -1,10 +1,10 @@
 # Search Coppel Argentina products
 
-Automatically search Coppel Argentina products on coppel.com.ar. Search Coppel Argentina (coppel.com.ar), the store of appliances, electronics, phones, furniture, clothing and sneakers, by free text, 24 results a page, with the site's sort orders. Returns the total count, has_next_page and, for each product in stock, its id, link (the input of get-product), name, brand, price in Argentine pesos, the struck-through price before a discount, seller, picture and category. Cards show no rating, stock or delivery line, so those fields are null. A search with no match returns an empty list. When the store sends a word to a page of its own, its link is in redirect.
+Automatically search Coppel Argentina products on coppel.com.ar. Search Coppel Argentina (coppel.com.ar), the store of appliances, electronics, phones, furniture, clothing and sneakers, by free text, 24 results a page, with the site's sort orders. Returns the total count, has_next_page and, for each product in stock, its id, link (the input of get-product), name, brand, price in Argentine pesos, the struck-through price before a discount, the discount for paying in one payment (coupon, never included in price), the low-stock label (availability), seller, picture and category. Cards show no rating or delivery line, so those fields are null: get-product gives the delivery. A search with no match returns an empty list. When the store sends a word to a page of its own, its link is in redirect.
 
 - Site: coppel.com.ar
 - Address: `reduck/coppel.com.ar/search-products`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -36,7 +36,7 @@ npx @reduck-ai/cli@latest run --script reduck/coppel.com.ar/search-products
 
 ### What does "Search Coppel Argentina products" do?
 
-Search Coppel Argentina (coppel.com.ar), the store of appliances, electronics, phones, furniture, clothing and sneakers, by free text, 24 results a page, with the site's sort orders. Returns the total count, has_next_page and, for each product in stock, its id, link (the input of get-product), name, brand, price in Argentine pesos, the struck-through price before a discount, seller, picture and category. Cards show no rating, stock or delivery line, so those fields are null. A search with no match returns an empty list. When the store sends a word to a page of its own, its link is in redirect.
+Search Coppel Argentina (coppel.com.ar), the store of appliances, electronics, phones, furniture, clothing and sneakers, by free text, 24 results a page, with the site's sort orders. Returns the total count, has_next_page and, for each product in stock, its id, link (the input of get-product), name, brand, price in Argentine pesos, the struck-through price before a discount, the discount for paying in one payment (coupon, never included in price), the low-stock label (availability), seller, picture and category. Cards show no rating or delivery line, so those fields are null: get-product gives the delivery. A search with no match returns an empty list. When the store sends a word to a page of its own, its link is in redirect.
 
 ### How do I automatically search Coppel Argentina products on coppel.com.ar?
 

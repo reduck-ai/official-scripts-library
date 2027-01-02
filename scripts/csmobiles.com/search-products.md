@@ -1,10 +1,10 @@
 # Search CSMobiles products
 
-Automatically search CSMobiles products on csmobiles.com. Searches the products of csmobiles.com (a Spanish electronics shop, prices in EUR) with the shop's search box, with the filters it offers (category, brand, colour, condition, by the labels that `facets` returns) and its sort (relevance or price). Returns the first results of the search (up to `limit`, at most 24) with id, name, link, picture, price, reference, EAN and stock, the number of results, and the filters with their values and counts.
+Automatically search CSMobiles products on csmobiles.com. Searches the products of csmobiles.com (a Spanish electronics shop, prices in EUR), in its store for Spain, Portugal, France, Germany or Italy (`country`), with the filters it offers (category, brand, colour, condition, in stock and more, by the labels that `facets` returns), a price range and its sort (relevance or price). Returns the first results of the search (up to `limit`, at most 24) with id, name, link, pictures, price, price before a discount, reference, EAN and stock, the number of results, and the filters with their values and counts. The results show no condition, shipping or delivery: get-product gives them.
 
 - Site: csmobiles.com
 - Address: `reduck/csmobiles.com/search-products`
-- Updated: 2026-12-23 (v2)
+- Updated: 2026-12-29 (v3)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -18,9 +18,12 @@ npx @reduck-ai/cli@latest run --script reduck/csmobiles.com/search-products
 ## Input
 
 - `query` (string, required): The words to search, for example garmin or iphone 17.
-- `sort` (string, optional): The order of the results: the shop's relevance, or the price, lowest or highest first.
+- `sort` (string, optional): The order of the results: the shop's relevance, or the price, lowest or highest first. The shop sorts on a price that can be some days old, so a few results can be out of order.
 - `limit` (integer, optional): How many results to return, at most 24 (the first page of the shop).
+- `country` (string, optional): The country to deliver to, among those of the shop's store menu: the search runs in that country's store, in its language, and the links lead to the pages that give its shipping price. Without it, Spain.
 - `filters` (array, optional): Filters to apply, each one a facet id and a value label as `facets` returns them (for example {"facet": "brand", "value": "Samsung"}, {"facet": "category", "value": "Telefonía"}).
+- `max_price` (number, optional): The highest price of the results, in EUR. The shop filters on a price that can be some days old.
+- `min_price` (number, optional): The lowest price of the results, in EUR. The shop filters on a price that can be some days old.
 
 ## Output
 
@@ -32,7 +35,7 @@ npx @reduck-ai/cli@latest run --script reduck/csmobiles.com/search-products
 
 ### What does "Search CSMobiles products" do?
 
-Searches the products of csmobiles.com (a Spanish electronics shop, prices in EUR) with the shop's search box, with the filters it offers (category, brand, colour, condition, by the labels that `facets` returns) and its sort (relevance or price). Returns the first results of the search (up to `limit`, at most 24) with id, name, link, picture, price, reference, EAN and stock, the number of results, and the filters with their values and counts.
+Searches the products of csmobiles.com (a Spanish electronics shop, prices in EUR), in its store for Spain, Portugal, France, Germany or Italy (`country`), with the filters it offers (category, brand, colour, condition, in stock and more, by the labels that `facets` returns), a price range and its sort (relevance or price). Returns the first results of the search (up to `limit`, at most 24) with id, name, link, pictures, price, price before a discount, reference, EAN and stock, the number of results, and the filters with their values and counts. The results show no condition, shipping or delivery: get-product gives them.
 
 ### How do I automatically search CSMobiles products on csmobiles.com?
 
@@ -44,7 +47,7 @@ You do not need one. "Search CSMobiles products" drives the real csmobiles.com p
 
 ### What information do I need to provide?
 
-Required: query. Optional: sort, limit, filters.
+Required: query. Optional: sort, limit, country, filters, max_price, min_price.
 
 ### What does it return?
 

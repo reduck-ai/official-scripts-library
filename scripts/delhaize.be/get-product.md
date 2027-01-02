@@ -4,7 +4,7 @@ Automatically get Delhaize Belgium product on delhaize.be. Read one product of t
 
 - Site: delhaize.be
 - Address: `reduck/delhaize.be/get-product`
-- Updated: 2026-12-26 (v1)
+- Updated: 2026-12-29 (v2)
 - Author: Reduck AI (reduck)
 
 ## Run it
@@ -28,12 +28,14 @@ npx @reduck-ai/cli@latest run --script reduck/delhaize.be/get-product
 - `url` (string, required)
 - `name` (string, required)
 - `price` (number | null, required): The price of one item, without the promotions that need the card or a quantity. Null when the page shows none: the product is out of stock.
+- `coupon` (string | null, required): What to do to pay less than price, in the site's words: "2de tegen -30% (SuperPlus korting)" needs the free SuperPlus card and two items, "-20% voor 8 Online" eight items in an online order. Null when the page shows none; a promotion for free delivery is in promotions only.
 - `images` (array, required)
 - `rating` (number | null, required): Null when no one rated it: the shop shows ratings on almost no product.
 - `currency` (string | null, required)
 - `delivery` (string | null, required): With a postcode: the first free delivery slot there and its cost, or the site's line when it does not deliver there. Null without one.
 - `ships_to` (string | null, required): The postcode the site delivers to. Null when none was given.
 - `condition` (string | null, required)
+- `list_price` (number | null, required): The price the site strikes through. Null when it strikes none.
 - `availability` (string | null, required): The stock line when the product is out of stock, else the first delivery slot when a postcode is given. Null otherwise: the page then shows no stock line.
 - `review_count` (integer | null, required)
 - `shipping_price` (number | null, required): Null: the cost depends on the slot chosen, and an order has a minimum amount. delivery gives the cost of the first slot.
@@ -51,7 +53,6 @@ npx @reduck-ai/cli@latest run --script reduck/delhaize.be/get-product
 - `nutrition` (array, optional): The first row names what each value is for.
 - `sub_brand` (string | null, optional)
 - `breadcrumb` (array, optional)
-- `list_price` (number | null, optional): The price the site strikes through. Null when it strikes none.
 - `promotions` (array, optional)
 - `unit_price` (string | null, optional): The price per kilo, litre or piece, as the page writes it.
 - `description` (string | null, optional)
@@ -80,7 +81,7 @@ Optional: id, url, zipCode, language.
 
 ### What does it return?
 
-It returns id, url, name, size, brand, price, badges, images, is_bio, is_new, rating, country, details, category, currency, delivery, in_stock, ships_to, allergens, condition, is_frozen, nutrition, sub_brand, breadcrumb, list_price, promotions, unit_price, description, ingredients, nutri_score, availability, review_count, is_approximate, shipping_price, online_exclusive.
+It returns id, url, name, size, brand, price, badges, coupon, images, is_bio, is_new, rating, country, details, category, currency, delivery, in_stock, ships_to, allergens, condition, is_frozen, nutrition, sub_brand, breadcrumb, list_price, promotions, unit_price, description, ingredients, nutri_score, availability, review_count, is_approximate, shipping_price, online_exclusive.
 
 ### Do I need to be logged in to delhaize.be?
 
